@@ -1,0 +1,126 @@
+---
+video_id: xPt7kkirzDA
+title: "Bitcoin: Validating the risk model"
+date: 2019-12-21
+url: https://www.youtube.com/watch?v=xPt7kkirzDA
+duration_s: 1210
+words: 3370
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Bitcoin price analysis"
+  - "04:02 Market cycle dynamics"
+  - "05:29 Risk model simulation"
+  - "08:21 Diminishing returns theory"
+  - "12:00 Market predictions overview"
+  - "15:26 Strategy for accumulation"
+  - "18:16 Channel resources and support"
+---
+
+## [00:00] Bitcoin price analysis
+
+[00:00] Hey guys, thanks for coming back into the Cryptoverse. Today we're going to be going over Bitcoin prices. We're going to be looking at risk management, but validating a previous model that I did using an optimization technique. We're going to feed it in a dummy set of price data for the next several years, and then we're going to see how it responds to that data to get an idea of whether we can trust it or not, this risk model.
+
+[00:28] how useful might it be so what we're what we're first going to do is we're going to look at the price of bitcoin versus time and we have this primary logarithmic regression band and then i've drawn in the halvings here and these dashed lines that go down the page now one of the things you notice is that while this is a product the logarithmic regression band you can see that up here we were kind of near the top of it
+
+[00:53] during this accumulation phase, the beginning of the bull run. Here, we were in more of the middle of this band for quite an extended period of time. It was much longer than over here. And here, we really haven't been in it that long. We were in it for a few months, and then we actually popped above it. We've come back into it now. And basically,
+
+[01:23] There's not a clear-cut way to say it other than we might drop down to this central line here. We may even drop down further. We may drop down to this lower band. If we look at, say, this chart, these logarithmic regression of Bitcoin prices, you can see that this yellow band here is where we found support after the first bear market.
+
+[01:51] Okay, and that yellow band comes all the way up, and in fact, it was support in this bear market, but then it was actually resistance in this bear market over here, and during this run-up following the having, but that band was support, and then it became resistance. So now this one was support here, but yet, you know, it has acted as support.
+
+[02:20] earlier this year, and now we're actually coming back down to it. It's coincidentally around $5,000. If you were to look at where the band crosses these grid points, it is actually around $5,000, which many of you know is where the 200-week moving average is, which is something that Bitcoin has never broken.
+
+[02:43] However, it doesn't mean it can't break it. You always have to be able to account for anything. It's possible that the 200-week gets broken. It's also possible that it doesn't get broken. It's possible that we hit 5,000 and then we just ride this band up for a while. It's even possible we don't even go below 6,000. There's so many different possibilities. We're not claiming...
+
+[03:08] here on this channel. We're not claiming we know what's going to happen in the short term. We're here because we believe in the long-term possibilities of Bitcoin, looking at the overall picture of this logarithmic growth, and we're not concerned about these daily price movements. Just to put that in perspective,
+
+[03:32] dropping below this band is not going to be the worst thing in the world. In fact, it would lower our risk level significantly if we were to do that, if we were to go into that band. And many of you might get, you know, you might be worried that the price might drop lower. And, you know, all I can say is if you see the long-term potential of Bitcoin,
+
+## [04:02] Market cycle dynamics
+
+[03:55] It's almost a good thing that it might drop lower so that you can continue to hopefully accumulate at lower prices. So let's keep marching through this because I really want to get to this validation data. So the first thing we're going to do is we're going to look at these cycles. So from bottom to top, and we're going to draw a line. We're just going to draw a line from bottom to top. And we're going to do it again from the next cycle, and then we're going to do it again. So you can see that...
+
+[04:25] We are flattening out. It's the nature of logarithmic regression growth. We have these bubbles that are not considered to be part of this fit here. But ultimately, other pieces of analysis I've done show that the price of Bitcoin, while it is still highly volatile, it is stabilizing. And because it's stabilizing, these...
+
+[04:51] these bubbles or the percent difference between these peaks and this regression line down here, they're going to get smaller and smaller. So without said, let's feed in some data and see how the risk model responds. So what we're going to do is we're just going to put in some price data. And you can see I've basically extended where we currently are all the way out.
+
+## [05:29] Risk model simulation
+
+[05:20] This is clearly just putting in data. I can, in fact, guarantee you that the price of Bitcoin will not exactly do this. But if you're just looking at patterns, it seems like this is something plausible that could happen. We didn't really spend a lot of time in the aggression band here. We spent a lot longer over here. It would make sense that we would want to spend even more time in our current market cycle.
+
+[05:49] which also goes along with the fact that the market cycles are getting longer. This also seems reasonable because, again, the percent difference between the peak to the primary band is getting smaller, so we would expect us to not pop out from the band quite as high. You can see we actually popped out of here, but we did not reach a higher high, so I would just consider this to...
+
+[06:14] just to be one of those short-term moves. I mean, you can see we've done it before where we came down into the band, popped back above it, and then came back into it. So, you know, it's possible that that's all that's happening right now and that we might actually ride this band for, you know, the next couple, you know, one or two years before we pop out of it. And, you know, if we ride this band until, say, 2022,
+
+[06:40] then if we're at the upper part of the band in 2022, then the price of Bitcoin would be around $20,000. It doesn't have to go above the band. The band is still increasing. It's just not going up as quickly as these mania phases are. So I think if you can buy the fact that this is a potential outcome for Bitcoin, I've even showed us continuing to decrease in the short term.
+
+[07:08] down to the central line, and then kind of just riding that central line, sometimes above it, sometimes below it, for the next couple years before ultimately going above and seeing a new all-time high of over $100,000. This is just a hypothetical case, but since I think there's a lot of people that think this is something that might happen, it's worth putting this price data into the risk model that was optimized to see how it would respond.
+
+[07:38] So if we just draw the line from the low to the high, you can see we're continuing this pattern of flattening out. And then if we put in our risk model, currently we're somewhere around this point, and if we were to continue to drop, if the price were to continue to drop, then we might be going into a risk level of around...
+
+[08:00] 0.3 in the short term, it's possible. If we drop below the 200-week moving average, or let me say this, if we drop to the 200-week moving average, then the risk would probably get to around 0.25, I think, is what I calculated. So if it drops to $5,000, then the risk on that is going to be about 0.25, and you can compare that to the history of Bitcoin. You know, whenever the risk was 0.25 or lower,
+
+## [08:21] Diminishing returns theory
+
+[08:28] historically, you didn't have to sit at those price levels that corresponded with that risk for very long before you would start to see a positive ROI. So, you know, we might go down further on the risk. We might not. That's not the point. The point is, you know, what does the risk model do? Can we validate that it might be a useful tool during this next market cycle? And you can see that putting in
+
+[08:54] somewhat reasonable data for the next several years and then peaking at over $100,000 shows a slow and steady increase in the risk from where we currently are, between 0.3 and 0.4, all the way up to over 0.9. And the reason this is important, as I've mentioned before, is that each market cycle has a lower ROI from market cycle bottom.
+
+[09:24] metric that doesn't account for the maturity of the asset, then the risk level would continue to get lower and lower and lower. But what we want is something that accounts for the fact that the ROI from market cycle bottom is likely going to be less in this market cycle. So if it is going to be less, let's use past trends to calculate into the model how that would affect the risk level.
+
+[09:53] And you can see that even only popping up above $100,000, I think I had it go to around $140,000, but only peaking up above $100,000 slightly can still get the risk to be, you know, 0.92, 0.93, something like that. Which is good because that means if we get to that point, most of us are going to be offloading our stack.
+
+[10:19] you know many of us maybe would have already sold you know we would have sold portions um you know down here or on the way up and then if we were to get up into this level over here then that might be the time to say all right you know historically using this model um this is the time to sell and it's only going to be we're only going to be at this level for you know maybe only a couple days um so you have to be ready for that and the nice thing is you can see that we peak in the risk model
+
+[10:49] right when the price peaks, which is important. We don't want it to be a lagging indicator. We want it to be on the spot for us. We want to be able to log on to my website where I'm going to put this model, say, oh, look, the risk is 0.93. Historically, this would be the time to sell your stock if you have any remaining.
+
+[11:11] I'm going to do that. And potentially, you know, you might be missing out on it going even higher. It's possible that, you know, after you sell at, say, 140, if that ever comes to light, it could go to 160. But that's just something you have to be okay with. You know, you just have to be okay with what you're choosing to buy and sell. And if you're choosing to sell all of yours at a given region, then just accept the fact that it might not be the top and be happy with the fact that you were able to see the ROI that you did.
+
+[11:40] So if we were to continue on, this is what it would look like if we just color code it. So you can see that we go from dark blue to dark red, dark blue to dark red, and then dark blue to dark red. So clearly, looking at our future price, dummy price data for the next three years or so, you can see that...
+
+## [12:00] Market predictions overview
+
+[12:04] You know, doing something that seems reasonable and not saying something crazy like, you know, all of a sudden Bitcoin is going to pop up to $100,000 in 2020, which goes against the entire market structure since Bitcoin has been around. It does not look like that is what's going on. So keep a level head. I think it's important to, you know, remain well positioned in what you think is going to happen and have...
+
+[12:32] you know evidence to back it up and don't just say crazy things like we're you know we're gonna go to um five hundred thousand dollars or you know two hundred and fifty thousand dollars in 2020 because it just it does not follow um uh the structure of the market at all it would be completely um against what the what the market has done um similarly to that a lot of people have called for a one thousand dollar bitcoin
+
+[13:02] And if that were to happen, the price would be coming way down here, which is also historically against what the market structure says it would do. That doesn't mean it can't happen. Obviously, anything is possible. But dropping down to this $1,000 region would be significant, and it would basically invalidate.
+
+[13:27] almost every single mathematical model that you can draw with bitcoin and it's obviously that doesn't mean it can't happen but just for me you know studying math and i i really like that i like looking at these long-term trends i'm going to choose to operate on the fact that we
+
+[13:44] are going to stay near this logarithmic regression band. It doesn't mean we're not going to fall below it at some points. If you say we're at the top here, we're in the middle here, maybe we ride the bottom of the band here, that's fine. But dropping down to $1,000 would be a significant change in the structure of the market over the last decade. It would be significant.
+
+[14:07] So that's just something to take into consideration. Even over here, drawing a future bear market, if we go back to the risk levels, you can see that a future bear market that might drop down to, say, $25,000 and then pop back up to $50,000, which is where this primary ban would be, it would still give you a risk.
+
+[14:30] between 0 and 0.1 for about one or two days. And historically, you're only going to see that for a very short period of time when you drop into that risk level. So just consider that. In the same way that you're only in the peak for one or two days, or maybe a few days, you're only going to see this bottom between a 0 and 0.1 for probably a few days. It's just historically what has happened, and we're thinking that
+
+[14:59] We're hoping that we can continue to use this model to make future good decisions. But again, this is not financial advice. This is just my own theory. This is just optimizing a model that I created myself so that I can use it during this next market cycle. I'm just sharing it with you guys, and you can choose to use it however you want to. But again, it's not meant to be financial advice in any way. So let us...
+
+## [15:26] Strategy for accumulation
+
+[15:28] March on. So, you know, we've covered these things before where you have these buy zones and sell zones. So again, you know, if you want to be very risky, super aggressive, you could make your buy zones all the way up to 0.5. And then you can make your sell zones between 0.5 and 1.
+
+[15:44] Alternatively, you could make this a gray region where you only buy down here and you don't do anything in this region, and then you sell up here. Or maybe sometimes you buy in this region and sometimes you sell, just depending on which way you enter it. So maybe you say, I'm going to buy it. If we're entering the gray region from the green region, I'm going to keep buying. But if we're entering the gray region from the sell zone, I'm going to just sell. So that could be another option.
+
+[16:09] And we recently went over another video. We published another video where we showed different ways to accumulate so that you're accumulating the most when your risk is down here and accumulating the least when your risk is up here. And then similarly, selling the most when you're up here and then only selling in increments when you're lower. For instance, in the last...
+
+[16:37] run that we had. If this were your sell zones, maybe you would have sold a portion of your Bitcoin here and then a portion of it when it got into this level. And then you would have come back down and, you know, we would have come back down and then that would have been it. And note that we did not come all the way down. We only were, you know, we're somewhere over here. This is just dummy data that I've put in. So we have not dropped all the way down to 0.3 yet.
+
+[17:06] So just keep that in mind. I'm not trying to show things that haven't happened. I'm just trying to remind you that this is dummy data and not actual price data after around this point or so. So again, I've showed this one before, and I just want to show if the price were to do something like this, then it would also match the market structure of
+
+[17:33] the ROI from each market cycle bottom. So the first one came up here, the second one here, the third one here. So you can see not only is the ROI getting lower, but the time to see that max ROI from each cycle is getting longer and longer. So we would expect the next one to take even longer and the ROI to be even less. And this price data doing this, even getting up to $140,000, would still show a
+
+[18:03] diminishing returns on your ROI from each market cycle bottom, and then I've just plotted out a potential bear market that might subsequently occur, which is just corresponding to this price data here.
+
+## [18:16] Channel resources and support
+
+[18:16] So I hope that is informative for you guys. These risk models, I am posting updates to them on my Patreon account. And if you really want to see this kind of stuff, if you have questions, you can join my Patreon. It's just patreon.com slash intothecryptoverse. I will link it in the description below. And you can see I have different levels. So if you just want to support the channel,
+
+[18:44] and then see some updates like risk updates, that kind of stuff. It's just $10 a month. If you want to join a patron-only chatroom, which is in Telegram, and I will send you the link to it once you join, it's just $30 a month. You'll be supplied with all the images of all charts as I produce them.
+
+[19:05] And obviously anything over here. And then if you're even more committed and you want to basically correspond with me one-on-one, you can do $50 a month. And you can even, I will field requests for different coins. So potentially if you're really looking to analyze a specific coin, I will field requests from this here. And if there's a very specific graph you would like to see of a certain coin, I'll make it for you.
+
+[19:35] And you can just go ahead and request that and just give me, I mean, it might take me a couple weeks or so to make it for you, but I will do my best to get it to you in a timely manner. So that's just if you want to join the Patreon. If you want to dive in other ways, you can join my Telegram channel, which is also in the description below. And you can check out a number of other social media channels in the description.
+
+[20:02] If you guys like this content, please subscribe to the channel and turn your notifications on and like the video. And I will see you next time. Bye.

@@ -1,0 +1,137 @@
+---
+video_id: YuwPHL-HWTM
+title: "Total crypto marketcap prediction using logarithmic regression"
+date: 2019-12-22
+url: https://www.youtube.com/watch?v=YuwPHL-HWTM
+duration_s: 1361
+words: 3658
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Market Cap Overview"
+  - "02:34 Bullish Projection Analysis"
+  - "05:59 Realistic Growth Forecast"
+  - "09:10 Altcoin Dominance Forecast"
+  - "13:03 Investment Strategy"
+  - "21:27 Channel Support and Conclusion"
+---
+
+## [00:00] Market Cap Overview
+
+[00:00] Hey guys, thanks for coming back into the Cryptoverse. If you guys like this content, please subscribe to the channel. Today we're going to be going over the total cryptocurrency market cap and projections into the future. And if you guys like this content, please like the video. And if you want to dive in further, then check out my Telegram channel in the description below. So today, as I mentioned, we're looking at the total cryptocurrency market cap.
+
+[00:26] as a function of time and we've extended this out all the way until a little after 2025 and we have market cap data that goes back to around the middle of 2010. So what we're going to do is we first have applied this logarithmic regression band to the data and we try to distinguish between when we're you know in normal
+
+[00:50] between when we're seeing just normal increases in the price, maybe during accumulation phases as well, and then distinguishing between this bubble data that pops up every few years. And you can see that this one was two or three years between this peak to this peak, and then four years between this peak to this peak. And if we just do what we did in the past for Bitcoin,
+
+[01:16] So we're going to go ahead and draw these lines here, just looking at it from bottom to top, bottom to top, bottom to top, just to get more of a visualization at the fact that our ROI from bottom to top is decreasing. And as I mentioned before, it's taking longer for us to even see the diminishing returns as well. Now, one of the things we can note are these peaks. And we can look to see what prices those peaks occur at, or what market caps, I should say.
+
+[01:46] And these are the market caps corresponding to these peaks. Now, many astute observers will note that maybe these market caps are not the exact top from each cycle. This data is actually weekly data. And so I don't actually have, this was not actually done with daily data for the last several years. So I do know there are going to be some discrepancies between
+
+[02:14] what the weekly data says as opposed to maybe what one of the days went up to. So just keep that in mind. But anyways, we're going to look to see these price differences and see if we can come up with any types of correlations. And we're going to first start with the most optimistic.
+
+## [02:34] Bullish Projection Analysis
+
+[02:36] case. The most optimistic case is looking at these ratios. So we can see that the ratio between this peak and this peak was around 100x.
+
+[02:45] And the ratio between this peak and this peak was 63x. So we know that the ratios between the peaks are getting lower and lower. But it's really hard to extrapolate out where the next peak would occur. If we look at the difference between these two ratios, we can see that they're 62%. And if we were to...
+
+[03:08] potentially extend that out again, then it would be looking at, say, 39.1x from this peak, which would give us a total market cap of the cryptocurrency market of $32 trillion in 2023. Now, this is actually, I feel like, by far the most optimistic scenario, and I don't think...
+
+[03:34] We are going to even come close to reaching this, and I will continue to talk about where I think maybe is a more realistic approach. The reason why this isn't, you know, it's not necessarily that predictive is that, you know, looking at these ratios, you know, we don't know that we're going to see the same percentage again. I mean, the next time we see an increase, I mean, this could be 62%, and then this one could be, say, like 30%.
+
+[04:00] It doesn't mean the ratios are going to stay the same as we continue to march forward in time. So this would be the most, I would say, optimistic scenario. Now, if we continue marching through, let's look at the lows from each cycle. So you can see this was 194,000 up to 129 million. And this was 17 million up to 13 billion.
+
+[04:26] 3 billion up to 128 billion, and 103 billion up to a potential of 32 trillion.
+
+[04:35] As I mentioned, I think this is overestimating. And one of the ways we can visualize this is if we put these ratios in. So from here to here, and note that this is actually somewhat dubious because this is just middle of 2010. Bitcoin was on the market before then. It's just we don't really have reliable price data. So it's possible that this multiplier here might even be a lot more. It could be 800 or 1,000x, depending on what specific price you take Bitcoin. So don't pay too much attention to it.
+
+[05:04] But you can see that this was 768x from this bottom to the top, and then this was 233x from bottom to top. So it'd be kind of weird if this were then 313x from bottom to top, because it looks like we're decreasing from this point to this point. And so it'd be kind of weird if we just started increasing again. And as I mentioned, this one, I wouldn't really take too much credence into this point over here.
+
+[05:31] So with that in mind, we're going to continue to look at potential scenarios that might make a little bit more sense. So this shows, I don't have the y-axis on here, but this shows the percent difference between the total cryptocurrency market cap and the lower regression line, so the percent difference.
+
+## [05:59] Realistic Growth Forecast
+
+[06:00] So you can see that, you know, we're essentially decreasing. But if we were to go up to 32 trillion, then the percent difference would actually completely break this trend. And in fact, we would see a percent difference from the lower regression line up to a peak value of almost 4,400 percent, which is greater than what it was over here.
+
+[06:27] That basically says $32 trillion is most likely not on the cards in the next bull run. So what is on the cards in the next bull run? What is something that might happen? Because if you look at this, it doesn't really seem to make a whole lot of sense. And looking at these regression lines, we're popping up above the regression band.
+
+[06:57] It's not as high from the regression band, so it'd be kind of weird if this one all of a sudden popped way up here. So let's take into account a more realistic scenario. So this was 4,400%. What if we only went up to 1,500%? Which seems reasonable because we're still following this trend here, and it would be basically hitting the max from this trend. Now, if we were to...
+
+[07:23] plot that, so I have to keep moving this video around so I don't block anything, if we were to plot that, then it would actually have us moving up to 11 trillion, as opposed to 30-something trillion, which seems to be a bit more plausible, and so I just put the 721 billion here, because this is where we'd be on the lower regression line by 2023, which is actually, you know, it's, it's,
+
+[07:51] Pretty similar to the peak over here. So if you were to just draw a line from, say, this peak across, you would basically be at this lower regression line. This would be slightly lower than this peak. So let's say we're going up to 11 trillion. It seems to make sense on this graph here, continuing this one. And moving from peak to peak is a short time period. Peak to peak, a little bit longer. Peak to peak, it's getting longer.
+
+[08:19] Now, obviously, I don't know if it's going to occur, like, say, beginning of 2023 or late 2022. I don't really know. It might occur in those years. It might not. But if it does, then it seems like, you know, 11 trillion could be a theoretical peak in the sense of the total cryptocurrency market capitalization.
+
+[08:47] So if we continue to investigate this, this would actually be a 112X from this bottom. So it kind of makes sense going from 768 to 233 to 112, where we are getting lower in our ROI, and that's what we would expect. We would expect the ROI from each market cycle bottom to get lower and lower. So if we continue stepping through, let's get an idea of what this might mean for the altcoin market.
+
+## [09:10] Altcoin Dominance Forecast
+
+[09:17] So if the total market capitalization of cryptocurrency is 11 trillion, then in 2023, the projected supply of Bitcoin would be 19 million, 381,500. And if we just suppose that the potential price of Bitcoin is 140,000, then that would put the market cap of Bitcoin at 2 trillion, 2.7 trillion. And if the total market cap is 11.5 trillion,
+
+[09:46] And if we just take those ratios, then it could be that at this peak here, the Bitcoin dominance might only be 23.5%. Now, does this make sense? Could we theoretically see a Bitcoin dominance of 23.5% considering where it is now? So, if we look at this chart...
+
+[10:07] You can see we have the Bitcoin market cap divided by the total market cap of the entire cryptocurrency asset class. So you can see we're more or less in this channel here. We were decreasing from 2013 all the way until 2017, and then we kind of had like a bubble in a sense, an altcoin dominance bubble where we came all the way down.
+
+[10:37] The bull trap came all the way down, back up, down even further, and then we ultimately have retraced back into this channel. Now, in order for us to get to a Bitcoin dominance of 0.235, we have to be all the way down here. So is that possible? Well, I drew out something that might happen, and I'll let you guys decide if you think it's possible. So what happens if we were just to remain in this channel,
+
+[11:06] For the next several years, you know, the Bitcoin dominance might go all the way up to 0.72. You know, it might drop to 0.55. You know, it might just oscillate in this range for a couple years. And then what if, you know, Bitcoin hits its previous all-time high of 20 grand? If it hits it before, then we might drop sooner. But let's just say it hits it.
+
+[11:34] you know, sometime in 2021, then we come back down, and we kind of repeat what happened over here, then you can see that it's not that far-fetched to think that the Bitcoin dominance might reach around 23.5% very temporarily, and then it might pop back up into this band, and then go back up to around 50%. It is following this band here, but it might just be another bubble in the altcoin market. So the point is, you know,
+
+[12:01] Bitcoin obviously controls the market, and historically altcoins are dead until they're not dead anymore, and then people are just saying, I told you so, I knew I was investing in the right coin, even if you've already seen 98% losses. So just keep in mind that Bitcoin will be controlling the market for...
+
+[12:26] the foreseeable future. I mean, even if Opcoins have a run where you go up 2 or 3x or more, I think we're still a ways off before seeing a huge bubble in the Opcoin market like we saw back in 2017. I think that's a fairly decent ways off from where we're currently standing. So, you know, just keep that in mind when you're making your own portfolio decisions.
+
+## [13:03] Investment Strategy
+
+[12:53] portfolio decisions. This is not financial advice by any means. This is just theories that I'm trying to come up with and determine just based on looking at the math behind the market. Remember, this is the primary graph I want to take away is looking at low to peak, low to peak, low to peak, low to peak, and thinking that, you know, this sort of does make sense. You know, we're seeing diminishing returns on the ROI.
+
+[13:23] and it's taking longer to get there. So while many of you might think, man, this is taking forever, I really want to see a 10x or a 100x ROI in the next couple weeks, it's probably not going to happen. And if you can't have the patience for it now, imagine how long you might have to wait after this market cycle. If this actually comes to fruition,
+
+[13:48] and then we come back down into this band, I mean, we might be in this band for five years before we pop back out of it. Which is, you know, to put things in perspective, I mean, that's half a decade. That would take a lot longer than potentially just having to wait another two years from where we currently are. Now, not that, I mean, it might take longer than two years, it might take less, but the point is, you know, these ROIs are diminishing, and...
+
+[14:17] I think in terms of Bitcoin, historically, the earlier you get in, the better your ROI eventually will be. In fact, if you look at the four-year ROI of Bitcoin, there's a video on this. I'll link it at the end of this video. If you look at the four-year ROI of Bitcoin, so if you buy Bitcoin and then you sell it exactly four years later, it's basically never gone below 10x. I think there were maybe like...
+
+[14:42] a couple days where it goes below 10x but essentially if you're buying bitcoin and holding on to it for four years historically you would have seen 10x at a minimum now clearly that'll be broken at some point it won't like it it probably won't hold that 10x roi forever on a four-year time frame but it's just something to consider is is that holding holding bitcoin for the long term historically will net you a decent a decent return
+
+[15:11] And buying at the peak and capitulating down here, that's the dumb money talking. So remember, dumb money comes in up here, and then smart money comes in down here. So I would say if you're in this logarithmic regression band, if you're buying Bitcoin in this band,
+
+[15:36] It's most likely going to work out well for you if you can just hold on to your investment for a few years. For instance, if you had bought in the band over here and just held for a year, you would have seen a nice ROI. If you had bought in the band here and held for two years, you would have seen a really nice ROI. If you had bought in this band and held for two or three years, again, a huge ROI. And then again, we're currently in the band again.
+
+[16:04] We're in the band. We might be in this band for a while longer. And I wouldn't consider that to necessarily be a bad thing. I mean, it just means that if you believe in the future of this space, that cryptocurrency will revolutionize industries everywhere, not just in finance, then this could be one of the better opportunities you might have to see such an impressive return on your investment.
+
+[16:33] Now clearly we don't know for sure what's going to happen, but just looking at the history of this market, it seems like we are in the time to potentially be buying. And you can see over here, I mean over here we were in this, I've kind of split it in two halves. So here we were in this upper half of the band, here we were in the upper half, and then we were in the lower half, and then the upper half again.
+
+[17:00] It's been a while this year in this upper half, and now we've recently crossed into the bottom half. Now, we might come to the bottom half eventually, or stay in it, but that doesn't mean that the market cap has to go down. I mean, we could just go sideways for six months, or a year, and be at the bottom of this band, just because the band is always increasing.
+
+[17:25] So just keep that in mind. Again, you know, don't beat yourself up over timing the bottom, timing the top. I think the best thing to do is just dollar cost average. Try to increase the total amount of Bitcoin you have. Or if you're really focused on a specific altcoin, that's fine too. But historically, altcoins, you know, they have their heyday, essentially.
+
+[17:51] once bitcoin hit the previous all-time high is kind of the first time they really take off as a home market now clearly there are some coins that will see great returns before that i mean there's been a number of coins even this year alone that would have netted you a great return on your investment but i'm talking about the whole cryptocurrency
+
+[18:10] altcoin market as a whole. Is the whole market cap of it going up? And clearly that doesn't mean every single coin, but we're talking about at least the top 10, excluding Bitcoin, at least the top 10, and then obviously some scattered throughout the top 100, throughout the top 1,000, but not all of them, clearly. So if this is what the future looks like, and
+
+[18:37] Bitcoin might be going to, you know, 23.5% dominance at the peak of the next cycle, then if that's the case, then, you know, altcoins, from where they currently are, have an astronomical potential if this were to occur. Because, you know, the altcoin market is really, I mean, it's pretty down right now.
+
+[19:02] Most of it is dominated by Bitcoin. So if the altcoin market were to do something where, you know, it has around seven or, you know, let's say eight or nine trillion dollars to go up, I mean, that would be absolutely phenomenal. And seeing that, I mean, that would be quite a remarkable event and a true mania phase if something like that were to come to light. So we'll see, you know, we'll see if that happens.
+
+[19:31] Maybe, I mean, I think $32 trillion is way overshooting just taking the ratios. $11 trillion seems more reasonable just because I feel like it kind of follows this trend here. You know, but it's, again, maybe we don't come up to $11 trillion. Maybe we come up just south of it. Maybe we go up to, say, $8 trillion, $9 trillion. Maybe $10 trillion is going to be a huge resistance point, and we'll just go up to, say, $8 or $9 trillion. Similarly, how we came over here to $828 billion.
+
+[20:00] That's not entirely out of the question either. But regardless,
+
+[20:08] I do think that at least Bitcoin has a very bright future ahead. And I also think that there are a number of other cryptocurrencies that also have a bright future ahead. And now is most likely the best time to really start developing your positions, getting your portfolios how you want them, something you can be happy with, something you can be happy or accept even if it goes to zero.
+
+[20:35] Develop that now. I've often said that bear markets are the building phases. These are the times where you build. These are the times where projects are working hard behind the scenes. This is the time where people are building apps and all sorts of different things. This is the time to build. This is the time to dollar cost average. This is not the time to check prices every other day and worry that your investment dropped.
+
+[21:01] you know, some small fraction or some big fraction just on a day-to-day basis. Don't worry about it. I think it's pointless to worry about it, and especially if you have taken everyone's advice and not invested more than you can afford to lose, then there's no reason to worry about that stuff. Look at the big picture, look at where we are potentially headed in the next several years, and focus on that.
+
+## [21:27] Channel Support and Conclusion
+
+[21:23] So if you guys want to dive in deeper into this stuff, I do have a Patreon that you can check out. So if you just want to provide general support for this channel, we try to come at things from a more data science-y type perspective. We're not just pulling up TradingView every video.
+
+[21:40] Um, but if you want to, it's patreon.com slash into the cryptoverse. I'll link it below. Um, $10 a month. It just kind of helps support the channel for the free content I'm providing everyone. And I will put patron only updates that only you can see.
+
+[21:54] If you want to be a dedicated patron, there's a patron-only chat room that you'll be invited to, and you can download all the charts as I produce them, and if I forget one, just ask for it and I'll send it to you. Then if you want to do the VIP, then I'll correspond with you one-on-one, and I'll also fill requests for different coins in this tier.
+
+[22:14] And if there's one coin that you're really hoping that I make a graph on, you can request it. And if there's enough data, then I'll make it for you and I'll send it to you. So just something to keep in mind if you guys want to jump into that. If you don't, that's fine. Check out the Telegram channel. And there's some other social channels you guys can check out as well. All right, I think I've rambled long enough for this video. Until next time, bye.

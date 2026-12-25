@@ -1,0 +1,286 @@
+---
+video_id: PDCUOCox7L0
+title: "Bitcoin: The Bear Thesis [Explained]"
+date: 2022-04-22
+url: https://www.youtube.com/watch?v=PDCUOCox7L0
+duration_s: 2847
+words: 9283
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "12:50 logarithmic regression bands"
+  - "13:42 upper regression band"
+  - "15:22 support"
+  - "18:05 logarithmic regression rainbow"
+  - "19:20 pi cycle top"
+  - "22:10 the bigger issue"
+  - "25:42 fair value"
+  - "26:40 one year ROI"
+  - "28:08 the 200 week SMA"
+  - "29:44 onchain charts"
+  - "30:17 hodl waves"
+  - "37:27 rattle ratio"
+  - "38:47 bitcoin dominance"
+  - "41:10 youtube"
+---
+
+## [00:00] Intro
+
+[00:00] Hey, everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, the bear thesis explained. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel, which you can find a link to in the description below. Now, on this channel, I would like to try to stick to the data and to ultimately go wherever the data takes us.
+
+[00:27] whether you are bullish or bearish on bitcoin is somewhat irrelevant to at least hearing the evidence as to why other people might be bullish or bearish there's no secret that with all the great news for bitcoin a lot of people are somewhat puzzled as to why the price continues to be very weak there is definitely a difference between price action now
+
+[00:51] And some of the things that we saw back in late 2020, when we just kept shooting up and then going into really early 2021. However, you could argue that since early 2021, the price action for Bitcoin has been somewhat abysmal. Okay. And the reason I say that is, you know, essentially, if you're new to Bitcoin, you probably joined, you know, sometime during this mania phase.
+
+[01:15] in early 2021 bitcoin has this cruel way of bringing people into the asset class during a parabolic phase and then it punishes them for it for quite a while before they get to experience their own returns because again they come in during the worst possible time then you watch the price of bitcoin stagnate for quite a long time and then eventually it goes back up but in this video i want to talk about the evidence for the bear case
+
+[01:45] and therefore you have the information and you can decide whether you are bullish or bearish now we're going to go through the the bearish evidence following that
+
+[01:54] We will offer a couple of counterpoints to say, well, you know, there are a couple of things over here where the bulls are pointing to and they have a point as well. We're going to talk about some strategies that you can use to navigate things. So the first thing we're going to do is we're going to start with some fluffy things like some moving averages. And we're going to start to go into some of the logarithmic regression, the return on investment. We'll take a look at some of the on-chain data as well. So buckle up. It's going to be a long ride. Do remember that, you know, these types of videos.
+
+[02:22] They don't, they're not really popular. And also remember, they're not monetized. Okay, my entire channel is not monetized. My AdSense revenue is still holding resistance at $0.00. So I'm doing this solely for the purpose of trying to help people understand why the price action has been bearish. And furthermore, to understand why other people are bearish, even if you are not. Okay, so the first thing I want to look at
+
+[02:51] are some moving averages. All right. And again, I know these are fluffy things or they're lagging indicators. So no one at the you know, no one that the bank is going to cash this in. But one of the things I think a lot of people are looking at are the similarities here between 2018 and what we're experiencing today. Okay. And namely, the similarities involve, you know, a quick capitulation down, setting in a higher low, followed by
+
+[03:20] a higher low now this is what what oftentimes people point to as to the reason that bitcoin is not in a bear market and the subjectivity of bull markets and bear markets is is clearly there um you know i you know i would argue that even if even if bitcoin hangs around 40k for the next three months maybe it goes to 35k and then we finally get strength i would still argue that this would be a bear market because again if my portfolio drops by 40 or something
+
+[03:47] I don't call that a bull market personally. Now, some people would disagree and they would point towards the higher lows as the reason that we're not in a bear market. And listen, it is certainly possible that Bitcoin continues to put in higher lows. OK, it is certainly possible that that is the case and that Bitcoin will continue to climb the wall of worry and ultimately put in a higher high. However, back in 2018, we were also pointing to the idea that Bitcoin was technically putting in higher lows.
+
+[04:16] until it didn't and and the the pattern that i think a lot of some people are looking at and i've presented on this channel as well is this pattern here this you know putting in higher lows getting rejected off the 200 day moving average and then coming back down to this trend line now if by the way right now bitcoin's at 40k
+
+[04:35] All right, we're trading just above $40,000. Ethereum is at $3,000. So when we talk about, you know, are we going to end up getting some type of a capitulation? What does that look like? We'll talk about that a little later in the video. If you zoom in to this time period over here, after this third pullback, so we had one, two, three. After this third one, you can see it was about two, three weeks, between two to three weeks by the time,
+
+[05:05] we ended up going below this level. So approximately two to three weeks, 17 days, you know, approximately before we before we sort of fell below the trend line. On the third drop here, you could argue and I mean, I don't really know the best way to draw it, you could even draw it down to the Wix and argue that we haven't even tested it yet. Okay, but if you ignore the Wix, and you could just go with the daily closes, and you look at it like this,
+
+[05:31] and you you take the time period from when we first dropped to where we currently are we're looking at approximately 11 or 12 days so if it were to continue to emulate what happened in 2018 it could mean that sometime in the next week we might we might drop below this trend line okay so this is one of the risks that's currently in the market and that namely is hey
+
+[05:52] Look at this. You know, there are some similarities between 2018 and what we are experiencing today. Now, the counter thesis to some of this stuff is to say, well, Bitcoin never really experienced a blow off top in the same manner that we did in 2017. And again, we're going to talk about some of that later on in the video. But I do want to draw people's attention to this chart and to say there is a chance that if Bitcoin...
+
+[06:16] falls below the trend line that we could put in a a lower low as measured from over here now one one
+
+[06:24] obvious question that would come up from this is, well, if this plays out and Bitcoin capitulates 50% down to $20,000, doesn't that mean, you know, lengthening cycles did not play out? That is correct, right? I mean, if Bitcoin were to capitulate, then we could definitively say that lengthening cycles did not play out, at least not measured from the market cycle bottom. So we need to understand there is a risk involved right now. And I just want to outline what that risk is. If instead, Bitcoin holds this line, and we do go put in a new all time high, then again,
+
+[06:53] you could still argue that it's on but this is some of the bearish evidence to show that there are some similarities between what's going on here in 2022 and what was going on in in 2018 okay if it were to continue to play out you might you might expect bitcoin to continue playing playing in the sandbox up here for a little while and then if it were to drop below this trend line
+
+[07:16] it would signify putting in a lower low before coming back up and retesting it from the sort of coming back up from below it and retesting it at the 200-day moving average. That could look something like this if it were to play out. So coming down and putting in a lower low and then maybe coming back up to 42, 43K, again, where the 200-day estimate is. And if it gets rejected there, if we put in a lower low, then you're really looking at a very similar type of price action.
+
+[07:45] as we saw back in 2022. So that is currently one of the risks in the market, okay? That's the 200-day moving average and a trend line to just kind of draw the similarity, show you the similarities between the two. Another one is to look at the three-day and to look at the 50-day and the 200-day on the three-day moving average. So actually, this is the 50 period and the 200 period on the 300-day SMA.
+
+[08:11] And you can see that once upon a time in 2018, we were getting squeezed between these areas. So what's interesting is from the 200-day perspective, as measured from the 200-day, it seems like we're actually, you know, that we could be somewhere over here, right? Somewhere over here. So let me try to isolate this. So when looking at the 200-day, which I just showed you, it makes it seem like we could be right here. But when looking at it as measured like this, it looks like we're actually right here.
+
+[08:41] right and so then the question is which way is this thing going to break because the last time we experienced this type of price action when we got squeezed between these two moving averages you can see that we in fact broke down we are getting squeezed between these two moving averages again so then the question is well are we going to break down are we going to break up but rest assured there's likely a lot of volatility headed our way if i had to guess i would say there's going to be some type of
+
+[09:09] you know definitive move here within the next couple of months okay um these moving averages are getting squeezed and probably less than a couple months to be completely honest these moving averages are getting squeezed um quite a bit here so it's either gonna break to the upside or it's gonna break to the downside and obviously the bearish thesis which is the topic of this video is to say well last time it broke to the downside and so if you assume that it's going to do the exact same thing
+
+[09:34] then you are essentially looking at, you know, if it capitulates like this, this is another 50% correction. Okay, this would be another 50% correction, which could take Bitcoin back to $20,000. Okay, so those are those moving averages. Now, a lot of these moving averages are basically just the same thing. Okay, I mean, you know, we're looking at very similar things just on different timescales. One of the things that we've talked about before with Bitcoin...
+
+[10:00] is that a lot of times, you know, when it gets below the 50-week SMA, we do see further downside before finally getting the courage to go back up, okay? This is just something we've seen time and time again. Every time we drop below the 50-week, we ultimately go down a bit further. And so you can see back in 2011, we went down about 58% or so. In 2013, we went down another 70%. In 2018, from the 50-week, we went down about 60%. And then from here, when we got below it,
+
+[10:28] So far, by going to 33K, we were down 31%. To go down 50% would put us at 24K. And to go down 60% would put us at just below 20K. So this, again, is what some people are looking at to say, hey, you know, there are some similarities between what we've seen in the past and what we're looking at right now with Bitcoin. And if this plays out...
+
+[10:50] it means that Bitcoin still could have room to go down. It might not be that 33K is the bottom or that the summer low of 2021 is the bottom. It could be that we capitulate like we did in the past now that we're below the 50-week moving average. Now, the other moving average to potentially look at is the 100-week. And you could argue that this is not necessarily a point for the bears just yet, but it could turn into one. Historically, the 100-week has not held support.
+
+[11:20] Okay, you know, we sort of spend some time at it. But historically, once we go below the 100 week, it typically means that some type of further downside is coming. Okay, so for instance, in 2014, we fell another 50% or so once we got below the 100 week. In 2018, we fell another 40 something percent once we got below the 100 week moving average. We're not below it right now. It's currently at around 35,700. But you can imagine that if we got below it,
+
+[11:49] and we dropped another 40 50 percent and that you're looking at us going to somewhere between say 16 to 50 or 16 to 20 000 that's what that's what would happen if we were to continue to emulate what we've previously seen in the past and so you're basically just talking about another leg down similarly to the leg down that we already experienced one of the interesting things with bitcoin is that when you're when you're talking about bull markets and bear markets
+
+[12:13] It can be challenging because there's a lot of people that are bearish and there's a lot of people that are bullish and anyone that disagrees with you, they're going to sort of attack what your thesis is. And again, I'm just trying to present the evidence here. I'm not trying to say what you should be or should not be. I'm just trying to show you what the bearish evidence is so that you can make your own decision. All right. So you can look at this chart and say, well, you know, this is the current risk on the market. We're at this range, what we've been at before. Historically, it has not held. Will it hold this time?
+
+## [12:50] logarithmic regression bands
+
+[12:43] We'll see. And I mean, we'll have to wait and see. But, you know, we are at least putting up a fight so far. So this is the 100 week moving average. Now, there's another thing I want to show, and that is the logarithmic regression bands. You know, back in 2021, I was very adamant that Bitcoin will likely not go to 100K. Not in 2021.
+
+[13:02] One of the reasons is just that none of the metrics were really calling for it. I mean, I know a lot of people were a lot more bullish and thought we would go to much higher. But there really wasn't a lot of evidence for that, at least not in 2021. I do think that Bitcoin can go to a lot of the price predictions that you heard in 2021. But the earliest...
+
+[13:22] that I've said that Bitcoin could go to 100K would be at the end of 2022. That would be the absolute earliest that I could imagine it actually making it to 100K. But honestly, it's more likely to be beyond that. That's just the earliest I think it could happen would be the end of 2022. But again, it's probably likely it's more likely to happen beyond 2022. So when you look at this chart, if you just say, well, you know, we did go up to the upper regression band that we poked our head in it a little bit.
+
+## [13:42] upper regression band
+
+[13:51] then you can check that mark off the checklist. You can check it off the checklist and say, well, technically we made it there. I mean, just barely. But I mean, if you guys remember back in early 2021, when we were watching this stuff live, we have several videos saying, look, we're in the upper regression band. Now, one of the arguments I think that is against the bears is that we did not see a blow off top. And there's some merit there. You know, we did not see a blow off top. The counterpoint to that is to say,
+
+[14:19] the market is maturing. And if the market were more immature, we maybe would have gone up to $90,000 and had a blow off top. But instead, it's like a lot of people just started taking profits sooner. And therefore, it sort of tempered the rally. And rather than going all the way up to the top, we just sort of had a distribution phase. And then we came back down. And then we actually had a second distribution phase. So this is something that I think you need to consider is that this move here
+
+[14:48] it could have been a blow off top had we not had a long distribution phase where people are sort of wising up to this sort of price action and rather than than risk you know rather than risk missing it they just start taking profit sooner i mean i was even on the channel saying look guys we're probably going to go down this summer um so
+
+[15:05] This is something to consider. And it's one of the reasons that I think some people remain bearish is because we already sort of went up to this level. Therefore, the next obvious spot to go would be to come back down to the lower regression band. That's one thing to consider. The other thing is the bull market support band continues to not offer any level of support. And a lot of times that type of price action happens in a bear market. When you can sometimes poke your head above it.
+
+## [15:22] support
+
+[15:34] but it doesn't really hold support. And that's more indicative of being in a bear market rather than being in a bull market. And so that's what we continue to see, right? We just continue to see resistance at the bull market support band. Or if we do get above it, we seem to be completely unable to hold it as support. If you look at where Bitcoin has previously, eventually held it as support, you can see that by the time we held it as support, it was in the bull markets or in the fair value.
+
+[16:00] regression band fit to quote unquote, non bubble data. So that would mean not holding it as support here until we were around three or $400. We didn't hold it as support in 2020 until around $10,000. And to give you an idea of where that is today, the fair value fit to quote unquote, non bubble data for Bitcoin is currently coming in at around $21.5,000. Now, the argument though, is that this is a monotonically increasing function. So however, if we do, if we are destined to go down to it,
+
+[16:29] you know, it's going to continue to increase. To draw the sort of trend line or to draw the bottom for the summer 2021 low at around $29,000, you can see that the fair value fit to non-bubble data will be around the summer low by the beginning of 2023. So there certainly is a case to be made that in the same way we did not go to the highest peaks of the upper regression band, perhaps we will only go to the very
+
+[16:58] top part of the lower regression band if people are wising up on both ends, meaning more people are not going to sit around to wait to take profits up here. But it might also mean that more people aren't going to wait to buy all the way down here. And therefore, it might not go down quite as far. But I think it's something to consider that this fair value fit to non-bubble data is at 21.4K, 21.5K. And that historically, once we started showing this type of resistance to Bitcoin,
+
+[17:27] in in what some might call a bear market it took until it reached this level before we broke broke back above it and then you can see later we finally held it as support on that fair value logarithmic regression band and so that would be the argument that if we are to see some type of a capitulation and bitcoin comes down here then by the time we actually hold the bull market support band as support the the bull market support band might be at 30k
+
+## [18:05] logarithmic regression rainbow
+
+[17:54] Right. Like it might it might have to come down here and come back up and then we go in for another rally later on. OK, so that is part of the bear's thesis. OK, another part of it is looking at our logarithmic regression rainbow. And this is something that, you know, I want to caution people against because this is not the only one exists. There's some other ones as well.
+
+[18:15] And they look at it and say, well, you know, it's only going to be heated if we come up to the highest ones. You really should look at the trend. And this is something I talked about back in 2019 is that every cycle we dropped around two and a half log lines, right? So one, two, two and a half, right? From here to here. This one was one.
+
+[18:35] or sorry a half and then two so that's another two and a half log lines down and then therefore in 2019 i was saying all right guys well hopefully we can make it to two and a half log lines down again which if we do you know
+
+[18:49] let's see where that would come. Like so one, two, and then in early 2021, we went above it, right? We went only two log lines down. So I wasn't really as optimistic about this indicator anymore, considering that we went only, you know, that it rallied past that. But what's funny is that we put in a higher high later on, and it ended up being, you guessed it, two and a half log lines down. So that's another point for the bears, and I think continues to try to explain the bearish thesis. So
+
+## [19:20] pi cycle top
+
+[19:19] Beyond that, I want to talk about a few other things. There's the pie cycle top. And we'll talk about the bare thesis and the counterpoint. So the bare thesis is that we already put in a pie cycle top. We already put it in. And if you go look at this on the daily time frame, what you'll notice...
+
+[19:40] is is that it's just basically the cross of these two moving averages and we already saw them cross now the counterpoint is that we saw two of them in 2013 and again my thesis from 2019 that if we're going to have a lengthened cycle right it's going to be a very stretched out version of of 2013. so
+
+[19:59] You know, you would expect if it's going to take out until, say, you know, mid 2023 or something like that, then it makes sense for us to have to experience this bearish price action for so long so that this has time to come back down. And then we can repeat a stretched out version of 2013, which is what I would like to happen. That's what I would prefer to happen. But I want people to understand there is the risk on the market that we end up, you know, that the bear case is ultimately realized. And so we need to be cognizant of that.
+
+[20:28] right you could argue one counterpoint to this is that by the time this started rolling over right here this moving average we were already in final capitulation and so this already has rolled over so you could argue that this was potentially final capitulation already and that and that now we just need a bit more time
+
+[20:51] this is going to continue to roll over like this, and this will start to come back up. And then eventually, they might, you know, they might cross again sometime out in maybe another 12 to 18 months. So that's sort of the bearish thesis with a bullish counterpoint. Now, continuing on, I want to talk about a couple, you know, more fundamental things. One of the reasons I think some people are bearish is that you have you have these large, larger institutions or larger people, you know,
+
+[21:17] deeper wallets, I should say, that are buying Bitcoin. And it's not doing anything, right? You would generally expect, probably, that if someone is publishing that they're buying hundreds of millions of dollars worth of something, then perhaps that something should show some strength. Because someone who has deeper pockets than you or I, they're buying Bitcoin. If they have that conviction on it, then why shouldn't we? I think one of the issues here is that despite the fact that there's all this buying pressure, the price still is...
+
+[21:46] pretty bad right i mean at least the price action i mean obviously 40k isn't such a bad price for bitcoin but it's just this constant selling off occurring whenever we get some type of move to the upside obviously that is is difficult to for a lot of people to navigate and and i think one of the reasons is because rather than it being a tell of of who's buying and who's not um rather than it being something like that
+
+## [22:10] the bigger issue
+
+[22:13] i think the the the bigger issue is that the market as a whole remains risk off right so if you look at at say the dollar one of the things you'll notice when looking at the dollar is that we are in a very strong uptrend and when bitcoin is in a very strong uptrend like this historically speaking you know it does show bearish price action again this is and actually probably the better way to the better way to look at this is to
+
+[22:42] pull up the bitcoin chart but just quickly you can see this move up here this is 2014 this was a bear market this was 2018 this was a bear market and this started really in mid 2021 and arguably since mid 2021 bitcoin has been in a bear market at least on every front but the price i mean we did put in a higher price at 69k but there are a lot of other indicators to show that the market has been somewhat bearish since then so
+
+[23:05] or since mid 2021 so if you look at the the bitcoin chart and you overlay the dollar what you'll see and i need to i need to switch this to a a new scale on the right we're going to make the bitcoin chart log what you'll see here is that when bitcoin is going up the dollar is usually going down but when the dollar is going up bitcoin is usually going down again 28 2017 the dollar was going down but bitcoin was going up
+
+[23:33] Then in 2018, the dollar or the Bitcoin was going down and the dollar was going up. So you're just sort of seeing these things reverse. You go back even to 2013, 2014, right? The dollar here was going up while Bitcoin was going down. While Bitcoin was going up, the dollar was going down. In 2011, the dollar was going down while Bitcoin was going up, right? So, I mean, the dollar was briefly going down here. Or sorry, the dollar was briefly going up here while Bitcoin was going down. But this was a very shorter lived, a much shorter lived bear market.
+
+[24:02] So the point here is to say, look, I mean, if the dollar continues this very strong uptrend, then why should we assume that Bitcoin is going to go up in the short term? Because historically it hasn't. Now, the counterpoint to some degree is that this trend has to end at some point, we would expect, right? But I think one of the things to consider is that...
+
+[24:29] Once the dollar slows down, then Bitcoin can show strength. I mean, you know, this is after sort of the bear market. It's in the accumulation phase. This was after the bear market in the accumulation phase. At some point, I imagine the dollar will roll over and then Bitcoin will more definitively be in an accumulation phase, which it could already be in. But I think the main risk is the fact that the dollar continues to push higher and show that the risk on assets are just not doing well. And Bitcoin has been behaving very similarly to a tech stock.
+
+[24:59] And unfortunately,
+
+[25:01] you know, the NASDAQ is also showing very similar price action, a rejection off the 200-day SMA, which is, I think, of the most concern here in the short term, is can the NASDAQ, you know, sort of turn this thing around? Look, I'm not a TA guy. I know some people talk about this inverse head and shoulders stuff, but I don't know how likely that stuff is to work out. So I would say that the NASDAQ, where we need to keep an eye on the NASDAQ, we need to keep an eye on the S&P.
+
+## [25:42] fair value
+
+[25:29] Obviously, those have been showing some weakness. And we need to see if they can actually pick back up and start to show some strength again. Because if both of those are going to be weak, I have to imagine Bitcoin could remain weak in the short term. Now, I want to go show some charts. One thing to consider is our fair value regression line fit to all data. And the fair value is currently around 36.5k. The point here to make is that...
+
+[25:56] Three out of the four times that we've been in this area where we've really been hovering around it for a long time after some type of mania phase, one, two, three, and four. Three out of four times we capitulated. In mid-2013, we did not capitulate.
+
+[26:11] Okay, so you could point to mid 2013 and say, well, this may be still a technically stretched out version of 2013. But if it's going to be, it's going to probably continue to be painful for a while, and then not really show its true colors until much later on. So I look at this chart and say, you know, there is a distinct possibility that we could capitulate below. And if we go undervalued, then you need to understand that that is setting up a new cycle. Okay, so that is something to consider.
+
+## [26:40] one year ROI
+
+[26:39] The other thing to consider from a running ROI perspective is that the running one-year ROI on Bitcoin right now is 0.779. But if we're destined to go back down to some of these lower valuations down here where we go below 0.4, that means at least a 60% drop, if not more. The best time to do that to get some of these lower valuations would be exactly one year after Bitcoin put in its all-time high of $69,000. So the bearish case would just be that...
+
+[27:08] you know, the one year ROI is probably going to hit a macro bottom sometime in November, plus or minus a couple of months to either end, like it could be September, it could be January of 2023. But that is that is part of the bear's thesis. And then if you were to draw an imaginary trend line through this, you can see, well, technically, we did hit the target, we just hit it at a time when literally no one was really expecting it. I wasn't even expecting it to happen that early. I mean, I again, I
+
+[27:35] It was very adamant back then that we were too far extended in a very short period of time and that it made sense to be extremely cautious. But it was certainly taking a lot of people by surprise that Bitcoin went up that quickly in early 2021. And most of it actually happened in late 2020. So this is the one-year ROI. Maybe a counterpoint would be that in June of 2020, we didn't have to go all the way back down. We just sort of bottomed.
+
+## [28:08] the 200 week SMA
+
+[28:01] at a one-year ROI of maybe just above 0.7 or so. Okay, so that's another chart to show the bearish case. Another one would be to look at things like the 200-week moving average. And the reason why I want to show this one is just because we do have a habit of revisiting it every so often. And if you look at it with regards to the regression band, you can see that by the time the regression band
+
+[28:30] And by the time the 200-week SMA comes back up to the fair value regression line, that's where we go to, right? So that's what happened in 2018. And so the argument is that, well, if this is going to play out again here in 2022, then it might mean that, you know, in the next few months, we could see some type of price.
+
+[28:50] depreciation by Bitcoin down to the $20,000 to $25,000 range. The 200-week SMA, which Bitcoin has historically bottomed at, is currently just over $21,000. It has also had WIX a bit lower down to the 300-week moving average. Let me actually pull up the 300-week. This is 350. So let me pull up the 300-week.
+
+[29:12] You can see that Bitcoin has occasionally had WICs down to the 300-week moving average like it did back in March of 2020. And if you had extended this, you probably could argue that this was sort of a WIC down to the 300-week as well. The 300-week currently is at 15.8K. So I think the argument here is that, for me anyways, is that worst-case scenario, you're looking like some type of capitulation down to these levels and then continuing back on.
+
+## [29:44] onchain charts
+
+[29:39] OK, this would sort of be the bearish thesis continuing to be explained. All right. So the other things are the on-chain charts. And, you know, this is something I'm not an expert at, but I did see a lot of people in the past use on-chain charts. And I think there's this sort of this idea that on-chain charts are always bullish. I don't actually think that's the case. I don't think that on-chain charts are actually always bullish. I just think that the most bullish sounding things actually mean the market's bearish.
+
+## [30:17] hodl waves
+
+[30:09] And the most bearish sounding things actually mean the market is bullish. So looking at things like HODL waves, which is the it's just basically the percentage of the supply held in addresses for certain periods of time. If you look at long term holders, meaning people who have been holding for at least six months, this is something that people point to to say, look, the market is bullish. Long term holders are accumulating.
+
+[30:36] It is true that the percentage of supply that is being held by long-term holders has been at one of these major plateaus like we've seen before. The problem is that by the time we hit this upper plateau, we're only halfway through the bear market. Like upper plateau here occurred in September of 2014, and we still had a few more months of a bear market to come. You can see the same thing happened in 2018 in September of 2018, and we still had a few more bear.
+
+[31:01] bear market months. And so here we sort of plateaued in end of December or end of 2021, early 2022. And so the argument could be that we're still potentially in a bear market for another few months before we actually reach some type of accumulation phase. And so I know a lot of people point to the idea that long-term holders are accumulating and that the more seasoned investors are establishing their positions.
+
+[31:26] And this is true, right? This is true. However, that actually historically has meant that we're only about halfway through the bear market, not actually in a bull market. Another thing to think about is when short-term holders are accumulating,
+
+[31:42] That tends to be a peak. So you can see, you know, 2017, 2021, there's really nothing to see in November of 2021. So again, this is an argument that we've been in a bear market potentially since mid-2021. In 2013, we had two peaks on short-term holders. We had a peak in 2011, but we only had one so far in 2021. So I look at this chart and say the short-term holders, we're not seeing any type of peak there.
+
+[32:09] or increase in short-term holdings. Therefore, I think it makes sense to say, look, this is a bearish indicator that show that retail, new retail interest is just simply not here right now. Again, going back to long-term holder chart, one of the things you'll notice is that it dips down at peaks. See, it dips down at peaks. 2011, two times in 2013, 2017, and then early 2021. But you don't see it dip down in late 2021. So again, the argument is that we've been in a bear market potentially for a year already.
+
+[32:38] We've been in a bear market for a year. And the move in November of 2021 was actually just some type of a dead cat bounce that actually put in a higher high, but didn't take us to a sustainable path to much higher prices. So I think this is something to consider as well. Now, the counterpoint is that if we've been in a bear market since April of 2021,
+
+[33:06] then you could argue that the bear market bottom might actually come sooner rather than later. We might not have to wait until December, but it still likely means that there could be some more bearish price action for a couple more months before we actually see some type of...
+
+[33:24] stronger phase by Bitcoin. So I look at these charts and I say, well, you know, one way to look at this is to look at the relative strength index and to say, you know, the relative strength index has actually been putting in lower highs. I mean, this has just been lower high after lower high after lower high. And arguably, we've been in a bear market for over a year now. And you can see in 2017, this marked the top.
+
+[33:49] this one did it this actually corresponded to 42k then we had the distribution phase and then ever since then we've just been putting in lower highs so the market remains relatively weak you should note that historically let me make this so that you can see it um a little bit better by changing the color on it so we're going to change the color on this you should note that historically the bear market bottom for bitcoin tends to occur you know
+
+[34:16] at this level down here. So you know, you could argue that we already went to the level that we needed to by going to kind of where 2011 went to. But if we see some type of further capitulation, we get that final 50% correction or something, and it takes us down here, then that could be the actual bear market bottom. Okay, so that I think is something that people need to pay attention to. If you look at it on say a monthly time scale, you can see that the the bottoms on the monthly RSI tend to occur at around 44.
+
+[34:46] Right now, it's actually at around 53 or 54. So if we see the monthly RSI come down, you know, all the way down here, then I think that would be a good indication of the bear market potentially being over. One of the interesting things about bull markets and bear markets is that no one ever agrees on what we're in. And one of the reasons why a lot of people don't think this is a bear market is because, again, as I said before, we are technically putting in higher highs. And that's also what we were technically doing in 2018 as well.
+
+[35:14] until we didn't. And even then, I think there were a lot of people that, including myself, I'm not going to take the high road here, right? There were a lot of people, including myself, that thought this could have been the bottom, okay? And I was buying Bitcoin at 6K, and then the floor fell out, and then we went to 3K.
+
+[35:32] okay so you know you you hold on for a while and say we're putting in higher highs then if that falls out you say well you know we're still toting the range and then if that falls out then the people that call this a bull market finally admit it's a bear market over here the problem with that is by the time they admit it's a bear market the bear market's already over so the the the same type of thing if it plays out you could argue that well technically speaking we are are putting in higher higher lows the problem is that if we put in a lower low and we come down here
+
+[36:01] and we go back to the summer low that's going to be difficult for a lot of people to navigate and then if we hold that for a while then we might just say well it's the same thing as over here so perhaps it's just long accumulation phase which it could be the problem is that if the floor falls out like it did in 2018 by the time the last remaining person who calls us a bull market finally admits that it's a bear market the bear market could in fact be over
+
+[36:23] if we go back to our regression band so that is the point that i'm trying to make is that look there is some evidence for the bearish thesis it's just that a lot of people choose to ignore it i'm not saying that it has to play out there's always a chance that we hold it but this is something to consider with respect to the fair value and market cycle theory
+
+[36:43] I would argue that the market cycle is still intact as long as we are putting in, you know, as long as we're basically staying above our fair value logarithmic regression trend line, which currently the lower bound on is actually right at the summer low of 2021. So I think the argument here is that this cycle, in my opinion, is still intact as long as we don't go below the summer low. If we go down here, then that's a new cycle. And the reason we would have to say that's a new cycle is so that then we can obviously predict a little bit better.
+
+[37:12] what is the rate of diminishing returns from one peak to another, or at least from a bottom to a top. So that is something to consider. If we do capitulate, there will be some people that finally call it a bear market, but that could actually be the end of the bear market. Going back to the on-chain charts, you can also look at things like the...
+
+## [37:27] rattle ratio
+
+[37:36] So there's the R-HODL ratio, and this is sort of a counterpoint to say, look, we didn't actually make it to those higher highs or those higher levels that we had in the past. So maybe that's a point for the bulls to say, well, maybe we can come back up. But I think one counterpoint is to look at things like, say, the pure multiple and say, well, technically...
+
+[38:01] you know, we did come up to a fairly high level. It just wasn't as high as before, but it still was somewhat extended. Okay, like it might not be as extended as it was in the past, but it still was a fairly extensive move. So I look at these things and say, you know, there certainly are reasons to...
+
+[38:21] to say that there are similarities between here and 2013 and to note that we did come down and spend some time in a lower bound here for a while before going back up. Even if you go look at the risk levels for Bitcoin, you can see that there was once upon a time in 2013 where we held the line at the 0.3 risk band. And so maybe we'll do it again here as well. But there were three other times where we did not hold it. And so you could argue there's like a 75% chance that we might actually go down based on what has happened in the past. All right.
+
+## [38:47] bitcoin dominance
+
+[38:47] So there's a lot of things I think that you can consider. There's also things like the Bitcoin dominance. I think that's probably the biggest counterpoint to us not being in a bear market is to say, well, technically speaking, the Bitcoin dominance is still at 41.7%. The problem with that thinking, I think, or at least with a counterpoint.
+
+[39:13] is in june of 2018 we were also at the same bitcoin dominance and then that's when it shot up but what happened in june of 2018 like why did it shoot up in june of 2018 well in june of 2018 that was actually when bitcoin was was after it put in a lower low okay so let me show you what i mean so june of 2018 was was um right
+
+[39:38] here. So this is when June 2018 happened. And that's when we broke this and we put in a lower low. So if Bitcoin puts in a lower low, then there's a good chance the dominance is going to go up because then I think a lot of people are going to lose confidence on altcoins because Bitcoin, I think people are going to start to think like, well, maybe it's not a bull market anymore and maybe altcoins are really risky. So if that happens and Bitcoin puts in a lower low, then I think the argument here is that the Bitcoin dominance is more likely to go up.
+
+[40:07] okay so maybe it puts in a low it comes back up and then we have to figure out if we're going to hold this line or if we're going to go capitulate and then and then build out from there so this again is is more of the evidence for the bearish case it's just something that i want people to consider not necessarily take to the bank because there's always a chance we could hold i would prefer that we hold at least a 30k
+
+[40:26] Don't really need to see us go back to 20K. But there is some evidence to suggest that it could happen. Now, there are some analysts who would say that we might go a lot lower, like $4,000, $5,000. I don't think that's going to happen. I think those are pipe dreams. But you should know that 20 to 30K, that is a possibility.
+
+[40:45] You know, if we go to the 300 week, we could have a quick capitulation below 20K. In fact, you know, somewhere between maybe like 15 to 20K. But I will say, you know, I don't think we're going to go to, you know, to those much lower valuations. There's always people that are calling for like 95% drops and whatnot. I just, I don't see that happening. So this is the bearish thesis. And then furthermore, one more thing to say about the bearish thesis is that if you look at my YouTube channel,
+
+## [41:10] youtube
+
+[41:14] And look at subscribers. I mean, like, look at this. There's just not a lot of new subscribers right now, right? Like, you need to see that surge of retail interest. And a lot of that is sort of reflected in the HODL wave, right? And you can see that when the short-term holders come back, they're the ones that buy the top, you know? They're the ones that buy the top. But they're not coming back right now. So I think that's the argument that, look, we've...
+
+[41:43] we've been bearish for a while um there are there's not really a lot of new subscribers coming in into into youtube for crypto youtube anyways right now you can see it's pretty low you can see the views are somewhat decreasing on my channel you can see the watch time is somewhat decreasing on my channel therefore if if this is sort of
+
+[42:03] you know, consolidating for a while, right? If views and watch time hours is consolidating around 10 million hours for a while, then we might just need some time for some of these longer term moving averages to catch up with us, okay? Like that is a possibility that we just need time for the regression bands to slowly catch up. The upper part of the lower regression band is now at 31.7, 31.8K.
+
+[42:28] the fair value fit to non-bubble data is just over 21K, around 21.5K. The longer we spend just kind of hanging around, I think the higher these valuations are going to go because, again, they are monotonically increasing functions. Again, you go look at the 200-week moving average and you can see that it's riding that fair value. So if Bitcoin capitulates down here, then that's probably going to be one of those accumulation phase of a lifetime type things. So I want people to...
+
+[42:57] really listen to this video to understand that i'm i'm just simply showing the evidence okay there's also evidence for the other way too okay there clearly is evidence that you could point to to argue that you know we could still go higher if you look at the total market cap and trend line you can see that we did not actually make it yet to the upper logarithmic regression band perhaps we just
+
+[43:21] hug the fair value for longer periods of time rather than going up to the tops or bottoms. But we have not hit that. And then furthermore, from a cycle perspective, if you wanted to argue that the length of time of each cycle has extended...
+
+[43:35] then as I said before, we wouldn't expect that final parabolic rally until potentially 1400 to 1600 days, which means waiting, you know, another year and a half or a year potentially before, or maybe even more than a year before you're going to see that final blow off top if it were to play out like that. So I hope you understand there's, you know, there really isn't a right answer. There's evidence to be a bull. There's evidence to be a bear, okay? There's evidence both ways. And if you don't think that's true,
+
+[44:04] I think you need to ask yourself, well, if the market is so bullish, why is Bitcoin still trading for $40,000? So for me, even if Bitcoin trades here for the next three months and then we go up, it doesn't change the fact that for me, November to however long it takes was a bear market. I mean, it's just like it's bear market type behavior. Pumps are sold off. Support levels don't tend to be held.
+
+[44:28] So that's kind of what we're looking at right now. So again, Bitcoin is currently coming in at around 40,000 US dollars, just over 40,000 US dollars. If the bear thesis is going to play out, then the targets, I think, where the bears would actually start to turn bullish would probably be around 20K plus or minus a few K to either end. So I think a lot of bears would probably become bullish at 25K. Even more would become bullish at 20K.
+
+[44:54] And probably some of the most bearish bears would become bullish at like, say, 15, 16K. But I do think there will be some perma bears that will call for 4K and stuff like that. And those things never tend to play out. So that is the bear's thesis explained. Don't really have anything to gain by showing all this to you, to be completely honest. I'm sure some people are going to get upset by all these charts and my sort of...
+
+[45:24] opinion on them. As I said before, I would prefer for Bitcoin to hold the $30,000 to $40,000 level and for us to have a stretched out version of 2013. But as an investor, I also understand that there is no sure thing with investing and that the main risk to Bitcoin is that if overall markets remain risk off,
+
+[45:48] for much longer, then you could see that pressure finally get to the level that it needs to push us down to a new low. And then if that happens, my guess is the new low would probably be somewhere around 30K.
+
+[46:02] plus or minus one or $2,000. Again, I'm talking about a new low in 2022, not from 2021. So if we were to go to say 31, 32K, or maybe we go to 28K or something like that, and then we bounce back up to 40K, that would be putting in a new low. And then from that point, we have to figure out, can we hold it? Or do we capitulate like we did in the past and see that final?
+
+[46:23] correction before we can actually reenter a long reaccumulation phase or to gear up for a new parabolic rally. I think we'll go ahead and wrap it up there.
+
+[46:33] Make sure you subscribe to the channel if you're not. You can give the video a thumbs up if you like the content. If you don't like the content, feel free to give the video a thumbs down. Again, I don't expect to make any friends. But if it does help you navigate the cryptoverse to understand the bearish thesis, then I think it was worth putting the video out. One of the things you can do to help protect yourself is to just not be overexposed in the asset class and to especially not be super heavy into altcoins. I mean, I'm not offering financial advice.
+
+[47:00] But you should recognize that if Bitcoin puts in a lower low, altcoins, altcoin Bitcoin valuations don't tend to hold up that well during a phase like that. Okay, so altcoin valuations typically get wrecked when Bitcoin puts in a lower low. So those are ways you can protect yourself. You can also have some cash on hand in case the market goes to a lower low. Thank you guys for tuning in. Make sure you subscribe to the channel and give the video a thumbs up. I'll see you guys next time. Bye.

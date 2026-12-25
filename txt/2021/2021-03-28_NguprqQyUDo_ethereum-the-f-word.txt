@@ -1,0 +1,165 @@
+---
+video_id: NguprqQyUDo
+title: "Ethereum: The F-Word"
+date: 2021-03-28
+url: https://www.youtube.com/watch?v=NguprqQyUDo
+duration_s: 1648
+words: 4939
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Fundamental analysis"
+  - "02:34 The blockchain trilemma"
+  - "06:19 Ethereum vs. competitors"
+  - "09:46 Validators and decentralization"
+  - "16:00 Ethereum's development path"
+  - "18:53 Scaling with rollups"
+  - "22:12 Future upgrades and outlook"
+  - "24:38 Conclusion and final thoughts"
+---
+
+## [00:00] Fundamental analysis
+
+[00:00] Fuh. Fuh. Fundamental analysis. It's a hard word to say on this channel, but occasionally we have to do it. We mostly focus on momentum and riding momentum, long-term trends, especially in a bull market. I often say leave the fundamental analysis for the bear market. Once the prices go down, there'll be enough people there to show you their bags, and they'll want to talk about the fundamental analysis for each project endlessly to try to convince other people.
+
+[00:30] to pump their bags but in this video we're actually going to dive deep into fundamental analysis for ethereum if you guys like the content please subscribe to the channel let's go for 300 000 subscribers give the video a thumbs up also check out the telegram channel which you can find a link to in the description below let's go and jump in so where do we start why are so many people giving up on ethereum i've seen
+
+[00:56] a lot of people saying it on Twitter, some big names, people saying, okay, time to give up on Ethereum, blah, blah, blah, right? Why are they saying it? Well, do they have a point? I don't think so. But let's go through some of the stuff that they may not be telling you. They're probably leaving out from a lot of what they're from a lot of their discussions. And I do want to communicate with everyone why Ethereum is a safer play.
+
+[01:23] OK, now I'll be the first to say that I have other cryptocurrencies besides Bitcoin and Ethereum. The main five that I have, again, are Bitcoin, Ethereum, LINK, ADA and DOT. So watch this presentation with that in mind. OK, watch it with that in mind. Why are people giving up on Ethereum? Why are some people doing it anyways? Why are some big names coming out? Well, it's the cool thing to say, right? You want to pump up the smaller micro cap coins. So you start to say the larger ones are going to die. And when you look at the price chart for Ethereum.
+
+[01:53] you can understand why people are upset, because it's only gone up a modest 2,146% over 343 days. Perhaps we should have a moment of silence for their hardship. Now, to say that is, you know, when I say this, we also have to contend the fact that there are altcoins that have done better, right?
+
+[02:13] And that's exactly the reason why I hold other altcoins. But it's not always about your return. It's about your risk-adjusted return. A lot of people have this thing where they only measure things from bottom to top. Most people don't buy the bottom. Most people don't sell the top. So you have to consider that there is going to be some uncertainty there, right? Whether it's DC-ing in or DC-ing out. Now, in all seriousness, the fees...
+
+## [02:34] The blockchain trilemma
+
+[02:38] are too damn high right the fees are too damn high and this is causing people to to you know have some issues working on on or working within the ethereum network you know you don't really want to send stuff because it's going to cost you an arm and a leg in transactions but why are they so high i think this is what people leave out they just say oh well such and such project has solved it you can send it on this other chain for a lot less let's talk about that okay what's going on what's actually going on on those other chains
+
+[03:08] So you have the blockchain trial limit, basically. And, you know, each of them is trying to have this thing where you have decentralization, security and scalability. But you can't really have all three of them at once, not unless we have some major breakthroughs. And so, you know, when you when you look at when you look at things like Bitcoin and Ethereum, they're massively decentralized protocols. OK, and one key aspect of them is that anyone can run a note on fairly inexpensive consumer hardware.
+
+[03:38] Okay. And if you guys remember back to the last market cycle, before we get into Ethereum, let's talk about Bitcoin really quick. There was a block size debate. And this lasted, I think, from like 2015 to 2017. And so you had this one group of people that wanted larger blocks, right? They wanted eight megabytes. And then that would thus lead to lower fees.
+
+[04:01] But then you had other people that didn't want to sacrifice decentralization at any cost. And they decided, you know what, we want to retain the one megabyte block size. OK. And so what happened is a lot of Bitcoin killers showed up. This was before the Ethereum killer phase. So a lot of Bitcoin killers swooped in to save the day. Right. They just swooped on in, said, you know what, we're going to take away your pain. We're going to save the day. We're going to increase the block size. We're going to lower.
+
+[04:29] We're going to lower the fees, and everyone's going to sing kumbaya. And what happens, though, is they centralize validation on only a few master nodes with proof of stake. And so what happens, and so instead of, say, running, or, you know, everyone running it, or hundreds of thousands of people, you just have a few nodes run by maybe a few hundred people, and thus the need for the block size limits disappeared, allowing more transactions, a lot more transactions.
+
+[04:58] at a much lower cost but what do we know these chains by doing that they decentralized or they sacrificed decentralization and security okay they sacrificed decentralization because now you have it basically you're only trusting a few hundred people to you know to run these nodes so you really don't have this decentralized network in the same way that bitcoin or ethereum might have it
+
+[05:24] everyone wants their lower fees they don't necessarily want to discuss the cost involved in that so i think one of the things is that the entire cryptocurrency community if you're in it right you need to have a serious we need to have a serious discussion because yes you can have lower fees but you're sacrificing some level of decentralization a lot of people on twitter like to say you know decentralization they like to scream it sing it as you know so that anyone will hear and then at the same time they'll go promote so many other chains that are lacking
+
+[05:54] you know lacking a lot in the decentralized area okay they're just simply lacking a lot and there's a lot to be desired and so i think it's um i think fundamentally a lot of people do not understand that if it's not bitcoin and ethereum a lot of these other chains they are sacrificing some level of decentralization now of course you could argue that this is my viewpoint and
+
+## [06:19] Ethereum vs. competitors
+
+[06:15] It's my channel, right? So I'm going to tell you what I think. Now, what happened, right? So what happened with the block size debate? Well, essentially, you had a hard fork of Bitcoin to Bitcoin Cash. Now, of course, both of these chains exist, right? Bitcoin being the one that's trading at around $54,000, $55,000. Honestly, I don't even know what the price of Bitcoin Cash is at. But Bitcoin kept the one megabyte block size.
+
+[06:40] BCH is now at 8 megabytes. This might be the first time I've even mentioned BCH on this channel other than in passing on a live stream. And so the idea that Bitcoin is outdated technology and that it can never scale or, you know, it's just going to be clogged with all these or, you know, like the basically the fees are going to be too high and there's no way to get rid of that. That's simply not true. Why do we know it's not true? Bitcoin Cash is literally a replica of Bitcoin.
+
+[07:10] with a larger block size. Okay, so Bitcoin, if it wanted to accomplish having lower fees, it could increase the block size. But if it did that, it would sacrifice some level of decentralization. Another example, the Binance Smart Chain.
+
+[07:27] is simply a it's in a clone of ethereum with a higher gas limit so the idea that ethereum is outdated technology that can't have lower fees is simply not true it they could choose to do that if they wanted to because again the binance smart chain is a clone of it and it's doing the same thing it just raised the gas limit and by raising the gas limit they're able to have lower fees right they're able to have lower fees but they're also going to to have some sacrifices so
+
+[07:56] Bitcoin does not increase the block size. Ethereum does not increase the gas limit because the network would become decentralized and more prone to attack. So then you have...
+
+[08:07] ethereum killers showing up on the scene uh this was ushered in 2017 and a lot of these were cardano eos tron and neo and my primary hedge against ethereum that i've been talking about on this channel for a long time is cardano i love cardano i we have channel i have videos on this channel discussing me aggressively buying cardano between two to ten cents if you don't believe me just go back a year ago you don't have to go back that far
+
+[08:32] I was buying it aggressively back then. And why was I aggressing it? To fulfill the fees are too damn high. Right. I think Cardano will carve out its own niche in the space, but it does not. I don't think it's going to detract from Ethereum in any way. It serves a different purpose in my mind. Doesn't mean it's not going to have, you know, use cases or anything like that. But I don't think that it's it's not solving Ethereum's problems in a way that Ethereum would want to solve them.
+
+[09:01] if that makes sense, right? Ethereum could solve some of these problems if they wanted to, but the idea is that it's going to sacrifice some level of decentralization to do so, and then you have these sort of different types of thinking, okay? Different types of thinking. Because, of course, a lot of people will claim that Cardano is about to be 100% decentralized, but...
+
+[09:20] There's different ways to look at it, and we're going to continue to explore that in this video. Now, for Cardano, I'm very happy that I chose that as my primary hedge against Ethereum. Because, again, if you look at the normalized ROI from March 13th of 2020, when everything bottomed out, ADA has basically performed the strongest out of all the coins we were following on the channel. And I'm very happy that this was one of the ones I chose. Primary hedge against Ethereum. So, Bitcoin killers.
+
+## [09:46] Validators and decentralization
+
+[09:48] theorem killers. They, a lot of times, a lot of times, they centralize validation to a few validators running high spec hardware, increasing the block size limits, and subsequently offering lower fees. The main idea, though, behind a Bitcoin and Ethereum
+
+[10:04] is that anyone can run a node on inexpensive consumer hardware and so with many other chains you must trust the validators of or service providers um and that level of trust sort of makes it so you no longer have a truly decentralized network so one of the one of the downsides to the early bitcoin killer proof of state networks was that only a few people could afford to stake
+
+[10:28] and run a validator right so yes they can come in and swoop in and provide lower fees but not everyone can then run the validator therefore it's going to become less central or it's going to become less decentralized more centralized so in 20 in 2015 we know that bit shares was invented a dedicated proof-of-stake mechanism where there would still only be a few validators but they'll represent the stake of many others so this is the concept that was adopted by many non-ethereum smart contract network networks today
+
+[10:57] Of course, over the years, this mechanism has evolved, featuring a lot of tweaks and enhancements. So I don't want to say that everyone's using just this one mechanism because over the years, it has evolved quite a bit. And for the various different chains, they might have various slight implementations of it or slight variations of it. But that was one of the things that was developed a few years ago. And a lot of these chains are using today. So then you have delegated proof of stake.
+
+[11:22] I think a common misconception, as I have written, is, you know, I think that a lot of people think that proof of stake or its delegated variance will lead to lower fees. And this simply isn't actually true. OK, in reality, it's the block size or the gas limit or lack of demand. Right. I mean, if you have a chain that.
+
+[11:44] Even if it has a small block size or it has a high gas limit, if there's no demand, then the fees can be low because no one uses it. So then it basically becomes a ghost chain. But in reality, it's the block size and the gas limit that control the fees. And these limits are decided by the miners or some type of governance. And of course, this depends on the protocol. A lot of different protocols have different ways they implement this. OK, a lot of different ways that this is implemented.
+
+[12:11] but it's controlled by miners or governance of that chain. So, you know, if one thing to consider is, you know, a lot of chains do have lower fees, right? We know that. But they also have a lot lower demand than Ethereum. Ethereum has been around a long time. There's a lot of demand for that block space. If a lot of these chains had the same type of demand that Ethereum has today, their fees would be exponentially higher. They just simply do not have the same demand.
+
+[12:37] And the way they're going to get around it, right, doesn't mean their fees are going to go up even if their volume went up or if their demand went up. Because what would happen is if the fee or if the demand did go up, what would they do? They would likely sacrifice some level of decentralization and security while increasing the scalability and lowering the fees, okay? So there's going to be a cost, okay? It's the trilemma, right? Decentralization, scalability, and security. It's hard to have all three.
+
+[13:06] There's a lot of people developing research going on in the space to try to make it so that, you know, you really can have all three. But right now, a lot of the projects that are simply these Ethereum killers, in my mind, they're not really killing Ethereum. They're just solving some of Ethereum's issues in ways that Ethereum does not want to solve them because Ethereum would see that as sacrificing some level of decentralization. So some networks, we know,
+
+[13:35] can do thousands of transactions per second okay um but a lot of times not all of them but a lot of them do require you know expensive supercomputers to run and this is only gonna get worse right as we as we continue as we move on over time there's only gonna be more and more terabytes added each year therefore it's going to become more and more expensive so one thing i want to say before we get too far before we get too far too much further into this is there's nothing necessarily wrong
+
+[14:03] with these other chains right so we have bitcoin and ethereum that i feel like are the the true decentralized decentralized chains and other ones have some level of decentralization to them there's nothing necessarily wrong with a high high throughput pseudo decentralized network there's nothing wrong with it it's just a trade-off so you have to consider
+
+[14:24] you know if you do want low fees you can use some of these other networks but they are sacrificing something to do so and i don't want people to be confused with that it's not that ethereum can't lower the fees they could if they raise the gas limit it's that they're choosing not to because to raise them would sacrifice some level of decentralization okay so
+
+[14:47] I personally do not think that you should compare these other ways these chains are solving this stuff with Bitcoin and Ethereum. It's simply a different trade-off. If Bitcoin and Ethereum wanted to trade off some level of decentralization, they could do so. Again, Bitcoin Cash is a clone of Bitcoin with a higher block limit. Binance Smart Chain is a clone of Ethereum with a higher gas limit. That's the difference.
+
+[15:15] To give one example, one of the current fastest smart contracts, Solana is capable of thousands of transactions per second. But right now it costs $1,500 per month cloud instance to run. Or if you're on a high-end PC, it might be costing $10,000. And so to give you an idea, this was just $1,000 a month just a couple months ago. So it's going up quickly with things like Ethereum 1, Ethereum 2, ETH 1, ETH 2.
+
+[15:42] you can run it on a Raspberry Pi with an SSD, okay? And it would cost you less than $200 to keep, or a cloud instance that would only cost you a few dollars a month. So where does Ethereum stand on all this, right? What exactly is their goal? I mean, it's one thing to say, well, Ethereum doesn't want to sacrifice some level of decentralization, but then what are they doing about it, right? I mean, is the idea that it's just going to stay this way forever because we don't want to sacrifice decentralization? No, they are trying to do something about it, and that's what's currently being developed.
+
+## [16:00] Ethereum's development path
+
+[16:09] So Ethereum does not want to take these other solutions that other chains are developing because it does not consider them to be acceptable. As I've mentioned many times, and I'll continue to reiterate, large block size crippled decentralization and security, as does central validators, to an election. That's just the way it is. And if you want to sacrifice it, that's fine. Just recognize that that's what you're doing.
+
+[16:35] For Ethereum's transition to proof of stake, the key goal was that anyone could run a node to verify some transactions and even validate. Like, anyone can do this, and you don't have to be running on super expensive hardware to do it. However, the problem with this is that it requires investing in radical new technology, like aggregated signatures, weak subjectivity, and...
+
+[16:58] This would then, like, you know, if we can get this, it would enable Ethereum 2 to run millions of validators, okay? But it's not something that you can just implement overnight. It takes a lot of research. The reason Ethereum's transition to proof-of-stake is taking so long is because there is no linear path to the scientific method, and it requires the collective efforts of the entire cryptocurrency community, okay? So this is a journey. This is a journey that Ethereum's taking. Yes, there's ways that they could have lowered the fees already, but they chose not to. And to me, that's fine.
+
+[17:28] because i i like that you know i like that ethereum's choosing not to yes there's other networks that we can use in the meantime that have lower fees and i use some of them again i have i have positions in cardano and polkadot and i'm very proud of how they've been performing but you simply cannot necessarily in my mind compare them to bitcoin and ethereum because i do think there is a difference there
+
+[17:53] Now, by the time Ethereum 1 merges with ETH2, there will likely be hundreds of thousands of validators. And each of these validators will have equal, permissionless, and neutral responsibility for securing and validating the chain, much like proof of work. So to sum up Ethereum's stance here,
+
+[18:12] It goes beyond validators, right? You need users that can verify the chains and transactions on consumer hardware, developers who can build without resorting to expensive service providers. And I just don't think that's necessarily going to be possible on any chain that claims to do Ethereum's volume for low fees, okay? There's a long way to go here. I don't think Ethereum's going to implement this stuff overnight, but we have a long way to go to get...
+
+[18:41] decentralization, security, and scalability all at the same time. A lot of the chains are sacrificing something to get to where they are. So what's one thing? We have roll-ups. It's an exciting innovation.
+
+## [18:53] Scaling with rollups
+
+[18:58] allowing transactions to process on a parallel chain. Pretty interesting idea with the results posted back to the mainnet in batches. So the nice thing about roll-ups is that they are secured by the mainnet and they're not materially sacrificing decentralization. We already have some today.
+
+[19:17] roll-up solutions on the ethereum mainnet uh zk sync loop ring dydx ekswap diversify synthetic staking immutable x etc all of them require zero gas not really zero gas or just subsidizing it right now um because they can and and they can process thousands of transactions per second on ethereum with transactions completing in less than one second offering us a glimpse into the future
+
+[19:44] Okay, so these are current rollups being secured by the mainnet. But what is missing is a generalized EVM compatible rollup where anyone can deploy their smart contract and scale. We're getting that finally with the release of Optimistic Ethereum and Arbitron, both implementations of Optimistic rollups. So there have been some delays here. I believe Optimistic Ethereum has actually just been delayed. But these things are coming. There is work being done in the space to...
+
+[20:14] improve ethereum but we have to be patient okay this is not you know if you think about i think a lot of people just think about about crypto in terms of what the price is doing and and you know they gloss over a lot of the fundamental analysis guilty as charged at least on the channel um you know i think that's a common a common misconception of this channel actually is is that i don't take into account fundamental analysis and it's simply not true i i do i just i've made the channel to be focused
+
+[20:44] on on data science that that that's end of things right we could talk about fundamental analysis more but i just said you know what i would rather talk about these other things i don't necessarily think that people want to want to hear me talk about fundamental analysis all the time and i've also said too that there's more reason to talk about it in the bear market rather than the bull market so these roll-ups will have have limitations um and uh
+
+[21:13] you know, I mean, like everything, right? Like everything will have limitations. They will be eliminated by the ultimate scalability solution in the blockchain space, known as ZK rollups. Okay, the interesting thing here is, and I really like this, is they use zero-knowledge proofs to validate trustlessly. And one project is actually called StarkNet.
+
+[21:35] They recently raised a modest $75 million to build StarkNet, or StarkWare, sorry, StarkWare raised a modest $75 million to build StarkNet, and it should accelerate things. There's other projects as well, like Aztec, that have, they're comprised of an interesting...
+
+[21:53] roll up project used for privacy placements. But there are people developing in the space on Ethereum. And I do think Ethereum is here to stay. Of course, there will be short term narratives of, you know, fees and whatnot. But at the end of the day, Ethereum is cutting edge research in the cryptocurrency space. So what's another common misconception? Well, one common misconception, and I think this will be news to a lot of people, is that Ethereum 2.0 will lead to lower gas fees.
+
+## [22:12] Future upgrades and outlook
+
+[22:22] And this is not necessarily true, okay? L1 gas fees will remain high for the foreseeable future. That's just the way it is, right? That's just the way it is. You might say, well, why is that? Well, again, Ethereum ETH2's major scalability upgrade is data availability sampling, where roll-ups will have access to a ton more data over 64 shards in a granular manner. And while it will have no effect on L1 fees, it'll significantly accelerate roll-ups.
+
+[22:53] This is just one of those things where I think everyone thinks necessarily that later this year, Ethereum fees are going to plummet or something. I don't necessarily think that's about to happen. And today, we know that Optimistic Ethereum can process around 3,000 transactions per second on ETH1.
+
+[23:13] Later on, it should accelerate up to 100,000 transactions per second. And some of the more modern chains, you know, we talked about like Cardano earlier on. Some of the more modern ones like Polkadot, Near Cosmos, and Avalanche are also aspiring towards this Ethereum 2 philosophy of using multiple chains via subnets. They have these different implementations like sharding, parachains, or multichains. They're basically all the same idea with very similar concepts. Unfortunately, this could potentially dilute the security and decentralization.
+
+[23:42] of these chains there could be there could be use cases for them right that's why i mean i own polka dot that's one of my one of my one of my top five okay bitcoin ethereum link 8n dot and so i do think there will be use cases for these chains it just isn't necessarily going to be in the most decentralized manner um and so we have to recognize that all of these approaches are different from ethereum right ethereum
+
+[24:08] Ethereum will eventually, these layer one transactions may be turned into shards, but this is not the priority because ultimately Ethereum has a better solution to scalability. So to sort of wrap this up.
+
+## [24:38] Conclusion and final thoughts
+
+[24:24] And this video, again, is very different than normal. There was a lot of text in the video. I tried to compile all these thoughts into one presentation. And now let's just come to some key conclusions that we can take home with us. So the reason that Bitcoin and Ethereum miners choose conservative block size limits is to keep the state size under control. But what if you didn't have to hold the full state size in the first place?
+
+[24:52] Once we get statelessness, okay, once we get that, this is when most nodes don't need to hold the full state to verify, validate, or send transactions to the blockchain and only a partial state, no more than 50 gigabytes. Okay, so this is where we're headed. Fortunately, we have recently hit some important cryptographic breakthroughs for statelessness that make weak statelessness practical. And so I do think that this will become an intense area of...
+
+[25:19] for Ethereum researchers, and we'll likely see it within the next couple years. And it should enable higher, stateless clients will, it should enable higher block sizes and gas limits without compromising on decentralization. So that's the idea, right? You want to increase the block size, you want to increase the gas limit, but doing so today decreases the level of decentralization. This should allow things to go that direction without sacrificing some level of decentralization.
+
+[25:49] But again, you could always, the contrarian view to all this is, you know, is the average person going to care? You have to wonder, right? Given how effective L2 roll-ups are, will people care? And this is something I really can't answer. But I'm just sort of showing from a fundamental reason why what Bitcoin and Ethereum is doing, what they're doing is different than a lot of these other chains. So I think there's room for other chains. And that's why I invest in them with various niche cases.
+
+[26:18] The only, in my opinion, the only two most widely public, credibly neutral, massively decentralized blockchains are Bitcoin and Ethereum. And you guys know, if you follow this channel, that my primary positions are in Bitcoin, Ethereum, Link, Ada, and Dot. I do believe that projects like Ada and Dot will carve out their own niche in the space, but they're tackling scalability in a very different way than Ethereum is doing it. And that is ultimately what...
+
+[26:46] you know, I think a lot of people fail to recognize. So I actually did this video in collaboration with someone who, his name is Sudoku Q. He's in our Telegram group. He's an admin of the Telegram channel. He has a blog. I'll link his, I'll link the blog. I'll link their blog in the description below. So go check it out. Go check out their blog. You can see it here. It's obitcoin.medium.com. I'll link it in the description below and you can go check that out as well.
+
+[27:15] I hope you guys enjoyed it. I hope this was useful to some people. Let me know what you guys think about it in the comments below. Give the video a thumbs up. Subscribe to the channel. Thank you guys for tuning in. Turn on alerts and I'll see you next time. Bye.

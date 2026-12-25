@@ -1,0 +1,70 @@
+---
+video_id: hmFzwGDDdT4
+title: "Counting Bitcoin (Monthly Returns)"
+date: 2022-02-16
+url: https://www.youtube.com/watch?v=hmFzwGDDdT4
+duration_s: 572
+words: 2008
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:46 Monthly Returns"
+  - "02:59 Historical Returns"
+---
+
+## [00:00] Intro
+
+[00:00] Hey, everyone, and thanks for jumping back into the cryptoverse. Today, we're going to talk about counting Bitcoin. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale we are having on the premium list at intothecryptoverse.com.
+
+[00:17] Now, you should know that since I have my dubious speculation t-shirt on, there will be some dubious speculation going on in this video. But then, of course, why should this video be any different than any other video that we do on this channel? Now, one of the things I was thinking about was this idea of counting monthly returns. And if you think back to like counting cards or something in blackjack and assigning a certain value to a certain type of card to give you an edge on...
+
+## [00:46] Monthly Returns
+
+[00:45] the actual game to figure out, you know, are you likely to hit blackjack or not? You know, is there something we can do with Bitcoin monthly returns? Now, arguably, Bitcoin monthly returns are extremely arbitrary, right? Like Bitcoin, why should Bitcoin care the day a candle opens or the day a candle closes? It certainly really doesn't matter. It's arbitrary things made up by us.
+
+[01:09] With that said, we've noticed certain trends in the past and they haven't always played out. Like one of them was in August of 2021. We said, look, September tends to be a red month. And it was. Of course, it does exist a universe within our multiverse where perhaps it was a green month. There's always a probability associated with it. And in the same way, there was a trend back then in August and going into September. We, you know, at least in the premium list, we were talking about, look, every time we've had a red January, it's been followed by double digit gain February.
+
+[01:36] So you can see that over here, right? I mean, every January that Bitcoin has had that was red was followed by double-digit gains in February. What's more interesting is what happens in March, right? Do you get a typical sell-off in March? Or do you get something like 2019 where it actually stays slightly positive and then continues to rally for a few months? And 2021 was also a green month for March as well. So I was sort of thinking, okay, well...
+
+[02:00] You know, the seasonality of it is somewhat subjective. And of course, monthly returns are subjective. But is there a way we can count these things to try to provide an idea of, you know, are we more likely to see a surge or a drop or anything like that? Or does it trend up with time? Does it not?
+
+[02:18] Obviously, we know with prices, they tend to take the escalator up and the elevator down, meaning we sort of slowly go up. But then when things drop, it's like the rug is pulled and we come down relatively quickly. So we would expect there to be more green months than red months anyways because of that idea. But also just because the idea that Bitcoin generally turns up with time, we would expect more green months than red months. So I had this idea, like what if we count them? So we're going to do it two different ways. The first way is if we have a green month, we're going to say that's a plus one.
+
+[02:47] If it's a red month, it's minus one. And we're going to sum this up as a function of time and see what we get, okay? So you would expect, I would expect it to generally increase, okay? That was my assumption going in. And it sort of does.
+
+## [02:59] Historical Returns
+
+[03:01] does generally increase you can see when we first launched we came up we came back down during that that sell-off after that first sort of mini bull market well it wasn't really many it gave incredible returns but it didn't very it didn't last very long um and and we've more or less been in an uptrend on the count meaning you get a plus one or a minus one depending on if it's a green month or a red month and one of the interesting things to note is we sort of saw some
+
+[03:26] resistance at various levels in the past like we saw resistance here at around maybe like 18 a count of 18 and then we sort of broke through and then went up here in 2017 2016 2017 but what's interesting is is during this most recent you know rally we had back in late 2020 and early 2021 the count hasn't really changed a whole lot you know i mean it's sort of in the same range that it has been in right now the count's 25 measured this way well the count was also 25
+
+[03:55] you know, half a year ago, and it was 25 or more than half a year ago. This was back in 2020. You're talking about almost a year and a half ago or so. And then also in 2019, the count was at 25. The count was also 25 back in 2017. The count hasn't really changed a whole lot in a long time. One of the things to consider is we found double resistance here at 18 before breaking through. And now we're getting some resistance here at around 28, you know, a count of approximately 10 higher. So perhaps we'll eventually break through.
+
+[04:24] when looking at it this way. But then I thought, okay, well, there's gotta be another way we can look at this because why should a 1% month be weighted the same as a 10% month? And then what I decided to do, and this was the only additional step I took. And if you guys like this analysis, let me know and maybe I'll explore it even further.
+
+[04:43] But the next step that I took was, well, what if we assign a plus 1 if the monthly return is between, say, 0% to 10% and a plus 2 if it's above 10%? And then the converse of that is also true. So between 0 to minus 10, minus 1. Worse than minus 10, we add a minus 2 to the count. When you do that, you actually do get something that looks a little bit more like what you would expect, right? A general...
+
+[05:08] increasing function, not monotonically, of course, you do see periods where it goes down, but it more or less increases. And I think this makes a lot of sense. But also it shows that the count, you know, I mean, during this first move over here, you can see the count topped it, you know, more or less stayed around 10 during this one, it sort of hit around 30. This one made it all the way up to around 50. So far, this one has been around 60.
+
+[05:35] okay so from around 10 to 30 to 50 this one's currently at around 60. obviously you know i mean could we go to 70 we could we could also come back down it's hard to know i mean remember if february gives double digit gains like it's looking like right now then we'll just come right back up at the end of this month because this only includes up through january of 2022 and it does not include the current month which is currently up more than 10 percent um
+
+[06:00] And I don't really know the best way to analyze this, whether you should draw a trend line from, say, this bottom here to this one. If you did that, though, it wouldn't have really given a great entry point on this bear market over here because we would not have reached that count on this trend line before taking off again. I'm not really sure if you should connect it in a different way where you sort of connect this.
+
+[06:23] this bottom over here um would say maybe the 2018 bottom and say okay anytime we're above it it's more or less just like the business as usual bitcoin is in a in a you know bull market everything's going crazy uh when we're below it you could argue okay we're seeing some undervaluation on some on some metrics
+
+[06:42] It doesn't mean you can't go lower. But this is certainly one interesting way to look at it. And you could also maybe draw a channel and say, anytime we're in this channel, you would argue that a lot of long-term hodlers are accumulating. And we've seen that with a lot of on-chain data. There are long-term people accumulating right now, right? And they weren't really accumulating back in April. But remember, I think a lot of people assume that...
+
+[07:09] If long term holders are accumulating, the price has to go up immediately. But no, basically, the long term holders don't care about what happens immediately. They just accumulate when they think the price is undervalued. And if they think it's undervalued and they just accumulate.
+
+[07:22] And they're just patient and they wait until it's eventually it is at a higher price and then they'll take profits. And we've seen this thing play out over and over and over again. So whatever, you know, whatever theory you subscribe to, it doesn't really matter, right? None of us really know what's going to happen in the short term. One of the things we can say is that Bitcoin does generally turn up with time. You can see that just by, you know, logger in the progression trend lines. You can see that by running a return on investment. You can see that by the count on Bitcoin and seeing that we...
+
+[07:51] get a lot of green months even though there are red months sprinkled in between and
+
+[07:56] And so hopefully this does provide a unique perspective on the market that perhaps you have not seen before. And if it does, then let me know down below and in the comments. And if you do like it, I can explore it even further. If you don't think it's that important, if there's not enough interest, then I'll just drop it where it is. I do agree. It's dubious speculation. Try not to take this to the bank because I guarantee you they're not going to cash it in. But it does provide somewhat of a unique perspective, I think, on the market to say, you know what?
+
+[08:23] While the monthly returns of Bitcoin are somewhat arbitrary, is there any way that we can count them and provide an understanding of where we are in the count? And again, if you weight it this way, you can see the general macro uptrend that we're in. If you weight it where you don't or you have no weighting, you can see that we've more or less been around 25, around a count of 25 for four years or so.
+
+[08:50] and really haven't broken out to a higher count when not waiting any of these months differently than any other month based on say the absolute value or the magnitude i should say of of that gain or that loss so we will see we will follow this up
+
+[09:05] Let me know if you guys think about it in the comments below. We also did a premium list sale going on. Make sure you check it out, intothecryptoverse.com. You can keep it as long as you do not cancel and you can lock in the low rate. We have weekly videos, three of them, weekly reports, Telegram Alerts channel, Telegram chat room, the RISC dashboard, the End of the Cryptoverse website, the End of the Cryptoverse app, a whole lot more strategy dashboard, et cetera, et cetera. Check it out, intothecryptoverse.com. You can always cancel if it's not your thing. Thank you guys for tuning in. Subscribe. I'll see you next time. Bye.

@@ -1,0 +1,60 @@
+---
+video_id: etA_6FUwlvQ
+title: "Ethereum Logarithmic Regression"
+date: 2021-02-13
+url: https://www.youtube.com/watch?v=etA_6FUwlvQ
+duration_s: 644
+words: 2023
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about ethereum and we're going to be looking at our fair value logarithmic regression line fit to quote unquote non-bubble data if you guys like the content please subscribe to the channel give the video a thumbs up also check out the telegram channel which you can find a link to in the description below so this chart shows the price of ethereum on a logarithmic scale versus time
+
+[00:26] And we've looked at this chart many times in the past. And what we've typically done or what we typically show is the idea of non-bubble data, fit it to a curve, apply some tolerance and say, okay, this is our accumulation band, right? If we're in this band, then historically speaking is a great time.
+
+[00:48] to accumulate Ethereum. And it doesn't mean we can never go below the band. In fact, in March, we did go below it. And of course, it received some questions as to, well, are we going below it? Is it, you know, are we going off course? But of course, in hindsight, we can look at this and say, okay, no, it was more or less just, you know, this capitulation took us back to the bottom, but we ultimately stayed on course more or less, okay? So accumulation window here, accumulation window here, here.
+
+[01:18] and here. And note that every time we go into this regression band, it does not take that long before we are back out of it to the upside. So this is the important thing to consider. And it can be hard because we'll spend long periods of time well outside of the regression band. You can see if you go back to say the end of 2016, we left the regression band at less than $10.
+
+[01:45] and we did not return to it until around $80 or so, which represented a 10x, basically, between when we left it to when we returned. Recently, we left the regression band at around $300, okay? So it could be years before we return to it, or it could be a few months from now. We simply do not know, but we'll play it, we'll go one step at a time. Now, the interesting thing that we've done before,
+
+[02:14] is we take the percent difference between the price and the fair value logarithmic regression line of ethereum of ethereum okay and when you do that this is the curve you get now one of the things about this curve is if you look at the one for bitcoin we have our fair value logarithmic regression curve for bitcoin then we've looked at levels of overvaluation from the fair value line
+
+[02:40] we had a five thousand percent and three thousand percent or so this one was actually less than three thousand percent it was maybe twenty five hundred percent but we just rounded it to three thousand then about a thousand percent and then we were just speculating you know if this trend were to continue up over the next few weeks then to get to a 550 valuation over valuation of the current fair value it would put us i believe it was like seventy eight thousand dollars or somewhere in that ballpark okay so
+
+[03:09] This is what it looks for Bitcoin. This is what Ethereum looks like. Now, the downside for Ethereum is we only have one prior market cycle to look at. So we really don't know where there's not some macro trend line down that can provide any guidance. And even if there was, even for Bitcoin, this trend line can provide some guidance. But at the end of the day, it does not mean we cannot break it. As I always say, all models are wrong. Some are useful. This is why we try to present as many models on the channel.
+
+[03:38] as we can because you know some will likely be broken some will likely stand the test of time more than others this is just one more model we can look at so um what we can note here is that ethereum's first peak from the fair value was about 35 3500 overvalued which is pretty similar to this peak for bitcoin but remember this one was slightly under 3000 percent
+
+[04:06] if the if our thesis holds up that bitcoin is one market cycle ahead of ethereum in terms of volatility or ethereum is one market cycle behind bitcoin in terms of volatility then maybe the peak for our next one for ethereum would be around a thousand percent over valuation
+
+[04:20] however again this one for bitcoin was closer to maybe 2500 this one was 3500 maybe the next one for ethereum will be 1500 overvalued or something okay if it were say 1100 overvalued it would correspond to a four thousand dollar ethereum if it were to happen in the next couple weeks um if it were to say if it were say a 1500 overvaluation then it would correspond to maybe a five or six
+
+[04:45] thousand dollar ethereum if it were to happen in the next few weeks and you might say well why does it matter when it happens well remember it's based on the percent difference between the price and the fair value line and the fair value line is a monotonically increasing function okay so you have to you have to take that into consideration um so this naturally brings up a question well what if we go to say a four thousand dollar ethereum in the short term does that necessarily imply that
+
+[05:15] That's the market cycle top. As I've said before, I don't think it implies that. But I think we'll have to wait and see what the entire market cap does. I mean, if the entire market cap goes to say like six or seven trillion or something absurd in the next couple months, then there's a decent chance we're going to have a pretty spectacular pullback. However, if the market cap ends up peaking at around, say, two trillion or so.
+
+[05:42] i think it you know there probably would be a some some level of a correction but i would not necessarily say that's the market cycle top it could just be a local top before we ultimately trend higher and from a fundamental point of view it would seem to make sense as well as tons of institutions are just seemingly pouring into the space right now and hopefully they'll continue to pour into the space uh for years right i mean hopefully this is the idea so
+
+[06:09] one potential path even if we were to go to a 4k ethereum would be a correction and then we come back down and maybe go back up okay or maybe we go back up to a higher level say a 1500 overvaluation and this one just ends up being kind of like one like this where it comes up
+
+[06:27] It then comes back down and then ultimately peaks higher later. So it could be maybe it comes up to $4,000. It comes down and then maybe it goes up and peaks higher later on in terms of its overvaluation from the fair value. So there's a lot of different scenarios that could theoretically play out. We don't know. We don't want to say that 1100% would necessarily be the cap in terms of its extension from the fair value. This is just sort of showing what Bitcoin was at. But remember, this one for Bitcoin was 2,500%. For Ethereum, it was around 3,500%. So we might expect...
+
+[06:57] it to be fairly volatile, even maybe more so volatile than Bitcoin's last one. Another option would be for it to do this, right, where it just comes back down and we rinse and repeat. Maybe it does something like this and goes up and puts in a higher level of overvaluation than we saw from the last cycle. Obviously, I think this scenario is a lot less likely.
+
+[07:22] I think it's more likely if we do go to a $4,000 Ethereum that we either come back down correct and then go back up later, or we come back down and have a major correction and then go back up later, okay? I mean, if you guys know me, right, I lean towards the market cycle taking, you know, and not necessarily ending this early by any means. I think it's going to extend a ways off, but there will be corrections along the way, and it will be scary for people that FOMO in at, say, local tops, right?
+
+[07:51] So one thing you can do is if you take the Bitcoin chart and you kind of extend it and crop it, you can see how well you can overlay the last Bitcoin cycle, right? Peak, double peak. I've made it transparent, the white line, and then come back down to an accumulation phase and then back up. So if Ethereum were to continue to follow this line, which again is compressed because we know last cycle for Bitcoin was four years.
+
+[08:18] This one for Ethereum, if it were to continue following this, it might happen in just over three years if it were to continue following this. And if it does follow it, the question is, well, does it come all the way back down to these levels or does it stake somewhere up here and then put in a new high later on? But if it did do something like this, we could be looking at maybe a three to five K Ethereum in the not so distant future. So again, this shows.
+
+[08:43] the logarithmic regression trend line obviously there's a lot of different ways that these things could play out maybe we continue to go up and then we have a nice little correction and then trend up higher maybe we have a correction now and then trend up higher later on or maybe it drags out a lot longer than any of us wanted to so those kind of present the different scenarios but hopefully you get a better appreciation for you know the level of extension we're getting say from the fair value uh and noting that
+
+[09:12] you know a lot of money can be made from from these types of moves um and and one thing to consider would be to look at bitcoins and say well the fair the overvaluation from the fair value each cycle did diminish some so looking at ethereum's you know with it being up here at 3000 or 3500 or so we would probably expect the current one
+
+[09:37] to not reach that level of overextension just on the idea of diminishing returns or say the percent difference from the fair value now if the fair value uh if we were to say multiply that by say 30 um let me just multiply the two numbers to give you an idea so for us to get to say this value up here
+
+[09:57] over the next week or two the price of ethereum we need to go to like 11 000 so that's likely not happening um and it's why you know this is another reason showing you know diminishing returns the idea that we're not going to extend as far above our regression band each cycle if you guys like the content remember we have the altcoin season sale make sure you lock in the lower rate you can find a link to that in the description below make sure you sign up you get access to the risk dashboard the premium telegram alerts channel the telegram chat room
+
+[10:26] the weekly reports the weekly videos the premium only live streams and more make sure you guys check it out and you can lock in the lower rate um subscribe to the channel give the video a thumbs up definitely subscribe let's go for 120 000 subscribers thank you guys for tuning in i'll see you next time bye

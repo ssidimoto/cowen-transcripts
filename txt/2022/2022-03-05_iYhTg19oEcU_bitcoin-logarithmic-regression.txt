@@ -1,0 +1,86 @@
+---
+video_id: iYhTg19oEcU
+title: "Bitcoin Logarithmic Regression"
+date: 2022-03-05
+url: https://www.youtube.com/watch?v=iYhTg19oEcU
+duration_s: 702
+words: 2255
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:25 Logarithmic Regression"
+  - "02:36 Bias"
+  - "04:47 Fair Value"
+  - "06:50 Fair Value Band"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin using logarithmic regression if you guys like the content make sure you subscribe to the channel give the video a thumbs up and check out the sale on the premium list which is ending in just a few days you can find that at intothecryptoverse.com you'll get access to a whole lot of stuff a whole lot of charts logarithmic regression on chain social metrics derivative charts etc go check it out let's go to jump in so as you guys know
+
+## [00:25] Logarithmic Regression
+
+[00:27] As I've said before, I think the most appropriate way to model Bitcoin's long-term price behavior is using logarithmic regression. And basically, the idea is that the more significant gains happened early on, but that you can still see gains later on. It's just that they are diminished in what you would have experienced in the past.
+
+[00:53] And fortunately for us, there is a function that models this quite well. It's logarithmic regression. And we have two logarithmic regression bands. So one down here is fit to quote unquote non-bubble data. Okay. So it's fit to what I've somewhat subjectively defined as non-bubble data. And basically this was fit a long time ago, years ago, through data going into early 2019. This green band has not been refit. Okay.
+
+[01:22] Even over here, this green band is not fit to this data. It was fit to this data over here. And then the price just more or less respected this band for quite a long period of time. Now, we also have the peak upper logarithmic regression band. The idea that when we come up to this level, you have to start wondering, are we getting too overheated? And then do we need to go back to the downside for a while? Now, where do we find ourselves today?
+
+[01:47] Okay, we always have to ask, where are we today? Is there a bias for one direction or the other? Obviously, I've spoken about the downside risk before. You know what it is. No guarantees we go there. I would love for Bitcoin to just hold the line at 39K. But we always have to consider the downside risk. And that's why we make a lot of these videos. If you're curious where these bans currently range from, the upper logarithmic regression ban, meaning this is a theoretical possible price for the price of Bitcoin, ranges from $86.
+
+[02:16] 6,000 to 127,000. But again, it's a monotonically increasing function, it's only going to go up. The lower regression band fit to quote unquote, non bubble data is currently ranging from around 14k up to 30k. So 14 to 30k is the is the lower regression band. So where are we today? The whole argument is that
+
+## [02:36] Bias
+
+[02:40] Whenever we're in the lower regression band, there should be a bias to consider that the price of Bitcoin is more likely to go up than down. When we're in the upper regression band, there's a bias to say, well, the price is more likely to go down than up. Currently, we find ourselves in no man's land. And Bitcoin has been in no man's land for about a year now. It hasn't really done anything with respect to either, you know,
+
+[03:08] going definitively to the top or the bottom. We've more or less just been going sideways for a while. And so we find ourselves in no man's land. So if you want to know, is there a bias one way or another? Obviously, you know, the bears are calling for lower prices. The bulls are calling for higher prices. I'm a Bitcoin bull with a couple of panda bears next to me. Like I generally assume the prices are going to go up.
+
+[03:28] But I also recognize that there is the downside risk that we always have to consider. With that said, you know, back in the summer of 2021, we talked about the downside risk and it never manifested itself, right? We never went back down to these levels.
+
+[03:43] here we are again right are we going to go back down to the lower levels or not right now i would say there's no clear bias one way or another i mean on a day like today it's obviously easier to feel bearish and considering some of the moving averages that were below it's easier to feel feel bearish but from just a a perspective of where are we with respect to the logarithmic regression bands we are in between them okay so if we go down here
+
+[04:08] then the idea is that we should start assuming, at least I would start assuming, that the more general direction from that point would be up. If we go up here, then I would start assuming the more general direction would be down. It's all about if-then statements. If we go down to the lower regression band, we're more likely to go up following it. If we go up, then we have to consider that as a mania phase, and we're more likely to go down following that. So these two regression bands, I do feel like
+
+## [04:47] Fair Value
+
+[04:36] do a very good job of modeling or encapsulating the price of bitcoin over the macro scale they they've done an exceptional job considering they were fit years ago we also of course have the fair value logarithmic regression band that's fit to all data not subjectively fit to quote unquote non-bubble data but it's fit to all data and the whole idea is that this band we spin periods of overvaluation like here as we're as i'm showing
+
+[05:06] And also undervaluation, right? Periods of undervaluation where we are sort of just playing in the sandbox for months or years at a time. And so when we look at this chart, we say, where are we today? You know, are we biased towards one direction or another? And I think the general idea is if we're below the regression band, you generally are better off assuming we go up.
+
+[05:34] right if we're below it if we're above the regression band then you're you're probably better off assuming that there is going to be a lot of headwinds ahead and that while we could easily have a parabolic rally which is where the parabolic rallies occur we're more likely to come back down to the fair to the fair value eventually now if you're curious the fair value band ranges from 28k to 42k so we're in the middle of it we're actually at the upper part of it right now
+
+[06:00] And what's really interesting is Bitcoin just had a two separate WIX to the fair value. The current fair value is 34.5K. So the fair value of Bitcoin based on all data is 34.5K. The fair value based on, say, non-bubble data. So if we just go to these regression bands.
+
+[06:23] it is 20.1k so i would argue that the fair value of bitcoin depending on how you define it is somewhere right now between 20k and 35k is is where i would put the the fair value of bitcoin but we spend periods of overvaluation and undervaluation we can be overvalued for a long time we can be undervalued for a long time
+
+## [06:50] Fair Value Band
+
+[06:41] And obviously, you can make the case that whatever the price is, is the current fair value, rather than going off on some other tangent like I'm doing. But if you look at the fair value logarithmic regression band, the general idea, if we look at it from, say, an unbiased perspective, the general idea is that as long as we are above the fair value band, or as long as we're in between it, then the market still theoretically has more to give without having to come down to it.
+
+[07:10] another accumulation phase. Okay, so we've seen those before coming down below it is obviously not great. But when we do come back down below it, it's not a good indicator of a bear market, it's more likely an indicator that the bear market is almost over and we're going into an accumulation phase. Okay, so that's the point. This indicator is not meant for identifying bear markets, I would argue that we've been in a bear market for a while already. It's just a matter of can we can we hold the line here?
+
+[07:37] at the fair value and get another leg higher or do we have to come back into you know some type of reaccumulation phase
+
+[07:43] And I think that right now, considering that we're in the fair value, again, there's no clear bias one way or another. If we're not comparing other types of charts, we're just looking at this for what it is. And we say when we're above it, we're more likely to come back down to it. Sort of a reversal to the mean. Everything regresses towards the mean. If we're below it, we're more likely to come up to the fair value. So right now we're in the fair value band. I don't think there's necessarily a strong bias one way or another. We could easily spin.
+
+[08:13] months in this ban before making a clear direction on our clear decision on which way we're going to go but i do think that this indicator is useful in identifying periods of overvaluation undervaluation and fair evaluation right now we're actually closer to a to the fair value than we have been for for a long time like right now we're spending time at the fair value
+
+[08:34] um or we have been and the last time we were at the fair value was back in december 2020 at 20k now the fair value again is around 35k so again the fair value as always is a monotonically increasing function um and we'll see if we ultimately can bounce out of this range uh we could go as low as 27k and still be in the fair value band uh if we can bounce out of this range and continue higher if this happens then we need to start assuming that the bias is going to be back down
+
+[09:02] Or if we come down this way, then this is going to be the sort of the Goldilocks accumulation zone for another rally later on, more than likely. Okay, so hopefully these logarithmic regression bands are useful. I think that these can actually exist outside of other types of theories and whatnot. Just looking at the price of Bitcoin.
+
+[09:22] on on a macro scale and looking at where are we with respect to the fair value fit to all data and fit to quote unquote non-bubble data and do we have a bias one way or another so hopefully these charts help you manage your risk accordingly um you know and and right now again even back in the summer there was no clear bias one way or another uh we could have gone down but we went up
+
+[09:45] Okay, right now we're in a similar scenario, right? We're at that same range, more or less. And the question now is, are we going to go up like this?
+
+[09:54] Or are we going to come down first, tap the regression band, and then go up? Or are we going to come all the way down to the regression band and then accumulate for a while and then go up? It's really hard to say, but I do think that at least using this type of analysis to indicate where the bias is, is a good strategy. So right now, I mean, obviously we're in a downtrend, so the momentum is certainly bearish, but...
+
+[10:20] Just looking at this for what it is, there's no clear distinction. If we come down here, I would assume we're gonna go up after that. And if we come up here, I would then assume we're gonna go down after that, just like we came down over here, okay? Just like we came down over here, but also just like we went up over here and just like we went up over here.
+
+[10:39] So this is what I'm looking at right now. And we'll see if Bitcoin can continue to hold the line at these levels. Obviously, the market is in a very fragile situation with also the dollar pushing higher almost every single day at this point. We'll see if it cools down at all in the coming days or weeks. But right now, obviously, Bitcoin is facing some precarious times now at around $39,000. And hopefully, we'll see some type of resolution soon.
+
+[11:07] um and i mean i say that with with you know complete honesty you know i i would i would actually to know what the resolution is going to be like are we going to come up and put in some type of insane insane mania phase later this year or maybe in 2023 or do we need to go down first and then go back up
+
+[11:25] hopefully we'll get some type of resolution soon rather than just playing in the sandbox at 40k forever if you guys like the content make sure you subscribe to the channel give the video a thumbs up check out the telegram channel in the description below as well as to sell on the premium list at intothecryptoverse.com thank you for tuning in subscribe and i'll see you next time bye

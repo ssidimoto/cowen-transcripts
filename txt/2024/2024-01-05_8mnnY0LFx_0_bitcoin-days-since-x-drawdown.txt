@@ -1,0 +1,86 @@
+---
+video_id: 8mnnY0LFx_0
+title: "Bitcoin: Days Since X% Drawdown"
+date: 2024-01-05
+url: https://www.youtube.com/watch?v=8mnnY0LFx_0
+duration_s: 759
+words: 1961
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to market charts"
+  - "01:20 Methodology and 10% declines"
+  - "02:53 Analyzing recent trends"
+  - "04:31 Evaluating 20% corrections"
+  - "06:17 Examining 25% drops"
+  - "07:52 Long-term correction trends"
+  - "10:26 Market outlook and summary"
+---
+
+## [00:00] Introduction to market charts
+
+[00:00] Hey everyone, and thanks for jumping back into the cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be analyzing the number of days since a certain percentage decline. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on IntoTheCryptoverse Premium at IntoTheCryptoverse.com. Link is in the description below.
+
+[00:24] or the pinned comment i know we mostly talk about bitcoin sometimes we'll expand to ethereum and a few altcoins but i do want you to be aware that while i don't talk about a lot of cryptocurrencies all the time other than maybe a few of the top ones by market cap a lot of the charts that we have on the website actually have many of the same charts for a lot of different cryptocurrencies hundreds of cryptocurrencies so just be aware that those tools are available for those that are interested
+
+[00:54] One thing that I was thinking about is that sometimes it seems like we go longer than normal between pullbacks in the asset class. And I thought it might be useful to illustrate that with a chart. And so we just added this chart to the website. And what it does is it basically just shows us the number of days since a certain percentage decline. Now, before we get into this chart, I will say...
+
+## [01:20] Methodology and 10% declines
+
+[01:23] It only cares about daily closes. So for instance, if you look at the price chart of Bitcoin, you may notice that recently we had a 10% decline. We just had one, literally yesterday, okay? So when we look at the chart though, it'll say, no, it's been 141 days since we've had a 10% correction. So how can that be?
+
+[01:50] The chart that we're going to look at, and I need to explain it so that you understand the methodology behind it. If we don't understand the methodology, then it's basically pointless. It does not concern itself with WICs. So the chart that we're going to be discussing is only concerned with daily closes. And when you look at daily closes, this was not a 10% correction. It was just a 4% to 5% correction. This move over here.
+
+[02:12] was about a 7% correction, right? This drop right here was about a 5% correction. So you can see there haven't really been any 10% corrections recently, unless you look at Wix. But you guys know me, I don't care about Wix, right? I don't really care that much about them. Most people will analyze these Wix forever, but the truth is, is almost no one actually buy those Wix or sell those Wix. They happen like that and they're gone. We care, I care about daily closes.
+
+## [02:53] Analyzing recent trends
+
+[02:42] So this chart is showing the number of days since Bitcoin had a 10% decline. The number of days. Okay. And what's interesting is that we're currently on day 141. It's been 141 days since Bitcoin declined by 10% when only looking at daily closes. The highest value before this in recent...
+
+[03:11] at least in this recent cycle, took place in March and it reached about day 105 before it finally had a 10% correction. Before that, you can see that in 2019, it went up to 124 days before a 10% correction. The last time we went this long without a 10% correction measured by daily closes was all the way back in late 2016, early 2017. So it's been about...
+
+[03:39] six to seven years right i mean that was the i guess the end of 2016 so the very beginning of 2017 and it's now 2024 so you're talking about seven years since it's been the you know since since the the last time we went this long without a 10 correction um measured from from daily closes okay um
+
+[04:01] Which is interesting, right? It's interesting. And you can see there's a couple of those, a few of those over here where it would spike up and then come back down. So this is a pretty long streak that we are experiencing. 141 days. Now, 10% corrections, while they're interesting, think about, let's be honest, no one really cares about a 10% correction here. I mean, you could wake up tomorrow and Bitcoin could be down 10% and they could be back to the open by lunchtime.
+
+## [04:31] Evaluating 20% corrections
+
+[04:28] A lot of people don't care about 10%. So we're going to look at at-larger corrections. Now, it might be a little confusing, but I'll try to explain it. So let's look at a 20% correction. It's been 116 days since a 20% correction. Now, how can that be? Because we just looked at this, and we had a 10% correction 141 days ago. So the way that it works, if you think about it, when you think about when this reset, it reset in August.
+
+[04:55] to have a 10% correction. Because if you go back and you look at August from this move here until August, right? I mean, you can see that right there, Bitcoin had a 10% correction. So then it reset the clock on this chart in August, right? It reset the clock. But Bitcoin did not reach 20% down until September.
+
+[05:27] So when you look at this chart for a 20% correction, we know the chart did not get reset for that until September, which is why it's been a shorter period of time. It's because it took it longer to get that drawdown in the first place. So when we think about the number of days since a 20% correction, it's been about 116. Before that, we had gone all the way up to 305.
+
+[05:58] which was quite a long period of time. You can see that it was actually near the January 2021 peak in terms of the amount of time it took. Kind of an eerie similarity, right? You know, going up all the way and coming back down and then maybe getting another pop-up here. But let's expand this. What I find absolutely fascinating, and a lot of people don't believe it until you actually really look at the chart, is that what if you up this to 25%?
+
+## [06:17] Examining 25% drops
+
+[06:31] Look at this. Can this be right? Right? 422 days. 422 days since Bitcoin has had a 25% correction. I said this is not possible. Right? Is it because we're ignoring the WICs? We are ignoring the WICs, but that's not why. Even if you include the WICs, Bitcoin did not have a single 25% correction in 2023. Not a single one.
+
+[07:04] All these were about 20, 21, 22% corrections. So the last time that Bitcoin had a 25% correction was all the way back over here when FTX collapsed. This is the longest time Bitcoin has gone in its entire history without having a 25% drop. The highest streak we had had before was 348 days.
+
+[07:34] Basically, if you're unfamiliar with the way this chart works, every day that goes by, it just goes up by one. The count goes up by one until you get that correction and then it collapses to zero. Day 422 of no 25% drops by Bitcoin. What about 30% drops? Now that's one that's interesting because now you can see we are at day 422. The highest it's ever gone was 420.
+
+## [07:52] Long-term correction trends
+
+[08:05] 4.30, 4.30. So a little over a week from now would basically set a new record if there's still not a 30% correction. It's kind of interesting to think about, right? It shows you, it shows you, you know, how long it's been, right? And this is why the market can be hard. It can be challenging is because we can go very long times without a correction. And we go so long, in fact, that it think, you know, a lot of people think there'll never be one.
+
+[08:33] You know, they'll think there's never going to be another major correction. And then once everyone thinks that, then you actually get a larger drop. And, you know, people think that that bid's going to come. And then it just keeps on dropping more than they've seen in recent memory. I mean, we literally do not even have a 25% correction in 2023. We can expand this. We can go look at 40%. I think 40% is interesting. 40% shows we're currently at day 422. This top over here.
+
+[09:06] 4.32. There was one move over here, though, that topped out in 2018 that went over 1,100 days before we even had a 40% drop. It's the only one. It's the only outlier because all the others have more or less topped out somewhere between 300 to 500 or so. What about a 50% drop? 50% drop, day 4.22. Top over here in June.
+
+[09:38] It was about 400 in the 460s. This one was in the 470s, 480s. This one over here was in the 500s. This one is the only one that goes over 1,100 days. We can also look at a 60% correction and see. Day 572 since a 60% correction. So you can see that over here in 2019, we went about, what, a little less than 500 days before we got that 60% drop from that reference point.
+
+## [10:26] Market outlook and summary
+
+[10:14] I like the way that these, you know, I like the visualization of this sort of chart because it just kind of shows me, you know, are we in uncharted territory or are we not, right? In terms of 60% declines, this is not really uncharted territory. In terms of 10% declines, it's getting pretty extended. I mean, it doesn't mean we can't go another week or two, right? Of course. Everyone's talking about the spot ETF and whatnot.
+
+[10:43] But I have to imagine that sometime in the next few weeks, we'll probably get a 10% correction, right? I mean, this is, again, it's been about four to five months. And normally, you don't really go more than four to five months without a more durable 10% correction that doesn't just get eaten up on a single wick. And then you look at 30% corrections, and I'm like, yeah, it's getting kind of extended too. I'm not saying it can't go higher.
+
+[11:10] Looking at what happened in 2016, if you had assumed that in 2021 it would top out at day 340 or something, you would have still seen it not cave for a couple more months. So that's one aspect to consider. But just remember that if you're feeling the FOMO, if you're feeling that, if you're feeling like you just want to...
+
+[11:40] do some, make some really risky moves, just know that we haven't had a large correction in a while. And that is the reason why you're feeling that. It's because, you know, Bitcoin has just sort of slowly grinded here for a long time. And it hasn't really seen any type of larger correction in over a year. So I thought this was a useful chart to present. I hope you guys enjoyed it.
+
+[12:08] Again, we do have it for other assets as well. I mean, you have it for Ethereum and all these altcoins and whatnot. And we could even look at it for, you know, like the stock market, right? I mean, you could even pull it up for the S&P 500 and see what it looks like if you're interested in that, right? But the charts are available. Tools are available. Make sure you guys check it out into thecryptoverse.com. I do appreciate you guys tuning in. Make sure you guys give the video a thumbs up. Subscribe to the channel if you're not subscribed.
+
+[12:37] I'll see you guys next time. Bye.

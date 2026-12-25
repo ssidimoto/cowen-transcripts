@@ -1,0 +1,70 @@
+---
+video_id: hsNkRFxixPo
+title: "Bitcoin Logarithmic Regression"
+date: 2022-08-16
+url: https://www.youtube.com/watch?v=hsNkRFxixPo
+duration_s: 748
+words: 2429
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] Hey, everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin using logarithmic regression. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out Into the Cryptoverse Premium.
+
+[00:14] at intothecryptoverse.com let's go ahead and jump in so you guys know me i i do enjoy modeling the price of bitcoin using logarithmic regression because i do think it is essentially the best way to model bitcoin's long-term price behavior generally speaking the idea is i mean i know it doesn't sound very complicated but it's just to buy when bitcoin is in the lower regression band
+
+[00:40] And if you can, to sort of take profits when it hits the upper regression band, right? Of course, this is always easier said than done. And even in the 2021 bull market, we even put in a new all-time high over here at 69K, which wasn't even back in the regression band. But we, in fact, did make it to the upper regression band when we went to around $64,000. So it sort of just zigzags back and forth, right? You know, we go up, we come down, and then up.
+
+[01:07] And what you'll notice is that we'll spend significant periods of time in the lower regression band, right? I mean, this is nothing new. If you go back to the last market cycle, we spent several months in it. I mean, obviously we did poke our head a little bit above it back in 2019, which I think surprised everyone, including myself.
+
+[01:27] I was thinking we would actually just sort of continue to move along here. We actually went up to the upside and then we kind of corrected for it by going too far to the downside. But more or less, this is the accumulation phase for the next bull run. And then if you go back to look at the prior bear market before that, it took us into the regression band. And then we just stayed within that regression band until we finally popped our head above in 2017 and then went to the upper regression band. And I would argue that we're just sort of in a very similar phase right now.
+
+[01:57] it's boring right the the market is not very volatile right now it it seems like bitcoin is just
+
+[02:03] inching along right like it's barely moving but one of the reasons is because that is the typical price behavior of bitcoin when you get in the regression band right like it just is what it is we've seen this many times before if you remember to the beginning of 2019 the price action was relatively boring it was relatively boring in 2015 and for a good part of 2016 as well i mean i know the price of bitcoin did slowly go up in 2016 which was great
+
+[02:29] But it wasn't like we were experiencing like a blow off top parabolic mania move. It was sort of just a slow and steady increase. So recently, Bitcoin has been doing some similar things, right? It's just sort of slowly moving up, but it's not moving up very, very quickly. Now, one of the things I wanted to remind you of is if you go look at, say, this logarithmic regression band, this is the same thing on TradingView, but this is on my website. If you take price divided by non-bubble data,
+
+[02:58] which is the green line, essentially, you get something that looks like this. And, you know, I look at this and what I see is, look, it's an accumulation phase. I mean, it's not financial advice. I'm not going to say that it is. But when I look at this metric, I can't help but think that we're just in simply a long-term accumulation phase, whether Bitcoin's at 17.5K or 25K or 20K or...
+
+[03:24] If it goes to $15,000 or if you go back up to the upper regression band, which is all the way up. Let me actually go over here and look at it. You can see it's all the way up at almost $38,000. What's interesting is a lot of people here, I'm sure, have a hard time imagining a $38,000 Bitcoin. But we were there not that long ago, right? It wasn't that long ago that Bitcoin was, in fact, at $38,000. And arguably, you know, between the $30,000 to $40,000 range is where Bitcoin should be.
+
+[03:53] by the next bitcoin having the reason i say that is if the if you look at at where the the prior havings were we had one over here in may of 2020 you can see that bitcoin was in fact at its fair value fit to non-bubble data at the having over here and then in july of 2016 again once again i mean you can see that it was right there right it was at the having
+
+[04:15] that the Bitcoin was at its fair value fit to again, non bubble data. And then if you go look at at late 2012, you'll see again, right that the Bitcoin was at around its fair value fit to non bubble data. Now, I should at least take one step back and try to explain the lower regression band. Now remember, the lower regression band is fit to as I keep saying
+
+[04:38] non-bubble data, right? It is fit to data that is not part of this mania phase. These phases where we just go straight up to these blow-off tops, I don't care about that data when fitting the green curve, okay? I only care about the boring times, the accumulation phases. The reason for that is because I, and this is what I said back in 2019, is that why fit it to something that is an irrational time in the market, right? When the market is just going parabolic.
+
+[05:06] That seems like a very irrational time in the market. Why not fit it to data when the tourists are no longer here? And that is why, I mean, we find ourselves once again down in this region. And now that we have more data, as I've said, for the entirety of 2022, at the end of this year, I will refit. My goal is to refit the lower regression band. If you remember, so far, it's only fit to data through about right here. And then it did a pretty good job of continuing to show the accumulation phase.
+
+[05:34] for that, you know, preceding that future bull market. And so I don't think it'll actually affect it that much. My guess is that it might bring the fair value fit to non-bubble data down by one or maybe a couple thousand dollars, a few thousand dollars. I don't think it's going to make a huge difference. If you want to figure out or you want to, if you're curious what the fair value is of Bitcoin right now, fit to the non-bubble data.
+
+[05:57] It's actually 24,949. So we're just below it. What's interesting is if we zoom in on price action, it seems like it's kind of holding some level of resistance at that fair value, right? Like if you look at the fair value right here, fit to non-bubble data, you can see that Bitcoin is sort of slowly moving up to it.
+
+[06:18] And I mean, I hope, I mean, I personally hope that it breaks out to the upside because I do think it would provide much needed relief to Bitcoin. I know a lot of people are underwater. But if it breaks to the downside, it doesn't mean that it's still a bad time to accumulate. I still think it has a great time to accumulate as we sort of just slowly prepare for the next bull market. Now, the other interesting thing I think to look at is the fair value fit to all data.
+
+[06:45] okay so i want to take a quick look at that one now the reason why this one is interesting is because the fair value when you fit it to all data is actually a lot higher so remember when you fit it to the non-bubble data it's currently at around 25k or just below 25k when you fit it to all data it says the fair value of bitcoin is around 42k or just below 42 000 now what you'll notice is that bitcoin likes to spend some time above the fair value but it also likes to take its time below
+
+[07:14] the fair value as well so you go above and then you go below it right you go above and then below and then for 2021 we were mostly above and then now we're below it so the reason why this is important is because you know this i think it should just be seen as some type of long accumulation phase preceding the next bitcoin bull run okay
+
+[07:39] no one knows how long it's going to take normally it can take a year right but that doesn't mean that it has to right i mean it was interesting in 2018 when we dropped below you know we actually poked our head back above the fair value before coming back down again so i look at the logarithmic regression charts for bitcoin and say if you look at it right compared to the the fair value fits all data we're undervalued
+
+[08:05] And you could say that the actual price of Bitcoin right now compared to the fair value is about 40% below it. But if you go back and look at it with respect to the non-bubble data, we're right at it. We're just below what the fair value is. Now, again, I do think once this is refit to include data from...
+
+[08:29] you know, March and April of 2019, and then all of this data as well, and then all of this data, it might shift it down just slightly. So it might make the fair value closer to 23k or something, if we were to refit it at the end of the year, or 24k. But I don't really think it's going to play a huge role in this. So really, I mean, I know there's all sorts of trading strategies that you could employ to navigate these times. But to be completely honest, I think the way to look at
+
+[08:58] this is to say, look, it's a fairly decent time to DCA into the market. Doesn't necessarily mean we can't go back down. But in terms of the macro scale, this is a much more attractive phase than we were just about a year ago or even half a year ago for that matter. So I do think that the biggest things to look for
+
+[09:21] are things like the bull market support band and the reason i say that is because normally it takes that 20 week estimate going back into the regression band or going below the fair value for us to have a realistic chance to get back above it um at least after you go through you know these these bear markets right it doesn't tend to break above over here obviously this was the exception which i actually thought we would we would break above it because i thought the cycle would go on for a lot longer but
+
+[09:50] here you can see once again the 20 week is coming down to us okay so let's see what happens as the price gets closer to the bull market support band and if we can break back above if we can remember we still need to we need to hold it as support if you if you look at 2019 you can see once we got back above it bitcoin just exploded to the upside you know another 3x or something if you look at 2015
+
+[10:17] Bitcoin came into the regression band, popped back above, got rejected by it, went back down. And it was after really it was after the 20 week got below the fair value that Bitcoin was able to actually hold it as support later. OK, you can see here the 20 week was not below the fair value and we got up and then we came straight back down. So that's why I'm saying like, I think everyone should sort of go into this phase or we've been in this phase for a few months, but continue to sort of.
+
+[10:46] manage your expectations in this phase, like going with the right expectations. I'm just sort of assuming that it's going to just be chop city for a while. And we're just going to be slowly gearing up for the next bull run. It's my opinion, okay? I don't really think these markets are going to be extremely exciting for a little while. I mean, we certainly, arguably, we need to get through 2022.
+
+[11:11] um and then into 2023 the nice thing about 2023 is in the havings in sight because the having will be in early 2024 um of course there could be people trying to front run that as well but anyways i hope this video was useful i do actually want to quickly go look at that other chart for the for the fair value over here and take the price divided by the fair value and you can kind of see that you know in in this in this first accumulation phase over here we went down to um about
+
+[11:38] If you look at the price divided by the fair value, it looks like it bottomed out around 0.274 or so, right? Somewhere in that area, maybe 0.274 or so. In this bear market, it bottomed out around 0.309, okay? And then in this one, you can see during the March, the pandemic wick, it bottomed out around 0.349. The lowest it's gone so far is about 0.462 or so, okay? So when I look at this,
+
+[12:05] And people say, well, is the bottom end? I think it's irrelevant. I mean, if it's not in, it's probably not that far away. And there's a good chance it isn't. And I think it's worthwhile to treat this as a long-term accumulation phase for Bitcoin. If you guys like the content, make sure you subscribe to the channel. Give the video a thumbs up. Check out Into the Cryptoverse Premium at intothecryptoverse.com. And I'll see you next time. Bye.

@@ -1,0 +1,122 @@
+---
+video_id: zwiioX0PxpQ
+title: "Ethereum mid-market cycle price prediction using logarithmic regression"
+date: 2020-07-25
+url: https://www.youtube.com/watch?v=zwiioX0PxpQ
+duration_s: 1202
+words: 3894
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:43 Fair Value"
+  - "14:23 Next Overvaluation"
+  - "15:09 Future Overvaluation"
+  - "17:26 Final Thoughts"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone and thanks for jumping back into the crypto verse today we're going to talk about ethereum and we're going to actually look at some of the same models we've looked at before but we're kind of trying to get an idea of where ethereum could go over the next say one to two years rather than say by the peak of the next bull market so if you guys like the content please subscribe to the channel
+
+[00:20] Give the video a thumbs up and be sure to click that bell icon to get notifications of future videos so you can stay in the loop as to what is going on in the markets. Remember, we also have a Telegram channel that you can check out if you want to discuss these charts and a premium list at IntoTheCryptoverse.com. Let's go ahead and jump in.
+
+[00:38] you guys know this uh regression curve i mean i don't need to explain it for the most part but it's basically just fits a non-bubble data i don't need to explain it but here i'm going to go ahead and explain it um it fits non-bubble data and the idea was well you know this is generally the accumulation phase and in fact i made a video you know about a week ago saying you know ethereum this is the you know the accumulation phase of a lifetime um and i think you know i think that still is true and and even though that you know even though ethereum has moved from like 235
+
+[01:08] to 284 at the time of this video i still think that within the scheme of the entire market cycle that 284 is still a relatively good deal now if your goal is say a 90-day roi well then there's no guarantees because i mean in 90 days ethereum could be 250 or 200 we don't really know it could also be 400 um so again
+
+## [01:43] Fair Value
+
+[01:31] short-term roi more of a gamble in terms of the grand market cycle and and what might take place over say the next several years i still think this is a fairly good valuation of ethereum now we made the video a few days ago and we said okay we're in this accumulation phase you know we're really honing in on our fair value and the fair value at present time is 234.76 um and and we said you know well we're
+
+[01:59] there's a good chance we're either going to break down or break up it doesn't really matter but ultimately speaking this is you know buying at our fair evaluation line if it does break down it doesn't tend to stay there very long so you can see the amount of time we spent below the fair value is relatively short-lived so you can see some some areas over here and here and here and to help you guys kind of picture that a little bit better because it can it's kind of hard to see it on on this scale you know here is the you know this is the
+
+[02:28] the difference so basically i'm just taking the price the closing price and dividing by the fair value at that time and then i'm actually taking i'm taking the natural log of that number so the reason i'm doing that is so that this is not completely skewed to just say the single peak but you can appreciate other smaller moves in the market now the first thing you can do is you can go to the value of zero now why is zero important well
+
+[02:58] If the value is 1, so if the closing price divided by the fair value price is 1, so basically these points here where it's right on top of it, then you're taking the natural log of 1. Back to math class, for those who paid attention, the natural log of 1 is 0. So this yellow line here...
+
+[03:22] it shows you the times when the when the price of ethereum was right on top of the fair value okay let's keep moving so the next thing is to look below it so it goes all the way down to around negative point uh let me scroll this like that so we can see it a little bit better um so if you if you go to the very bottom it goes to around negative point point five negative point five or so so this is the general region where you can see that it is bottomed with respect
+
+[03:52] to the the fair valuation line um and one of the things you should know right is if it's you know if it's below zero then and like you can see it's between say zero and negative 0.5 the reason it's a negative number is because now the closing price so you're taking the closing price and dividing by the regression line which is higher so it's number less than one and the natural log of number less like say between zero and one which is what we're well because this is how it's defined here
+
+[04:19] um you're gonna get a a negative number so this is the general idea um now one of the things you should take away from this is are we going to create you know these types of mountains i made a video the other day called it you know it takes giants to move mountains and the inspiration for that came from just by i feel like looks like these mountains that form
+
+[04:40] over the over the macro scale and i was like you know to make these mountains and to move these mountains we really need it's going to take a lot more than just a simple unit unit swap pump or something like that it's going to really take the entire market moving up and it's interesting too because you know bitcoin is moving up now as well so it's you know bitcoin is the index of the market but ethereum tends to really be mapping along with it now one of the things we've we've spoken about right is
+
+[05:09] you know the the time that it that it's going to take to to see a breakout again and if you if you go over here let's so this move here corresponded to bitcoin holding the 20-week moving average so we remember that right it was back in in the first quarter of 2016 right i'm not going to show it bitcoin held the 20-week moving average as support and then ethereum this is when ethereum took off now if you draw a trend line
+
+[05:36] from you know where it was at that time all the way over you know that the value is around you know it's somewhere around two um but remember this is the log of that number so where would that put us well the natural log of what would give you a you know value of around say somewhere around um two you know somewhere around that area be seven and a half so seven and a half would mean that the you know if you if you take say a measured move
+
+[06:06] between the fair value and i'm not going to zoom in to get this exact but the fair value and then you just say go up to the peak you can see i mean it's around 600 700 somewhere in that in that area so meaning in this area it reached a valuation that was 700 overvalued from the fair value now if we go over to present day
+
+[06:31] What would that look like if the fair value or if the price of Ethereum were overvalued by 700%? And by the way, I should first emphasize, I don't think this is going to happen, but just as a thought exercise so that you guys can see, a move that would be similar to that one from the fair value would put the value of Ethereum at around, say, $1,800, $1,900.
+
+[06:59] Do I think that's going to happen in the short term? No, I don't. Now, let's talk about how could we arrive at a value that might make more sense. And, you know, I don't really have a lot of data to go on. I mean, I think one of the most common criticisms I see is that, well, Ben, I mean, you're only using, say, a few of these pumps as evidence for what you're projecting. Well,
+
+[07:25] I could only use the data that's there. I can't use the data that's not there. And so to me, it makes sense to make models based on data that we have and at least project out what I think is going to happen based on not using any data and then just throwing a dart at the board and saying, oh, such and such coin is going to go to this value. You know, give the video a thumbs up. No, this is not what the channel is about. We at least want to use data to...
+
+[07:50] to you know kind of talk about these predictions and not just throw a random number out there and and just say oh well fundamentals community is great blah blah blah no one cares like no one cares about that um so let's let's dive in okay let's actually dive in into into what you know what what could we expect and before we do that i just want to remind you that we do have a premium list so check it out into thecryptoverse.com
+
+[08:18] tons of stuff and tons of value with this you get access to weekly videos a weekly report a private telegram channel with alerts to tell you what i'm doing and what i think of the market and then also a google sheets dashboard with the live risk metrics available for several coins including bitcoin ethereum cardano chain link and a few others so please check it out you can pay with cryptocurrency for six or twelve months and and get a five to ten percent discount
+
+[08:44] and if you if you're curious about you know what people have to say check out the telegram channel and it's you know we have almost 4 300 people in that group and about over 400 of them are on the premium list about you know one tenth are on the premium list uh so so do check it out because i do think it is it is uh worthwhile um now let's let's dive in because i want to give you guys you know more of a
+
+[09:08] You know, where are we going to go if I don't see us going to say $1,800 in the short term? Well, where could we go over the next, say, one to two years? Well, we're going to pull up this PDF. So this is our fair value line. And we're drawing it out to, say, 2024. From here, if you remember, our projection for...
+
+[09:31] maybe sometime in 2023. And I reserve the right to say there's an error on this. I have no idea when it's going to occur exactly. I think it could come as early as the fourth quarter of 2022, or maybe even as late as the second quarter of 2024. I can't tell you when it's going to happen. But I do think that Ethereum could flirt with five figures during that time. It could flirt with that area.
+
+[09:56] Personally speaking, I would probably be mostly out of the market if Ethereum is around 10,000. That would probably be my final sell for Ethereum. And I would wish you guys the best of luck if you want to stick in it and ride it higher.
+
+[10:11] I really doubt it would go any higher if we even make it up to this point. But let's suppose that this is where we go. And we'll talk about why we think that. If you remember, this is our regression line, or this is the price minus the fair value, the log line, divided by the log line. So this is this one. And you can see during the last market cycle, we peaked at around 3,000%, meaning this here.
+
+[10:35] was uh you know it was a three thousand that was the that was the percent difference right three thousand percent between this and the fair value line now if you remember bitcoin has has been around for a lot longer we have a lot more data we have that same type of chart for bitcoin well it was the 2015 or 2013 market cycle for bitcoin where it was overvalued by three thousand percent in the first cycle it was overvalued by you know
+
+[11:04] i think like five thousand percent or so in the second cycle three thousand percent and then in the last cycle up one thousand percent so maybe we could speculate that the volatility i mean we already know that the volatility of ethereum is higher than bitcoin uh when bitcoin crashes ethereum crashes harder but at the same time when bitcoin goes up ethereum goes up more one of the questions i often get as well if ethereum is going to have a better market cycle than bitcoin why not just go you know why own bitcoin
+
+[11:32] it's called risk you know i mean you have to maximize your risk adjusted returns it's not about your returns it's your risk adjusted returns there are no sure things so let's speculate that since bitcoins you know if it peaked at a thousand percent um then we could say that maybe ethereum would peak at a thousand percent over valuation from the trend line in 2023. now if that's true
+
+[11:55] Right. I mean, the point of this video is to not say, I mean, you guys are familiar with that prediction of, say, you know, like somewhere between maybe a five to ten thousand dollar Ether. But the point is to say, well, where could we get in the meantime? Because in the last cycle, Ethereum saw a significant move when Bitcoin got above the 20 week and held it as support. It saw another move when Bitcoin got to its previous all time high. And then that move was essentially a continuation till the end of the market cycle.
+
+[12:24] or at least the end of the peak i don't i don't want to say market cycle because it you know you could say the market cycle ends at the bottom um obviously not the top uh but if you if you look at say the ratios right i mean this was the three thousand percent overvaluation at the end of them at the end of the of the bull run and kind of like the intermediate uh move that ethereum had was only a modest 600 overvaluation so we can note that you know
+
+[12:52] While I drew it like this originally, you know, saying, okay, well, maybe this is the way we get there. You know, nothing just kind of is, nothing in crypto has like a, just like a nice curve like this. It's choppy, you know, it comes up, it really destroys people that then buy up here. And then they find themselves, you know, potentially capitulating during the middle of a bull run because they were the dumb money coming in. Then they're the, you know, they're selling to the smart money down here. And it's just like a rinse and repeat cycle. It's brutal.
+
+[13:21] I mean, crypto is brutal for the uninitiated. So let's suppose that Ethereum were to do something similar. And again, we don't know when this is going to happen. You know, I mean, the move that we're seeing now could be the start of it. Or we could see stocks, we could see traditional markets crash, and then maybe crypto follow suit. I don't know. You know, what I do know is that I think, or what I feel like I know is that we're experiencing lengthening cycles. And it's going to take several years for Bitcoin to really build up.
+
+[13:51] to you know to a hundred thousand dollars or say a six-figure bitcoin it's not going to happen in one year and despite the fact that you know it does normally go parabolic after a certain period of time the rate of increase is still decreasing each market cycle and it's taking longer so if we were to see a move from ethereum and it were similar let's say a 5x so we know we can note that the overvaluation in 2016
+
+## [14:23] Next Overvaluation
+
+[14:16] was one-fifth of the overvaluation in 2018. Now, if we speculate that our next overvaluation in, let's say, 2023, again, could be 2022, late 2022, could be 2024, let's just say it's a 1,000% overvaluation in 2023, well then...
+
+[14:38] Where could it put a more immediate move that maybe happens in the coming months? Maybe it happens in 2021. I don't know, because I don't really think Bitcoin is going to get to a sustainable $20,000 Bitcoin for another 15 months or so. But where could it put Ethereum if we were to see a similarity as to last time? Well, if it's one-fifth...
+
+## [15:09] Future Overvaluation
+
+[15:00] then that means and i get it i get that maybe that that comment is going to make people mad to say just take a simple ratio but i'm just working with what i got guys um then this would be say a 200 overvaluation which would be kind of like a a little taste of what might come later on in the market cycle well the fair evaluation we know was around 236 or so
+
+[15:23] But let's just say it's around a $250 fair valuation because, again, this is the fair valuation at present time. But by the time that Ethereum could reach a 200% overvaluation, the regression line, again, is monotonically increasing. It doesn't go down. So then by that time, the value of Ethereum could be...
+
+[15:42] 275 or 260 you know it depends on when it when it happens um and in this situation it would put ethereum at approximately 750 if it were 200 overvalued with respect to the regression line based on the ratio that we saw from this overvaluation to this overvaluation now i get that there's a lot of assumptions in there and a lot of hand wavy calculations but i'm just trying to give you guys an idea we know that the volatility is decreasing
+
+[16:09] we do not expect a two thousand dollar ethereum this year and not even next year most likely um so keep the emotions in check let's let's just see what the math tells us again after this market cycle whatever does happen we'll have even more data to you know to discuss the following market cycle with and you wonder i mean you know this is why i mean this is one of the reasons why markets become more efficient
+
+[16:34] The longer they're around, the more people wise up to what's going on, you know, and people start to realize, oh, you know, maybe, you know, if I think that this is an undervalued region, and you could even talk about, you know, the efficient market hypothesis and say nothing's ever undervalued or overvalued, but it's the fair value at the time. But if this is, say, an undervalued region, then people start to wise up and then they start buying in this region more. Thus, we would end up spending, you know,
+
+[17:01] less and less time, you know, dipping really far down here because people start to realize, okay, this is the time to buy. And then the more it gets up in the speculative bubble, people try to start to front run that sell, which means it ends up not being as volatile as it was the last market cycle because people don't want to get burned again. And then you rinse and repeat that cycle with more and more people and then, you know, the market becomes more efficient. So...
+
+## [17:26] Final Thoughts
+
+[17:27] instantaneously, if we were to see a 200% overvaluation, it would put it around 750 or so if it you know, if it takes until say 2021, then maybe it could be a little bit higher. I mean, it could be like a 200% overvaluation in 2021 would be at $900 because the fair evaluation in 2021 would be $300. So again, it's, you know, it's, it's, it's a little bit arbitrary. But I do think these numbers are somewhat realistic.
+
+[17:53] I'm not going to make a video and say it's going to go to a million dollars or anything because I really don't believe that. But I do think, you know, I mean, $750 honestly sounds preposterous to a lot of people. And it is, it can be hard to believe sometimes. But again, I mean, if you take a step back and recognize that Ethereum, once upon a time, moved from $1 to $1,400 in like two and a half years. I mean...
+
+[18:21] and you're going to say that it can't go from $250 or $280 to $750, get a little bit of perspective there. I get that it sounds crazy. And if you found my channel through videos that I do on other markets, just look at the data. I mean, the data tells you what can happen. You just need to be ready if it does happen. So again, I'm not going to say, I'm not going to promise anything. I'm not promising a $750 Ethereum.
+
+[18:45] um in the immediate future but i do think we will get there um and it's just a matter of time so let me what you guys think i mean i mean there's the comment section below you can leave your comments you can tell me you know what you think if you you know feel free to criticize i'm open to criticism just don't you know just make it make it fair criticism say okay well i like it but
+
+[19:06] Maybe you can improve it if you thought about, you know, if you thought about this or did you consider this other aspect of it? And then maybe I'll take a look at it. But let me know what you guys think. You can also check out the Telegram channel in the description below. It'll link you to my personal or my, you know, the public Telegram group. Almost 4,300 people. So it is growing.
+
+[19:28] quite a bit actually so do feel free to join that community i am somewhat i am pretty regularly active in there daily i'm active in that group for the most part so do check it out and we also remember we do have the premium list into the cryptovers.com tons of exclusive content just for you guys that sign up for that and again you can get a discount for paying in crypto so
+
+[19:51] final reminder please subscribe to the channel trying to grow the channel to hit 30 000 subscribers soon would love to see the channel grow and give the video a thumbs up and i'll see you guys next time bye

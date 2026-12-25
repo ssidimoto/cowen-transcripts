@@ -1,0 +1,173 @@
+---
+video_id: EK9e3uUNcQM
+title: "Bitcoin: Time needed to see various levels of return on your investment"
+date: 2019-12-14
+url: https://www.youtube.com/watch?v=EK9e3uUNcQM
+duration_s: 1795
+words: 5218
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Analyzing bitcoin ROI time"
+  - "02:58 Market cycles and timing"
+  - "06:00 Long-term investment strategy"
+  - "09:08 Challenging the 4-year cycle"
+  - "13:18 Higher ROI return analysis"
+  - "16:49 Analyzing 100x return data"
+  - "21:24 Patreon and website updates"
+  - "25:30 Final visualization review"
+---
+
+## [00:00] Analyzing bitcoin ROI time
+
+[00:00] Hey guys, thanks for jumping back into the Cryptoverse. Today we're going to be going over Bitcoin and the time needed to say 2x, 4x, all the way up to 100x your investment. If you guys like this content, please subscribe to the channel, turn your notifications on, and like the video. And, you know, the reason I'm doing this is to help visually represent a data set. And, you know, I thought about just putting this in a table, but I think a lot of people learn...
+
+[00:28] the best by visually seeing patterns on the page. And so we're going to do it that way. So what we have here is on the graph, we have this black line here, which is the price of Bitcoin to present day. And the black line, the price of Bitcoin, corresponds to this axis over here, which is a logarithmic scale. Now, the right axis is the ROI time in days. And it's also on a logarithmic scale.
+
+[00:57] And it goes from 10 to the minus 1 to 10 to the 4. However, this 10 to the 0 is really the bottom. It can't go below this because my data is in daily increments. So anyways, what we're going to do is we're going to step through these systematically so that we can kind of appreciate.
+
+[01:23] the time frames needed to increase your investment by a certain amount. And we're going to do this for several different returns on your investment so that it helps you understand kind of where we are now. So this is the graph and it shows a 2x return on your investment. So the blue data points correspond to a 2x return, the time needed at that point in time to see a 2x return.
+
+[01:52] So when Bitcoin first started, over here, well, I mean, Bitcoin started before this, but this is just where I have the data. The time needed to say 2x your investment, and note that these grid points, these grid lines, are corresponding to this axis over here. You can see they don't line up over here. Okay, so just make sure you realize that. So if we were to just take this point here and then come all the way over, it would be around 30 days. Okay?
+
+[02:20] And that's just how long it would have taken to 2x your investment if you had bought it at this point in 2010. And it makes sense intuitively because as we move forward in time, the time needed to 2x your investment goes down. And it might go down all the way to one day. So if we were to take this data point and then go all the way over, it corresponds to one day. So there would have been a point in time where if you would put in
+
+## [02:58] Market cycles and timing
+
+[02:50] If you put your money into Bitcoin, you may have seen a 2x investment in one day. Now, how does this really help us in terms of knowing a pattern, a cyclical pattern? Well, one of the things you notice is that we see these bands. And as you notice...
+
+[03:13] You know, these bands used to be very close together because there would be, you know, there'd be a very quick cycle and it would pull back. And then there'd be another run up and then it would pull back. You can see it here. So we had a run up and then it pulled back. And then a run up and it pulled back. This run up and it pulled back. And the time between these, you know, intermediate run ups becomes longer and longer. And the slope becomes flatter and flatter, meaning each time you're having to spend...
+
+[03:42] longer period of time waiting for that 2x ROI so here you know if you had invested at the peak here so you know you would have it would have taken you so that it corresponds to here so it would have been about let's say you know it would have been about seven six hundred seven hundred days or so about two years probably so you know
+
+[04:11] While time in the market is important, and I'm not going to discount time in the market, timing the market is also very important. In cryptocurrency, it is very important that you time the market in an appropriate manner. I mean, you know, that doesn't mean you have to buy the exact bottom, and it doesn't mean you have to sell the exact top, but if you're looking at, say, buying Bitcoin after it's up...
+
+[04:38] say 50x in recent history, then the time needed to say 2x your investment, the likelihood of that is going to be astronomically longer than if you waited until the risk on that purchase wasn't so high. You could get lucky and it could give you a return of 2x in say the short term, it's possible, but note that the longer you wait into a cycle of Bitcoin,
+
+[05:07] You know, the risk goes up and therefore your potential ROI is likely going to be going down. So, buying at the top is obviously...
+
+[05:18] You know, you lose something by buying at the top. You lose time. And time's important in crypto, obviously. Time's important to all of us. In a sense, time is money. If you're buying at the top, it doesn't mean that you can't 2x your investment. It just means that you're going to have to wait a heck of a lot longer than if you had just bought at the bottom. Okay, so buying at the top here would have taken you maybe a couple years to see a 2x ROI. If you had just waited a year and then bought, you would have been maybe...
+
+## [06:00] Long-term investment strategy
+
+[05:47] you'd have been less than 100 days, even down to, say, 20 or 30 days before you might, say, see a 2x on your investment. So timing it really does matter. Now, if you follow this in time, as I mentioned, you can see the slopes becoming flatter and flatter and flatter. And so you can see this first market cycle, they're pretty vertical. The second market cycle, they've started to flatten out a little bit, just a little bit.
+
+[06:16] This next market cycle, I mean, they're really flattening out, which means that, you know, the time needed at any given point, it's just longer. You have to wait longer. It's the name of the game. It's a waiting game, okay? You know, and market sentiment can change on a dime. As many of you notice and many of us forget, you know, one week...
+
+[06:38] people are saying Bitcoin's going to zero, and then the next week those same people are saying Bitcoin's, you know, going to, you know, 20x what it is. I mean, when Bitcoin hit $3,100, there were a lot of people saying, you know, it's going to $1,500, it's going to $1,100, and then look what it did. I mean, it went to $14,000, okay? And the people that were saying it was going to go to, say, $1,000, a lot of them, the minute that Bitcoin started to pick up,
+
+[07:07] they changed their mind. And then they started putting, you know, like these clickbait titles saying, oh, you know, Bitcoin is going to 20,000 and 30,000. And you have to be careful for that kind of stuff because they're playing on the market sentiment. When the market is down and they say, you know, Bitcoin's going to zero or whatever, they're playing on your fear. Now, I really want to tailor my YouTube channel to, you know, serious investors, those who have a level head.
+
+[07:36] who are here because they see the potential with this market, and they're not going to be short-sighted on these moves in the short term. We don't care about that. We don't care if Bitcoin goes to $5,000 tomorrow. We don't care if it goes to $10,000 tomorrow. What we care about is accumulating our positions when our risk is low.
+
+[08:04] And getting those positions before the risk on continuing to build that position gets to a point that we're no longer comfortable with. And I've made some videos on risk tolerance for Bitcoin. I will link it at the end of the video. So keep an eye out for that if you haven't watched it. But that's what we're doing. If the price goes down, it's actually a good thing in the short term because then we can get more.
+
+[08:33] most of us are are probably banking on the fact that bitcoin will be going on a bull run in the next few years so why does it matter if if it goes down tomorrow now if you're a day trader if you're scalping the market sort of stuff like that it does matter but that's not my audience here my audience is not um does not cater to that type of investment strategy
+
+## [09:08] Challenging the 4-year cycle
+
+[08:55] And, you know, this isn't financial advice. These are just, you know, I'm looking at the data, I'm applying, I'm looking at the mathematics behind the data, and then trying to give you guys tools to make your own decisions. So that's the point of this. Now, you can see that we're already starting to, we've already started this next band here. So, you know, we have the first cycle, the second cycle, here's the third cycle. I mean, I think it's safe to say this is the fourth cycle.
+
+[09:25] I really don't think we are going to see a lower low in this market cycle. It's certainly possible. I don't think it's going to happen. I think we are in the fourth market cycle, and that's just where we are. But if we're not, then we'll just pivot our strategy accordingly.
+
+[09:48] One of the things you'll notice is there's obviously missing data points here. And that's because, you know, if you had bought at $20,000, you would yet to see a 2X ROI on your investment. If you had bought at $10,000, you would also not be seeing a 2X ROI. The only way you would have seen a 2X ROI so far is if you had bought at $7,000, either over here or...
+
+[10:13] On the way up over here, if you bought a 7,000 and maybe you could have sold it around 14,000, you could have seen a 2x ROI. And you can see that your ROI time, you know, would not have been necessarily that long. I mean, just, you know, 20, 30 days or so. It's hard to tell exactly, but maybe, you know, just over a month. I would say around just over a month or two. And you could have seen a 2x in the short term. So.
+
+[10:41] So ultimately what we're going to see at some point, assuming Bitcoin gets to 40,000, then this data here would then have a data point corresponding to a 2XRI. And it probably is going to be, you know, I mean if we follow this pattern, I mean this one, let's say so 200, 300, 400, 500, 600, 700, you know around 600 or 700 days. This one is around 1,000 days or so.
+
+[11:08] We would expect the next one would be over 1,000 days from when this occurred. It might be 1,200 days. It might be 1,400 days. It's hard to say exactly what it is. But I can tell you one thing. This is another piece of evidence right here that does not support a four-year cycle. So, I mean, I honestly, you know, the more and more that, you know, I think about it and look at what the data says,
+
+[11:35] I feel like the more dubious a four-year cycle becomes because it's not what the data shows. It doesn't show a four-year cycle. There was a period of four years between the 2013 and the 2017 bull markets and the mania phases, but there wasn't a four-year cycle before that. It's not like we could say they go back in time from 2013 and then look at 2009, right when Bitcoin was just...
+
+[12:04] brand spanking new and look at, say, a bull market then. We saw a bull market in, you know, in this region over here in 2011, but that certainly wasn't four years before what we saw in 2013. So, you know, for me, I'm going about my strategy assuming it's not a four-year cycle. And as I've said before, you know, I always thought 2019 was going to be a great year to accumulate.
+
+[12:34] 2020, I also think, is going to be a great year to accumulate. And if you're okay looking back, like let's say we get to say 2021, 2022, and you're okay looking back and looking at the areas where you dollar cost average in 2019 and 2020, it'll be nice to see. And each of those days, you're not worried about what the price is doing. All you're worried about is every time you invest, you just want to get the most Bitcoin for your dollar.
+
+[13:02] That's all you want, that's all you care about at that time, okay? So I would say, you know, 2019 has been a great investment time. 2020, I think, is also going to be a good time. It doesn't mean that your short-term ROI is going to be good, but I think it's a good long-term investment strategy. Now, now that we've kind of, like, you know, gone through all of this, I want to show what, say, like a 4x ROI would look like. So the time to do a 4x is in the red.
+
+## [13:18] Higher ROI return analysis
+
+[13:30] Now you can see that it, you know, you can see how it's really becoming a lot flatter over here. It's still fairly vertical over here. And you can see that these three single bands over here that would have, say, 2X your ROI, 2X your ROI, or you would have seen a 2X on your ROI in these three distinct bands, now it just becomes one band.
+
+[13:53] because it would have been a smooth transition from, say, the earlier you bought, you would have seen your 4x sooner, and so on and so forth. And then, you know, you have these continued bands over here, and then now we have this one over here. And you can see again that we have not really had one yet for our fourth cycle, but you can see that there was a period, you know, over here,
+
+[14:20] Had you bought Bitcoin at around, you know, around $3,100, that range, which we were not there very long, but had you bought it, say, around $3,100 to $3,400 or so, then you could have seen a 4X ROI in the short term. You would have seen that 4X ROI.
+
+[14:38] And if you've seen my videos in the past, I mean, buying when Bitcoin hits that 200-week moving average has historically been one of the best times to buy. And it also corresponds to the lowest risk level to buy according to that video that I put out. So buying at that point is typically a great strategy. And had you done it...
+
+[14:59] at the 200-week moving average, you would have seen a 4X ROI in the short term. Now, many of you may be wondering, if you're not familiar with the charts, where is the 200-week moving average right now? Well, it's around $5,000. So keep that in the back of your mind. You know, Bitcoin's just over $77,000 right now. If we were to drop to $5,000, that would be the 200-week moving average. Now, I'm not saying we can't go below it.
+
+[15:23] I'm just saying that so far in the history of Bitcoin, we've never closed below it. We've maybe seen wits below it, but we've never closed below the 200-week moving average. So keep an eye out for that. If you see it going to that point, that's probably when a lot of buys are going to be triggered is at the 200-week moving average. So let's load on the 6x. So this would have been a 6x. So you can see it even becomes more clear. So, I mean, we have these very distinct bands where you would see 6x times on your ROI.
+
+[15:52] And, you know, they're getting further and further spaced out, okay? And we have not been, we have not started those bands in our current cycle. In order for us to get there, we would need to get to around, you know, between $18,000 and $19,000 before this price action over here, if you had bought there, you could have seen a 6X ROI, okay? An 8X ROI is in the purple.
+
+[16:21] Same thing. 10x is in the blue. And then we have 20x here. This next here. And you can see that these bands are becoming much clearer. You know, they just have a single band for each market cycle. Not quite. We're not quite to a single band per market cycle. But we're getting close. Oh, 50x. And 100x. Now, it's hard to see these last ones. So admittedly, let's just jump into the 100x ROI.
+
+## [16:49] Analyzing 100x return data
+
+[16:49] So, you can see, first market cycle, 100X ROI would have come if you had bought at the beginning of the market cycle. The next one, if you had bought at the peak, it would have taken much longer. But, you would have been looking at a couple years before you would have seen, or excuse me, sorry, it would have been up here. So you would have been looking at
+
+[17:14] um over a thousand days because i mean this price here was around two hundred dollars back in 2011 and we didn't get to say twenty thousand dollars until um or sorry this is not two hundred dollars this is twenty dollars so this would have been twenty dollars um or thirty dollars i should say so then a 100x roi would be um three thousand dollars and we didn't get to three thousand dollars until um way over here
+
+[17:43] So you would have to wait a very long time to see 100x had you bought at this point, which would have corresponded up here. But if you had bought it at the beginning of the market cycle, you would have seen that 100x much sooner. It would have corresponded to maybe a range between, say, 200 to maybe 400 days or so. Then we get into the next phase, and the time to 100x ROI would have basically been around to, you know,
+
+[18:12] two, three years. It's, you know, it's hard to see exactly, but at around two to three years, you would have seen 100x ROI. And then, you know, if you wait, if you don't invest in this period because you're too afraid that Bitcoin's going to zero, and then you only invest once you really start seeing it moving up, then the time to 100x your return goes up significantly.
+
+[18:37] I mean, it goes up just waiting from here to here. You know, you're talking about going up from, say, a couple years maybe to three or four years. And that would only have been waiting a few months to make your purchase. So it kind of makes things a little bit clearer when you think about it like that. Now, you know, so now we're at the point where... So this here corresponds to...
+
+[19:05] um a thousand dollars and you know at least for for um for bitcoin clearly it's never it to do 100x on your on your investment it would take you um you know it would take you over over 100 or take you to 100 000 and clearly we haven't gotten there bitcoin has not gotten to 100 000 ergo you you would not have seen 100x or 100x on your roi had you bought here now
+
+[19:34] Had you bought over here at this capitulation candle, which corresponded to the 200-week moving average, you would have been buying at around $200. And what do you notice? You see one data point, one data point right here, where you would have seen 100x on your investment because you could have bought at $200, and then in the next peak here, you could have sold it for around $20,000.
+
+[20:02] I think this exact price was maybe like in the 170s, 180s, something like that. And so you could have sold it right before 20,000 because we didn't actually really make it to 20,000. We made it like just south of 20,000. But what does that mean? That means in the future, you can imagine several years out into the future.
+
+[20:21] If Bitcoin were ever able to get to $300,000, which I really don't think would happen in the next market cycle that I would anticipate happening in, say, 2022 or something like that. But maybe it'll happen in the market cycle after it. And if it does, if you're cashing out, let's say, $300,000, you would have seen a 300X return on your investment.
+
+[20:48] Obviously, if you had bought at that 200-week moving average, again, okay?
+
+[20:53] So, and some of you may be noting, you know, this looks kind of weird because it looks like we're going to this point here, and we know we never reached $100,000, but if you just draw a line on this, this corresponds to buying at around $200, so you would have 100xed your investment just by selling at around $20,000 way over here, and your time to do so would have been just north of 1,000 days.
+
+## [21:24] Patreon and website updates
+
+[21:20] Okay. So let me back out of this for a second. And I just want to do a couple of things. So one of the things I've noticed is that a lot of people, you know, they look at these graphs and then they say, hey, can you do this for this coin and this coin? And I try to do as many as I can. Most notably, I probably look at Ethereum.
+
+[21:44] the most just after Bitcoin, but there's a number of other coins that I've covered. But there's just some coins that, you know, I get so many requests I can't cover them all. So if you're really interested in any of the type of graphs that I put out, and you just absolutely want to see, you know, what's going on for a certain coin, you can join my Patreon.
+
+[22:09] And, you know, it's up to you. I really like just putting out, I do like putting out free content. But at the same time, I do have, you know, I do have a full-time job. And so this is more or less just a hobby. So if you really want to see certain types of content, you can join my Patreon. I have several different tiers on here. Five dollars, just five dollars a month.
+
+[22:32] is just kind of supporting the content I provide, and then I'll do some updates that only you guys can see. If you want to do $30 a month, there's a chat room that I just created, a Telegram chat room, and if you want to join that, then just once you've joined and you've signed up for that tier, just message me on here, and I'll give you that link, and I'll be a little bit more candid in that chat room than I would be in, say, just the general chat room. And then...
+
+[22:58] As I produce all of these charts, I'll also provide them for you to download if you choose. And so you don't have to constantly ask me, you know, where can I find this? Because sometimes I'll post them to Twitter, but I don't always post everything. And if you're looking for a specific graph, it's simple just to go into here and then just go download it. And then you can, you know, look at it at your own choosing.
+
+[23:21] And then I also have this one over here, which if you really want to correspond with me one-on-one, you can do that. And you can ask me questions. I won't give you specific information about when I'm buying and selling. There is another tier for that. But if you're just wanting, you know, corresponding with me, you have some basic questions, maybe you just need...
+
+[23:44] some general advice, you can sign up for that. And then this is where I will field requests for other coins. So let's just say there's, there's like these, there's this coin that you have, and you really just want to see some of these, some of these charts. Like maybe there's, you want to see a risk, a risk chart, or you want to see, maybe you want to see some type of logarithmic regression fit or something.
+
+[24:08] This is where you can ask for that. I can't get to it right away, maybe, but you can ask for one. Obviously, I'm not going to make, say, 10 charts for you every time you ask, but if you just ask for one, I'll make it, and then let's say a couple months later, you want to ask for a different one, I'll make it for you, and I'll send it to you, just so you have. Now, with that said, we are also working on a website.
+
+[24:37] with live updated charts of a lot of these metrics. So many people have been asking about this. Where can I look at these live? I want to be able to see these logarithmic regression bands live. I want to see risk stuff live. I want to see maybe what I'm showing in this video live. If you want to see it live, we are working on that. And we're going to, you know, we'll try to get it out when we can. It's not going to be out next week. Sometime early 2020 is when I anticipate launching it.
+
+[25:04] um and then and then it'll it'll probably launch with just bitcoin and then we'll slowly start adding other stuff so that is coming we're not going to have every graph that i publish since the beginning of me making these stuff that they're not all going to go on the website but you know some of the key ones that many people ask about i will be putting them live on on a website for you for you to view now
+
+## [25:30] Final visualization review
+
+[25:29] One more thing before you go, if you've made it this far, congratulations. I'm sure many people have already tuned out. But, you know, one of the ways we learn is not just by looking at stuff visually or just looking at a still image, but looking at a video of how we got there. So what this video is going to show, the price of Bitcoin and its doubling time in days. And you can watch it as the patterns emerge.
+
+[25:59] So we're just going to play it. And this is what it does. It goes through a band, it starts at the top, and then just slowly works its way down before it gets to a peak. And then once it peaks, it goes back up to a short-term high. And it just keeps repeating this over and over and over. And you can see here, it really filled out these quickly. And it takes longer to do these because the data points are more clustered together because the time to two extra ROI
+
+[26:28] is longer and longer. But you can see these bands being built out here. So you can see each time you see one come down, it stops at a peak. It stops at a peak. And here it stops again at a peak. It stops at this peak. Remember the black lines correspond to this axis. So that might be kind of confusing for some people.
+
+[26:57] And then this one stops at this peak. And here you can see we're getting flatter and flatter. So now we've gone through the first market cycle. We've gone through the second market cycle. And now we're getting into that third market cycle over here. And you can see that these are becoming flatter and flatter. And what this tells us is this fourth market cycle, the time is going to take longer.
+
+[27:27] it's going to take longer but it's just as simple as that and because it's going to take longer then the chances of it being a four-year cycle are very low um and you know i i will i will pretty much stand by that unless i'm proven wrong and the only way i'm going to be proven wrong is if we fast forward two years and we we hit the peak and then we start going into another bear market i really don't anticipate that happening though not not in two years
+
+[27:56] So again here, we are building out these bands and we're going down to another peak here. We went down to this peak here maybe, or maybe it was this one actually. And we're going down to each peak, and then now we're going down to the big peak. And then now, it's not doing anything because if you had bought over here, you would not be at a 2X ROI even if you had waited until the current day. Even if you had waited...
+
+[28:24] two years you still would not be at a 2x and now we're getting back into the point where you could have seen a 2x because over here you could have bought six or seven thousand dollars and then sold it over here at this short-term peak and you can see that you know we're filling out this band we have another band um corresponding to these you know these very short-term price movements over here and now we're done um we're well it's yeah it's still running but we're not seeing any more 2x rois because we haven't we're not you know we're at 7k right now
+
+[28:54] So it'll take a certain amount of time to get back up to 14k and then we'll start seeing more data points. And at some point we'll see the data points corresponding to these here get thrown in and they'll probably end up coming somewhere over a thousand if I had to guess. Maybe somewhere over here.
+
+[29:14] And ultimately you might see like a band, a band here, and then it'll just look something like that. So you would see this band, this peak band here, and then this band would correspond to say, you know, the second band or something. And then we would really start building out these other bands as we continue to move forward in time.
+
+[29:33] So I hope this video has been informative to you guys. Again, if you like the content, please subscribe to the channel. If you like the content a lot and you want to dive in deeper, check out my Patreon. That's in the description below as well. Alright, I think that's it for this video. Until next time, guys. Bye.

@@ -1,0 +1,106 @@
+---
+video_id: fDJ74zWuQgE
+title: "Ethereum: Historic price and ROI depending on day, month, quarter, and year"
+date: 2019-11-28
+url: https://www.youtube.com/watch?v=fDJ74zWuQgE
+duration_s: 978
+words: 2720
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to data analysis"
+  - "01:10 Daily buying trends"
+  - "02:48 Monthly and seasonal trends"
+  - "05:58 Quarterly and yearly outlooks"
+  - "07:43 Comparison with Bitcoin"
+  - "08:52 Risk and 90-day ROI"
+  - "12:10 Long-term outlook and conclusion"
+---
+
+## [00:00] Introduction to data analysis
+
+[00:00] Hey guys, thanks for jumping back into the Cryptoverse. Today we're going to go over Ethereum and some interesting statistics on it. I really debated making this video, but I think I'm going to go ahead and move forward with it so that you guys can at least see some of the stuff that I'm seeing and determine for yourself how useful it is. If you guys like this content, please subscribe to the channel, turn your notifications on, and like the video. I'd really appreciate that.
+
+[00:28] So what we're going to be talking about today are primarily, you know, decent times historically to get into Ethereum. And we're not looking at any type of indicators like 20-week moving averages of Bitcoin or anything like that. We're just looking at the raw Ethereum data and nothing else. So we're going to break it down into several categories. We're first going to look at, you know, day of the week. Is there a specific day of the week that tends to be better to buy Ethereum?
+
+[00:55] What about, you know, month of the year or the quarter of the year or the year itself? So we're going to look into some of the stuff. We're also going to look at some of the ROIs on these. I hope you guys enjoy this content. So the first thing we're going to start off with is just looking at the average buy-in price for Ethereum on a given day of the week. And actually, this data accounts for...
+
+## [01:10] Daily buying trends
+
+[01:22] the entire history of Ethereum. And so the reason it's so high is obviously because of, you know, the run-up, the huge run-up it had in 2017. And I mean, even this year, it's gotten up to around $300. So it's reasonable that the average would be around $200 or so buying on a Monday. So anyways, you can see that...
+
+[01:45] here's the x-axis we have monday through sunday and you know this is this is probably the the timetable that has the least effect on on your buy-in price because you can see that you know whether you buy in on a monday through sunday you're basically your average buy-in price of the last four to five years that ethereum has been around would just be um or the last four years would just be
+
+[02:11] between $203 and a little over $207. So not really a huge difference on what day of the week you're buying. Not to mention the fact that the standard deviations on these would actually be enormous. So for that reason, I don't really think you can take statistically anything from this figure. Some of you guys might note that typically Thursdays and Fridays have been lower.
+
+## [02:48] Monthly and seasonal trends
+
+[02:40] But again, I don't think it's statistically significant of a result. Now if we move into the month of the year. So I've talked before about how a lot of times if you're buying Ethereum near the end of the year, it ends up working out better than if you had bought it, say, in the middle of the year. And a lot of times, I think if you bought Ethereum in every...
+
+[03:09] quarter four of every year and sold it sometime in the next six months, you would have seen a several X multiplier on your investment. That doesn't mean it's going to happen this time, obviously. I mean, obviously things can change. But just historically, that's what's happened. So, I mean, it's kind of interesting. So your average buy-in price in January is obviously really high. We're including, you know, the run-up to $1,400 in 2017. But really what's interesting is just...
+
+[03:37] You know, the middle of the year, there's a spike. And we even saw this this year, too, with a run-up from, you know, all the way down at $180 up to around $280. So the average buy-in price since Ethereum has existed, if you are buying in the month of June, is around $280. However, since inception, the average buy-in price in, say, September through November is only around $140. So it's literally half.
+
+[04:07] of that as if you had bought in, say, the middle of the year. And the funny thing is, is while that trend is showing on this macro level, I mean, many of us have experienced this ourselves this year, you know, with Ethereum going up to around $300 in the middle of the year and, you know, dropping by almost 50% since that time. And, I mean, you can see that this...
+
+[04:34] This trend has not only taken place this year, but it's also taken place other years as well. So this, to me, is somewhat interesting. It's one of the reasons why I typically will start getting more Ethereum at the end of the year. Maybe you could easily argue, and I'm sure some of you will, that there's no reason to...
+
+[04:58] to use this because, you know, you can say that the past doesn't predict the future. And, you know, as I've always said, I would agree. But just given on the data that I had to go with, I like to use it to make informed decisions. And if it works out, it works out. And if it doesn't, it doesn't. But if it does work out, then it's nice because I can come back and say, well, I mean, you know, it's what the data told me. I mean, this really isn't technical. This isn't really TA.
+
+[05:24] as far as many of you guys would consider it. I mean, this is data science in a sense. I saw someone say that in the comments. I mean, it's true. I'm not just pulling up the RSI and the EMA or anything like that. I mean, sometimes I might, but that's typically not what we do here. But I think this is a very interesting graph. So just kind of put that in your back pocket as yet an additional tool.
+
+## [05:58] Quarterly and yearly outlooks
+
+[05:52] to managing your Ethereum portfolio. Not that any of this is financial advice. Now, a similar thing is on the quarter scale, if you had bought in, say, the first quarter of the year, then your average buying price essentially just monotonically decreases throughout the year.
+
+[06:14] on a quarter time frame. So up here in quarter one, your average buy-in price is nearing $2.60. Down here in quarter four, your average buy-in price is nearing $1.60. So it's literally about $100 difference depending on what time of the year you decide to purchase Ethereum. And really, I mean, actually, I mean, Ethereum is around this price currently. So, you know, I think for me, these things are interesting. I like to use them to guide when I buy Ethereum. Now,
+
+[06:42] If we look on the yearly time frame, it's interesting, because more or less what it tells us is the earlier you buy Ethereum, the better, in a sense. Here we have a dip down between 2018 and 2019, and of course we know this is the case. The average buy-in price in 2018 was several hundred dollars, and in 2019 the average buy-in price is a little less than $200.
+
+[07:09] But still, typically, the earlier in terms of the year you get in is better. So to recap, if you wanted to take this data as statistically significant, which is by no means not, you would theoretically want to be buying Ethereum on Thursdays or Fridays in the fourth quarter as early of a year as you could have done it.
+
+## [07:43] Comparison with Bitcoin
+
+[07:38] 2018 is more or less what you would have wanted to do. Now, you know, we see this type of curve, but we've seen these curves. I mean, I guess I haven't made this video for Bitcoin yet, but I'll make it at some point. But here it is for Bitcoin. You know, if you were to just look at the average buying price for Bitcoin since inception, note that these are logarithmic scales. I mean, you know, Bitcoin does this...
+
+[08:03] does similar things, you know, it increases, and then it has a year where it kind of cuts back, and it's almost even at the same slope that Ethereum is cut back. But then, you know, Bitcoin went on to then make this buy-in price of a few hundred dollars look like, you know, pennies on the dollar compared to what the average buy-in price is today, where we're at, you know, several thousand dollars.
+
+[08:30] So, you know, this trend has existed for Bitcoin, a very similar trend, and it ultimately went on, you know, to make this essentially look like nothing. Not to say that Ethereum has to do that, but it's just one more thing we can look at when managing our portfolio. Now, I wanted to show, I want to go, I want to, so here we have buy-in prices, but what's your average ROI on those?
+
+## [08:52] Risk and 90-day ROI
+
+[09:00] Let's say you wanted to open a short-term position in Ethereum and then sell it 90 days later. So you want to sell three months later. You're sticking to your guns. You're like, I don't care about long-term momentum shifts in the market. I need to get in and get out. Well, if you did that, you know.
+
+[09:18] I wanted to show on here how large these standard deviations are. And the reason is because of how much the price fluctuates. If we were to look at other, you know, more stable assets, these standard deviations would be much better. But I just want to highlight how, you know, statistically, say, significant or insignificant for that matter.
+
+[09:37] some of these things can be. So you can see the standard deviation on these ROIs, depending on when you buy, are quite high. I mean, here it's basically 3 plus or minus, you know, 3 in a sense. So there's a huge level of volatility on a 90-day ROI, average 90-day ROI on Ethereum. But the funny thing is, if you were to buy Ethereum in, say, June, July, or August,
+
+[10:06] The standard deviation on it is really not that high. I mean, more or less, your average ROI, if you had ever bought in June, July, or August, on average, for the last, say, four years, you would have basically been breaking even. So if you bought in June and sold in September, bought in July, sold in October, clearly it's not, you know, it's...
+
+[10:29] Clearly, you can look at any given year and say, oh, I would have made money or I would have lost money, depending on exactly what day it was or what year it was. But on average, you would more or less be breaking even because your ROI would be around 1. It's really these, you know, like the ends of the year, the edges, you know, the January, February, March, and October, November, December.
+
+[10:59] a really good 90-day return on your investment, around, say, 3 or 4x, but you're also risking a lot. And, you know, you could end up seeing, you know, a very small return on your investment, potentially losing money in a 90-day time frame, which obviously we know that you can lose money in 90 days in crypto. That's nothing new. But just looking at, say, the risks of when you're putting money into Ethereum, what might you expect that risk to be?
+
+[11:28] just based on historical data. Not that that means it's necessarily predictive. Well, so that's the standard deviation. If we take the standard error, so this is dividing it by the square root of the sample size, and you can see, I mean, the error bars get fairly tiny. Or they're not error, I mean, they're, yeah, they're error bars, but it's not of the standard deviation. But this is just more or less to show you, you know.
+
+[11:53] the different levels of risk associated with your average 90-day ROI. And I definitely would not suggest anyone buy Ethereum and plan to have to sell it 90 days later because there's a good chance you're going to cash out at a loss. But if we look at, say, the yearly ROI, so if you were to buy Ethereum on a given month and then you just had to sell it a month or a year later, you had to sell it a year later,
+
+## [12:10] Long-term outlook and conclusion
+
+[12:21] the average over the entire lifetime of Ethereum would be you're doing quite well. Now, that's not necessarily the case between, say, 2018 and 2019, but remember, Bitcoin had one of those pullback years as well.
+
+[12:39] So all assets, or a lot of cryptocurrency assets have these pullbacks. I mean, you know, Bitcoin has it, Ethereum has it, Litecoin has it. There's plenty of other coins that have these years where there's a decent pullback. But it doesn't mean it's dead. It doesn't mean it can't keep going. So if we go back here and we look, you can see that the average one-year ROI, keeping in mind that the standard deviation on these things would be astronomically, they would just be enormous.
+
+[13:09] In June, you know, buying sometime in the middle of the year, your average one-year ROI, so having to sell it one year later, would be a 5x if you were to take the average of all the data. But again, buying on the ends of the year, so either in, say, January and February and November and December, your average return would have been 10 to 30x if you had just...
+
+[13:39] bought it a year and then sold it a year later. Now, clearly, some of you are, I'm sure, rolling your eyes at some of this stuff just because, you know, these bull runs can give you huge RLIs, which are going to really outweigh what might be happening other years. But I still think looking at this data in this light,
+
+[14:04] is useful for some people. And if it's not, then I don't need to make these, and I cannot make these videos on this type of stuff. I can focus on other things. But I would like to know in the comments if you guys find this useful. And if not, I can easily pivot to other things. And if you do find this useful, then I can certainly do it for other coins to see how other coins, say, stack up and how they behave.
+
+[14:33] And then we could compare them to, say, Ethereum and see how they compare. Do they all look the same? Do certain coins tend to do better in the middle of the year than the end of the year? I know people typically like to refer to it as alt-season. But if you really look at a lot of altcoins, there are some that...
+
+[14:52] kind of do their own thing. Not a lot of them. And a lot of the ones that are doing their own thing are newer coins. So they're introduced into the system, into this ecosystem of cryptocurrency. And they're just trying to find their valuation. And that can take a lot of time. And so for a while, they might not really be that dependent on what, say, Bitcoin is doing. But eventually, assuming they really get integrated into...
+
+[15:18] into the cryptocurrency ecosystem and they kind of find their fair valuation at some point, their speculative valuation, then they will become more prone to those moves by Bitcoin. But I'm sure many of you guys saw various coins just seeing really ridiculous gains this year and other times when Bitcoin wasn't really doing a whole lot. It does happen. It typically happens to newer coins.
+
+[15:47] So I think that's it for this video. Again, let me know what you guys think of this. I won't be offended if this isn't really that useful for you guys, but I just wanted to throw it out there. I'm more or less throwing a lot of different types of analysis that I do, just kind of throwing it out there and seeing what sticks, seeing what you guys like the most, and trying to run with that. So remember, please subscribe to the channel, and let me know what you guys think in the comments below. Bye.

@@ -1,0 +1,218 @@
+---
+video_id: cZYuHTut-8I
+title: "The Yield Curve & Recessions"
+date: 2023-10-06
+url: https://www.youtube.com/watch?v=cZYuHTut-8I
+duration_s: 2344
+words: 7230
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction"
+  - "00:52 Understanding the yield curve"
+  - "04:28 Yield curve inversion data"
+  - "06:43 Recession prediction history"
+  - "10:53 Bull and bear steepening"
+  - "15:06 Current bare steepener"
+  - "18:07 Historical recession analysis"
+  - "24:00 S&P 500 performance metrics"
+  - "27:26 Economic indicators analysis"
+  - "32:33 Money supply and recession"
+  - "35:31 Conclusion and outlook"
+---
+
+## [00:00] Introduction
+
+[00:00] Hey everyone, thanks for jumping back into the macroverse. Today, we're going to talk about the treasury yield curve and recessions. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out Into the Cryptoverse Premium at intothecryptoverse.com. Link is in the description below. And if you sign up, you of course get access to charts like the one that you see here and some of the ones that we'll talk about as well in this video.
+
+[00:26] Now, the yield curve is something that we've gone over a number of times. But in this video, I want to pay a little bit more closer attention to some of the details of what's actually going on. Because it's easy to gloss over it in videos specifically about the equity market or if we're tying it into crypto. But in this video, I just want to look very, very closely at the yield curve and the implications of the movements going on right now. Okay?
+
+## [00:52] Understanding the yield curve
+
+[00:52] So this is what the yield curve looks like right now. And if you're unfamiliar with the yield curve, you should know that the way that it looks right now is not how it normally looks. And fundamentally, we can understand why, right? The short end of the curve, so like one month, two months, three months, you're actually getting higher annualized yields than you are at the long end of the curve. Again, these are annualized yields.
+
+[01:17] So, you know, for holding it one month, it would be, you know, five and a half percent annualized, right? Not in that single month, just to be clear. But fundamentally, in normal times and healthy economic times, you would expect that longer dated treasuries, like five years, would provide a higher yield than some of the shorter dated treasuries, like one month and two months. It's like when you...
+
+[01:44] So let's imagine you're sort of in the cryptoverse and you're locking something up for a certain amount of time, right? The longer you lock it up for, the higher yield you would ultimately expect to get because you're essentially tying your cash up for longer. Therefore, the idea is you want a higher rate. You want a higher rate to attract you to locking your money up for a longer period of time.
+
+[02:10] This is what you would expect, right? This is what the yield curve normally looks like. This is what it looked like in 2016. This is 2017 and 2018. Perhaps a useful exercise would be to go back to 1990 and just play it for you so you can see, and you can see it's going across the years up here. Watch what happens when we get close to the 2001 recession. Inversion, uninversion. Watch what happens when we get close to the 2007 recession. Inversion, uninversion.
+
+[02:36] recession, right? And then normal, pretty normal looking yield curve for the better part of a decade. And then over here, we of course got the 2020 recession, very quick inversion, uninversion. And now again, we are looking at an inverted yield curve. Okay. So the inverted yield curve right now is not something that we would see in normal.
+
+[02:58] normal times, right? When the economy is healthy, this is not something you would normally see. Now, it might feel like this is the new normal because it's been inverted for a while. But in the grand scheme of history, or at least the history that we have here, looking at the yield curve going back to 1990, we didn't really see a lot of time where the yield curve was actually inverted, right? It looks like this most of the time where it's, you know, the longer dated treasuries provide a higher yield. So then the reason why we talk about this
+
+[03:27] the yield curve is because historically, it is often a predictor of recessions, right? It has a fairly good track record, you know, maybe not perfect, but it's a fairly good track record. And what it tells you, essentially, is when we have an inverted yield curve, it tells you
+
+[03:50] or at least my interpretation, right, is that the economy is sick in some way. It doesn't tell you exactly what's going to potentially kick off a recession, but it tells you it's sick. And, you know, if we keep going along this route long enough, it will likely push us into a recession, just like it did, you know, last business cycle and the business cycle before that and the business cycle before that and so on and so forth. Okay. So what's interesting, though, is if you rewind the clock just a little bit, you will notice a fundamental change. So look at the short term.
+
+## [04:28] Yield curve inversion data
+
+[04:20] About 5.5% or so. Look at the longer term. You're looking at about 4.7% for, say, the 10-year. The 30-year is about 4.9%. But look where it was back in June. The short end of the curve is relatively unchanged, right? Still around that 5.5%. But the long end of the curve was all the way down here at 3.5%. So over the last few months, the long end of the curve has shifted up considerably.
+
+[04:50] from about 3.5% to over 4.5%, right? So because of this, because the short end of the curve hasn't really adjusted anywhere, right? It's still sitting at about 5.5%, which makes sense because that is...
+
+[05:05] That is essentially the Fed funds rate, right? The rate that the Fed has interest rate, the Fed funds rate out right now is 5.5%. So it makes sense for the short end of the curve to be around that level, unless the markets are expecting the Fed to really start to cut or...
+
+[05:22] or to increase anytime soon. But the market is not currently expecting that, right? The market, as of right now, expects the Fed to sort of hold at these levels for at least a few months. And that's why the short end of the curve is more or less just at the Fed Fund's target rate. But because of the fact that the long end of the curve has moved up, the spread between the short end of the curve and the long end of the curve has narrowed.
+
+[05:52] Right. So let's take the three month and the 10 year. I think two of the more popular ones to look at are the three month and the 10 year spread and the two year and the 10 year spread. Some people prefer one over the other. I tend to prefer the three month and the 10 year over the two year and the 10 year. I think the three months 10 year has a bit better maybe.
+
+[06:12] a bit better track record, maybe a little bit more predictive over the two-year and the 10-year. But that's just my own personal preference. You could come up with reasons perhaps why the two-year, 10-year is better. But when you look at the spread between the three-month and the 10-year, this is what it looks like. And this goes all the way back to 1962. So you can look at periods where we had an inverted yield curve, right? And we're going to talk about the track record here of the three-month and the 10-year yield.
+
+## [06:43] Recession prediction history
+
+[06:42] Right now, you can see that it's inverted. And why do we know it's inverted? It's because it's below zero. When it goes below zero, it means the short end of the curve is offering up a higher yield than the longer the curve you're comparing it to, right? So it went below zero back in October of 2022. So it's been about one year. It's been about one year since the three-month and the 10-year inverted. But you can see that there is potentially
+
+[07:12] an un-inversion process going on right now. Now, it's too early to say if this move will lead to the immediate un-inversion. There are prior examples like in 1976 or so where we moved up some, but then we just sort of came right back down and we did not get that inversion right away or the un-inversion right away. So we must be aware that something like that could happen as well and that you don't necessarily see the un-inversion immediately. And why would that be? Well, again, during periods of high inflation,
+
+[07:42] The reaction function by the Federal Reserve can often be quite different than what it is during periods of low inflation. It's like when this part of the cycle started back in early 2022 and the S&P started to show weakness, a lot of people did not think that the Fed would go anywhere near the rates that they're at today.
+
+[08:04] right we said back then we would likely go to five and a half percent potentially for the terminal rate even though back then it was seen as absurd an absurd idea
+
+[08:13] That is where we went. And the reason we went there is because the reaction function by the Fed during periods of high inflation is very different than what it's been for the last 40 years. So a lot of us, including myself, we haven't really lived through periods of high inflation other than the period we're currently in right now. So in order to understand the reaction function by the Fed, we have to look at the context of history to say, all right, well, what does the Fed normally do when we have inflation this high? And to do that, you'd have to go back to the 1970s or you'd have to go back to the 1940s.
+
+[08:42] What you'll see is that time and time again, anytime there is an inversion of the three month of the 10 year yield, it leads to a recession, right? It happened in 2019 and 2020. You might argue that the pandemic sort of forced that recession in. I'm not going to get in an argument about that. I see the arguments for both sides. The point is to say that we had an inverted yield curve and we had a recession.
+
+[09:09] Right. There's always going to be a narrative we can put forward to, you know, put forward to sort of explain why. And had we not had the pandemic, it's always possible that maybe we wouldn't have a recession or perhaps there would have been some other event that would have pushed us into a recession. So there's no way to know. Right. So it's kind of pointless to spend a lot of time debating about it. It's just it's there's no way to know. If you go back to the prior business cycle, we had an inversion. Upon the inversion, we had a recession. The cycle before that, we had an inversion. Upon the inversion, we had a recession.
+
+[09:39] Same thing in 1990, right? We had an inversion in 89 and then a recession in 1990.
+
+[09:45] And then if you go back to the 80s, you can see we had inversions and recessions. Back over here in the 80s, the recessions occurred before the un-inversion of the yield curve. And again, the reason is because Volcker came in and said, all right, we got to do what we got to do to squash inflation. And basically, they induced two recessions back to back to basically kill off inflation or at least high inflation once and for all after we just spent a decade dealing with it. So 1970s, you can see.
+
+[10:15] Inverted yield curve, recession. Inverted yield curve, recession. Both of which the recession occurred before the uninversion of the yield curve. And this is why I've said before, right? Like, in recent history, the recession normally occurs after the uninversion of the yield curve. But we know that in periods of high inflation, the recession could occur while the yield curve is still inverted. And the reason being that the Fed's reaction function is a lot different. And they might not be as quick to pivot.
+
+## [10:53] Bull and bear steepening
+
+[10:44] as they have for the last few business cycles, just simply because inflation is more of a factor this business cycle than it was for the last few business cycles. But there is a nuance to the potential uninversion process going on right now. Again, we don't know if this move here is going to immediately lead to the uninversion or not. But the key thing to note is there's two ways that the spread sort of typically...
+
+[11:12] You can have bear steepeners or you can have bull steepeners. So a bull steepener is what's not happening right now. So a bull steepener is when the spread is decreasing because the short end of the curve is going down. So to give you an example of what I mean, let's perhaps go back to 2007.
+
+[11:38] and what you'll see here is look at look at where the treasury yield curve is here 5.2 percent down here it's at 4.7 now let's go forward a little bit right we just barely moved forward and you can see that the short end of the curve started to drop right now it's down at 4.8 percent 4.8 percent right five percent five percent five percent whereas just a few months before
+
+[12:02] the short end of the curve was, you know, above, at least earlier, the one month was at like 5.2%, and these were above 5%. But then as you go forward, the short end starts to really drop. And, you know, just a few months later, you can see the short end of the curve is now between 3% to 4%, right? The long end of the curve is still around 5%. So let's roll it back again. Inverted yield curve here. Sorry, let me, inverted yield curve here, where the long end of the curve is between 4% to 5%. This is in March of 2007.
+
+[12:32] Short end, about 5 to 5.2. Long end, you know, 4.5, approximately, 4.5 or so. That was in March. Now go to November. You have the long end of the curve at around 5%, so it sort of moved up a little, but the short end of the curve has dropped considerably, right, down to around 4%. So what happened? We had an inverted yield curve.
+
+[13:01] We saw the uninversion process take place, but it was because the short end of the curve went down, right? The shorter duration treasuries went down. They went down because the bond market started to sniff out a Fed pivot, right? And if the Fed's going to pivot, right, if they're going to lower rates, then you're not going to get high. You're not going to see those same short-term rates, right? So if rates are at 5%,
+
+[13:31] but then the bond market now thinks, oh, well, the Fed broke something, they're going to have to cut rates, then the short end of the curve will start to go down, right? The short end of the curve, the yields will go down because they're expecting the Fed's going to pivot and therefore it goes down. That is known as a bull steepener. One of the reasons I believe it's, and I could be wrong about this, but one of the reasons I think it's called a bull steepener, if memory serves me correct, is that
+
+[13:59] It's seen like as if the Fed is cutting interest rates, then it's seen as bullish for the economy. Now, in the short term, it might not be bullish for the stock market, because oftentimes after a Fed pivot, that's where you see significant losses in the stock market. But the reason for that is because it normally takes the Fed breaking something to induce a pivot in the first place, right? They have to break something first. Like, I mean, what are the chances that Powell just comes out next week and says, hey, guys, we're going to cut rates? You know, if everything is fine.
+
+[14:29] And we still have inflation at 3% to 4%. That's not very likely going to happen. It could happen if they broke something and the S&P was starting to drop considerably. And then it can still drop until close to the last rate cut. But it's called a bull steepener, I believe, because it implies that, OK, we have lower interest rates coming. And therefore, it's bullish for the economy. In the short term, it might not be bullish for the stock market. But over a longer time period,
+
+## [15:06] Current bare steepener
+
+[14:59] Shorter or lower interest rates are bullish for the economy because the cost to borrow goes down. But what we're seeing right now is not a bull steepener. We're seeing a bear steepener. A bear steepener is when the long end of the curve goes up and the short end of the curve could be staying flat. The spread is narrowing because the long end of the curve is moving.
+
+[15:27] not the short end of the curve. The short end of the curve is staying relatively constant, right? I mean, we're at 5.5% now, and the short end of the curve was also around 5.5% back in June, right? The long end of the curve back in June was 3.5%. Now the long end of the curve is near 4.5% to 5%. So this is known as a bear steepener. So it's different. And the reason it's called a bear steepener is because the long end of the curve is going up.
+
+[15:55] right? So it's basically saying, okay, well, the cost to borrow is going to go higher. That doesn't mean that the long end of the curve on its own will lead to the uninversion of the yield curve, although it's possible. It's possible that something like that could occur. If the long end of the yield curve were to go, say, up above 5.5%, then this would uninvert, right? If it were to go above 5.5%, then we would see the uninversion of the yield curve.
+
+[16:21] There's a counterpoint though as well. And that is that as businesses start to recognize that longer term treasuries, the rates are going up and they start to think, okay, well, the cost to borrow is going to be higher for longer. What they might do to prepare for that is to start to cut costs, right? To try to reduce expenses because they can see that we're going into sort of a new, you know, sort of a new paradigm or
+
+[16:50] sort of a new normal, if you will, in terms of interest rates. That can then lead these businesses to cut expenses. But if they do that, that could lead to a slowdown in the economy. And if we get a slowdown in the economy, that could lead to a recession. And if it leads to a recession, then what happens is the short end of the curve goes down because the Fed starts to cut to combat all the damage they've done, right? So all the damage they've done.
+
+[17:18] over, you know, however long period of time, however long they've been raising rates, they seek to undo some of it by going back to a little bit looser monetary policy, sort of stimulate again, and maybe going, you know, back to QE as well. But that's not, again, we're not seeing that yet. Right now, we're seeing the long end of the curve, we've been watching it go up, where the short end of the curve has stayed flat. So this is known as a bear steepener, not a bull steepener. A bull steepener
+
+[17:47] would occur if at some point later on, the short end of the curve goes down, leading to the uninversion process. And the reason it would be called a bull steepener again is because lower interest rates would imply that it's long term, you know, it's more so bullish for the economy, even if the stock market disagrees in the short term. Okay. So that I think is an important nuance to what's going on right now with the yield curve. I would like to point out a few different things here.
+
+## [18:07] Historical recession analysis
+
+[18:17] You can see that it has a pretty good track record, right? Inversion, recession, inversion, recession, right? It happens quite frequently. You can look and there's a period in 1998 where we saw an inversion and then we didn't really get an immediate recession. But this inversion did not really last that long, right? And you're literally talking about just a blip below it and then it was just right back above it. The other time where you might note that a recession did not occur was back in...
+
+[18:45] at least not immediately, it was back in 1966, right? So we had an inverted yield curve over here in 1966, it inverted in September, and then it uninverted. So this was September of 1966, and then it uninverted in January of 1967. So it was just a few months, right? It wasn't very long. And we did not get an immediate recession.
+
+[19:08] What's interesting is even though we did not get an immediate recession, we still ended up putting in a new low the following business cycle. And then we put in another new low, the business cycle after that. So even in the case where it did not lead to an immediate recession, we still eventually got new lows, right? And also I would point out that the inversion over here was what? Negative. It wasn't as bad, right? Negative 0.42% or so.
+
+[19:35] the inversion over here has been a lot more severe, right? You know, negative 1.89% or so, right? So it's a lot more inverted today than it really ever was back in 1966. So when you look at this chart, it's always important to note that the uninversion process and after the uninversion process, that is where the recession risk is the highest, right? And if you think about it, you know, a lot of people, they look at the yield curve and they say, well, it means recession now.
+
+[20:05] Once you see the inversion of the yield curve, right? So like think back to October of 2022, when we got the inversion of the yield curve, or at least the three months of the 10 year, it leads a lot of people to say, well, that means recession now. But it doesn't normally mean that, right? I mean, normally when you get the inversion of it, it doesn't mean recession now. It means recession later, you know, potentially after the un-inversion or during the un-inversion process. During the inversion process, it typically does not mean recession now. And it didn't mean that this time either.
+
+[20:34] So I think the hard part is that, and Powell has said this himself, right? I mean, interest rates, they sort of induce long and variable lag. So we don't exactly know, you know, how long it takes or how, you know, how it filters to the economy exactly. But the issue is that we get all these interest rate hikes and then nothing happens. And then...
+
+[20:57] people sort of feel this false sense of security, like, all right, well, we survived the rate hikes, right? We're at five and a half percent and nothing bad has happened, right? The S&P is still at 4,200 and, you know, we can all just go on our merry way. And then what happens normally is then we then go into a recession, right? And so that is sort of the thing that we have to consider is that this is a common occurrence, right? It doesn't, you know, when you get the inversion, it doesn't always...
+
+[21:26] mean recession now, right? Look at this. This was inversion in July 2006, uninversion May or June of 2007. So you're talking about a year. And then the recession didn't occur until November of 2007. So it's a process, right? It's a pretty long process. If you were to look at the spread on the two-year and the 10-year, you'll see a very similar story, right? Inversion, recession, inversion. This was a very, very small inversion here, but inversion nonetheless, right? But inversion, recession, inversion, recession.
+
+[21:56] you know, inversion before the dot-com recession, so on and so forth, right? 1989, inversion, recession. 1979, inversion, recession in 1980. 1981, right? Inversion, recession. So a lot of people, you know, especially, you know, people that are millennials, right? We haven't really experienced the full business cycle.
+
+[22:20] I mean, that's just how it is. You know, it's not our fault necessarily. I mean, you know, our biggest, as I said in the last video, our biggest mistake was that a lot of us were only 10 years old when the dot-com crash occurred. So we weren't able to take advantage of those really cheap stock prices, you know. Or, you know, we weren't able to buy a house during the financial crisis because we were still in high school, right? We haven't really experienced a full business cycle, have we?
+
+[22:49] When you look at this chart, can you say we really have? I mean, yeah, we did have the, you know, what happened in 2020. But when's the last time the two-year and the 10-year was inverted, you know, for a sustained period of time? The financial crisis. That was, you know, you're talking about 15 years ago. 15 years ago. It's a long time. I can tell who my audience is on YouTube. It shows me the statistics. And I know a lot of us, a lot of us, we're not.
+
+[23:20] You know, we were not adults back in 2006. We were in high school, okay? So the business cycle that you can see sort of play out time and time again, that's not something we've experienced. So I would not write off this stuff just because of long and variable lags. We must understand that it normally takes a long period of time for interest rates to filter through to the economy.
+
+## [24:00] S&P 500 performance metrics
+
+[23:48] That doesn't mean recession now. It means that the risk starts to materialize, okay? So we need to consider that as we sort of approach this. So what I would look for over the coming weeks and months is where does the long end of the curve go, right? Does it continue to go up? If it does, does it go above the short end of the curve? There's always a possibility.
+
+[24:15] that the fed hikes again although i don't necessarily think that needs to happen i think they've likely reached sufficiently restrictive territory i think they have i think the hard part is how long can they hold it here
+
+[24:27] It's possible they hike another 25 basis points again, but I don't really think they need to. So, you know, you might see the short end of the curve go up a little bit more if the Fed decides to hike. But the longer the curve, I think, is what's more so important to look at right now. And remember, the Fed's reaction function is going to be different during an inflationary business cycle than it might be in a business cycle where inflation is relatively low.
+
+[24:51] The other thing that I'd like to sort of look at just for a moment, or at least a few minutes, because I think we've mostly covered the yield curve and what I wanted to discuss. And we did a little bit of this in the last video, but I do want to talk a little bit more about it because I left off some metrics that I meant to cover. And what I want to look at is ROI to low after yield curve inversion. Now, this is the S&P, and maybe we can at least start with that.
+
+[25:18] This is the current cycle, 2022 to 2023. There's other inflationary periods that we can compare to. So this is not the S&P ROI after, you know, from the peak or anything like that. It's just after the inversion of the three-month and the 10-year yield. This is what the S&P 500 looks like so far this business cycle. If you, I mean, if we can look at 2019, but that's what it looks like. That's what they, after the inversion in 2019 looked like, right? Climbs the wall of worry until the unemployment rate goes up.
+
+[25:49] And then it drops. Now look at the financial crisis. What was the S&P doing? It climbed the wall of worry until eventually we had the major collapse and the S&P eventually rolled over. And I mean, look how long this took. We're currently on day, what, like 340s in the 340s, maybe 344, 345 since yield curve inversion.
+
+[26:14] In the financial crisis, you can see what the S&P was doing around this time. It was sort of in a topping process, right? A long topping process. But it did eventually resolve to the downside. Look at the dot-com crash. It was almost immediately down. Here's some other ones, just to throw them up on the screen. I'm going to go through them quickly. If you want to look at them closer, you can pause the video, or you can sign up to Into the Cryptoverse Premium and look at this yourself. But 1981 to 1982, compared to the current cycle, here's 19...
+
+[26:43] 1979 to 1980. Look at that. One of the reasons why a lot of these analogs look very similar is because the S&P loves climbing the wall of worry, right? So if you overlay enough cycles where we just sort of slowly trend up until the unemployment rate breaks, or the unemployment rate goes up, you'll see it just sort of climb the wall of worry until it gets that major drop. 1974. Here's one, 1973, right? Look at it, climbing the wall of worry, and then it drops, and so on and so forth.
+
+## [27:26] Economic indicators analysis
+
+[27:17] And so on and so forth. So you can see what I'm talking about when we sort of mentioned this is what it looks like after yield curve inversion. But what's more interesting to me at this point is not the S&P 500. I mean, it is like I do care about it, but I really like following these other metrics. And here's some interesting ones. Here is manufacturing, real manufacturing and trade industry sales.
+
+[27:45] So what we're looking at is we're comparing this metric, real manufacturing and trade industry sales, ROI to low after inversion of the 10-year and three-month yield. And this is what it looks like, right? So the yellow dots you see on each line are when the yield curve became uninverted, right? So just to compare some, this is the current one, right? Kind of all over the place. What did the financial crisis look like if we were to overlay it?
+
+[28:14] That's what it looked like in the financial crisis, right? And you can see in the financial crisis, this is where you can see where it actually uninverted. It was, you know, right here on the chart, like month 10, 10 months after. This is what this metric looked like after the dot-com crash. This is 1989 to 1991, right? So you can look at a lot of these. And we know like people say, well, you know, the economy is resilient. The labor market is resilient. And while that's true, it's true. It is resilient.
+
+[28:44] Real manufacturing and trade industry sales have been resilient in other cycles as well. It's not that this time is different. It's that this time is the same. This is normally what happens because, again, higher interest rates do not immediately affect the economy. It takes time for them to filter through. And then at some point, you reach this level where they've actually had their effect, and then the labor market sort of fades. And then that's when the Fed is forced to pivot.
+
+[29:14] Here's just a few more to throw on the screen just so you can see them. This is 1979 to 1980, right? So it kind of holds on for a time and then it fades. 1974 to 1975, 1973, 1969 to 1970. So that's one. But there's, of course, many other ones that we could look at as well. And I don't really have...
+
+[29:41] You know, any other specific ones? I think I was looking at this one, advanced sales for retail trade and food service. I know it's a mouthful. Let me hide the 2019 one because it kind of throws it off. So right now, I mean, and again, some of the times we don't have as much data. Like this only goes back to the dot-com crash or the financial crisis because it just, you know, we weren't tracking all this stuff, you know, back in the 1960s like we are today. So we just don't have that same data. But again, I mean, like at this point, it's actually tracking what was going on after.
+
+[30:09] the inversion back in 2006, okay? So 2006, 2007, 2008, this is what was actually happening to this metric during that time. And you can see it, it actually took a long time for it to really fall off this cliff. So right now, this is, you know, month nine, month 10. It didn't really fall off until, you know, month 24, right? I mean, that's another, you're talking another year before it actually fell off. But even during that time, it's not like the S&P was going up. It was just sort of topping out. It was just kind of sideways for that year.
+
+[30:39] and then it eventually fell. It's not that it really went anywhere. It just got stagnant for a long time, and then eventually the market faded as the unemployment rate went up. We could maybe look at a couple others. We have been going for a little while now, so I don't want to go too much longer because I imagine you probably want to go do something else. Let's look at the Coincident Economic Activity Index, okay, and compare that to prior cycles. This is what it looks like, right?
+
+[31:08] And what is it tracking the closest with? The financial crisis, in fact, right? This light blue line up here, that's the financial crisis. This orange line, this 2022, that's the current cycle, right? That's what it's tracking the closest right now. So it's interesting, right? It's interesting how it's not like you can't look at it and say this time is different. It's like this time is actually playing out exactly how one of the prior cycles played out on some metrics.
+
+[31:33] And, you know, if you look through enough of these metrics, you'll find some that are more bullish than they previously have been. I believe maybe real personal income, excluding transfer receipts this time, is a bit higher than most of them, but it's actually coming in lower than the one that led into the financial crisis, right? So this blue line over here is 2022. I think the hard part is...
+
+[32:03] patience, right? Like seeing it play out and also kind of being under the understanding that there still is no guarantee, right? You could have an uninversion process and it does not necessarily lead to a recession just like we saw back in 1966. With that said, in 1966, the inversion was relatively light and short-lived and we still ended up seeing new lows on the S&P 500. Eventually, we just had to wait another couple of years or so, but it did eventually come.
+
+## [32:33] Money supply and recession
+
+[32:34] I mean, you could spend hours going through this stuff, right? I mean, like, and by the way, I mean, again, you can get access to this stuff through the website. The link's in the description below. But, you know, maybe delinquency rates. I don't think delinquency rates have really gone. They haven't really made a significant move yet this cycle. Maybe real GDP is an interesting one to look at. Because this cycle, we know it's been going up, right? You can see that that's actually above all the prior ones. You can see that.
+
+[33:03] Let me hide 2019 because it really throws it. So that's what it currently looks like, real GDP, after inversion of three-month and 10-year yield. Imports of goods and services, look at this cycle, right? It's going down. And it's actually tracking, the closest one that it's tracking is the dot-com crash, right? This is 2000. So imports of goods and services are light to low after inversion of three-month and 10-year yield is actually tracking the dot-com crash the closest.
+
+[33:31] And if we were to compare this cycle to, say, the financial crisis, during the financial crisis, it was going up, right? Now it's going down, more similar to what happened in the dot-com crash. And in fact, this cycle, imports of goods and services, is below where we were in the dot-com crash. Interestingly enough, exports of goods and services, why don't we check that one out? So this is the current cycle. This is comparing it to the financial crisis, right? Well below it.
+
+[34:05] Here it is compared to the dot-com crash. We're below where we were in the dot-com crash. So you can go through a lot of these metrics and see that like in some metrics, we're outperforming prior cycles. In other metrics, we're underperforming prior cycles. So it's interesting, right? It's interesting to track. One of the things that is notable is that the money supply in this cycle is the only time it's really gone down, right? So like at least in recent history.
+
+[34:33] ROI to low after yield curve inversion. You don't see anything for all these other business cycles. Why is that? Because the money supply didn't go down, right? It just went up. This is the only cycle in recent history where after yield curve inversion, we saw the unemployment rate, or sorry, we saw M2, the money supply, go down. So that's sort of throwing a wrench into it that we didn't even really get in prior cycles.
+
+[34:58] So that's sort of a nuance of this cycle that is sort of outside of what we've historically seen. If you were to look at, what other stuff could we look at? Net percentage of bank loan, of banks tightening loan standards. This is the current cycle. Here's the, yeah, the financial crisis is not even, here's the dot-com crash, right? So we're kind of right where we were in the dot-com crash at this point.
+
+## [35:31] Conclusion and outlook
+
+[35:27] The issue with crypto is that it hasn't experienced this before. It's so hard to know. I mean, we can take our bets. I've been very, very bearish on altcoins forever because we see all this QT going on. We know that altcoins only thrive when there's excess liquidity. And when you're in a period like we're in right now, it doesn't mean you're not going to get sizable rallies occasionally. But the expectation is that it likely just leads to lower highs because liquidity is still drying up. And if liquidity continues to dry up,
+
+[35:56] then it likely means lower highs. It doesn't mean there can't be rallies, right? I mean, there's going to be, but it normally just means that it'll just simply be a lower high. So I think we should probably go ahead and wrap it up because we've been going on here a little while now. But I just wanted to give you guys, you know, sort of provide a discussion on the yield curve to kind of show where we are. It is still very much inverted. The longer the yield curve has gone up, that's known as a bear steepener.
+
+[36:25] If eventually the short end goes down, that would be known as a bull steepener. But that's not what we're looking at right now. Right now, we're in a bear steepener as the economy is sort of adjusting to higher rates. And how long has Pell said that this is what's going to happen, that they're going to go higher for longer? How long has he said it? I do think the Fed will pivot, right? I mean, I don't know when. If I had to guess, I would say 2024.
+
+[36:51] If the S&P 500 were to pull off a 1987 on us and drop 20 or 30 percent, then they probably would pivot sooner. But that probably shouldn't be the base expectation, but certainly an expectation to be at least aware of. I think the base case is the Fed's going to try to keep rates as high as they can for as long as they can. And so part of the reason why the long end has gone up is because the market is sort of accepting that
+
+[37:16] The economy can handle higher rates because if it couldn't have handled higher rates, then that would have shown up already, or at least that's what the market is saying, right? But then once the market prices in all this stuff and the market starts to believe higher for longer, that's when businesses have to adjust. And if businesses have to adjust, that can lead to a slowdown in economic activity, inducing a recession, which would then potentially cause...
+
+[37:41] a bull steepener where the shorting goes down the fed is forced to pivot the stock market sells off and then bottoms on rate cuts and then we start a new business cycle i think we'll wrap it up there again if you guys like the content make sure you subscribe to the channel give the video thumbs up and again check out the website that we've been showing here at intothecryptoverse.com i know it's called into the cryptoverse but we actually have a ton of stuff on macro as you can see we also have a ton of stuff on equities and and we've actually recently added in
+
+[38:09] a a macro dashboard where it actually shows sort of you can look at at when things are updating and sort of sort it by all right well what is the last thing to update okay uh you know fed total assets we get that every single week um you know initial claims right and that's something we've tracked right and that's the reason why it's not really recessionary territory just yet because initial claims are all the way down here i will caution you and say that last year initial claims bottomed out in september and so far initial claims have bottomed out in september
+
+[38:40] but we'll see if it continues to go up or not. It has gone up here the last couple of weeks, but that is something to look at. And so as long as the labor market remains this tight, the Fed's probably not going to pivot. But if it starts to show more signs of weakness, then certainly that could happen. We'll wrap it up there. Thank you guys for tuning in. Subscribe, give the video a thumbs up. I'll see you guys next time. Bye.

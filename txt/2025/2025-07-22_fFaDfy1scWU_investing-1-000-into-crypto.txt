@@ -1,0 +1,183 @@
+---
+video_id: fFaDfy1scWU
+title: "Investing $1,000 Into Crypto?"
+date: 2025-07-22
+url: https://www.youtube.com/watch?v=fFaDfy1scWU
+duration_s: 2054
+words: 5377
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Portfolio construction basics"
+  - "01:41 Analyzing market history"
+  - "06:36 Risk management metrics"
+  - "10:26 Bitcoin and Ethereum analysis"
+  - "15:02 Sortino ratio and risk"
+  - "16:58 Efficient frontier and BTC pair"
+  - "21:26 Incorporating XRP"
+  - "23:44 Portfolio simulation tools"
+  - "25:55 Importance of cash reserves"
+  - "30:24 Final portfolio strategies"
+---
+
+## [00:00] Portfolio construction basics
+
+[00:00] hey everyone and thanks for jumping back into the cryptiverse today we're going to talk about constructing a cryptocurrency portfolio and how to do so if say you're investing a thousand dollars into crypto if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the sale on into the cryptiverse premium at into the cryptiverse.com let's go ahead and jump in so we do this video
+
+[00:30] about every six months, right? There's actually a playlist. If you're interested, there's a playlist on the channel called modern portfolio theory. And you can see, you know, the last one we did was about seven months ago. We got one a year ago, two years ago, we got plenty that were five years ago, four years ago, three years ago, two years ago, right? So on average, we do this video, I try to do it about every six months because
+
+[00:59] For me, I don't really change my portfolio that much on, you know, in on during shorter periods of time, right, it's more of a longer term thing. And so what we're going to do is we're going to use something called modern portfolio theory. It's a classical theory in economics to help people construct portfolios. Now, typically, this is used in traditional markets.
+
+## [01:41] Analyzing market history
+
+[01:27] And hedge funds might use variations of modern portfolio theory to construct portfolios. But we're going to get into this and how you can use this in crypto. How do you use it in crypto? Well, let's understand what we're talking about. The first thing we can do is we know what historically has happened. Okay, now what we're going to do in this video, as I've said before,
+
+[01:56] is we're going to take what has historically happened and use that and assume that things will evolve in a similar fashion in terms of volatility obviously you have diminishing returns but volatility is something that you can look at through the cycles you can see what's outperforming what when and thereby you can construct a portfolio and say all right my expected return is this
+
+[02:25] Not based on what I think, what I want to happen, just based on what we know has historically happened, right? And then, but we know that there's always volatility, right? And anything can happen at any point. Think back to March 2020, when it looked like the markets were clear to go, and then we had the pandemic. Look at April 2025, right? A lot of people were really bullish going into the presidential.
+
+[02:53] um the new presidential administration but what ended up happening was we got a drop which made sense i mean it made and we talked a lot about that the idea of january 20th being a local top uh because of perfection being priced in in the short term now what we're going to do is we're going to figure out how you can construct a portfolio based on risk adjusted returns there's there's one thing that people will do
+
+[03:22] And they'll talk about all these micro cap cryptocurrencies that might go up a lot in really short periods of time. And then they drop just as much they went up the next day. And so it doesn't really leave you. It's more of a casino. It's not really investing. It's more of a casino. And there's nothing necessarily wrong with gambling in a casino if that's what you want to do. But on this channel, we're more so focused on long term.
+
+[03:51] investing well at least i am um and and i imagine a lot of you guys are as well at this point so the idea this chart shows us the expected return based on historical returns noting that obviously the past doesn't necessarily predict the future on the y-axis and then on the x-axis you have volatility or risk right it's your risk so what this means is that
+
+[04:20] In any given year, if you had a portfolio right here, this is consisting of Bitcoin and Ethereum. If you had a portfolio right here, let's say 83% Bitcoin, 17% ETH, then your expected annualized return would be about 65%, 0.65, so 65%, plus or minus 70%. Now,
+
+[04:49] Let's get the collective eye roll, right? Because you're saying, all right, well, expected return 65% plus or minus 70%. That means my expected return with a one standard deviation, you know, with a one standard deviation, we could still see a loss if it's plus or minus 70%, right? That can still be a negative 5% on average some years. But the point is, is that over a long...
+
+[05:18] period of time right every individual year is going to be different but over a long period of time a portfolio consisting of say 83 bitcoin 17 eth historically on average would be expected to return about 65 percent annualized now that might seem crazy right that might seem crazy if you go over to the to the bitcoin chart you'll and you look at just 12 month candles
+
+[05:46] you can kind of see what I'm talking about, right? So you have, you know, 2023, 155%, last year, 121%, right? This year has been 27% so far. So you can see how on average, it might end up being about that, especially if you factor in a bear market year, right? Like if one year you're down 65%, and then the next three, you're up between 27 and 155%, then on average,
+
+[06:15] it kind of makes sense all right about 60 to 65 annualized return noting that some years you're gonna get cooked more than likely right you're gonna get cooked because the markets are gonna go down approximately every four years now how do we come up with a weight how do we come up with a weight well there's this formula called the sharp ratio now the sharp ratio is the return of a portfolio rp
+
+## [06:36] Risk management metrics
+
+[06:44] minus the risk-free rate rf divided by the standard deviation of the portfolio's excess return what the hell does that mean right well the return that we're looking at in this case is based on historical returns now that has a lot of downsides to it we'll talk about that in a minute but that's what
+
+[07:09] the return is, right? It's what you think it's going to be. In this case, it's what we've seen historically. The next one is the risk free rate. Well, what's the risk free rate? The risk free rate, in this case, the way I like to think about the risk free rate, and I think a lot of other people do as well, is the two year yield. Think about the two year yield as the risk free rate, right? The two year yield is basically what you can go get
+
+[07:36] in, say, like a CD, a certificate of deposit, a T-bill, it's relatively risk-free, right? Buying a T-bill. Now, is it 100% risk-free? Nothing's technically risk-free. But, you know, if you're buying a T-bill and you're getting, you're going to get 4%, if something happens and you don't get paid out, like there's way bigger problems going on in the country.
+
+[08:06] than than the prices of bitcoin and ethereum if that happens right so the risk-free rate arguably is the two-year yield because it's 3.8 percent you know if you just put cash in it if you put say you buy go buy a t-bill two-year t-bill or something you're gonna get or a cd um you can get about four percent about four percent so your risk-free return
+
+[08:38] It could be considered, you know, a short-term T-bill. Divided by the standard deviation of the portfolio's excess return. What's the excess return? Well, the excess return is the return beyond what you could get from the risk-free rate, right? If you can get 4% from the risk-free rate and you buy an asset that yields you 2%, you might feel good.
+
+[09:09] But then you look back and you're like, oh, I took on risk and I got a lower return than had I just bought something that gave me the risk-free rate, a T-bill, right? 4%. So in this case, the denominator is not the standard deviation of the return. It's of the excess return. So beyond the risk-free rate. Now in 2021, the risk-free rate was essentially...
+
+[09:36] 0%, right? You couldn't really get anything. Because look at the two year yield, the two year yield was basically 0%. So that was why the markets were going crazy. Because you even conservative investors that wanted to just get a easy 4%, 3%, 4%, couldn't even do it. So a lot of those guys were forced to invest in the markets if they wanted any return at all.
+
+[10:05] Because otherwise, what are they going to get? 0.1%? No one's getting out of bed for 0.1%, right? It's like nothing. I mean, it barely keeps up with inflation tomorrow. Not alone what it is annualized, at least back then. So we've defined what we're talking about now. The Sharpe ratio is the return of the portfolio based on historical returns. Now, hedge funds might use...
+
+## [10:26] Bitcoin and Ethereum analysis
+
+[10:36] projected returns, right? They might look at it and say, well, this year, I think Ethereum is going to outperform Bitcoin. Therefore, I maybe want more Ethereum than in past years. And I project if you say project Ethereum to go up more than Bitcoin in a certain period of time, then that would actually change the formula. We're looking back going back many, many years. Now, unfortunately, one of the caveats of the Sharpe ratio is you cannot use the price history.
+
+[11:05] of the cryptocurrency as far back as it goes if you're comparing it to newer cryptocurrencies so in this case because we're looking at a portfolio consisting of just bitcoin and ethereum we can't even look at bitcoin's price price history back in 2011 and 2012 and 2013 we can only use bitcoin's price history since ethereum has been around which is going back to 2015. now if you do that and you wanted to calculate
+
+[11:35] the portfolio that maximizes your risk-adjusted returns now, then the Sharpe ratio is maximized at 0.703 volatility, which would give you 81% Bitcoin and 19% Ethereum. 80? Let's just call it 80-20. 80-20.
+
+[12:06] Now, a few years ago, back in 2021, when we did this video, it would have been a little bit less Bitcoin and a little bit more ETH. I don't remember exactly what it was. It might have been 7030, maybe even 6535. I don't remember. But if you guys remember what I said back then, what did I say? This is based on expected returns annualized, but we can use...
+
+[12:34] a little critical thinking back then to say all right well if the fed's going to go through with higher for longer then likely we're going to want more bitcoin than ethereum and let's just get on the bitcoin dominance bandwagon which is why i was basically just 99 bitcoin in my crypto portfolio for many many years i didn't care about this because i was convinced that the ethereum valuation against bitcoin was going to bleed
+
+[13:00] And it did. So I didn't waste four years of my life having 20 to 30% of my crypto portfolio locked up in ETH while it was bleeding against Bitcoin. But I think the case could be made that Ethereum has bottomed against Bitcoin at this point, for this cycle, for this cycle. I really think it has. I also hope it has, because if it hasn't, then you break your high or low structure. All right. So a portfolio.
+
+[13:29] that maximizes, sorry, a portfolio consisting of just Bitcoin and Ethereum. And I'm going to get to you XRP guys in a minute. A portfolio just consisting of Bitcoin and Ethereum that maximizes your sharp ratio or your risk adjusted returns is about 81% Bitcoin, 19% ETH. If...
+
+[13:54] You think that ETH has bottomed against Bitcoin and think this number might shift in the coming months. You want to prepare for that now, not wait for it to reflect on here. That would be plugging in what you think the return is going to be this year, not just an average annualized thing, right? But about 80-20 is what the Sharpe ratio would have it at. Now, there's an issue with that. Just when you thought we had it figured out, right? There's an issue. The Sharpe ratio has...
+
+[14:23] a big drawback in that it punishes volatility in both directions if there's a lot of volatility to the downside that's a bad thing right we don't want to watch the market go down but if there's volatility to the upside it'll punish it like it'll say like if ethereum goes up 100 like it just did since april a little bit more um actually i guess it's up what 200 almost almost right 200
+
+## [15:02] Sortino ratio and risk
+
+[14:50] So that's kind of a punishment because there's a lot of volatility. Now, that's a good thing, right? I mean, everyone here wants there to be volatility to the upside, but the Sharpe ratio will punish that and consider a risk. So what we can do is use sort of the brother of the Sharpe ratio or maybe the long lost cousin, the Sortino ratio. Now, the Sortino ratio does not punish positive.
+
+[15:16] volatility. And in this case, the Sortino ratio is maximized at 0.7 volatility and would yield 83% Bitcoin, 17% ETH. Now, if you're an investor that just wants to minimize your volatility, then you're looking at 93% Bitcoin, 7% ETH if you just want to be more conservative, right? If you want to just kind of be like, yeah, like maybe it's okay to have some other cryptocurrencies.
+
+[15:45] But, you know, I just want to stick with Bitcoin for the most part. Then you're like 93.7, right? Where you have almost 95% of your portfolio in Bitcoin. But, you know, you got a little bit, right? You got a little bit maybe in Ethereum. And perhaps the person following that view would just be taking advantage of, say, a rally on the ETH Bitcoin pair to eventually just get more Satoshis. If you want to think about it like that, right? Perhaps they are a Bitcoin maxi.
+
+[16:15] but they're using the idea of any type of mean reversion to just get more Satoshis, okay? Now, some of you are thinking, well, that's great, Ben, but what if I don't want to reduce my volatility? What if I want to step into the casino and say, to hell?
+
+[16:42] with risk adjust returns well in that case you would want to go further up the efficient frontier and go higher on the x-axis which would access you more volatility in both directions what you'll notice if you look at you can see as i hover it'll show you the the portfolio percentage you can see that as i go higher it becomes less percent bitcoin and more eth you see that you see how the further up i go
+
+## [16:58] Efficient frontier and BTC pair
+
+[17:10] it yield and the great thing about this this has nothing to do with my opinion right you my opinion you can take out throw it up in the window it doesn't matter right it's completely useless market doesn't care about your opinion or my opinion this is just based on data as you go up the efficient frontier as you go up the volatility axis you'll see that it yields less and less bitcoin and more and more ease meaning if you want to seek a higher return
+
+[17:40] then 65% annualized. You can do that, but it's going to require more ETH than Bitcoin. The problem is that a lot of people did this for the last three years thinking they would outperform Bitcoin by having more ETH because they wanted to take on more risk and therefore get a higher return. Unfortunately for them, they took on more risk and got a lower return because ETH Bitcoin, the evaluation of Ethereum against Bitcoin,
+
+[18:12] just dropped for years. So they kept taking on more and more risk, but they would have been better off with Bitcoin. If you don't, if looking at the Bitcoin valuation or looking at the Ethereum valuation on Bitcoin pair doesn't make a whole lot of sense, look at it like this. Think about it like this. Think about the inverse of it. In 2021, one Bitcoin was worth 11 ETH. In April, one Bitcoin was worth 56 ETH. See the difference? Right? That's the difference. And now one Bitcoin is worth 31 ETH.
+
+[18:44] So, you could have converted your Ethereum to Bitcoin in 2022, when I did, and just by holding Bitcoin, even through the bear market, and then just continuing to hold on to it, holding it, you could have gotten five times the amount of Ethereum by just converting your ETH to Bitcoin at the end of 2021, and then converting back when ETH went home. Remember when ETH went home?
+
+[19:18] If you converted back when ETH went home, that was the time. I keep bullposting about ETH Bitcoin. I'm not saying it's not going to ever come back down. It almost certainly will. My point is that this, to me, still looks constructive. And that looks like the low, to me, for the cycle. It doesn't mean it can't come down again, right? It doesn't mean it can't do that. It probably will. Like, I mean, it could go up, it could come back down, right? It could do something like this.
+
+[19:52] But in this case, this whole idea has worked out incredibly well. So now, I would argue, ever since ETH went home, taking on more risk with it has worked out. Right? It has worked out. Now, this is only, this is kind of a, the portfolio is two-dimensional, right? It's just Bitcoin and Ethereum. And some of you guys are screaming, well, why don't you include an altcoin?
+
+[20:25] The problem is that it's only really good to use if you have an altcoin that has a lot of history. And we don't have a lot of those because a lot of the altcoins that are around for one cycle are not really here for a future cycle because they just go asymptotically to zero on their Bitcoin pairs. But one of the ones that has done better recently, right? XRP. And one of the things I told you guys back in late 2024 was that this was a double bottom.
+
+[20:56] And just like the double bottom that we got over here, it was likely going to yield a rally by XRP on its Bitcoin pair, right? You look for these double bottoms, right? Where you get a low by an altcoin on its Bitcoin pair, and then you look for it to retest that low. It's not the first time it's happened, right? That is ultimately what you want to look for. The lows and double testing, you know, double bottoms on Bitcoin pairs.
+
+## [21:26] Incorporating XRP
+
+[21:26] When you add in XRP and you recalculate this, again, this is not my opinion, okay? It's not my opinion. This is based on the historical record. The portfolio that maximizes your risk-adjusted returns, or in this case, your Sharpe ratio, would be about 76% Bitcoin, 17% ETH, 7% XRP. But if we want to go to the long-lost cousin of the Sharpe ratio, the Sortino ratio, 82%.
+
+[21:57] bitcoin 15 e3 xrp now you might say then your your bias is showing right just if you don't like xrp just say it has nothing to do with that guys this is just based on what xrp has historically done i don't control what it's done i don't control it neither do you no one controls it this is just what's happened and it's true that xrp has absolutely outperformed bitcoin ever since the double bottom and i said it was likely going to i said that was likely going to be a low
+
+[22:27] for a long time the problem is that even with this this rally it still is i mean like look at where it was in 2017 right like eight years ago the xrp bitcoin valuation was so much higher so yes it's easy to like look at these pumps and be like oh man like i i should just you know you could think you should just gone all in but the reality is that the xrp bitcoin valuation
+
+[22:53] hasn't even been anywhere close to its highs from 2017 and 2018. And it's been eight years. That's why it only suggests single digits for that cryptocurrency. Because yes, it's done well recently, but this is not just based on what it's done this year. It's based on what it's done every year since 2015 in this case. And if you look at like monthly candles for the XRP Bitcoin ratio,
+
+[23:24] You'll see that, like, look at these massive red candles. Buy it. You see these massive candles? These candles, to the downside, significantly impact the risk-adjusted returns. Because you know that at some point, you might just see XRP drop 70% to 80% against Bitcoin. And that's what's leading to it to be sort of a lower amount.
+
+## [23:44] Portfolio simulation tools
+
+[23:49] So in this case, you might notice that this chart looks a lot different than just with Bitcoin and Ethereum. That's because it's three-dimensional now, right, in terms of the number of assets. Now you're looking at three of them. And sort of this line up here, this is the efficient frontier. The red line down here, you don't want to be down here. Why don't you want to be on the lower part of the chart? Because in this case, you're taking on the same volatility as someone up here, but this person has a much higher expected return than you do.
+
+[24:21] right you see the difference you want to be on the the efficient frontier which is this line up here this is called the efficient frontier you can see it's labeled that's where you want to be up here you don't want to be down here because then you're taking on the same amount of risk as someone who has a 10 higher expected annualized return than you do now you might say well hold on a second ben how do you know that this is what maximizes
+
+[24:54] your risk-adjusted returns. How do you know? It looks like you ran 50,000 simulations, but what if you ran 100,000 or a million? Would it change? And you're right, a Monte Carlo simulation does have its drawbacks because you always wonder, had you run 50,000 more, would you get different results? Fortunately, in mathematics, we have other tools that we can use. In this case, quadratic programming.
+
+[25:20] And by using quadratic programming, it allows us to identically solve for things like the Sharpe ratio without wondering if had we ran 50,000 more simulations, had we gotten a different result. So if you do take the Monte Carlo approach, you will converge to the right portfolio weights, though still slightly change. Or you can just use quadratic programming and you can calculate your max Sharpe ratio.
+
+## [25:55] Importance of cash reserves
+
+[25:51] You can also come in here, and if you want to add, say, US dollars, you could add that in and see what happens to the chart. And it looks kind of weird, honestly, when you add in US dollars. It's not normally meant, I don't think, to really be in there in this way. But if you look at it like that, and let's just take out XR, if we take out one of the cryptocurrencies, maybe it'll look a little bit, no, it still looks about the same. But in this case,
+
+[26:21] You can see it. I mean, it says about about one third, about one third cash. If you're if you're going to go beyond just that now for a lot of people, that's too much, right? A lot of people, they don't want to keep one third of their portfolio in cash. But I think the main reason for that in the crypto case is just because, you know, every four years or so, you get these like massive drawdowns of like 70 80%.
+
+[26:47] um and so if by having some over a longer period of time it allows you to sort of take advantage of that right and that's the thing right i mean if you're if you're just 100 allocated to the market at all times the market drops 80 you know like what are you going to use to buy it's easy for influencers to you know what i've noticed a lot of influencers do
+
+[27:06] Ethereum is a great example, right? Ethereum is a great example. Even some well-known people have done this recently. I won't mention any names, but they'll shill XRP or Ethereum or Bitcoin or whatever it is, right? They'll shill it at a very high level, right? They'll be like, all right, buy Ethereum or buy Bitcoin or buy XRP. And then the market will drop. And they will have said nothing about having any cash.
+
+[27:32] at the highs. But then they'll bullpost the entire way down. And then when it's back up here, then they'll say, see, I told you I was right. But the problem is, had you listened to their view, you would have already been all in right here at 4K for Ethereum. So when it went home, you would have had nothing to buy it with. And so what ends up happening, I've seen this happen so many times.
+
+[28:00] Someone will be bullish on it way up here. They'll be bullish on it. They'll mention nothing about having any cash whatsoever. Right? They'll just say cash is trash. Don't have it. Then it'll drop 65%. And then they'll say they're buying. And I want to say with what? With what? If you were already 100% allocated over here.
+
+[28:31] what are you buying it with down here? And that's the problem with, you know, a lot of influencers is that there's no accountability, right? Like they won't ever mention, they won't ever mention the idea of, hey, it might be a wise idea to have some cash in case this outcome plays out. And then they give me a lot of flack for it because I'm willing to say, look, Ethereum is going to go home. And then I'll give a range and I'll say, all right, it'll probably bottom between 1200 and 1500.
+
+[29:01] That is what I said. And then I put out a video when it went below 1600. And I said I was buying, right? I said, this is good enough for me. I don't need it to go any lower. It's good enough for me. So I bought Ethereum. And then they come back out. They'll have no clue that I turned bullish on it when it went home because all they know is I was calling for it to go home. So they think I was bearish on it. They won't recognize that I put out a video called Welcome Home Ethereum, where I pivoted and I pivoted on everything basically for Ethereum.
+
+[29:32] even on his Bitcoin pair. And they'll be like, oh, look, Ethereum is up from the low, almost 200%, right? That's what they'll say. Like, yeah, but you were shilling it at 4K, you know, just a few months ago. And so that's the problem, right? The problem is that whenever anyone talks about having any cash at all, there's a lot of like these
+
+[30:02] influencers that just show random altcoins non-stop that will never mention having any US dollars because cash is trash, right? They'll never mention it. But the minute the market drops, they'll say they're buying. And I just want to be like, with what? With what? If you followed this view when I posted it seven months ago, what did we say? Go watch it. I would encourage you to go watch it because we said in that video,
+
+## [30:24] Final portfolio strategies
+
+[30:34] About one third cash is right. So that if Ethereum goes home, you can buy it. That's the idea, right? That's the idea. And that's what I said back then as well, right? If it goes home, then you can buy it. And you can use the money to then DCA assets that you want to hold long term. So again, that's how you navigate crypto. There's nothing wrong with having a small portion.
+
+[31:08] of your portfolio earning the risk-free rate so that you can use what it generates to then buy. So if you're saying with what, if you have a small portion in cash earning the risk-free rate, that's with what, right? Even if you want to keep the portion just sitting there long term, you can always use what it generates to then buy risk assets. So then you know.
+
+[31:32] what is with what it's with the us dollars that you have because you're not 100 allocated in case you get those those drawdowns um so that i think is how you navigate the crypto first right you have you know you it for over a long period of time having most of the exposure to bitcoin is where you want to be at any point in the cycle obviously things can outperform bitcoin
+
+[31:57] But if you guys have learned anything this cycle, if any of us have, right? It's the Bitcoin dominance rally can go on far longer than people think it can. Therefore, it's always a good idea to keep your portfolio more in Bitcoin than any other individual crypto asset. For me, it was like 99% for the entire cycle up until about six months ago or so. Maybe a little bit less than that, right?
+
+[32:23] always a good idea to have most of it in in um well really maybe a little bit more than six months ago because i started to to pivot a little bit kind of around here on the bitcoin valuation um it did go lower honestly than i than i thought but when it hit this level and you look at like ethereum dominance i feel like ethereum dominance you can see that it had swept this low from the prior cycle so again if you're investing in crypto
+
+[32:57] If you're investing $1,000, you could always use these portfolio weights. Obviously, you can play around with other altcoins as well. We don't have really that many in there because, you know, we just don't have a lot of data for a lot of newer altcoins. It's just not as useful because if an altcoin launched a month ago and it's only gone up since then and you're going to compare it to Bitcoin, then it's going to make everything look out of whack because it's not going to know what the potential downside is for that altcoin if it hasn't yet gone through.
+
+[33:26] a a bear market so that's why you have to you have to only use assets that have been around for a longer period of time and that's why you can use something like bitcoin ethereum and even xrp and i know there's a lot of xrp uh haters out there um but you know one thing one thing to keep in mind is that it has been around for a while and uh it's been in like the top five top ten for a a really really long time so whether you like it or not it's been it's been there it's probably gonna still be there
+
+[33:56] uh for a while longer so just keep it in mind again drop the bias at the door no one cares about it stick to the data thank you guys for tuning in make sure you subscribe to the channel give the video a thumbs up and again check out the sale on into the cryptiverse premium at into the cryptiverse.com i'll see you guys next time bye

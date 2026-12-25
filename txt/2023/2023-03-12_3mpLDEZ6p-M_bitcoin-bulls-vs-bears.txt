@@ -1,0 +1,349 @@
+---
+video_id: 3mpLDEZ6p-M
+title: "Bitcoin: Bulls Vs. Bears"
+date: 2023-03-12
+url: https://www.youtube.com/watch?v=3mpLDEZ6p-M
+duration_s: 3288
+words: 10389
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro: Bulls vs Bears Series"
+  - "02:38 Previous Episodes"
+  - "06:04 Today’s Program"
+  - "07:21 Moving Averages"
+  - "10:30 ITC Premium Website"
+  - "11:53 Running ROI"
+  - "14:14 Pi Cycle Bottom"
+  - "15:17 Balanced Price"
+  - "17:09 MVRV Z-Score"
+  - "19:30 Hash Ribbons"
+  - "20:38 Puell Multiple"
+  - "21:51 Logarithmic Regression"
+  - "22:50 NVTS"
+  - "24:52 Summary✔️"
+  - "25:55 RVTS"
+  - "26:55 Risk Indicator Dashboard"
+  - "30:44 Bear Market Length"
+  - "32:04 RSI"
+  - "33:04 Summary (Part II)✔️"
+  - "34:42 Death Cross"
+  - "35:50 US Interest Rates"
+  - "37:17 Recession Risks"
+  - "38:42 The Money Supply"
+  - "40:18 MACD"
+  - "40:58 Fear & Greed Index"
+  - "41:28 On-Chain Indicators"
+  - "42:53 Log Reg Rainbow"
+  - "45:22 Fair Value Log Reg"
+  - "45:54 Bitcoin Dominance"
+  - "46:46 Summary (Part III)✔️"
+  - "47:11 Diminishing Losses"
+  - "48:03 Closing Thoughts"
+---
+
+## [00:00] Intro: Bulls vs Bears Series
+
+[00:00] Hey, everyone, and thanks for jumping back into the cryptoverse. Today, we're going to talk about Bitcoin, the bulls versus the bears. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out Into the Cryptoverse Premium at intothecryptoverse.com. We now are launching a sale.
+
+[00:21] on into the cryptos premium so if you have been waiting to sign up now would be a good time for you to do so we of course do have several different tiers you can lock in the rate that's offered make sure you check it out links in the description below or at into the cryptoverse.com let's go ahead and jump in this video series is something that we carry out approximately
+
+[00:44] once a quarter or so the reason i don't do it more frequently is because in the grand scheme of things every single indicator that we look at isn't going to see a significant change from one week to another generally speaking of course there are some weeks that could lead to a change in what an indicator might suggest but over the long haul over the macro scale you're not going to see a ton of changes in this and so i find it most prudent to update this video series approximately once per quarter
+
+[01:13] now there's a couple caveats to this series that i'd like to just go ahead and get out of the way first of all it's not financial advice all right you guys know that you should know that second of all there's more of a specific question that we're trying to ask here okay because in the grand scheme of things if you were to look at most cyclical indicators for bitcoin they're going to suggest either the bottom is in or it's it's you know it's within
+
+[01:40] eyesight right like if it's not in which we're gonna we're gonna address in some of the indicators then how much lower could it be is sort of the the question so from a sort of like from a a 30 000 foot view most indicators especially the on-chain indicators are are going to lean
+
+[01:57] more in the bullish direction. But what we more so want to do is compare sort of the depths of prior bear markets to try to get a sense as to does the indicator suggest that the bottom is in.
+
+[02:10] OK, because there's a difference between, you know, is it a good buy with, say, if you're looking forward two years versus is the bottom in or not based on this indicator? So that's what I that's really the fundamental question that I want to at least attempt to answer. Unfortunately, there's no black and white way to do this. It's all about probabilities. It's all about which indicators you put you put the most value into, one of which should probably be just the Federal Reserve. But we're going to go through this systematically.
+
+## [02:38] Previous Episodes
+
+[02:37] Now, in every video series, I always think it's a good idea to figure out where we came from so as to make sure we stay on top of that. And I believe the first video that I did for this series was back in the summer of 2021.
+
+[02:51] And this was back when I wasn't really sure if we were going to go back above the bull market support band. I was certainly cheering for it. And I wanted Bitcoin to go to new highs. But you know me, I will always talk about the downside risk. And we sort of drew out a potential path where you get rejected and then you sort of come back down to these lower valuations down here. Now, ultimately, we know this is not what happened, right? I mean, it's hard to know it at the time, but we ended up going and putting in a double top.
+
+[03:20] OK, so a double a double top came and and then we ended up going back down to actually some of the same levels that we suggested. But it was above the bullmark sport band. And then once it broke to new highs, it didn't really go that much higher. OK, so this is sort of the first video in the series. The second video was this one. And this was back when Bitcoin was at 40K. And we were noting that, hey, you know, we didn't get rejected here, but it seems like it could be a possibility here.
+
+[03:49] And if it is, what are the implications of that? Now, this video was about a year ago. Again, with Bitcoin, it was about $40K. Here's another video that we did about seven months ago. And at this point, what we were really looking at was comparing this bear market to the prior bear markets in terms of length. Now, if you think back to this one, this bear versus bull case occurred after this primary capitulation.
+
+[04:18] in june and and this was sort of that june bottom that a lot of people were speculating was the bottom but we were like look guys history shows us that we normally do get another dump right eventually especially as you get into the end of the year and we talked about how and oftentimes in q3 you will see a rally we saw a rally in 2018 in q3 we saw a rally in q3 in 2022 um but it didn't mean the bottom was in right it did not mean that and so that's what we talked about um you know about seven months ago
+
+[04:46] And then the last video I think we did in the series was about four months ago. And it was when Bitcoin was at around 21K. And one of the things that we talked about in that video was that the primary issue was, again, the idea of, hey, is this really low enough to justify a major market cycle bottom? Right. Is it low enough? And you guys know my general stance has been.
+
+[05:15] that it wasn't right like that we haven't gone lower enough and and ultimately you can see that that bitcoin and we did get that that capitulation in november but the question that we have to ask ourselves is was it enough right is it enough what do the indicators tell us all right now if you've watched my channel recently we've drawn a lot of comparisons to the dot-com crash but in this video we're not going to we're not going to utilize that comparison at all
+
+[05:44] We're not going to live in the past of a different business cycle and a different asset class to try to inform us as to what's going to happen within this asset class and in a completely different cycle. I think there's merit to comparing this to the dot-com crash, and I will continue to follow that. But I don't want to be repetitive in the same sense that that's all we talk about. So in this video, we're only going to talk about the indicators specifically for Bitcoin.
+
+## [06:04] Today’s Program
+
+[06:09] that are historical and anything that we look at today whether it's macro related it has to be today right like it can't just be something that we look at 20 years ago and say that it has to happen again it has to be what are the indicators today for the macro tell us all right so hopefully you understand the homework assignment that we're going to uh uh embark on right now and we will we will of course keep tabs as best as we can i will say
+
+[06:35] there is a ton of subjectivity that comes into making the case whether it's the bull or the bear a lot of the indicators that i'm going to show you might seem somewhat bullish but they also might say hey while it is pretty low it's not really as low as it normally goes okay
+
+[06:52] I will try to be somewhat lenient in some cases so as to try to be fair to both sides. But I'll just explain my reasoning for each indicator why I think it's either bullish or bearish. And then we will go from there. Okay, so let's go ahead and start. And we'll try to mix it up a little bit. I'm probably not just going to do 10 bearish ones in a row or 10 bullish ones in a row. I want to mix it up a little bit. Keep you on your toes, if you will.
+
+## [07:21] Moving Averages
+
+[07:20] So the first thing I want to do is look, and we normally start with some of the more speculative ones, like just looking at simple moving averages. And this is one of those ones that could easily go either way, depending on what your bias is. And this is why it can be difficult. Because one of the things that we've mentioned many times is that after Bitcoin falls below its 50-week moving average, you then see it go to the 100-week.
+
+[07:47] and then the 200 week, right? So let's take a look in history, right? You have August of 2014. Once it went below the 50 week, we then went to the 100 week, and then we went to the 200 week, right? So check, check, check. 2018, once we fell below the 50 week, we then went to the 100 week, and then we went to the 200 week. Check, check, check. Same here again, right? You go below the 50, you go to the 100, you go to the 200. This time it went below the 200. But if you only cared about, hey, did that...
+
+[08:16] Did that pattern at least play out? Right. Did we go to the 200? You would say, well, yeah, we did. Right. That's pretty, you know, it's pretty typical for Bitcoin. And the fact that we went below it could just provide an opportunity for people. Right. It doesn't necessarily mean that, you know, Bitcoin is dead in the water. So we'll give it to the bulls. We'll give that perspective to the bulls. And it is it's going to be somewhat painful, I think, for me, you know, to sort of give some of these points away.
+
+[08:45] But I think as an investor, even though, of course, I have a bias to some degree, I mean, you guys, we've talked about cash is king forever. Even though I do have a bias, we must try to look at things from an unbiased perspective, as hard as it could be. As hard as it could be sometimes, we must. Now, to be fair to the bears, right, you could look at this another way and say, well, you know, that's good and all, but really,
+
+[09:13] One of the things to consider is that the first cycle held support at the 100-week. Let me get rid of all these circles that we just drew. What we're going to do here is we're going to say, well, look, the first cycle held support at the 100-week moving average, more or less. The second cycle held support at the 200-week. The third cycle eventually held support at guess where?
+
+[09:39] right the 300 week moving average so you sort of have this pattern of of the 100 week the 200 week the 300 week so why not go to the 400 week this time right why not i mean you know if every time we're just gonna go we're gonna drop down another major moving average 400 weeks seems like it could in fact be in play so that and let me give that point to the bulls that i already did so that would give you a point to the bears i think so
+
+[10:06] At this point, I think it's one-to-one, right? I'd say it's one-to-one. You get a point for the bulls and a point for the bears because it's going to be dependent on how you interpret these moving averages and what ultimately needs to happen. All right, so one-to-one. Now, what I want to do is I want to go and look at a lot of the indicators on the website. So we're going to come back to TradingView and we're going to look at some more stuff. But what I really want to do is go over to the website. Again, this is Into the Cryptoverse.
+
+## [10:30] ITC Premium Website
+
+[10:35] premium. And we will take a look at a few of the different indicators, right? Is the bull market upon us? Or is there some more pain that needs to happen? If you look at the total crypto market cap, you'll notice that we tend to tag the lower green regression line before we go up, right? It happened here. It more or less happened here. It has not yet happened this time. We historically have gone to an undervaluation with the exception of 2011, 2012. We historically have gone to an undervaluation of at least
+
+[11:05] 65% undervalued, but we have not made it that undervalued just yet. So from that perspective, I think you say, well, that's a point for the bears. A bull might point out that
+
+[11:18] Even though we went more undervalued in March of 2020, it was still a higher low for Bitcoin. But it wasn't for some assets, but it was for Bitcoin. So this is one of those that could easily be interpreted either way. But the reality of the situation is that normally the bull market does not start until we're 65% undervalued at least. And that has not yet happened yet. And so until that happens, I think you can make the case that it still is in fact.
+
+## [11:53] Running ROI
+
+[11:46] an uphill battle and therefore we will give that point to the bears all right continuing on i want to look at some of the bottoming indicators that we've followed before and this is one that is actually flipped from from bearish to bullish and this is the running one-year roi okay so the running one-year roi historically bottoms at around 0.2
+
+[12:08] Okay, and we talked about this back in the last Bears versus Bulls case, back in the summer of 2022. And one of the reasons we suggested, hey, look, we're likely going to go lower in Q4. What happened? We ended up going down to a one-year ROI of approximately 0.234. Cyclically, I think you would have to give this to the Bulls, right? Again, it's not based on what you want it to be. It just is based on what it is. And again, I don't control what it is. Now, the only counterpoint,
+
+[12:38] to this indicator that you could make is that if Bitcoin were to capitulate by late March, okay, or early April, corresponding to this sort of dead cat bounce, okay, if that were to happen, and we were to put in a future projection of, say, $10,000 by March 28th. Sorry, let me fix this. So March 28th.
+
+[13:05] You can see how the one-year ROI could, in fact, go closer to that 0.2 level, which is really where it has historically gone. So it is possible for this indicator to go lower in the short term if Bitcoin were to capitulate. Be that as it may, be that as it may, I think because there's going to be plenty we're going to give to the bears, I think you've got to give this one to the bulls, okay? Because, yes, that could happen, but speculating on...
+
+[13:35] uh the price crashing 50 in the next two weeks well it's certainly a possibility right um it's hard to time those exactly and if it doesn't happen in the next couple of weeks or so then the one-year roi is likely not going to go back down to that 0.2 level because you know the one you're sort of looking back one year you're going to be comparing it to lower and lower prices and it's just going to be harder and harder to sort of realize the one-year roi going back to 0.2 or lower and so that is one that i think has to go to the bulls okay i think that one has to go to the bulls
+
+## [14:14] Pi Cycle Bottom
+
+[14:04] whether you like it or not you know that's the point it's it's not it's just whether you like it or not now let me do another one for the bulls and then we'll do a couple for the bears all right so one of the ones for the bulls is the pie cycle bottom indicator this is not created by me it looks like so the pie cycle top indicator uh was is a different one but we're looking at the pie cycle bottom indicator and um you can you can sort of see the description beyond it if you want to but
+
+[14:32] This bottom indicator actually gave the bottom as being back in June, okay? Clearly, that wasn't the case. We went lower, but the signal flashed, right? I mean, the signal flashed, so this would be a point for the bulls. Any bear would say, well, yeah, it flashed, but it was wrong because we put in a lower low. Be that as it may again, it doesn't matter, right? It's just, did the indicator flash or not?
+
+[15:01] And historically, when it flashed, it meant the bottom was in. This time it flashed. It wasn't the bottom, but it thought it was. So we'll give it to the bulls. Okay. Might as well. Now let's even up the playing field here a little bit. All right. Because there's plenty of reasons, you know, to find that that would, you know, help, I think, help even up the playing field here. One of them is the balance price. Now.
+
+## [15:17] Balanced Price
+
+[15:28] i know that you could look at this and say well is it not close enough right is it close enough historically market cycle bottoms occur on daily closes below the balance price the balance price is an on-chain metric okay it's equal to the transferred price minus the realized price historically market cycle bottoms occur on daily closes below
+
+[15:54] the balance price. It happened in 2011. It happened in 2015. It happened over here in 2018. It has not happened yet. I mean, we came pretty close. We wicked below it. We haven't seen any daily closes. Furthermore, normally we get multiple daily closes below the balance price before the bottom is actually in, right? It's not, or before you could reasonably argue, maybe it's the first daily close below it, but we spend some time there, historically speaking. Hasn't happened yet, right? And if you're a bull,
+
+[16:25] If you're a bull and you want the bottom to be in, you still have to acknowledge that this indicator has not flashed in terms of the bottom being in. Now, it came pretty close. But all things considered, we did not have a daily close below the balance price. And therefore, that point goes to the bears. I think that's a fair assessment. I know some people are going to look at this video and disagree with me on certain points.
+
+[16:52] And that's fine, right? I mean, we're all going to have our own opinion. I'm just going to try to do the best I can. And I hope I'm being fair to both sides here, trying to give some to the bulls, some to the bears, and ultimately use the information that we get to sort of form a conclusion, right? So that was the balance price. Now, I want to look at the MVRVZ score, because this is one that I think you have to argue could easily go to the bulls, okay? Now, why is that? If you look at the MVRVZ score, right?
+
+## [17:09] MVRV Z-Score
+
+[17:21] And you look to see where it went. It went pretty low, okay? Now, you could argue that it did not go as low as last cycle. But a bull would say, well, yeah, but that one did not go as low as the cycle before that. And then that one did not go as low as the cycle before that. So all things considered, that would probably be one that you would have to give to...
+
+[17:46] the bulls another way to visualize this is to normalize it between zero and one okay because it's kind of hard to tell what's going on over here and to account for some element of um diminishing losses and we have done just that if we go take a look at something we have called here the mvrbz score risk metric so this is not the mvrbz score it's the risk metric of the mvrbz score it got pretty low right and
+
+[18:16] It's hard to say that that's not a point for the bulls. Now, a bear is going to come here and sit here and say, well, technically speaking, it didn't go down to that lowest level, right? Technically speaking, it did not go down to the lowest level that you would imagine it would go down to. It came pretty close, but it didn't happen, right?
+
+[18:45] In two years from now, if we look back and the bottom was in, everyone's going to look at this and say, well, wasn't that close enough, right? Like the risk on it was 0.02. Are you going to really nickel and dime us over 0.02 risk? A bear is going to say in two years, if we look back and the bottom wasn't in, we'll say, well, technically speaking, normally we go lower. So this is one of those ones that I think you have to give to both sides, right? I mean, I think both sides have a clear point to make.
+
+## [19:30] Hash Ribbons
+
+[19:15] And so I think it's worthwhile to give it to both sides, just simply because you can imagine why the bulls would say one thing and the bears would say another. So we'll give that one to sort of both sides, both the bulls and the bears. The hash ribbons is one of these that, and again, we're going to include price momentum. It also has given a signal. So we have to give it to the bulls, whether you like it or not. The sort of the counterpoint is that it also gave a signal back in August and it was wrong.
+
+[19:45] And now it gave another signal back in January. Could be wrong again. Right. I mean, you know, we don't talk about this one a whole lot, partially because back in the summer, I was very against the idea of June being the bottom. And I really did not believe this indicator was really going to be accurate. And so, you know, I didn't really spend a ton of time thinking about it or talking about it. And you can see that I think that was a fair assessment. We eventually did go lower. But be that as I may.
+
+[20:12] that the question is has it signaled or not it doesn't mean you know it's not about was it wrong or not um it's just has it signaled or not and it did signal once wrong it's signaled again so that one's gonna have to go to the bulls all right so it's five before five before
+
+## [20:38] Puell Multiple
+
+[20:30] let's continue on, right? We got a lot of work to do here. And we're only really just getting started when you think about it. So the next one that I want to look at is the pure multiple. Now, this is going to be another one that I think you could say that goes either way. Because the issue here is that if you draw a line at the bottom of the page, the historic lows on the pure multiple about 0.3. Look at every single cycle. 2011, 0.3. 2015, 0.3. 2018, 0.3. This time,
+
+[21:00] Yeah, not really, right? I mean, it came close, but it didn't go down to that historic low. So I think I've been pretty lenient on some of the indicators for the bulls. So I'm going to give this one to the bears because, you know, it's possible. It's certainly possible that this marks it. But you got three clear data points here that historically have gone to 0.3, like all the way down to 0.3. And then this one, while it's gone to, it's gotten close.
+
+[21:28] but not quite as far down as it occurred in every other cycle. So we're going to give that one to the bears, right? Give that one to the bears. Now, there's other things we can look at, and one of them is, in fact, sort of the logarithmic regression chart. Now, this is one that I need to refit. Admittedly, I've said many times that we're going to have to refit it each cycle. Some people will say, well, why have you not refit it yet?
+
+## [21:51] Logarithmic Regression
+
+[21:59] The truth is that the last cycle's data was fit through April of 2019. And so I'd like to at least get it out that far if possible. But this is one of those ones where if you say take the price and divide it by the non-bubble data, it looks something like this. So it is pretty low. Even if you were to refit this, I think it's going to be a fairly bullish thing. So I think you give that one to the bulls. That one's a pretty...
+
+[22:27] pretty you know hand wavy type of indicator in terms of trying to call the bottom or not uh so i i don't think we should spend too much time dwelling on it but that is that is at least one indicator i guess i suppose to consider now i want to show you one and i actually talked about this one not too long ago on the premium side in fact and and it's an on-chain metric
+
+## [22:50] NVTS
+
+[22:47] It's the network value to transaction signal. This one is a very bearish indicator, okay? You could think about it like your price to earnings ratio, but for crypto, we don't have price to earnings for crypto. If you're not familiar with price to earnings, like if you go over here to the equity verse, we look at fundamentals, we have the price to earnings, the PE ratio, and you'll see what sort of the forward-looking PE ratio is in historical, but we don't have earnings. You don't have that.
+
+[23:13] in in crypto right you don't have earnings but one way that we could sort of think about this is what if we think about it not in terms of earnings but in terms of how much the network is actually being used and and that way if you do that you're basically saying the network value to its transaction ratio is equal to the market cap divided by the daily usd volume transmitted through its blockchain okay what's going on look at the levels right i mean it's basically at at major peaks when we're
+
+[23:43] not, you know, we're nowhere close to this mania phase over here, but it's basically at the same level. It was at its peak in 2013. So to some degree, what it could be showing is that the market cap of Bitcoin was not justified at 25K based on how much the network was being used. It was more so just dubious speculation based on cyclical behavior, not because the actual...
+
+[24:08] underlying asset was being used as much. I mean, again, this is not something I would love for Bitcoin to be used more. It just is what it is. I don't control what it is. I wish I did. But you can see that it's a pretty bearish indicator because normally when it spikes like this, it is marked, you know, some, especially to this level, right? It is marked some pretty significant blow off tops.
+
+[24:31] now you can also see that you know it came pretty high in these levels soon eventually it it ultimately went down during during the bear market but i would say this one's got to go to the bears right i think it you know i think you give it to the bears just because normally after it spikes like this it means new lows are are eventually coming so going thumbs going to go to the bears the reason we do this these videos
+
+## [24:52] Summary✔️
+
+[24:54] is not to just sort of get out of just saying bearish or bullish. You guys know my general stance has been very cautious and cash heavy for what, a year, over a year now. But it's to try to look at things more holistically and to say, you know, there are reasons that people are bullish. Like if you're a bear, you should understand why some people are bullish. But if you're a bull, you should understand why some people are bearish. And again, it's not always about being right. It's just about managing your risk.
+
+[25:24] Okay. I mean, if you're bullish and you can at least understand the bearish perspective, then maybe you keep some cash on hand in case it goes down. If you're bearish, but you can at least understand the bullish perspective, maybe you have a hedged portfolio where you have some Bitcoin in it just in case Bitcoin goes up, right? Like just in case you get these 60% rallies, which we talked about, right? And we get akin to the dot-com crash, right? Just in case that happens.
+
+## [25:55] RVTS
+
+[25:50] right now it's six to six and and we're just going to keep on on moving on here the other one is the realized network value to transaction signal so the realized network value this one is interesting because it gives a bit clearer of a signal look at this when it goes up like this at the end of a um bear market the first peak is not usually the bottom so or sorry once the first peak occurs it's usually the bottom is usually not in right so the first peak
+
+[26:19] we bottomed later it was on the second peak when you looked back the bottom was in in 2018 right sort of this first peak right here
+
+[26:26] the bottom was not in on this first peak but by the second peak the bottom was in so if this is the first peak you could say well based on the fact that this is the first peak the bottom's not in but if this sort of comes back down a little bit and then rolls back up to the upside and when you get a second peak by that point you might look back and say all right well based on history the bottom is in so i think because it's only on its first peak and normally it does sort of get this double peak at the end of a bear market and into the recovery year i think you give that one to the bears the social risk is something
+
+## [26:55] Risk Indicator Dashboard
+
+[26:58] that I've mentioned many times. Well, why do we talk about the socialist so much? Well, one reason is because it's one of the few indicators that actually predicts the secondary top in November, right? The other reason is that markets tend to bottom on apathy. They don't bottom when everyone's watching it. You know, when everyone's pulling up a chair on watching it go down, that's not usually when they bottom. That's when people don't care anymore.
+
+[27:21] This is the social risk metric. It goes from zero to one. Low is zero risk. High is one risk. You can see that in 2018, it bottomed on apathy when no one cared anymore. Right now, you might argue there's still too many people that care, right? And the social risk consists of subscribers to crypto YouTube channels, viewers to crypto YouTube channels, analysts, followers to analysts on Twitter for crypto, followers to exchanges on Twitter, and followers to layer ones on Twitter. And if you were to break this up,
+
+[27:51] into its constituents and look at the social risk and look at it in terms of the YouTube subs risk, it's pretty low. The YouTube views risk has fallen off a bit. It's popped back up now, but it's because some people are tuning in to see what's happening. Twitter risk is low. Followers to exchanges is kind of low, but it's also in a downtrend. And you can see once it really needed to bottom down here back in 2018 for it to be finally over. And then layer ones is also in a downtrend.
+
+[28:21] So the social risk is one of these indicators where I think it goes to the bears because you say, well, markets tend to bottom on apathy and people are still throwing in the towel. Okay, people are still throwing in the towel. So I think that one ultimately has to go to the bears. Let's look at the price risk. The price risk tells a somewhat different story.
+
+[28:44] If this was based on the Bitcoin risk metric, which we've talked about, the market cap risk metric for all of crypto, the logger and the progression chart, the market cap progression, the corridor that I made in the fear and greed index. And when you look at it, this is what it looks like. And I think in this case, you have to give it to the bulls. Because yeah, like you could say that it has gone lower, but there was also a time in 2015 where it basically went to the same level that it went to this time. So I think the price risk goes to the bulls. The other one.
+
+[29:18] is the on-chain risk the on-chain risk i think has to go to the bears because it has gone pretty low but every single cycle went lower than where this one has gone every single prior cycle right every single one again a bull is going to look at this and say well it's close enough and and the truth is is if you're a bull and you bought bitcoin at 15k it's probably a pretty good price in the long term even if we put in new lows so i don't really think you have too much to be worried about but
+
+[29:48] Technically speaking, every prior cycle for the on-chain risk, which consists of the MBRB Z-score risk, the PIL multiple, the MBRB score, the MC, the market cap to thermo cap, the minor cap to thermo cap, the transaction fees, the terminal price. So in this case, historically, it has gone lower. So I think that one has to go to the bears. Historically, right? Based on what we've historically seen. And then when you combine all of them to a total summary risk, it looks like this. And to me,
+
+[30:21] This looks like it leaves something to be desired over here, right? Like to the zero risk levels, zero to 0.1, zero to 0.1, zero to 0.1. This one hasn't made it there, right? It has not made it there. So I think when you combine them all, it goes to the bears as well. Now let's get one for the bulls. Let's find one for the bulls here. So I think the one for the bulls is probably just the bear market length.
+
+## [30:44] Bear Market Length
+
+[30:51] Typically speaking, the bear market length is going to last about a year. If you exclude the first cycle and you just look at the last two cycles, it lasted about a year. So if this one continues on like this and eventually puts in a new low, it will be the longest bear market. So if you're just assuming that this time is not different in that respect, then I think you just have to say, well, what if it just ended right here? You know, at a very similar time frame as the last two bear markets. Okay.
+
+[31:20] So that one clearly goes to the bulls. And I think the bears would actually be quite understanding of that one, you know, because as much as there's reason to believe that we could go lower, and I think there's clear evidence that that could easily be the case, there is this element of a cyclical component to Bitcoin of it tends to bottom in November, December, January, you know, timeframes. That's when it tends to bottom. And this time we saw a capitulation in November, but it was not.
+
+## [32:04] RSI
+
+[31:49] as big of a capitulation as we normally see. So I think you have to give it to the bulls simply because cyclically, it ran its course, you know, cyclically. Another one I'd like to explore here is the RSI. Now, again, compared to the dot-com crash, we know, watch the video from yesterday, that the weekly RSI can come back down here and double bottom, and that will be more indicative of a bottom. But
+
+[32:21] We're not doing that. Like, we're not comparing it to the dot-com crash. We're comparing it to what Bitcoin has done. You know, we're not saying, well, this is what happened in, you know, in a galaxy far, far away. We're saying this is what is happening, what has happened in Bitcoin in recent history. And if you take a look at, say, like the monthly RSI, one way that you could look at this is to say that this is some type of, you know, macro downtrend channel and that we've already sort of tagged.
+
+[32:47] the lower the lower part of this so why do we need to you know why do we need to tag it again i mean you can see it happen in 2015 but it's hard i think when you look at this indicator just like this it's hard to make a case based on this indicator alone that it's bearish right i mean historically when it's at these levels right like that's a pretty good time to dca into the market and this is why i continue to say you know dca is likely going to be the best strategy if you're watching this video
+
+## [33:04] Summary (Part II)✔️
+
+[33:16] with the idea that you're just going to waltz right in and buy whatever the bottom ends up being if the if the bottom's not in there's a good chance you're not going to even if bitcoin goes down to 12k 13k or 10k or whatever a lot of people aren't going to buy it because they're going to keep calling for lower prices so that's why dca typically does tend to work out
+
+[33:32] rather than trying to time the bottom. And the other thing that happens is if you don't buy, if you don't ever DCA like a 15K, 16K, 17K, what happens when you get these 60% rallies that we just had where it went up to 25K? That can be very difficult for people to manage if they don't have a position at all. And it could lead them into YOLOing in at the next local top, only to see liquidity being drained out of the system once again. So I do think you give it to the bulls. But I think you can...
+
+[34:01] If you look at it from others' perspectives, you could certainly make the case the other way. But again, I think we have to keep it to each indicator specific. It needs to be indicator specific. In this case, it goes to the bulls. It goes to the bulls. Let's continue on. So we did this one. We did this one. Well, we sort of did this one. This is sort of the risk level stuff.
+
+## [34:42] Death Cross
+
+[34:36] We did the regression. We did the running ROI. We did the bear markets. The moving averages we talked about. One of the ones for the moving averages, though, that I think is bearish is the fact that we have a weekly death cross, okay? And, you know, I know a lot of people sort of don't think these are important, and they could be right. But when we got death crosses for the S&P, it was usually pretty bearish when you get these death crosses. And normally, it meant the bottom wasn't hidden. Now, your normal 12...
+
+[35:05] 12 month forward term is pretty good. But a lot of times when you get death crosses, the bottom's not in, right? It can go down another 30, 20, 30, 40% from that time. And go back to the 70s, you'll see very similar stuff from the death cross. You'll see how the price continued to go down. So that one, that moving average, I think is more so one for the bears. The fact that you have this weekly death cross, it's never happened before, right? It's never happened.
+
+## [35:50] US Interest Rates
+
+[35:36] um that's something to consider another one to consider is um i'm gonna go a different uh let me go over here so i can pull this up without um without changing what i have on the other one so if you look at u.s interest rates not a whole lot of data for it right admittedly but what do we do know what do we know we know that last cycle bitcoin bottomed once the fed hit the terminal rate
+
+[36:10] Right. So the blue line is the United States interest rates, the Fed fund rate. And Bitcoin bottomed here when we hit the terminal rate. And then when the Fed began to ease, Bitcoin came back down, but it put in a higher low. Terminal rate has likely not been reached.
+
+[36:27] OK, you can go look at sort of the CME group and see that there's, you know, the expectations are that the terminal rate is likely is likely going to be higher from where it is now. Why is that? Because inflation is still coming in fairly high and the Fed has a job to do. Right. They have a dual mandate. And one of those is to keep inflation down. Obviously, they also want maximum employment. But right now and keeping inflation and getting inflation back down is more.
+
+[36:51] of an important consideration considering where it's secular, you know, really low levels on the unemployment rate. We actually just got some new data today that it popped back up to 3.6% after putting in a secular low at 3.4%. But based on, you know, US interest rates and seeing that last time Bitcoin bottomed when the Fed hit the terminal rate, we're likely not at the terminal rate yet. So that's the point for the bears. Another macro indicator that I think you have to take a look at here.
+
+## [37:17] Recession Risks
+
+[37:24] our recession risk, right? I mean, I think you have to. And if you look at the yield curve, you can see the yield curve is in fact inverted. Let's see if I can load this up. But the yield curve is inverted right now. And because of that, historically, risk assets don't bottom until after we're already in a recession. So the yield curve is inverted.
+
+[37:52] It was also inverted before the financial crisis. It was also inverted before the dot-com crash, right? And it's inverted now. So, and another way to look at this is to look at treasury yield spreads. Look at the three month and the 10 year. When it gets like this, usually the only way out is via a recession, which is the gray shaded region. Look at the spread on the two year and the 10 year. Normally the only way out of this mess is via a recession. It's just a matter of time.
+
+[38:17] That's what history would tell us. So from a macro perspective, I think that has to go to the bears as well, right? So the macro side of things, which arguably is a very important component, I mean, to some degree, I think you have to think to yourself, well, the Fed needs to be on our side for the market to bottom, right? And if you were to go take a look at the money supply, it's going down.
+
+## [38:42] The Money Supply
+
+[38:48] Right. Like the money supply is not going up, which can present an issue. Well, I mean, maybe it's popped back up a little bit recently, but it's going it has gone down some here. OK. The reason why that's an issue is because if you take a look at, say, like the S&P divided by the the money supply, you'll notice that, you know, basically we've gone sideways. Like it just tends to go sideways over very long periods of time.
+
+[39:18] And so you could argue that asset prices go up sometimes just because there's more money circulating. And if there's more money, people got to put the money somewhere. They put it into risk assets. Those risk assets go up and it's part of inflation. So if the money supply is going down, then that's going to provide a headwind for risk assets in general, including Bitcoin. And I think that's a point for the bears. I think that's a fair assessment. Now, there's some other indicators that we can...
+
+[39:52] take a look at i mean there's plenty really that you could you could really look at um but some of the other ones let me try to find one that is is a little bit different than some of the ones we've previously spoken about so so maybe maybe the macd is one that you could um that we could look at so if you were to go take a look at the at the moving average convergence divergence the macd you can sort of see that it's trending back up here
+
+## [40:18] MACD
+
+[40:26] And once it started to do this back over here, bottom was already in. Now the counterpoint is that this turned pink here in October, but we put in a new low in November. So even though it was moving in the right direction, we still put in a new low. So I think a bear would point that out, but a bull would simply say, well, it's turning in the right direction, which historically has been good. And I think that's sort of more like a tailwind for Bitcoin. So I think that one would go to the bulls.
+
+## [40:58] Fear & Greed Index
+
+[40:58] The fear and greed index, take the raw values of the fear and greed index, clean it up a little bit by taking a 90-day EMA. It went to some pretty low levels, right? Lower than it was at last cycle. I think you have to give that one to the bulls. I think you have to give that one to the bulls. I think a lot of you guys are familiar with the fear and greed index. Now, there's a lot of on-chain indicators.
+
+## [41:28] On-Chain Indicators
+
+[41:30] more so than some of the ones we've already looked at already but there are several different ones that we could take a look at i i mean there is sort of this risk here of becoming a bit too redundant and i and so i don't necessarily want to go through every single one here's the net unrealized profit and loss some of these are hard because they just tend to go higher from one cycle to another um but
+
+[41:52] I think a bull could look at this and treat it as a reason to be bullish. Because yes, it didn't go as low as it did last cycle. But you could say the same thing for the cycle before that as well. So I think that one's got to go to the bulls, right? If you look at the net unrealized profit and loss. And I'm just trying to be fair to both sides here, where it seems like it's realistic. If you look at transaction fees, I'm not really sure if this is going to be useful in trying to figure out if the bottom is in or not.
+
+[42:22] but transaction fees have been going up recently um but you know they've gone up before and it didn't really mean a thing in a bear market so until you see another bubble occur i don't really know if this is going to be a great one to make a case either way to be completely honest hopefully hopefully that makes sense i'm trying to remember if there were any other ones that i i looked at because we looked at um i know we looked at the logarithmic regression
+
+## [42:53] Log Reg Rainbow
+
+[42:51] we looked at the so there's also the logarithmic regression rainbow which is probably one that we could pull up so let me pull that one up so here's the rainbow so you could argue here so you know the first and actually i need to go to the other chart that actually has more data so the first cycle here um and we're kind of down in these lower ones the blue one and then we were sort of at the same one here
+
+[43:26] And then we drop down a regression band. And then we drop down a regression band. And then if we drop down a regression band again, that means going to this lower one over here. So perhaps that one would go to the bears. But again, it's one of those hand-wavy ones. It's not very crystal clear as to what direction really it should ultimately lean. But I think we're going to give this one to the bears just because the last two have seemingly dropped down a regression band before.
+
+[43:54] we really geared up for another move. The counterpoint, of course, is the fact that we moved to a lower regression band here, but it was actually at a higher price because it took so long to get to. But the way it stands right now, we tend to go down another regression band. And so it's possible that if we hit this lower regression band, it could be at a higher price than we are today if it takes a long time to get there.
+
+[44:21] But because it's a potential outcome, I think that one has to go to the bears. OK, I think you can make the case either way. Right. Like you could probably say either way. So maybe to be fair, you give it to both sides. You know, you probably because, you know, there's a good chance that it's all going to be dependent on how you interpret. You know, you interpret it as being more bullish. You interpret as being more bearish.
+
+[44:46] So it's sort of up for some type of interpretation. And I certainly wouldn't be surprised based on how subjective all this is if at various points in these videos over the last year and a half, I might have interpreted them slightly differently. I mean, I have definitely leaned on the bearish side for most things for a long time, but I wouldn't completely put that out of the question. We talked about the profit and loss.
+
+## [45:22] Fair Value Log Reg
+
+[45:11] And, you know, we've covered a lot here. I think one that some people point to is, well, let me go back and look at this one. Because this one, if you look at the fair value of, or based on all data, perhaps that is one that you might look at as being somewhat bullish. Like if you take the price divided by the fair value, we're actually at pretty low levels. And it came down to levels that were...
+
+## [45:54] Bitcoin Dominance
+
+[45:40] very similar to what we saw two cycles ago. So this one would probably go to the bulls. I think another one that goes to the bears is the dominance of Bitcoin. So normally, one way to sort of get out all this garbage from the space is for Bitcoin to sort of eat the altcoin market alive. And I don't know that you can say that that's really happened yet. And recently, the Bitcoin dominance has pulled back. If you exclude stables, it's still going up. It's still been putting in...
+
+[46:21] Well, generally, it's just been putting in higher lows. I mean, it's up 48%, right? So, I mean, the dominance continues sort of slowly go up when you exclude stables. But last cycle, when it finally went up a lot, the bottom was not in, actually. So, I think that one has to, in fact, go to the Bears. Pretty even score so far. I mean, you can see there's a lot of reasons to sort of believe both sides. You know, there's cyclically...
+
+## [46:46] Summary (Part III)✔️
+
+[46:55] you could make the case, right? But from a macro perspective, there's certain reasons to believe it hasn't happened yet. And from sort of like a price drawdown perspective, you could argue that it hasn't really happened yet. Now, the counterpoint is to say, well, each cycle has some element of diminishing losses. So this one was about a 94% move to the downside. This one was 87, 86, 87.
+
+## [47:11] Diminishing Losses
+
+[47:25] This one here was about 84. This one here so far has only been 77. Maybe that's enough, right? Maybe that's enough. The counterpoint is that we could go down to, you know, to 12K, to 10 to 12K and still be with diminishing losses. For us to go down 84% from the peak, I mean, we'd have to go like below $10,000 or so. So you still have some leeway around that level. You still have some leeway to go to a lower price and still technically be diminishing losses.
+
+## [48:03] Closing Thoughts
+
+[47:54] When we didn't have a recession scare, right, which is probably an important consideration to make as well. So I think you have to think about that, too. Look, we've covered a lot. And I don't know, you know, how much more is going to be gained by continuing to sort of go down this path. Clearly, you can make the case either way. You know, I've for a long time, my what I've said many, many times is.
+
+[48:21] You know, being cash heavy in case, especially in case the altcoin market kicks the bucket. And then, you know, a portfolio that has some Bitcoin in it as a hedge to just help with some of these rallies. And then, you know, ultimately, I think 2023 is going to be just a year, a choppy year, to say the least, a recovery year where we try to just slowly recover and find a bottom somewhere, whether it's 15K or a lower low. And then we slowly build out from it. So, I mean, I think at the end of the year.
+
+[48:49] you're going to look back at this year and we're just going to say it was a recovery year. You know, maybe we put a new low, maybe we didn't, but you know, going out in a 2024, 2025 timeframe, it's probably not going to matter too much is my general assessment. So, you know, probability wise, I think I'm still in the camp that like,
+
+[49:10] It does seem like there's... I think you have to understand where I'm coming from. I'm a fairly risk-averse investor. So for me, there's enough evidence to suggest that it could go lower. So therefore, I'm going to be open-minded to that potential outcome. Just like I was back in the summer when a lot of people were saying June was the bottom. A lot of people were calling June the bottom back then, and it wasn't.
+
+[49:35] And, you know, sort of the knee jerk reaction to some of those videos is to say, well, you know, you're just being too bearish. But you take, you know, you look back on it and we see what happened in November of 2022. And the truth was that there were reasons to be bearish and ultimately a new low was realized. And so then I think you have to wonder, is that same thing going to play out again?
+
+[49:56] Or are there enough bullish indicators that have sort of signaled to give enough confidence to sort of the bulls to keep it from going lower than it already has? Again, just to summarize, my general assessment is that it's understandable why some people are bullish. I don't think it's worthwhile to give people who are bullish a super hard time because, again, we can see the reasons why they are.
+
+[50:23] On the other hand, from a macro perspective and based on some of the indicators, specifically based on Bitcoin and not even based on macro, there would be some reason to believe that it could go lower. So if Bitcoin goes back down to 15K, it could be a double bottom, right? Like that's a potential outcome as well. And if we do get a double bottom, you might actually see some of those indicators signal that didn't signal before. As crazy as that might sound like, you know, you could see things like the supply and profit and loss.
+
+[50:52] provide a signal just because there's more people that bought all this, you know, they bought the 60% rally and now they're all underwater. So that's something to keep in mind as well. I do hope that this general assessment is useful to you. Again, the purpose of the video is not to tell you definitively one way or another. I can tell you that compared to the video we did a year ago, there's a lot more bullish indicators than there were back then when Bitcoin was at 40K, right? So...
+
+[51:21] You're getting a much better deal today at 19K than you got back over here at 39K. It doesn't mean we can't go lower, but you're getting a much better deal. My guess is that within the next six months or so, you're likely going to be out of some of these macro headwinds. You're probably going to have seen some of the other indicators flash, and therefore it will be a more obvious case for the bulls. Until that time, I think we just chop around.
+
+[51:50] for a while. And then maybe by the next quarter or two quarters from now, if we still haven't put in a new low, then and we're still just sort of chopping around between 15K and 25K, then maybe by that point, you just say, well, you know, there are plenty of reasons to be bearish back in Q1. But if Bitcoin hasn't put in a new low in the next couple of quarters, you know, if it hasn't put in a new low by the end of Q3, then maybe it's not going to. And then you just sort of flip back to the bull side.
+
+[52:20] On the other hand, if we do put in a new low, then those sort of those final indicators for Bitcoin that leave a little bit more to be desired would probably provide a signal. And then that could be enough reason. And then the only thing I think you have to worry about after that is does the macro allow for it, right? Do we go back to quantitative easing or not? Because ultimately, if I'm being completely honest, at the end of the day, the indicators are great, right? They're great. But if the Fed were to just do what it's doing forever,
+
+[52:49] right? Like if they were to just keep raising interest rates and rolling off assets from the balance sheet, asset prices would just keep going down, right? The reason why they don't just go down forever is because the Fed will pivot at some point, right? I mean, the money supply, also the money supply will go back up at some point, but the Fed will pivot at some point. So to some degree, until the Fed pivots, we're still fighting an uphill battle. It's a difficult battle.
+
+[53:14] it doesn't mean that bitcoin can't win the battle but it's a very difficult battle to face and therefore as a risk averse investor like myself i think i have to consider that hey we're fighting the fed right now to assume the bottom is in if the fed pivots and bitcoin hasn't gone any lower than 15.4 then i think you can make the case for it but until you see some type of pivot or at least a pivot in sight you're still fighting the fed and you know it's just a matter of time
+
+[53:42] before, you know, before something happens and then they have to cut interest rate or they have to cut rates. And normally when they start cutting is when you can see markets go down a lot too. We saw Bitcoin go down in March of 2020.
+
+[53:55] as well and and they were already cutting in in late 2019 bitcoin was still going down because they start cutting once the economy is is very is very weak and they're trying to help stimulate the economy again so that's something that i think still lies in our future as well and so until we're really past some of that stuff it might be premature to get too optimistic about being about the bottom being in fast forward a couple of quarters from now if it still hasn't happened then maybe you can start to make that case for it
+
+[54:18] In the meantime, I do hope this video has been useful to you. If you want access to the website, IntoTheCryptoverse Premium, just go to IntoTheCryptoverse.com. Again, we are running a sale right now, so make sure you check it out. You can lock in that rate as long as you do not cancel. We do have several different tiers available. One's even a free tier, right? So if you want to just sign up for a free tier, you can do that as well. And we put out a weekly newsletter. So make sure you guys check that out. Make sure you subscribe at the very least. And I will see you guys next time. Bye.

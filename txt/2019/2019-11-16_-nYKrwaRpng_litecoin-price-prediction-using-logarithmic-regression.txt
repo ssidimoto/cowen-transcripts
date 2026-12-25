@@ -1,0 +1,48 @@
+---
+video_id: -nYKrwaRpng
+title: "Litecoin price prediction using logarithmic regression"
+date: 2019-11-16
+url: https://www.youtube.com/watch?v=-nYKrwaRpng
+duration_s: 502
+words: 1307
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] Welcome everyone, thanks for jumping back into the Cryptoverse. Please like and subscribe with notifications on if you guys like this content. I like to show things in a little bit of a different way than most people do using different types of analysis. In this one we're going to be looking at logarithmic regression of Litecoin. And so I did this for Bitcoin and Ethereum recently and I was asked to make one for Litecoin so I've done that.
+
+[00:26] So basically what I did was I fit these logarithmic regression lines to the data and nothing else, no market sentiment or anything else like that. But I just kind of want to go through what, basically try to help understand what the price is doing by visually looking at it on a logarithmic regression plot. So one of the things we notice is that
+
+[00:51] Litecoin has these halvings, just like Bitcoin does, and it happens approximately every four years. Now, Litecoin has this thing where it doesn't really seem to go through the same exact cycle that some of the other coins do. And in fact, for a lot of the regression curves,
+
+[01:16] This bottom over here would have been much lower on this graph, but it just seems like it's much higher than the other coins I've looked at. So anyways, what we're looking at here is trying to determine where Litecoin might be headed if we were to continue our current behavior in terms of our logarithmic regression growth. So one of the things I want to point...
+
+[01:43] out to you guys is how the halving affects the price. So back in 2015 you can see that leading up to the halving we had a a very large increase in price and you can see that on these curves here we went up one two three four okay on these logarithmic regression lines we went up four.
+
+[02:07] And then we corrected back down into the halving. So we started going back down before the halving occurred. And then if you fast forward to today, here's the halving. And before the halving, we saw this increase. And if you look, we went up one, two, three, four. So the same as over here on these logarithmic regression lines. And then we then corrected down. And in both cases, we corrected down three lines. So you can see one, two, three.
+
+[02:37] ultimately which led to this, and then currently we're at 1, 2, 3, and this is where we currently are, and I've drawn this for some speculation, but we'll talk about that in a minute. Now, if you look at the lows here from each cycle, after we have a peak, we have a low, then we have kind of like an intermediate high, a local high, where
+
+[03:04] It's just basically the pricing in of the halving, which then we see a correction. But you should note that the correction that occurs after this run-up in anticipation of the halving, the correction is not nearly as... Basically, it doesn't get us to where we initially were. So initially we were much lower. We go up, and then ultimately it lands us one regression line higher than we were. At least that's what it has done.
+
+[03:33] so far. So if this were to continue to play out, then in the next bull cycle, or the next market cycle, I should say, it'd be interesting to see if it does a similar thing where it goes up four regression lines before the having, corrects down into the having, and you can see that when the having occurred, it had corrected down two regression lines. So here, from the
+
+[03:57] From this regression line, we came down 2, and then from here, we came down 2 into the halving. Then after the halving, we essentially oscillated between these two curves and then ultimately came down to the second-to-last regression line, and once we kind of rode that line, that's ultimately right before we saw this massive run-up in price.
+
+[04:21] And you can see the same thing potentially happening over here. We came up four regression lines, came down two into the halving. We've come down that other way and we might be oscillating in here for the remainder of, you know, or the next year potentially. We might be around this area. And if we were, that would basically put the low, a Litecoin low of around $40 potentially. And then going all the way up to potentially $55 by the...
+
+[04:50] by 2021. Now, if we were to continue this, basically the same pattern, then we might see a run-up to the top of this regression line over here, which would be a pretty significant run-up. I mean, it would be a decent percent gain there. But ultimately, if we were to continue the same pattern, then we might just be between these two regression lines for the next year or so.
+
+[05:20] And that's perfectly normal. I'm not here to shill you on any coin. I'm basically here to tell you what I think is going to happen. And I think that there is a decent amount of evidence that we are just simply repeating what has happened before. And clearly the past does not always predict the future. But, you know, so far, going up four, going down two into the having, and then going down one more has been repeated. And all of this was following a...
+
+[05:48] a very strong bear market. So just keep this in mind. So past this point, it's just speculation. We might see this oscillate between these two regression lines, and we might see this ultimate peak, which would potentially get us to around $1,538. Basically, I got that by looking at the percent gain here, and I essentially... I didn't use the same percent gain, because if you look at other cryptos,
+
+[06:18] From cycle to cycle, they become less and less. So this is basically about a 300% increase from here to here. And I think this is definitely possible that we see a $1,500 Litecoin. But we'll have to see what happens. Clearly, for many cryptos, or at least for Bitcoin and Ethereum,
+
+[06:43] They kind of fall down these regression lines. But I don't think, I don't really think that's, I don't think it's the same story with Litecoin exactly. You know, you can see that here we started way higher than the other ones with Ethereum and Bitcoin. So these regression lines aren't, they don't exactly, I don't think they have the same.
+
+[07:07] they're representing the same thing when comparing to Bitcoin. So this is basically my idea of what could potentially happen. Probably not a lot of stuff to happen for the next year. Maybe there will be, but I could see us just remaining between these two lines and then seeing a pretty big run up, maybe sometime in early 2021.
+
+[07:34] which might, you know, it might correspond to Bitcoin reaching a previous all-time high. Now, if Bitcoin were to reach an all-time high before early 2021, then, you know, I think this, you could, there'd be evidence to say that we can move this up some and we might see a spike before that. Because typically Litecoin does really well once Bitcoin reaches a previous all-time high. So that's what we're going to be ultimately looking for for this spike. So just, you know, be ready. I think we have time.
+
+[08:03] Bitcoin's currently around $8,500, and I think we have plenty of time before it gets to $20,000. So just hang tight, and we'll update these videos in the coming months. So again, if you guys like the content, please like and subscribe, and I will be sure to keep you updated. All right, guys, bye.

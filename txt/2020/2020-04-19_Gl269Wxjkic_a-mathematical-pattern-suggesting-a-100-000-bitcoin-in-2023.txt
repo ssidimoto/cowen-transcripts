@@ -1,0 +1,122 @@
+---
+video_id: Gl269Wxjkic
+title: "A mathematical pattern suggesting a $100,000 Bitcoin in 2023/2024"
+date: 2020-04-19
+url: https://www.youtube.com/watch?v=Gl269Wxjkic
+duration_s: 1094
+words: 3076
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:47 Extending the chart"
+  - "06:35 Fair valuation"
+  - "09:20 Another bear market"
+  - "10:45 When to buy"
+  - "12:28 Bitcoin valuation"
+  - "13:30 Conclusion"
+---
+
+## [00:00] Intro
+
+[00:01] hey everyone thanks for jumping back into the cryptoverse today we're going to be talking about bitcoin we're going to be looking at logarithmic regression or in this instance the primary logarithmic regression band fit to non-bubbled data so if you guys like this content please subscribe to the channel turn your notifications on and check out the telegram channel here which you can find a link to in the description below um if you want to join a community of over 2500 people uh with some really good
+
+[00:28] really good discussions about these charts, then check that out. I should remind you again, this is not financial advice. This is just me looking at cryptocurrency from a mathematical point of view. So let's go ahead and jump in. So the reason why we're looking at this chart, so I published a video on this chart maybe a couple weeks ago or so.
+
+[00:49] And I actually got a lot of questions about it because I said something in the video that a lot of people were somewhat confused by. So I want to go through systematically what I mean and show you how mathematically it seems like everything lines up almost perfectly from a mathematical point of view. Not a fundamental point of view, but just from a pure mathematical point of view, how it seems like or appears that things line up in a way that is very eloquent.
+
+[01:17] um so if you're not familiar with this i took you know what i deemed non-bubble data which you can see highlighted in red i fit that to a logarithmic regression curve which takes the form 10 to the power a times the ln of x minus b and all that is is so it's 10 raised to all of that um so i fit those coefficients this is the the fit i got and uh
+
+## [01:47] Extending the chart
+
+[01:43] let's just go ahead and dive in to what the question was so the first thing i want to do to to answer this question because of the confusion last time is i want to extend the chart so the reason we're extending the chart is because we're talking about a theoretical peak of our next crypto currency market cycle um and the next one if you follow this channel you would you would you would be aware that
+
+[02:11] as far as i'm concerned the math points to a a cycle peak in uh in in a few years so 2023 plus or minus you know some some tolerance around there but certainly it does not suggest a cycle peak in 2021 which is what a lot of people think um but if if you if you look at the data for what it is
+
+[02:36] it does suggest a lengthening cycle. So with that said, we're going to go ahead and extend the logarithmic regression curve out to, you know, let's say the middle of 2023. Let's just extend it out that far. Obviously, the peak could happen, you know, earlier than that. Obviously, it could happen in 2024. But we're just going to, we're going to look at, say, the middle of 2023 to give us an idea of where we would be.
+
+[03:02] Now, the question stems from this chart. So in the last video on this information, I talked about how if you draw a trend line, our favorite imaginary line, and extend this out, it might give you a...
+
+[03:20] difference like say a percent difference between the price and the primary logarithmic regression line so we're just talking about what is the the percent difference between this point these points the price and this primary regression band so if we can identify a trend in that then maybe it'll help us determine a cycle peak if that makes sense so here
+
+[03:46] We have, you know, we see the trend line and we see that each cycle peak, the price, so the difference between the price and the log line, that percent difference, is getting less.
+
+[03:57] And that is also backed up with other things that should reduce macro level volatility, diminishing returns, and obviously lengthening cycles. And I said, the question comes up because I said, well, if you extend this line out, it'll be, you know, a few hundred percent. I think I actually said 600%, which is an overestimation as to where it would be. I think it's 600% in 2021. So if it were to peak in 2021, then maybe it would be around 600%. But if it peaks in, say, 2023,
+
+[04:26] it would be different. So let's extend it out so we can better understand where the trend might, where the math leads us. So if you extend this trend line out, let's say we put it over here, okay? So let's say the earliest the peak could happen would be the end of 2022 and the latest, you know, maybe sometime in 2024. I don't think it would happen at the end of 2024, but if you were to look at, say, maybe like
+
+[04:54] you know i would say 2023 plus or minus you know eight months something like that i i don't know for sure but i think it's it's it's most likely going to be in this window over here not in this window so not between 2021 and 2023 i think it's going to be between mostly say 2023 and 2024 sometime in that time frame if we're lucky maybe the end of 2022 but
+
+[05:20] it seems to be more more likely than not that it'll be some somewhere in um you know 2023 maybe 2024 but if if it is if it is somewhere over in this region then what would the percent difference between the price and the log line if it continues this trend be so we look at this red line and you can see that in this window
+
+[05:45] it's a 300 to 200 percent difference so here you can see it so if it if it happens say the end of 2022 then it might be a 300 difference if it happens say the end of 2024 then it might be a 200 difference but why does that matter does the percent difference necessarily
+
+[06:04] indicate a different price it doesn't necessarily indicate a different price because if you go back and look at the logarithmic regression line it's always increasing now we know that logarithmic regression curves each market cycle they have to be refit because if you don't then you're going to get an over prediction so you want to continuously refit them because the growth is decaying
+
+## [06:35] Fair valuation
+
+[06:26] But if you use all the data we have, it can at least give us a fairly good estimate as to what the next cycle is going to do. So with that said, if you look here out in, say, the middle of 2023, the fair valuation on the trend line would be a value of $40,000 if this growth were to continue.
+
+[06:51] Clearly, there's always that chance that it does not continue. It's possible that we fall below the regression line. Remember, it's just an imaginary line at the end of the day. All it is is a mathematical equation fit to non-double data. But let's suppose that it is somewhat reasonably accurate. Even if there's some tolerance on this, and I've even tried to include a tolerance by drawing a gray shaded region.
+
+[07:17] um beside this line um which you can see extends down a few thousand dollars and up a few thousand dollars because our our motto here is what is a few thousand among friends i mean we're not we're not here to pinch pennies we're here to look at the macro level uh scale so if it is a 40 a 40 000 fair valuation now obviously that could be 30 000 it could be 50 000 depending on exactly what the price of bitcoin does by this time
+
+[07:45] But if the fair valuation of Bitcoin is $40,000 and it's in the middle of 2023, then we might expect a 200 to 300% difference between the price and the fair valuation if there is a speculative bubble. So with that said, you can imagine if the price is $40,000, a 100% difference would be putting the peak at $80,000. A 200% difference would put it at
+
+[08:14] um at 120 000 and a 300 difference would put it at 160 000. um so if it's you know it might be somewhere in between uh this is why i typically say that i think the peak will likely be just north of six figures um potentially you know 120 000 140 000 somewhere along those lines is where i think it might happen now with that said
+
+[08:43] There's obviously chances that it doesn't break six figures. Psychologically, that could affect things. But then again, Bitcoin went to $20,000 despite $10,000 being a psychological barrier. You could obviously argue there were external factors. I'm not going to get into that now in this video. But regardless, if these patterns continue, then...
+
+[09:07] it puts us at a valuation of 200 to 300 percent over the fair valuation trend line, and the fair valuation trend line would be at $40,000. So if the fair valuation trend line is at $40,000, then the peak, the speculative bubble, would come up above $100,000 if this mathematical pattern continues and we see something that looks like this, where it goes back up.
+
+## [09:20] Another bear market
+
+[09:31] And then we repeat the cycle and then continue on chugging along, going into another bear market that would likely encompass two halvings. I love saying that just because it really rubs people the wrong way when I have the audacity to suggest that one market cycle might contain more than one halving. But I think, you know, let me know what you think about it in the comments below.
+
+[09:57] time will elucidate the truth you know we can argue about it all night long um but you know if this plays out like i think it's going to then it's going to become fairly obvious sooner rather than later because we're already in the second quarter of 2020 and and bitcoin is from what i can tell is not following that four-year cycle because if it were
+
+[10:22] it certainly, you know, it would already be above the 20-week moving average and really chugging along to better valuations now. And ultimately, it would need to get to $20,000 sometime in 2021 for that four-year cycle theory to even have a chance, I think, of being remotely correct.
+
+## [10:45] When to buy
+
+[10:45] and even if it does get to twenty thousand dollars by the beginning of 2021 the move from twenty thousand to a hundred thousand could still take two or three years um and you know so we'll see what happens i tend to think that and i've mentioned it in many videos that i think that 2019 and 2020 and even early 2021 are going to be the best accumulation years of this cycle so if your primary
+
+[11:09] if your primary goal is to accumulate bitcoin and you're looking to do it at a low risk level which i also cover in other videos then you know 2019 2020 even some of 2021 those are likely going to be the times to do it because you want to be accumulating um sorry not financial advice i want to be accumulating when we're in the primary logarithmic regression band so in this region okay this is where i like to accumulate
+
+[11:38] Over here, we were there. We're in it over here. You can see that in the last cycle, we were above that line and below that line. Earlier in this market cycle, in 2019, we were above the line for the most part. Now we've come below the line into the lower band, the lower band part. But we bounced off of it, and we're back to that center line.
+
+[12:03] if you are if you're dumb money then you're not paying attention to any of this stuff you are you know you're you're just constantly talking about you know when is bitcoin going to go to the moon expecting it's going to happen in 2021 you might get frustrated when that doesn't happen capitulate um and right when you're capitulating because you think that okay well if the four-year cycle is not correct then bitcoin is dead
+
+## [12:28] Bitcoin valuation
+
+[12:27] um and then you know that that's probably what's going to happen and many of those people might capitulate out of the market to go somewhere else and then
+
+[12:35] you know they might get left behind in terms of actually seeing those those better returns to come in 2022 and 2023 maybe even 2024 um but 2021 as we've mentioned certainly does not seem to be the time that bitcoin will see this new um you know this paradigm shift again and there are going to be some people out there that have a hard time wrapping their head around the fact that how could bitcoin have a fair valuation of forty thousand dollars and
+
+[13:04] I will remind you that going from $0.10 to $20,000 is way more impressive than going from $6,000, $7,000 up to $40,000 for a fair valuation. And this isn't even the speculative bubble. This is just a fair valuation trend line that typically shows the support region for where historically Bitcoin finds its support when it's in a bear market.
+
+## [13:30] Conclusion
+
+[13:30] So, with all that said, I hope that this clears things up for the people that had a lot of questions, because I did get a lot of questions on what I meant by this percent difference here. What did I mean by, like, what does that mean? A lot of people thought it meant, oh, it means the percent difference between the price today. It's not true. It refers to the percent difference between the logarithmic regression line, the fair valuation, in the year that I was talking about.
+
+[13:59] in 2023 it's the fair valuation mark and then the percent difference between the price and that log line would be two to three hundred percent if it continues this pattern and here you can quite eloquently see um the the lengthening cycles you know this is a shorter time period it gets longer and then it continues to get longer putting say at the next cycle peak um maybe in 2031.
+
+[14:29] or even maybe later. People don't want to hear it, but as far as I'm concerned, this isn't just a shill Bitcoin channel. It's let's look at what the data says to try to understand and squeeze out from the data whatever patterns we can find. What do these patterns suggest? How can we use this to our advantage? And it can also help us
+
+[14:57] prepare for what's to come. Because if you're mentally prepared for a lengthening cycle, then you're not worried about day-to-day price movements. You have your eyes on the longer-term picture. You have your eyes on the prize. And it's far out there, but it's not out of reach. And so we take this in stride. We know the risks we take when investing in Bitcoin and cryptocurrency because it obviously is not a sure thing. But for those of you who enjoy
+
+[15:26] um you know taking that risk and and you believe that bitcoin is going to continue rising in its valuation then let's at least look to see what historical data tells us so that we can at least inform our investments um in a better way than just doing it blindly because someone tells us it's a four-year cycle
+
+[15:50] i think basically we'll wrap up the video so again if you guys like the content we do try to provide these custom types of graphs and data science for not only bitcoin but other coins as well and i also look at other markets traditional markets etc so if you guys like the content again subscribe to the channel
+
+[16:10] Turn your notifications on. If you want to discuss this stuff, I'm pretty active in the Telegram channel. We have 2,500 members. When we get to 3,000 members, I'll be finding a third admin to help control the channel because I want to keep it focused on what...
+
+[16:25] what is good to talk about and not let it get too far off topic. So we have good administrators now. We'll be looking to add a third one. And basically, I'm just going to be looking to see the people that are active in the channel and just contributing to the channel. Those are the people that I want to be the admins and to help.
+
+[16:48] be a part of the community as it grows. So with all that said, you know, I would love it to have everyone subscribe and join the Telegram channel. If you want to support the content, support what I'm doing, then you can check out patreon.com slash into the cryptoverse. Or if you'd rather pay with fiat, you can check out the description below. And the reason you might want to do that is because I do publish a weekly newsletter.
+
+[17:13] um and uh it will give you risk updates and and other types of updates even like logarithmic regression and traditional markets so that comes out um tentatively it's coming out every sunday so i've i've published two so far with the third one to come out um this sunday so today um depending on where you are in the world i guess but it'll be sunday for me when it comes out um and then also i do
+
+[17:39] i do publish a lot of other things for people who follow the private or the premium content i publish um i have a google sheets that that shows you the risk levels at different price points and we look at fair valuation and undervaluation and overvaluation of the total cryptocurrency market cap i even have something for tesla on the google sheet as well as some other things so
+
+[18:01] um if you guys want to join that and we have a private telegram channel for that group then check out patreon.com into the cryptoverse if that's not your style which i understand uh subscribe and i will see you guys next time bye

@@ -1,0 +1,104 @@
+---
+video_id: e17qQIXNOw0
+title: "Bitcoin: Modern Portfolio Theory and the Sharpe Ratio"
+date: 2020-06-21
+url: https://www.youtube.com/watch?v=e17qQIXNOw0
+duration_s: 1235
+words: 3753
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today we're going to talk about Bitcoin, and we're going to be focusing on modern investment theory and the Sharpe ratio. So if you guys like the content, we do like to talk about, you know, more quantitative analysis, data science approach to cryptocurrency, and other markets as well. If you guys like this content, please go ahead and subscribe to the channel, give the video a thumbs up, and if you want to join the community and discuss these things, you know, on a more regular basis, you can always check out my...
+
+[00:30] my telegram channel here which does have around 3600 people in it and for premium content and access to you know exclusive things you won't find on my public channel and check out my website at intothecryptoverse.com let's go ahead and jump in so what is the sharp ratio so it was developed i think back in the 1950s as a way of measuring you know your your risk versus reward on a given asset and today it's used by you know banks all across the world
+
+[00:59] um in terms of say risk management so what is the sharp ratio exactly so if we if we plot or if we show the equation for the sharp ratio it's simply rp minus rf over sigma p where rp is your investment return so in this case it would be what is the you know over the window that we're looking at what is the the return of the asset and for for the purposes of this video
+
+[01:26] i looked at monthly returns and then compared it to the risk-free return of treasury yields so this is this would be rf so you're taking the investment return subtracting off the risk-free return and then dividing by the standard deviation of the investment so in this case this would be dividing by the standard deviation of the bitcoin returns over that time period if you do that and you just you know you start it from the you know from
+
+[01:53] all the way back to when we have historical data for Bitcoin, for the price of Bitcoin, and you always include historical data as we go through time and also continue to include new data, you can see that the Sharpe ratio has dropped considerably over the last several years. I mean, it's quite remarkable. I mean, it was when it first came out, you know, the price of Bitcoin shut up.
+
+[02:16] considerably over the next couple years, which is why the Sharpe ratio initially was several hundred. But this is usually unheard of in terms of Sharpe ratios. But over the last several years, you can see it has dropped down. I should draw your attention to the fact that this is a logarithmic scale. So note that each move from major tick to major tick is 10x. So if you're not familiar with that, make sure you get familiar with it because it is important.
+
+[02:43] But over time, you know, you can see we have been coming down, leveling off a little bit. And you can see that today the Sharpe ratio is just over three. And this is including all of Bitcoin's historical data. So here you can see this is the investment return, the fiscal return, and the standard deviation of the investment. To give you an idea in general of what is a good Sharpe ratio, a Sharpe ratio of one would be considered, you know, good or acceptable.
+
+[03:12] Two would be very good, and then three would be excellent. Now, I get this is a little bit hand-wavy. There's not a hard science behind it, but if you tell someone, hey, the Sharpe ratio of this asset is three, they're probably going to think, oh, so it has a pretty good risk in terms of the return that you could expect.
+
+[03:38] The current Sharpe ratio, given all of Bitcoin's historical data, is currently 3.5. But you can see that it has actually fallen quite a bit over the last several years. Even since 2018, you can see that it has fallen from around a Sharpe ratio of around 5 or 6. Over the last couple years, it has gone all the way back down to around 3.5.
+
+[03:59] But note that we know that the price of Bitcoin, it peaked at the end of 2013, it peaked at the end of 2017. So you can see the Sharper ratio going up during those times. So here as well. And at some point, and if you subscribe to the channel, you know we talk about LinkedIn cycle theory, then the idea would be that the next peak would be sometime out in, say, mid-2023 or so. So we might see, you know, another kind of a long...
+
+[04:27] curve upwards and then just a slight peak where the the sharp ratio is ultimately going to continue to go back down and get closer you know probably closer to a level of two or three now what you know i get one of the main questions i get on the channel is what is the purpose of investing in bitcoin when you can invest in ethereum or any other number of coins and expect to see higher returns well
+
+[04:54] Maybe we do expect to see higher returns in other assets, but the volatility on these assets is a lot higher. The risk is a lot higher than it is on Bitcoin. So we know that the Sharpe ratio has a way of measuring your risk reward. And so if you plot the Bitcoin Sharpe ratio and then also show the Ethereum Sharpe ratio, you can see that recently, given all historical data for both assets,
+
+[05:23] um i mean and you could argue that maybe we should have just measured it for bitcoin starting at this point but given all historical data the ethereum sharp ratio has actually dropped below the bitcoin ratio meaning in terms of risk bitcoin would be a better investment in terms of say your expected you know your your return um against your risk so uh
+
+[05:46] This is interesting. It's another reason why I always say, you know, Bitcoin is the largest allocation in my portfolio. It has been, it is, and it always will be in terms of cryptocurrency. Now, of course, we do expect, I mean, a lot of times we talk about Ethereum and we looked at the logarithmic regression analysis of Ethereum. We recognize where it is, you know, the backbone essentially of a lot of different applications. And it's like, you know, a platform that a ton of people use.
+
+[06:13] I do think it's going to have a very decent market cycle. I would expect it to outperform Bitcoin. But again, the risk on investing in Ethereum is higher than the risk associated with Bitcoin. And we know there's no such thing as a sure thing. There's no guarantee that Ethereum will go back to $1,000 or $5,000 or anything. We don't know. We think that it will. But again, at the end of the day, no one really knows where these things are headed.
+
+[06:41] um so if you if you look at it like this you can start to maybe appreciate okay well in terms of say risk reward there is some merit to holding bitcoin because while my projected return might be lower my risk associated with holding that asset is also lower now
+
+[06:57] if we plot on here the s p 500 you can see that and i wanted to be fair i didn't want to i did i did start the s p at the same time as bitcoin i didn't want to go back and say include it in the financial crisis of 08 because you know it's including including that for the s p and then not including such a time for bitcoin would seem somewhat unfair so we're starting the s p at the same time as bitcoin and you can see that for the most part it just hovers around one
+
+[07:24] And you can Google this. I mean, if you just Google what is the sharp ratio of the S&P 500, it'll tell you it's typically around one. Sometimes it drops below it, sometimes it goes above it, but it usually moves around a sharp ratio of one, which, as we said, is considered an acceptable or good investment. This is not financial advice. This is just based on what the literature says and looking at quantitative analysis of these assets.
+
+[07:51] You can see that in terms of, say, like your risk adjusted returns, Bitcoin is still about three to four X higher in terms of its Sharpe ratio than the S&P 500. And again, we do talk about this because over time, you know, the Sharpe ratio of Bitcoin will likely continue to decrease. As you can see the trend, we expect this during the market cycle, you know, after every single market cycle, the volatility is going to reduce.
+
+[08:20] so you you know we're prepared for this it's not necessarily a bad thing it just means that you need to know what to expect so that you can continue to make good decisions rather than just say sitting in a in a in an asset for four years during say like a future bear market because you think that it has to go to a million dollars overnight so you know here you can see that they are trending down towards
+
+[08:45] um this level i have no idea if they're ever if they'll get to this level but um you can see that at least bitcoin has gone from a sharp ratio of 400 down to 3.5 over the last decade so but again we're still we're still considerably above the s p 500. now what if we instead of including all prior data what if we just take a 12-month window this way we're not biasing it against say every single bull market or holding each bear market against
+
+[09:14] future sharp ratios so in this in this sense we're showing the same data um but it's only taking into account 12 months of data i i'm because we're showing a logarithmic scale i and the sharp ratio within the 12 month window does go negative i decided to color code it so if it's a yellow data point it's bitcoin but it's positive if it's red it's bitcoin negative so this would mean
+
+[09:41] The Sharpe ratio here was, you know, negative 0.4 almost. And that's just that I can just easily show them on the same chart. I know it might be kind of confusing to some people to think about it this way, but if you see it red, it actually means it's negative. Why would it be negative? Well, I think, you know, the best way to think about it is your risk-free return would have actually been better off. You know, you would have been better just getting your risk-free return on treasury yields rather than holding Bitcoin.
+
+[10:11] and it makes sense because if you look at when these occurred you know this one occurred at the bottom of the bear market this one also occurred at the bottom of the bear market this one too so of course during those times it would have been better to hold something that's giving you like pennies on the dollar rather than holding bitcoin which is going down 80 percent in in a few months okay um clearly this makes this makes sense
+
+[10:34] But what if, you know, if you plot this trend line here, it looks similar to, you know, some of the things we've seen before. It looks similar to our primary logarithmic regression band. And if you take the percent difference between our price and our regression band fit to non-bottled data, we see this similar curve pop out. And we do expect ultimately to, you know, come back up around 2023 for, you know, one last hurrah, essentially for probably the next seven or eight years.
+
+[11:03] So this is why I spend a lot of time on this channel talking about this because I do believe lengthening cycle theory is true. And if it is true, then you really do want to take advantage of the move that might occur over the next three years. Because if it does prove to be true, then the next speculative bubble peak where there's a lot of mania will likely be sometime in the 2030s. Yes, 2030s.
+
+[11:33] again take this into consideration it's it's not meant to discourage you in any way there's always you know there's tons of markets there's tons of ways you can invest money um and and we're you know certainly cryptocurrency is is what this channel is built around right now so we're really focusing on this this is the point now what if we were to put the smp on here so the smp and we're doing the same thing 12 month window positive negative you can see that it has gone negative um a few times each
+
+[12:03] You know, every so often, but it doesn't stay negative very long. But here you can see that it doesn't. The Sharpe ratio, looking at the 12-month window, is a lot lower, you know, during each of these cycles, the market cycles that Bitcoin experience, than...
+
+[12:23] you know, the S&P is a lot lower than, say, Bitcoin. So, you know, in terms of this, I think it is rather interesting to think about it because you can compare, you know, asset, you know, you can look at cross asset classes, compare Sharpe ratios. It can be a little bit unfair to compare one asset class to another. We'll get into that in future videos, but just know that it's better to compare within an asset class.
+
+[12:51] but it can be a useful thought exercise to compare across various asset classes. And I should also note that with the Sharpe ratio, you may assume that it's a clear-cut method, but some of the nuances can vary from the way that each person might carry out the calculation of it. And so looking at the absolute value...
+
+[13:11] can sometimes be a little bit misleading especially if someone's doing something kind of weird but by showing say like the relative differences between different assets within a certain asset class like bitcoin and ethereum using the same methodology this is where it can be extremely useful now what are we going to do with this information so we've talked about on the channel you know we've talked about before what is the future of the channel and and this we just finished up the first year
+
+[13:39] During the second year, we're going to continue doing what we did during the first year, but we're going to expand this. We're going to be diving into modern investment theory, looking a lot closer at the Sharpe ratio for a lot of different asset classes, primarily focusing on cryptocurrency. But we're going to be identifying this efficient frontier. Now, the efficient frontier is, you know, you can think of it as this, I mean, you can see the curve here, but it's plotting the expected return.
+
+[14:08] versus the variance and if you do something like that then theoretically for a given risk tolerance which is essentially your you know your variance here there is a way that you can maximize your expected return so if you had say a you know a risk of say on this level and you had one portfolio that gave you the expected return down here
+
+[14:33] and one that gave you an expected return up here, then clearly if it's for the same risk level, then you would want to weight your portfolio according to the expected return that's higher. So there does exist, for any given risk level, there exists an unexpected return that would be better than all the others, which corresponds to how you weight your portfolio.
+
+[14:58] now clearly you know these points down here are pretty bad you can you can plot some points that are in the middle that are you know they're okay but you have these single points for a given risk level for a you know a conglomeration of say cryptocurrency assets and then weightings on those assets that would give you the best expected return for your risk level and note that this should not be confused with the risk that i defined for say bitcoin and ethereum that you can find on my website if you sign up for that
+
+[15:28] um this is not the same risk this is this is a different type of risk that's just it's it's measured based on like uh based on the volatility of the asset um so so this is this is something we're going to be talking about as we as we go into this year is the efficient frontier now you may note that we you know we talked recently that we're going to also look at sub sectors of cryptocurrency we're going to look at you know smart contracts and these application platforms like ethereum
+
+[15:57] Cardano, Tezos. We're going to break things down by various sectors. We're also going to look at, say, decentralized finance and a lot of what's going on there, peer-to-peer currencies, what's going on there. And we're going to be breaking this down in terms of how can you maximize your expected return given a risk level for, say, a few coins of each sector of crypto. So the channel will be diving into this.
+
+[16:26] this year so if you are interested in that and you're not just you know here to just throw money in the wind and hope it does something for you if you want to take it more seriously then I would really encourage you to subscribe to the channel turn your notifications on like the video so that you know you can you can continue to support the channel and then you can also be prepared for when future videos come out now if you want exclusive access to the development of this and
+
+[16:54] You'll also be getting some types of portfolio in terms of weightings based on various risk levels for a lot of these different asset classes. If you want exclusive access to all of those, which, by the way, not all of it will be on the public channel. Of course, I'll do some of it on the public channel, but some of it in terms of, say, looking at...
+
+[17:15] cross you know cross asset classes or even looking at certain you know portfolios of various you know a lot of different coins if you want access to all that remember join my my premium list at into the cryptoverse.com you'll get access to a lot more than that we do a weekly newsletter we do a weekly premium video you also get access to a google sheets dashboard that shows you regression analysis of the total cryptocurrency market capital risk levels for bitcoin and ethereum and a whole lot more
+
+[17:43] So if you guys want access, join what we're doing here because we are taking this market cycle very seriously because, you know, there's a lot of money involved. And I think we have plenty of time. So I think it's time to really prepare for the market cycle. Now, one thing that will naturally come up, a question will be, well, how do you calculate an expected return?
+
+[18:10] This is kind of like the secret sauce in a sense that a lot of, you know, like maybe hedge funds or banks, you know, they spend a ton of money into developing, you know, a good expected return. And you can imagine that if you put garbage into the model and say the expected return of Bitcoin will be, you know, a thousand X over two years or something, you know, garbage in, garbage out. Okay, simple as that. But if you actually use more quantitative analysis on...
+
+[18:38] various assets to try to identify what the expected return is then if you're putting something useful in then you can get something useful out wouldn't it be nice if we had spent a year looking at quantitative analysis of all these assets oh wait that's exactly what we did on this channel for the last year we've been talking about expected returns a lot of different cryptocurrencies we're going to plug these numbers in maximize our weightings on various portfolio types to identify the efficient frontier
+
+[19:06] for various weightings of various sub sectors of cryptocurrency assets this way you get exposure to to the market and you also um manage your risk reward uh for that portfolio so um so i hope that makes sense uh another thing you can do too i mean you know if you're not sure about what the return is and and clearly there's going to be some uncertainty right i mean we've even talked about this that on this channel
+
+[19:32] you can run you can develop the you know you can run this for a lot of different expected returns you know it doesn't just have to be um you know one way you do it okay it's a lot of you know iterating upon iterating and then identifying you know what you think is is the efficient frontier so i hope this makes sense i know we're you know we're diving into a new area it's probably going to be a decent amount to process um but
+
+[19:59] Definitely subscribe to the channel so you can stay in touch with what's going on. Check out the Telegram channel if you want to discuss some of these charts with me. And also, again, check out the premium list at intothecryptoverse.com if you want access to a lot of the exclusive content and access to basically everything that I'll be developing here, all the charts and everything that all will not go on the public channel. But if you want access to all of the charts and everything, then please check out my premium list.
+
+[20:29] That'll wrap it up for this video. Please leave a comment down in the description below and I will see you guys next time. Bye.

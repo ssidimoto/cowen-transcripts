@@ -1,0 +1,148 @@
+---
+video_id: fuAR57Btd7M
+title: "Bitcoin: Accounting for the Money Supply"
+date: 2022-10-12
+url: https://www.youtube.com/watch?v=fuAR57Btd7M
+duration_s: 1520
+words: 4798
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Analyzing money supply"
+  - "03:22 Bitcoin vs M2 money supply"
+  - "07:45 Bitcoin vs M1 money supply"
+  - "15:34 Navigating market cycles"
+  - "20:48 Future outlook and strategy"
+---
+
+## [00:00] Analyzing money supply
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, accounting for the money supply, M1 and M2. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out Into the Cryptoverse Premium at intothecryptoverse.com.
+
+[00:20] Let's go ahead and jump in. So we follow the price of Bitcoin fairly closely on this channel. You guys know I'm a big fan of Bitcoin. And one of the things that I wanted to discuss is measuring it not just against, say, its USD valuation, but looking at it relative to the money supply. Now, if you're familiar with my most recent video on the stock market, we looked at the S&P 500 relative to the money supply M2.
+
+[00:48] Okay, that's something we just looked at yesterday. But in this video, we're going to go through the same exercise with Bitcoin, and we're going to look at M1 and M2. Now, you might not know what M1 is, so I'll give you a brief definition. You could Google it and find more information if you really want to dive deep. But M1, basically, it just includes coins and currency.
+
+[01:11] that's actually in circulation right so in circulation it could be checkable deposits as well whereas m2 is a function of m1
+
+[01:20] It includes M1, but it also includes things like in your savings accounts and in, say, certificates of deposits or CDs. By the way, CDs are not often used, I think, especially by millennials, because we've had all the incentive in the world to just go risk on for the last decade or so. But now that interest rates, now that the Fed funds rate is going higher, it is at least worth looking into, especially if you want to try to protect some of your capital when you're very unsure about what's going on.
+
+[01:49] under under the current macro conditions so you could you could always take a look and i think you can get about four percent um at some banks so that's actually going higher uh as as as the fed continues to raise the um raise interest rates but this is the chart for bitcoin okay you guys know this chart i'm sure it's it's near and dear to your heart you've probably studied it more hours than you can remember this is the valuation against the us dollar but we know right we know that the money supply
+
+[02:17] goes up as a function of time, right? Basically, I mean, if you go look at, say, M2, you can see it has leveled off a little bit recently. But over the long haul, over the long haul, it generally just goes up as a function of time. And yes, it is leveled off a little bit. Arguably, it's just a reversion to the mean. So if we were to sort of draw a line through this data set, and say, well, you know, what is maybe we should just take it from over here. That way, it fits a little bit better. If this is sort of the
+
+[02:45] the the growth rate of m2 in general you can see that you know what happened in 2020 with our black swan event really shot us up a lot higher and now one could argue that we really need to be going sideways or down until we more or less get back on to this you know relative you know this yellow trend line that i drew through the data which could take until 2024 and then we could hopefully see you know another
+
+## [03:22] Bitcoin vs M2 money supply
+
+[03:11] another phase of economic expansion but right now we have to fight high inflation so it just is what it is we don't control what it is we just have to recognize what it is and then plan for it uh but this is this is m2 now if we look at the valuation of bitcoin against m2 you'll probably remember we talked about this uh many times in the past and actually if you remember back to mid 2021 i think like on the day that we had the bounce
+
+[03:39] I believe I made a video where we talked about how, you know, right here, a lot of people were calling for it to go to 20K back then. And for full disclosure, I thought there is a decent chance we could go to 20K back then. The receipts are there. I mean, I even said.
+
+[03:55] You know, I even speculated that we could go to 20K and then bounce back up. But we didn't, right? I mean, we didn't. We did not go down to the 200-week moving average back then, although it was a distinct possibility. And I mean, in hindsight, you know, being overly bullish at the time, while it did work out in the short term, you could argue that there was more compelling evidence to be bearish, right? But regardless...
+
+[04:21] we did get that bounce off of that level. And that level actually corresponded to the 2017 all-time high. Okay, it actually corresponded to the 2017 all-time high. So while you could argue that, I know there was some train of thought that we would go back down to the all-time high when you don't account for M2, right? We never actually made it there during the summer 2021 correction, okay?
+
+[04:48] And if you remember, we called for a three to six month bear market, followed by new all time highs, which is more or less what we got. But the all time highs were relatively lackluster rather than going much higher. So if you go look at it compared to M2, where are we today? Because we know we're below the prior all time high. I mean, hell, if we were already testing the all time high relative to M2 back in the summer of 2021.
+
+[05:16] and we're now at 19K, we know we're below it. And in fact, if you draw a line across, guess where we are? We're at the 2019 all-time high. That's where we currently are, okay? So, you know, we found support here with respect to M2 back in the summer of 21. We're finding a little bit of support right now at the 2019 all-time high.
+
+[05:41] OK, that doesn't mean it's going to hold forever. I mean, I think it's important to to be open to the, you know, to to the idea of more downside, because if the macro remains bleak and the S&P 500 continues to put in new lows, I mean, Bitcoin is not going to hold forever. As much as I like Bitcoin, as much as I think it's going to.
+
+[05:59] do great things in the future i mean right now we're just in a bear market and so you know a lot of people want to talk about is the bottom in is it not it i think it makes sense whether you believe it's in or not you have to plan for you know for the scenario that it that it has another leg down even if it doesn't happen so it certainly could happen i mean i think the next most obvious spot to look at would be another
+
+[06:19] against the money supply, it could be another 25% to 30% correction from where it currently is. This would actually get you down to these levels that we saw back in mid-2018 and then also in early 2020, right before the pandemic drop.
+
+[06:37] But this is an interesting way to look at this chart. And I think it's actually quite useful to measure it this way. Another thing you can see is sort of this all time or this local high here corresponded to what eventually ended up being the bottom. So like what happened in June 2017 and then in December of 2018. And then if you go look at it without it, without the money supply, you can see
+
+[07:03] if i go to june 2017 it wasn't quite there so there is some argument to be made that accounting for the money supply m2 is somewhat useful okay because it gives you a glimpse at as you know as at potential support and resistance levels that are that might not be so intuitive because you know it's often easy to sort of compare things against their us dollar against the us dollar and furthermore i mean it was also the idea of seeing this double top up here
+
+[07:31] On just the USD valuation, it did go a little bit higher, about $5,000 higher. With respect to M2, it basically went to the same level. Now, the next chart is probably going to be somewhat eye-opening for you.
+
+## [07:45] Bitcoin vs M1 money supply
+
+[07:50] I've looked at this chart a number of times over the years, and it's the valuation of Bitcoin with respect to M1. So we're taking into account M1. It still has a function of time, but we're taking into account M1. And again, M1 is referring to the currency in circulation. So it's not what's in your savings account or...
+
+[08:12] in your cds or anything like that it's it's what's actually in circulation that is very very liquid okay so m2 is is less liquid than m1 okay so m1 is more liquid than m2 now hold on to your hat because it is it is a somewhat uh interesting chart okay so i'll leave this on the screen just for a minute maybe digest it think about it and then we can talk about it but
+
+[08:42] When you account for the money supply, the currency in circulation, okay, we're at the same level now that we were at. And if I draw this, if I take this higher, this same level is where we sort of hit a top in June of 2017. Now remember, with respect to the US dollar, this area is nowhere close to where we were.
+
+[09:09] in June of 2017. In fact, in order to get to where we were in June of 2017, if I fix this line, in order to get to where we were in June of 2017, it would need to go down another 86%. But the mistake is assuming that, you know, the amount of circulating money is constant. We know that it's not. It's an artifact of our monetary policy, is it not? You know, if we're just going to print money,
+
+[09:39] it leads to inflation, right? We're going to have inflation. Sometimes we print more money than we should and it leads to higher inflation. Sometimes we might not print as much money and it could lead to fairly difficult times. Or maybe they're printing money, but the markets just don't care because of how bleak the macro is or something at the time. My point is, if you account for M1, we're at the same level now that we were at.
+
+[10:05] in June and July, or let's say July, August of 2017. It's kind of crazy, isn't it? I mean, it really shows you that there is an argument to be made that from some perspectives, whether, I mean, again, I say this as someone who really likes Bitcoin. I have Bitcoin. And I do think there's a spot in our world for Bitcoin. I think it's going to do great in the future.
+
+[10:34] You can't look at this and with an objective stance and not kind of raise your eyebrow at it. Like, oh, you know, OK, well, according to this, you know, with respect to the money supply, Bitcoin hasn't made as much progress as we maybe thought it has made. Right. When you just compare it to the U.S. dollar.
+
+[10:50] Because with respect to the US dollar, I mean, it's generally things trend higher just because the US dollar is worth less. It's not always because that asset that you're interested in is worth more. Sometimes it's just because the US dollar is just fundamentally worth less because of the debasement of that fiat currency. So you go look at Bitcoin with respect to M1 and you can't look, I mean, my first thought when I looked at this was...
+
+[11:16] Damn, right? Like, wow, like we're at the same level that we were at back in 2017. And furthermore, we're only just above where we were in late 2018. So one of the interesting things that I sort of was thinking about is this has been our primary range, right? Our primary range. And if we were to actually draw, I mean, we're not actually at the bottom of the range because the bottom of the range would be, I guess, be over here in December. Okay, so that's sort of the bottom of the range.
+
+[11:46] Right? This is the top of the range. We've hit it three times or four times with one deviation above it. That was even sort of two separate hits right there in 2019. Look at that. Four perfect resistance levels that Bitcoin hit. The same time, it also held resistance at this level the first time around. And then we got support on it right here and right here in 2018 and 2019. And then we found some support on it in June of 2022.
+
+[12:21] And now we're hovering just a bit above it. There have been two deviations outside of this range, one in 2017, okay? And then one with the black swan event that occurred in 2020. Could we have another deviation? We could. Why not, right? I mean, it could happen. If we're going to go back down to the bottom of the range, then Bitcoin will need to correct another 13%, right? Which seems like a plausible scenario. I mean...
+
+[12:50] It's interesting because if you look closely, a lot of times that it goes to these levels, sort of a double tap, right? It hits it once, it hits it again. And then when you go up, it hits it a couple of times, right? Once and twice, once and twice, once and twice. Even right over here, I sort of hit it a couple of times. You did have a deviation to the upside. We had a deviation to the downside. This represented a blow off top that Bitcoin had. This market cycle for Bitcoin, we did not really get a blow off top. We had two separate distribution phases, just like in 2019. In fact, one could argue that
+
+[13:18] distribution phases is the new normal for Bitcoin, right? Like what we saw in 2019. It's interesting because a lot of people look at 2019 as a relatively uneventful time in Bitcoin's life, right? A relatively uneventful time. And I myself often equate it with 2015 because I just think to myself, well, you know,
+
+[13:42] it mostly went sideways right like it mostly went sideways throughout that year just like 2015. however we actually saw bitcoin go up like 4x it wasn't to the all-time high so it didn't really make headlines but when you account for m1 the currency in circulation we went to the same level in 2019 that we did in 2021 and 2020 and in early 2021 and late 2021 so the main difference between 2019
+
+[14:12] in 2021 the two taps in 2021 here it's just there's more money right that's all it was there's just more money in the system not necessarily it's not it's not necessarily indicative of anything more than that if there's more money in the system the prices go up right that's where the memes come from right it's like stocks go up if they're if you're just going to print money into you know is if you're going to print trillions of dollars in a relatively short time period
+
+[14:37] you should expect that asset prices are going to go higher in general. Not all of them will. A lot of them won't. But on average, most of them do. And that's why I say like index fund investing is often recommended is because it's really hard to pick out exactly which stock is going to have the most gains, the most outsized gains. Therefore, if you buy the whole market, you're at least going to get part of that. And then you'll average out to having fairly good returns on an annual basis, occasionally seeing negative returns. But you look at this chart.
+
+[15:07] And Bitcoin hasn't even seen a new all-time high since 2017. But if you looked at the USD chart, you wouldn't believe it. I mean, if you just looked at Bitcoin USD, you wouldn't believe that. I mean, who would sit here and say, like, it hasn't seen a new all-time high since 2017? Of course it has, right? I mean, we went up in 2020, 2021, and even now we're flirting with a prior all-time high, even though we're just below it. You account for M1, we haven't seen a new all-time high since 2017. Okay, so.
+
+## [15:34] Navigating market cycles
+
+[15:37] There are these phases that occur where I think you get up into these sort of range-bound areas. And we can get stuck in these areas for a long time. We can. And I believe we'll be stuck in this range for a while longer. My guess is that Bitcoin could easily have more bull runs where it goes to new all-time highs. But we could easily be stuck in this range. I mean, let's think about it like this. We've been in it since 2017.
+
+[16:05] And it's now 2022, so it's been five years already. We could easily be in this range for another five years, okay? It doesn't mean that you can't make money, right? I mean, it doesn't mean that. I mean, if we go back up to the top of the range, it's a 256% move with a constant money supply. Imagine if M1 goes back up. It would be even more because it's relative to M1. We could easily be in this range for another five years. We could see deviations outside of this range for a long time, okay?
+
+[16:34] But eventually, I do imagine we will sort of break out of it. But the market is sort of digesting this. And if you think back to the dot-com bubble, it took a long time, right? It took a long time for us to really work our way back up and to really get back in business. Now, it didn't mean you had to wait all those years. You didn't have to wait 10 years to make money. If you go look at, say, the NASDAQ, it's not like a lot of people look at this chart.
+
+[17:02] and and say well you know once once the nasdaq hit this all-time high it took until it took 16 years to see a new all-time high now my response to that is who cares i mean as long as you like i've said the entire year or most of the year really since like about february january february time frame cash is king this year
+
+[17:20] as long as you recognize that as long as you recognize that and you're not just yoloing and you haven't just yoloed all your money into the market every every bear market rally on the way down then you don't really care so much because if you start investing even in this area you're going to be making money way you know well before we get to a new all-time high it's my same argument with crypto yeah it kind of sucks during a bear market
+
+[17:42] It does. I was hoping the bull market would extend longer, but we had to pivot our stance and say, look, cash is king in 2022. It just is what it is. Don't fight the Fed. The Fed's raising interest rates. We're going forward with QT because of high inflation. Inflation's sticky. It's not coming down as quickly as we might like. Therefore, asset prices are likely going to come down. And I can't help but think like, yeah, like this for crypto, this is our dot-com bubble to some degree, right? I mean, it doesn't necessarily mean it's going to take this long to see any all-time highs.
+
+[18:11] but it's our dot-com bubble, okay?
+
+[18:14] And, you know, a lot of people don't like that when I say that. And I've put out two videos now, maybe three videos, where I talk about Bitcoin or cryptocurrency, the worst case scenario, where we compare it to the dot-com bubble. I think the first video we put out on this was back in February because it was in reference to the dot-com bowl and the crypto bowl and the similarities between the dot-com bowl and the crypto bowl and how it was representing sort of max hype. And what came after it was a lot of pain. So we talked about it in February. We talked about it a few months ago.
+
+[18:44] I'll briefly touch on it here. I'll do a full dedicated video on it here and again at some point in the next few weeks. But I don't look at these charts and get upset. I look at it as like, oh, wow, these people had so much opportunity. You know, we don't get these types of corrections that often in financial markets. We don't. So when they happen, it's important to take advantage of them.
+
+[19:08] Not to just tune out of the markets until you get to a new all time high. Because if you did, you would have missed all these outsized gains in the way to the all time high. Okay, so just consider that. Now going back to, you know, to Bitcoin. And I'll just sort of wrap it up here. I'm not going to take up all your time. I know I've been going on a little bit too long. And no one wants to hear me talk forever. But going back to Bitcoin and M1.
+
+[19:33] Again, a 13% correction gets you back down to where we were in late 2018, the market cycle bottom. If we go back to where we were in May of 2020 and we deviate that far down, it would be about another 47% correction. Okay? A 47% correction for a constant money supply would get Bitcoin down to just over 10K. I'm not saying it has to go that low. I'm not. And I'm not...
+
+[20:02] saying I'm not planning on it necessarily going that low. But that's what it would go to if we went down to the levels right after the pandemic started. Okay, that would be the level.
+
+[20:20] It would be about another 46%, 47% correction from the current level if we were to have a deviation back down to that level. There's no guarantee we have a deviation back down to that level. The only way we have a deviation back down to that level is if more or less we're repeating the pop after the dot-com bubble, which is a possibility. And I'm not going to sit here and blow smoke and say these things can't happen because they can. And these are important considerations for you as an investor to make. It's not about...
+
+## [20:48] Future outlook and strategy
+
+[20:48] I don't really think it's about being right or wrong. I just think it's about managing your risk and recognizing various possibilities and trying to plan for one possibility, but also hedging for the other possibility. I think that's the way you navigate these markets. I look at this right now for Bitcoin against, you know, with respect to M1 and say, yeah, like there could be some more downside in the short term, but I'm still very bullish on it long term. And I think to myself, you know, does it, you know, does it come down here and then go back up?
+
+[21:17] does it come down here and then go back up i don't know but for my own you know my own personal convictions i think it will go back up after the fed gets inflation under control okay and maybe not immediately after i mean we have to get inflation back down and and we have to we have to get to a point where um
+
+[21:40] you know where the economy is doing well again and macro doesn't look so bleak and and we don't have as many supply chain issues once we get back to that i don't know how long it's going to take but i am i am happy that the fed's raising interest rates i know a lot of people are not my opinion on that is as an investor um
+
+[21:58] I mean, the mantra, right, is just don't fight the Fed. If you don't fight them, you're planning for these scenarios, right? Like you, higher interest rates mean you can earn more yield on boring things like certificates of deposit in the short term. And if you're cash heavy, if you treat cash as king in 2022, then this is kind of what you want, right? It's all about planning for these scenarios, not fighting the Fed, right? Don't fight the Fed.
+
+[22:24] I don't know exactly how things are going to resolve here over the next few months, although you guys know I am prepared for lower lows. I think with the S&P 500, the NASDAQ, and the Dow Jones all putting in lower lows, it seems like it's only going to be a matter of time before Bitcoin does as well. But either way, I think we have to ultimately prepare for the next bull run in crypto, which still could easily be not until 2024. Normally, if you're just talking about...
+
+[22:52] What history shows us, you get a bear market year, you get a sideways year, and then you start the bull market, right? You get a bear market year, you sort of get a sideways year. Although we know with respect to M1, it wasn't just a sideways year, right? It was actually a fairly great year. It went back up to where we ended up going to in 2021. And then you get your bull market year. Now we're in our bear market year. What normally comes after? The sideways year. Okay, I mean, that's just what normally happens.
+
+[23:22] But what normally comes after that, right? The bull market year. So I think you just need to be patient. Recognize that these things are going to take a long time to play out. Maybe go look at the valuation of Bitcoin against M1 and M2 and really digest what's going on and what it means for you and how you want to navigate the market. Again, this is not financial advice. I just want people to try to understand things in these markets from a different perspective.
+
+[23:49] It's nothing more than that. If you guys like the content, make sure you subscribe to the channel. Give the video a thumbs up. It really does mean a lot that you guys subscribe and like the video. Remember, I'm not even running AdSense on these videos. Not a single time in history. I don't post affiliate links. I've said before, this stuff is not worthwhile to me. I don't want to do that kind of stuff. Never have I done a paid promotion.
+
+[24:18] right no paid promotions no affiliate links no adsense so please subscribe just trying to help educate people on financial markets and at the same time i'm learning a lot myself okay i am learning a lot myself sort of figuring it out as i go um but you know i just want people to to get through this phase because i do think that
+
+[24:38] the next phase of economic expansion the people that can kind of survive through this phase will have the most to gain if you if if the market sort of chews you up and spit you out before the bear market is over then um you know then you just simply won't have the same opportunities i think as as investors who sort of weathered the storm and sort of planned for accordingly thank you guys for sending in again subscribe we also do have a free
+
+[25:02] into the cryptoverse newsletter you can find a link to that in the description below and every single month we we allow one person to get a one month subscription for free we just pick them randomly they get a free one month subscription so make sure you check that out at the very least and you can find a link to that in the description below as well

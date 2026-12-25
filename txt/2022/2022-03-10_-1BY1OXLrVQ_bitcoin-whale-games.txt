@@ -1,0 +1,118 @@
+---
+video_id: -1BY1OXLrVQ
+title: "Bitcoin: Whale Games"
+date: 2022-03-10
+url: https://www.youtube.com/watch?v=-1BY1OXLrVQ
+duration_s: 949
+words: 2785
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction"
+  - "00:48 On-chain data caveats"
+  - "01:48 Wallet number three"
+  - "04:34 Recent whale activity"
+  - "08:09 Other notable wallets"
+  - "09:33 Distribution vs accumulation"
+  - "11:13 Historical whale behavior"
+  - "12:48 On-chain supply metrics"
+  - "14:03 Conclusion"
+---
+
+## [00:00] Introduction
+
+[00:00] hey everyone and thanks for jumping back into the cryptiverse today we're going to talk about bitcoin whale games if you guys like the content make sure you subscribe to the channel give the video a thumbs up and check out the sale on the premium list at intothecryptoverse.com let's go ahead and jump in so we put out a video similar to this one um
+
+[00:22] about a couple weeks ago or so and we called it whale games and there was a decent amount of interest in it and so i figured you know why don't we somewhat regularly talk about it and and keep track of some of the larger wallets and so what we're going to do in this video is just provide an update on on some of these larger wallets what are they doing you know are they buying are they selling and then maybe go look at some on-chain data on the on the into the cryptoverse website okay
+
+## [00:48] On-chain data caveats
+
+[00:47] So the first thing that we have to do when talking about on-chain analysis is to always remember that the data could be manipulated. Now, I understand that some people would say, well, since it can be manipulated, is there any value in it? I would argue that there is some value in on-chain analysis. I just think that a lot of us sort of have, we look at it.
+
+[01:13] with a very biased view right so like we always want to find reasons to say that it's bullish when sometimes what we what we're looking at
+
+[01:21] Could be something that's happened in prior downtrends, but it sounds like a good thing so that we use that to sort of rationalize why it's a good thing. But just remember that there's all these caveats to on-chain data. And if I say, you know, I'm going to use the terminology of buying and selling, but do note that it doesn't necessarily mean that. Like it could just be transferring from one wallet to another. For what it's worth, I just wanted to put those disclaimers. And now we can jump in.
+
+## [01:48] Wallet number three
+
+[01:50] So one of the wallets that we talked about last time was wallet number three. Let me know who you guys think wallet number three is because they currently hold a very modest 126,342 Bitcoin. Now, for those that are curious, why is wallet, why is well number three so important? Well, well, number one is Binance Cold Wallet and well number two is the Bitfinex Cold Wallet. So it's not really that.
+
+[02:18] intriguing to go follow what the cold wallets of some major exchanges are doing what's more interesting is to look at this mysterious whale number three and what are they doing okay now in the last video one of the things that i mentioned whale number three's
+
+[02:35] actions the last time this was in the last video we're going to get some more recent stuff in a minute the last time they had sold some bitcoin they sold one bitcoin on on 12 14 2021 then they got it right back later that day so i don't really think that counts the last time they actually sold a significant amount of bitcoin they sold 1500 bitcoin at 67.5 k 1500 bitcoin now i should say
+
+[03:05] a couple things first of all that sounds like a lot and it is a lot right 1500 bitcoin is is a ton of bitcoin
+
+[03:12] But for a wallet that is holding, you know, 126,000, that's just over 1% of their Bitcoin. But regardless, they had a pretty good sell here. We'll call it a sell at 67.5K. Now, we should note that they transferred back in 198 Bitcoin. I mean, at like $20, at a price of $20 lower.
+
+[03:37] And then also they added back 1123 Bitcoin at 64.1. But I thought that was interesting that at 67.5, right before we started having a more significant pullback, they offloaded 1500 Bitcoin.
+
+[03:51] Additionally, they went through a series of transfers out of the wallet back in early October. So if you think about it, that was after we had the August pump to like 53K. We had the September pullback to the bull market support band. And then in October, we sort of shot off. And during that period where Bitcoin started to shoot off, you can see they offloaded 3,000 here and another 3,000 here. And then another 1,500 here for a total of 7,500 Bitcoin.
+
+## [04:34] Recent whale activity
+
+[04:21] you know basically between the prices of 50 000 to 56 000 and then they slowly started adding some of that back uh over over you know as the as the months went on or as the as the weeks went on but what's interesting is to look back at at what's been going on recently okay because this is one of the ones we were following in the last video and you can see that they were adding bitcoin through february through through through early february
+
+[04:50] And I believe this was the last time when I covered it last, all they had done was we had seen that they had bought Bitcoin through February 3rd, or at least transferred it into their wallet on February 3rd after a series of DCAs throughout early 2022. And then they stopped on February 3rd. Nothing really happened. And then on March 1st, another 1500 went out on March 1st.
+
+[05:18] at a price of around 44 000 now if you go and look at what was going on with bitcoin on on march 1st that was right here on this on this green candle so you know they they basically spent a lot of a lot of this time over here accumulating and then on this candle right here they offloaded 1500 bitcoin okay 1500 again it represents just over about one percent of their stack
+
+[05:48] And then they were quiet for about six days and they bought back 318 at 38K. So 1500 offloaded when the price was 44K, added back 318 at when price was 38.2K, and then added back another 412 Bitcoin at 38.5K on March 8th. And then...
+
+[06:11] What happened, right? Now we're back at $42,000, right? We're back at $42,000. So, you know, not only did whale number three, whoever the mysterious entity is, not only did they, you know, did they spend a lot of early 2022 sort of DC-ing Bitcoin, they transferred out $1,500 at the local top, they bought the dip, and now we're waiting.
+
+[06:39] We're waiting to see what they're going to do. So let me know what you guys think about whale number three. Maybe we should ask ourselves when we're navigating the cryptoverse, well, what would whale number three do? You can see that if this data is to be trusted, their current profit on all of this is $2 billion. The entire Bitcoin that they have in their wallet is worth.
+
+[07:04] 5.2 billion dollars so and they first started accumulating back in 2019 fairly aggressive dc air right i mean fairly aggressive okay and you can see that the wallet has just been adding bitcoin i mean it it sometimes sells off some like like over here by the way you know when bitcoin went to 42k you can see this this whale here started to sell some off in this in this area
+
+[07:34] There were a lot of people that did including myself. Okay. And the reason was because Bitcoin was up like 12x or 10x in a relatively short period of time. It made sense. It's not like we knew it was going to go. I mean, of course, I only sold.
+
+[07:47] a portion of my Bitcoin. I still left the bulk of it to be sold at higher prices. But what's interesting is that if you look at, say, the long-term holders of Bitcoin, there were a lot of long-term holders that were actually selling over here. I'll talk about that at the end of the video. So that's whale number three. And we'll continue to see what they continue to do. Now, we can go look at this whale. I'm not really sure who they are.
+
+## [08:09] Other notable wallets
+
+[08:15] or what they're doing. But I mean, these are some pretty big transfers into this wallet starting in late 2021. And nothing has gone out. It's been in only. And you can see that in February 18th, 9,000 Bitcoin came in. And then as recently as about five days ago, another 5,100 Bitcoin came in at around $39,000.
+
+[08:42] Again, if the data is to be trusted, we don't really know if they're buying it or just transferring it from another wallet. But if it's to be trusted as a buy, they're currently down $306 million. So if you thought you were having a bad day, $306 million is a lot to be down. But let's continue on. There's some that are a little bit more modest in their DCAs of Bitcoin. Picking up 66 Bitcoin today, picking up 41 Bitcoin a few days ago.
+
+[09:11] But this one has been slowly adding here after a fairly large transfer in of over $12,000 at $47,000. So you can see that they've just been slowly adding here throughout mid to late February and early March. Just more and more Bitcoin are coming in. And again, if the data is to be trusted, they're currently down about $80 million. Now, not all whales are accumulating, okay? This is one of those things where it would be easy for me to just show you the whales that are accumulating.
+
+## [09:33] Distribution vs accumulation
+
+[09:40] and not the ones that are potentially offloading some. Again, we don't know how reliable the data is. But if we can continue on, you can see that there are some that are, I mean, there's transfers basically going in constantly and out constantly. And it's hard to really keep track of what's going on. But if you just go up to the top, you can see that the total number of Bitcoin that this wallet specifically is controlling, it has been dwindling, okay, over the last, I mean, basically since February.
+
+[10:10] The amount of Bitcoin that this wallet has been holding has just been slowly going down. So basically, it's just like a slow bleed out of the wallet. So I don't know if they are just in a distribution phase themselves where they're just systematically continuing to offload Bitcoin or what. It could be something completely different considering how frequent these are. I mean, these are all on March 9th, right? I don't really know what's going on. But you can see that this wallet is slowly depreciating in terms of how much Bitcoin it owns.
+
+[10:39] And then here's another wallet as well that has been slowly going down from having a local top here and total Bitcoin owned back in late January. And since then, they've actually offloaded some of their bags and have not really accumulated much. I mean, every once in a while, you'll see a little bit come in, but it's mostly just systematic sales. And they're all pretty small sales, too, like, you know, like five Bitcoin, two Bitcoin, seven Bitcoin, half a Bitcoin or so.
+
+## [11:13] Historical whale behavior
+
+[11:09] So nothing too crazy. So if we go back to the, you know, and this is, by the way, this has been info charts.com and we scroll down, there's plenty of wallets that you can follow. There's a lot of wallets, by the way, this is probably the same person, but they first accumulated.
+
+[11:26] back during the summer lull when the price was at around that $30,000 level. If you go to the second page and look at more wallets, there's also a lot of wallets that accumulated in late 2018 during that massive drop by Bitcoin that started in November of 2018 and then sort of finalized itself and we reached that final capitulation in December. And then they reaccumulated in...
+
+[11:53] in um in July of 2021 uh but haven't really done a whole lot since then okay like if I if I just click and some of the wallets didn't actually accumulate anything in July but if you if you go look at some of these wallets like back in 2018 there was a lot of Bitcoin brought in on on December 4th and then absolutely crickets until until the summer lull where you can see another
+
+[12:14] $1,600 Bitcoin or so came in at a price of around $31,000. What's interesting is this first series of transfers in were at around $3,000 to $4,000, or close to $4,000. And then the second series of transfers came in at around $31,000. So talk about almost an order of magnitude in price difference between their first series of transfers in.
+
+## [12:48] On-chain supply metrics
+
+[12:36] the price based on the price of bitcoin and then their second series they haven't done anything since then right like even though bitcoin has gone back down to 33k not that long ago we haven't actually seen anything change with these wallets now some of the other ways that we can sort of understand this data is to actually go look at the on-chain data and say you know if you look at at the number of the the amount of bitcoin supply held by addresses that hold between say 1 000 to 10 000 bitcoin
+
+[13:03] you can see that during the drop in December, this metric shot up, which is perhaps a good indication of a capitulation event. Like if you have a lot of big buys coming in.
+
+[13:16] a lot of whales coming in and really buying up the dip, that might be a good indication of a future capitulation whenever those things occur. And then furthermore, in the same way that you can see the capitulation and the amount of Bitcoin held by addresses with at least 1,000, 10,000 Bitcoin shot up, then over here during this distribution phase, you can see that it went down. So you could argue that there were a lot of people, a lot of larger wallets that were scooping up Bitcoin at the lows back in December of 2018.
+
+[13:46] We're then offloading it over here during this first distribution phase. And then since then, despite the fact that we more or less had a second distribution phase, this has just been going sideways. So perhaps a good indicator of a future bull market would be when does this start going up again?
+
+## [14:03] Conclusion
+
+[14:03] Okay, that might be one interesting thing. And then one of the things I was talking about earlier was looking at the, you know, the HODL waves. I mean, I didn't specifically mention the HODL waves. But if you look at, say, you know, the amount of Bitcoin held by, you know, held by people that have been holding it at least a six months to one year, you can see that distribution phase of long term holders during during this.
+
+[14:26] mania phase back in the early part of 2021 but you don't see that same thing during november and this is this is actually the category that i fall into myself like i took a lot of profits over here during this first one but but not so much during the second one um i think a lot of people are kind of in that boat and then there's also that 2017 move where you can see that huge sell-off by long-term holders uh and then it came back up
+
+[14:50] You can see that the double peak in 2013, there was like a huge sell-off by long-term holders on both of them. Whereas in this one, there was only a sell-off of long-term holders really during this first one. So that's an interesting thing to consider when looking at the on-chain data. So let me know what you guys think about these videos. You guys want to see more updates of them. Do you also sometimes ponder what would whale number three do? I sometimes do. But...
+
+[15:17] you know you can see here they they recently picked out 412 bitcoin it's the most recent most recent action that they've taken and um we'll continue to follow these whale games as we as we continue to navigate the cryptoverse thank you guys for tuning in remember you can get access to you know to this website with all these on-chain stuff social metrics derivative charts roi charts etc
+
+[15:40] uh through into the cryptoverse.com we still have the sale running so you can lock on lower rate as long as you do not cancel thank you guys for tuning in subscribe and i'll see you next time bye

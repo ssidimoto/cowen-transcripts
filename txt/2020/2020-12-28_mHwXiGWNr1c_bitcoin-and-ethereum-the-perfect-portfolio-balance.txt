@@ -1,0 +1,121 @@
+---
+video_id: mHwXiGWNr1c
+title: "Bitcoin and Ethereum: The perfect portfolio balance"
+date: 2020-12-28
+url: https://www.youtube.com/watch?v=mHwXiGWNr1c
+duration_s: 1331
+words: 3730
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:48 Modern Portfolio Theory"
+  - "10:51 Risk tolerance"
+  - "16:18 Efficient frontier"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone and thanks for jumping back into the Cryptoverse. Today we're going to talk about Bitcoin and Ethereum and investigate ways that you can balance your portfolio based on historical data. If you guys like the content, please subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel which you can find a link to in the description below. So the purpose of this video is...
+
+[00:27] You know, whenever the markets start flying and Bitcoin goes up and Ethereum goes up and the markets start moving up, everyone will put out rate my portfolio type posts. And they'll want to say, OK, what is what is a good a good portfolio to have based on percentages? And they will seek the advice of random people on the Internet to give them some validity as to are they making a good choice? Well, my argument is that there's a much better way to do it.
+
+## [00:48] Modern Portfolio Theory
+
+[00:57] don't listen to people's opinions about things is my philosophy stick with the data right stick with the data what does the data tell you and go with that because to me that's much more important than what anyone any one specific person necessarily thinks everything's usually hidden or maybe not so hidden within the data so what we're going to talk about here is something we've talked about on the channel before it has been a while though this is modern
+
+[01:26] portfolio theory, quantitative finance. This is what a lot of people use in traditional banking and investing. So what it is, we're plotting here, only Bitcoin and Ethereum. We're plotting the expected return versus the volatility. Now, the expected return is the return that we would expect annually based off nothing more than historical data.
+
+[01:53] It is not projected returns. Projected returns are often the secret sauce that hedge funds might use to try to figure out what investments they're going to take. So that's another step, putting in projected returns. This is just historical returns starting from 2015. You might say, well, why don't you go back further? Well, Ethereum launched in 2015. And in order for this to make any sense at all, you need to use the same time.
+
+[02:22] date like the same time series you cannot use data for bitcoin going back to like 2010 and eat their data going back to 2015 um it wouldn't really make a whole lot of sense in terms of like your covariance matrix and a few other things so you have to use it the same amount of time same amount of days so the expected return one would be a hundred percent and you might say well hold up a second you mean to say that i can expect a hundred percent return i'm not saying that
+
+[02:52] that's what the data says right that's what the data says is that you can expect a 100 return annually on average of course there's going to be some years where you would see an 80 drop there might be some years where you see a 300 return or something like that if you think about it the price of bitcoin from the beginning of the year is up several hundred percent so just historical data expected return annual expected return so one would be a hundred percent
+
+[03:22] 1.1, 110%. Volatility is also the risk in a sense. So if you want to think about the risk that you're taking on, you can think of it in terms of the volatility. This would be 90% volatility, 80%, 70% volatility. What the hell does that mean, right? Well, what it means is if you say had this yellow portfolio, it means that your expected return
+
+[03:50] would be 95 to within one standard deviation um so your expected return would be 95 plus or minus 65 and the return on that would come within one standard deviation so 68 probability that your annual return by holding this percentage of bitcoin and ethereum we'll get to that in a minute
+
+[04:16] would give you would yield a 95 return plus or minus 65 so the lower bound on that would be 30 95 minus 65 so your annual your expected annual return lower bound would be 30 because we know volatility is 65 and then the upper bound would be 95 plus 65 so that would be so if we 160 right um
+
+[04:44] So just something to keep in mind. So within one standard deviation, a 68% probability that your expected return would be between 30% and 160%. That's a huge range. It's not as drastic in a lot of other markets, but it's crypto and it's why we're here. So what's going on here? These are 10 dots.
+
+[05:13] They're color-coded by the Sharpe ratio. So these are your risk-adjusted returns. I forgot to put the equation on the slideshow, but the Sharpe ratio is very well known in quantitative finance, as modern portfolio theory. A lot of great papers written on the Sharpe ratio. So it's your risk-adjusted returns. I've said before many times, it's not about your return.
+
+[05:41] It's about your risk-adjusted return, right? I mean, think about it like this. Would you rather have like a 50% chance of making 5x or a 5% chance of making 10x or something like that? I think most people would choose, say, 50% chance to make 5x because the odds are a lot higher and you're still making a lot of money. Yes, being very risky in your investments can ultimately, could theoretically yield you a higher return, but there's many...
+
+[06:09] scenarios where it wouldn't. If you think about it, if we live in a multiverse, and there's several other identical universes that have variations on what actually happens in each specific one, if you invest a lot of money into some random altcoin that someone showed you on Twitter, there's so many different scenarios where that does not go well. There's some where it does, and a lot of people can get rich doing it, but a lot of people bet the family farm and lose it on
+
+[06:39] um highly speculative assets and to some degree bitcoin and ethereum are highly speculative already so getting too far down into the mud with a lot of other coins can does carry a lot of risk so you're probably wondering you know what is this right there's there's 10 dots well let's let's increase it let's go to say a hundred and a thousand and ten thousand and a hundred thousand simulations so money carlo approach a brute force
+
+[07:07] figuring out which portfolio gives you the best risk adjusted returns or the sharp ratio out of combinations of only bitcoin and ethereum so only looking at bitcoin and ethereum out of all the different portfolio weightings what would give you the best risk adjusted return and you can do it by brute force monte carlo a similar simulation where you just look at a hundred thousand different ones you could even go higher and it turns out that
+
+[07:35] You can also solve for it, right? A bit of quadratic programming in Python. Simple enough, right? Piece of cake, solve for it, figure out, you know, where does it, what is the most optimal portfolio? So based on, and the thing I love about this is that it does not matter what my opinion is, right? My opinion could be one thing, the data could say another. And so if you don't like,
+
+[08:05] the results of this don't take it up with me take it up with the data right i've said that before about other projects right we've looked at this type of analysis with random altcoins before and it suggests zero percent of that coin in your portfolio based on its historical returns and historical volatility and that tends to rub people the wrong way because
+
+[08:25] it might be insulting you know one of their projects that they like to follow and my my response is you know don't take it up with me just take it up with the data because the data is telling me what i need to know um not my emotions not not you know any any fundamental factors not oh but the community it's all about the community and this community is so much better blah blah blah right again as i've said no one cares about that stuff this channel we're here to make money that's my goal
+
+[08:52] But we want to do it in the least risky way possible and not concern. I don't really want to concern myself with how, you know, how healthy a specific community is. Show me the data. We'll show you the portfolio. So the portfolio of Bitcoin and Ethereum, which maximizes your Sharpe ratio or your risk adjusted returns based on historical volatility and historical returns.
+
+[09:21] from 2015 is 74.4 percent bitcoin 25.6 percent ethereum okay simple as that looking at historical data historical volatility returns etc that's the portfolio which maximizes your sharp ratio meaning this star is the optimal portfolio on the efficient frontier this is known as the efficient frontier
+
+[09:49] You can maybe refer to this down here as the inefficient frontier because you're taking on the same amount of risk for a lower expected return. And it looks different when only two coins and it would with three. We'll show you what three coins looks like in a minute. So, 74.4% Bitcoin, 25.6% Ethereum. This changes over time.
+
+[10:12] You know, I think about a year ago, it was suggesting 60-40, 60% Bitcoin, 40% Ethereum. So one way to navigate the markets is just to rerun this analysis every month or two and reweight it. And that doesn't mean you need to sell Bitcoin to Ethereum or sell Ethereum to Bitcoin. But maybe if you're focused on accumulating, you could use this type of analysis to figure out which one to continue accumulating to get to that ideal percentage. Again, this is not financial advice.
+
+## [10:51] Risk tolerance
+
+[10:42] This is just looking at historical data, looking at very specific measurements, using modern portfolio theory and presenting the results. Okay. Now, some of you are probably wondering, what if we throw risk out the window? Like, you know, who does this guy think he is telling me he knows what my risk tolerance should be? And that's a fair point because everyone has a different risk tolerance. You know, if you're young and in your 20s,
+
+[11:12] you might have a larger risk appetite than someone who's nearing retirement someone who's nearing retirement they might want exposure to crypto but they also want to do it in a very smart and as risk averse as they can because they don't want to watch you know a lot of their savings go up and then come straight back down so what they want to do is be more risk averse if you're younger perhaps you could be riskier
+
+[11:39] I'd prefer to be more risk averse just because I've lived through crypto bear markets and I can tell you it's not fun. It's not fun if you're on the wrong side of that. And so I prefer to be more risk averse. And there's times like this the last few months where holding a majority of Bitcoin was the right thing to do in hindsight.
+
+[12:01] I mean, of course, Ethereum has had a better year overall, but there's certainly phases of it where Bitcoin outperforms. And whenever Bitcoin gives the site slight hint that it's going to drop, Ether drops more. I'm a big proponent of Ethereum. I love holding Ethereum. I expect to have higher returns from Ethereum, but I'm paying for it with higher levels of risk or volatility. So you're probably wondering, what if I throw risk out the window? You're also probably wondering why he's been putting an emoji in his presentation.
+
+[12:31] um i don't really have a good answer for that so the question then becomes well what if we pick a portfolio above this say this this line through it right here so it was a circle it's not quite showing up but what if we pick a portfolio all the way over here at the very top meaning maybe our expected return is higher
+
+[12:54] but we're paying for it with a lot more risk so in this scenario maybe your expected return is around let's say 120 percent volatility is at 105 so two within one standard deviation or 68 your expected return might be 120 plus or minus 105 so all the way down to 15 at the bottom or 100 or 235 at the top so
+
+[13:22] theoretically a higher expected return, you're taking a lot more risk on. And it's possible you end up seeing a lower risk or a lower return. Again, it's not saying that your return at the least will be 15%. It's just saying that to within one standard deviation or a 68% probability that that is where your return would be. Of course, there's going to be some years where you would experience a loss. That's obvious, okay? Now, you also might be wondering, well,
+
+[13:51] What if I want less risk, but I want to take on more risk than what maximizes the Sharpe ratio? Because this is what maximizes the Sharpe ratio. This would be the least risky portfolio in terms of maximizing your risk adjusted returns. So what if you go somewhere in this ballpark and you say you want to take on 80% volatility? In that scenario, the portfolio, which maximizes your Sharpe ratio,
+
+[14:17] on the efficient frontier would actually be 35 bitcoin 65 ethereum so theoretically you would expect a higher return you're paying for it with more units of risk okay if you if you're trying to figure out ways to get higher returns usually there's going to be some higher level of risk associated with it and you can see that in the volatility so what if you are very
+
+[14:45] inefficient with your portfolio and you just said you know what i want to be on the inefficient frontier i can't explain why someone would want to be because you're taking on the same level of risk for a theoretically lower expected return but again you do you for instance let's say you wanted to be all the way down here it would imply 90 bitcoin 10 ethereum so
+
+[15:05] The reason why this gives you a lower Sharpe ratio is because you're not really holding a lot of Ethereum. And Ethereum tends to outperform Bitcoin. It does it in a manner that is more risky because the volatility is higher to the upside and the downside. But there's a certain level where it balances out and it maximizes your Sharpe ratio and it's over here. If you're going to be all the way down here at the same risk level, more or less.
+
+[15:30] but have a lower expected return, then in my opinion, right, you're doing something wrong. And the best part about it is it's not even my opinion. It's what the data says. And that's what we want to focus on. You know, I get a lot of people that like to criticize some of the stuff I present, whether it be diminishing returns, that type of stuff. And my general response to all of this is it's not like this is just what I feel is going to happen based on my own emotions that morning.
+
+[15:56] it's just what the data suggests and that's what i like to stick to just stick to the data if it turns out that something drastically different happens then so be it but it doesn't change the fact that i'm going to stick to the data and go with the data as long as i can and just stick with that i think it tends to work out better than than just you know going off whatever however you feel that day so what if we had a third coin okay this is two coins when you have two coins
+
+## [16:18] Efficient frontier
+
+[16:26] You just get a pretty simple line. What if you had a third coin? Looks different now. So this, you can clearly see this is your efficient frontier, okay? All the way up here. Below this point, I would call it your inefficient frontier because, you know, let's say you pick a portfolio which lines up on this level and...
+
+[16:50] it gives you an expected return of 70 with 80 volatility that means your expected return could be as low as negative 10 and that would have a 68 probability i mean it wouldn't be it would be negative 10 all the way up to maybe like 150 or so but there would be a 68 probability that that would be your return um and so when you add a third coin it changes the game right it creates this um
+
+[17:17] a different a different type of map here it's not just a line over here you get all these different portfolios this is a hundred thousand portfolios a hundred different a hundred thousand different portfolio weightings we simulated in python got the results put them here for you guys to see and this is what pisses people off if you add litecoin zero percent well why is it zero percent does it mean that litecoin can't go up
+
+[17:42] No, it does not mean that Litecoin can't go up. If Bitcoin trends up, Litecoin will trend up too. I actually just picked up some Litecoin a couple weeks ago because as I've said before, when Bitcoin gets to the prior all-time high, Litecoin does tend to do well. So in that scenario, there's different ways you can look at it, right? If you want to try to make key moves based on historical patterns, you can do that. I did pick up a little bit of Litecoin. However, as I've said before,
+
+[18:09] there's a time to hold litecoin and there's a time not to and then like 90 over 90 of the time i think it's not to based on historical returns and historical volatility you can see the data doesn't lie it suggests to maximize your sharp ratio it's the same thing as if you just were choosing from bitcoin and ethereum 74.4 bitcoin 25.6 ethereum 0.0 percent litecoin
+
+[18:35] Now, this is subject to change. I've run this analysis in the past, and there's been phases where it might go up to, you know, a couple of percentage points or something. But generally speaking, it tends to be around zero. And the reason, again, is not because it can't go up. It's just that the downside risk in terms of its historical returns and historical volatility does not justify
+
+[19:00] the upside potential that's all it means you also need to think of this in terms of the opportunity cost right if you're putting a dollar into litecoin that's a dollar not going into bitcoin or that's a dollar not going into ethereum so it's not so so essentially the argument is that adding litecoin to your portfolio does not improve your covariance matrix enough to justify the downside risk associated with it that's all it means again if you don't like it take it up with the data
+
+[19:29] And if the price starts performing better and there's lower volatility and higher returns, then it'll start showing up, right? Then it'll start showing up. But again, based on data from 2015, mixed in with Bitcoin and Ethereum data from 2015, it shows that Bitcoin and Ethereum yields the higher Sharpe ratio. But as we said before, if you wanted to take on more risk and come up here, there probably are some portfolios that have a little bit of Litecoin, as I said before.
+
+[19:58] I just picked up a little bit of Litecoin not that long ago. Sometimes, based on other factors, like where Bitcoin is within the market cycle, maybe it's okay to justify taking on a little bit more risk here on the efficient frontier. You're taking on more risk as you go up the volatility axis, but you're also going up the expected return axis as well. So you're saying, okay, I'm going to take on a little bit more risk. Hopefully it comes with a higher return. I get it. I'm out.
+
+[20:28] back out of it right that's the idea so hopefully this has been useful we talk about modern portfolio theory on the public channel occasionally but we definitely talk about it on the premium list we've had a few weekly reports on it well i'll probably try to jump more into it here over the next few weeks and months as people really try to get gear up their portfolios for the you know for the bull market if if we get one or a sustained one again
+
+[20:56] Is it possible that the bull market is just 2021, one and done? It's possible. Do I think it's likely? No, I don't. And so I think it is important to think about these things because it could potentially make a huge difference in a few years. Small portfolio tweaks can make huge differences. I mean, absolutely enormous differences later on.
+
+[21:21] If you guys like the content, subscribe. Let's go for 80,000 subscribers. We like to present information here that you probably won't find elsewhere. We also do have the premium list, the holiday sale. Make sure you check that out before the prices go up. They'll probably go up early January. I'll try to get you guys a specific date, but they're going to go up soon. Make sure you sign up. It's not going to last forever. And you get access to weekly reports, weekly videos, the Telegram Alerts channel, the Telegram chat room.
+
+[21:48] the risk dashboard the trade view indicators next year we're going to start doing premium list only live streams and a few other things that we have planned so make sure you guys check it out and sign up before the prices go up hope you guys enjoyed the analysis subscribe give the video a thumbs up turn on notifications so you'll see future videos and i'll see you next time bye

@@ -1,0 +1,106 @@
+---
+video_id: Y6ytEoz6or0
+title: "The Bitcoin halving approaches! Here is what to expect"
+date: 2020-04-26
+url: https://www.youtube.com/watch?v=Y6ytEoz6or0
+duration_s: 1007
+words: 2973
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Bitcoin halving explained"
+  - "01:35 Analyzing post-halving ROI"
+  - "06:20 Daily price trends analysis"
+  - "08:43 Future cycle predictions"
+  - "13:19 Investment perspective"
+---
+
+## [00:00] Bitcoin halving explained
+
+[00:01] Hey everyone, thanks for jumping back into the Cryptoverse. Today we're going to be talking about Bitcoin, and we're going to be looking at its performance after halvings of the past. So if you guys like this content, please subscribe to the channel and turn your notifications on. And also check out the Telegram channel here in the bottom right hand corner, which you can find in the description below.
+
+[00:21] So one of the reasons we're talking about this is because the halving is coming up in about 15 days. And a lot of people are really excited about it. If you're not familiar with the halving of Bitcoin, it is just when the block rewards going to the miners are reduced by half. So, you know, theoretically speaking.
+
+[00:41] If the miners are selling Bitcoin and they're selling whatever rewards they're getting, if the rewards are then cut in half, then the sell pressure on Bitcoin is reduced. And then for a, again, this is theoretically speaking, for a constant level of demand, then price would likely rise. But clearly we know from past cycles that this is not always the case immediately.
+
+[01:05] It doesn't mean that over the next several years the price won't go up, but it doesn't mean that it's going to immediately start increasing. And the reason we look at this is because historical data can, it provides us knowledge. It does not necessarily mean that the next cycle has to go a certain way, but knowledge is power, and I'm just relaying this knowledge to you guys so that if you want to use it to try to inform your own investment decisions, then go for it. But again, this is not financial advice.
+
+## [01:35] Analyzing post-halving ROI
+
+[01:34] So on this chart here, we're just showing the percentage gain of Bitcoin of the price of Bitcoin since the having now This is somewhat arbitrary. I agree. I've shown you know hundreds of videos talking about a lot of different ideas between Bitcoin and a lot of other coins and You know, this is just one video where we're going to be measuring the price or the the performance of Bitcoin based on what its price was
+
+[02:01] at the having because a lot of people you know there are a lot of people out there that may or may not be invested in bitcoin at the at the current time and maybe they check out bitcoin for the first time in the coming weeks because you know that the having is is in the news or something so you know for those people i think this will also be very informative to get an idea of historically speaking how did the price perform once the having occurred
+
+[02:25] So the y-axis, we have the percentage gain since the halving. Note that this is a logarithmic scale. So this goes from 10% to 100% to 1,000% to 10,000%. And the distance between each of these major ticks is the same. So it's a logarithmic scale. On the x-axis, we have days since the halving. So this is basically just saying, okay, how many days has it been since the halving? And then we can plot it against the percentage gain since the halving.
+
+[02:54] So pretty straightforward what I'm showing. So to give you an example, to make sure that everyone knows what this means, if we just say look at a percentage of 100%, so 10 squared is 100%. So in the first cycle, which is the white line, this is the price performance after the first halving. The red line is the performance after the second halving. So how long did it take Bitcoin after the first halving to go up 100%?
+
+[03:23] well you just scroll over and you see okay it's i think it's around 77 days or something like that but it's around 70 70 days or so so it took around 70 days for bitcoin the price of bitcoin to go up 2x so seeing 100 return on your investment after the first having if you had bought bitcoin on that day to get to a a return of 100 if you had bought bitcoin on the day of the second having okay
+
+[03:55] then it would have taken you much longer to see a 2x on your investment. In fact, it would have taken almost 300 days. And the reason for this is because following the halving, following the second halving, we saw the price of Bitcoin drop. We dipped down and it took us a while to recover. You can see that we didn't even reach a 10% gain until 120 days or so.
+
+[04:18] Okay, so that's actually quite significant. I mean, we're talking about had you purchased Bitcoin on the day of the second halving, it would have taken you, you know, four months or so just to see a 10% return. And it's because the price went down. But on the macro level, we can still see that everything trended upwards. So some of you may be wondering, well, you know, Ben, this looks kind of weird. Why do we have this long bar right here? Well, the reason is because...
+
+[04:45] you know if you're following the price of bitcoin during this time we had our first peak we had a peak and then it retraced some before going on to a second peak i'll show that here so this is the we had the we had the first having over in this region and then we went up to our first peak and then we came back down and then we had a second peak note that in this cycle we only had one one major peak but clearly here there were two well-defined peaks in that single cycle so because we had two peaks
+
+[05:16] You know, we went up around almost 2,000% before we came down from the first peak. And then in order to continue seeing that percentage gain with reference to the halving, it took a while. You know, we came back down and we waited several hundred days before going back up and getting to the same point where we can continue gaining or, you know, seeing an increasing ROI with respect to the price of Bitcoin at the halving.
+
+[05:46] That explains why you see this long line here. And ultimately, you can see how after the first halving, Bitcoin reached its peak in 372 days. And if you measure it from the halving, it was an increase of 9,170%. Okay, so a pretty significant increase in about a year. If you look at the second halving that occurred,
+
+## [06:20] Daily price trends analysis
+
+[06:14] we saw around a 2,850% increase in 527 days. So here, we're talking, you know, significantly longer than this time. You know, probably around 1.5, let me think, yeah, around maybe 1.4, 1.41, something like that. So I would say that's probably the ratio around here between 527 and 372. So it took...
+
+[06:42] you know, maybe 40% longer or so. So that's actually fairly significant. And not only did it take longer, but we saw a diminished return in comparison to the first halving, the return on investment after the first halving. So, you know, many of you have seen graphs similar to this, but typically I plot it since market cycle bottom. And I also don't show it on just a...
+
+[07:08] Scale of you know percentage of gain since the having it's you know This is a this is not a continuous thing here because I'm only doing it every every Say 10% or so gain So that's why you see it look more like a like a step function. It's more discrete as opposed to being continuous so You know you can see the differences between The performance after the first having and this is the difference after the second having so This is a really crude way
+
+[07:38] to do this but if you just also this is with respect to the price at the at the first having we were averaging 24.65 percentage points per day for 372 days now clearly sometimes we performed better sometimes we performed worse but more or less to get to 9,170 percent gain on our investment since the having we were averaging around 25 percent per day with respect to the price at the having
+
+[08:08] Now, if you were to look at the second cycle, okay, so we only saw a 2,850% gain in 527 days. So if we were to divide that out, we're looking at around a 5.41% increase with respect to the price at the second halving per day. So significant difference here. You know, we're talking about averaging 25% per day with respect to that price and then around 5% per day.
+
+## [08:43] Future cycle predictions
+
+[08:37] with respect to this price, out the having. So this is a fairly significant difference. Now, let's go ahead and expand this out some, because clearly, you know, there's evidence here. Even if you, you know, we've talked about measuring it out from market cycle bottom, here we're just gonna measure it from the having. We're taking a different approach, which is completely arbitrary to some degree, I don't think.
+
+[09:02] necessarily that this is the best way to show the data, but I have not shown it this way before, and I know that some people appreciate looking at data in different ways so that they can come to their own conclusions. But you can imagine here a potential third cycle coming up. We have a third cycle coming up. We're about to have the halving in about 15 days or so. The price at the halving is unknown at this point. It could be $6,000. It could be $8,000.
+
+[09:31] It could be $5,000 or $10,000. It remains to be seen what the price will be at the halving. So until we know what that price is, we can't start measuring. Until we get there, then we'll start measuring our growth. Now, a lot of people might think, okay, well, the halving's going to come up. Therefore, price has to go up. Well, that's not true because...
+
+[09:52] Again, the last cycle, we saw the price dip down. So you would have seen a loss on your investment for a significant period of time. And again, you would have only seen a 10% growth on your investment after 120 days or so. Now, for most markets, a 10% growth in about a third of a year would be actually pretty good. But many people in the cryptocurrency asset class are certainly expecting more than that.
+
+[10:19] especially for those who have, you know, been enduring a brutal bear market for the last several years. So, but let's suppose, I mean, let's suppose that we see something like this, you know, where it takes several hundred days to get to our next cycle peak.
+
+[10:35] kind of similar to seeing it go up from 372 days to 527 days. And there's really not a good way to extrapolate this. I mean, you could say, let's do it linearly. Let's do it. Let's take the ratio. If you do that, you actually come to an earlier time. So if you were to, say, take the linear extrapolation, which I think is completely ridiculous to do, I think it would put you out somewhere in the end of the first quarter of 2022, I believe. If you were to take, say, the ratio,
+
+[11:04] and multiply that out about, say, 1.4, I think it would put you in maybe the second quarter of 2022. But there's really clear no, there's no clear way to know what, you know, what pattern there might be, if any pattern at all. You know, what if it's increasing exponentially? We don't know. But there's a lot of evidence to show that at least it is lengthening, the cycle is lengthening. And note, too, that this halving is occurring in May, while the last halving...
+
+[11:34] occurred a few months later in that calendar year, it occurred in July. So, you know, it's happening approximately two months earlier within the year. So just keep that in the back of your mind. But if we were to draw a line out to say, you know, let's suppose the next one is say 900 to 1000 days or so, let's say it takes that long, then it's going to put us sometime, I think, you know, the end of 2022. And this is one of the reasons why I've told people, I think, realistically speaking, the earliest we would have
+
+[12:03] uh the next cycle peak would be the end of 2022 clearly it could you know i'm i'm 2023 is a very likely time frame uh i really i highly doubt 2021 but if that's the case then we will be ready for it and we'll know how to react so if if this is the case if we see something like this it would be somewhat poetic you know in the sense that it would be about one percent per day
+
+[12:27] with respect to the price that they're having. So noting that this is around 25%, this is around 5%. So we saw a division by five. Maybe we see another division by five. I know extrapolating from two points, as I just mentioned, is fairly dubious. But just to give you an idea, if we did see something around 1% per day, then to get to 1,000%, it would obviously take 1,000 days. So this is just to give you a crude estimation of what we might see. And 1,000%.
+
+[12:56] And then we would extrapolate out, okay, well, if the price of Bitcoin is $10,000, then obviously with it going up 1,000%, we're getting well into six figures there. And these are all basically crude approximations, but this seems somewhat realistic to me anyways.
+
+## [13:19] Investment perspective
+
+[13:20] This is a, and sorry about these, the white space at the top. This is a theoretical projection out, you know, how we might go. You know, we could dip.
+
+[13:31] After the happening, we might go up. That's pretty much irrelevant because it's very hard to predict the short-term moves. But for those who have been dollar-cost averaging for years and years and have been doing it diligently, I do think you will be rewarded in due time. But it does not necessarily have to happen.
+
+[13:52] when the halving occurs okay you know the can could be kicked down the road for a while we need to see some other things play out in the market um before before we're really going to take off here um one of those being you know holding the 20-week moving average which i talk about in a lot of videos so just to remind you you know there's
+
+[14:10] I've also published these graphs before, and because I'm talking about market cycle ROI, I thought it would be important, or at least consider it to everyone here who may have not seen my prior videos, to show you the market cycle ROI from that market cycle bottom.
+
+[14:26] theoretically we're in our fourth market cycle. You know, this one being our first one. So this would be the first peak we had. This is the second peak. And then this is the third peak. And potentially we're in the fourth cycle right now. And when I first published this chart, we were somewhere over in this region. And I said, okay, you know, we've come up, but expect to move sideways and to do something like this, because we're likely not going to continuously outperform the last cycle. Likely this was just a...
+
+[14:54] You know, a lot of people FOMO-ing into the market. But ultimately speaking, I think, you know, again, we're going to continue to move sideways for a while and then ultimately arch upwards to our next paradigm shift in the price of Bitcoin. And one of the ways you can imagine it is, you know, I drew it something like this. And this is just a theoretical extrapolation where, you know, it's going to take...
+
+[15:19] And this is from the market cycle bottom, remember, not the halving. So this would be, say, from December of 2018 going out, you know, four years or so, four to five years potentially. This is just crudely drawn to show it happening.
+
+[15:33] somewhere at the end of 2022 uh which is the earliest i could i realistically see it happening so i hope this has been informative to everyone uh in terms of just acquiring the data the knowledge of what has happened in the past just so you can be prepared remember i think i do think that knowledge is power and if you go into the halving thinking that bitcoin has to immediately go up within the first three months and if that doesn't happen
+
+[16:00] then that doesn't mean you necessarily should just think that bitcoin is dead it could just be following the cycle that it's been on for the last decade so if you guys like the content again subscribe to the telegram channel or check out the telegram channel in the description below
+
+[16:16] please subscribe to the YouTube channel, give the video a thumbs up to help more people see it. And if you want to follow along with my analysis, if you appreciate this stuff, if you want more of this stuff that I'm just publishing on YouTube, then I do have a Patreon channel that you can check out with a private telegram group and weekly reports and whatnot. So if you want to support the channel, feel free to do so. And if you're just here for the free content, I'm happy to have you just subscribe and I will see you guys next time. Bye.

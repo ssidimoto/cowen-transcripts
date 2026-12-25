@@ -1,0 +1,271 @@
+---
+video_id: z6p_-Rm5VWI
+title: "Bitcoin Outlook (A Discussion with PlanB)"
+date: 2022-11-23
+url: https://www.youtube.com/watch?v=z6p_-Rm5VWI
+duration_s: 3024
+words: 7893
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction"
+  - "00:55 BTC in the last cycle"
+  - "10:30 Stock-to-flow model & the halving"
+  - "15:50 The halving cycle"
+  - "17:44 Diminishing returns?"
+  - "21:00 What the government might do"
+  - "25:50 Speculating on 2023"
+  - "30:27 Reviewing the realized cost price chart"
+  - "34:50 Close to the bottom? What past cycles suggest & why he doesn’t focus on timing it"
+  - "39:19 Supply review - profit and loss chart"
+  - "44:45 BTC realized return chart"
+  - "48:45 Final thoughts and where you can find PlanB"
+---
+
+## [00:00] Introduction
+
+[00:00] Hey, everyone, and thanks for dropping back into the cryptiverse. Today, we're going to continue our collaboration series. We have a very special guest on Plan B. We had him on probably over a year ago at this point. It was a pretty popular interview. And today we're going to go through, you know, where Bitcoin is today sort of coming out of the last of this most recent cycle and where are we sort of setting our sights as we go forward into the next cycle. Plan B, it's a pleasure to have you here.
+
+[00:30] Yeah, Ben, thanks for having me again with a much lower prices than the last time we spoke. So it must be interesting. Yeah, yeah, we've come down almost 80% at this point, which, as we know, right, Bitcoin likes to correct 80% during the bear markets. But perhaps a useful place to start would be, you know, kind of what happened, what happened last cycle.
+
+## [00:55] BTC in the last cycle
+
+[00:57] Because, I mean, man, like, you know, we talked when we talked back in like Q3 or something. I don't remember when it was exactly. But one of the things we talked about was sort of like where Bitcoin would go by, you know, in 2021. And I mean, we made it to $69,000. And I mean, you put out.
+
+[01:18] one of the most insane price predictions that kept hitting month every single month right like like i remember watching it and and seeing like it was like every single month it was basically going down to to what you thought it was going to be and of course we deviated at the end of the year but you know what do you what are your thoughts on on the last cycle and uh yeah maybe we'll just start there yeah well last cycle or at least since i published the uh the article in march 2019
+
+[01:49] has been a hell of a ride for me i never ever imagined the uh the impact and and the effect that would have uh on um well yeah on twitter on on bitcoin on me personally as well so um just publishing that that stock to flow thing and and and seeing it unfold including all the discussions was a was a big fun um at least until uh last time we spoke
+
+[02:17] until the 2021 when when everything went up as predicted or expected i should say um so at least we have that it's not that nothing happened after the halving but but one thing is for sure and let me repeat that i mean we we did not reach the hundred thousand dollars that i uh i thought we would we would have as an average mind you right as as an average and we would go uh way beyond that so that did not happen
+
+[02:46] um which is which is too bad um however it's not that that the world was was boring uh last couple of years and man man what what happened it was was covet first uh and all the after play aftermath after covet then the china mining ban in uh what was it may june uh somewhere 2021 that put a
+
+[03:13] an end to the 100 000 hopes uh already and then it it well try the market tried a second time to reach that hundred thousand and of course uh we had this this war with in the ukraine and inflation picking up and and um all the rate hikes and quantitative tapering instead of easing so the the entire world sort of did 180 uh of course that's that's all not in my model and the model is fairly simple
+
+[03:42] uh as you can see on the screen uh there it's the white line and basically it was the same and still is as the logarithmic regression curve that that we basically have since 2014 when trollolo published the first version of that and and later versions were of course updated but uh you can see in this chart as well in 2021
+
+[04:12] both the logarithmic regression and soccer flow model were pretty high and pretty in line with with the red dots with it with the Bitcoin price. But right now that that totally changed because of all the reasons I just said. I didn't see it coming. I think very few people saw it coming. And well, that's that's where we are today. So one of the things that
+
+[04:39] One of the things that we've talked about, too, is that, you know, there's multiple versions of the stock-to-flow model. And I mean, I know one of the things you said was, yeah, we didn't reach that sort of $200,000 milestone as an average price. But correct me if I'm wrong, that was the stock-to-flow cross-asset model, where you also had some more conservative models as well, correct? Yeah. In fact, there were three stock-to-flow.
+
+[05:08] model so the first one that was published in uh in march uh 2019 um had an average price of 55 000 that that was the most accurate with hindsight right so the original was the most accurate but when the price started to move up in 2020 after the halving uh with the new data i recalibrated that model
+
+[05:32] uh on yearly data so not on monthly data like i normally do but on yearly data only so um and and and also yearly data from before the halving to get a real out of sample uh uh yeah test if you will and prediction so and and that mo that yearly model that had an average of 100 000 and well since since the price went up and up
+
+[06:00] we sort of went with that with a hundred thousand uh i guess hope was also part of it um with hindsight the 55 000 model was was more more correct and uh and of course there was the third model was the stock to flow cross asset model that was more like a fundamental model not based on historical uh prices of bitcoin and stock flow ratios
+
+[06:27] but based on the stock to flow ratios and the market caps of gold, silver, real estate and other assets. That's why we call it the cross asset model. And that was the sort of holy grail. Can we predict the price of Bitcoin without or with very little historical data only based on other assets that also are scarce like Bitcoin? So that had a very fundamental value.
+
+[06:56] uh but also very very rough and and very wrong or uh at least the price is very way off of um well and a stock flow cross asset model had a price of 288 000 so there you have the 55 of the original there are 100 000 later updated on yearly data and the 200 in aea based on other asset data so that's that's uh what makes makes it even more confusing maybe for i know this
+
+[07:25] uh from a lot of comments on twitter is that i had this second model uh which had nothing to do with stock to flow which was the floor model and that was the model that sort of um predicted each month um um well very well for for a while for for three months in a row and that's that that was sort of well i guess that was that was lucky uh but
+
+[07:53] But that was picked up, of course, on Twitter. And man, I had two months of almost 400,000 followers added. A million followers in two months. And that was sort of crazy because now I have this very schizophrenic following of the original one million people that followed me from the first article, the 55 Stock to Flow.
+
+[08:21] and the other million that came from the floor model uh that was that was right but i'm very wrong and abandoned by the way so that floor model obviously failed and i will never use it again the stock to flow model um that's well i think another another story so sure yeah i mean i think one thing to remember is that you know and i i found this myself right is that like when you're sort of in the
+
+[08:50] accumulation phase before a bull market you know you can come out with all these models the price eventually goes up and then all of those people are very happy it's always the people who come in very very late uh who who aren't as happy if it doesn't go up that final you know that final percent right um yeah it's exactly like that and it's it's very it's it's crazy like i i have people that thank me i have thanked me um
+
+[09:16] Thanks for the article in 2019 because everybody was selling and everybody thought it was going to zero and Bitcoin was dead. And you said it would go to 55,000. So I didn't sell and that's why I'm a millionaire right now. Thank you, thank you, thank you. And then there's the other million that calls me a scammer and a fraud and whatever because we didn't make the 100,000. And of course, all we do is share.
+
+[09:43] the modeling that we speak for myself. I share my stuff because I'm excited about it and I want to share it. I want to discuss it and get some insights maybe that I didn't have. But yeah, it's a very interesting dynamic when money is involved and so many people are watching.
+
+[10:05] watching over your shoulders. Well, I think another thing that I constantly remind myself of with all the models that I've put out are that they're like, you know, all models are wrong. Some are useful, right? Like no model is going to be perfect. They're all going to have, you know, caveats to them or, you know, some of them will play out better than others, but none of them will play out perfectly. But yeah, but I mean, going back to that. So perhaps what we should do here first is talk more about the stock-to-flow model that was predicting a 55K.
+
+## [10:30] Stock-to-flow model & the halving
+
+[10:35] uh average price for bitcoin and and you know during 2021 we spent a lot of time at around that price you know sometimes we were below it you know the 30 to 40k range but then other times we were above it you know 50 to 60k and all the way up to 69k and you know on this chart uh i guess you know these if we look at the um
+
+[10:56] The white line, which is the stock-to-flow model, looks like this is the one, the original one, right? Because it's not all the way up to 100K. So this was the 55K model. And the red dots were, I mean, they were right on top of it, right? Right on top of that white line. And so we could say that it did a pretty good job, right? Like that model.
+
+[11:17] Did a pretty good job. Now, what are your thoughts on it right now? Because right now we have fallen below it. Do you think by the next halving, which I know is a big part of the stock-to-flow model, I mean, it's based on this. Do you think by the next halving, the price of Bitcoin kind of get back up to that stock-to-flow model line? Yeah, I think so. And you correctly say, the halvings play a big role. And in fact, that's why I like this chart so much.
+
+[11:46] we all have this this logarithmic regression sort of bending curve uh i think you use a variant of that as well which is based on a little bit lower so so only the norm um what is it uh i just fit it to data that i consider not to be in like a bubble phase
+
+[12:04] yeah not bubble data and and but that's that's that's also a variant and and i mean everybody is is is using that and it's helpful i think it's it's useful it's not uh it's wrong as you say all models are wrong and but it's it's useful the only thing that i added to that model in my opinion is that i saw there is some that there seems to be some some four-year cycle in it that is uh you know the the the main um
+
+[12:33] rise in the bitcoin price is always one year after the halving and um so so you see that the white line of the stock to flow model uh jump in 2012 2016 and the halving of 2020 and in every three um years right after it the bitcoin price rises and and what's what's quite interesting is that while that was not a halving in 2011 not a formal halving the
+
+[13:02] stock to flow ratio in 2011 did double so it was sort of a an unofficial halving there um so that's that's in fact the only thing that that caught my eye at the time and i added it yeah well in in in the model and it's sort of um like you see in the chart it sort of says the same thing bitcoin goes up and to the right um
+
+[13:29] And the only thing that it adds is that the real rising is after the halving. So coming back to your question, yes, I think the next halving will again be a very important milestone for Bitcoin because the miners will see their revenues half and they have to be compensated somehow to keep their operations running.
+
+[13:59] they know is coming so they'll they'll they'll plan for it but uh and i can predict that there will be a lot of people again like last halfings that will say okay that will be a minor capitulation and a death spiral and bitcoin will go to zero and it's all over uh in fact you're saying that now for other reasons but that will that will continue and and we heard that last
+
+[14:25] three uh halfings the death spiral uh narrative and the minor capitulation narrative well i yeah i think we'll be here again and i think it's a very fundamental and structural moment for bitcoin again so it either makes it or or breaks it uh of course i i think we'll we'll we'll make it and uh yeah if you go one step deeper um you see that this this um
+
+[14:53] So the bottom of the bear market is also about a year, one and a half year after the all-time highs. And that's also true today. It was true in 2019, in 2015. It's also true today in 2022. But from that bear market, that bottom of the bear market, once we hit the bottom, it will go up. And so the rising, if you will, is...
+
+[15:22] is not starting at the halving or after the half. It will start when the bottom of the bear market is reached. And that could be today or next month or maybe three months from now. But it will come. That's what I think. And one more thing. The halving cycle, this halving cycle, of course, is not over. So we're two years in.
+
+## [15:50] The halving cycle
+
+[15:49] A little bit more, I guess, two and a half years in. But we have still one and a half year to go. So a lot can happen in that one and a half year. And I know it doesn't look very well right now with the FTX thing and all the fallout of the partners and investors in FTX. But we have one and a half years to go. So once the...
+
+[16:17] Yeah, well, the quantitative easing starts going, or the war in Russia, in Ukraine is over, or whatever trigger there will be, we could easily reach that area, this chart, let's say 2024, where the regression and the stock flow model are crossing, which is in the $100,000 area. I would not be surprised.
+
+[16:46] One of the things you mentioned is that, and I fully agree, is that the bottom normally comes well before the halving. And my last cycle, if people had waited until the halving, they would have already missed out on like a two and a half to three X from the bottom. Yeah. So that's always a sobering reminder, right? Like that the halving.
+
+[17:06] while it can lead to higher prices, it normally comes well after a major bottom for Bitcoin is in. One of the questions I have, though, is, you know, this is the first cycle where we've breached the all-time high from a cycle that came before us, right? So like right now, Bitcoin, at the time of this video, just for future reference, you know, the price of Bitcoin, I think, is right around $16,000, which is $4,000 below the 2017 all-time high. So I guess...
+
+## [17:44] Diminishing returns?
+
+[17:35] Do you see that having a lot of influence in kind of what Bitcoin is capable of doing in the next cycle? Are we seeing those diminishing returns really have a big effect? Or do you think Bitcoin can overcome that and still put in oversized gains in a future cycle? Yeah, I think that's the 100 trillion US dollar question. Frankly, I don't know. But yes, of course, I did not expect it.
+
+[18:06] I did not expect that the all-time high of 20,000-plus cycle would be breached. And it certainly implies or makes one think about diminishing returns, which is very well possible. However, generally, I'm not so much focused on the all-time highs and the bottoms, to be honest. I see that as either liquidation events that could go really deep.
+
+[18:33] uh or fomo tops like like 2013 that was that was crazy that that jump in uh i guess it was from from from a hundred to a thousand 10x in a couple of months uh so i'm more focused on the on the the average uh and view the tops and all time and uh and uh and the lows as a um an outlier but yeah
+
+[19:01] yeah it could be diminishing returns as well it certainly um would make sense as well because because i mean um the price goes up but the the amount of capital that that goes with it on exchanges and and that's invested in bitcoin um it gets really huge and and it's it's really different if the market cap of bitcoin is is a million or 10 million or even 100 million in the early years
+
+[19:31] versus 100 billion or even a trillion last couple of years. So, yeah, there is a limited amount of money and it will not go exponential forever. So there must be natural form of diminishing returns. So, yeah, I totally see what you mean here. Do you think that, you know, like I...
+
+[19:56] One of the things you mentioned earlier is that all these major events occurred. And I mean, it seems like the entire world has just gone risk off, right, for 2022, for the most part. Obviously, some areas have done better than others. Do you think that if some of those things are not resolved by 2024, could that continue to affect Bitcoin or temper its returns even more? Or do you think Bitcoin...
+
+[20:23] is more so dependent on on this just like a cyclical four-year cycle idea and the halving event that the halving event will be much more important than you know whatever's going on in the world at the time because one of the one of the most common questions i get is that bitcoin has only ever existed during like a secular stock market bull market when we're going through quantitative easing and the fed's printing money like crazy
+
+## [21:00] What the government might do
+
+[20:51] So, you know, could ongoing high inflation where maybe the Fed is a little bit more cautious about printing money, could that affect things, you think? Or you think, again, that the halving will be the much more important factor to focus on? Yeah, first of all, I think the Fed will pivot at a certain moment. They will continue debasing the money and doing quantitative easing or some other form of printing.
+
+[21:19] quote unquote because they're creating it and not printing it of course it's digital but they will go on and and this has been going on since the romans actually uh you know they debased their currencies and and later on every ruler every government has debased their currency so it's not like 2022 will be the year after thousands of years of debasement that the governments will stop debasing they will go on of course they will never say that and they will call it they'll give it a different name
+
+[21:47] But as soon as the inflation is gone, maybe the war is over. And in fact, we already see prices going down, oil prices and consumer producer prices in Germany go down. So maybe it's over. And I have no doubt that the Fed and the ECB and all the central banks will resume their debasement, which is exactly why Bitcoin, of course, was made.
+
+[22:11] with this predictable supply. But yeah, your question is, again, a very interesting one. And I would say those are the main scenarios. Either there is external macro environment that goes maybe bad and continues to go south and drags Bitcoin and everything with it. Or there is some internal
+
+[22:36] uh thing some internal momentum and and um maybe the halving cycle is that is that thing uh in bitcoin that that will make it go up and what i can say about that is that um that the the through the on-chain analysis which by the way did not see the crash coming so i know that it's it's also a model it's wrong it's useful i think but it's it's certainly not a magic
+
+[23:06] a silver bullet but through the on-chain analysis we can see that all the people that bought at very high prices above 60 000 those people are are gone those are the people that sold the most in the last year in this year in 2022 so those people were looking at a huge loss of course which gives some some very negative momentum in the bitcoin market that negative
+
+[23:35] pressure, if you will, is gone. And the people that bought the Bitcoins from them, they're looking at a buy price of, well, 16,000, 20,000, maybe 25,000. We're sort of range trading around 20,000 for the last half year. So that's a very large part of the market bought around 20,000, plus or minus 5,000.
+
+[24:05] That gives totally different pressures in this small Bitcoin investment system. Those people have the time. Those people are not sitting at huge losses. And I remember that very well because my first Bitcoin I bought in 2015, when we just came out of that bear market. So it had been oscillating.
+
+[24:35] around 200 and then all of a sudden it jumped to 300 400 and that was the moment i knew it's not that it's not that and it will it will continue i guess everybody is is including myself is waiting for that moment that we see it's it's not dead and that it still has some life but once we see that that going on um then all those people that bought the last six months uh will be in profit
+
+[25:04] And Bitcoin will have his own momentum in this maybe deteriorating macro environment. So in the end, of course, macro influences Bitcoin. We've seen that last year. But in the end, I think the internal dynamics of Bitcoin with a limited supply...
+
+[25:29] which is the only asset with a limited supply like that of course gold has limited supply as well but bitcoin is beyond gold in in scarcity terms uh i think that has a dynamic of its own and um yeah it will be very interesting to see that that playing out next next one two or three years
+
+## [25:50] Speculating on 2023
+
+[25:50] It's interesting because a lot of these macro events, there is a real chance that by 2024, they could have resolved. If the Fed pushes this into a recession, you could argue we're already in one. But if 2023 is just a full-blown recession because of all these rate hikes, inflation could come back down.
+
+[26:10] we get everything reset right in time for the next Bitcoin halving out in 2024. So I guess my next question, and we'll talk about a few other charts, is what are your general expectations for 2023? Because, I mean, a lot of times, you know, we had 2014 bear market, 2018 bear market, now it's 2022 bear market. There's a lot of talk, right? If you look around the cryptoverse, a lot of talk about, you know, some people are worried that it's just going to continue going down.
+
+[26:38] over the next year. Do you think it's going to spend too much more time going down? Or do you think, you know, 2023 will be more like a choppy year where it goes some up and down, kind of like 2015 and 2019? What are your general thoughts for 2023? Yeah, of course, Bitcoin can go down. I know there's people waiting for 14,000, which is, of course, minus 80% from the 70,000 high.
+
+[27:03] uh which all their uh bear markets seem to have reached minus 80 from 70 000 is 14 000 and then there is a group that that's waiting for 10 000 um which is 85 from the top all possible i don't think it will happen but it is possible what i um what i think will happen is that we will see a bottom somewhere next couple of months and i mean
+
+[27:30] uh the bear market of uh 2018 and 19 was about six months we're obviously uh in six months now uh maybe this will take longer maybe this will be like 2015 where it took like nine months i guess uh so that that would that would mean like like three maybe four months of um sideways
+
+[27:55] with some up and down, but mainly sideways. And then I guess the force of the halving and the force of all the people that have sold with a loss and the new buyers that have bought at a very attractive price, that dynamic and the halving on the radar, that will come into play. And so I could see a...
+
+[28:23] a steady rise and a start of the bull market no later than, let's say, the end of Q1, 2023. And then going up towards all those lines, whether it be the stock formula or the logistic regression or some of the other lines. But yeah, that will be it. I don't think 2023 will be spectacular, but I think that dynamic that we talked about, and maybe one more.
+
+[28:52] will play out. And maybe one more thing about that dynamic, because the same is playing out in the stock market as well. And it might be a good thing, right? It's from a macro global perspective. A lot of people have lost money. And it's mainly the people that had the stocks, right? The older people, the older generation that already had a fantastic stock market run in the last 10 or 20 years.
+
+[29:21] And at the peak of the market, we have been talking about the generation, the younger generation that is confronted with very high housing prices, very high stock prices, and that has no interest rate, no dividend yield on their stock. So basically has nowhere to go with their money, which is very unfair. Well, right now, that's all returning, right?
+
+[29:49] I guess it's sort of fair when the markets return to a healthy interest rate of, let's say, 5% on your bank savings and a dividend yield of, let's say, 10% on stocks. So it's sort of the economy cleaning itself and restoring.
+
+[30:14] And to a healthy state. And I think that's also what Bitcoin is doing. So I think we'll start returning to a healthy state in 2023. Yeah. You know, one thing about higher interest rates is that it could help cleanse the crypto space of some of the more useless.
+
+## [30:27] Reviewing the realized cost price chart
+
+[30:34] things, right, and focus the money on the things that are actually more useful, you know. That could be a positive effect, I think, of higher interest rates as it exposes sort of the zombie companies and stuff and helps the other ones to sort of thrive a bit better. But I wanted to talk about a few other charts here because I know you have some other ones as well. It looks like this is the realized cost.
+
+[31:01] uh the two year and the five month realized cost would you like to walk us through what this chart is and what it's telling you yeah uh and first of all this is data uh most people use a glass node data for on chain i um extract the data myself from from my node with a python script it's in fact if you can program a little bit it's it's fun to do and it's quite easy i'm not a programmer and i was able to do it
+
+[31:26] But yeah, the black line is the realized price. I call it a realized cost price because what it basically is, is it looks at all the Bitcoins out there when they last transacted and then look up the price where they last transacted. So it's sort of the average buy price of all the Bitcoins out there.
+
+[31:53] And that's around 20,000, I guess 21,000. But you can, of course, it's sort of the moving average cost price that counts all the Bitcoins from January 2009 until now. But of course, you can shorten that period. So you can look at, hey, all the coins that moved last five years, what was the average cost price of that?
+
+[32:22] And it's sort of a five-year moving average, but then not equally weighted, but weighted with the coin distribution of those periods. And you can make that period even shorter. So the two or the five-month priced price, and people call that the short-term holder price, but it's really the five-month realized cost price. And that's the...
+
+[32:52] uh what is it the light light blue line what we're seeing at the moment is that bitcoin the red price the the bitcoin price the red bullet is below the realized price below the five month realized uh short-term holder price and below the two-year realized price so it's below them all and that happens uh that happened before it happened at the bottoms uh of the bear markets in all previous periods
+
+[33:22] in 2011, in 2015, and in 2019, 18, 19. And we're right there at the moment. So yeah, it feels like the whole world is falling apart and Bitcoin is dead. And of course, it felt the same way in those earlier bear markets. But the fact is, we've been there before. And it's not that, yeah.
+
+[33:52] um crazy uh of a thing to see right now but what is crazy and i wasn't there at the time it's 2011 when we went uh that much below all those realized uh cost prices uh it must must have felt awful at the time i wasn't there i'm glad i wasn't there but but right now it's well we're here and i guess the normal flow of things will will will happen again um
+
+[34:19] So Bitcoin will, in the end, go up and we'll see a Bitcoin above the five-month realized price. And then the five-month realized price will go up again above the realized price. And then we know for sure that the, I guess, the next bull market has started. So it's, yeah, I'm watching this chart like a hawk. I think it says a lot. And yeah, it's a waiting game.
+
+## [34:50] Close to the bottom? What past cycles suggest & why he doesn’t focus on timing it
+
+[34:48] I mean, it's an interesting chart because, I mean, just briefly looking at it, I mean, the observation that obviously, you know, comes to mind, which you said is that, well, I mean, you know, sort of just taking a little bit of liberty is that market cycle bottoms for Bitcoin have occurred when we're below the realized cost, the five month and the two year. And I mean, every major bottom.
+
+[35:10] was when that occurred and that is where we are right now now that doesn't necessarily mean it has to be this month right if you look at you know 2018 you can see it was it took about till the third the third month of being below those levels and it looks like we've we've spent a little bit of time here off and on below below some of these prices but i guess this is one of the a decent chart to to give you some confidence that while the bottom might not be in we're still in terms of time we're somewhere close to it right
+
+[35:40] Yeah, exactly. And it was a sort of a very interesting last two months because if you look at the, not the last, but the one before, the red dot before that, the second last bullet, it was sort of going up again and above the, it looked like it was over. And of course, we all hope that. And on the other side of the argument, there were people that said, hey, but
+
+[36:08] the short-term holder the five-month realized is not yet below the realized so we have to wait for that and of course that that that group got uh got it right right and that's what we're seeing right now so it's yeah it's and again it's this this is some that's not even a model this is just just uh historic data it gives you some situational awareness but it does not guarantee anything and it does not mean that the history will repeat itself
+
+[36:37] But what it really does tell you, in my opinion, is what we have been talking about, that this very specific dynamic within Bitcoin that people that bought very high at a high price, so let's say above $60,000, they really moved the realized cost price up.
+
+[37:06] And when they sell to buyers at a lower price, so they sell at a loss, that of course lowers the cost price as well. So the fact that the short-term holder price is below the realized price, it also means that those buyers at high levels are indeed gone. And that pressure is also gone. So there's no people with large losses. Most people are now, well.
+
+[37:34] sitting around the level that they bought a little under maybe right now because we're really low at 16 000 but but but not that bad so everybody is is sort of betting on on this scenario of well this is the bottom or at least in the next couple of months and uh and and and and it's not sitting at a loss or having yeah margin calls or liquidation pressure or all that kind of stuff yeah i feel like a lot of people
+
+[38:02] they want to time the bottom to the day. But the truth is, most of us will not buy the bottom, right? Just like most people won't sell the top. And it's probably why you're not focused on that, right? You're more focused on long-term averages. Very good point. Yeah, I know and I have accepted the fact that I will not time the top and the bottom well. And I guess that's one of the first lessons in finance. Just forget about
+
+[38:32] about about predicting the top and the bottom right because you will not make it and you don't have to because uh you can be a little later you can you can still make a lot of money if you if you just wait for a confirmation that the top is over and uh or the bottom is is in and and uh yeah you you miss some you'll miss some some upside and some return but at least you
+
+[38:55] Miss all the risk as well. Yeah. Well, it's like back in 2019, people were worried, all right, they didn't want to buy it 4K because they missed buying it 3K. When it's at 60K, it's like, who cares, right? It has a way of making previous arguments seem completely pointless in the future. And yeah, to recognize that is sort of something that we see play out.
+
+## [39:19] Supply review - profit and loss chart
+
+[39:19] over and over and over again now i i like this chart uh i i follow something uh similar to this as well i actually just put out a video on the supply in in profit and loss and it's actually a very cyclical indicator the way that i i look at it in terms of like you know when they uh you know when some of these long-term or like when some short-term moving averages of the spine profit and loss cross but could you walk us through uh this chart because it looks like you're showing it in a different way and and maybe even a more aesthetically pleasing way
+
+[39:50] Yeah, it's the same thing indeed. I watch your videos as well. I know you're looking at the same thing. I know Will, Clementa and all the on-chain guys are looking at it as well, of course. But it's a bit of the same analysis as the last chart. But then we look at which coins are in profit and which coins are at a loss. So basically everybody that bought last year in 2021, of course, is in loss.
+
+[40:19] And everybody that bought before, let's say, mid-2020 is in profit, roughly. But then you can, if you measure that in a percentage, then you see it, like you say, oscillating between roughly 50% and 100%, both in profit and in loss. And, yeah, and that makes it a...
+
+[40:48] And it's just another way of looking at this internal dynamic in an asset class. And it also shows that, like the other chart, that right now it feels like the world has come to an end and Bitcoin is dead. But in fact, we've had periods before, we've had bear markets before where there were even less.
+
+[41:17] uh uh people percentage in in in profit and um and it's temporary so after the percentage in profit there comes um another bull market and it's very cyclical unless of course the asset class dies but that i mean if we sort of accept that bitcoin is here to stay because the invention of proof of work and the blockchain is is is useful for humanity
+
+[41:47] then this asset class will also see a cyclical dynamic of people that are in profit and then sell their profit. They take their profits and people in loss or people, less people in profit. And that sort of marks the bottoms. And yeah, I think it's a very...
+
+[42:12] I joked on Twitter about it. Who needs technical analysis if you have this kind of data? Because it's so clear. And so, well, not technical. It's fundamental almost, like a demand to supply. Yeah. Investors take profit at a certain level. If it's 2x or 3x or 5x.
+
+[42:38] And they cut the losses as well. So there is a very, it's like a investor psychological dynamic that you're seeing. That's my opinion. I like it very much. Right. And it sort of gives you an idea of, you know, the risk at any given time. Like, I mean, like, you know, like 2014, 2018. I mean, Bitcoin also felt somewhat.
+
+[43:04] I mean, it never feels alive after going down for a year straight, right? Like it always kind of just feels somewhat depressing. But I mean, you know, the best times to buy were when it felt the most depressing, right? It's not when we're in the bull market. It's when no one really wants to buy. One of the things I always tell myself in the accumulation phase, like the year after the bear market, when people are just sort of slowly accumulating and waiting for the next bull.
+
+[43:28] One of the things I always tell myself is I'm like, you know, I can't say for sure if there'll be another bull market, but if there is, I will be a part of it. That's it. That's it. That's the same thing. Like saying, hey, I don't catch the exact bottom or top, but when it happens, I'm part of it. And yeah, it's just a scenario you're betting on. What I like here about this dynamic is that red is almost...
+
+[43:56] always follow is always followed by by blue and then there is red again and then blue there's never um no blue yeah yeah and and also no red so that you almost know for sure that will be a next bull market it might not be tomorrow but or next year but then the year after the year after that there will be a next bull market and yeah if you have the time if you're not leveraged if you're not
+
+[44:24] betting with too much money and just playing it with, yeah, for fun. And I laughed at it and then, oh, it's good. Yeah, if you're watching the charts every minute, then probably means you have too much money in it, right? Absolutely, absolutely, yeah. So here's another chart. This is the Bitcoin realized return. So again, another...
+
+## [44:45] BTC realized return chart
+
+[44:51] you know aesthetically pleasing charts like i can you walk us through exactly which what this is i think this is the last chart we have yes and it's it this one uh shows the uh not the coins that that are that still exist at the moment so the realized uh price that's all the coins that that currently exist against their their buying price so the average buying price this is the realized return so this this is uh what people um
+
+[45:20] lost or made as a profit in this particular month. And some months, all the selling is done at a profit. Those are, of course, in the bull markets. When people sell, they sell for a profit. And in a bear market, people sell at a loss. And that's a big difference, of course, if the selling...
+
+[45:44] and buying if the transactions are done at a loss on average or at a profit. And it's a very interesting pattern. It's basically the same pattern as the other charts where you see that there is a minus 30% loss last month on average of all the coins out there. I mean, this is on chain coins, right? This is not the paper Bitcoin on the exchanges and the traders.
+
+[46:15] holders and and and there's a lot of caveats as well because if if people reorganize their wallet they just send their their own bitcoins to another address that's also their address then then this uh on-chain analysis of course counts it as a cell as a transaction but disregarding that it it it shows
+
+[46:39] very very clearly that in all the bear markets people have been selling at a loss the blue and in the bull markets of course they've been selling at a profit and yeah well i i guess it's it's waiting for the green to return that that people start selling at a small profit again 10 20 green yellow and and that's why last month not not the last
+
+[47:05] blue bullet bullet but the the the green one before that was very hope-giving uh but that turned out uh a wrong signal thanks to ftx uh but but yeah i think the pressure and the dynamics in the market are such that a lot of people um and we know that right we have talked about it we know that a lot of people that bought at the high levels of 50 and 60 000 and over
+
+[47:34] They're out. They sold. They sold at a loss. That makes those blue dots. And that pressure is gone. So all the buyers that bought at those levels, they will start selling at a profit once the price goes up just a little bit. If we go to 20,000 and all the people that bought at 16,000 are, of course, at a 25% profit. And yeah, it's again this waiting game.
+
+[48:03] But I'm quite sure if I can make a prediction that we'll see green and yellow dots again and even red. It's almost like human emotion never changes, right? It's just like a cyclical thing and we go round and round. That's exactly what I'm saying to people that say, well, we're in a very different, this time it's different because the macro is very different. We have a war and we have a quantitative tapering instead of easing. Yes, all true.
+
+## [48:45] Final thoughts and where you can find PlanB
+
+[48:33] But human psychology doesn't change. It's greed and fear. And that's displayed in those charts. Yeah, for sure. And the last thing I'll do is I'll just let you provide some final thoughts. But if you're watching this video, I would like to tell everyone to go follow Plan B on Twitter. His handle is shown on the screen at 100 trillion USD.
+
+[48:57] we will provide a link to that though in the description below we'll also pin the comments as well so he puts out a lot of great well i mean these charts that you see right on the video he'll occasionally update them on twitter right and and and you know provide his thoughts on the market so again if you're not following plan b make sure you go do that and i'm sure he'll he'll be here every step of the way right in following this uh
+
+[49:19] this sort of bear market to see it through, then the accumulation phase, and then the bull market to hopefully come after it. But Plan B, I wanted to give you the last word. Any final thoughts for the audience? Well, first of all, thank you very much for having me again. I love talking about these patterns, about these models, about this data. And I know we're not always right in predicting this stuff, but at least talking about it and seeing...
+
+[49:49] some normal patterns uh not only technical but also the psychological and the fundamental i think it's very important and um yeah let's wait for for the bull market to return because that that will return and and uh although it doesn't seem like it at the moment thank you very much yeah maybe maybe next year maybe maybe in another six or 12 months we can bring you back and and then talk about it because it'll probably be a bit bit of a better time
+
+[50:17] would love that all right thanks for thanks for coming on and we'll see you next time bye

@@ -1,0 +1,390 @@
+---
+video_id: erKctuOURCY
+title: "Yield Farming Risk Management With The RugDoc"
+date: 2021-07-17
+url: https://www.youtube.com/watch?v=erKctuOURCY
+duration_s: 3944
+words: 11378
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 <Untitled Chapter 1>"
+  - "01:45 What is Yield Farming?"
+  - "03:50 What is a Rug?"
+  - "05:30 Mitigating Risk & Audits"
+  - "09:00 Platform Reviews vs. Audits"
+  - "12:30 Identifying & uncovering scams"
+  - "15:20 Getting in early with new DeFi dApps"
+  - "17:00 DeFi with & without RugDoc"
+  - "19:45 More Scams in a Bear Market"
+  - "23:00 Presale Scams"
+  - "27:00 Evaluating Farms with RugDoc"
+  - "31:30 RugDoc tools like DiffChecker"
+  - "35:00 Farming on Different Chains & Protocols"
+  - "38:00 Centralized vs. Decentralized"
+  - "40:00 Traditional Finance vs. DeFi"
+  - "41:50 What are the Red Flags?"
+  - "45:15 Projects that Advertise with RugDoc"
+  - "49:00 Value Added for the Community"
+  - "51:30 Sophisticated Rug Codes Uncovered"
+  - "54:35 Advice for New Farmers"
+  - "56:50 Common Mistakes"
+  - "59:45 Patterns, Trends and Competition"
+  - "1:02:00 “Don’t Trust Anything” / Beware of Bots"
+  - "1:03:00 Building an Engaged Community"
+  - "1:04:00 Closing Thoughts"
+---
+
+## [00:00] <Untitled Chapter 1>
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about decentralized finance or defy and yield farming obviously there's a lot of interest in this space over the last several years as people want to earn interest on their crypto and do it in a decentralized manner where you're not necessarily having to trust a third party
+
+[00:27] However, there are risks associated with DeFi in and of itself as well. And that is where the rug doc comes in. So the rug doc, the rug doctor is a channel that I've been following for a little while. And what they do is they provide some insight into the risk of staking or
+
+[00:52] maybe earning interest on your crypto on various platforms so what i want to do is we're going to we're inviting the rug duck on and we're just going to let her take the floor for a while sort of show us uh how she navigates this world and how you can do so where you manage your risk so it's a pleasure to have you here uh and i will i will let you take it away
+
+[01:15] Oh, awesome. Thanks. No, it's really great to be here too. And I mean, obviously I've been following you for a long time as well. You've been here far longer than I have. So yeah, it's great to finally be able to chat and meet up with you. So I know you guys had that really good video a few weeks ago with Taiki Maeda about just like introduction to yield farming and DeFi. And I feel like that covered most of the introductory material. But for people who haven't seen that, I can just briefly go over.
+
+## [01:45] What is Yield Farming?
+
+[01:46] What is yield farming? And kind of like you mentioned in the intro, it's a way that you can maximize profit off of your existing cryptocurrency. And the way you do that is you invest in cryptocurrency or tokens via these decentralized apps, which we call dApps, and you stake them and you can earn interest on them by staking them. The way a lot of this works is you essentially stake these tokens into liquidity pools.
+
+[02:18] A liquidity pool is a smart contract that holds on to and it locks these cryptocurrencies or these tokens that you've put in. They basically contribute to the liquidity of a trading pair pool. So, for example, you could use Cake, which is PancakeSwap's native token, and BNB, which is the Binance Network's native token. And you can do that by putting these two together into a liquidity pair that you own and depositing this crypto, the Cake and the BNB,
+
+[02:47] into a pool on the dap so for example pancake swap but it could be literally anyone and you receive liquidity pool tokens in return yeah so like you said there's a ton of risks in decentralized lending the brilliance of it is that it's decentralized right it's immediate it's fast it's just direct lending it's direct earning interest instead of having to go through a bank
+
+[03:16] and put your money there and hope that you get like half a percent of interest, you can directly stake into these different dApps and you usually earn a hell of a lot more than 0.5% interest. I actually don't think I've ever seen anything that low in DeFi. Who gets out of bed for half a percent these days? Yeah, absolutely nobody, right? But the way you earn these big APR is by taking on a reasonable amount of risk. Basically,
+
+## [03:50] What is a Rug?
+
+[03:45] Biggest risk to your funds, to your liquidity pool tokens are rugs. And a rug is just a name for a rug pull. It basically means like you enter into something and then all of a sudden the rug is pulled out from under you and you just wind up with your tokens lost and you've lost that money forever. And because it's decentralized and because it's crypto, there's no regulatory, there's no insurance. You lose those funds and they're just gone forever.
+
+[04:10] The way that you can deal with these rugs, and there's two types of rugs. There's hard rugs and there's soft rugs. Hard rugs are like straight theft. It's when inside of a smart contract, there's malicious code written into it because all of these contracts are written in a programming language called Solidity. And basically in a smart contract, there's going to be a code that can just eat all of your funds and just drain them into somebody's wallet.
+
+[04:36] but there's also these softer rugs which are more human factors and it's like if a dev for adapt has a huge pile of their own native tokens and they just cash them all out the native price goes to essentially zero and aprs crashed as well yeah i've seen that i've seen that a lot and i know that that is that's what keeps a lot of people from from venturing into this into the defy world i i know a lot of people that'll that'll they'll earn interest on centralized platforms
+
+[05:05] uh but they're scared about about d5 because you have you have new platforms popping up every day that that promise the world and then you know you'll see people that lose everything um and so yeah like so how do so how do people navigate navigate that sure so uh there's several ways that people can tackle this and some of it is just by mitigating your risk
+
+## [05:30] Mitigating Risk & Audits
+
+[05:30] uh there's different ways to mitigate risk one of that is to either look for reviews or audits of the code keeping in mind that reviews and audits are not all created equal right there are tons of influencers out there who are more than happy to just like take some money to provide some like
+
+[05:48] BS shill review for you know this newest farm and the farm is really a scam and they've just like sent $100 to some random person on YouTube and to say that their platform is the best ever and some poor people just Go into it and the next thing you know all their money's gone. I like you already because this is exactly this is the main issue that I see is
+
+[06:10] how do you trust how do you trust things when everyone when so many people just get paid to promote that you know like they're just paid to promote it right so it's like how do you how do you yeah it's like so it's so challenging to know whose words are paid for and whose words are not paid for oh 100 and that's the biggest thing because everybody's anonymous in in defy especially usually in crypto but like absolutely in defy everything's anonymous
+
+[06:35] I just assume that everything and everyone is out to get me, and I just assume and make a strategy based off of everything is a scam, everyone is lying to me, I need to literally do my own research, and that's how I started RugDoc. At RugDoc, I basically provide free reviews for every single platform that my community requests. It's a peer-reviewed, community-driven, crowdsourced project.
+
+[07:02] So essentially the way it works is people request a review generally on my Telegram channel. A bot scoops it up. And then I have a team of scanners and myself who go through the codes. And we literally look for like encoded scams. We also look now for like some softer elements of tokenomics. Like, oh, we see that like the dev has a huge bag. This is a risk or, you know, the token contract is designed in such a way that it has exceptional risks to it.
+
+[07:31] I basically started doing this because my husband and I, we both got like rugged epically when we jumped into DeFi. And next thing you know, we were like out of money and super upset. So, you know, I took my PhD in engineering background and taught myself solidity. And yeah, that's basically how we got started over here. Yeah.
+
+[07:58] So the way that you can really mitigate risk is to I mean, I'm going to like show myself a little bit is you can look for some best practices from us because we are this community peer reviewed project. And we honestly do try to provide a neutral code based objective review. You mentioned I have a PhD in engineering. I know you have a PhD in a similar field. Science rules my life. And I really, truly want to look for.
+
+[08:27] objective factors when i'm looking for my own investment strategies i did this for myself and for my like for my little family and the next thing you know i'm now doing this for a community of tens of thousands of people so to be clear if if someone so if someone wants to jump into into this world and they are curious about you know like a platform okay
+
+## [09:00] Platform Reviews vs. Audits
+
+[08:56] they can first of all there's a chance you've already reviewed it and if you have already reviewed it it correct me if i'm wrong but it's your your review of it is completely free to the public is that right yep 100 free i never charge for these reviews so there's a difference between a review and an audit
+
+[09:15] my reviews are going to be these really quick bulk volume parsing through of the code to look for factors. Now, again, I have a team of people who do this now that we've grown substantially, but it's still, we're not spending hours on a project. We're spending minutes so we can give you guys fast, quick investment advice, like in the moment, because DeFi moves so quickly. An audit is going to be...
+
+[09:42] more code-centered. It's going to be really checking for functionality of the code. It doesn't necessarily give user risk to it, though. So my reviews are focused with a user in mind, whereas most audits, but not all audits, are going to be focused on the client who's paying for the audit, which is going to be the DAB, the farm. And it's going to be really checking for the functionality of the code.
+
+[10:07] So they could completely have code that could steal user funds in it. But, you know, so long as that code works perfectly, they're going to pass an audit and be fine. So I just provide these free bulk reviews for anybody to request in the community that are, you know, hopefully ethical and independent and checked by everybody. We teach people how to check their own contracts. We keep a comprehensive library of different types of scam and exploit codes so you can check it for yourself.
+
+[10:34] And essentially, we're just trying to always be a free resource for the DeFi community, because I personally believe that if DeFi is a little more approachable, if it's a little bit safer, and if people aren't just getting scammed left and right, it's a really good way to expand your crypto holdings. It's a wonderful tool if it's used correctly and if it's not just going to scam you.
+
+[10:58] Right. Yeah. Like sometimes, you know, sometimes it's easy to look at some of the yield farms that are that are promising insane returns. But I, you know, I wonder and I'm I mean, I use some of them to be clear. I use some of them, the ones that have been around for a while and, you know, kind of have have been standing the test of time and have been audited and people, you know, they've got tons of users. I'm I'm a lot more skeptical on the ones that, you know, the ones that pop up every single day.
+
+[11:28] And, you know, I know there's a whole world of that out there of yield farming, all the new farms and, you know, like yield farming, whatever the native token is of the platform for as long as they'll run that crazy, insane high interest rate promotion. And that is sort of where I feel like, you know, you probably come in and you actually look at all these platforms and try to figure out, okay, you know, which ones have returns, but then like,
+
+[11:57] are those returns worth the risk that you're taking based on you know what you think of it or what your audit of the code what your audit of the code is i guess something i i guess i'm interested in in your since you've been doing this um like how often how often do you find that or do you or can you tell how is it always if the code is blatantly trying to scam user funds is it always
+
+## [12:30] Identifying & uncovering scams
+
+[12:25] malicious or is there any way to tell if someone just like you know is purposely trying to do a like a legit farming yield farming platform and then they just happen to put out code that someone else could exploit rather than the actual you know person who's creating the farm itself sure i mean there's a range of all sorts of crazy scams that i've seen out there
+
+[12:48] But I approach yield farming with a little, with heavy skepticism in my own investments, but overall with probably a more, I don't know, a positive mind, you know, sense about it. Since I've been in crypto for years now, and now I have a way to earn massive amounts of interest on just like coins that I've held, like, you know, my Bitcoin or whatever, or my Ethereum.
+
+[13:15] But like you said, and like I've said, it comes with just like huge amounts of risk. And there's all sorts of scams. There are obvious scams, like there's clearly encoded malicious wrong code. And this is just like a team. Maybe they're just like organized crime in some other country. And they're just like making these farms and stealing money and making these farms and stealing money and doing it for, you know, on repeat. There's also just like I said, these softer elements where maybe they just like.
+
+[13:43] crash the token and walk away. Or they just like never even launch a farm, they open up a presale and they just never launch a farm. Or yeah, there are ways that they have inadvertently added some sort of a code that maybe they have no reason or intention to exploit or scam. But you know, a clever hacker or more likely a team of hackers.
+
+[14:08] who does know how to exploit a particular function in their code literally goes around to these yield farms and tries to figure out how they can, you know, exploit new projects that have this functionality that they're familiar with and just, you know, like eat the funds that way. My reviews do check for a lot of this. And again, I have a very, very good team at this point. Like, honestly, the people who work with me are absolutely phenomenally intelligent coders and programmers.
+
+[14:37] But, you know, things that we know are outside of our scope, we always suggest get a proper user focused audit as well as an audit for functionality. There are ways, though, to actually make money on yield farming. So for me, once you do understand the risks of some of these new farms, you know, maybe they don't necessarily have a lot of longevity, but you can make very high amounts of interest.
+
+[15:05] 12% of, you know, whatever you've staked in a day or more pending the farm. And so moving around, it's work, but it's absolutely feasible and absolutely worth it. That said, being in DeFi also gives you access to the new up-and-comers that, you know, maybe you said that you personally only invest in like these more established dApps, but...
+
+## [15:20] Getting in early with new DeFi dApps
+
+[15:28] there are legitimate projects that do come around and are trying to become, you know, a new tier one or blue chip project. And if you enter into them earlier, so for me, that might be a project like ApeSwap or JetSwap or, you know, these sorts of, or like Autofarm.
+
+[15:50] You get to see them enter the stage earlier than most people who are just general crypto holders. And you get to take advantage of just being an early comer into their DAF. So once you're around DeFi long enough, you do start to see patterns and you start being able to pick out different tiers of projects and figure out different strategies for each of them. Yeah, because don't a lot of platforms sort of launch and then they launch with really high interest rates.
+
+[16:20] Let's just like assuming the platform's legit, right? They launch with really high interest rates to get people to use their farm. And so if you can establish whether the farm is legit early on, then you can actually get that high interest rate. But I guess the idea though is if you wait until the farm has been established for six months or something, then those interest rates will probably come down by that time.
+
+## [17:00] DeFi with & without RugDoc
+
+[16:47] So again, it's just going to be this risk reward metric that's going on. So the more risk, the newer something is, the less established something is. Obviously, it's going to have far more risk pose, but it also offers, if it doesn't scam you, a lot of potential reward. So that's where my project comes in. We're trying to help you parse out because I'm already parsing out for my own interest. My team is already parsing out for their own interests.
+
+[17:17] is and is not going to probably scam you and it just provides you a lot of tools and education through our main site which is rugdoc.io and our wikipedia site or which our wiki site which is wiki.rugdoc.io we try and provide you with free easily accessible tools
+
+[17:36] So you can learn how to check your own contracts. So you can learn how to develop your own strategy and conduct due diligence and look at tokenomics, understand dev teams, what a roadmap should consist of. We just try and guide you guys and help in community due diligence and just provide like a check and a sounding board on creating better methods for yield farming instead of just.
+
+[18:02] praying and hoping you know you didn't just jump into something that's going to eat all your money yeah i mean i this is what i mean this is probably one of the biggest uh you know things that crypto has to deal with right now with with with decentralized finance is it it sounds great you know it sounds really great um but then people as as you said you know when you first entered you said you know you and your husband got got rugged right fairly early on
+
+[18:29] that encouraged you to actually create something that that tries to help you not let like not have that happen again um yeah and then i and then of course if you're if you're doing it for yourself and you know and then you decided to make it available for other people as well i mean i think that's great because i mean i you know the community the the crypto community definitely needs more resources i think to you know to figure out which ones are scams like blatant scams and then which ones are not
+
+[18:58] and to not have those reviews be paid for by someone. So I think that is what is one of the key things that I think you're sort of filling in the gap right now. Yep. Yeah. I mean, it's been a really fun, interesting journey. And we've been reviewing, I think, like we're well over a thousand farms at this point, which is pretty cool.
+
+[19:23] what percentage like out of the say like if you do a thousand farms like can you give me a rough percentage as to as to which ones like are are legit which ones are not legit or yeah i don't know are there any interesting metrics that you have off the top of your head or would you just be yeah not really knowing it changes every weekend with conditions of the market so you see more scams pop up in a bear market like right now because people are more desperate and you know they're just trying to squeeze out what they can so
+
+## [19:45] More Scams in a Bear Market
+
+[19:51] Three months ago, I would have said, well, actually, let's take it back to the very beginning. When I first started this project, and we're not even that old, we're only like four months old. So you started in 2021? Yeah, I started in March, like late March. Oh, wow. Okay, so it's really, really, really new. Yeah, we're a brand new project.
+
+[20:11] Because I didn't even learn about decentralized finance until like January. And then I took like a month to, you know, learn solidity, learn the ropes and actually figure out how this crazy ass system works and what sort of strategies I can apply to it. Because I was moving from, you know, a more traditional crypto background to just this absolute wild west, which has a steep learning curve and had a much steeper learning curve before, you know, there was, you know, again, chilling my project completely here. But like before there was like a centralized information hub.
+
+[20:41] on safety didn't exist i just like you you know it took a while to like ramp up and actually like figure out how to not just get completely wrecked here um so back when i first started i would say that oh geez maybe 20 percent like 15 to 20 percent of farms were just like rugs and they were hard rugs like the complete steal all your fun sort of rugs um lots of migrator codes
+
+[21:09] lots of transfers, lots of just very obvious, very basic steal your fund sort of things because nobody was checking contracts back then. Maybe some people who were like, had more funds available to them would like hire their own personal Solidity dev to check things if they were like a whale and they had a lot of money that they were concerned about. But the average Joe, you know, they were not, it was just like kind of contracts were not being checked. It was not something that happened.
+
+[21:37] I'd say once my project became pretty established by May, direct rugs dropped substantially to maybe like 5% of farms, possibly even a little less. And you were really not seeing them because the market was hot. It was a bull market. Everything was going great. And, you know, it was really hard to just hard rug people because.
+
+[22:00] my community was out churning like reviews checking codes people knew to look for migrators and transfers and these other very straightforward rugs um but now that we've entered this more prolonged bear market and we're really in like month three i'd say of this bear market month two yeah it started really in like may yeah exactly
+
+[22:22] I'd say that we've really seen an increase again in scam farms, but they're not hard rug farms typically. They do exist, and we put alerts out for them a couple times a week. So maybe we come across three to five hard rugs a week. And again, we're scanning hundreds and hundreds of farms a week at this point.
+
+## [23:00] Presale Scams
+
+[22:48] I'd say a lot of the ecosystem, the scamming ecosystem has shifted to these softer elements. Like they'll just start a pre-sale and then just never open a farm and just disappear with the pre-sale. So how do you, if someone does a pre-sale, do you think it's generally wise to avoid pre-sales because of that? Yes. Okay. So, I mean, I've always basically been avoiding pre-sale. Like the whole ICO thing, like I understand that some ICOs have made, you know.
+
+[23:16] They have done really, really well, right? Some people have made a lot of money on ICS. The problem is that, you know, you give everyone your money up front and they have all your money. And then it's like, okay, well, they have the money already. And then they could go work or they could just...
+
+[23:31] not do anything because they already have all the money, right? I really like the idea of letting the market decide the valuation of things, not the CEO or the lead developer. Because if the lead developer decides, even like say, not even in DeFi, even if it's just like their ICO, if the lead developer just decides what the price should be, of course, they're going to try to
+
+[23:58] you know they're probably going to see it as worth more as being more valuable than the market would probably see it as being too oh 100 and i mean i think that's part of the reason why we get some like pretty funky economics in just crypto in general not even in defy because you basically have teams who are trying to establish a value for you know whatever thing they've created and it's not real because everything in finance is dictated on
+
+[24:23] What is the value that people are willing to put into it, right? Money in general, at least my philosophy, does not have any particular intrinsic value past what people buy into it, right? It doesn't matter if it's fiat or crypto. So when you have these pre-sales, like one, just from an economic perspective, they rarely make sense because like you said, there's these weird evaluations.
+
+[24:47] Who knows what it's even worth? This isn't a company. You can't put a tangible asset evaluation into these. And then two, it's just so easy to just scam. There's no motivation, like you said. Once they have money up front, why would they stick around? Yeah, yeah. And so you see that all the time in DeFi and even in just general ICOs. A project has all this hype and they make a really nice website and they get everybody involved.
+
+[25:17] you know, they cash in, cash out and the project essentially dies. I think a lot of people underestimate how easy it is to create a nice looking WordPress site to launch an ARC20 token and then just to pay a few people to promote it. Like it's really, it's sort of like a formula that a lot of people just do over and over. And my guess is a lot of the scams out there are probably done by the same people just over and over and over again.
+
+[25:45] Yep, you're 100% correct on that. It's literally teams. And honestly, it's often organized crime in certain countries who just go and they just like serial make these tokens and these like complete shit farms that just sit there, scam, they make their money and then they move on to the next and they just rinse and repeat this.
+
+[26:05] Or if they're a more sophisticated group, it's a group of hackers that they've figured out some particularly more complex exploit. And these are the sorts of things that, you know, they may only pull off instead of cereal shit farming. You know, they'll wait. They'll wait weeks or months until a large protocol is established and has some sort of functionality they know how to exploit. And then they'll exploit it. And, you know, it's pretty, pretty nuts to see both of these things go down.
+
+[26:34] yeah and as you know as as being in the crypto space for a long time i want people to to be smart with their money you know i i hate it because so many people fall for scams all the time so i guess i mean now would be a good time to say like a tangible thing that that people can do that are watching this video uh to get more insight is to go i mean i i'll link the i'll link the stuff and we'll keep talking but i'll link the stuff down below but yeah go go check out um
+
+## [27:00] Evaluating Farms with RugDoc
+
+[27:03] the rug doc and go check out their their social channels because what's great you know and in my time looking at it and i you know we we um i you know reached out and said hey do you want to do you want to come on the great thing is you know it's free right i mean it's like you can get some insight into a farm uh for free and i think that's that's really great so here i i see the slide that you have up so the process for evaluating the farm so
+
+[27:33] Let's say right after this call, right after this video call, I decide I want to go into the most degenerative part of yield farming. I start scouring everything and I find some nebulous or nefariously named website and they're offering me ridiculous returns.
+
+[28:02] Mm-hmm. What do I do? Okay, so send us the URL, the smart contract address on the chain explorer, and just, you know, what the start time roughly is, what chain it is, and then just like hashtag request. This is then going to get logged into a database that gets scooped by a bot that I have trolling my chat.
+
+[28:26] And then it gets sent to a special quiet scanner channel so we can basically pick up these requests and my team can start to review them. Then from there, we're going to check for malicious codes like depositor transfers or common bugs that we know exist, like a syrup bug, like what happened.
+
+[28:47] pancake swap originally, migrator functions. We'll look at custom features in the code and what they mean, tokenomics. And then we'll come up with a risk assessment on it. We'll give you the bullet points on what is in that code, how risky we think it is. And then hopefully that gives you some insight as to what you want to do to proceed with it. If you just want to completely avoid it, if you want to watch it for a little while.
+
+[29:14] Or if you want to like, you know, put some money in and maybe you want to do a native play or maybe you want to do a non-native play. And there's different things that you can start to pick out once you start to understand what possible risks are in these projects, both hard encoded and just like in these more tokenomics or team or just even the general type of a project that it is. You start to pick out patterns. Do you actually make the effort to look at...
+
+[29:43] literally every single platform, or are there so many that you couldn't possibly cover them all? I don't know how many there are, so I don't know. Yep, we've done well over a thousand farms at this point that we've reviewed. I'd say we get the bulk of DeFi farms coming through us at this point. There's not many that happen that we have not reviewed.
+
+[30:07] Because we have a very engaged, very interested and active community. And like I said, we're a peer community crowdsource project. So this is, you know, how engaged your user base is and how successful my project is. My users are like, you know, the second they find some new farm and they're like trolling GitHub repositories and like, you know, looking at Explorer for like new tokens that launch, we get a notification.
+
+[30:32] I guess the network affects that once you have a large network, there's not going to be really a yield farm that goes unnoticed. Basically, yes, at this point. And so I'd say we get the bulk of traffic and we clear everything usually within 72 hours. So we literally say like between 36 and 72 hours from the time of your request, it's going to be on our website.
+
+[30:59] Sometimes it happens much faster. Maybe you just caught someone on a good day, or one of our scanners is personally interested in that farm for themselves, so they'll just scan that thing in the first 10 minutes that it gets requested. But we go through everything, and our backlog is a constant work in progress, but we clear it every day. Okay.
+
+## [31:30] RugDoc tools like DiffChecker
+
+[31:23] Yeah, I'm looking at the code you have. It looks like you're just running a diff against pieces of code. Okay, so can you maybe walk us through some of what you're doing here? Yeah, absolutely. So the way that we check our codes quickly and in bulk in the way we teach you guys to, and this is something that fails for very novel protocols, is by just running a simple diff checker or some other text comparison site.
+
+[31:53] So essentially, you're just going to find the code that your farm is based off of. And almost everything in this ecosystem is based off Uniswap. So you start with like a Uniswap based code or, you know, some very simple fork of a Uniswap code. And then you put your new farm against it and you run it through a text comparison site. And then from there, you just look for the differences. What are the differences? What's been added? What's been removed?
+
+[32:20] And then once we know what's been added or removed, we can basically figure out what that change means for the functionality of everything. And we can create risk assessments. We always tell our people to.
+
+[32:36] do their own research and really, really, really mean it. So we're trying to provide as many free resources to you guys to educate yourself through our wiki or through our YouTube or through, you know, any of our community efforts. So you're not just holding us to our word. You can actually check this yourself.
+
+[32:55] The average user can even just run a simple diff checker. And even if you don't understand code, we give you guys a comprehensive exploits and rugs library that we maintain. And you can just start literally control effing for things like migrator or, you know, fee transfer. And, you know, even the average user who doesn't understand any programming can make basic assessments on what's going to change in their codes.
+
+[33:23] So you can basically, you can look for changes between one code base and another and then fairly quickly see, okay, are there some red flags that we know are very likely to be rugs or not? Just blatantly there. That the average, say like the average retail person wouldn't even know to look for. Oh, yeah. I mean, the average retail person doesn't even understand like DeFi existing more or less. You know, they're just trading their ETH based on hope and hype. Right.
+
+[33:52] And the whole reason that things like ETH are traded the way they do fundamentally past hope and hype is based off their use cases. And often their use cases are like decentralized lending at this point in time. And that will change overall. But, you know, your actual fundamental value of a lot of these big crypto players are in the protocols that can be developed off of the chains. So, yeah, so retail doesn't even understand what.
+
+[34:21] DeFi or or what the use cases for the coins they're trading are but if they did take a little bit of time to research They could check their own codes and check their own contracts themselves if they jump into using protocols on chain I feel like honestly, it's like the more the more I I feel like I just have so many questions, you know, like one is like what sort of like how
+
+[34:45] are most of the yield farms like on on one network or are they pretty spread out among a lot of the different chains or how is that looking right now
+
+## [35:00] Farming on Different Chains & Protocols
+
+[34:56] Oh, yeah. No. So it used to be very Binance central, like because Binance really got their chain up and working with low fees and low costs faster. So obviously ETH has been around for years. You really can't do or until very recently, you've not been able to make particularly good protocols due to time and cost on the BTC network. So pretty much nothing existed over there. There were obviously a lot of things built on ETH.
+
+[35:25] But ETH is still fairly slow and pretty expensive. So every transaction you make takes a while and costs you a reasonable amount of money that you then need to figure out into your own overhead and profit sort of calculations. So Binance was really the first network to take this and reduce their fees and reduce their costs. So a lot of these...
+
+[35:49] not even just yield farms. Obviously yield farms are a dime a dozen and there's so many of them, but just like general things were being built on ETH or on a Binance aggressively after ETH. But then we've really been seeing in the last couple of months, the rise of all of these alternative side chains that are competing with that. So Binance, I don't really think has a capital. They don't own the majority of the market at this point.
+
+[36:19] pretty spread out between Polygonmatic and between Coup and between Avalanche. And it doesn't quite exist yet, but people are all hyped for Cardano. So you're really starting to see a lot of proliferation on all sorts of chains. And since everything is based off Uniswap.
+
+[36:45] including these chains ultimately. Everything is based on the same fundamentals. Your farms are going to be the same too, more or less. So one smart contract code written in Solidity for Binance works on Cardano. It works on ETH. It works on Avalanche, which is how we're able at RugDoc to look at all the chains and scan farms and protocols for all chains because it's all the same stuff.
+
+[37:14] Yeah, I mean, with Cardano specifically, I am excited to see what gets developed there because I've been following that project forever. Yeah. But I would say, you know, with regards to Ethereum, you know, Ethereum, it's funny because we talk about things being decentralized versus centralized. And I know a lot of people give Ethereum a hard time, right?
+
+[37:40] these are high and and it doesn't it makes a lot of yield farming untenable to some degree if if the cost to just like you know move your ethereum is going to sort of completely negate what you might make for you know a certain period of time then it can lead people to not want to do it but i would say that with ethereum uh you know they're doing
+
+## [38:00] Centralized vs. Decentralized
+
+[38:02] so i maybe i should phrase it like this like a lot of these projects like like binance like the you know the binance smart chain and whatnot like they're solving these issues you know in ways that ethereum would not want to solve them you know because it doesn't want to sacrifice that level of decentralization but what's interesting is it's interesting to hear the market talk and say well you know some people might not care about that right some people might
+
+[38:26] be fine with, you know, some levels of things being not absolutely as decentralized as possible if it means that they can actually, you know, do these yield farms with much lower fees. Yeah, pretty much. Or, you know, not even just necessarily yield farms, but, you know, things that are going to evolve to be more comprehensive ecosystems. If you have high transaction fees, it just muddies everything up.
+
+[38:48] Or if you have just like slower, but you're right, that comes at the sacrifice of generally centralization. So when you have finance, when you have Polygon, when you have Avalanche, they have clear, you know, speed and cost, uh, superiorities to ETH. Um, but you know, there is higher degrees of centralization. A lot of these projects, you know, or a lot of these chains, they don't interfere with things that are being developed on them.
+
+[39:15] but you know they are certainly more centralized protocols right and i would say ethereum is the most decentralized out of i mean and it's not even i don't even think it's close right it's like ethereum is the most um i would probably say cardano is is probably after after ethereum but then as you go down the scale i mean there are some
+
+[39:34] that are extremely centralized and i think you know i think finance sort of saw that and you know they made a bet they basically said well we bet the market would rather just have low fees and then care about how decentralized it is and i mean you know they were they were right i mean there were so many people were were just migrating over there and and yield farming and whatnot
+
+## [40:00] Traditional Finance vs. DeFi
+
+[39:55] Sure. I mean, like what's the biggest commentary and criticism on crypto? It's the fact that it's unregulated, which is also the beauty in it. And it lets you do certain things that you can't do in traditional finance. But yeah, the bit is criticism is going to come from the lack of regulatory. So you see a lot of people who are in crypto or who are new to crypto who, you know, want to get more involved in this and they want to see some.
+
+[40:21] degree of uh increased centralization if it comes with a little bit more regulatory and if it comes with a little more stability so you see this like the market demand is changing um you know how we're implementing cryptocurrency now yeah i mean it's true because you know i mean a lot of people you know say that decentralization is is sort of the point but
+
+[40:48] there's a lot of there's a lot of people out there that don't actually want the responsibility of of you know controlling everything they would they would prefer for some other party to you know to to be the one to control things i guess um yeah but okay so i guess what are the red flags i can hear you have your slides and what i would say too i a follow-up question after you sort of explain these these these flags here is what like
+
+[41:18] at what point you know are you already have you already reached the point where you maybe start once you've identified you know what are scan like which ones are obvious scans
+
+[41:27] I almost wonder if you can start mining the data even more to figure out like even earlier, like, you know, some red flags that are even more telltale signs of like before you've even looked at the code almost like, okay, well, you know, what is the allocation that the dev team has? Like, is it more or less likely to be a scam based on what that allocation is or, you know, or things like that, I guess.
+
+## [41:50] What are the Red Flags?
+
+[41:49] Yeah, 100%. So red flags come both in hard encoded elements. And again, these more like nebulous elements, we tend to say over at RugDoc that like the code is queen, because we believe that like your biggest risks come from things that are hard encoded, because those are just your catastrophic, like loss of funds, migration sort of situations. But even without getting into the code and looking at things like migrators, proxies, you can look at things like socials and community activity.
+
+[42:19] How is the dev? Do they answer questions or do they just like ban people? You know, is the chat active? Are people, are users like, you know, fairly well respected and comfortable? Is the community fairly large and engaged? You know, is it running well overall? Is the website functional? Have they done audits? Have they done user-centered audits specifically? You know, what is their socials and community activity look like overall? Does the dev have a history?
+
+[42:48] What other projects have they done and how have they performed? You know, or even the team, not just the dev. When you see a lot of these projects, you know, it's a fairly small community. So when you're looking at who is moderating the chat or who is doing your web dev work, you know, what has that team done before? Have they worked together before or have they just like worked on pretty solid projects?
+
+[43:16] Things like a sudden stealth launch are giant red flags because if something just appears out of thin air without any notice or without any audits or without anything, generally more reliable projects, they take time to develop. And so a responsible team will kind of let people know as like, oh, you know, we're getting our website up and running. Oh, we're starting to do the liquidity into the pool on Monday.
+
+[43:46] Sudden stealth launches are almost always scams. They're just like trying to come in and basically appear and leave with money before my team has a chance to review them. So if something just like comes out of the ether, I probably don't want to invest in it just yet. No pun intended, right? Yeah, exactly. No, I mean, that's a good point. So like the more...
+
+[44:09] like the quicker it just happens to pop up out of nowhere, the more likely it is that they probably just copied some code, inserted some, you know, some migrate function or something that, you know, and, and then they're just trying to quickly get out there hoping that there's a few people that will sort of just see the high, high interest rates and FOMO in, so to speak. And then they, you know, before they even have a chance to check their interest a couple of days later, everything's gone. Oh, totally. Yeah.
+
+[44:36] And even just basically looking for timing, just looking at team histories and making sure contracts are verified. You can just go to Explorer and if you can read the contract, even if you don't understand code, even if you don't look at anything, so long as you can see a code on the contract Explorer for their MasterChef or for their token contract, you're already a step ahead of the scams. An unverified contract is a giant red flag because anything can be hidden into it and you just will never see it. You don't know what's in there.
+
+## [45:15] Projects that Advertise with RugDoc
+
+[45:06] It's a black box. So yeah, I guess I can talk a little bit about the other thing that my site does is once we've established these risk assessments of the code and the teams and the tokenomics, we do allow our low summer medium risk projects once they've been reviewed to advertise with us. And that's something that we get asked about all the time, which is why there's a slide on it. It's not particularly relevant for a lot of your user base, I wouldn't assume.
+
+[45:38] but for us it is important yeah i i mean i think you're you're right i mean maybe the user base but i mean like you know everyone has i mean in order to do what you're doing right you're you're running a business if you're not charging the end user you got to be you know you have to doing something so that that's an important thing though like if people go to your site and they see something advertised uh can you clarify what happens
+
+[46:05] if a project that is high risk says, hey, we'll pay you money to promote us. But you've audited them and there's red flags. Yeah, we can't let those projects advertise. We are trying to ultimately, at the end of the day, be a community safety resource. And both you and I fully agree that one of the biggest problems in crypto has to do with being able to pay for influence.
+
+[46:35] pay for play essentially and that leads to all sorts of like unfortunate scams and stupid token plays and just like dumb situations because people are just taking money to like shill something that's like an utter failure at the end of the day um i think that's like incredibly immoral and it's the reason my project even exists but you're right like i have 23 or 24 employees now at this point because my operation is very very large
+
+[47:03] You know, we're running like all these scans and education resources and content at this point. So we moved into advertising, but it is always conditional that can end at any time if we even start to get suspicious of a project.
+
+[47:19] You know, we do consult with farms. So if we have already reviewed your code and the farm has to be reviewed first, like we can't have a farm approach us before we've reviewed them for advertising. And it's just, you know, that's when you start to muddy the waters. We will work with them. We will provide a consultation if they need it. So if we've already reviewed their code and we say, you know, you're using like a proxy contract, man, like we can't, we can't bless this thing. This is not, there's a lot of risk the user takes on.
+
+[47:49] We will work with them to improve the user safety of their project in some sort of a manner. And then we can adjust their risk rating because these aren't a one and done situation. We are constantly updating projects based off of new information coming in. So we can update things according to changes that the team makes and, you know, see if they qualify for advertising then. It's also an incentive for farms to act better, right?
+
+[48:19] farms want access to my user base they just do because they're engaged yield farmers there and they're usually educated yield farmers too these are people who have been around for a little while uh kind of know the game and they're really good community participants right um so that's the that's the audience they want of course yeah because i mean like yeah like i mean anyone anyone following your channels and whatnot they're you know it's like 100 yield farmers
+
+[48:46] the people that are following, say, my channel, you know, maybe it's like 25% people are yield farming. So it's like, obviously, they're going to get more interest from a community focused specifically on yield farming. Yeah, so we've kind of been able to create almost like a mini launchpad situation just by existing. Because if...
+
+## [49:00] Value Added for the Community
+
+[49:11] these farms and these projects want access to my user base they need to demonstrate their commitment to user safety they need to you know jump through the standards that my team has and you know actually do a little bit of work and then we can advertise with them and go from there um so yeah it's it's really cool and now that we do things like
+
+[49:34] If a project has a KYC or if it has certain types of audits, these are ways that you can screen projects on my site. So we're further encouraging projects to do further, to go above and beyond just meet my safety standards, but to also KYC or to also get a proper audit.
+
+[49:55] or to just you know participate because then you know a user can literally go to my filters and only look for projects that have exceed like have exceptional safety standards attached to them okay yeah i mean it's definitely it's definitely uh an interesting way to now i mean it's it's tricky navigating the space for sure i mean i oh totally it's a very weird space yeah i mean i i think too i think too like you know
+
+[50:25] having people with the right background. I mean, you said you have a PhD in engineering, so I was like, I know that, you know, you had a rigorous background, you know, to be fully capable of looking at some code and whatnot. I think that's important too.
+
+[50:41] I mean, my community knows, like, I don't invite many people onto my channel, right? I mean, like, that's why there's probably some complaints in the comments, even on this video, as to why the audio is so low. It's because I just don't do interviews that much. Like, I don't bring people on. And when I do bring people on, it's never been a paid promotion, right? It's never been a paid promotion. It's basically just when I think they provide some value.
+
+[51:10] right they provide value to the space and i want my community to see the value that they're providing right that yeah that's ultimately what i think the most important thing is because like i don't you know i don't want my words to be paid for and and i i would prefer to to just bring people on that i i think are are providing value i i see this this current slide you have i think it might be an interesting story so what are the most sophisticated sure yeah what are the most sophisticated yeah this one
+
+## [51:30] Sophisticated Rug Codes Uncovered
+
+[51:40] This one was a recent one. So it was kind of interesting. Usually you see similar patterns in the rugs because, you know, you're just looking for different types of migrators or transfers in, you know, different types of contracts that we can eventually parse through. This one was Doppel fork and Doppel is a pre-established large protocol at this point. It's based off of saddle.
+
+[52:03] So this thing called Stable Magnet showed up. And because Doppel and Saddle are well-known, solid projects, you know, it got a lot of attention and it rapidly jumped up to like 20-something million dollars in TVL. And all the code looked clean. It had verified contracts. They were great. They were fine. There was nothing wrong with them. It was a complex protocol. So it was one that we chose not to, we claimed was ineligible for review until it got an audit. But, you know.
+
+[52:31] all signs pointed to this one would be okay. And then it rugged and it stole like millions and millions of dollars. And it was because there was an unverified library contract, which from a coding perspective is absolutely bonkers because library contracts are just your definitions for a code. Essentially it's telling you like how to do math or what a function even means. There are these very basic parts of the code and very basic parts of writing any library, like any contract is just establishing your library. And yeah.
+
+[53:00] They just had an unverified library, snuck a code in there, and it just drained all the tokens. Even if you just approved. I can see why that would be overlooked because a lot of people might just assume that the libraries are just what they are. They're libraries that you might call from or whatever. You don't expect them to be the part of the code. But I guess that's a learning opportunity for everyone. Oh, totally. It was a brilliant learning opportunity for us and for our community.
+
+[53:29] And the fact that it was an unverified, which means that when you pull it up on an Explorer, it doesn't show anything. So you couldn't even find this library contract. It took us and another large DeFi team out there a couple hours to even figure out what the hell happened because we couldn't even find this contract initially. And we had to start going through different calls and functions to find this unverified library and be like, this could be the suspect.
+
+[53:54] Even if you just approve stable magnet, it could drain tokens directly from your wallet, even if you were like not staked in the farm or anything. It was an absolutely wild one. So, yeah, then we were able to. Sorry, I was just going to say, I guess one thing is even even for projects that that seem like they're, you know, that they're completely clean and whatnot. Everyone should always exercise, you know, the utmost risk. You don't want to take all of your crypto and put it into a single DeFi platform.
+
+## [54:35] Advice for New Farmers
+
+[54:24] um because there's you know there's risks involved in everything and that's one of the things i mean i think spreading your risk around is probably probably the right way to do it if you want to venture into the space i don't know if you have any any more insight into that well 100 this actually lines up brilliantly with my next slide which is like what advice can we give to new new farmers in the space and number one split your bags split your bags assume everything is a risk crypto in general is a risk um d5 is even more of a risk so
+
+[54:52] You know, when people say like, oh, only invest what you can afford to lose, that is so much more relevant in this space. Only invest what you can afford to lose. And then once you've figured out that total investment amount, split it up. So, you know, maybe a 5% loss is not that dramatic. So then you're only going to invest 5% of your investment in specific farms. Like, just go into something.
+
+[55:20] assuming a farm will fail and develop a risk strategy around the premise that a farm is going to fail. And once you start thinking about that, you'll start to develop better practices of yourself. Learn how impermanent loss works when you're making LP pairs. They don't just stay that perfect balance 50-50 value that you created in the initial. They're going to change if one of the LP pair starts to dramatically go up or go down in price.
+
+[55:49] You start to get things like impermanent loss that you have to factor. Don't just trust any dev. Start with like really tier one basic projects like PancakeSwap or ApeSwap and just watch what's going on with your split bag until you're comfortable. And always play with very small amounts of money until you understand what's going on because the learning curve, even with the resources we're providing, is still so steep in DeFi.
+
+[56:17] And that's that you really do need to like educate yourself on the basics to be a reasonable investor and to be able to develop a risk strategy. I've started to create this wiki site, which has a lot of interesting articles and videos on it. But, you know, just really educating yourself, doing your research and.
+
+[56:39] actually practicing a good risk strategy is so, so key in entering any sort of crypto and especially DeFi because what happens is people, they just go in with more money than they can afford to lose.
+
+## [56:50] Common Mistakes
+
+[56:56] And won't do their research and then you lose your money because you don't understand how these yield farms work or you don't understand how a protocol works or what fees may be attached to it. You actually have to read documents if you want to be a good investor. You actually have to like read white pages. You know, you also see people. Yeah, I think that is. I mean, it's one of those things, too, where it's.
+
+[57:20] Yeah, I don't know. I agree. People should definitely read the white papers and whatnot. But we also have to admit, too, that not everyone has the right background to even be able to. And I guess with DeFi, it's even more pertinent, being able to review smart contracts and whatnot.
+
+[57:43] i mean i i mean that's why i think the service of of you know reviewing these things are can be so helpful for people because a lot of people don't even know what they what they would be looking for uh they might see oh 100 yeah they might see they might look at the code and they might see a function and they say all right it looks fine but in a little bit more experience they might you know they might be blatantly aware of it i would also say too you know if people are going in defy um
+
+[58:11] It might be, yeah, like maybe take a, I don't want to provide any specific advice, but yeah, as we said before, don't invest more than you can afford to lose and go in with the mindset sort of that, you know, especially when you're just learning, I would say if you're going to start just learning it, start with tiny amounts and see how it works and probably start with the more seasoned platforms. And then once you kind of get comfortable with it, branch out some maybe.
+
+[58:40] Yeah, exactly. It's really important to just be able to understand your limitations because you're right. Not everybody has the background. In an ideal world, everybody would learn enough of the background to be a solid, successful, educated investor in whatever space they're investing in. But if you can't do that because you don't have the time or the capabilities or you just don't want to.
+
+[59:05] figure out what resources are going to do that work for you. And it may not just be from one place. You might have to like find a couple of different websites or a couple of different resources or trusted people to actually get that background in. Yeah, agreed. Yep.
+
+[59:25] We kind of already talked about this one earlier, so we can mostly skip this slide because you're just seeing this emergence of new side trends. It's not just Binance and it's not just Matic and it's not just Ethereum anymore. You're seeing just new trends, new chains are popping up, new protocols are popping up. There's a couple of changes that we have seen in terms of bear markets where you just start to see.
+
+## [59:45] Patterns, Trends and Competition
+
+[59:52] different types of farms popping up that have higher fees associated with them, which again is why I kind of want to read white papers or at least understand how a project works. Because now that devs are a little more desperate, you know, you start to see things like transfer taxes or, you know, slightly higher deposit fees, which are not necessarily the end of the world, but they're things that you need to think about when you're yield farming in general. And again, that goes back to find a trusted source of information.
+
+[1:00:21] Yeah, I mean, it makes sense. I mean, I know the fees can really eat into, especially on Ethereum, they can really eat into what you might be making. I think one interesting thing will be to watch which of these chains survive, you know, because I don't, I mean, at the end of the day, there's going to be tons of competition, but it seems like, you know, the best, a few, I mean, like anything, right, like anything and competition and whatnot, there will be a few that probably rise above the others.
+
+[1:00:52] Yep, absolutely. And I think I mentioned earlier, part of the beauty for me of DeFi is being able to just identify these new chains and these new protocols really, really early on. It gives me the opportunity to be an early investor in things that actually have a shot at taking off. Right. So it's something I feel a lot of retail misses out on because they're just...
+
+[1:01:21] buying things kind of randomly based off of something they heard on reddit and they don't actually understand if it's going to have longevity or not what's funny is stuff on reddit too like you know like they'll have these um these uh bots that will upvote the the posts of a lot of the of a lot of the scam so it looks like people are are like like the project but in reality and and even that is because now they you know now some some different subreddits like
+
+## [1:02:00] “Don’t Trust Anything” / Beware of Bots
+
+[1:01:51] they you get sort of paid in some crypto right for for upvotes and whatnot so then there's like farming farming votes and whatnot so it's all yeah don't trust anything basically that you see just because it's on reddit and has a lot of votes doesn't mean it's it means anything so true it's so true yeah there's so many bots like even in these like channels on discord and telegram you know you can
+
+[1:02:16] bought a channel up so it looks like you have interest and equity when you really have nothing. It's so easy to do. I've seen a lot of that on Telegram because, yeah. Oh, yeah. Those bots are easy. Yeah. I mean, as someone who, I mean, I run a fairly large Telegram channel. It's like 45,000 people or something. I don't remember exactly, but I've seen, like, I've been contacted by people that say, hey, we can get, you know, we can have a lot of bots.
+
+[1:02:46] added to your group and i'm like no like i'd rather just have quality subscribers like i don't need a lot of people and that's another reason like you know this channel is is just like i'd rather i'd rather not do all the all the crazy the crazy stuff and just low-key and have quality quality things over quantity oh 100 i'm all about organic growth and actual participating building community because
+
+## [1:03:00] Building an Engaged Community
+
+[1:03:11] No amount of bots or fake posts is going to actually give you the benefits of a true engaged community who trusts you and works with you. Is Telegram the main platform that people communicate with this? Or would you say it's a different one? Unfortunately, yeah. Unfortunately, it is. I personally hate Telegram. I hate how it's organized. But you know what? That's where DeFi is located, so that's where we are.
+
+[1:03:40] The crypto community is really big on Telegram. I think the gaming community really likes Discord, I believe. Yes. Yeah, I get requests often to go and make a Discord, and I just don't have the time to manage all these different chats. But yeah, so we're just focused on Reddit. For some reason, crypto loves it. Right.
+
+## [1:04:00] Closing Thoughts
+
+[1:04:06] All right. Well, I mean, you know, I really appreciate you coming on. I feel like you've provided a lot of insight into, you know, the DeFi space, the yield farming and whatnot. And I mean, if you're watching the show, go check out their social channels. I've already been looking at them. I think they provide a great service, like insight into how you can navigate the DeFi space.
+
+[1:04:36] So go check them out. I guess you recently launched a YouTube channel. Is that right, too? Yep. Yeah, we literally launched a YouTube channel in like the last, I don't know, week and a half. And we're really just aiming to try and provide both solid educational content that complements our wiki. And then we're also adding in because we have a new DGEN farm chat.
+
+[1:04:59] We're trying to like also throw in a couple, you know, watch what one of our admins farms or like what they're doing. So we're trying to like provide a weird little funky mix of both, you know, pure educational content and degen farming play. So we'll see how it goes. It's experimental still. All right. Well, everyone, make sure you subscribe to this channel.
+
+[1:05:21] Go check out their social channels. We'll have everything linked in the description below for everyone so they can easily go find it. But again, thanks for coming on. Thanks for coming on to the show. Hopefully we'll have you again in the future for another discussion about DeFi. I would love to. So, yeah, you know, glad to have had this chat. It was great. All right. See ya.

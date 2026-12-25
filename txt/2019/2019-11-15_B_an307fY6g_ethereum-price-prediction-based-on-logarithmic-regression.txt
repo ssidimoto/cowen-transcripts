@@ -1,0 +1,68 @@
+---
+video_id: B_an307fY6g
+title: "Ethereum price prediction based on logarithmic regression"
+date: 2019-11-15
+url: https://www.youtube.com/watch?v=B_an307fY6g
+duration_s: 736
+words: 1972
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] Hey guys, thanks for jumping back into the Cryptoverse. Today we're going to be going over logarithmic regression in Ethereum. I made a video yesterday on this exact thing, but in Bitcoin, and it got a lot of attention, and I received a decent amount of requests to do it for other coins. Now the issue with doing it with other coins is that no coin has been around as Bitcoin has, so there's a wealth of data that we can use.
+
+[00:23] fit these curves. But anyways, basically what I'm doing is I'm using an optimization package, machine learning, that is looking at logarithmic regression and it's just taking in the raw data of the Ethereum prices and we're trying to optimize it and try to get any type of predictions out of it that we can. Now it's not meant necessarily to be predictive of future prices, but it'll give us what
+
+[00:50] some predictions could be given past market behavior. But remember, this is not financial advice to your own research. This is not a, you know, this is exactly where Ethereum is going video. It's where we could be going given these logarithmic trends. So with Bitcoin, just to recap from the video yesterday, if you haven't watched it, I think you should go watch it. But we basically just, you know, we broke it down into these halvings and we looked at the market cycles.
+
+[01:18] We have this curve down here where Bitcoin basically stays on that curve as it goes up over a long period of time. But ultimately, this exponential growth that you might see in one market cycle, it does decay. It doesn't keep going up exponentially. You can see it follows this logarithmic regression type pattern. So with Bitcoin, there was so much data that we were able to
+
+[01:45] You know, look at the peaks and the valleys in the price, look at percentage gains, and then use that, as well as noting, you know, that we were coming down these lines during each successive bull cycle. So this one came down about three of these lines. This one came down about two, and speculating that the next one might come down one or something like that. And also assuming that we'd be on another four-year market cycle, which remains to be seen.
+
+[02:11] Now we did this and then we were able to get some predictions out of it where if past trends continue in the way they have been going, this is where Bitcoin might be headed. Now with Ethereum, the issue is that there's not nearly as much data. Ethereum, we had data back until 2015.
+
+[02:33] But the issue is, you know, that's not a lot of data to really optimize a data set to or an equation to. So, you know, keep in mind that this is especially dubious in terms of, you know, how accurate, you know, I would say it would be even if it did follow a typical cycle.
+
+[02:56] For instance, this curve right here, it's entirely possible that we drop below where this curve is at the present time. It's entirely possible that happens. We don't have nearly as much data as we do with Bitcoin, where we were able to go all the way out to really fit these logarithmic regression curves. Notwithstanding those limitations, we can still get these fits and try to get an idea of what Ethereum has done so far,
+
+[03:26] maybe speculate over where it could be headed in the coming years. So if you look, if we go all the way back, you can see that from the pit of this bear market, not that this was really a bear market, I mean, this is why it's hard to really get this data. This was just right when Ethereum was launched, and it was trying to find its true valuation before it skyrocketed. And you can see that it went up, you know,
+
+[03:52] quite a bit. I mean, it went up like 30 to 40 times before coming down this point, which is still dubious to say it's necessarily a bear market, but we don't really have a whole lot to work with. And then we saw this huge price increase, which was almost 10,000%, and then now we've come back down to a bottom. And some of you might know that these prices aren't going to be exactly
+
+[04:20] matching what you might have seen, but we're just taking the candles on an average of different exchanges and then using those values. And I don't really think it makes a huge difference one way or another, but we're basically saying that around $84 was the bottom over here, and maybe let's continue.
+
+[04:42] to pretend like this same cycle will repeat and we will go up again, just like Bitcoin has done. You can see it goes through the same cycle over and over again. So if Ethereum does do the same thing and we see it come back up, if it holds to the four-year market cycle that Bitcoin is on, it might come back up to one of these lines right after
+
+[05:09] 2022 so early 2022 is when it might potentially happen so we still have you know another couple years potentially before we would reach that type of a phase potentially just according to the four-year market cycle now if we continue this further and we say okay well the difference between this one and this one is just 0.78 if we say that's going to happen again from this bear market to this bear market
+
+[05:36] This bear market being the one that might occur in 2022, if the four-year market cycle continues, that would put us at a low of $822 in 2020, maybe the end of 2022, early 2023. Now, I mean, obviously $800 would still be up around 10x from that previous bear market bottom that we experienced a few months ago.
+
+[06:07] So, you know, and similarly, this was about, you know, 10x higher than this one. And then if you go back to Bitcoin, you know, you can see how each bear market, while it does increase, the percentages that it increases get smaller. So we would assume that the percentage that this is going to keep increasing would be smaller from the value of the bear market to the value of the next bear market.
+
+[06:32] Now, if that were to occur, it would put us at around 822, assuming this ratio. But it's possible this ratio could be off, and it would be less. And that's the case if you just go over here to early, let's say 2020. Let's say it happens in 2022, early 2022, then that might put us at $500 if we come up and then...
+
+[06:54] have a strong correction. Now, the funny thing is it's hard, well it's not funny, it's just hard to know which one of these logarithmic regression lines we would come up to in the event of a mania phase. Now, you can see previously that this yellow line that comes up right here, we hit it over here where we started, and we also hit it again up here. If we were to continue on that logarithmic regression line,
+
+[07:23] and we were at a holdout until 2022, then that would put Ethereum at $46,000. Now, I don't think Ethereum is going to even come close to hitting $46,000 in the next bull run, because I think that we're not going to keep hitting this peak up here on this logarithmic line. If you go back to Bitcoin, you can see, again, that it's dropping down these curves. Each successive bull run, it does not make it.
+
+[07:51] as high up on each curve, which ultimately would mean that we're converging to a value. So you can imagine if you were to extend this another two or three cycles, Bitcoin would start converging to more of a stable value and not seeing these massive run-ups. You can see that from peak to peak,
+
+[08:11] the percentage gains are getting smaller and smaller. So it's possible that if it's about 0.45 a couple more times, then from peak to peak, the change might only be, say, like 150% or something. And I know to a lot of you, if you're not that familiar with cryptocurrency, 150% sounds insane. And that's from peak to peak, not from the bear market to the peak. That would be much higher. But that's just to give you an idea.
+
+[08:39] I think if we continue a typical market cycle that Bitcoin has undergone, then I think, and Ethereum, and assuming Ethereum, you know, takes off with Bitcoin or after Bitcoin takes off or at some point. And I think if there is another crypto bubble, I mean, Ethereum is going to be one of the primary candidates to be part of that. Considering all the coins that are built off of it, we have so many different,
+
+[09:09] things being built on top of Ethereum. There's like, you know, the compound finance. There's, you know, there's so many different things with liquidity pools and decentralized finance. And there's so many different things that we could get into as to what might spark another mania phase. But let's assume we drop down a few of these lines, which I think is pretty rational to think that we're not going to continue to hit these.
+
+[09:37] This yellow line up here, especially since Bitcoin couldn't even continue hitting its highest logarithmic regression line that it once hit. If we were to drop down a few of them, it might put us at around 9,000 to 15,000 in the peak of the next bull run, which I think it's...
+
+[10:01] It's not out of the realm that that could happen, especially if Bitcoin is going to six figures. It's not necessarily that unheard of that Ethereum could potentially be about a tenth of what Bitcoin is. I think that's important to consider. Currently, Ethereum is only around 180 or so. If we were to multiply that by 10, we're at 1,800, whereas Bitcoin is clearly much higher.
+
+[10:31] Altcoins have a tendency to crash harder than Bitcoin, but they also have the potential to go up much higher, I think, just because they're newer and there's more speculation. They're not as established, and people are going to be speculating over what could be occurring with Ethereum if it really starts to take hold and we see more and more global adoption.
+
+[10:59] Again, this is not meant to necessarily be a predictive model. It's just to show if past trends were to potentially play out, this is where it might put us. Now, the interesting thing is that this was obtained using percentage increases and whatnot. But if you also follow the logarithmic regression lines,
+
+[11:29] right around where these numbers would come up if you just follow.
+
+[11:36] you know, typical ratios that Bitcoin did. So I hope you guys like this content. I, again, I'm sure I'll get some comments saying, you know, you can't predict the future based on the past, and I would agree with you, so I will tell you that I agree with you when you make those comments. But please like and subscribe if you like the content. I'll be sure to post more content in the future. I'll also have some information about my Twitter and Telegram if you guys want to join them.
+
+[12:00] But I think that's it for this time. I will also post this graph on Twitter if you want to look at these charts for yourself and not have to load my video anytime you want to look at it. Alright, that is it for this time. Until next time, guys. Bye.

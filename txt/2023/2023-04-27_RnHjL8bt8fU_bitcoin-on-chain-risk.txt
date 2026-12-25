@@ -1,0 +1,123 @@
+---
+video_id: RnHjL8bt8fU
+title: "Bitcoin On-Chain Risk"
+date: 2023-04-27
+url: https://www.youtube.com/watch?v=RnHjL8bt8fU
+duration_s: 1049
+words: 3272
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:34 OnChain Risk"
+  - "02:38 Purpose of OnChain Risk"
+  - "03:35 How to Use OnChain Risk"
+  - "06:25 OnChain Risk in Early 2021"
+  - "07:20 The Wristband"
+  - "12:10 MBRVZ"
+  - "15:05 Conclusion"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be discussing the on-chain risk. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out the sale on IntoTheCryptoverse Premium at IntoTheCryptoverse.com. Link is in the description below. And again, that sale is going to end.
+
+[00:24] at the end of the month so make sure you lock in lower rate and you can keep it as long as you do not cancel let's go to jump in so i want to talk a little bit here about the on-chain risk now yesterday we spoke about the social risk which is you know i think a very interesting way to look at the market and it seems to me that that other people tend to like the social risk aspect as well because it gives you insight into the market that you're not going to get by looking at the price but in the same way we know that crypto
+
+[00:54] is you know gives us this ability to look on chain now as always on chain data is not always the most reliable as as certain things obviously could be manipulated to make it seem like something is happening on chain when really it's maybe just someone moving bitcoin from one wallet to another rather than anything more interesting than that but when you combine
+
+[01:18] a lot of different on-chain metrics, and you normalize them between 0 and 1 to come up with a risk score, and then you combine all of them, you actually get something that looks like this, which again, I think is a fairly compelling way to look at Bitcoin. What you'll notice is that the on-chain risk here consists of several different indicators. We have the MVRV Z score, the Puel multiple, the MVRV score,
+
+## [01:34] OnChain Risk
+
+[01:47] the market cap or sorry the minor cap to thermo cap ratio transaction fees the market cap to thermo cap ratio and the terminal price
+
+[01:58] So it includes a lot of different metrics. There's also a couple others we could add on if we wanted to. There's the R-HODL ratio or R-HODL ratio. You want to turn that one on, you can and see kind of how it affects the on-chain risk. And there's also the supply and profit and loss that you can turn on if you want to to see how that affects it. Now, just through our testing, I think it's probably better to keep these off. But, I mean, the beauty of this is you can turn on.
+
+## [02:38] Purpose of OnChain Risk
+
+[02:27] and off whatever your heart's desire to figure out what do you think is the most worthwhile sort of track in terms of the on-chain risk. Now, you might say, well, how do you use the on-chain risk metric? Well, what's the purpose of something like this? Well, as I've said before, the best way to navigate these markets is to have a DCA strategy and stick to it no matter what.
+
+[02:57] right that's the best strategy to stick to it no matter what no matter what anyone else says right including myself right you stick to your strategy no matter what and and and this is why you know i i continue to say this i put out risk metric videos every every couple of months or so and in general
+
+[03:18] The whole idea is the same, right? The idea is you DCA in at low risk levels and you DCA out at high risk levels. And it doesn't really need to be any more complicated than that, right? We can make it more complicated than that, but it doesn't need to be any more complicated than that.
+
+## [03:35] How to Use OnChain Risk
+
+[03:34] And so right now the on-chain risk is at 0.309. So if you were to only use the on-chain risk as your gauge to go in and out of crypto, then what I would suggest is you pick a risk level. And whenever the on-chain risk is above that level, you don't DCA. And when it's below that level, you do. More specifically, what I suggest is pick a level.
+
+[04:02] Again, it's not financial advice, right? But what I would say is pick a level, pick a risk level. You DCA up to that.
+
+[04:08] and then come up with sort of like a gray region where you don't do anything, right? You don't buy, you don't sell either. Because otherwise, let's say you pick 0.3 as you buy it. You buy below 0.3 or something, you sell above it. What happens if you just kind of oscillate around it for weeks? You're not going to want to just buy and sell on every other day, right? So you could have come up with a strategy where you DCAN up to 0.2 risk, and then you might start selling some.
+
+[04:36] above a much higher risk level, right? Like 0.4, 0.5, 0.6. Or maybe you're just someone that buys at low risk levels and then you wait until the 0.9 to 1 wristband and you don't care about anything else, right? I think there's some merit to that. Had you done that, you would have completely missed out on the secondary peak. But in hindsight, you know...
+
+[05:00] who really cares, right? I mean, yes, it would have been somewhat difficult for a few months had you completely exited the market over here. But in the end, I mean, I don't really think you would have been that concerned about it, given what ultimately came after it. Okay, so as I've mentioned before, the idea is to DCA in at low risk and a DCA out at high risk.
+
+[05:22] And this is something that we've said time and time again. And this is ultimately, I think, the best strategy, right? Rather than trying to identically time the bottom or identically time the top, you DCA out.
+
+[05:35] and DC again. So the way that I do it specifically is dynamic DCA. So the lower the risk level, then theoretically, you put more into the market, the higher the risk level, then theoretically, you put less into the market, right? So if it's between zero to point one, then maybe you would put in like, you know, five x, if it's between point one to point two, maybe it's four x point two to point three, it's three x or something like that, and so on and so forth. And then if it goes up to say, a certain risk level, then maybe you would sell y.
+
+[06:04] Bitcoin. If it's up, say, 0.6 to 0.7, maybe you do 2Y, and then 3Y, 4Y, and 5Y, and so on and so forth. That way, if you get a bubble like 2019, which was sort of a mini bubble, it would have allowed you to sell some, but you certainly wouldn't have sold all of it just because you wouldn't have really known that it was going to top out at 14K. But in the same way...
+
+## [06:25] OnChain Risk in Early 2021
+
+[06:26] In early 2021, had you taken some profits at the same risk level like 2019, had you sold everything, you would have missed out on what came after it. But if you only sold a small amount, then you still could have ridden the rest of the wave. And by the way, that's what I did when Bitcoin was going up in this parabolic rally.
+
+[06:45] i sold my bitcoin into that parabolic rally in early 2021 and i sold it actually mostly to to ethereum because we know that ethereum typically runs after bitcoin runs after it puts in a new all-time high right so you can dca out into something else that is is very undervalued against bitcoin and at the time you know i mean the eth bitcoin valuation was like i mean it was still like
+
+## [07:20] The Wristband
+
+[07:12] really low. I mean, you know, well below where it is today. And so it was a much more obvious play. So I mean, like last year, right, the idea is to DCAN at low risk levels. And, you know, we talk about this on ITC premium all the time. The thing I talk about at the beginning of every episode is, you know, having those limit orders set down the risk band. So for me, I had a lot of limit orders. So I go by the total risk.
+
+[07:40] But I had a lot of limit orders filled between, you know, 0.1 to 0.2 risk. And then we came back up and then we went back down and I had them refilled. Right.
+
+[07:49] so the idea is you know you dcan at low risk you dca out at high risk we'll of course always have academic discussions as to you know is it the bottom or is it not the bottom and i don't really know if we're going to have an answer to that until we definitively see you know how does everything play out with a theoretical recession there are warning signs there there's been warning signs in the past they don't always lead to a recession right
+
+[08:16] they can and if it does then we'll get to figure out how does bitcoin behave in a recession we don't know yet i mean if you look at historical bottoms on the on-chain risk there's three of them right and you know this one occurred over here at at right off of zero like 0.003 risk uh this next one here occurred at 0.0098 risk really low risk levels right this one
+
+[08:43] was at 0.001 risk. And then so far this time, it's gone down as low as about 0.04.
+
+[08:51] 0.05 so it hasn't gone down as much as it normally does it doesn't mean that it has to but there's still a chance that you know later this year or something we could revisit those lower risk levels you can see back in you know in 2015 we hit pretty low risk levels we popped out we came back into that lower wristband we popped out again and came back into it again in 2019 2018 and 2019 we're in this lowest wristband we went up pretty far and then we came back down
+
+[09:19] almost back down to about 0.1 risk for the on-chain risk. So a lot of times we will spend a decent amount of time in this risk ban. We might visit it, you know, two or three times over the span of 12 to 18 months between, you know, near the end of the primary bear market year and then before you get to the halving. This is just what we historically see. So again, I will say, as always, the best strategy for Bitcoin.
+
+[09:48] is a DCA strategy based on a certain risk metric. It doesn't have to be one of mine. It can be one that you create. It can be something super simple, okay? There's plenty of things out there. But the hard part is sticking to it no matter what, right? And just tuning everything else out, tuning the news out, and just running with that, and then just being patient, you know?
+
+[10:17] This is what I've ultimately found to be the best strategy for navigating crypto. Now, I will remind you that over the last 14-15 months, the only crypto I've purchased is Bitcoin. It is Bitcoin. It's the only thing I've purchased over the last 14-15 months. And you might say, well...
+
+[10:40] Why? Don't you think the altcoin market is a good play too? Well, the short answer is no. I mean, I don't. I think that, you know, yes, they might get dragged up kicking and screaming on their USD pairs if Bitcoin USD goes up. But I think that a lot of altcoins are still overvalued against Bitcoin. I think a lot of them will continue to bleed against Bitcoin for months to come. And many of them will put in new lows, whether Bitcoin does or not, right? So if Bitcoin...
+
+[11:08] does not put in another low, let's say later this year, early next year, then a lot of altcoins probably still will. And if Bitcoin does put in a new low and it does go to say like closer to the zero risk on the on-chain risk, then just imagine what that would do to the altcoin market. So, you know, I will continue to say that, you know, in terms of navigating crypto, the only real way I think is to come up with a metric that you follow.
+
+[11:36] and and you just dca below a certain risk level and you dca out above a certain risk level right and it doesn't need to be more complicated than that and you know as far as as far as how far we've come down here so far we've come down again to about 0.04 or so is as low as as low as we've gone um haven't gone quite to the actual
+
+## [12:10] MBRVZ
+
+[11:58] zero level like we historically have done but we might not know if that's actually going to happen for you know quite some time it's only ever obvious in hindsight right only ever obvious in hindsight so we'll continue to monitor this also if you're curious what they all look like we can go we can quickly go through them right so this is what it looks like for the mvrv z score right so you can see that historically it has come down pretty low just off the bottom i mean this is one of those things where like when it's at low levels
+
+[12:27] you know, you don't have to time it perfectly, right? Just a DCA strategy. And even in the summer, right? Even in the summer, I said, like, you know, is it worth buying Bitcoin at 20K? And I would say, well, yes. And someone said, well, why? If you think it's going to go lower in November. And I was very adamant that Bitcoin would go lower at the end of the year, even though a lot of people thought June was the bottom. And I said, well, people said, well, why? Why would you DCA in at 20K if you think it's going to go lower?
+
+[12:54] And the answer I gave, right, is, well, you know, first of all, you have to hedge, right? You don't always, you don't know what's going to happen. Second of all, if it does go lower after that, it's probably going to go back up and then you're not going to care anyways, right? So like the people that bought a 20K back in August don't really care now, right? Even though it dumped a 15K. So, you know, let's suppose that even if Bitcoin were to drop back down to 14K or something.
+
+[13:21] Do you really think the people that bought at $16K are going to really care if that eventually goes back up to $30K or $40K? Probably not, right? Probably not. So that's the reason why a DCA strategy ultimately is the best strategy. I've said this in...
+
+[13:37] every single risk metric video that we do i do one every every month or two and i would i would advise you to go back and watch those videos and it's just the same message every single time you also have the pure multiple risk that looks something like this the mbrb risk the minor cap to thermo cap ratio the minor cap to thermo cap ratio risk the transaction fees risk the market cap to thermo cap risk terminal price risk
+
+[14:10] The RHODL ratio risk, supply and profit risk, right? So you see how all of them are made up. And then when you combine them all, it becomes the total on-chain risk for Bitcoin, which again right now is at 0.309. Okay, so in the grand scheme of things, it still is at a relatively low risk level.
+
+[14:33] But I mean, this is one of those things where if it comes back down, everyone who YOLOs in at 30K is going to feel wrecked for a while. If it continues climbing the wall of worry, right, until we talked about how risk assets can do well, until you actually see economic data start to really deteriorate, or if you see the reacceleration of inflation. I think that by this point, you know, especially as we get later into Q2, Q3, and Q4, I have a feeling...
+
+## [15:05] Conclusion
+
+[15:01] I have a feeling inflation is going to really start to come back down. So I don't really, I mean, I think the reacceleration of inflation risk was more so geared towards the early part of the year. And we did see that to some degree. And I mean, it still hasn't technically completely gone away. But, you know, the further we push out into this year, I think that risk is going to slowly subside. And then the main risk that markets are going to turn towards is, well, how much has the Fed damaged the economy? And, you know, do we go into a recession? But furthermore,
+
+[15:29] If we are going into a recession, how bad is it going to be? Is it going to be a mild recession or is it going to be a somewhat severe recession? I think you can find data to support both views. You can also find data to support the view of not having one. I still think we're going to have one, but I don't think we've been in one yet. I think that if we are going to be in one...
+
+[15:54] it still could easily be you know a few months away before it really before it really gears up so we'll continue to follow this um make sure you subscribe to the channel if you're not subscribed give the video thumbs up as always make sure to figure out something to use to to navigate crypto
+
+[16:14] And just follow it no matter what is only going to be my advice. And when I say that, I'm talking about Bitcoin, right? If you're following something based on an altcoin, there's always a good chance that altcoin never recovers. I mean, just look at what's going on with the dominance of Bitcoin. You can see that the dominance of Bitcoin does continue to go higher, despite everyone thinking that it won't. But it continues to slowly push higher. It's sucking in the liquidity from the altcoin market. And if Bitcoin USD were to have another...
+
+[16:43] move to the downside below its bull market sport band then then the altcoin market can can get death absolutely decimated in that in that environment i've lived it many times um i think that's going to be the environment we're going to be in in the second half of this year which is only a couple you know really only starts a couple months from now so um
+
+[17:03] Yeah, that's my view, of course, on Bitcoin and the altcoin market. And we will see how the year shapes up. If you guys like the content, make sure you subscribe, give the video a thumbs up. Again, check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com. You can get access to this risk metric as well as the social risk that we talked about and the price risk and the total indicator risk and so on and so forth. And that'll about wrap it up. I'll see you guys next time. Bye.

@@ -1,0 +1,110 @@
+---
+video_id: eJPZ5QEo6rA
+title: "Cardano price rally continues"
+date: 2020-05-30
+url: https://www.youtube.com/watch?v=eJPZ5QEo6rA
+duration_s: 1253
+words: 4017
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] Hey everyone and thanks for jumping back into the cryptoverse. Today we're going to talk about Cardano and its native token ADA. So this is one we've been covering for a while now and we're going to keep talking about it considering that it's continuing to make a pretty impressive move. So if you guys like the content, please subscribe to the channel. I'd love to have you here as we make our journey throughout the next bull market. We look at things from more of a data science perspective using custom analysis that you aren't going to find other places.
+
+[00:27] So please subscribe to the channel if you want to talk about this stuff with me. Check out our public telegram channel, which you can see here, and find a link to in the description below. And if you want to join the premium list, you can do so at intothecryptoverse.com. So, you know, this chart here is one I've shown before. And I'm probably not going to show it again for probably three to four months. And what it is, is it's the risk chart for ADA. Now...
+
+[00:54] The point of this chart is we have price on the y-axis, and we have risk on, or risk is a color-coded dimension within the normal XYZ plane. So we have time, price, on a logarithmic scale, and risk. And the risk is something I don't...
+
+[01:14] published the exact equation it's just something i use for my own investments i primarily have one for bitcoin and ethereum but i made one a while back for cardano just because it is my main hedge against ethereum and especially it's really nice to have now with all the excitement of shelley coming out and
+
+[01:30] You know, the launch of the mainnet and having proof of stake and people are earning their, you know, their testnet ADA now, which is real ADA. So there's a lot of encouraging things going on with Cardano. And you couple this with Bitcoin being above the 20-week moving average, which is the benchmark, in a sense, of a bull market, then you kind of engulf, like, or you have a perfect storm, in a sense.
+
+[01:54] the idea here is just to look at the risk associated with a short-term or a long-term price move but if things happen in the short term the risk can go up considerably in a very short period of time so if the risk is close to zero then it's dark blue and it means that historically it's a low level of risk and if the risk is red then it's one and it means historically it's a high level of risk now
+
+[02:19] some of you may be wondering well you know i'm buying cardano and i'm certainly not going to sell it at a dollar because you know maybe this corresponds to a risk of one but i think that ada is going to go to five dollars or ten dollars or wherever you think it may inevitably go in like over the course of another bull market which probably will take us out till 2023 or something um you have to consider that this the risk is dynamic and the price at which the risk would be you know between 0.9 and one
+
+[02:49] changes with time to give you an example this is the bitcoin risk metric which takes into account diminishing returns and lengthening cycles and because of that it still is able to predict a you know these local peaks pretty well because it it assumes that their volatility is decreasing and that's baked into it into the into the model because we know that macro level volatility is decreasing we know that the time to see diminishing returns is decreasing or is increasing
+
+[03:18] Therefore, this is all baked into the model so that we can better account for when this is going to happen. And you can see that the risk flashes red, dark red, around 1, even though the price is changing. So here, at around $100, $200 or so, the risk was around 1. But then later, when it was $100, the risk was lower.
+
+[03:43] around 0.1 or so and this is just because the nature of the market cycles the the model adapts as we continue to march forward in time and and what it does is it tries to give you information in terms of you know when to dynamically dollar cost average your way in and when to dynamically dollar cost average your way out because they can assure you
+
+[04:03] that me nor anyone else watching this channel knows where the price will go in the long term or even the short term we don't know you know cardano could could peak at 30 cents it could peak at at two dollars it could peak at twenty dollars we don't know and the idea that you do know is how you end up losing a lot of money because you fomo into the market and you end up pouring a ton more money into the market when the risk level is much higher just because you think it's going to go up forever and then it doesn't
+
+[04:31] And then you end up holding bags and you're down 90-something percent. So the risk metric enables us to try to assign some level of non-emotional or tries to give us a non-emotional metric that we can base things off of.
+
+[04:46] Recently, we've been seeing a considerable move to the upside. If we take the color out and just plot risk on the secondary y-axis, you can see that we're currently around 0.35. Now, if you follow the content I published for Bitcoin, you know that I buy Bitcoin up to a risk level of 0.5. I do not do this with a lot of altcoins just because they are riskier. But also, one of the reasons is because...
+
+[05:11] With altcoins, I don't have the diminishing returns and lengthening cycles baked into the model just because coins like ADA haven't been around that long. So it's hard to know what type of pattern or what type of extrapolations we can even make. And we know that extrapolations are dubious, and they would be especially dubious if we literally only have one market cycle to take into consideration. Because of this, I would anticipate the risk of ADA.
+
+[05:39] only getting to around 0.8 or 0.9 now this could correspond to five dollars it just depends on how long it takes ADA to get to that point if it's a slow move up then by the time the risk gets to this level the price could be several dollars if the if the price goes up to a dollar tomorrow then you can bet that the risk is going to be flashing between 0.9 and 1 most likely so it all depends on how you get there is it a slower methodical move up over years
+
+[06:05] Or is it one of those, you know, mania phases where, you know, the price of Cardano, if you remember from, you know, way back when in 2017, you know, I distinctly remember the price going from like 2 cents to 10 cents practically overnight. And then people were selling and then it went from 10 cents to 33 cents. And then it went from 33 cents to like 67 cents. And then from 67 cents or 70 cents.
+
+[06:30] a lot of people thought it was going to retrace and it didn't and then it went to 130 and then people were calling for two and three but it didn't make it there then went back down um so this is what you want to try to avoid you want to you want to admit to yourself you don't know where the top is and then dynamically move in and out of the market and i do that using this so basically with coins like cardano i'm buying it um you know when when we're in this risk van here my base value it would be x and as we move down
+
+[06:59] And by the way, this corresponds to the risk, so the orange line. So this orange line is where the risk is. So when we're down here, if I am buying Cardano, which I mean it depends on the overall market conditions, then I would be buying more of it. And it is increased linearly speaking. So like in this risk level here, I might be buying 2x, where x is my base amount that I might be putting in on a regular time interval.
+
+[07:28] You can start selling Cardano, obviously, at some point. I mean, you could do it when the risk gets to 0.4. For me, I'm done buying ADA when risk gets to 0.4, which at today's prices corresponds to 10 cents. That doesn't mean I don't think Cardano can't go up. It just means that my risk tolerance for ADA has been completely saturated. It's done at that point. A 10 cents and a risk level of 0.4.
+
+[07:56] i'm happy i'm happy with where i am with ada and i would continue to sit on that investment and if i want and again this is not financial advice this is how i look at the markets for me in terms of selling ada you could you know there's a couple of i mean there's a lot of different options one option if you're using this model is you would sell a small amount at each risk interval but you increase that amount as the risk goes up so if ada goes to say 12 cents then you would sell y
+
+[08:23] If that risk is between 0.4 to 0.5, if the risk goes to 0.5 to 0.6, then you've already sold Y, and then you would sell 2Y. And if you're curious what Y is, if you just add these up, Y plus 2Y plus 3Y plus 4Y plus 5Y plus 6Y, we know that equals 21, so then Y would just be equal to the total number of eta you have divided by 21. So this is one way to do it. Now, with coins like eta,
+
+[08:49] You know, I am very bullish on them in the long term. You know, if you guys cover or if you follow the channel, you know, I don't really talk about a lot of different coins. I talk about a few. We primarily talk about Bitcoin and Ethereum and then Cardano and Chainlink. And there's also a couple other coins we cover from time to time. But these four are the primary ones that we've been talking about. And because, you know, I am very bullish on Cardano in the long term.
+
+[09:14] one of the things you could consider doing instead of selling at a risk level of 0.4, if you're more of a long-term person and you're not really looking to take immediate profits and you're okay in the event that it does what it did last time where you see the risk come up to just over 0.4 and then go back down, if you can stomach that and just live through if the bull market...
+
+[09:38] is kind of like a fake out if bitcoin drops below the 20 week which at today's prices is around eighty two hundred dollars eighty three hundred dollars if bitcoin drops below that then the valuation of cardano with respect to fiat and bitcoin would likely bleed so it all depends on what bitcoin does so again we're cardano is essentially in the perfect storm right now because you have the launch of shelley you have the test net doing well bitcoin's above the 20-week moving average and it's remaining bullish so it's it's a really good
+
+[10:05] The environment is really good for Cardano at the present time. So if you could see yourself, if the price of ADA were to get to, say, 10 cents and, you know, you're happy with just holding until, say, 2023, which is when I think the next speculative bubble for Bitcoin and the entire cryptocurrency market cap would be sometime around 2023.
+
+[10:28] then maybe you're not so concerned about these short-term moves and you don't even want to worry about the tax implications of selling at all these different levels. So one thing you could do is create kind of like a gray region where maybe you're not really buying anymore because, you know, what's the reason to buy ADA when it's at like 20 cents when you had a couple years to be buying it between two and five cents? It's just from a risk management standpoint, it just doesn't make a whole lot of sense to me.
+
+[10:54] If you're continuing to sit on your ADA investment during that movement, maybe you just say, this is the gray region. I'm not buying or selling between a risk level of 0.4 to 0.6. And if we get above 0.6, then I imagine I would start selling. And remember...
+
+[11:10] Because this risk metric does not take into account diminishing returns or lengthening cycles, I don't think the risk is ever going to get back to 0.9 or 1 because it's going to assume that prior short-term volatility can be replicated in today's market conditions. I really highly doubt that's the case. I don't think Cardano can go up 50x in the matter of a month.
+
+[11:30] I just don't think it's going to happen. And because of that, you have to understand how that implicates the risk model because it doesn't account for that. So as long as you understand the advantages and the disadvantages of the risk model, then it's okay. Now, again, I'm probably not going to talk about this risk model again for a few months. So if you want to see the live risk metric of Cardano, then again, check out my premium list at intothecryptoverse.com. We have all sorts of stuff.
+
+[11:54] We have, you know, one of the videos, one of the first premium videos that I put out a while ago looks at different portfolio styles during bear markets, even during bull markets, looks at the ROI on that. We also have a lot of reports on other coins. We have a weekly newsletter where we go through the risk value, the risk levels of a lot of different coins, and we have a special topic.
+
+[12:17] For instance, recently we were looking at the best day to buy Bitcoin and Ethereum and then the best hour to buy Bitcoin. And in this week's premium report, we're going to look, statistically speaking, we're going to be looking at the best times to buy Cardano as well as expounding a little bit on Ethereum. So if you guys like that, if you guys like that idea, then check out my website at intothecryptoverse.com. And if you want a discount, you can pay with cryptocurrency for 6 to 12 months and you get like 5 or 10% off.
+
+[12:45] Now, this chart, let me go ahead and say, is meaningless. A lot of people last year asked me to make a logarithmic regression chart for eta, and there's just so little data to go off of. So instead of making one curve, I just did a logarithmic regression band, in a sense. And again, the actual lines are, as I said, essentially meaningless. There's not a whole lot of data, and I just put it back here and created these logarithmic regression lines.
+
+[13:13] This was back in 2019, so you can see the last time I published a video that talked about the logarithmic regression of beta, this is what it looked like. At present day, this is what it looks like. So you can see since then, we kind of came down to the bottom of the orange line, we went up to the purple, came back down to even slightly below the orange line during that final capitulation back in March, and now we've moved up to the yellow line, kind of paused for a little bit, and now we're moving back up to the purple line.
+
+[13:42] So, you know, this is essentially just something I just want to show people so you get an idea of where we are in the grand scheme of things. If we continue on this path, then remember that 10 cents...
+
+[13:57] here corresponds to just below the green line so i just i just want to show you guys these things so you can kind of get an appreciation of where we are in the market cycle i mean clearly like our our capitulation candle here in 2018 our capitulation here in 2020 and then still ranging between these values in the meantime so then i also want to spend some time just looking at the price chart so we can look at something a little bit more concrete
+
+[14:24] But again, if you guys like the content and want to sign up for the premium list, you can do so at intothecryptoverse.com. You'll get a weekly newsletter, a weekly video that's premium only for paying subscribers. And you'll also get access to a Google Sheets document with the live risk levels of Bitcoin, Ethereum, Cardano, and a few others that we're developing. So check that out.
+
+[14:47] um finally let's pull up the the price chart for for cardano so again you know we've been saying all along that as long as bitcoin holds the 20-week moving average and either stays above it or continues to move up then we're looking at good times ahead for cardano and so far that has been the case i mean this is this is nothing out of the ordinary in a sense this is business as usual we you know we said cardano is a coin that we think is going to be a major contender in this market cycle
+
+[15:16] It seems to be moving along fairly well. It is my primary hedge against Ethereum, and maybe there's room in the market for both of them, potentially. But I think Cardano has a lot going for it, and I really like their approach. And I'm excited to see what the next market cycle has in store for Cardano. So even though you guys see the price going up, it's important to stay level-headed.
+
+[15:41] to stay resolute i mean you're talking about money here that could be life-changing um for you even even the move from here to here could be life-changing for some people uh and remember if you're looking at the bigger picture uh you know this is this is could just be the initial uh beginning or it's just the initial the initial phase of maybe kicking off the bull market and if you're curious whether this is going to last i mean
+
+[16:05] Be prepared for a short-term pullback. Things like that happen during market cycles. Even with Bitcoin, you see a lot of 30%, 40% crashes even during a bull run where it always maintains the 20-week moving average as its lower bound price point. So just be prepared for that. If you're going to take profits on the way up, I would say just have a plan.
+
+[16:28] If you have a plan and stick to it, even whether you're following the plan that I provide or just coming up with your own, you know, it's important that you have a plan. I cannot stress that enough. Have a plan. If you don't have a plan, what's going to happen? You're going to blink and one day cryptocurrency is going to be it's going to be going crazy again. And it's going to seem like, you know, it's hard. It's going to be hard to lose money because it seems like most things are going up.
+
+[16:53] But they're not like there's going to come a time where it's going to crash again. And maybe the prices that we crash to are a lot higher than where we were before. But you want to you want to capitalize on that movement. You don't want to be left sitting through a bear market where your where your portfolio valuation is 95 percent down. So I like to say that when you get into cryptocurrency, you either you know, you either capitulate as the done money and leave.
+
+[17:21] leave the cryptocurrency markets until the next all-time high and then you put the dumb money back in or you learn from your mistakes and and you become the smart money and you're investing in these regions in these um accumulation phases and then just doing it either statically or dynamically getting your positions and then taking profits on the way up so this is the general idea so you know
+
+[17:43] we've been covering cardano for a while now and even since we were at you know two cents three cents we were making videos at four cents you know i told you over here if bitcoin holds above the 20 week expects us to continue going up um so far not not even taking the wick uh but if we just take take the body to the body cardano with respect to fiat is up around 162 percent in in about 70 days so not too shabby
+
+[18:11] And then again, with Bitcoin, you know, we've been looking at this one as well for quite a while. And noticing that it seems like this was our really decent accumulation phase. And that with respect to Bitcoin, Cardano was actually fairly bullish in the sense that it wasn't continuing to bleed value. And there's a lot of altcoins that are just constantly bleeding value with respect to Bitcoin. And these coins, when you recognize that you're holding one,
+
+[18:41] You have to, you know, you don't want to stay in them forever because you don't want to constantly lose Bitcoin value. What's the point of holding, you know, 50 different altcoins if you're just constantly losing value with respect to Bitcoin? So, I mean, you could just be holding Bitcoin and not even have to worry about figuring taxes out for 50 different altcoins that are not performing as well. So that's why I say, you know, be diligent in the coins that you pick. Don't go chasing coins that are pumping. You know, set your foundations.
+
+[19:11] at a time when the market is low, so that you basically let these types of moves here, just let them come to you. And for a lot of my Cardano friends, this is exactly what has happened. We knew the potential, and now it's starting to move up. And again, when things move up this quickly, even for Cardano, I say it's dangerous to go chasing stuff if you're not already in the coin.
+
+[19:40] So remember, for me, I stick to my buy and sell metric. And once Cardano is hitting 10 cents, then from the macro level picture, I'm not buying ADA anymore, at least not during this market cycle. Because I think for me, I personally picked up quite enough between, say, two to five cents because we've spent so long in that region. So congratulations to everyone else who's been diligently accumulating.
+
+[20:07] I hope you're starting to be in the green now with your Cardano investment. And we'll see where things take us. And as always, to get an idea of where we may be headed, just keep an eye on Bitcoin. I mean, if Bitcoin can stay above the 50 week at 8,800, then, you know, I think things are very bullish. If we can stay also above the 20 week at 82 to 8,300, things are still bullish in my opinion. So remember that...
+
+[20:36] You want to keep your eyes out on the bigger picture, so looking out several years from now. Don't worry about what happens in the short term on a day-to-day basis. Just stay resolute, stay diligent, and I'll see you next time. Bye.

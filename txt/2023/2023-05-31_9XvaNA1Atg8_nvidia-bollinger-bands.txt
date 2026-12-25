@@ -1,0 +1,120 @@
+---
+video_id: 9XvaNA1Atg8
+title: "Nvidia Bollinger Bands"
+date: 2023-05-31
+url: https://www.youtube.com/watch?v=9XvaNA1Atg8
+duration_s: 1051
+words: 3335
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Nvidia technical analysis"
+  - "02:06 Understanding indicators"
+  - "04:41 Historical analysis 2003-04"
+  - "07:55 Historical analysis 2011"
+  - "09:38 Analysis of 2014-2015"
+  - "12:39 2021 context and outlook"
+  - "15:02 Alternative timeframes"
+---
+
+## [00:00] Nvidia technical analysis
+
+[00:00] Hey everyone, and thanks for jumping back into the Equityverse. Today, we're going to talk about NVIDIA, and we're going to be discussing its Bollinger Bands. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out Into the Cryptoverse Premium at intothecryptoverse.com. Let's go ahead and jump in. So, you know, we don't typically...
+
+[00:21] venture out too far from the crypto verse sometimes we find ourselves in the equity verse of the macro verse or sometimes even in in the precious metal verse right but i would like to to cover more asset classes beyond just crypto especially because we know that everything is very cyclical right there's this idea that you know money flows from from one asset class to another depending on if you're risk on or risk off
+
+[00:48] or if there's a lot of liquidity, if there's not a lot of liquidity. So I do want to be a little bit more all-encompassing. Now, recently, NVIDIA has had a fairly significant rally to the extent that I think it surprised a lot of people. Even people who are bullish on it, I imagine, were somewhat surprised by just how quickly it went up. And you can see that it's currently coming in at around $400. All right, right now it's around $398.11, but it's more or less around $400. And the high on NVIDIA so far...
+
+[01:17] far if you if you look over here on this wick is is currently about 419.38 so that represents at least the local high for nvidia now predicting when exactly these moves are going to stop are of course anyone's guess okay and we're not i'm not really commenting on what it will be able to do you know five years from now or 10 years from now
+
+[01:41] But in the short term, we do understand, of course, that this move has been fairly extravagant. And so I wanted to look at the Bollinger Bands to get an idea of how far above a moving average in terms of how many standard deviations away from moving average has NVIDIA gone with this recent move and then compare that to the context of history. All right.
+
+## [02:06] Understanding indicators
+
+[02:04] So this is the website, Into the Cryptoverse Premium. We, of course, have stuff for equities as well. And this is the NVIDIA Bollinger Bands, right? So if you're not familiar with this indicator, here's a description of it. But it's essentially defined by a set of trend lines plotted usually two standard deviations, positively and negatively, away from a moving average of an asset's price, right? So the idea is you pick a moving average.
+
+[02:30] And then you can, the Bollinger Bands are just sort of the, you know, it can be two standard deviations away from the moving average that you're interested in. So let's suppose that you're not, you're interested in a weekly moving average. Let's say you're interested in the 50-week moving average, and you're curious as to how many standard deviations NVIDIA is above its 50-week moving average. You can come over here so you can see the...
+
+[02:57] The Bollinger Band width right now we're setting is two standard deviations. And so if the price were to go two standard deviations above the 50-week SMA, then that means it's going to a level of one, okay? Because we've set the standard deviations to be two. So these green lines here represent two standard deviations from the 50-week moving average in both the positive and the negative direction, right?
+
+[03:23] And you can see that there's been periods before where we were above two standard deviations, you know, more than two standard deviations above the 50-week SMA, and it did not stop the price from continuing to rally. And you can see that this time, you know, we've been above the two standard deviations from the 50-week SMA, and the price has continued to rally. But because there has been a, you know, NVIDIA does show a history of going two standard deviations above its 50-week moving average,
+
+[03:53] why not plot it three standard deviations and see what happens in that case right so if you go look at say three standard deviations away from the 50-week moving average you'll get something that looks like this right and so this does a better job
+
+[04:08] of sort of encapsulating price action for nvidia for the most part now it doesn't completely because if you look back at the context of history the fact that it goes above one would be an indication that it has historically gone more than three standard deviations above the 50-week moving average additionally it's also gone three standard deviations or more below the 50-week moving average right you can see it did it in 2004
+
+## [04:41] Historical analysis 2003-04
+
+[04:37] and then it did it last in 2018. so using the bollinger bands and looking at say moves away from a longer term moving average for an asset that you think is going to stand the test of time it can be useful to understand whether you're getting a good deal or a bad deal right
+
+[04:55] if you were to go back and look at periods where the price were say three standard deviations below the 50-week moving average like back over here in 2004 the price of nvidia at the time was around 72 cents now that might sting a little based on the current price today but again what it shows you is that it was relatively undervalued
+
+[05:16] Okay. Now, again, there are going to be some instances where this doesn't mean a thing. For instance, if a company goes bankrupt, it doesn't really matter, you know, how many standard deviations below certain prices. I mean, you can always get a reversion to the mean, even during the bankruptcy process, even during the bankruptcy process.
+
+[05:31] But it doesn't mean that it has to ever go back up and put a new highs, right? So we have to remember that. Remember, all these indicators, all these indicators are basically tools that you can use. But of course, you also want to have, you know, a another fundamental understanding of, you know, is there a bull case for the asset or is there not? Okay, so again, like in 2004.
+
+[05:51] The NVIDIA went three standard deviations below its 50-week moving average. And, you know, that was a great price. I mean, again, it ultimately was a great price. And then if you go look in 2018, you can see that it went three standard deviations below $35. Now, in the short term, it bounced up and then came back down and then went down all the way to around $32.
+
+[06:13] But again, in the grand scheme of things, when you look at what ultimately happened, it didn't really matter. If you bought it at $35, you bought it at $32, it didn't really matter. Now, in the same way, there are periods where it does go three standard deviations above its 50-week SMA. Again, looking at the context of history, you can see that it happened in 2003.
+
+[06:36] and in 2011, and then again in 2015, and then again in 2021, and then here again in 2021, and then it's currently doing it again. And so all I want to do is what happened during those times when it was three standard deviations above the 50-week moving average, and can we learn anything from it? So one of those times was back over here in 2003. The price of NVIDIA was around $2, okay? And it more or less hugged that level.
+
+[07:02] for, you know, for a month or so. But then it ultimately did sort of slowly fall back in, you know, by August of that year. And you might not think that that's a huge move. But again, the price went from $2 to like $1, right? I mean, that's still a 50% drop, right? It might not, you know, when you look at it on a chart like this, it might not necessarily, you know, seem like a whole lot because, you know, you know what came after it. But again, at the time, people didn't know that, right? All they knew is it went from $2.
+
+[07:30] all the way down to less than $1, right? $2 down to less than $1. And what's interesting is that it went above the three standard deviations away from the 50-week SMA in 2003. And then it was only, you know, it was only from, so June of 2003. And then we went three standard deviations below the 50-week moving average by August of 2004. So about a year later.
+
+## [07:55] Historical analysis 2011
+
+[07:57] about a year later. Now, could this happen again? It could. There are indications that the economy is slowing down. We are seeing slowing demand, inflation still high. I do think because of high inflation, it has helped the bottom line of a lot of companies. But as we get into a more disinflationary process, what was a head or what was a tailwind could quickly become a headwind. And so you could see an example where, you know, 14 months from now, when the hype has died down.
+
+[08:23] you could see some type of reversion to the mean. Again, in the short term, who knows, right? Who really knows? But that's what happened at least back in 2003 and 2004.
+
+[08:32] And it went from above three standard deviations above the 50-week to three standard deviations below. And then we had another example in 2011. And you can see that it didn't actually go back to three standard deviations below the 50-week, but we can at least see what ultimately happened. So you can see that in 2011, the NVIDIA price was around 541. And it was more than three standard deviations above the 50-week moving average. It then went to 563 and 589.
+
+[08:58] all right so it still slowly climbed that that that wall of worry if you want to call it that for a some time and it peaked out in february of 2011. now by the time you got to august of 2011 the price of nvidia was back to 269. so again it might not seem like much when you know what eventually happened but again this is you know a 50 haircut on the price of nvidia over the course over the course of about half a year
+
+## [09:38] Analysis of 2014-2015
+
+[09:26] or so approximately six months okay so again it didn't go three standard deviations below the 50 week that time but it did shave off about half of the valuation and that was in 2011 and then you have other examples um in in say you have an example here in 2014 where we went where nvidia went three standard deviations above the 50-week moving average and it went to a price of around four dollars and forty cents
+
+[09:52] Interestingly, in this example, you didn't really see a massive correction, right? Instead, the price of Nvidia just basically went sideways. And by going sideways, it allowed the 50 week moving average to slowly catch up. So the, you know, it wasn't as extended from the 50 week moving average, not because the price had a severe correction, but because the 50 week caught up to where the price ultimately was. Now, if we just go through an exercise here, right, like had you sold,
+
+[10:21] at $4.44, you would have had opportunities to get in at a lower valuation, right? I mean, you know, this was February 2014. By October, so about eight months later or so, the price was at $4.03, right? So technically, you know, it did shave off about $0.40, $0.50 or so in that time period, which I mean, in terms of percentage, right, like that is at least something, right? You're talking about, you know, at least a 10%.
+
+[10:49] removal from the price over the course of around eight months or so but again it ultimately just went sideways and so that was that was the example from from 2014 there's also another example here in in um let me see if i can find it so in here 2015 right so let's zoom in over here to 2015 and what you're sorry yeah yeah 2015 what you'll see is that nvidia
+
+[11:13] did get above the 50-week moving average just like it is now and it kind of climbed the wall of worry for a while and then ultimately it did come back down and it did go below the level that it that it was once passed right so again like this is another example it's more similar to the one we just looked at in 2011 where the price did fall back in and and get closer to the 50-week moving average and technically it did go lower than where it was when it got above
+
+[11:40] three standard deviations from the 50-week, right? So again, it crossed it here at 626, right? It crossed it here at 626. It continued to slowly go up until around 824. And then eventually it was at 616 about eight months later. Or no, not eight months later. Let me see exactly when. So this was from October of 2015 until February 2016. So not even half a year, right? You're talking about just four months or so.
+
+[12:07] But it's interesting because in basically all of these scenarios, the price did technically go to a lower level sometime within the next six to 12 months. Some of the times it was because a bear market hit for the asset and it really shaved off 50%. And then other times it was more just a mean reversion where the price stayed kind of constant with a slightly bearish bias for the next six to 12 months until the 50 we caught up.
+
+## [12:39] 2021 context and outlook
+
+[12:36] and then price action resumed back up to the upside and then there's of course two more examples that we can look at including the one today and that's back in 2021 okay so in 2021 the the the question is okay well after it got three standard deviations above its 50-week moving average back in june of 2021 around 200 did it go put in a lower price at some point in the future and you can see that it did i mean it was only a month or two later
+
+[13:03] about a month later, that it ended up falling back to around 180 or so. And then eventually, of course, it went much lower down to around 112. Then after it did go lower, right, it fell back in below the 50-week moving average, or three centervations from the 50-week moving average. We then saw another move up to the upside. And then, of course, the rest is history, right? From that point, it came down quite a bit. We got, you know, from this level around 333, we basically got...
+
+[13:29] a more than 50 correction it did not go 53 standard deviations below the 50-week moving average but it still was a fairly significant correction showing ultimately that every single time that the price of nvidia reached three standard deviations or more from the 50-week moving average we did eventually see a lower price some of the time it was a much lower price like 50 off and then other times it was a more modest correction like 10 to 15 over a longer period of time
+
+[13:59] So I did just want to go through this exercise just to kind of see where we are. And then right now, as you can see, you know, NVIDIA crossed the, you know, this extent three standard variations from the 50 week at around $380. And since then, it's only continued to really go up, right? So, you know, at 401, if we go take a look at the price right now, you can see it's currently coming in right around that $400 level, okay?
+
+[14:23] What history shows us is that it's possible that it could push higher if it wants to. But history also shows us that at some point, you know, in the next six to 12 months, there is a high probability based on that, right? Not financial advice. No one knows what's going to happen, right?
+
+[14:39] no one knows that you would see it fall back in and at least see some reversion to the mean which would allow the 50-week moving average to catch up and if you if you take a look at the 50-week moving average just for some context this is you know this is kind of what it looks like in terms of
+
+## [15:02] Alternative timeframes
+
+[14:55] uh where nvidia currently is right like so this is more or less like an extension from you know from the 50-week moving average and you can you could look at things like extensions from a 20-week moving average as well right another way to visualize this would be to look at say um you know take the log of the price over the 20-week moving average and and kind of see where it where it stands in that regard and if you were to draw a line across the page at this level
+
+[15:21] you'll see that there were a few times in history where it was this far extended above the 20-week moving average. And back in 2011, which we talked about, it even went higher than where it is today. And it did in 2003 as well. And if you were to go back to this chart and plot this, say, with respect to the 20-week moving average,
+
+[15:42] you'll see that there are times in history where it was more extended than three standard deviations from the 20-week moving average, right? Like it's not even three standard deviations from the 20-week moving average at the current time. If you were to change this to four standard deviations from that level, you can see that there was one time in history where it almost reached that. And that was, again, that was in 2014 when it went up very, very quickly and reached four standard deviations.
+
+[16:09] from the 20-week moving average. Right now, it's not at that level. It's not at the same extension from the 20-week that it was even at back in November of 2021, okay? So again, there's different ways that you can look at this. There's different moving averages, of course, that you can use to look at this and so on and so forth. So I would encourage you to look at this stuff. Again, you can get access.
+
+[16:32] I mean, you can look at Bollinger Bands on a lot of different websites. But if you want to use this website, of course you can. There's Into the Cryptoverse Premium. And we have it not only for, of course, NVIDIA, but a lot of assets. And the cool thing is you can actually look at asset pairs that you might not even think about. You could even switch this over to be NVIDIA's valuation against, say, Bitcoin. And think about how crazy that would be to look at.
+
+[17:01] Right. But there's there's really cool things I think we can you know, you can do with this sort of stuff and and can give you an idea about how money kind of flows from one asset to another, from one asset class to another, depending on if you're risk on risk off, depending on what the new narrative is based on fundamentals and and just based on, you know, people wanting to chase whatever they think the next.
+
+[17:20] new narrative is going to be anyways if you guys like the content make sure you subscribe to the channel give the video a thumbs up and again check out into the cryptoverse premium at into the cryptoverse.com i'll see you guys next time bye

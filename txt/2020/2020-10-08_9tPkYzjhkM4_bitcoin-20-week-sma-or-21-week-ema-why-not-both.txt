@@ -1,0 +1,69 @@
+---
+video_id: 9tPkYzjhkM4
+title: "Bitcoin: 20 week SMA or 21 week EMA? Why not both?"
+date: 2020-10-08
+url: https://www.youtube.com/watch?v=9tPkYzjhkM4
+duration_s: 607
+words: 1762
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:30 Bitcoin 20 week SMA"
+  - "02:00 Bitcoin 21 week EMA"
+  - "05:40 Crossovers"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and we're going to be talking about the 20 week moving average and the 21 exponential moving average so the sma the simple moving average versus the ema now if you guys like the content please subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below let's go ahead and jump in so if you follow my channel for
+
+## [00:30] Bitcoin 20 week SMA
+
+[00:27] a long time you know we always talk about the 20-week moving average right this is the this is the moving average that we've been looking at week over week and and saying that this is the level that bitcoin needs to hold to to continue the bull market so if we have weekly closes weekly candles closing below the 20-week moving average then it typically means it's the bad news bears
+
+[00:55] um at least in the short term now of course we can recover quickly uh when i say recover quickly i mean by the next time we test the 20 week it could take approximately six months if you if you take a measure move from here to this point it was approximately six months later uh from when we failed this test to when we failed it again so you have to go below the 20 weeks and back above it then come back down and test it it's the last test i would say for a bull market um and then
+
+[01:25] here's another one where we failed it then when we tested it again it was approximately another six months later so failing it it sort of kicks the can down the road so to speak in terms of how long it's going to take or for for the for the bitcoin bull market to get started obviously the the bull market could have already started right we've had the golden cross
+
+[01:45] We're above the 20-week moving average. It's just that the final test that we really want to see to continue to resume confidence in the cryptocurrency asset class is to see the 20-week moving average hold as support. And so far, we've had wicks down to it. We haven't even had any bodies of weekly candles down at the 20-week moving average yet. And if you go back to the last market cycle,
+
+## [02:00] Bitcoin 21 week EMA
+
+[02:10] This, you know, we had the first time we tested the 20-week moving average. We tested it for approximately four months before breaking back out above it. Now, the reason I'm making this video is because one of the most common requests are wanting me to look at the exponential moving average, and not just any EMA, specifically the 21-week EMA. So the 21-week EMA.
+
+[02:35] Now, this moving average is used by other people. I tend to prefer the 20-week moving average just because I do think it has been pretty definitive in identifying momentum shifts in the market, basically being resistance during bear markets and support during bull markets. But with that said, there are a lot of people out there that like to use...
+
+[03:03] ema's and the reason is because they you know they react a little bit quicker because it's it's essentially weighting the price more recently more so than it's waiting the price say weeks ago or months ago so or it depends on whatever time frame you're looking at but it puts more emphasis on recent price points rather than rather than older price points so it reacts quicker
+
+[03:28] So if you put the 21-week EMA on the chart, you can see how this has respected, the price of Bitcoin has respected this level. So the first thing to remember, right, is if we put back on here the 100-week and the 200-week, when we broke through the 20-week moving average over here, we then pretty quickly fell below the 21 EMA as well, and we went down to the 100-week moving average.
+
+[03:57] Over here, however, going below the 21-week moving average first then led to going below the 20-week after. So it doesn't always necessarily mean that we're going to break one before we break the other. But then I thought, you know, why don't we just combine the two and get more or less a band, okay? So let's do that. So what we have here, I just created the 20-week SMA and the 21 EMA crossover.
+
+[04:25] So what you see here is the red line is the 20-week moving average, and the green line is the 21-week EMA. So instead of just having these two moving averages, we've actually color-coded the ban. I color-coded it so you could see a general support regime and a general resistance regime. Now again, I prefer the 20-week moving average, but the reason I'm showing this is, as I've mentioned before, a lot of you tend to like
+
+[04:55] exponential moving averages as well. And in a bull market, you can see that they actually perform quite similarly. I mean, this is the 20-week and the 21-week EMAs. You can see they're fairly similar. In this case, you know, we had the body of the candle go down to the 21 EMA, and then the wick go down to the 20-week moving average, simple moving average. Okay, so you can see there's, you know, there's reasons that people like to use both.
+
+[05:22] And so I just combined them into a single indicator called 20 SMA and 21 EMA crossover. And I mean, obviously you can just do this in PineScript, just shade the region between the two moving averages. But I thought it was interesting to look at this. So if we go back and look at these crossovers, you can see once we go below here, it then ultimately led to us.
+
+## [05:40] Crossovers
+
+[05:49] going all the way down we came back up into the band the the region between the 20 and the 21 and then ultimately back down so we were not able to get above it um in the same manner this time we got above it when we came back down into the band that was it we were not able to get back above it in the short term and then we came down okay and then we came up and now
+
+[06:14] we're actually testing just above it. So we have not actually had crosses into the band yet, not for the body of the candle. Yes, we've had wicks that go down, we already know this, we've had wicks that go down to, you know, to the 20 to the 20 week moving average in that in that general ballpark. But we have not actually had weekly candles within this band. Okay. Now, for those astute observers, if you're viewing this video on a desktop, you might
+
+[06:44] Notice these light green bands in the background. What all this is, is I just, I added a background color whenever they cross. So whenever the 20-week moving average crosses the 21-week EMA, I just color, I just provided a little band in the background to show, okay, it's a cross, right? And here you can see we had a cross where the 20-week went above the 21, and ultimately it started moving down.
+
+[07:12] um and then over here we had we had a cross right here which was accompanied by the the move back up and then again more crosses later on i don't think i haven't really i haven't really paid too much attention to it yet i don't really think the crosses are that important there but but what i do think is that you know having a band rather than rather than say a single uh line
+
+[07:35] could be useful to some people again i still prefer the 20-week moving average but it's not it is somewhat aesthetically pleasing just to look at the band and identify its general support regions right in a in a bull market right these are the these are the support regions that we've identified in the bull market which is essentially many times it actually is is between the 20-week sma and the 21-week ema so
+
+[08:04] And we can continue to go further back if we want. But again, in the last market cycle, you can see that this was a resistance point. But once we got above it and we were able to sustain it, it was pretty much good news for the foreseeable future. Now we're at that point in the market cycle where we are testing it again. We failed to hold it here. We failed to hold it here. And now we are trying to hold it.
+
+[08:33] over the last several weeks. And we're currently in our sixth week of trying to hold this level. I think the longer, I know a lot of people would argue that the more time that we spend testing it, the more likely we are to break down below it. I actually contend the opposite. I think that the longer we stay just above it, the more bullish I will be. So if you imagine...
+
+[08:59] in in the cryptoverse one of the multiverses if we're in the multiverse where we hold the 20-week if we're in a cryptoverse as part of the multiverse where we hold the 20-week moving average and obviously the 21-week ema and it takes us say another 12 weeks of just flirting with that level and then we move up this would make me incredibly bullish if on the other hand we we fall below it in the short term
+
+[09:24] then I would actually turn short-term bearish and think that we're going to kick the can down the road and that we're going to need to test the 20-week moving average sometime later on. So let me know what you guys think, if you guys think this is useful, having it color-coded between the 20-week SMA and then the 21-week EMA. If you guys like the content, please subscribe to the channel.
+
+[09:48] Give the video a thumbs up. Also, check out the Telegram channel, which you can find a link to in the description below. And then finally, if you guys want access to premium content, weekly reports, weekly videos, make sure you check out my website at intothecryptoverse.com. That'll wrap it up for this video. I hope you guys enjoyed it, and I'll see you guys next time. Bye.

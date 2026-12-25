@@ -1,0 +1,75 @@
+---
+video_id: 6r9DfWcfiIc
+title: "Bitcoin and Ethereum monthly-averaged 1 year ROI comparisons"
+date: 2020-02-15
+url: https://www.youtube.com/watch?v=6r9DfWcfiIc
+duration_s: 519
+words: 1456
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to ROI analysis"
+  - "00:36 Ethereum 90-day ROI data"
+  - "02:16 Ethereum one-year ROI trends"
+  - "03:04 Bitcoin market comparison"
+  - "04:12 Future price projections"
+  - "07:25 Conclusion and community"
+---
+
+## [00:00] Introduction to ROI analysis
+
+[00:00] everyone thanks for jumping back into the cryptovers today we're going to be going over macro level moves in ethereum um so i i talked about this a little bit the other day where we looked at average um yearly return on your investment or say the average 90-day return on your investment by month and we talked about how it's informative but the issue with it is
+
+[00:22] you know a single really good year can skew the rest of the data um so we you know i mentioned that in a few days i would provide a new video that shows more granulated data and so we're going to look at that today so what we have here is you know basically it's just the the 90-day roi
+
+## [00:36] Ethereum 90-day ROI data
+
+[00:41] on on ethereum since inception so this is essentially what would your what would your roi be if you bought in in this month and then sold
+
+[00:53] 90 days later um so you can see the months are broken down over here by color so we just go january february march april may june all the way out to december um clearly there's some duplicate colors but i think you can uh follow along because they're just in order um but you can see these you know these these longer term macro level trends and note that this is a log scale so 10 to the zero
+
+[01:19] one which means this is your break-even point so you know months where you're buying and selling 90 days later if it's below one then clearly you're losing money and and really you want it to be above one just to keep up with the fact that you know their inflation I mean just in terms of the US dollar you would want your cryptocurrency assets to gain value just to keep up with that
+
+[01:45] So, with that said, let's dive in further. So, clearly, looking at the 90-day ROI, it's a shorter-term metric, but I think some people like to use this type of metric for various types of swing trades. And you can kind of see the ebb and flow of the market, but I think what's more informative is, oh, my video disappeared.
+
+## [02:16] Ethereum one-year ROI trends
+
+[02:10] anyways uh what's more informative is the the macro level move um so if we look at the one-year roi so this is slightly different than than the previous graph so this is basically what would your roi be um on average in a given month if you had invested one year prior so for instance if you had
+
+[02:31] you know if let's say you sold in january of 2018 if you had bought ethereum one year before this then on average during that month your roi would have been 100x that's that's an incredible return um and you can you can kind of see this ebb and flow of the market where it kind of goes down and then back up and then all the way down and then we're starting to to head back up now
+
+## [03:04] Bitcoin market comparison
+
+[02:56] How do we know we're headed up? Well, we don't really fully know that we're headed up, but why don't we compare it to an asset that has been around a lot longer? Let's look at Bitcoin. So if you look at the historical data for Bitcoin, we look at the one-year ROI, and we can see we have our break-even point at 10 to the zero.
+
+[03:16] you can you can similarly see the ebb and flow of the market and i've highlighted these by drawing these lines so i'm basically drawing from uh peak to bottom peak to bottom peak to bottom this is more or less just to show that
+
+[03:31] you know the time between each peak to peak one year roi return or one year roi um it's getting longer and longer so you can see you know the time between these two is not as long and then here it's it's significantly longer so we went from you know this is 2011 to 2013 and this is 2013 to 2017. um now clearly i don't know exactly you know when the next one's going to occur um because i'm drawing from bottom to peak and if the peak doesn't occur until say 2022 or 20
+
+[04:00] then this line would obviously be flatter. But anyways, it's an interesting trend because you can also see the reduced volatility in Bitcoin over time. Now, so with Ethereum, we talked about trying to compare Ethereum with Bitcoin.
+
+## [04:12] Future price projections
+
+[04:19] You can kind of see some similarities here. You can kind of see with Bitcoin, it came down and then had this peak, and then it dropped significantly before slowly going back up over the next four years or so. So Ethereum, we had this peak here, similar to what we've seen with Bitcoin. And you can see that this peak occurred, not quite, but it's getting close to the order of magnitude of 100. I mean, clearly it's below 100.
+
+[04:47] And the same thing with Ethereum. I mean, this is over 100. So I would say that the Ethereum one-year ROI of the last market cycle most closely corresponds to the ROI that Bitcoin saw in 2013. And it's possible that if 2015 is similar to 2019, I mean, you can see how similar they are. In fact, with the last...
+
+[05:11] December, taking December being the first month of 2015 that saw a positive one-year ROI if you had bought a year before. Similarly, for Ethereum, if you had bought in the end of 2018, then you would have seen a positive ROI in 2019 in December. Now, you also would have seen one in November slightly on average.
+
+[05:37] So potentially we're developing kind of a similar pattern as Bitcoin where we're going to start moving back up and start seeing some significant returns over the next couple of years. Because currently our one-year ROI is just sitting at 10 to the zero, which is one. And I should note that this is just showing...
+
+[05:58] data from through 2019. I don't actually have January on here yet, but I just wanted to give a brief update on where we are with Ethereum, where I think that we're headed. You can see that the next peak for Bitcoin went up to about a 20x, and that's a 20x in one year. So basically buying Bitcoin today and then selling in
+
+[06:23] um selling one year from now so if if that were the case which i don't think we're going to see a 20x this year or maybe maybe in 2021 or 2022
+
+[06:32] But if it were to happen now, the price of Ethereum, you know, it's not quite $300. It's like $270, I think, at the time of this video. But let's say it were $300, then a 20X ROI would put us at $6,000. And I know that seems astronomical to most people, but if Bitcoin goes to six figures, then seeing an Ethereum valuation between $5,000 and $10,000 isn't even really that far-fetched.
+
+[07:02] decrease in the ethereum bitcoin ratio um of 0.15 which was seen in 27 or 2018 um the beginning of 2018 so i mean if bitcoin is you know if it goes to say 120 000 or something um then ethereum could be 12 000 and still only be one tenth um the ratio would only be one tenth with respect to bitcoin
+
+## [07:25] Conclusion and community
+
+[07:25] So I hope this macro level view is informative. For everyone, we do like to show charts here that you won't, you know, you're not going to easily find other places. And I do publish almost daily videos, sometimes more than one video a day. If you guys like this content, please subscribe to the channel and turn your notifications on and check out the Telegram and Discord channel in the description below.
+
+[07:48] If you would like more information and more updates about Ethereum and Bitcoin and some other coins out there, and you want to support the channel, then check out my Patreon channel. It's just patreon.com slash intothecryptoverse. The lowest tier is we'll get you these risk updates and we'll have a private telegram group where we have candid discussions about where we really...
+
+[08:13] you know see assets headed um and and we also it will also give you a subscription to um the bitcoin letters newsletter which comes out four times a year so we also have the ethereum newsletter coming out um uh hopefully sometime in the next week or so so if you want to get that be sure to check out the patreon channel as well and i will see you guys next time bye

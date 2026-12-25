@@ -1,0 +1,188 @@
+---
+video_id: I_Hp89WESR8
+title: "Into The NFT Verse (A Discussion With Rhett Dashwood)"
+date: 2021-08-28
+url: https://www.youtube.com/watch?v=I_Hp89WESR8
+duration_s: 1737
+words: 4788
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 INTRO"
+  - "00:54 What Are NFTs?"
+  - "02:17 Price Discovery"
+  - "03:00 Crypto Punks"
+  - "04:37 Getting Started"
+  - "06:45 Building on Ethereum"
+  - "08:25 Status Symbols and Collectors"
+  - "10:55 Communities within Communities"
+  - "12:50 Getting into Crypto through NFTs"
+  - "15:25 Rhett’s Journey Into The Cryptoverse"
+  - "17:20 Selenophile and Discovery"
+  - "19:40 Astronaut Revealed"
+  - "21:52 NFTs Are Dead☠️"
+  - "23:56 Ethereum and the NFT Ecosystem"
+  - "26:00 Bitcoin Maximalism and Lessons Learned"
+  - "27:23 August 30th Launch"
+  - "28:21 OUTRO"
+---
+
+## [00:00] INTRO
+
+[00:00] hey everyone and thanks for jumping back into the nft verse today we have rhett dashwood back on the show he actually came on the channel much earlier this year we talked about nfts if you're not familiar with those those are non-fungible tokens i would encourage you guys if you're interested in nfts rhett does a great job on his youtube channel of discussing nfts
+
+[00:24] providing information on what they are how you can get involved so go ahead and pause the video go over to rhett dashwood's channel we'll provide a link to that in the description below make sure you guys subscribe to him right it's a pleasure to have you back on the show totally appreciated it's good to be here yeah so the nft space has been a whirlwind i think you know just to say the least right
+
+## [00:54] What Are NFTs?
+
+[00:49] What in the world is going on in this market? But I guess before we get to that, could you go through very briefly what are NFTs and what's happened over the last year in the NFT space? Sure. Well, just briefly, NFTs, I won't go into the full spiel. I've got a separate video, and you've also done a video about non-fungible tokens. Essentially, it's the digital certificate.
+
+[01:15] of authenticity of any digital file which lives on the blockchain which authenticates the ownership uh the transfer the transactions that happen uh provenance all that type of thing um so that now digital files of anything could be artwork could be um poetry tweets whatever can now have a market you know and with that market comes value and uh you know it brings up a whirlwind of
+
+[01:45] of interest which hasn't been possible in the past although we've had the internet and email and digital files this is the sort of this last year is when everyone has woken up that we can now through the blockchain verify things and it not be sort of instantaneously copyable by infinite amount of people so you can have proof of ownership of something which is you know and there's lots of other benefits but in a nutshell
+
+## [02:17] Price Discovery
+
+[02:15] That is sort of what is happening. And because of that, the market is in price-finding territory at the moment. We don't know. Some things are vastly undervalued and you can buy them and make huge profits and some things are totally overvalued. And so it's a very volatile market, but it's a very fun and busy, active space to be in where many millionaires are being made.
+
+[02:45] We've already seen articles saying NFTs are dead in mainstream media. And then the next month, back on the agenda, making multiple millions of dollars and big companies coming on, for instance. For instance, it makes me think of CryptoPunks. That was a project that has been around for like three to four years and was going nowhere for like three, most of those years. And then it was called just...
+
+## [03:00] Crypto Punks
+
+[03:14] by many people sort of when it was getting up to tens of thousands of dollars trading, it was just all wash trading to people, just like early crypto was to a lot of people. How can pixels be worth that much? And then now just recently, it is not irregular to see them going for half a million dollars, a million dollars being bought by celebrities like Logan Paul or KSI, like YouTube personalities. And now Visa has come on board announcing that they've bought.
+
+[03:43] a crypto punk so it's far from being a dead market right we're still in price discovery and we're still still early still before you know most uh i i don't even see mainstream media really even talking about nfts apart from like a 69 million dollar one-off sale by people or something a few months ago so it's still a space which um is really interesting to explore
+
+[04:12] Yeah, and it seems like digital or it seems like artists are probably the first to really investigate the NFT space. And I mean, it seems like also there's so much more potential as well that could be coming in the next several decades to the NFT space. But it's really exciting to see artists explore the space and, you know, see what it can become ultimately. But yeah, so if someone wanted to...
+
+## [04:37] Getting Started
+
+[04:40] get into the nft space like what do you like where do you start like what do you do like where would they go uh because most people i feel like especially with my audience we don't really talk about nfts very frequently but i i do have an interest in them because i i see what they're doing and i see them a lot of them are doing really really well and they have these
+
+[05:03] incredible communities and you have artists launching nfts that have never been interested in crypto before but now they're interested um where did where does someone actually start with with nfts sure uh so i apart from like if you're uninitiated to crypto at all so you've first got to get your head over crypto and getting a metamask wallet um and being sort of set up to trade like transact
+
+[05:33] in crypto i do have a video on that this here how to install metamask and connect to openc um but just you know if you're past that hurdle and if you're looking for like projects or where to go to find something of value um there people find value in all different aspects and it's such a huge market so just like in everyday life people collect
+
+[05:58] small collectible buttons or little trading cards for cheap. And then you have the other end of the spectrum where you've got art galleries collecting huge installations and massive sculptures that none of us would ever envisage that we would ever want, but they're collecting for a whole different reason. They're trying to attract an event or something. So people collect things for all different reasons, from sports memorabilia to art lovers to wanting to be part of a club.
+
+[06:28] you've got to first find out what you're interested in, like, you know, what you're going to be attracted to. So I think if you're in this just for the games, like maybe just stick to crypto. If you just want to talk about price action or like crypto projects, DeFi, maybe this isn't for you. But a lot of people are interested in the culture and the idea that the potential of what Ethereum was initially that got people excited, how you can build things on top of it.
+
+## [06:45] Building on Ethereum
+
+[06:58] Well, this is like one of the realizations of that. And people are building projects on top of Ethereum. And then there's like the potential that all those projects have in and of themselves. So whether you're joining a club, the thing that's popular right at the minute is sort of profile picture, avatar, collectible projects.
+
+[07:20] That's probably off the back of CryptoPunks because they've done so well and made it into the media. The sort of second rung that came, it was only like three months ago, Bored Ape Yacht Club has been doing really well. You could buy in at like 0.08 ETH and now the floor is maybe like 32 ETH for those from a few months ago. And that's what I'm saying, like people want to be part of that club.
+
+[07:48] People like the project that you get to be part of the Discord and be part of that community and just part of the evolution of that project and where it's going. And people are building things on top of that, like they're launching their own wine brands or their beers and they're putting their Bored Ape on it, let alone just having it as their profile picture and then getting sort of clout.
+
+## [08:25] Status Symbols and Collectors
+
+[08:17] from having a an avatar as their twitter profile and getting more followers from that um people collect for all different reasons and maybe those profile pictures are like a status signaling thing whereas before like early cryptos would have crypto people maybe the lamborghini was the thing you know you showed that and then people are okay this is a player in crypto he's got rich
+
+[08:46] No one's showing Lamborghinis anymore, but they'll show a CryptoPunk. They'll show a Bored Ape. They'll show a Fidenza. Yeah, it's like a status symbol. Yeah, yeah. Once you know that those people, you know, you've got that as your profile picture or your banner, that you own a Fidenza or something that's selling for millions or hundreds of thousands of dollars, then that's the new Rolex watch. Like, that's the thing that you've got to show. And that's just one part of it.
+
+[09:15] totally legit lovers of art who are looking for just small artists to collect and who want to support those artists because they love the illustrations that they do and they just want them to be able to do those more. Or you just get like, I think it was like a 12-year-old kid who did some pixel whales and he did like a small collectible project and because he's a 12-year-old kid, it's a story.
+
+[09:44] And it sold out really quickly and he made lots of money from it. And so now I saw that on Google News headlines about that project and that kid. And I don't think the people who are buying into that think that their little pixel whales made by a 12-year-old are going to be million-dollar pieces of art in the future. They're just there to sort of support and help other people get into the space.
+
+[10:13] and to be you know be involved in it so there's a whole little range of reasons like some people might yeah collect things and i know the re that the collectors that i've accumulated and reach out to me are very different to the collectors who are part of another artist that i know that they have a different sort of idea and views on the world and it's sort of you buy into whatever that is just like you know
+
+## [10:55] Communities within Communities
+
+[10:41] I buy into being a subscriber to your channel because of what you bring. You know, there's heaps of other different YouTube channels, which I buy into for totally different reasons. And, you know, I want to be part of that for other reasons. So there's a lot of different like communities, you would say, like even sub communities within the NFT space that follow various artists and whatnot and maybe try to collect their work over someone else's because they like that specific.
+
+[11:09] type of art or something so it's interesting because i you know i've noticed in in in just within the crypto verse it seems like there's there's definitely like you know sub communities within the nft space there's sort of like sub communities even within the you know the more traditional crypto space right you have sort of like um uh you know some people are very much on board with a certain project over a different project right and and and it almost becomes like this like
+
+[11:37] You know, like this, everyone's on this one project and they love it to death, but every other project they don't like. And you have someone like this for a lot of different things. But furthermore beyond that, I think what's interesting is, you know, there's a ton of people that are only interested in crypto in terms of like, you know, the normal or the more traditional crypto assets, right? Like the actual like Ethereum, Bitcoin, that kind of stuff. And then there's the NFT space, which is.
+
+[12:06] Kind of like a whole separate community of people. And then there is some overlap. You know, there's some overlap, I would say, between both communities. But it seems to me that there's not a lot, right? Like there's some overlap for sure. But you still have a majority of people that are more interested in the more traditional cryptocurrency space. They have no interest in the NFT space. And I'm guessing it also is the same way for the NFT space.
+
+[12:32] to the traditional do you would you say like does that do you kind of agree with that or do you see it differently that's a good observation yeah yeah i i sort of agree because i think in the early stages it was only crypto people because that was the only type of people that knew how to buy nfts or what they were but now there's so many uninitiated people who want to get into nfts who don't know anything about crypto
+
+## [12:50] Getting into Crypto through NFTs
+
+[12:57] And they're getting initiated into crypto via NFTs because maybe they're a basketball fan and they want to own a LeBron NFT trading card or maybe whether they're an art lover or some other reason they want to, you know, these YouTubers who want to signal that they own a CryptoPunk or a Bored Ape, they're having to learn about crypto and get into it because they need Ethereum to buy these things and they need some wallets.
+
+[13:26] like i said like this is this is the use case for crypto when everyone was saying what's the point of crypto you can't use it for anything it's like we're starting to see you can use it for something now this is why it's valuable this is always why it was going to be valuable and we're starting to see that roll out and this is not the end like this is the beginning there's going to be way more reasons that crypto is more valuable
+
+[13:55] than, you know, fiat. So, yeah, I'm part of like 100 too many discords trying to sort of keep up with the different communities. I sort of have to claim bankruptcy sometimes on these discords and I can't keep up. But it's culture. Like, you know, I might not be into... I've turned down lots of collabs and things for like...
+
+[14:24] top NFL players because I don't really, I'm not American. I don't really understand NFL. I don't want to get into something which I'm not a fan of, which I'm not into. Even if they have several million followers on Instagram, I can't collab with them because I'm not in it for the cash grab. I'm in it for, as they say, the technology. I'm in it for the technology, but I like money just as much as the next person. But I'm in it to experiment.
+
+[14:53] and it doesn't always go right um but it's it's worth i i always find it's worth being early and i love the sort of looking and exploring part of it which is actually what you know a lot of my the pieces i've done for us have been about it's about looking up looking at the potential and and looking at you know what can be in the future right
+
+## [15:25] Rhett’s Journey Into The Cryptoverse
+
+[15:20] Yeah, which is probably a good time to segue into some of the stuff that you've done. So if you're not familiar, Rhett actually created the Into the Cryptoverse logo. We had like a competition. I don't even know when it was. It was probably at least a year ago, maybe more than maybe 18 months ago or something on creating the logo for Into the Cryptoverse. And Rhett, I thought, had the...
+
+[15:46] the most interesting design and i really really liked it um and so yeah like about a year ago i i reached out to red and we discussed nfts and what can we do there so this has been a whole process so could you maybe like walk us through um some of the things that you've made and kind of go through the story behind it yeah sure um yeah like we said i i don't know if your audience is you know particularly art people they're sort of crypto so i
+
+[16:16] I won't go into too much depth into the process of making or all that. But yeah, like you said, we've known each other since your channel was just starting. I did the logo for it. I've been watching your stuff since you were like less than 10,000 followers, subscribers on your channel. So I was glad that we could sort of, you know.
+
+[16:43] talk about nfts and we started this process back in december last year before anyone knew what you know really nfts were there wasn't mainstream news it wasn't there was no big sales it was just sort of taking the first steps into it and so i'm glad that we haven't released something really quickly but really you know can almost these weren't released back then they don't have the providence of like being released
+
+## [17:20] Selenophile and Discovery
+
+[17:13] in 2019 or something like that. But they were, you know, theorized and thought up back then. So I've got a Selenophile and Discovery here on the screen. So if you look at this one, the planets, the moons themselves and the rings actually make up the logo of Into the Cryptoverse. So it's like a 3D interpretation of it. We've got the astronaut and he is looking up at the sky. And the theme throughout,
+
+[17:43] The three pieces is exactly that. It's a look at the next one. The idea of discovery is the idea of finding a new space, which this NFT is and crypto as well. And it's, you know, even the terminology is prevalent everywhere. You know, things are mooning. And where does all that come from? It comes from like when we first went to the moon. When we first went to the moon,
+
+[18:12] Lots of people saw the world differently. When we look back at ourselves from the perspective of the moon, the fact that we could actually go to the moon, it's like looking up and realising a perspective and a potential that we never realised before. And that's how I see this NFT space and blockchain technology. And I don't think it's overstating it to say we're sort of like in a renaissance period where things are changing.
+
+[18:41] and shifts are happening, and we're looking at things from a different angle, and there is so much potential, and that's sort of being realized by only a few people at the moment. And so that's what this whole thing was based around. It's like stepping into a new world, looking to the stars, potentially being a moon boy, and seeing what we can do with this technology. Yeah, no, I mean, I think it's great. I really like these pieces too, because
+
+[19:11] um you know like i i really wanted something that that resonated with me um and and you know these are the images where i you know you can you can kind of see like okay we have the planet right we have the moon um we have the cryptoverse logo in there and i feel like a lot of us can sort of identify with that which is i really i really do like these i think there was was there one more as well um yeah so
+
+## [19:40] Astronaut Revealed
+
+[19:38] Because you haven't released the third one on Twitter. Are you happy to show it now? Yeah, go ahead. So that's the third one you haven't shown yet. So reflected in his helmet is the Into the Cryptoverse planets and logo. So the logo is inferred. It's not just slapped on the bottom as a branding thing. It's integrated into the piece. Yeah, I really like that.
+
+[20:07] yeah we've got the three you know the three moon boys the three astronauts uh discovering crypto and nfts and so you know it's it's like a collectible um you might want to discuss like how like this one i think is a one of one going for option right um but they're all about a similar theme about sort of this being in you're in a time in place and you're collecting something which
+
+[20:37] can only exist right now like you know we're doing a collab uh i don't know if we'll do another one in the future maybe maybe not but this is sort of where we're at right now and whenever i've got a fairly big collection of nfts now and i look back at them sometimes and i'm like oh that's right that's when i is when you look at ticket stubs from a from an event or something or you know that's right that's when i went to that concert or that's when i went to that event
+
+[21:07] and i look at my nft is the same way now and i look at them and go oh that's when i you know did that launch with that person or that's when i went to that decentraland thing and i got this badge and so i look back at those things and it reminds me of where i was you know even though it's just been months or or you know less than a year right uh it is a little collectible reminder of that yeah i mean i think it's really cool
+
+[21:33] I actually have some NFTs myself that I'm sort of slowly exploring the space over the last year. And, you know, I mean, to be completely honest, like it took off a lot more than I anticipated. And even like you said, like a couple months ago or a month or two ago, it seemed like.
+
+## [21:52] NFTs Are Dead☠️
+
+[21:56] Everyone was saying, all right, NFTs are dead. And it seems like they're back just as quickly as people said that, which is really interesting. Kind of reminds you of sort of like the early days in general of a lot of projects when they launch, you know, and how many times has Bitcoin died, right? Yeah, exactly. Over the last 11 years. Yeah. No, I think about it the same way.
+
+[22:25] it's funny how quickly it resurrected like they were headlines everywhere um nfts dead on um lots of mainstream places but here we are back again and just it's well the bear market in nfts lasted maybe two months so you know i'm not saying there won't be another one like oh yeah of course but uh
+
+[22:51] It's like Bitcoin. It's going to die every, you know, so often in the headlines. So I just ignore it. But it's really the technology and the people entering the space and the work that's being done now, which will pave the way for what's to come. There's so many interesting things happening. And I think to ignore it as a space is a mistake. Just like it reminds me, because like I said, well, I've been around since the start of your channel.
+
+[23:18] when there was just no one watching your videos about Cardano at two cents. And like, we just hit $3 the other day. Uh, no one cares when it's, you know, no one ever cared. Yeah. Yeah. So I'm hoping in maybe one or two years, we'll look back and like, remember when no one cared about NFTs, you know, remember when that was a funny stage and now, you know, it is just, you know, in two years time, we'll look back and I'll be like,
+
+## [23:56] Ethereum and the NFT Ecosystem
+
+[23:47] it's just mainstream like everyone has you know knows what nfts are and what it's about right yeah i mean i think that's a really interesting perspective i have a question for you too um because right now it seems like you know most of every all the nft stuff is happening on the ethereum network do you have any like what's going on are there any activity or any notable activity on any other networks or is it is it basically just all ethereum at the moment
+
+[24:13] Well, ETH is king at the moment, yeah. That's where all the culture is happening. So there are some notable movements in other blockchains. Tezos has some platforms that indie sort of artists like to play around with. No huge sales or anything, but it's a nice little platform. Flow blockchain.
+
+[24:36] um because they did uh top shots um crypto kitties back in the day they've got a pedigree of of launching sort of solid things uh people sometimes don't like it so much it's a bit centralized uh so that's interesting to see that play out against each other you know how important is decentralization in the nft world um and then you've got other ones like
+
+[25:04] Yeah, I won't say the negative things about them, but you do have things like Binance Smart Chain that are doing NFTs. You've got lots of different platforms and blockchains. Cardano, I like that chain, but they're still brand new. They haven't even released the smart contracts properly to be able to grow that ecosystem yet. So it's still to be seen.
+
+[25:29] They have a lot to prove for sure. Yeah, yeah, yeah, yeah. And it's a difficult use case because it's like, even if it is good, is it like Betamax versus VHS where just because VHS got the foothold, maybe that's ETH, has the foothold in the audience, maybe it doesn't matter if you're better.
+
+## [26:00] Bitcoin Maximalism and Lessons Learned
+
+[25:51] if you're just a little bit too late you know maybe right well maybe it's like nintendo playstation xbox there's a space for all of those communities or is it or is it uh myspace and facebook you know where yeah there's so many different yeah i mean i get it like and i don't think i don't think ethereum is going anywhere um i i mean i do think it's i mean it's definitely the biggest and will probably remain the biggest um
+
+[26:15] at least yeah i still kick myself i was a bitcoin maximalist for way too long uh i was a bitcoin maxi and you know i looked at ethereum at a dollar and said what's the point so i've learned my lessons for for not looking at new technology and not and looking at new spaces with an open mind like nfts and i'm so glad i did that because if i didn't change my perspective i wouldn't have discovered nfts and met
+
+[26:43] so many new people being a bitcoin maxi i never met anyone i never sort of talked about the pro like a community or potential of things but ever since getting into ethereum and nfts i mean like like i said 100 discords i'm chatting to people all the time i'm meeting new artists i'm meeting new people who are working on brand new things it's a whole different ball game right
+
+## [27:23] August 30th Launch
+
+[27:12] Well, that's really interesting for sure. I mean, I definitely haven't joined that many communities, but I've joined a few and there's definitely a lot of activity going on there. By the way, we are, just so everyone knows, we are launching these NFTs on, I believe, the 30th, August 30th. So if you are interested in that, make sure to follow along and those will be launched next or this coming Monday.
+
+[27:41] i i guess um but anyways you know i i mean right it's been really great having you on and i i want to i definitely want to continue exploring the nft space especially especially if it does um continue this things it seems like it seems like it's it's continuing to gain momentum like the space as a whole and and it'll be interesting to see like in a few years
+
+## [28:21] OUTRO
+
+[28:06] when we look back on the early days and whatnot. I mean, we're not as early as we were, say, at the beginning of the year or late last year, but still it's 2021. And what will it look like in 2025? You know, what will it look like in 2030? So this is definitely an interesting time. It was great to have you on. And remember, guys, if you don't follow Rhett, go to his YouTube channel. He also has an Instagram as well. You guys can follow him on Instagram.
+
+[28:35] uh and he's got his own website well we'll leave all the all the relevant links to follow rat in the in the description below if you're if you want to keep up with what he's doing and the artwork that he's putting out the nfts and whatnot so rep thank you for for coming on again it was a pleasure to have you and hopefully we'll have you again in the future sweet thanks man bye

@@ -1,0 +1,115 @@
+---
+video_id: Ncm51X-O2MA
+title: "Bitcoin *IS* The Alternative"
+date: 2022-04-28
+url: https://www.youtube.com/watch?v=Ncm51X-O2MA
+duration_s: 1058
+words: 3083
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 The myth of no alternative"
+  - "02:17 Bitcoin vs stock volatility"
+  - "04:03 Comparing Facebook to Bitcoin"
+  - "08:56 Amazon vs Bitcoin valuation"
+  - "10:49 Apple's long-term performance"
+  - "12:45 Netflix performance analysis"
+  - "13:41 Google and the broader market"
+  - "15:45 Managing risks in Bitcoin"
+---
+
+## [00:00] The myth of no alternative
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin it is the alternative if you guys like the content make sure you subscribe to the channel give the video a thumbs up and check out into the cryptoverse premium at intothecryptoverse.com let's go ahead and jump in i'm going to try to tell a story okay and i i don't really think that i'm the best storyteller
+
+[00:25] But it all originates from a common saying that people who only buy equities like to say. And that is, namely, they'll say, there is no alternative. Okay? So this is the idea, right? There is no alternative. Where does this come from? Why do they say there is no alternative? The reason they say that is because when you come to bearish phases of the market,
+
+[00:55] like we've been experiencing over the last several months and how everything seems to be stuck in traffic on Struggle Street and having a hard time putting in higher prices. A lot of people that like to invest in equities, which again, I like to invest in equities too, but the ones that only like to invest in equities, they'll say, there is no alternative. Or Tina, Tina, there is no alternative. The reason they say this is because even during
+
+[01:26] a bear market for stocks, right? Even during, you know, even when the market goes down and, you know, you might wonder, okay, well, I don't want to put my money in investing because I'm worried that they're just going to keep going down. The argument is, where else are you going to put it, right? Like, what else are you going to do with it? Are you just going to leave it in your bank account and let it lose value to inflation over the next several years, right? So that's where the idea of there is no alternative comes from.
+
+[01:55] OK, and the idea is generally that, yeah, there are bear markets in the S&P. But guess what? Right. I mean, the overall trend theoretically should remain up. OK, so that's where it comes from. There is no alternative. Where else are you going to put your money if you're not going to put it in the stock market? Exhibit A, Bitcoin. OK, now I'm going to talk about Bitcoin here and I'm going to talk about the risk involved, too. I'm not trying to just blow smoke. OK, I want to talk about kind of where we are.
+
+## [02:17] Bitcoin vs stock volatility
+
+[02:25] But one of the most common things I see people say involve, it's too volatile. Okay, it's too volatile for me. Therefore, I don't want to deal with it. Well, the first thing to consider with Bitcoin is that it generally goes up as a function of time. And it's best modeled with logarithmic regression. And we oscillate around.
+
+[02:50] this regression curve, right? We sort of just oscillate around here. And we go through bearish phases and we go through bullish phases and we go undervalued and we go overvalued and back and forth it goes. And everyone always uses the major bear markets as the reason they don't want to buy Bitcoin because it's too volatile, right? It's too volatile. And why would you want to hold an asset that
+
+[03:18] can go down 80 percent right why would you want to hold an asset that can go down 80 percent the problem herein relies on the fact that they cherry pick the top okay that's what we like to do we like to cherry pick the top when in actuality there are very few people that actually bought the exact top right i mean if you're if you just dca something you know if you're if you're putting money into index funds i imagine you're just doing it no matter what and you're probably frequently buying the top
+
+[03:43] Because the stock market generally goes higher with time, right? It goes higher with time. Now, the counterpoint to a lot of this stuff to say that, yeah, like it can drop 80% is to say the fair value goes up as a function of time. Now, what I want to do to try to tell this story is we're going to look at the FAANG stocks, okay? So Facebook, Apple, Amazon, Netflix, and Google.
+
+## [04:03] Comparing Facebook to Bitcoin
+
+[04:12] These are some of the safest stocks that you could pick, if history is any indication. Maybe Netflix not so much anymore. But these blue chip stocks have historically done pretty well and are still considered largely to be relatively safe investments. Now, what I'm going to do is we're going to take a look at that. Here's Facebook. Pretty good return.
+
+[04:40] right? I mean, this is a pretty good return. And as measured from, we'll even cherry pick the bottom, August 12, August 2012 to today, Facebook is up 1100%. Now that's pretty impressive, right? Pretty impressive. Over 504 weeks, Facebook is up 190, or sorry, it's up 1100%. That's a pretty good return. Now, what happens if you measure your investments as measured against
+
+[05:10] bitcoin as opposed against the us dollar if you measured against the us dollar i mean congratulations like it went up but part of the reason it went up is because there's a lot more money in circulation i mean it's also probably too because the company's turning
+
+[05:24] theoretically turning profits and blah, blah, blah. But at the same time, you can't look at this stuff and not account for the money supply, as we've said many times before. Again, if you take, say, like Facebook and divide it by the money supply, you will see that while the return has been somewhat impressive, it's not as impressive when accounting for the money supply. And here it's only up 425%. And you could argue this basically just been flat since April of 2017.
+
+[05:51] Okay, just flat since April of 2017. So then it has you to wonder, it leads you to wonder, well, what is Facebook's violation against Bitcoin? Because Bitcoin theoretically increases with time as a function of time. The money supply also increases as a function of time. Why don't we measure Facebook against Bitcoin? This is the chart you get. What's going on here? Well, if it's going down, it means Bitcoin is outperforming Facebook. If you think about it, Facebook...
+
+[06:19] the valuation of Facebook, divided by Bitcoin. If Facebook, if the numerator gets small, then you divide it and say Bitcoin stays the same, then you're dividing a smaller number by a larger number, therefore it's going to go down. Or if Bitcoin goes up without Facebook going up, or Bitcoin goes up quicker than Facebook, then it goes down, right? You can imagine if Facebook is worth one and Bitcoin is worth two, that's 0.5. But then later, if Bitcoin is worth, say,
+
+[06:46] three and facebook is still worth one then one third is less than one half therefore this is going to continue to go down now what is the return on your facebook investment compared to bitcoin let's cherry pick the top or the beginning of the data so if you had bought bitcoin or sorry if you had bought facebook in may 2012 even though it went up 1100 and you compared it to its bitcoin return you are now down
+
+[07:16] 99.94%. Meaning, yes, your valuation against the US dollar went up 1100%. So what? I mean, so did a lot of things, right? So did a lot of things. You're down 99.94% when compared to Bitcoin. And what's interesting is you might say, well, you know, you're cherry picking. Why don't we pick the 2017 all-time high for Bitcoin? We'll cherry pick the all-time mania phase back then.
+
+[07:45] Even if you had bought Bitcoin, even if you had bought Facebook at the 2017 peak for Bitcoin, you would still be down 48%. Okay. Now, temporarily, it would have gone up, right? Temporarily. But Bitcoin has a way of, as time goes on, it normally goes to a new level, right? So, you know, it comes down, it bounces back up, and then it comes down and back up, and then does something like this, right? But usually, it eventually finds this ratio.
+
+[08:15] to a lower and lower level and so eventually the idea is that it will likely just continue to go down as a function of time and so then the argument is why is bitcoin not an alternative right if you if you're going to say you're only going to buy stocks because there is no alternative i mean is is an alternative that that outperforms you know the asset of of choice that you have by you know
+
+[08:39] almost you know an amount that almost puts it down negative 100 is that not is that not worthwhile i mean obviously it's not done 100 it's done 99.94 over over the last decade or so that's a pretty a pretty big loss uh in terms of his bitcoin valuation now let's go go on over to amazon now i like amazon as much as the next person i like to get my i like to order stuff and get it two days later and and man this looks like a good chart doesn't not
+
+## [08:56] Amazon vs Bitcoin valuation
+
+[09:07] If you measure it from the bottom when it first launched over here, it is up 220,000%. Amazon is up 220,000%. As measured from when, say, Bitcoin launched in January of 2009. Let's go find January of 2009 right here. Amazon is up 5,000%. Now, even though Amazon has done exceptionally well.
+
+[09:37] exceptionally well over the last decade. How does it compare against Bitcoin? Well, it's down significantly still, right? It's still down a lot. And since the launch, I'm not even going to go cherry pick these wicks, but if you take it from the launch, it rounds it down to 100%. Obviously, it's not 100%. But if you cherry pick it from, say, the 2013 top, it's down 76%. And it's essentially at break even, approximately break even when comparing to the 2017 mania phase. So had you bought...
+
+[10:06] bitcoin or amazon at bitcoin's 2017 peak you would still be it you would actually be at break even when compared to say buying amazon which was not at a major peak okay so peak peak craziness for for bitcoin occurred right here so even if you had bought bitcoin right there where we know that it went through an 85 percent pair market and amazon kept climbing higher bitcoin is still at par with it even if you bought it on the day of the peak
+
+[10:34] and you were the worst investor in the world, right, you bought it on the peak, you'd still be on par with Amazon. And you probably wouldn't have bought it just at the peak. You probably would have had some buys maybe at 12,000 or somewhere below as well. So it's an interesting thing to look at. Now, what about Apple? I love Apple, right? I mean, it's one of my favorite companies. I really do like Apple. I have a lot of their products. And I own this stock as well.
+
+## [10:49] Apple's long-term performance
+
+[11:03] Just for a typical disclaimer, but over the course of its lifetime here, you can see that Apple is up a very modest 319,000%. And since Bitcoin launched in January of 2009, so let's go all the way and look at January of 2009, you can see that Apple is up around 5,000%, almost 5,200% during that time frame.
+
+[11:31] Pretty good, right? But again, when you compare Apple to its Bitcoin valuation, it's down, if you round it, 100%. It's not technically 100% because Apple still has value. But compared to what Bitcoin has done over the last several years, you can see that it's actually down. If you cherry pick, say, the 2011 top for Bitcoin, Apple is still down 99% against Bitcoin. If you cherry pick the 2013 one, it's still down 74%.
+
+[11:59] If you did cherry pick the 2017 one, Apple is actually up 80%. But at the most recent bottoms or tops for Bitcoin, you can see that Bitcoin had actually outperformed. Apple's a good company, okay? And what it shows, what this chart shows, is that Apple has been a good investment over the last several years, about as good as Bitcoin. But over the entire lifespan of Bitcoin...
+
+[12:21] Apple has underperformed, mainly because a lot of the major moves for Apple occurred a lot earlier on, which gets it to those several hundred thousand percents later on, these moves over here. But it is something to consider. And so when people say, you know, there is no alternative, I'm like, well, have you heard of Bitcoin? You know, I mean, it generally goes up with time, albeit with some bear markets in between, but it generally goes higher with time. Now, don't even get me started on Netflix, right?
+
+## [12:45] Netflix performance analysis
+
+[12:48] you know don't say bitcoin's too volatile with you if you're holding fang stocks and you're looking at 70 71 drop 72 drop in netflix which is supposed to be a you know blue chip stock if something like that can drop 71 or 72 and you're going to sit on that and say that's okay but not be willing to say the same thing for bitcoin then i think you're cherry picking to some degree and if you look at the netflix bitcoin valuation by the way
+
+[13:11] over the last several years, you can see it also rounds down to 100% down against Bitcoin. If you cherry pick the 2013 top, it's down 88%. If you cherry pick the 2017 top, Netflix is down 51%. So even if you're the worst investor in 2017 and bought Bitcoin at its top, it still would have outperformed Netflix over the last several years. And you would still be down on Netflix against your Bitcoin valuation had you bought at Bitcoin's top by 51%. Pretty crazy to think about. Google.
+
+## [13:41] Google and the broader market
+
+[13:42] Everyone knows Google. I mean, everyone. We all use Google all the time. Google from inception here, or I guess this isn't from inception, this is the class C. But Google, as we all know, is up a lot over the years.
+
+[14:00] we'll just go ahead and measure it from what this chart is showing i will quickly show how down google is over the last several years against bitcoin and you can see that google is down 97 98 as measured from the 2017 all-time high for bitcoin it's about a break even so again even if you bought bitcoin at the worst possible time
+
+[14:20] It would still be break in 2017. It would still be break even today. And then it actually has I mean, it actually has outperformed Google on the most recent parabolic rally to the tune of 42 percent as measured from this cherry picked wick. But if you just say take it from like, you know, an accumulation phase, you can see that Bitcoin outperformed Google by approximately 80 percent or so during, you know, over the last couple of years. So, again, you know, when you look at all these stocks.
+
+[14:45] and you say i don't want to hold anything else because everything else is too volatile you should remember that bitcoin is volatile and yes it can experience bear markets but the general direction is up right the general direction is up
+
+[15:02] If you don't like that I cherry-picked some certain stocks, you can also just look at the NASDAQ. The NASDAQ has obviously done very well over the last several decades. And if you look at the NASDAQ Bitcoin valuation, once again, you can see that it trends down with time, meaning Bitcoin outperforms the NASDAQ over time. You just have to be patient. I hope this makes sense. So what I'm trying to say...
+
+[15:27] is that a lot of people like to say that they don't want to buy bitcoin because it's too volatile but if you're patient if you just wait what we normally see is we see bitcoin yes it goes through bear markets but eventually it just surpasses those those prior all-time highs and goes on to new heights right now if you've made it to this point in the presentation i will say there are risks involved
+
+## [15:45] Managing risks in Bitcoin
+
+[15:50] with bitcoin i'm not going to pretend like they're not again i told you at the beginning i'm not here to just blow smoke and pretend like there are no risks involved we know what the risks are and the risks are essentially if if we go into you know a longer term move to the downside meaning we don't hold the fair value the fair value of bitcoin according to the fair value logarithmic regression trend line is currently at around 36.8k so we're you know we're a little bit above that we're a few thousand dollars above that we sometimes do go undervalued though okay now
+
+[16:19] Anytime Bitcoin goes undervalued, that's a crazy opportunity to get in on Bitcoin, right? A great opportunity to get in on Bitcoin. And arguably, sometimes we can bounce off of the fair value logarithmic regression ban like we did in 2013 without going undervalued. That's actually where we are right now. So the risk right now on Bitcoin is that it could go undervalued like it did before, like it's done before.
+
+[16:45] There's also a chance that it might not like it did in 2013 and then bounce off to new highs. The thing that I want to draw your attention to is the fact that whether it bounces or not, as long as you have a long-term outlook here, it likely is going to continue to trend higher with time, right? So let's even imagine a scenario where it comes back down to these levels. It still will likely take out these prior all-time highs just a couple years down the road.
+
+[17:13] And so don't tell me you don't like Bitcoin volatility, and that's the reason you're only going to stick to equities, especially if you're holding stocks that are down over the last decade 99.99% against Bitcoin. Thank you guys for tuning in. Make sure you subscribe to the channel. Give the video a thumbs up. We have Into the Cryptoverse Premium at intothecryptoverse.com. See you guys next time. Bye.

@@ -1,0 +1,96 @@
+---
+video_id: uYuzoaP9B5I
+title: "Sahm Rule Recession Indicator"
+date: 2023-01-20
+url: https://www.youtube.com/watch?v=uYuzoaP9B5I
+duration_s: 970
+words: 3039
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Identifying recessions"
+  - "04:15 The Sahm rule explained"
+  - "05:39 Historical performance"
+  - "10:07 Fed impact and current data"
+  - "13:20 Indicator trends and summary"
+---
+
+## [00:00] Identifying recessions
+
+[00:00] Hey, everyone, and thanks for jumping back into the macroverse. Today, we're going to talk about the SOM rule recession indicator and how it can be used to better pinpoint the onset of a recession. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up and check out Into the Cryptoverse Premium at intothecryptoverse.com. We do have several different tiers available, including, of course, a free one. So make sure you check it out. Links in the description below.
+
+[00:26] Let's go ahead and jump in. So there's often been a discussion, you know, throughout various outlets over the last year as to whether we're in a recession or not. And we've covered several different indicators on this channel. And while there are a few indicators like two consecutive quarters of negative GDP that might have suggested we were in a recession in the earliest stages of 2022, there still are several indicators that do not yet suggest that the US economy is in a recession. Okay.
+
+[00:54] Now, it might feel like a recession to a lot of people if you're looking at the stock market going down. But again, the stock market is not the same thing as the economy. And the stock market can often lead before the economy goes in the direction that it's going to go. So what's useful is exploring, of course, as we do on the channel, various indicators that can give us insight into when the onset of a recession occurs. Now, you might wonder,
+
+[01:23] won't they tell us when the recession occurs? Well, they might say that a recession occurs, but they might wait a year and then backdate it to when it actually occurred. So suppose you're of the opinion, like I generally am, that risk assets like equities bottom during a recession if you get one. Then the problem is if you're waiting for a recession to be declared, by the time it's declared,
+
+[01:50] the bottom could already be in so imagine we go into a recession say in september okay so let's say the u.s economy enters into a recession in september and let's suppose the market bottoms in november but you're over here waiting for a recession to be declared and they might declare it sometime later let's say they declare it in in february and then they backdate it towards september so you're probably sitting there thinking oh well i'll just wait for it to be declared
+
+[02:19] And then when they declare it, they backdate it. So then whatever the new local low was, you might not have thought that that was actually the bottom when in fact it could have been. And so we need to constantly look for indicators that give us better insight into when the onset of the recession actually occurs, not just when it's declared months or a year later. This is an important point. The reason why, and just to segue for a little bit, when you look at, say, treasury yield spreads,
+
+[02:48] and the inversion of them, this is the two-year and the 10-year, it typically means a recession is coming, right, at some point. Now, there's a lot of people that might say things like, well, everyone's been predicting a recession forever, and eventually they'll be right. But the thing is, when the yield curve is inverted like this, when it inverts for the first time, it's usually not an indicator that we're in a recession, right?
+
+[03:14] If you look, every time it inverts, we've not really been in a recession when it inverts. It's when we come out of it. So it doesn't predict that a recession is happening now when it inverts. It's predicting a recession will likely occur when it uninverts, right? At some point, the economy is going to have, you know, it's basically saying the economy is sick. And at some point, we're going to feel the effects of it. Could be six months, could be 12 months, could be 18 months. The average time, I believe.
+
+[03:43] for the un-inversion of the yield curve, or say maybe the onset of a recession from a sustained inversion of the yield curve, maybe three months or so, is like 17 months, okay? And we've looked at plenty of examples where it takes like 12 or 18 months from that first sustained inversion until the actual onset of a recession. So is that useful?
+
+## [04:15] The Sahm rule explained
+
+[04:05] So it's not really, right? It's not really that useful in trying to figure out when the recession starts because you don't know how long we're going to spend down here before it uninverts. So there's this other indicator that I want to talk about in this video. So it's called the SOM rule recession indicator. And just provide a brief description. Maybe pause the video here if you want to read the entire description. But I'll cover a little bit of it. It's an indicator. It was developed by an economist named Claudia SOM. And it's based on the idea that changes in the unemployment rate can be used to identify the onset of recession. Now, we've talked about this before, right?
+
+[04:35] We talked about how the unemployment rate, so if we go take a look at the unemployment rate, they're probably not going to declare a recession until the unemployment rate starts to go up in a material way. Two consecutive quarters of negative GDP is not enough for them to call a recession if the unemployment rate is still at a secular low, and it is. It's still at 3.5%. But look at where the prior recessions occurred, these gray-shaded regions. It's when the unemployment rate starts to go up in a material fashion.
+
+[05:02] What this economist did, Claudia Somme, is she said, okay, well, the rule states that if the three-month moving average of the unemployment rate increases by half a percentage point or more above its low from the previous year, so looking at the last 12 months, then it's considered a recession, right? So if the three-month SMA, the simple moving average, of the unemployment rate increases by half a percent,
+
+## [05:39] Historical performance
+
+[05:32] All right. Now, let's take a look at what that has historically meant before diving in to where we are today. All right. So I suppose we'll start with a financial crisis. Now, let me first say the primary y-axis over here is the S&P 500 price. This is the blue line. This is the sum rule points, the secondary y-axis, which corresponds to the orange line. This horizontal line going across the page is the half percent, is the half percentage point or more. So when the unemployment rate increases by that. So we want to know.
+
+[06:02] When does the orange line cross the horizontal line? Okay, let's see what happened in the financial crisis. All right, when did it cross? It was just below it in January of 2008, and it crossed in February. So it would have said by February of 2008 that we're in a recession. By February, after only the recession being backdated to December. So again, they don't declare a recession the minute it starts. They backdate it. So it would have been accurate to within a couple of months, right?
+
+[06:33] The bottom still came later. The bottom still came later. Look at the dot-com crash. When did it cross? It hit the number in June. The recession started in March. About three months or so. The bottom came later. Look at the 1990s. It crossed the line in October. The bottom also occurred in October.
+
+[07:03] It basically would have given you within one month or so. You might say, well, wasn't that the exact month? There is a one month lag. OK, so it actually is one month lag on actually getting the data. But you can go through and look at a lot of these cases. The cross here occurred in October of 81. The recession actually started in July. So again, just a few month lag, a few months lag. The bottom occurred in August of 82. Right. I mean, a good bit later. But it did tell you when the recession.
+
+[07:30] actually started within a couple of months. And again, there's been times where it took a year for the recession to actually be declared and then backdated to that point. Now, what might be more interesting is to zone in here on the period of high inflation that we had in the 1970s. Okay, so what I want to do is look at these two periods here. We know we had high inflation back then. We're also in a period of high inflation today. When did it cross the benchmark, right? March of 1970.
+
+[07:58] We would have received that data in April because there's a lag on the data, actually getting it. We would have received that data in April. The bottom would have occurred in May. Huh. So you had a month, right? It was like, hey, signal flashed. The next month, the market bottomed. Let's go take a look over here. In June of 1974, we were just below it. It crossed the mark in July. You would have received that data a month later because there's a month lag. So you would have received it in August. The bottom of the market occurred in October.
+
+[08:30] So, one of the reasons I like this indicator is because when it crosses that threshold, that half a percent threshold, what it shows you is that the market is likely, first of all, the economy, the U.S. economy is likely in a recession. So, that means that there's really no point in waiting 6 or 12 months to start thinking about the market bottoming.
+
+[08:58] because you wait until the official recession is declared, if you do that, you might miss the mark by 6-12 months because they're likely just going to backdate it. They're likely just going to backdate the recession to some nebulous time in the past. So imagine if they were to backdate the recession, let's say they declare a recession in, say, I don't know, 10 months, and they backdate it 8 months, then what good does that do you if the bottom occurred 5 months before they declared it?
+
+[09:26] Right. So you always want to look at some more leading indicators, indicators that are a bit more insightful in the short term so that you can actually understand, are we in a recession or not? Because if you think we're in a recession at any given point, then you want to really start looking for the S&P to actually bottom. Now, listen.
+
+[09:45] There's no guarantee we go into a recession, right? There is no guarantee. And if you think there is, then that might not be the best thing as an investor because there's no such thing as a sure thing, right, with investing. There's no such thing as a sure thing. There's no guarantee we go into a recession. I would say that it's more likely than not, okay? It's more likely going to happen than not. And one of the reasons is because I would say the single most important factor into whether we go into a recession or not
+
+## [10:07] Fed impact and current data
+
+[10:14] is the federal reserve and the federal reserve is is i think usually responsible for pushing us into a recession because of their overly hawkish stance and you might say well why are they so hawkish if if it seems like indicators are not going in the right direction well first of all there's actually plenty of indicators like the unemployment rate that are still relatively low and at secular lows at three and a half percent furthermore
+
+[10:36] they have high inflation. It's part of their mandate, right? It's their mandate. They need to get inflation back down. So while they normally would have stopped raising interest rates, and maybe they would have normally stopped quantitative tightening, right, rolling off assets from their balance sheet, while in normal times, they may have stopped that long ago, and is why a lot of people would have assumed that the rate hiking cycle and the QT would have stopped last year. The reason it hasn't is because inflation remains.
+
+[11:01] sticky, and it still remains high. And so they're being forced, again, to do things that they normally wouldn't do. When this happens, it's more likely to send us, you know, it puts us into a conditional, you know, an area with conditions that are more likely to send us into a recession, okay? So then, where are we today, right? You know, all this stuff is good. Where are we today? And what does it suggest about today's economy? And is it giving the signal? Well, right now, it's not giving a signal.
+
+[11:29] Okay, you can see, well, we have data through December, but we already know the unemployment rate. I mean, you know, it's actually been going, it went back down last month. So it went back down to three and a half percent. So, you know, this here, while it's still relatively low, you know, we're nowhere near that half percentage point. Nowhere near it. Does that mean you should be lulled into a false sense of security? Absolutely not. Absolutely not.
+
+[11:59] Go look at what happened in the 90s. You know, it came up to 0.27. It came back down to close to zero. And then within a few months, it just shot up. And during that period, once it shot up quickly, that's when the S&P bottomed, right? When the unemployment rate finally got shot up. And remember, the Federal Reserve, they want to soften labor market conditions. They don't like the fact that the labor market is tight because of wage inflation, right? If the labor market is tight,
+
+[12:28] it's not going to help CPI come down. It's not going to help inflation come down. And so they arguably are trying to make the unemployment rate go up to loosen up the labor market to help curb some of the effects of wage inflation and the effects that would have on the overall CPI. So with all this in mind, if you look at where we are today, it's been slowly going up, right? Slowly going up from the negative area, right? To positive.
+
+[12:58] but it's sort of right around that zero mark. We'll have to keep an eye on this. Does it see a material move? Does it go up materially at some point this year? At what point does this occur? And if and when it crosses the zero line, what does that mean? That means we're likely in a recession, okay?
+
+## [13:20] Indicator trends and summary
+
+[13:19] Now, the last thing I want to look at is the monthly change. So you take the derivative. I think looking at the change in the indicator can actually be more insightful sometimes. Not all indicators. Maybe this is one that's not as insightful as others. But just to look at the monthly change, if you just go observe what happened, when this goes from, say, positive to negative, the bottom is usually in here. When it made that change, you can see that actually basically called the bottom. But that's not going to be the case for every single time. And the problem with this is that
+
+[13:48] This indicator is very stochastic. It doesn't really move in a clear direction all the time. And it can more or less oscillate around that zero mark. Look at what happened during this decade of economic expansion. It was just all over the place. But it was still within a pretty tight range between negative 0.1 and 0.2. So it wasn't really giving any clear signal. When you see it go up quickly and then go down quickly, that's typically...
+
+[14:17] more or less a sign of a recession, right? When it's moving up quite quickly. And once it crosses the zero line after a major move to the upside, that's usually an indicator the bottom's already in, right? So like, if you go back and look at history, you know, once it crosses back down, the bottom's usually already in, okay? Now, where is it today? Again, it's not making any significant moves. It still, at this point, looks like it did over here, where it's just oscillating between a pretty tight range, right? So you're not...
+
+[14:46] you're not actually seeing any clear signs of this going up quickly or going down quickly. And so I think that's the reason, again, that a lot of economists are hesitant to call a recession when the unemployment rate still remains at a secular low and you're not really seeing mass layoffs. Now, I know there's some headlines from some major tech companies where you're seeing like 6,000 employees laid off or 10,000 employees laid off. A lot of these companies hired 20,000 or 30,000 people last year. And additionally,
+
+[15:15] Tech jobs, I think, only make up like a very small percentage, like a couple percent or something of the overall market. And so while tech jobs might be an omen as to what could be coming for the service sector, it has not come for the service sector yet. And until you see that actually occur, I don't think you're going to see a recession declared. OK, and again, this indicator does not suggest we're in a recession. Once we cross that half percent threshold, then it would suggest we're in a recession.
+
+[15:44] Once that occurs, it's been a pretty good idea to start thinking about, okay, what's a major bottom potentially on the S&P 500? Where could that be? So that you can start preparing for the next phase of economic expansion. If you guys like the content, make sure you subscribe to the channel. Give the video a thumbs up. Remember to check out Into the Cryptoverse Premium at intothecryptoverse.com. You can find a link to that down in the description below. We do have several different tiers. One of them is free. Make sure you check it out. I'll see you guys next time. Bye.

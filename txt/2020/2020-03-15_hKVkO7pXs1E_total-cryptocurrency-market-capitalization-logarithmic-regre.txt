@@ -1,0 +1,93 @@
+---
+video_id: hKVkO7pXs1E
+title: "Total cryptocurrency market capitalization logarithmic regression band"
+date: 2020-03-15
+url: https://www.youtube.com/watch?v=hKVkO7pXs1E
+duration_s: 804
+words: 2362
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Market Cap Regression"
+  - "01:25 Current Market Position"
+  - "03:48 Macro Market Scenarios"
+  - "05:57 Economic & Viral Factors"
+  - "08:57 Future Trends & Outlook"
+  - "11:56 Final Thoughts and Resources"
+---
+
+## [00:00] Market Cap Regression
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. We recently covered the logarithmic regression ban for Bitcoin, and I just wanted to cover the one for the entire cryptocurrency market capitalization. I know people were asking for this. So, go ahead and subscribe to the channel if you guys like the content. Sorry if this is a little redundant, because it's more or less going to be similar to Bitcoin, considering it does take up...
+
+[00:28] a huge portion of the overall market capitalization. But nevertheless, we are still going to press forward. So one of the things we've talked about is this band fit to non-bubble data, and we did it for the total cryptocurrency market cap. Now I also have made a chart that is more of a fair valuation one, which kind of goes through...
+
+[00:53] through this region so we can kind of see the over-under on the valuation and looking to see how far under we are. And I'll probably make a video about that in a few days. But for now, we're just going to be looking at with respect to this band here. And actually, we've looked at error from the price to the lower band as well. And we're going to talk about that in a few minutes. But this was what the total cryptocurrency market cap looked like just a few weeks ago.
+
+## [01:25] Current Market Position
+
+[01:24] And we've updated it now. So this is what it looks like now. So clearly, we have come to the very bottom of the band. And that is not to say that we cannot go outside the band. We know that with logarithmic regression fits, they're only good for...
+
+[01:42] you know the short term in terms of market cycle bottoms like if we were already on our move up then we would know we could tell that when we were in a bubble however because we're in this region here and each cycle the logarithmic regression fit would come down so again if we were just to fit it to this data it would look something like that if it had just been this data it would look something like this with this three sets of data it would you know it would look
+
+[02:11] Well, with just these three, it would go higher. And then with four, we're coming right through here. So clearly, if I were to re-optimize this with the new data over here, it would push the band down a little bit because there's going to be...
+
+[02:30] some more data in this region and it would likely pull it down. But I don't think it would actually pull it down that significantly to make a huge noticeable difference to your eye. But anyways, just know that that's the case. And if we were to spend a long time, say, in this region over here, then it might be prudent to refit it to better identify the next, say, the peak of the next bubble, just to get a better idea.
+
+[02:58] But with that said, you know, this was fit without this data. You can see that I used that point right there, but that was it. Or maybe a few points in here, but not in this region that we've currently gone to. And historically, we've been in this region before. We've been in the lower half of this band before. We were in it in 2015 and 2016. So this isn't exactly new.
+
+[03:22] It just took us a longer period of time to get there in this cycle. And, you know, I'm not going to speculate, or I will speculate, I guess. You know, there's a chance we could easily fall below this band. I'm not saying we can't by any means. The point is to just show the macro-level picture of seeing that we have been in the lower part of the band before and spent a long time there.
+
+## [03:48] Macro Market Scenarios
+
+[03:48] One of the things we've talked about before is the fact that we really didn't spend much time in this band when we peaked out of it. And when we peaked out of the band, the risk level had hit like 0.6 or 0.7 for Bitcoin.
+
+[04:04] looking back over here from the last market cycle it was you know we were saying well why didn't we spend more time in the band and you can tell we were only above it for a little a small period of time and we've come back down to the bottom and you can imagine staying in this band even let's say let's say a even a bullish scenario where 3700 was the bottom which this is more daily data not not minute data so this would show
+
+[04:30] a higher number than 3700 but even if even if that were the bottom when we were to tick up for a long time you know we still might be in this band for uh the next couple years and we might not get to a a say a base fair valuation of the total cryptocurrency market cap um of of say one trillion dollars until you know the middle of 2022.
+
+[04:57] I tend to think that the next peak will occur around $10 trillion, plus or minus a couple trillion. Well, it's a few trillion among friends. But the way that we get there is going to be interesting. Because there's a number of scenarios you can imagine. You can imagine us staying in this band for several years and then peaking above it.
+
+[05:19] but obviously only going to this line because we know that the difference between the peak and the band is getting lower and lower each time. We'll show that in a minute. And so that's one option. Another option is maybe we'll rebound immediately and then continue up. You know, with the impending global...
+
+[05:43] um pullback and potentially a global recession uh you know i'm not as bullish in the short term but that doesn't mean that you know this is necessarily a bad time to to start dollar cost averaging because we do know the risk levels are low however because bitcoin has never gone through a recession it you know it could
+
+## [05:57] Economic & Viral Factors
+
+[06:03] the risk levels could remain lower for a a much longer period of time than they ever have before it just depends on you know to some degree how long the economy is going to take to get back moving again because you know where i live where a lot of my friends live i'm in i'm in the states and a lot of people here you know they're being sent home schools are closing
+
+[06:24] A lot of small businesses are going out of business, and so if people aren't bringing in money, then they're going to have less disposable income to spend on things like cryptocurrency. So just keep that in mind. So another idea would be if really we were to go into a really bad recession, then it would not be hard to imagine coming below this line and then regaining entry into it down the road.
+
+[06:53] So that would be, I would say, a very bearish scenario, depending on how far this virus takes us and how much it affects the economy. And we actually do have some videos covering the virus and the growth rate. If you guys want to check those out, we have three of them. Check out the videos in the channel. And you can see those if you want some quick stats. The doubling rate, not including China.
+
+[07:21] is around every four to five days, meaning the number of confirmed cases. Clearly this would be a lower bound because not everyone has been tested, but the number of confirmed cases is doubling every four to five days, and we've fit this to exponential fits and extrapolated, and while it's dubious to extrapolate, the extrapolation has been spot on for the last four to five days, and if we continue at this rate, then we're going to get to a million cases by the end of March.
+
+[07:48] and potentially 10 million cases by mid-April. Now, obviously the goal is to flatten the curve and to delay the peak for as long as possible, which can have a huge effect on the economy if we can do that, because we can take away some of that burden on the hospitals, which will be better care for people that are getting the virus. But it's a bit of a tangent. And I should mention, if you guys like this content, then please check out this Telegram channel here.
+
+[08:16] post a lot of graphs in there, and we have over 2,000, we have 2,100 people almost, and we just opened up an application for the second admin of the channel. So if you want to check that out, oh, and we also have a logo design competition. If you want to have a chance of getting invited to the premium channel but don't want to potentially pay, you could pay by spending your time designing a logo, and if your logo wins the contest, then you'll be invited to the private channel for a year.
+
+## [08:57] Future Trends & Outlook
+
+[08:45] which is, at the current valuation, that would be worth $600. So please consider that if you're a graphic designer and you have some good ideas for a logo for this channel. Now, if we look at the valuation compared to this bottom regression line, then this is what it looks like. So you can see that each peak, you know, we're moving through time, 2010, 2015, 2020.
+
+[09:13] Each peak is getting lower and lower, meaning each time that we peak here, we're getting closer and closer to the bottom of the band. So the volatility on a macro scale is decreasing. Clearly, we've had days where the volatility is still high. I mean, we had a 50% loss in one day with Bitcoin. Well, by the end of the day, it wasn't quite 50%, but we've seen...
+
+[09:36] levels of volatility recently that we hadn't seen in a long time in a single day. But we're talking about macro level volatility. We would expect the next peak to be closer to the band. And if the peak were to occur and say, you know, I typically give a, I typically say, say end of 2022 to 2023, sometime in that time range. So maybe a year, maybe even plus or minus six months. So if you were to say like a year, plus or minus six months, you could say,
+
+[10:05] 2023 plus or minus or middle of 2023 plus or minus six months or something like that to get a vague idea of when I think the next peak will be. So sometime out over here. And when we get there, if we do peak at $10 trillion or so, you can see that we're going to be closer to the band than we were over here and over here and over here. And you can also see that each time
+
+[10:35] that we get close to the band during the bear market, if we go back, you can see we get to within, say, 1%. Here, if you were to zoom in, it actually goes slightly below it. So even over here, we actually have gone slightly below this tolerance region. But again, what's a few million among friends? And if you look, you can see that recently we have come back down. We're getting really close.
+
+[11:06] to that, you know, to that bottom band there. And in fact, if this had minutely data of, say, the 300-week moving average, which is where we hit a few days ago, then it would be there. It would be at around 1% of the bottom of the band. So clearly you can see we're on our way there. We didn't come close to getting to that last time back into 2018-2019, but now...
+
+[11:33] You know, Bitcoin, it did say, you know, we get there every cycle and we're going to get there again. So it looks like it's, you know, it's getting pretty close. I mean, you know, if this is 1%, this is, you know, it's already, say, 4%. So it only is a few percentage points away. So, I mean, that's definitely within a, say, error bar or standard deviation already. So I hope you guys like this content. This is, you know, it's more or less meant to be.
+
+## [11:56] Final Thoughts and Resources
+
+[12:01] informative for those who are looking at macro level views not day traders so if you're if you're more of the macro level person you just want to look at you know overall good times to enter the market and overall good times to exit the market so not only dollar cost averaging your buys but dollar cost averaging yourselves and potentially doing that dynamically and not statically then at least check out the public channel and if you want
+
+[12:26] premium content, more access, check out patreon.com slash intothecryptoverse and you can find various tiers with different perks and obviously you can just sign up for this first tier if you want a lot of these updates with macro-level analysis, risk updates, and a patron-only chatroom.
+
+[12:43] as well as a subscription to this research report on Bitcoin that was published in January, the next one will be published in April, and then I'll let you read about the other tiers if you want to. But that'll wrap it up for this time, guys. I hope you guys enjoyed the content, and again, please at least subscribe to the channel if you want to remain informed over the next several years. You can at least keep me honest. We're either going to see this stuff work out over the next, say,
+
+[13:10] two to three years or it's it's not and then you guys can call me out on it um so it's all here it's all public you can find the information let me know what you think about it in the comments below and i will talk to you next time bye

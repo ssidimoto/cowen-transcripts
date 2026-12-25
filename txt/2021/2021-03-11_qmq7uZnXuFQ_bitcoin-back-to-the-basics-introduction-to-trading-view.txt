@@ -1,0 +1,67 @@
+---
+video_id: qmq7uZnXuFQ
+title: "Bitcoin: Back to the Basics (Introduction to Trading View)"
+date: 2021-03-11
+url: https://www.youtube.com/watch?v=qmq7uZnXuFQ
+duration_s: 568
+words: 1937
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 <Untitled Chapter 1>"
+  - "01:30 Full Featured Chart"
+  - "03:11 Moving Average"
+  - "06:57 Rsi"
+---
+
+## [00:00] <Untitled Chapter 1>
+
+[00:00] Hey everyone, and thanks for jumping back into the crypto verse today We're gonna talk about Bitcoin back to the basics We're gonna be doing a dive into how do you use trading view and how do we use it to analyze Bitcoin? This is gonna be very different from most of the videos that I do instead of presenting a lot of quantitative analysis that I think is important I'm basically just gonna show you how to pull up a Bitcoin chart and
+
+[00:26] pull up very elementary indicators. So this is not going to be useful for a lot of people, but because there are a decent number of people that are new to the space, I'm hoping that they will at least find it useful. So if you guys like the content, make sure you subscribe to the channel and give the video a thumbs up. Also check out the Telegram channel, which you can find a link to in the description below. Let's go ahead and jump in. So the first thing you should do, if you want to follow along, if you're new, go to tradingview.com, okay?
+
+[00:56] Once you go there, you can search for things up in this upper bar. If you want to look up Bitcoin, you just type in BTC USD. And then you'll see a lot of different exchanges where you can track Bitcoin. And if you click on it, it'll take you to this page here where you can generally see a lot of the different exchanges. You can see Bitstamp and Coinbase and so on and so forth. And you can also go to ideas and see what people are thinking.
+
+## [01:30] Full Featured Chart
+
+[01:26] see playing out for bitcoin in the short term but more importantly you can go to this full featured chart okay so you click on that and then it brings this up okay and the first thing we're going to do is we're going to remove everything so that we're not
+
+[01:41] You know, we're not assuming that you know how to use this at all. Now, there's actually, in my opinion, a more useful way to look at the Bitcoin price. A lot of times I'll look at the BLX, which is the Brave New Coin Liquid Index for Bitcoin. And the reason is because it goes back further in time. It goes all the way back to 2010. However, there's a new a new way you can look up these prices. And that's if you type in index and then colon Bitcoin.
+
+[02:11] usd and you click this and this one's better than the blx in my opinion because it actually shows the live price of bitcoin and you can look at things on shorter time frames the blx the blx will go to a daily time frame but it will not say look at hourly time frames or or anything like that and looking at this one does allow you to do that so i would recommend switching over to the weekly view okay now
+
+[02:37] what do you do from here right now you now you have the price of bitcoin up now what right where do you go well one of the things you can do is you can pull up some indicators and you go up here to the top you click on indicators and if you go to public library you can scroll through tons of indicators that you can use to try to analyze bitcoin now some of them might be you know tailor-made for a very specific specific thing
+
+## [03:11] Moving Average
+
+[03:06] But a lot of these indicators, of course, they have very different purposes. Now, what if you just want to look at a moving average? Well, you just type in moving average and ignore the thing that says my scripts because I've created some scripts myself. But if you just go to, say, the built-ins, one of the things you can do is you note here's moving average. So you just click on it. You can also just type in, rather than spelling it out, you can just type in MA and it should come up. And then you just click on it. And then you see this line pop up.
+
+[03:34] Now, what does this line mean? Well, if you go over here and hover above it, first of all, if you click the I button, you can hide it at will. You can just hide it if you want to. If you click settings, one of the things you can do is you can click on this and make it a brighter color. Maybe you can see it and make the line thicker so that it shows up a little bit better. This is how I usually present the charts to you guys so that you can actually make out the moving average. If you go to inputs, it says length.
+
+[04:03] Okay? And here, you can see it's defaulted to 9, meaning this is the 9-week moving average. If you want to change it to, say, the 200-week moving average, you just type in 200. And you can talk about what your source is, whether it's the close, whether it's the open, whatever you want. You can also change the indicator time frame. Okay? Meaning, you know, do you want it to be weekly? Do you want it to be the daily? Right? If you want it to be the daily, then you can show the daily.
+
+[04:33] on the weekly chart. And this would be, say, like the 200-day moving average. If you want to show the 20-day moving average, you would just do that. But if you just want it to be the same as the chart, you could just do something like this. Say, okay, I want it to be the same as the chart. And what does that mean, the same as the chart? Well, what it means is if this is the 200 and it's the same as the chart, if this little letter up here says W, it means it's a weekly moving average. Okay.
+
+[05:02] if you change it to one day, now it becomes the 200 day moving average is no longer the weekly moving average, it's the daily moving average. And again, the way to make it so that it doesn't change as the chart timeframe changes is you can just keep this over here, you can maybe change this to a week. And even if you're looking at the daily timeframe, you can still see what it is on the week. Of course, you can always just change what this says. For instance, if you want this to be
+
+[05:29] the 20, you know, the 20 day, you just go over here and you make it the 20 day. Okay, something like this. So there's a lot of ways that you can play with it. And you can pull up a lot of moving averages. Now, if you want to pull up more than one moving average, you just go back over here, you can just type in MA again, you pull up another moving average, and you just do the same exact thing. You come over here, say now I want the 100 week moving average, and I'm going to make it a different color. And you pull it up. And there is this is on the daily timeframe.
+
+[05:58] And you pull it up, and there it is. Now you have two moving averages, and so on and so forth. Okay, so this is a pretty rudimentary way to just pull up simple moving averages. And you might say, well, why are moving averages important? Well, generally speaking,
+
+[06:12] you know they're not necessarily important but sometimes you get these trends where you'll find a certain asset respect certain moving averages at certain phases of the cycle for instance in bear markets bitcoin tends to hold the 200 week moving average as support on the weekly time frame so far this historically is among the best times to buy bitcoin we've been saying it for a long time even in march it dipped below it and it actually had a wick all the way down in fact to the 300 weeks
+
+[06:41] moving average, and things were pretty scary. But ultimately, we bounced back up and we continued along the way. Okay, so this is why moving averages can be important. Another thing that you can look at, you can look at things like the RSI, the relative strength index, if you just type in RSI, you can find it over here. Sometimes it can be hard to see. So you can click on this, and maybe, you know, maybe change the color or whatnot.
+
+## [06:57] Rsi
+
+[07:11] to something that shows up a little bit better and change the thickness. Click OK. And the same thing more or less applies, right? You can change it so that it's the same time frame as the chart. You can change it to other time frames. Like if you just want it to only be the weekly RSI, even if you're looking at the daily chart, you can do that. But the cool thing about this is that if you just want to keep it the same as the chart, you can quickly look at the weekly RSI.
+
+[07:40] you can switch it over to, say, the monthly RSI and just continue looking at it. And this would be an indication of, okay, we recognize that the market's getting somewhat heated because in the past, this weekly RSI has only gone to this level up here four times more or less in the past, and we are approaching it relatively quickly. So these are ways that you can analyze the price of Bitcoin.
+
+[08:02] on trading view using say moving averages and the relative strength index these are obviously among the most simple things that you can use but there are a lot of people that have not been exposed to this stuff before that's not a problem there's a first time for everything hopefully this video is informative to you and at least beginning to understand how you can use this to analyze various various cryptocurrencies and you can also
+
+[08:25] switch it over to say ethereum if you want and then you can go look at ethereum and the indicator you can see this is the rsi for ethereum on the monthly time frame hopefully this has been useful i really do hope you guys enjoyed the content i know it's different than what i normally cover on the channel
+
+[08:43] but if it's if it's at least useful to one person right and one person is now able to navigate trading view and they weren't in the past then i think it was worth it so if you guys like the content subscribe to the channel let's go for 250 000 subscribers give the video a thumbs up check out the telegram channel
+
+[08:59] We can also, I'll also ask you to click on the bell icon to turn your alerts on. Check out the premium list as well. You can find a link to the altcoin season sale in the description below. We'll end that in about five days. Make sure you guys sign up for it. It comes with a whole lot of stuff, weekly reports and videos, the Telegram Alerts channel, the Telegram chat room, the Into the Cryptoverse app, the RISC dashboard, and more. A lot more. Make sure you guys check it out. Thank you guys for tuning in. Subscribe. I'll see you next time. Bye.

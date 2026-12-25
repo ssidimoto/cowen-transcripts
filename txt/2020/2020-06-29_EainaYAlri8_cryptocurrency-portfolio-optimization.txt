@@ -1,0 +1,62 @@
+---
+video_id: EainaYAlri8
+title: "Cryptocurrency Portfolio Optimization"
+date: 2020-06-29
+url: https://www.youtube.com/watch?v=EainaYAlri8
+duration_s: 460
+words: 1508
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to MPT"
+  - "00:49 Expected return and risk"
+  - "01:43 Monte Carlo simulation"
+  - "03:44 Efficient frontier solution"
+  - "04:58 Conclusion and resources"
+---
+
+## [00:00] Introduction to MPT
+
+[00:00] hey everyone and thanks for jumping back into the cryptovers today we're going to talk about modern portfolio theory and we're going to be looking at bitcoin ethereum monero and litecoin so if you guys like the content please go ahead and subscribe to the channel we take more of a quantitative financial approach to the cryptocurrency markets and i think this is for more serious people uh you know that are that are interested in cryptocurrency and really want to learn how you can manage your risk
+
+[00:26] uh with your expected returns so we we did a video on this the other day we're going to add something else that i haven't showed you and we're also going to be looking at a different portfolio makeup so again please go ahead and subscribe to the channel if you want to see more of this in the future give the video a thumbs up and also check out the premium list which you can find a link to in the description below if you want access to more of this information where i go into a lot more detail so this is called modern portfolio theory we're looking at the expected return versus the volatility
+
+## [00:49] Expected return and risk
+
+[00:55] with a color cord with a color coded sharp ratio so the sharp ratio is your expected return over your volatility so you want to maximize this the yellow point on each curve is your maximum sharp ratio so this would be the portfolio that would maximize your expected return over your volatility now the expected return can be made up in two different ways it can be based on historical data which is what we're doing here or it can be based on what you think the market will do in the future so
+
+[01:23] You could always easily replace your expected return based on historical data with if you think that Bitcoin is going to go to a certain value over a certain period of time, you can input this as an input and then get out what your Sharpe ratio would be for whatever you think these four coins are going to go to over the next, say, three or four years. So this is another approach. So in this situation, we only ran about a thousand cases. So we're first going to start off with a Monte Carlo approach.
+
+## [01:43] Monte Carlo simulation
+
+[01:52] This is more of a brute force method into trying to identify your optimal portfolio weights. In this situation, your optimal portfolio weights would have been 51% Bitcoin, 34% Ethereum, 14% XMR, and 0.7% Litecoin. Now, if you want to get into a lot of the nuances, again, that's reserved for the premium list. I'll talk more about that later. So here...
+
+[02:15] We're looking at 10,000 cases, same portfolio makeup, same coins, but you can see the weights have changed. So the Bitcoin weight has gone from 51 down to 46. Ethereum has gone up from 34 to 36. You can see that your maximum Sharpe ratio would be here with an expected return just north of 80% with a volatility of around, say, 73%. This means that within one standard deviation, your expected annual return would be 80%.
+
+[02:43] plus or minus 70 something percent so within one standard deviation there would be a 68 confidence level set level that your expected return would be between around 10 and 150 i mean i know that's a wide range don't hate the messenger of the data just that's what the data says it is and i don't think it's that hard to imagine because we all know how volatile crypto is so this is pretty straightforward you can also see that the portion of litecoin has gone down and a monero has gone up
+
+[03:11] now let's increase it to a hundred thousand so this is a hundred thousand portfolio weightings we found that bitcoin it actually went back up a little bit to 49 ethereum went went back down to 34 monero 17 and then litecoin was getting really really small now there's an issue with this because how do you ever know if you found the best portfolio you could say well i could always just run a hundred thousand more cases and maybe i'll find a better weighting of my portfolio
+
+## [03:44] Efficient frontier solution
+
+[03:38] this is not financial advice just to remind you this is just looking at a traditional quantitative financial tool and applying it to crypto so what do you do you know you don't just want to brute force it through monte carlo because this could take days and days and you're stuck wondering well did you find the best weights well what you can do is you can go into quadratic programming and actually just solve for what your optimal portfolio would be
+
+[04:02] The yellow line here, going from your lowest volatility up, would be considered your efficient frontier. So you would want to be somewhere on this line, given a risk level. So for every risk level, there exists a point that maximizes your Sharpe ratio, which is your return over your volatility. And in this case, it turns out for these four coins, your makeup of Litecoin is 0%.
+
+[04:25] makeup of xr or xmr monero is 17 ethereum is 35 and bitcoin is 48 so this portfolio based on data from 2015 so this is also basing bitcoin data from 2015 and not before because this would obviously skew the results if you're including bitcoin data from 2011 when it was going up astronomically you know right off the bat so
+
+## [04:58] Conclusion and resources
+
+[04:47] this is only from data from 2015 for all three coins and these percentages here would maximize your shop ratio which would put you you know somewhere in this region so i hope i hope that makes sense so we're going to be covering different portfolios we're going to be covering different cryptocurrency portfolios we'll probably look at precious metals we'll look at stocks we'll look at all sorts of things please subscribe to the channel if you guys if you guys want to see this because instead of just
+
+[05:13] Instead of just posting a portfolio and saying, hey, rate my portfolio. And then you get some random guy on the internet to say, oh, your portfolio is terrible. You should add in this random coin that I came across on Telegram the other day. No, you don't do that. You go where the data tells you to go. This is what a serious investor would do. And not someone just throwing money into the wind and hoping that it sticks somewhere.
+
+[05:37] If you want to dive more into this stuff, I actually just wrote a several page report and also put out a premium video diving into this stuff more. If you want access to that, you can go to my website at intothecryptoverse.com and you just sign up for the premium list and you'll get access to not only the premium video that's out now and the premium report that's out now, you'll also get access to a Google Sheets dashboard with live risk levels. This is a different risk than the volatility risk that I'm showing.
+
+[06:06] So risk levels that can help you dynamically DCA in and out of the market, as well as you'll get access to all prior videos and all prior reports. So I think there's a lot of value there. You can sign up monthly. It's a subscription-based model. If you want to pay for 6 or 12 months, you can also do so. You can do that with cryptocurrency. You can pay for 6 or 12 months, and you actually get a discount if you do that. So you can get a 10% discount for paying for 12 months.
+
+[06:36] the future of this channel again we're going to really be going into you know to quantitative finance applying it to the crypto markets applying it to traditional markets really exploring how you know how we can not only grow you know our knowledge of of investing and quantitative finance but really learn you know how how everything kind of is
+
+[06:59] fits together and what sort of things can make your portfolio better, what things will make it worse. So this is what we're going to be talking about over the next year at least. So again, check out the website intothecryptoverse.com. And also, if that's not really your thing, that's fine. And please subscribe to the channel so you can at least get access to the free content I post to my YouTube channel.
+
+[07:23] so i hope you guys enjoyed the video i hope it's been insightful let me know what you guys think about it in the in the comment section below let me know what coins you'd like to see in the future maybe what other stocks you might want to see and and we'll see what we can do so that'll wrap it up for this video i will see you guys next time bye

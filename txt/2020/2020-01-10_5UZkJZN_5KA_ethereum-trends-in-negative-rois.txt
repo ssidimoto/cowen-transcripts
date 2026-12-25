@@ -1,0 +1,88 @@
+---
+video_id: 5UZkJZN_5KA
+title: "Ethereum: Trends in negative ROIs"
+date: 2020-01-10
+url: https://www.youtube.com/watch?v=5UZkJZN_5KA
+duration_s: 754
+words: 2089
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Analyzing Ethereum losses"
+  - "02:12 Historical 90% loss data"
+  - "04:05 70% and 60% loss patterns"
+  - "05:42 Market cycles and comparison"
+  - "09:01 Trading and future outlook"
+---
+
+## [00:00] Analyzing Ethereum losses
+
+[00:00] Hey everyone, thanks for jumping back into the Cryptoverse. Today we're going to be going over Ethereum. We haven't talked about Ethereum in a little while. If you guys like this content, please subscribe to the channel and turn your notifications on. And feel free to check out the social channels in the description below. So what we're going to be looking at today is the same thing we looked at Bitcoin a few days ago. We're going to be looking at the time needed to realize various percent losses.
+
+[00:28] So this first graph shows we have two y-axes. We have the primary axis over here, which is the price of Ethereum, and then we have the ROI time in days. So the way this works is if at any point in time you could have bought Ethereum at some point in the past to where today you would be at a 90% loss, then we show that with a red data point.
+
+[00:58] And then if you pick a red data point and scroll over, you can see how many days it took to experience that 90% loss. Now, some of you are probably wondering, well, why do I want to think about losses? I think it's good in terms of looking at patterns.
+
+[01:14] you know, not hiding behind what the data says, but just, you know, fully understanding everything about the data and, you know, looking at various facets of it and taking it for what it is. So, you know, this first one shows 90% losses, and you can see that in the history of Ethereum,
+
+[01:35] Our first band of a 90% loss occurs over here back at the end of 2018. And obviously, you know, it's a 90% loss with respect to this peak up here. And if you look to see how long it took, this band, you know, it took a few hundred days. And even over here, you would have experienced a potential 90% loss with respect to the same peak. You know, but it would have taken...
+
+## [02:12] Historical 90% loss data
+
+[02:03] maybe like 600 or 700 days or something. So these bans exist, and it's when 90% losses occur is when you'll see these bans pop up, because that's what I'm looking at. Now, 90% losses do sound scary. However, Bitcoin has also experienced 90% losses, and in fact, you can see
+
+[02:30] So this figure over here, inset, is the same figure but for Bitcoin. And you can see that there's a band over here that shows a time when Bitcoin would have experienced a 90% loss. Now, obviously this scale, the time over here, is over the course of a decade rather than just a few years like it is with Ethereum. So keep that in mind. And then also, of course,
+
+[02:58] coins, you know, any other coin other than Bitcoin, you know, generally speaking, tends to experience higher levels of volatility. And, you know, so it kind of makes sense that, you know, we're seeing, you know, these, it makes sense that we would at least be seeing these 90% losses. I mean, Bitcoin experienced the same thing. Now, 80% losses actually look very similar with Ethereum.
+
+[03:27] and as as with 90 and that's because you know this drop here came very quickly so basically if you're seeing an 80 loss you're also seeing a 90 loss with respect to this peak over here so there really isn't a huge difference between 80 and 90 losses now if you look at 70 losses um you know things become a little bit clearer in terms of each of these bands you know represents times when you could have been sitting
+
+[03:55] at a 70% loss. So just consider that as we continue to march through time. And we're going to compare another one with Bitcoin as well. So you can see
+
+## [04:05] 70% and 60% loss patterns
+
+[04:07] In our current phase over here, we're looking at 70% losses, but again, the time to see these 70% losses is generally increasing. So over here, it was down to maybe 40 days. Over here, it went up maybe 50 to 60 days, maybe even 70 days from this time period over here.
+
+[04:33] Up to you know at what point could you have bought and you would have seen say a 70% Decrease in your ROI and all it does is it looks back in time till the first instance Clearly, you know clearly if you bought heat if you bought up here You would still be way greater than 70% loss down here But it just looks back in time to see the last point that you could have bought and still see a 70% loss
+
+[05:00] So let's just keep marching through because we have a lot of them. We have the 60% loss case. And you can see as we move forward, they generally trend down. So it just shows you the level of volatility that to see 90% losses, it's probably going to take several hundred days. 80% losses are pretty much the same. 70% losses can occur at as little as...
+
+[05:28] three to four months or something, 60% losses can occur, you know, in 20 to 30 days. Even over here, it happened very quickly in just a few days. And 50% losses. So you can see these bands here. So we want to compare this one to Bitcoin. Now, I like to generally, I know they're not quantitatively exactly the same, but qualitatively, it...
+
+## [05:42] Market cycles and comparison
+
+[05:54] You can see similarities in, say, this run-up, this move down, another very quick run-up, and then followed by one last push. Here you can see Ethereum kind of had the same thing. We had the first run-up, and then it came down. We had the second run-up, which corresponds to this one right here.
+
+[06:16] And then finally we had the third one. And then now we've come down into this phase. So you can see these bands over here showing 50% losses kind of correspond with this band here. Or I should say this band here, not this one. And then moving up, we don't have 50% losses in this region because it's not like you viewed a lot over here.
+
+[06:43] you would not be at a 50% loss here. In fact, you would have been up an order of magnitude on your investment. So you can kind of see that this kind of mimics this region of Bitcoin. And then this region over here seems to be somewhat mimicking Bitcoin during the last market cycle. Now, this is not an exact science.
+
+[07:07] Basically, I look at as many different pieces of data as I can and I make a video on it and try to get feedback on it. So, you know, feel free to give me your comments below and I'll be sure to read them. Now, again, you know, we're going to be looking, hopefully at some point, to, you know...
+
+[07:26] Eventually, maybe whether we have a double bottom or if it reaches, say, a bottom on using some other technical indicator, that's fine too. But ultimately, what we're hoping and looking for is we could consolidate even further, but we're ultimately hoping that we continue to more or less emulate Bitcoin back during the last market cycle. Now, one of the things that I've talked about...
+
+[07:54] is the potentiality of a lengthening market cycle. And I tend to think that the market cycles are lengthening. And you could argue that we are on a four-year market cycle and I'm not going to completely discount that as a possibility. And in fact, if we are on a four-year market cycle, I would very much welcome it. And it's just managing, make sure you manage your risk with that. And we do have...
+
+[08:22] um risk management videos on this channel so and even for ethereum so so be sure to check that out um so anyways you know at some point you know while we are experiencing these um 50 losses and whatnot at some point you know we're hoping that these bands really start moving up um to basically reflect this peak over here and once we get above say 700 if that happens
+
+[08:48] then there there wouldn't really be a price that you could have bought where you would be at a 50 loss and and then maybe we go off to um higher highs like bitcoin did um and uh let's just go ahead and pull up so this is a 40 loss and you can see we get further and further down on the time needed to see these losses so 30 losses are fairly common even in a bull market
+
+## [09:01] Trading and future outlook
+
+[09:11] 30% losses are fairly common and then we have 20% and then finally 10% losses So you can see I mean this really is a traders market if you can if you can manage your trades And say buy aetherium and then you know when you see it move up you just sell it
+
+[09:28] um and then wait for it to go back down to to re to repurchase if you just do that rinse and repeat it over and over and over you probably are doing quite well now one of the issues with doing that is you might miss out on on you know astronomical gains especially if you're say taking everything out at once and hoping that it goes back down because you know if you if you had bought ethereum on this rise up
+
+[09:49] then you you may have uh gotten really worried when you saw it continue to go up and really not ever come back down to this level of ten of ten dollars um so you have to consider that another thing to consider is that when ethereum does move up it does move up very quickly um you know these moves here i mean you know
+
+[10:09] between 2016 you know at least say the first quarter of 2016 or the end of the first quarter all the way to 2017 there wasn't really a whole lot going on with ethereum and then you can see that from the beginning of 2017 through just the first one or two quarters um the price of ethereum went from ten dollars all the way up to several hundred dollars so when when coin when the prices move historically they move very quickly and then it goes the sentiment will go from you know
+
+[10:38] Other coins or aetherium or whatever you want to call it are dead to it being all season Obviously we can't say for sure that that's going to occur again. I think I think there will be some coins that that do see Really good returns in the future But I certainly don't think you know that anything will mimic what we saw in 2017 because I think people are getting smarter. They're not just
+
+[11:05] throwing their money at all these random ICOs anymore because they realize the high level of risk associated with doing something like that. So it's important to pick your coins wisely. Be smart about your investments and don't just throw money at whatever you see shilled on Reddit that day or whatever it might be.
+
+[11:29] So with that said, I hope this kind of covers looking at losses in Ethereum. If you would prefer to look at positive returns, we also have a video on that, which I will link at the end of the video. We will also be publishing Ethereum Letters, which is going to be a fairly extensive report on Ethereum. That will be coming out in February.
+
+[11:52] And if you guys, we'll do an abbreviated version for free. There will be a longer version just for the people that support me on my Patreon channel. And feel free to check that out in the description below. But anyways, I hope this stuff is useful for you guys. I'm probably going to be putting out a few Ethereum videos over the next few weeks. Feel free to give me your thoughts, your criticism, whatever it might be.
+
+[12:17] um and also if you want to follow me on twitter i'll be i'm running various um twitter polls on related to ethereum over the next few weeks so if you want to participate in those be sure to follow me i think that'll wrap it up for this video remember to subscribe to the channel and i will see you guys next time bye

@@ -1,0 +1,152 @@
+---
+video_id: PKcE_leRHWk
+title: "Chainlink: Is $1000 possible this market cycle?"
+date: 2020-10-27
+url: https://www.youtube.com/watch?v=PKcE_leRHWk
+duration_s: 1443
+words: 4402
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Analyzing potential for $1k"
+  - "01:00 Link-Bitcoin valuation trend"
+  - "03:58 Projecting future ratio milestones"
+  - "06:42 Cycles and Bitcoin market influence"
+  - "09:08 Explosive growth and risks"
+  - "12:19 Theoretical $1,000 price point"
+  - "15:42 Data-driven projections"
+  - "18:06 Market peaks and timing"
+  - "21:19 Long-term outlook and conclusion"
+---
+
+## [00:00] Analyzing potential for $1k
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about chain link and we're going to investigate whether a thousand dollar link is theoretically possible this market cycle so if you guys like the content please subscribe to the channel give the video a thumbs up and also check out the telegram channel in the description below as well as the premium list at intothecryptoverse.com let's go ahead and jump in so first of all
+
+[00:26] This video is not a, you know, just pie in the sky type type prediction where I just, you know, tell you what I want to happen or anything like that. What do we look at on the channel? We look at the data and we look at long term data trends to investigate whether things are more likely to go in one direction or another. We look at momentum shifts in the market, etc.
+
+## [01:00] Link-Bitcoin valuation trend
+
+[00:50] okay so this is this is just a simple analysis of the price of chain link and whether it could theoretically reach a thousand dollars this market cycle so the first thing we're going to do is we're just going to take a look at our link bitcoin valuation chart okay so this was a chart in the video i published yesterday if you're not familiar with this video it or with this chart
+
+[01:13] it just so it shows you the link bitcoin valuation on a logarithmic scale meaning going each major tick is 10x okay versus time and it's color coded by the risk metric which is just something i use on the premium list to try to help identify local tops and local lows
+
+[01:32] but that's not actually the focus of of this video what we're going to be looking at is just this general trend okay so the first thing we want to do is you know we're looking at it here it only extends out to january 2021 and the ratio only goes up to one one thousandth of a bitcoin or two one thousandths of a bitcoin now let's extend it out okay we're going to extend it out to 2024 and we're going to extend the link bitcoin valuation as high as
+
+[02:00] point point one okay so ten to the minus one is point one meaning theoretically if link were to get to this value then it would be worth one tenth of the price of bitcoin now at today's prices one tenth of thirteen thousand dollars would be thirteen hundred dollars okay so this would be quite a quite a valuation to have even at today's prices but
+
+[02:21] What's interesting is, again, to look at this macro trend that we identified last year, and we're continuing to capitalize on year over year. We're continuing to look at this trend and say, you know what? It might not hold forever. We recognize it's always if the trend holds, it might not hold forever. But if it does, then this is where it's headed. So we'll just draw a pretty generic trend line.
+
+[02:47] okay and all this does is it essentially encapsulate encapsulates the entire link bitcoin move except for this peak in 2017 so it does not include that but you can see the rest of the price data for literally the last two and a half years falls within this upward sloping trend line and looking at this trend line we can try to identify okay well at what point will it get to a certain valuation against bitcoin if the trend line holds
+
+[03:17] okay so one of the things we can look at is is is looking at the the various time frames in which it broke through key milestones on the link bitcoin valuation so here was 10 to the minus four the first time we broke through it was around 2018. 10 to the minus three the first time we broke through it approximately halfway through 2020. so if we if we want to keep going up the next step up and would just be essentially another order of magnitude gain
+
+## [03:58] Projecting future ratio milestones
+
+[03:46] on on bitcoin and and right now this is exponential growth because it's it's moving up linearly but it's on a logarithmic scale therefore it is exponential growth so if this exponential growth continues the first thing we can note is you know this was approximately two and a half years so if we were to do another two and a half years then the link bitcoin valuation would actually cross 0.01
+
+[04:15] so one one hundredth of a bitcoin sometime in early 2023 if it takes approximately the same time um as it did as it did before to reach that to kind of cross through that valuation it would take approximately until 2023 okay now one of the things we have to note is that well if if we were to actually stay within this trend line for the next two and a half years or so um or you know one and a half years
+
+[04:46] to you know well i mean if extending it out from the end of 2021 all the way out to they say the end of 2022 if we were to stay within this trend line then at the earliest we could break 0.01 would be the end of 2021 and then the latest would be you know nearing the end of 2022.
+
+[05:04] OK, so this would where it would theoretically put us if we were to stay within this trend line. The downside to these types of trend lines is that you can subtly shift how you draw them and come up with an entirely different story. Right. Which is why I decided to measure it as, you know, just the time it took from this one to this one, recognizing we have had exponential growth and speculating that if it takes the same amount of time, then it would put us at a valuation of link against Bitcoin.
+
+[05:32] of 0.01 by early 2023 if that same trend were to hold and what i mean by drawing trend lines slightly differently obviously i think this is the best trend line drawn but you could also draw it like this and you might think well that looks kind of weird but if you remove the green line you could kind of understand how someone might draw it because instead of ignoring this peak over here
+
+[05:55] We shift it upwards to essentially include that peak, except for maybe this one data point, and then to fully encapsulate this peak as well. And then just say that, okay, these were just final capitulations, and we don't want to include that in the data. And then you get a slightly more conservative trend line. I mean, this is still a very bullish scenario, but it's a little bit more conservative. And this trend line actually falls within...
+
+[06:21] um you know potentially reaching this valuation when we would cross it in say two and a half years the same time frame that it took you know us to go from 10 to the minus four to 10 to the minus three then to go from 10 to minus three to 10 to the minus two if it took the same amount of time and we we had this trend line it would put us potentially reaching it sometime in in 2023 so if we if we look at this
+
+## [06:42] Cycles and Bitcoin market influence
+
+[06:46] what you know what's important about 2023 well if you follow the channel we talk about logarithmic regression in terms of the price of bitcoin and this is a logarithmic regression curve fitted to non-bubble data and we can look at the price minus the the regression line divided by the regression line and find a nice trend that shows essentially cycles linkedin okay now
+
+[07:09] This is not meant to be an argument against necessarily saying that if you believe in the four-year cycle, you should change your mind. If you think the four-year cycle theory is correct, then that puts Bitcoin peaking in approximately one year. I believe that it will take longer than one year and that it will take several years for us to slowly build back up rather than explode back up like a lot of people would think. I admit, I could be wrong.
+
+[07:36] It's just what the data suggests to me is that it will take longer this market cycle because, well, it's taken longer every market cycle so far. So then if we go back to this chart and look at the link Bitcoin valuation, you know, one potential trend is for us to the link Bitcoin valuation to move approximately sideways for the next year and a half or a little bit over a year.
+
+[08:02] And then break upwards. Well, why would this be? Well, one of the reasons is because I think that it, and again, this is a point of contention among a lot of people, is I think it'll take another year or so for Bitcoin to reach a sustainable $20,000. And it was once Bitcoin reached a sustainable $1,000 or $1,100 in the last market cycle, that's what really...
+
+[08:28] was the catalyst for a lot of altcoins to make major moves including coins like ethereum and a lot of other coins they made major moves again once bitcoin got to its sustainable prior all-time high so if bitcoin does get to a prior sustainable all-time high of say 20k in the next year then following it it could lead to another massive link bitcoin bubble
+
+[08:50] Now, there could be several mini bubbles in the meantime, right? There's been several of them in the past. You can see all these nice price appreciations of Link against Bitcoin. I tried to just kind of draw some squiggles in here to essentially highlight that possibility. Note that there could be mini bubbles in the meantime. But recognizing that, you know what, there could be a pretty significant explosion in growth of the price of Link like we saw a few months ago.
+
+## [09:08] Explosive growth and risks
+
+[09:17] you know at the end of 2021 maybe beginning of 2022 and again we could see we could see some in the meantime as well but in in lieu of the idea that bitcoin could be getting to a sustainable twenty thousand dollars by that point um and then we know historically speaking that it won't go up forever and that
+
+[09:35] Bitcoin will take the reins again. And as it makes its way to a potential $100,000 Bitcoin, or whether it, you know, maybe it's $75,000, maybe it's $140,000. If it does that, then the dominance of Bitcoin will go up and altcoins will bleed against it. Therefore, during that time period on that move that Bitcoin might make from say 20,000 up to approximately 100,000, the link Bitcoin valuation would likely bleed. And then eventually,
+
+[10:05] it would probably peak again one last time for the duration of the market cycle. And this would be following the paradigm shift in the price of Bitcoin. And then we would probably come back into a bear market, right? But again, I mean, that's not to say that this has to stop. This entire trend here was in a bear market. But the important thing to note is that exponential growth will not last forever. So I can, you know, you can be almost...
+
+[10:34] 100 not 100 sure of course but you can be like 99.9 sure that and again this is not financial advice that this exponential growth of link against bitcoin will not last forever okay it just simply won't uh but we you know we we it can be a hell of a fun ride until it until it stops so
+
+[10:54] With that in mind, we want to be cognizant of the fact that the trend could change, right? I mean, it could be that the link Bitcoin violation goes sideways. We have never seen what link can do against Bitcoin in a bull market. We've seen in a bear market what it can do. We've seen an accumulation phase what it can do. We do not know what it will do during a bull market. So far, it has done pretty well. However, and this is assuming we're in a bull market, at this point, it was always...
+
+[11:22] at this point after after a link pump and then subsequent retracement against bitcoin it was at this point historically speaking that then bitcoin broke down below the 20-week moving average which is what led to a short-term price depreciation of chain link but this time so far that hasn't happened so we are in completely uncharted territory literally speaking uncharted territory and i cannot tell you
+
+[11:49] I do not know what will happen if this trend will continue, like a slow uptrend, not really slow, I mean exponential, whether we'll start to move sideways and then it completely changes the game, or if maybe we break upwards and accelerate even faster. I cannot tell you this. The point of this video is to give a pragmatic approach to is a $1,000 chain link possible just looking at this long-term macro trend in the link Bitcoin valuation.
+
+## [12:19] Theoretical $1,000 price point
+
+[12:17] So then we say, well, if it crosses 0.01 of a linked Bitcoin valuation in 2023, well, what does that mean, right? So let's clear some of the stuff we have on the chart so we can get a better view. So if it breaks this level, what does that mean? Well, so what, right? I mean, all this depends on the price of Bitcoin. Now, this is the linked Bitcoin valuation, but if...
+
+[12:46] You know, imagine a world where if Bitcoin is only worth $5,000 at the time in 2023, then if Link reaches, say, 0.01, then that only puts Link at $50. And, you know, a $50 Chainlink would be awesome, right? That would be great. However...
+
+[13:04] Most of us are probably not here watching this video if you think that Bitcoin will only be worth $5,000 in three years because it is the market mover. If Bitcoin is doing well, it usually means the rest of the cryptocurrency market is doing well, not the other way around. When Bitcoin is doing well, altcoins can do phenomenally well. When Bitcoin is doing poorly, altcoins, not so much. Chainlink never got that memo, but for the most part, altcoins don't do quite as well.
+
+[13:33] To break this down a little bit further, let's go back and look at the Bitcoin logarithmic regression chart that's fit to non-bubble data for the last decade and talk about, okay, well, this is what a theoretical next peak could look like over the next several years. There could be many bubbles in here, of course, along the way. And if we take this trend line and look to see, okay, well, it's going to be approximately 250% overvalued, then essentially it's going to be putting the price of Bitcoin.
+
+[14:00] probably around 140 000 and what that means is we're looking at the percent overvaluation from the fair value in 2023 if it's approximately you know two to three hundred percent overvalued it's probably going to put bitcoin in the price range of 100 to 140k and i'm just coming up with this from this macro trend line seeing that we've come to it three separate times and if we come to it a fourth time you know the the percent overvaluation with respect to the trend line will will continue to decrease
+
+[14:30] but it gives us an idea of where it could theoretically peak. But as I've said before, right, I mean, it might not be 100 to 140K. It could peak at 80K. It could peak at 175K. My contention here, again, is what's a few K among friends? I will not be able to tell you exactly where the peak is. It could be at 50K for all I know, but we can use as many tools as possible to try to identify it when it comes. So if it comes earlier,
+
+[14:55] then a lot of these indicators that I talk about on the premium list, again, at intothecryptoverse.com, will be going off like crazy. But if what I think is going to happen happens and it takes longer, then those will still be going off just at a later time and a higher valuation. So the longer it takes to move up, I think the more likely it is to go higher than if it peaks earlier. So for instance, if Bitcoin were to peak in 2021, then I don't think it would be...
+
+[15:21] that it would go quite as high as it could as if it peaks in, say, 2023. You might say, well, it looks like if you were to peak in 2021, well, it would be overvalued by a higher percentage. It would be, but you would be comparing it to a lower fair value. The fair value would be much lower at the time. So that's the reason why it still would be lower. So if we continue on and say, well, if Bitcoin is 100K in 2023,
+
+## [15:42] Data-driven projections
+
+[15:50] and link bitcoin reaches a valuation of 0.01 well doesn't that mean a thousand dollars per link right i mean 0.01 times 100k is a thousand dollars so that would theoretically put link at a thousand dollars and if you think this is completely absurd remember ethereum started at less than a dollar and then peaked at over fourteen hundred dollars so it's not entirely out of the question i do
+
+[16:17] concede that for the most part we are experiencing diminishing returns as well as lengthening cycles so the possibility that link would see these types of returns would be significantly harder in my opinion than if it had been going on the same trend last market cycle um be that as it may it still could theoretically happen and if it did happen it would probably be for but a brief moment in time now there's a difference between whether it could happen and whether i think it'll happen because remember
+
+[16:46] This is not based on what I think. This is just based on the data. And the data suggests that if this trend continues of the link Bitcoin valuation.
+
+[16:57] if it just simply continues going up exponentially right which is a big if we don't know if it will or not but if this trend just simply continues for the next two you know two to three years and it reaches this valuation and bitcoin continues the trend that it has been on for the last 10 years and let's say it reaches approximately a hundred thousand dollar bitcoin
+
+[17:17] and the ratio of Link Bitcoin is 0.01, then that would put Link at $1,000. Again, this is not a sensationalist video where I'm claiming, you know, oh, it has to go here because it's clickbait and that will get the views. But it's just saying, let's take a pragmatic approach. You know, there's a popular saying of, oh, Link's going to be $1,000 end of year. You just don't tell people what year. And now in this video, we're going to say, well, is it possible that it reaches that in this market cycle? And so the first idea is that, well,
+
+[17:46] the best chance it has to reach that is if my theory, my thesis of lengthening cycles is correct. Because if it is correct, it gives the link a longer period of time to continue this exponential growth in a bull market. So hold up here for a second. Let's back up because there's one thing we're not taking into account. Last cycle.
+
+## [18:06] Market peaks and timing
+
+[18:14] So what we're doing right now is we're taking the peak of Bitcoin and comparing it to a theoretical peak of link against Bitcoin. The last cycle, if you remember, Bitcoin peaked in December 2017, while a total market cap peaked in January of 2018, in the first week or two of January 2018. And so by the time the entire cryptocurrency market cap peaked,
+
+[18:37] bitcoin was only worth approximately 87 of its own peak so i think bitcoin was approximately 18 or 17 000 whereas at the peak it was at 20 000 so if if the link bitcoin ratio were to cross 0.01 bitcoin it could bitcoin could reach a hundred thousand dollars but by the time the link bitcoin ratio reaches it it could be you know maybe bitcoin goes to 100k or 140k
+
+[19:05] and then retraces back down some, let's say it goes to 100K for simplicity, maybe it retraces back down to like $85,000, and then the link Bitcoin ratio, you know, hits 0.1. And then this would put link at $850 in that scenario. So you have to recognize that Bitcoin's peak will likely precede link, chain link's peak, okay? And that's just based on historical data that we've seen in market cycles that Bitcoin tends to peak first.
+
+[19:35] And then for a few weeks following Bitcoin's peak, you might see this altcoin mania. And then that's what can cause these insane, you know, final blow off tops of altcoin valuations against Bitcoin. And then therefore, you know, it might not be as simple as saying, well, let's take Bitcoin's projected peak and look at the link Bitcoin ratio and then...
+
+[19:58] and then just multiply it by that because you have to recognize that the peak for bitcoin likely will come before the peak for link therefore it would likely put the link valuation against bitcoin lower than if you were just comparing it against bitcoin's peak so either way it could theoretically put link at approximately a thousand dollars right approximately a thousand dollars if this trend were to continue now you know whether i think that's going to happen is a completely different story right at the end of the day it does not matter what i think
+
+[20:27] You know, what I think is completely irrelevant, we just look at the data and we go where the data takes us. And so far, we've, you know, we made this observation of the link Bitcoin ratio last year, and we've continued to capitalize on it. And if you're on the premium list, you were fully aware of this most recent bubble we had. And I put out the alerts along the way saying that we were at our historical local top, most likely for the link Bitcoin valuation, and we were.
+
+[20:55] My last sell was at $18.50. I did not hit the top, but I got pretty darn close and it allowed me to buy back in at $7 or $8 once the risk came back down to the level I deemed appropriate for my own risk tolerance, risk reward goals. And it allowed me to buy back in at $7 and $8. It was all published on the premium list. You can find it at intothecryptoverse.com. So then...
+
+## [21:19] Long-term outlook and conclusion
+
+[21:20] You know, we have to, you know, you just have to, you have to imagine a world where this holds, this continues, but you also have to imagine possibilities where it doesn't. And if it doesn't, and if it starts to level off over a few years, it doesn't mean that that's necessarily a bad thing for Link. It just means that it might not peak.
+
+[21:40] quite as high for instance if it starts to come over here and starts to level off a bit and maybe it looks like more of a logarithmic regression curve where it has the most rapid increase early on and then as we continue on it starts to level off a bit it could mean that maybe we see a few hundred dollar chain link right even even if this trend remotely continues and let's say we dip down below it and we come in at say point
+
+[22:04] you know, 0.04 as opposed to 0.01, it could still theoretically put us at like a $400 chain link, a $300 chain link, something like that. So I still think there's a lot of gains to be made with chain link over the macro scale. As I've said before, it's a coin that I think is too risky not to hold. This is not financial advice. This is my own.
+
+[22:27] my own analysis of the markets. And in fact, if you just run some, if you look at modern portfolio theory and the efficient frontier, as I said in the last video, including Chainlink in your portfolio does improve your risk adjusted returns because negative volatility of Bitcoin is offset by positive volatility of Chainlink and vice versa. So I think it's a good duo to have in your portfolio. I also think Ethereum is a great one too. So again, I'm not, you know, we do no paid promotions on the channel.
+
+[22:55] um i don't even have any advertisements enabled it's all me just speaking what i think and and and this is you know we go where the data takes us and and nowhere else we go where the data takes us to nowhere else so we'll follow the data we'll see if this trend continues if it does we'll be there to capitalize on it if it doesn't we'll recognize it and we'll we'll we'll deal with it at the time but remember all of this could be true in terms of a thousand dollar chain link
+
+[23:24] if the trend holds, okay? So I hope you guys enjoyed the content. Remember to subscribe to the channel. If you like the content, give the video a thumbs up. We also do have the Telegram channel, which you can find a link to in the description below. We are almost at 7,000 members there. And then if you guys do like the content and you want exclusive content, you can check out my website at intothecryptiverse.com. You'll get access to weekly premium reports, weekly premium videos.
+
+[23:51] a private telegram alerts channel and chat room, and a risk dashboard, which is why I used to trade. Thank you guys for tuning in. I hope you guys enjoyed it. Leave me a comment down below to let me know what you think, and I'll see you next time. Bye.

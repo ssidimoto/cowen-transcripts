@@ -1,0 +1,95 @@
+---
+video_id: b3D4aOih7yw
+title: "Bitcoin: The Beauty of Mathematics (Part 43)"
+date: 2024-02-02
+url: https://www.youtube.com/watch?v=b3D4aOih7yw
+duration_s: 931
+words: 2757
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Market valuation overview"
+  - "05:18 Historical cycle comparison"
+  - "07:07 Regression model analysis"
+  - "08:58 Capital rotation and risk"
+  - "10:48 Diminishing returns trends"
+  - "12:45 Investment strategy summary"
+---
+
+## [00:00] Market valuation overview
+
+[00:00] Hey, everyone, and thanks for jumping back into the cryptoverse. Today, we're going to talk about Bitcoin, the beauty of mathematics, part 43. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com, where you can, of course, get access to the charts that you will see in the video. Let's go ahead and jump in. So as of February 1st,
+
+[00:27] 2024, I guess really February 2nd now, the total cryptocurrency market cap is $1.651 trillion, with the fair value coming in at approximately $2.318 trillion. This represents an undervaluation of 28.75%. Now the way this works is the blue line that you see on the chart.
+
+[00:56] is the total market cap of the entire cryptocurrency asset class and the fundamental idea is that as a function of time the fair value of the asset class goes up through adoption um you know whatever so all the hand wavy stuff right but that's the idea is that as time goes on the fair value goes up also because the fed prints a lot of money and when people you know when when a lot of money is printed that money will seek to you know search out a home
+
+[01:25] for some form of yield. And of course, some of those dollars will inevitably make their way to the cryptocurrency asset class. And so if you fit all of this data to a logarithmic regression function, you get this red line that sort of goes through the middle of the data. And the idea is that there's periods of overvaluation
+
+[01:55] and periods of undervaluation. And, you know, you can't really necessarily make sense of it in terms of rationalizing why it should be worth, you know, several thousand percent above the fair value or 60 percent below the fair value, other than to just say that's how markets work, right? We go from extreme fear to extreme greed and we go back and forth. And so sometimes when, you know, there's just pure euphoria,
+
+[02:23] It feels like the markets will never go down again. That's when they top out. And when there's pure fear and it feels like the markets will never go up again. That's when they bottom out. And there's an ebb and flow, though, to crypto, right, where you have overvaluation periods and undervaluation periods. The undervaluation periods, though, can last for years, right? They can last for years before you go back into overvaluation territory.
+
+[02:51] And in fact, if you look back at 2015, we first reached undervaluation territory in about January. We did not go back to being overvalued until April of 2017. That is 20, what, 28 months later? 27, 27 months later? 27, 28 months later? It depends on where you take it from, if you say January or maybe in December. But 27 months later, we went back to being overvalued.
+
+[03:21] Now, look at this cycle. A lot of people have, you know, compared this current cycle with the 2015-2016 cycle, and they do look similar in a lot of regards, so we can talk about that. But you can see that we first got undervalued here in June of 2022. Now, 27 months after June of 2022 would put you in, what, September of 2024?
+
+[03:52] If you think about it, September of 2024, that's a long time, right, to be undervalued. But that's how long it took over here. And over here in the last cycle, we actually went into a period of overvaluation for a while, pretty early on. But inevitably, we ended up getting all the way back down and actually tagging this trend line down here. You might say, Ben, doesn't really look like we tagged the trend line. But we did. If you include daily Wix.
+
+[04:21] And maybe I should just go in and include these sort of those lows just so you can see where they actually went to. Like this low over here, you know, came down and tagged this green trend line just so you know I'm not making it up, right? I mean, like look at the lower band here. There's a little ticker there. Lower band, $103 billion in mid-March of 2020, even though the total market cap here shows it bottoming out at $140, $150 billion. Wow.
+
+[04:49] If you go look, right, if you go look at total market cap, if you go look at total market cap in March 2020, right down here, you can see that it went to about 106, 108 billion, 108 billion. And you go back over here and you look and you see 103 billion, 103, 104 billion is right where that lower band was. So we did go down and tag it. And then after we tagged it, then we went up and we ultimately...
+
+## [05:18] Historical cycle comparison
+
+[05:20] went into overvaluation territory. But you can also see that, you know, we got above it in 2019 during the QT and the higher interest rates. Now, interest rates are a lot higher now than we were back then. We also tried to get above it here in February 2020, and then we obviously had the pandemic. We kept tagging it for a while, and we finally got above it at the very end of the halving year.
+
+[05:47] So last cycle, we durably got above it, the end of the halving year. The cycle before that, it took until April of the post-halving year. So if we were to follow this cycle, the last cycle, it would take until the end of this year. If we follow the cycle before that, it would take until early next year to get back to overvaluation territory. If you follow the cycle before that, it took until early of the post-halving year.
+
+[06:19] So like February 2013. So there's sort of a range here between, let's call it Q4 of the halving year, all the way out to Q1, Q2 of the post-halving year. And again, it could take that long this time to get back to overvaluation territory. And if it did, it wouldn't be out of the ordinary. I'm not suggesting we can't go overvalued first.
+
+[06:48] It's possible that we do, but I'm just saying that if it doesn't happen for another year, that would still be well within the realm of prior cycles. And it wouldn't be that surprising. Now, what you can do is you can take the percent difference between the market cap and the fair value. And if you do that, you get a chart that looks like this. And you can see that we're still just sort of hanging out.
+
+## [07:07] Regression model analysis
+
+[07:15] at pretty low valuations and you know if you look at it you compare it to last cycle you can you can see that we went more undervalued than we are today than we have been in this cycle if you go look at the cycle before that we're more undervalued than we are today but there's a secret you know there's a secret to this stuff and that is that you could go more undervalued than we've already seen but it still be a higher total market cap
+
+[07:41] than what we saw. Because look at this, like we were more undervalued here in October 2023 than we had been at any point previously. The reason was because the fair value, it is a monotonically increasing function, right? So for instance, if you were to draw a horizontal line sort of looking at the prior lows across the screen here, you can see that, you know, it actually takes you out to, you know, maybe Q1, Q2 of this year, right?
+
+[08:10] So you could theoretically go back down. I mean, again, I'm not saying we have to, right? But I'm saying you could theoretically go back down to those lows and still be within the channel, right? I mean, we did that in March of 2020, right? We went back down to the lows and we were still within the channel. And we did it in Q3 of 2015 and we were still within the channel. And you can see here, the lower bound on this total market cap in August of 2015 was about 3 billion.
+
+[08:35] And if we go take a look at where it actually was in March of 2015, or sorry, August of 2015, we went down to $2.92 billion, right, on that WIC. So you can see that in both prior cycles, that happened at some point, and it wasn't out of the ordinary for it to happen.
+
+## [08:58] Capital rotation and risk
+
+[08:59] i just wanted to go back and show this and and talk about it and again one of the things that we've mentioned many times is what you'll often see happen in this phase right in this phase down here before you know before we get back to qe what you'll see is that rotation of capital away from you know away from some of the higher risk stuff and i'm not saying that stuff can't go up if bitcoin goes up a lot it can drag it you know it can drag a lot of stuff with it
+
+[09:25] But you'll see that capital rotation from higher risk stuff to lower risk stuff. And then the higher risk stuff tends to pump a lot more when you go back into a QE phase of the cycle where you go into overvaluation territory in a durable manner that lasts more than just, say, like a few months, right? So, you know, and I said throughout all of last year, all of 2023, I said, we're likely going to be below the red line and above the lower green regression line, right? And we were, right? We were between those.
+
+[09:55] lines the entire year. And I'm not as confident this year that we'll spend the entire year between those two lines, but I will say there's a good chance we spend a decent part of the year between these two lines, between the lower band and the upper band. The lower band is all the way down at the high $700 billion, and then the fair value is at about $2.3 billion. So the fair value is actually still a bit higher than where we are today. So to get you to $2.3 billion,
+
+[10:24] That is, you know, from the current price, $2.3 trillion is about a 44% move above where we currently are. Okay, that would be what the fair value would be. But again, last couple of cycles, we didn't durably reach that level and stay above it until late halving year or early part of the post-halving year. And if you look at sort of market cycle ROI from the peak,
+
+## [10:48] Diminishing returns trends
+
+[10:52] and you go look at sort of just the last couple of cycles compared to the one we're currently in, we're actually ahead of schedule. And actually there was at one point last cycle where we were above the prior, the other, you know, this trend line here. And so I almost wonder if something similar is happening, right? Where you, you know, you go into, a lot of people have talked about like, you know, a translated cycle, right? So you could get something like that again, where you get sort of like,
+
+[11:20] an early local top, you cool off for a while, and then we end up debating for six to 12 months if we're going to get another top. Something like that could happen, just like that happened over here, right? Something like that could happen again. And you can see we're actually above the last two cycles. And so at some point, I would expect us to have some form of mean reversion back down to where these other lines are. It could mean we cool off for a few months. It could mean we go down into it.
+
+[11:49] It could just mean that the rise isn't as much, but a lot of different ways that you could get there. But I do think at some point that will happen, just like it happened over here. Last cycle, we did eventually get that drop, and it got us below the cycle before. And I think that'll happen at some point. At some point, I imagine we'll go below these two trend lines. And look, it wasn't a popular view last cycle. It's probably not going to be a popular view this cycle, but...
+
+[12:14] The point is that from one cycle to another, at least historically, we do experience diminishing returns, whether we like it or not. I mean, again, we could always argue whether this time is different, and maybe it is, but I think it makes sense to go into the cycles assuming diminishing returns happens, and then you just be pleasantly surprised if it doesn't. But at this point, we are certainly ahead of where we were the prior two cycles. You could also measure it.
+
+## [12:45] Investment strategy summary
+
+[12:41] from the lows, sort of from the bear market year lows, and measure it out that way. And let's just look at these three cycles here. And if you measure it like that, you can see we're actually right in between the last couple of cycles. So interesting way to look at the market. I thought, why not go through this? I try to do it on the first of the month or so. Sometimes it ends up being a little bit later, but...
+
+[13:07] The reason we do these is because, you know, it's easy to get lost in the weeds, right? It's easy to miss the forest for the trees and to focus on every bit of news. And, you know, you buy based on this news, you sell based on that news. But in reality, it's better just to have a long-term plan. You stick to it. And, you know, you're just patient, right? You know, for full disclosure, my strategy has just been, and it should be no surprise, has just been to keep my crypto portfolio Bitcoin heavy.
+
+[13:35] Because my interpretation of the market was that the Bitcoin dominance would go up. And it has. But congratulations to people who have held altcoins that did well. Not trying to hold anything against that. There's always some that do well. And even if you held an altcoin that bled to Bitcoin. I mean, you took a risk. Maybe it didn't pay off. But maybe it will next time. I don't know. But the point is, I think it's worthwhile that you have a strategy. You stick to it. And that's that.
+
+[14:05] right where things become difficult is you know if you if you yolo in at any given point and if the market drops the following week are you going to be the person that you know is going to capitulate right um so you want to make sure that you have a plan like you don't you don't want to go into it not knowing what you're going to do under certain circumstances um that's the way i would i would say is the is the best way to navigate the market and we'll always talk
+
+[14:34] about you know the risks to the downside we'll talk about the risks to the upside we'll try to keep ourselves in check with what are likely outcomes um but remember at the end of the day you just have to come up with a strategy stick to it and and then you can roll your eyes at me anytime i mention um bitcoin dominance but that'll you know that's basically what i want to talk about in this video hopefully this has been a good sort of 30 000 foot view again we're still about undervalued by about 28 29 percent
+
+[15:01] But my expectation is that we could stay undervalued for a while. There is the halving coming up. So, you know, it's possible that you sort of test that trend line going into the halving if there's no major macro events between now and then. But we'll have to wait and see if that's going to happen. If you guys like the content, make sure you subscribe to the channel. Give the video a thumbs up. And again, check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com. Links in the description below and the pinned comment. I'll see you next time. Bye.

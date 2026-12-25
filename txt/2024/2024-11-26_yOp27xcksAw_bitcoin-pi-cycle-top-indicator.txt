@@ -1,0 +1,64 @@
+---
+video_id: yOp27xcksAw
+title: "Bitcoin: Pi Cycle Top Indicator"
+date: 2024-11-26
+url: https://www.youtube.com/watch?v=yOp27xcksAw
+duration_s: 551
+words: 1540
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to pi cycle"
+  - "00:30 How the indicator works"
+  - "02:08 Analyzing diminishing trends"
+  - "05:47 Future market outlook"
+  - "08:43 Conclusion and resources"
+---
+
+## [00:00] Introduction to pi cycle
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and we're going to be discussing the pi cycle top indicator if you guys like the content make sure you subscribe to the channel give the video a thumbs up and check out the sale on into the cryptoverse premium at into the cryptoverse.com link is in the description below let's go to jump in so the pi cycle top indicator is an indicator we have discussed a few times on the channel uh it's actually an indicator created by philip swift
+
+## [00:30] How the indicator works
+
+[00:28] back in 2019 and the general idea is that it predicts bitcoin top to within three days now you may be curious how it works essentially all it is is taking the 111 day sma and the 350 day sma times two and figuring out when they cross and when they cross historically that's when bitcoin's price tops out to within three days now
+
+[00:57] You may look at this and say, well, that's pretty good in 2013. Remember, this was created in 2019. So it's easy to go back and find stuff to fit to. What's more difficult is getting future peaks, which this one actually did. There's a lot of indicators that fail to do that. This one actually did. That's why we're talking about it. So in 2013, you can see that it, you know, within three days, again, fit in 2019, same thing in 2017, right? Within three days of the cross.
+
+[01:26] And in 2021, when it first got put to the test, you can see that at the first top, it got it to within three days. Now, the second top, obviously, it did not. But in the Pi Cycle Top's defense, I don't really think there were hardly any indicators that got the second top, you know, to the day or anything like that. And so, and I also think the argument is that, well, if you sold at 64k in April,
+
+## [02:08] Analyzing diminishing trends
+
+[01:55] the price of Bitcoin still went to 15k, you know, a year and a half later. So what if you missed out on it going up to 69k? And it only was for a few days. And again, it was like half a year later. So in this case, though, what I want to draw everyone's attention to is I could envision a scenario in the cycle where everyone's waiting for this thing to cross. And I'm not suggesting this time has to be different. But I want to show you something that I have shown you before, but because there's going to be some new people.
+
+[02:25] it's probably time to show them too. So one of the things you'll notice is that every time they've crossed, the time, the amount of time that they stay crossed for has gotten less and less. And the extent of their crossing has diminished, right? Look at this one. Keep this in mind. Then look in 2017. You can see that was much less significant of a cross. And then look at 2021.
+
+[02:54] barely crossed i'm still sick um so then i wondered what if we were to take these two moving averages right two times the 350 day estimate and 111 day estimate what if we divided them by each other if you do that you see diminishing peaks in order for them to cross this has to go above one
+
+[03:22] right that's when the moving averages are equal to each other and you can see that last cycle it barely got above one the cycle before that it was all the way up here at you know 1.07 the cycle before that it was all the way up at 1.18 and 1.23 and so you can see that where people might go wrong with this in the future is assuming it gets back up to one
+
+[03:50] What if it doesn't, right? What if it doesn't go all the way back to one? Because what if you're getting diminishing peaks? So if you extrapolate this, which you really shouldn't do, and any good scientist or engineer will tell you that interpolation is okay, generally speaking, but extrapolation is not a good way to navigate things. But...
+
+[04:14] This is dubious speculation, my friends. And of course, we're going to speculate dubiously over here. So if we did, and we said, what if we connect the peaks? Where would it put it? Well, I'm glad you asked. If you ignore that one, and you just connect this one, the actual top, the extent of the moving average division, to then the next one, and the next one, then you get over here, and you can see,
+
+[04:46] it would be, if it were to occur now, it would be around 0.9. Obviously, if it occurred later, it might be less than 0.9. Right now, the moving average division is at 0.55. But obviously, this is going to start moving up pretty aggressively soon because Bitcoin just had a fairly explosive rally, right? So it's going to take some time for those moving averages to catch up. By definition, moving average is, in fact, a lagging indicator.
+
+[05:17] And in fact, in the first couple of cycles, you know, you can see that by the time the moving average division peaked, it was a month or two after the actual top was in. It was only, I mean, in 2017, it occurred about a month beforehand. But last cycle, they basically occurred simultaneously. So you can see that it's getting shifted each time to where the actual top is occurring.
+
+## [05:47] Future market outlook
+
+[05:46] So back in March and April, we did a video on this. And I suggested that, you know, April would be a or that March was a mid cycle top, and not a market cycle top, and that we'd have about six to nine months of a downtrend. And the reason I suggested a mid cycle top and not a market cycle top, one of the reasons was because the five cycles of indicator had only gone up to point 735 or so. And if you extrapolate,
+
+[06:16] it would have suggested that that wasn't really high enough for it to justify being a market cycle top. But at some point down the line, and I don't know when it's going to be, and we can't even know if it's actually going to happen or not, right? Things happen. Markets don't always go how we plan. But at some point down the line, especially within the next year or so, if this moving average division
+
+[06:47] of these two moving averages that make up the bicycle top, if we see them getting back above 0.8, then you shouldn't just throw caution to the wind, right? I mean, it would certainly warrant some level of skepticism as to how much higher it's going to go. Now, again, extrapolation would suggest 0.9 could happen if it happens now.
+
+[07:18] If it happens a year from now, then it could be lower than 0.9. So it really all depends on when it happens and exactly how that plays out. But I did think that this is a worthwhile exercise. I know the last time I did this video, there were some mixed results or mixed comments, mixed feedback. I think some people liked the insight that this gave. And then other people were like, well, you know, you're basically saying this time is different. I suppose the other way to look at it.
+
+[07:47] is to just draw a horizontal line and to say that, you know, it'll hit it again. But you can at least see the concern, right as to what if it doesn't hit it again? What if it just sort of continues this trend? And then the indicator doesn't actually fire in the same way that it has before. To be clear, though, I mean, I wouldn't really consider that to be a failure of the indicator. I think it's actually really interesting indicator. And
+
+[08:16] the interesting aspects of it can sometimes be buried right and if you actually take these things and you know you you play around with them and you and you kind of see any interesting underlying trends you can find them and you can see that the indicator typically bottoms out moving average division around point three right point three and every time it hits around point three that's around the bottom so just something for you guys to think you know to think about and keep in mind
+
+## [08:43] Conclusion and resources
+
+[08:46] i'm not going to go on with this any longer for this video but you guys get the idea again this is created by philip swift back in 2019 i'll link his twitter or his ex um his ex account in the uh description below if you guys want to follow him which i think you should i think he's a good voice in the space but we will go ahead and wrap it up there guys thank you for tuning in subscribe give the video a thumbs up and again check out the sale on into the cryptos premium at into the cryptoverse.com see you guys next time bye

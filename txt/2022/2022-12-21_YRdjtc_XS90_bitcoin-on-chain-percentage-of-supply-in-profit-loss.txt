@@ -1,0 +1,113 @@
+---
+video_id: YRdjtc_XS90
+title: "Bitcoin On-Chain: Percentage Of Supply In Profit/Loss"
+date: 2022-12-21
+url: https://www.youtube.com/watch?v=YRdjtc_XS90
+duration_s: 1134
+words: 3463
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to the analysis"
+  - "00:38 Understanding the indicator"
+  - "02:00 Historical market cycle bottoms"
+  - "05:24 Current market cycle outlook"
+  - "10:56 Analyzing longer-term trends"
+  - "13:33 Conclusion and final observations"
+---
+
+## [00:00] Introduction to the analysis
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be discussing the supply in profit or loss. So of course, we are putting back on our on-chain analysis hat. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up. And again, check out Into the Cryptoverse Premium at intothecryptoverse.com. We are relaunching the sale for a holiday sale. So if you didn't get it in November and you want to sign up,
+
+## [00:38] Understanding the indicator
+
+[00:28] you could do so now through the end of the year so make sure you check it out link is in the description below or the pinned comment we have plenty of different tiers that you can that you can sign up for now this is actually one of my favorite indicators the the bitcoin percentage of supply and profit and loss and one of the reasons i like it is because of how easy it is to understand right you look at the chart and you can see this cyclical behavior of bitcoin
+
+[00:54] It doesn't take much effort to really see how it ebbs and flows, how the market cycles of Bitcoin ebb and flow. And in the same way, in the peak mania phase, it can often feel like the price will never go down. In a bear market, it can also feel like the price will never go up. And so we must constantly be careful about getting too comfortable with any one path, especially when you're on that path for a long period of time. But if you look at this chart,
+
+[01:24] What you'll notice, let me explain it a little bit. The line here at the top is the percentage of supply in profit for Bitcoin. So when it's pressing to new highs, of course, you basically have 100% in profit because, of course, anyone who's bought Bitcoin at that point would be in profit. But when you come down from those recent highs, of course, you'll see it come down. And when you get into those deeper bear markets, the percentage of supply and profit comes down quite a bit. In the same way, the...
+
+## [02:00] Historical market cycle bottoms
+
+[01:52] percentage of supply and loss goes up a lot in bear markets okay so one of the things that is useful to to really understand here is that the market cycle bottoms come once these two indicators cross right after they cross furthermore we could apply moving averages and figure out you know
+
+[02:15] how long does it take for them to cross remember moving averages are lagging indicators i mean it's basically in the definition if you're taking a long-term moving average of something it's going to take a certain amount of days for that to be reflected in that moving average even after that price of the asset makes a specific move but when you look at it like this it can be hard to really discern what's actually going on uh you know in in this time frame so what i've previously done is we just take
+
+[02:41] a moving average, like a 30-day moving average, a 30-day simple moving average. And what you notice with this, and we've talked about this many times before, is that the major bottoms for Bitcoin have occurred after these two metrics crossed, right? So let's break it down. Don't take my word for it, right? We always have to verify, right? As they say, right, don't trust verify. If you look back over here in 2011, you'll notice that they crossed,
+
+[03:11] October 21st or so, maybe October 22nd, but we didn't actually see a major bottom on the daily timeframe until November. So what do you notice? It was after these metrics crossed, right? After they crossed and were still crossed and had not crossed back yet that you actually found a market cycle bottom. They were actually right on the cusp of crossing back up to the downside when we actually got that bottom.
+
+[03:39] If you continue on to 2015, you'll notice that they briefly crossed right here in October, but it was sort of like a fake out, right? And then they went back down for a little bit, kind of flirted for a while, but you didn't see any real commitment until December, about two months later. What do you know about that bear market? If you remember, that bear market did not end until January 14th of 2015. So I will remind you,
+
+[04:09] The bear market started in November of 2013, really the very end of November. Depends on where you take the wicks, right? If you take the hourly wick or you care about the daily closes, whatever. But it basically started in November. The bottom was not until January. So the bear market actually lasted about 14 months. It lasted the last month or so of 2013, all of 2014, and a couple weeks into 2015. But what you'll notice yet again,
+
+[04:38] is that this market cycle bottom did not occur until after they had a meaningful cross, and it stayed that way, right? I mean, it wasn't just sort of like a very brief cross where it then crossed back down, showed real commitment to the cross, and then we got a bottom. And you go out to 2018, you see the same thing, right? There wasn't really a struggle to see the cross, right? It crossed in December, but December 6th or 7th of 2018,
+
+[05:09] Market cycle bottom occurred, you know, December 17th. I believe it was, you know, the 15th, 16th, 17th, somewhere in that timeframe. Depends on if you care about daily closes or hourly wicks, whatever. But again, it occurred after they crossed. So then we talked about this before. This is one of the bottoming indicators. If you guys have watched the series that I put out occasionally called, you know, Bitcoin, the bulls versus the bears, and we go through and tally up all the different indicators, this is one that is...
+
+## [05:24] Current market cycle outlook
+
+[05:37] really, you know, has been holding out, right? And it had not yet triggered. And so we'll provide an update for it right now. Where is it? What you'll notice is that they briefly crossed for like one day. One day. December 7th of 2022, right? You can see they basically crossed for that one day and then they came back down. That's not that dissimilar from what we saw back in 2014, in October.
+
+[06:08] which was also a double peak cycle that started, and the bear market started in November, and it went through January, right? November of 2013 to January of 2015. And again, you saw sort of like a very brief cross. Then we actually finally got it a couple months later. Between that time, though, Bitcoin had a sizable pump, actually. I mean, if you actually take a look, the price went from like $324
+
+[06:36] all the way up to $421. Now that might not sound like a lot, but that's actually quite a move. I mean, it's like a 10% move would only be like $32 to the upside, which would have gotten it to like $356 or so. So you're talking about a fairly sizable move to go from $324 or so all the way up to $421. The problem is that it still was not the bottom.
+
+[07:05] right it still was not the bottom despite that move to the upside and despite the fact that they had temporarily crossed we actually had not put in a new low you can see the low here was in october of 2014 at around 322 and then this one was at 324 so during that initial cross we didn't even see a new low then later we actually did see a cross of the supply and profit and loss and we got our major market cycle bottom
+
+[07:35] Not that dissimilar from, you know, what's happened recently, right? You have a cross, but we haven't actually seen a new low. The price, the lowest that Bitcoin went during this very brief period here on the daily timeframe, of course, was just 16.85K. We're actually lower than that price right now. And if you look at it, if you look closely at the 30-day SMA, it's actually slowly starting to curl back up. It's not curling up yet, but you can see the rate of change, right? Like the angle of attack.
+
+[08:06] is is starting to come back up a little bit it's leveling it's trying to level out and one of the reasons for that is just simply because the people who bought bitcoin you know recently at like 18k when it went up to 18k and everyone yoloed back in right to every bear market rally in the bear market what happened now all these people are now sitting at a loss right they're all now sitting at a loss and so you know that contributes and so if bitcoin keeps doing this right then more and more people
+
+[08:34] we'll be sitting at a loss if every time we have these bear market rallies, we then just simply come right back down. So interesting observation, right? And again, every bear market is going to be different. And I don't want us to pretend like they're going to be the same. We're using...
+
+[08:48] the context of history to show us what can happen, not to show us what will happen. I've found oftentimes if we don't understand what has happened in the past, then we are simply unable to plan for a potential repeat of that same scenario. It doesn't have to play out the exact same way, but it doesn't mean you shouldn't plan for it, right? It doesn't mean you shouldn't plan for it. It's the same thing with the last bear market in 2018.
+
+[09:13] You know, Bitcoin put in a major low in June, and then it put in higher lows until November or mid-November, and then the floor fell out. And we talked about that, right? We said, look, June's probably not the bottom. It's probably doing the same exact thing it did in 2018. And we're going to see a move down in November. And sure enough, we got a move down in November in the same way. And, you know, I know people like to call it a black swan, but the reality is, is it's just a bear market, right? It's just a bear market.
+
+[09:40] And bear market things happen in bear markets, right? Because asset prices go down. In this situation, the Fed, they're raising interest rates, they're exposing the fraud, they're exposing the zombie companies. Again, it's just an artifact of a bear market. You can always look for reasons to sort of, you know, try to assess why it happened. But the reality of the situation is just simply a bear market. And in bear markets, the price generally goes down, right? You don't have to come up with a narrative for every single thing.
+
+[10:09] But this first cross over here, October. Second one, December. Bottom was in January, right? So it was October, December, January. Today, first cross, December, right? It was actually December. Now, if you were to go two months out from that, it would actually put you in February. And then the market cycle bottom, based on that recent pattern, would actually be in March.
+
+[10:39] So again, I'm not saying it has to play out like that by any stretch of the imagination. But with that said, would it be foolish not to potentially plan for such a scenario? I think it probably would. Therefore, probably makes sense to at least plan for it and be on the lookout for it. Another way to visualize this, by the way, is to look at a 50-day SMA. And the reason why I say that is because yet again, it...
+
+## [10:56] Analyzing longer-term trends
+
+[11:04] it almost always occurred before the bottom okay even a 50-day estimate you might say well why does he care so much about these long-term moving averages the reason why and we've talked about this a few times is this the time-based capitulation of bitcoin is is probably more important than the price-based capitulation right if bitcoin were to drop to the market cycle bottom tomorrow and then we just went up from there it'd be easy right it'd be smooth sailing
+
+[11:31] From that point, you know, I mean, we might get scared a few times by price drops, but if we saw some type of major capitulation that wiped everyone out, then that's what usually what a lot of longer term crypto investors look for. We got in 2014, we got in 2018. We've sort of had it somewhat in 2022, but it's just been a very slow step down. No major like 50% capitulation here at the end of the year, not yet anyways. And so if you look at the 50 day SMA, what you'll notice is that again,
+
+[12:00] In 2011, cross, bottom came later. 2015, a cross of the 50-day SMA, right? Very brief cross here. And then it committed to it later on. Once it was actually committed and over it and stayed that way, we got the market cycle bottom. The only one that's not, but it came relatively close. If you look at 2018, the actual cross occurred like on the day of the market cycle bottom or maybe a day after. I can't remember. It looks like, I mean, it literally looks like it's like
+
+[12:31] like one day later i mean this this price here was and again this is these are daily closes so it might even be might have you worthwhile to go see where the actual bottom was so let me let me actually go back to the daily time frame and go back to all the way back to 2018 and let's find the wick so it was december 15th the the day that had the the lowest
+
+[12:59] and I guess lowest daily close as well. So December 15th, going back over to the supply and profit and loss, this was December 15th. Okay. So they crossed one day later. So it would have missed it by one day. Okay. But the point is that every single time they eventually crossed, right? Which would have really represented
+
+## [13:33] Conclusion and final observations
+
+[13:25] a you know a pretty sizable move to the downside and a lot of investors still feeling pain every single cycle right this was very brief a longer cross over here pretty long cross over here right now they're still pretty far apart right so if you take the 50-day sma the supply and profit is 52.49 the supply and loss is 47.51 this again is the 50-day sma not the instantaneous and if you look at it
+
+[13:54] and you zoom in they are actually converging now okay you can see that they're starting to converge one way that i like to look at this and you can kind of see that while i you know while i still think it is it is unfortunately a bear market right it just is what it is um you can see the bears are losing steam right i mean you know each new leg down like so the first major leg down bears had a ton of momentum second one still a good bit of momentum third one some momentum right fourth
+
+[14:23] The momentum is really starting to slow down. So the bears are slowly losing momentum as we get deeper and deeper into the bear market. But that's not dissimilar from what we've seen in the past, right? You know, those first leg downs, major momentum. They lose momentum as we get further down. And then eventually...
+
+[14:43] The bulls sort of offset the bears. We get into that long accumulation phase, as you can see right here, and then we build out for the next cycle. Again, same thing over here, right? We get into this accumulation phase. We build out for the next cycle. So far, we haven't really seen that cross, and I know it's difficult, right? I understand the time-based capitulation component is so difficult and so hard, and it makes you get apathetic, and it makes you...
+
+[15:10] you know, think all sorts of things related to crypto and whatnot. But despite everything, right, despite everything that crypto has gone through this year, you know, not only with, you know, things with Celsius and FTX and Luna and all of that stuff, right? And BlockFi even more recently and all the FUD going on today, despite and even a recession potentially coming up, right? Despite all of that, so far, this is not...
+
+[15:40] that dissimilar from what we've seen every single bear market right it's not it's not and you know it doesn't mean that it won't diverge at some point i'm sure it probably will but we have to remind ourselves that you know as bad as it feels right now it still has not deviated from what we've seen in prior bitcoin bear markets in fact up until this point this bear market hasn't even been as bad as some of the other bear markets
+
+[16:09] And it's not even because we haven't had enough time. This bear market has been going on for 13 months, right? The 2018 bear market only lasts like 12 months. Now the 2014 one lasts about 14 months. And so we understand that it could still be a little bit more time. But I'm saying, look to some of these longer term moving averages of the supply and profit and loss. And when you see them crossing, assuming they do cross eventually, that historically is the accumulation phase.
+
+[16:38] for the next bull market okay um and this is why you know this is why i've been pretty adamant this year cash is king right i mean like we can talk about you know i mean i know people like to talk about altcoins and you know what altcoin gems exist and all that sort of stuff but guys in a bear market it's just it's noise it's irrelevant it's all just hoping to get you to get to you know buy back in so the market sucks in more liquidity before taking another leg lower and and i'm telling you
+
+[17:07] You know, while we are getting further into the bear market, we are getting a bit deeper. You can see that this accumulation phase of seeing these two moving averages at the supply and profit and loss cross, normally they mark the accumulation phase for Bitcoin before the next bull market. We are getting relatively close. And on the 30 day, they actually did briefly cross like in 2014. But we haven't really seen a major cross of these two moving averages. Not just yet.
+
+[17:35] right not just yet another way to visualize this actually is to take the moving average out and only look at the supply and loss and you can kind of see i mean you can see where where this one came up back in in 2011 uh we still haven't gotten to that level yet but if you look at at 20 you know 2014 2015 and if you look at 2018 and early 2019 you'll see that you know you can kind of see just how high up the supply in in loss got
+
+[18:02] and and then you can see where we are today right so if i were to just sort of hover here of where where we currently the current high is on this and you can sort of see the line go across the page you'll see where we are in the context of every prior bear market and you'll notice it in every prior bear market the supply and loss actually went a bit higher than it is today
+
+[18:22] Doesn't necessarily mean anything has to happen. I'm just, you know, making this observation and you can do without what you will. But I think this indicator is pretty interesting. What do you think of it? Let me know in the comments below. Do you think across? Do you think they won't yet again? And again, we do have the, we are running that holiday sale on Into the Cryptoverse Premium. Again, we have several different tiers. One of them is even free. So again, check that out in the description below and the pinned comment. Thank you guys for tuning in. Make sure you subscribe. If you're not subscribed, give the video a thumbs up.
+
+[18:51] And I'll see you guys next time. Bye.

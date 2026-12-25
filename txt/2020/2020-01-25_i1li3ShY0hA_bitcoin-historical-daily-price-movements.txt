@@ -1,0 +1,70 @@
+---
+video_id: i1li3ShY0hA
+title: "Bitcoin: Historical daily price movements"
+date: 2020-01-25
+url: https://www.youtube.com/watch?v=i1li3ShY0hA
+duration_s: 740
+words: 2081
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] Hey everyone, thanks for jumping back into the Cryptoverse. Today we're going to be talking about Bitcoin. If you guys like this content, please subscribe to the channel and turn your notifications on. And check out the Telegram, Discord, and Twitter channels in the description below. So today we're going to be looking at Bitcoin daily price change. So essentially if you took calculus, we're just taking the time derivative of the price. So we're looking at...
+
+[00:24] Daily price changes and looking at those those changes since inception of Bitcoin so back in you know back in 2010 The the daily change and the price was was quite small. I mean you can see it it varied from You know as low as 10 to the minus 3 which is point zero zero one
+
+[00:46] up to around one cent and actually there were days where it went lower than this but I'm just cutting it off at 10 to the minus three just so we can focus in on on the majority of the price movements for the last several years but one of the things you notice is that you know we're typically you know we're the the daily price movement
+
+[01:08] has been increasing over time now this doesn't actually mean that it's getting more volatile obviously because that's all based on percentages of what their price is at that time but it's interesting to see I mean it makes identifying these peaks you can see where the peaks occurred in the price of Bitcoin before they saw these bear markets and it highlights those fairly well
+
+[01:34] um i can draw some imaginary lines on here that don't mean anything and um are just meant to guide the eye as to the general trend but clearly we can go above this line we can go below this line but most of the um the daily price change in bitcoin is within this channel and i should say that this is um the absolute value of the daily price change so it could be going out by say
+
+[02:00] $10 or down by $10. It's just the magnitude of the price movement. So it's interesting though that the top here, you know, each time that we've peaked, we've more or less come to around this line here. So maybe that could be yet another indicator that we'll put in our toolbox for determining, you know, times to really start getting out of the market.
+
+[02:25] Now, we can say, well, what might happen in the coming years? Again, if you prescribe to this theory that we're going to be seeing six-figure Bitcoin in the next, say, two or three years, then you might imagine something like this where we continue to ride this.
+
+[02:48] the bottom of this channel for a bit longer because we haven't really, you know, we haven't really been there that long. And then ultimately come back up and then peak where we would then see, you know, $10,000 price moves in a day. Now, the reason why I'm talking about this is because I made a recent video.
+
+[03:06] I made a recent video on Bitcoin and I was talking about daily price moves and potentially in the next market cycle we'll see these 10,000 moves a day. And there was actually one of the Telegram members in my Telegram channel, I think his name's Nunya Business, I think. But he posted a chart.
+
+[03:30] that was showing the first time that we reached various milestones based on what I had suggested. And I thought it was a good idea. So I just decided to explore it a little bit further. So I have this video coming out. And then I'll have another video coming out tomorrow that even dives in further. But I like to show this because it does show this time derivative of the price. And you can see the macroscopic picture.
+
+[03:59] you know it's nice because when you when you zoom out it makes things a lot clearer you don't have to worry about you know like you don't have to worry about Fibonacci retracements you're not looking at any type of confluence between say two or three different indicators you're not looking at moving averages you're not looking at
+
+[04:18] fib circles. You're not looking at any other technical indicators like the RSI or EMAs. It's one of these things where when you zoom out, it gives you a better appreciation for Bitcoin. And one of the reasons I really like this is because my undergrad was in math, and I really like looking at patterns and obviously noting that past performance does not
+
+[04:47] mean that the future has to go in a specific way, but it's nice to be able to potentially use this to inform future decisions. And if it turns out that this is not the case, then so be it. It's the risks that we take for being in the market. But if we continue on, I just wanted to try to highlight something else here. So I'm going to move my...
+
+[05:10] video up here um so here's the the same graph um and everything is the same i'm just color coding this um which is just the price so it's you might be wondering well why are you just color coding it because it'll just you know it just goes up um i think this is visually more appealing to present it this way
+
+[05:28] because you can really see shifts from different levels of magnitude just quickly with your eyes without having to look at the actual scale over here, which note is a logarithmic scale. And here's this general uptrend channel that we're in. Note that the current peak here is around $2,000 or $3,000 a day that occurred at the end of 2017.
+
+[05:57] If we were to reach, say, $10,000 in a day, then this no longer would be dark red because then $10,000 a day would be dark red and all the colors would shift. But that's not really the point. I mean, notwithstanding that, you can still see the general changes in levels of Bitcoin daily price changes. So again, for instance, here's one example. In the first market cycle, we peaked.
+
+[06:26] at daily price changes between say one and four or five dollars in in the next market cycle the average price change and and obviously this is not an exact average but you can see that this is where the meat of a lot of price changes occurred so that the average was more or less you know in this region of one to five dollars and in this last market cycle
+
+[06:53] It's the lowest. It's kind of the lower bound. So we went from upper bound to average to lower bound. And clearly, this isn't an exact...
+
+[07:07] Science because I mean this is only looking at daily data. So it's possible that let's say Bitcoin was at eight thousand dollars It went to nine thousand dollars, but then it closed at eight thousand and one dollars that would just register as a one dollar price change during that day So you have to accept that there is some You know, you're not capturing everything but but if you understand that's what it is And we can at least appreciate what the data tells us so again first market cycle This was the peak and say in daily volatility
+
+[07:37] Then it became the average during the next market cycle, and then it became the low during the next market cycle. So, again here, we're looking at a peak of around, say, $50 to $110 in one day. And you can see that was in 2014, and this peak became this...
+
+[07:59] you know average or median value um which maybe begs the question that will this end up being the lower bound for um a future market cycle maybe in the future then seeing 50 to you know 110 dollar price movements in a day will be the lower bound and it makes sense because as the price of bitcoin increases then the percentage change um
+
+[08:24] you know, the percentage change is ultimately what you care about because if it's moving by, say, $10 a day over here, then the percentage change is astronomical. But if it's moving by $10 a day when the price is, say, $15,000, then that's a very small percentage. So think about it in terms of percentage, but, you know, this is just kind of preparing you for what might be coming. You know, we've seen...
+
+[08:47] volatility of you know ten upwards of ten dollars a day during this first market cycle we saw it upwards of a hundred dollars a day during the second over a thousand dollars a day during the third maybe we'll see and or daily volatility of ten thousand dollars a day during the fourth which would ultimately help us get to that six-figure mark so then if this is so if this you know this peak becomes this average or median which becomes this low then
+
+[09:16] You know, you could argue maybe, okay, well, maybe this peak over here of around $1,000 to $2,000 a day, maybe during the next market cycle, that will be the average or the median. So if, you know, if the price of Bitcoin is, you know, $50,000 or $60,000, then $1,000 to $2,000 movements in a day doesn't seem like that much. And it wouldn't be, you know, if you're at that time, if you're purchasing Bitcoin. But think about that now. I mean, think about the price of Bitcoin now where it is.
+
+[09:46] you know it it's at um around eight thousand dollars a little you know or it uh maybe a little bit higher than that so it's around eight thousand dollars um and you know if bitcoin were to move by two thousand dollars in a day at this point i mean that'd be a 25 move um so it does go to show the time value of investing because not that this is financial advice because there's always that chance that bitcoin does not take this path but if it continues the trend that it has in the past
+
+[10:13] and it were to say go to say a six-figure bitcoin in the next two to three years and then retraced back down to say 30 to 40 maybe 50 000 um then you know accumulating that bitcoin now um uh could be a really good thing and
+
+[10:33] i mean ultimately i wouldn't suggest holding that bitcoin through through a bubble i would say if if there is a speculative bubble then you should sell at that point at least dollar cost average yourselves that's what i would do anyways um you can do whatever whatever suits your own risk tolerance but um you know i hope this elucidates kind of some of the the daily volatility in terms of um the total dollar value and again this is not the percent so the percent i looked at the percent
+
+[11:01] And it doesn't really change, and it hasn't really changed a whole lot. I mean, you can see that, I mean, you can briefly see it here. I didn't put it in this presentation. Maybe I'll make another video and go over percent changes. But the percent change does not see huge changes, especially at the average daily volatility from one cycle to another. So consider that. Just put in the back of your mind, though, that it's possible that we might be seeing
+
+[11:30] you know, $10,000 price movements in Bitcoin in a single day if, and that's a big if, the trend continues. So I hope you guys like this video. If you want to, you know, check out more and discuss these charts again, join the telegram in the description below. And I do have a Patreon channel, which is patreon.com slash into the cryptoverse, where you'll get access to a patron-only chat room.
+
+[11:58] um and uh patron only updates like risk updates and if you guys want other updates i can give those and then also subscriptions to like reports that i make like bitcoin letters which is a 21 page report that goes into a lot of these um different you know unique metrics so um i think that'll wrap it up for this video i will see you guys next time bye

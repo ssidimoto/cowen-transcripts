@@ -1,0 +1,77 @@
+---
+video_id: TtxHhTP_sHg
+title: "Cardano On-Chain"
+date: 2021-02-17
+url: https://www.youtube.com/watch?v=TtxHhTP_sHg
+duration_s: 680
+words: 2084
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "02:34 Transaction Fees"
+  - "05:05 Active Addresses"
+  - "08:32 Price vs Time"
+---
+
+## [00:00] Intro
+
+[00:00] Hey, everyone, and thanks for jumping back into the cryptoverse. Today, we're going to talk about Cardano and its native token ADA. And for the first time, we're going to be looking at some on-chain metrics. If you guys like the content, make sure you subscribe to the channel. Let's go for 125,000 subscribers. Give the video a thumbs up and also check out the Telegram channel, which you can find a link to in the description below.
+
+[00:22] in this video we're going to be looking at things like the number of active addresses the average transaction fee and more so hopefully this video is useful in understanding the markets from a slightly different perspective that we have not shown before let's go ahead and jump in so the first chart shows the number of active addresses versus time and this is on a logarithmic scale and it's because of these types of on-chain metrics as to why i really am
+
+[00:51] and remain bullish on Cardano. I mean, I was bullish at $0.02 and at $0.10, and I still remain bullish at $0.90, though obviously the risk is a lot higher today than it was just a year ago. But let's look at this and try to dig in and maybe understand a little bit more of what's going on. So the number of active addresses, and this is the number of addresses that have been moving Cardano within the last 24 hours, is going up fairly quickly.
+
+[01:20] you can see that near the peak of the last run, we, you know, we peaked at just over, say, 10 to the 4, okay, which is about 10,000. 10 to the, you know, 10 to the 2 would be 100, 1,000, 10,000. You can see we came up here to 20,000. It looks like we had a move up here. I'm not sure if this is an actual data point or maybe noise or something in the data, but around 20,000 or so was...
+
+[01:47] here in late 2017. And then we had this major move up in early 2018 if we can assume this is accurate. But regardless, it was more or less peaking around this point. What you notice though, is that the peak of the active addresses peaked before the price. We know that price peaked over here, but the number of active addresses peaked earlier on
+
+[02:12] in in in december so that is something that is interesting and maybe we could use this to our advantage this time as well if we see a definitive peak in the number of active addresses followed by a surge in the price without active addresses putting in new highs then maybe that would be some indication that okay things need to cool off for a while if we look at the average transaction fee we're basically right where we were
+
+## [02:34] Transaction Fees
+
+[02:39] Obviously, right back in January 2018, we're essentially right where we were three years ago. And if you look at the average transaction fee on a log scale, you can really see this nice W pattern that formed. And I guess this probably is just some noise in the data. Now, what's interesting is everyone's talking about the Ethereum transaction fees. If you plot the average transaction fee for ADA,
+
+[03:04] and overlay the one for ethereum you can see that the average transaction fee for eta is about two orders of magnitude lower than it is for ethereum okay but if you look at the number of daily transactions there's
+
+[03:21] you know, a couple orders of magnitude more daily transactions for Ethereum than ADA as well. But regardless, you know, right now, if you are trading and whatnot, the fees for Ethereum can get somewhat ridiculous. ADA can present a nice alternative. The main thing that ADA has to accomplish, I think, is to get people to actually build on it. You know, I'm not going to sugarcoat things on this channel. I'll just tell you my honest opinion.
+
+[03:51] ada needs to do this right i mean it needs to get more people using it and i don't i'm not saying it can't i think they're on the way to doing exactly that but until that happens there's obviously going to be a lot of uh you know fud put out about okay well is anyone actually using ada and i don't think that ada is going to overtake ethereum's market cap by any means i own more ethereum than ada again i'll keep it real with everyone but as i've always said
+
+[04:17] the narrative is what's important and people buy narratives that's what they buy they buy narratives because i guarantee you most of the people in crypto don't have a clue as to what it does or why it's useful all they care about is the is the price going up or not okay let's just be honest um so with ada people need to start using it you know i think
+
+[04:41] more and more people they need to get more developers on it i'm not saying it can't happen obviously there's news about you know cardano in in africa and some other things coming out but this is the primary obstacle that ada has and and we'll ultimately see where things take us remember i like to bet on people a lot of times charles seems like a a person to get behind um and if you if you look at say the number of daily transactions for ada
+
+## [05:05] Active Addresses
+
+[05:11] you can see it's well above its prior all-time high in terms of daily transactions back in late december of 2017. now what's interesting and this okay this just shows the price versus time what's interesting is if you plot the price of eta on a linear scale and you color code it by the number of active addresses we have so many more active addresses today than we did back over here as you can see if we scroll back
+
+[05:43] 10 to the five and we've come down recently but you know around the 10 to the five versus 10 to the four but the price is still lower than it was back then this is why i'm still bullish on ada one of the reasons is because i i think this is still trending up
+
+[06:00] and more and more you know there's more and more people are going to be using it another reason too is because bitcoin's just gone crazy at this point and barring some bitcoin capitulation hopefully there's another altcoin season where ada can make another move hopefully break a dollar a dollar 38 and higher this shows the price versus time
+
+[06:19] color coded by the number of active addresses but on a log scale so hopefully this provides another interesting perspective to see that we have more active addresses now than we did back over here but we're at a lower price hopefully with a few more weeks maybe this will change now again this is not financial advice a lot of this is contingent on bitcoin not dumping we want bitcoin not to dump if bitcoin dumps r.i.p to most of our altcoins for the short term
+
+[06:48] That's just likely what would happen, right? Price versus time color-coded by the number of daily transactions. And here it is on a log scale. Again, you can see how we have more daily transactions today than we did back over here. And we're still at a lower price. Again, another reason why I'm bullish. And this shows the number. This is an interesting one. This shows the number of daily transactions versus time color-coded by the price. You can see the price hit its highest levels after the peak.
+
+[07:18] And it's turned red now, not because it necessarily means it's the peak, but just because it's the same price that it was over here, which was the peak. If these put in, if the price were to go to, say, $2, it will then shift the entire color code and make these not as dark. So the peak for ADA last time, at least for our future local peak, not necessarily global peak, but it would be the short-term global peak at the very least.
+
+[07:47] after you know one indication could be after we see the number of daily transactions peak and then if we see the price of a to go up while the daily transactions have actually gone down maybe that would be an indication that the local top and the new global top is in and you can see right now the daily transactions are still going up but
+
+[08:06] If we end up not putting in higher numbers, and then let's say over the next month or so, this starts to come back down while the price goes up to say $2 or $3, that might be an indication that things are going to cool off for a while before ultimately, hopefully continuing on up later in the cycle. If this continues to push up, if we continue pushing up on the number of daily transactions, then maybe that would be an indication that we're just kicking the can down the road and we have nothing but time.
+
+## [08:32] Price vs Time
+
+[08:33] This is an interesting chart. This is not on-chain data. This is the price versus time color-coded by the ADA Bitcoin valuation. You can see that even though we're at levels that we were at the end of 2017, early 2018, we're still nowhere close to the ADA Bitcoin valuation that we reached back then. In fact, we're at ADA Bitcoin valuations that we were at over here.
+
+[08:56] isn't that interesting like back in the end of 2019 early or the end of 2018 early 2019 we're essentially at the same bitcoin valuation that we were that we were at way back over here um in this in this region like in this yellow yellow region so maybe here maybe some here we're nowhere close to these up here so my question is again i say this a lot it's kind of a joke but it's not really
+
+[09:21] Did you buy ADA in Texas, if this is the map of the United States? Did you buy it in Florida, maybe the Carolinas? Or are you FOMOing in in Maine and hoping for the best? We show these charts, but none of this stuff is meant to get people to FOMO in. I'm very bullish on ADA because, as you guys know, I was buying it when it was a few pennies. And I would very much benefit if it continued to trend much higher.
+
+[09:49] FOMOing in at 90 cents is obviously riskier than buying over here in Texas and in Florida. Where were you buying? Were you buying in Texas, Florida? Maybe you were buying in California or Maine. You can see if you were not Maine, Washington. And if you're buying in Washington, it obviously took a long time to regain your investment. I hope we continue up.
+
+[10:18] into canada maybe we'll go into nova scotia the the thing is is you have to take risk into consideration so if you are coming in now i would say just be cautious because the market is getting overheated and with bitcoin where it is now assuming it doesn't have absolutely capitulate we might see another ada run but just make sure you manage your risk appropriately it was all fun and games over here because i was just aggressively accumulating as you guys know
+
+[10:41] uh things are getting crazy now there's no way to know how high things will go i hope hopefully a few bucks we'll see what happens uh none of this is financial advice of course if you guys like the content make sure you subscribe to the channel give the video a thumbs up we also have the premium list into the cryptoverse.com if you want a link to the altcoin season cell check out the description below as long as you don't cancel you can lock in the lower rate you get access to the weekly reports the weekly videos the risk dashboard the telegram alerts channel the telegram chat room the um
+
+[11:10] the trading view indicators and more so check it out lock in the low rate that'll wrap it up for the video i hope you guys enjoyed it let's see where cardano takes this see you next time bye

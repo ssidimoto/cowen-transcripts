@@ -1,0 +1,83 @@
+---
+video_id: ym5cTOI1Oxc
+title: "Ethereum rallies above $1700! Let's look at theoretical limits!"
+date: 2021-02-05
+url: https://www.youtube.com/watch?v=ym5cTOI1Oxc
+duration_s: 709
+words: 2297
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Ethereum market overview"
+  - "00:38 Bitcoin trend analysis"
+  - "02:17 Ethereum price projections"
+  - "04:41 Eth/Btc valuation outlook"
+  - "07:11 Long-term cycle projections"
+  - "09:20 Risk management and updates"
+---
+
+## [00:00] Ethereum market overview
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today we're going to talk about Ethereum and the fact that it's blasted past $1,700 and it's on its way to $1,800 per Ethereum. If you guys like the content, please subscribe to the channel. Make sure you hit that subscribe button. Give the video a thumbs up. Also check out the Telegram channel, which you can find a link to in the description below. Let's go ahead and jump in. So it's probably time for a systematic review of where we are. So let's buckle up. Let's stay level-headed here.
+
+## [00:38] Bitcoin trend analysis
+
+[00:29] Don't let it go to your head. It's not the house's money. It's not the house's money. It's your money. Make sure you're responsible with it. So we have our Ethereum mountain range, and we're obviously in the middle of printing our fifth peak. And we don't know how high this will ultimately take us. It's in a very exciting time. We have no idea how high it will take us. One of the things we can do is look at the extension from the 20-week. We've done this many times. You might say, well, why do we do this?
+
+[00:58] Well, let's go look at Bitcoin. Again, if you're new to the channel, this is very helpful in figuring out where you may be in terms of in the middle of a rally. So what we're going to do with Bitcoin, we'll first put on our bull market support ban. Let's just throw on the regression ban just for the hell of it. Then we're going to go the log of the price divided by the 20 week moving average. And we don't expect this trend to hold forever, but more or less, you can see that each cycle.
+
+[01:22] the extension from the 20-week is less and less. And the reason is because we're experiencing diminishing volatility from one market cycle to another. Now, we do know that this trend will ultimately break, as we've said before, because, again, this is the log of the price divided by the 20-week SMA. And if the price were ever equal to the 20-week, then that would give you the log of 1, which is 0, the natural log of 1, which is 0. And if you extend this out far enough,
+
+[01:53] If we go to zero, then eventually the trend line would ultimately trend below it, which doesn't make a whole lot of sense because by that point it would mean that the price of Bitcoin is always below its 20-week moving average, which does not make sense. So we will break through it at some point. The question is, are we going to break through it here and then go on some new trend? Or is Bitcoin going to get rejected back down and then continue on something like that?
+
+## [02:17] Ethereum price projections
+
+[02:17] so with ethereum though how does this play out well we don't really have a whole lot of data to look at but if we were to draw something like this and speculate that extension from the 20 week is going to continue to decrease like it is like it did for bitcoin on the weekly time frame we can look at this point and say well you know if we were to get there let's say by the beginning of march what would it correspond to and you can see it correspond to 1.14 so
+
+[02:41] What is the 20-week moving average right now for Ethereum? It's 737.26. So if we took the log of the price divided by 727.36 and set it equal to 1.14 and solve for the price, then that would give us 22.74. So if Ethereum were to go to 22.74 basically tomorrow, then we'd be looking at it coming up to the top.
+
+[03:09] this point here however time is on our side what does that mean well remember it's a function of the 20-week moving average and the 20-week moving average is moving up you know 50 bucks a week at this point maybe even more let's let's look closely to get an idea as to how much it's going to be moving up this coming this coming weekly close if we go back 20 weeks
+
+[03:32] we can see that the price 20 weeks ago was approximately $361. If we were to replace it with the valuation right now of $17.51, let's see what that looks like. So $17.51 minus $3.60, and let's divide by 12 because it would be corresponding to 1 20th of the contribution. We would expect the 20-week moving average to go up by about $70 or so. It depends on exactly what the closing price is. So if Ethereum does not peak,
+
+[04:02] If suppose Ethereum does not have a blow-off peak for, let's say, four weeks. Let's say four weeks. And by the time that gets here, the 20-week moving average could be $280 higher than it currently is. Well, currently, it's at $737. So if it were to go up another $300, we'd be looking at $1,037. Let's just round it off to $1,000 or so.
+
+[04:26] If the log of the price divided by the future 20-week moving average, which might be $1,000, is equal to that level of 1.14, where would it put us? It would put Ethereum at a valuation of 3126. Does this make sense? Well, where would that put us on the Ether Bitcoin valuation? We've looked extensively at the symmetry here, at basically building this out. We had, and let's look at the weekly time frame.
+
+## [04:41] Eth/Btc valuation outlook
+
+[04:57] So you can see over here, we had this bottom and then a double bottom. If you're into traditional TA, we had this bottom here and this bottom as well. This was our, we had a top in this region and then a top right here at the same level. Okay. This is where we dumped below. This is where we came back up to. There's a lot of structure so far, but what happens when we get past this point for the Ethereum Bitcoin valuation? Well,
+
+[05:25] On this chart, it's more like the, you know, clear skies, it would seem. It seems to be more akin to clear skies. And that could theoretically take us up to a valuation of .085. Now, this is not financial advice, and I don't know if we're going to make it to .085 in the short term or not. But if we did, what would that correspond to? Well, what we need to do is we need to go to .085.
+
+[05:49] times the valuation of bitcoin but we don't know what the valuation of bitcoin is going to be in four weeks but let's suppose let's just say that it's 38 100 because that's basically what the price is right now that would also correspond to just over a three thousand dollar ethereum so if ethereum were to make it to this level and the price of bitcoin remained invariant and we saw ether against bitcoin do something like this
+
+[06:16] come up to this point before having a significant correction, then it would correspond to just over a $3,000 Ethereum. Coincidentally, if it were to take Ethereum, say, three or four more weeks to get up to the peak here, to this peak line down, and again, we could go past it. We might not make it to it. We're just trying to extrapolate on two data points, which is very difficult to do. But if we did,
+
+[06:41] it would also correspond to approximately $3,000 if it took another four weeks. If it doesn't take four weeks, then it might be lower. If it takes longer than four weeks, then it could be a lot higher and still respect this macro level trend lying down. So there are...
+
+## [07:11] Long-term cycle projections
+
+[06:58] a lot of indications that while there is no guarantee that we make it to a three thousand dollar ethereum in the short term there are a lot of converging indicators that make it seem like it is possible and we like to talk about what's possible what's theoretically possible and what's a little bit too far out there you know throwing around numbers like like you know ten thousand dollar ethereum in a month again i agree that ethereum can make it to ten thousand dollars eventually
+
+[07:26] i think making it to ten thousand dollars very soon is not likely but if we were to pull up the regression rainbow here one of the things we note for bitcoin if you look at if you look at bitcoin's regression rainbow um so let's pull that up and hide the regression band one of the things you can note is that we tend to fall down a few log lines two and a half to be exact for bitcoin from peak
+
+[07:54] to peak and so far it also corresponded to there as well so the question becomes well ethereum likely will not be able to hit this regression band again just like bitcoin has not been able to hit the the top regression band and and even it hasn't hit this regression band that it hit two cycles ago and so far it hasn't hit this one and for bitcoin to hit this one it would need to go to 100 over 100k
+
+[08:19] very quickly. Otherwise, if it takes it, you know, if it takes it a year or more to get there, then this regression band is going to be even a lot higher, probably over 200k by that point. So if we were to suppose that Ethereum were to drop down a couple of regression lines, which we don't know exactly where it would drop down. And I'm not even saying this is the end of the market cycle. This could be something akin to this, where you see it come up to a peak, cool off for a while and go up to a higher peak. Or it could be something akin to this. We simply do not know exactly how this cycle will play out.
+
+[08:49] But if it were to come up to this level, which is what we've been talking about, the top of that band, it currently is around $2,800. By the time we get there, it too could also be converged to around $3,000 or so. If we were to go up to the top of the next one, which would be very overextended, and it would be hard for me seeing Ethereum go too much further past that point, theoretically speaking, that would correspond to a $5,000 Ethereum in the short term.
+
+## [09:20] Risk management and updates
+
+[09:18] We'll take it one step at a time. These are crazy times. I hope you guys are managing your positions responsibly. One of the things I don't want people to do is to just think that things will go up like this forever. I've lived through this market many times. A lot of the people watching have lived through these types of market conditions many times. It's all fun and games until one day you wake up and your entire portfolio is down 50%. And it does not recover in the short term. It might recover. It probably would recover eventually. Well, it depends on what's in your portfolio. But be responsible.
+
+[09:48] be responsible uh for me the the time to buy ethereum has come and gone long ago if you follow the channel for a long enough period of time you know we were aggressively accumulating in this range we said the accumulation phase of a lifetime for for ethereum here who watched that video when it came back into it we said the reaccumulation phase of a lifetime who watched that video here we are right now
+
+[10:12] if you're if you're still putting it in if you're still putting money in you're essentially treating it like a casino not as an investment um but maybe that's okay i mean for you if that's what you want to do then that's your that's your goal for me i'm more of a longer term investor type and i like to at some point cut off the buys in fact i was buying it up until around this level
+
+[10:33] okay i was buying it up until the end of december as i told you guys right remember remember the end of december we said this so many times look at how far we've come in just over a month look at where we are so hopefully people have have been able to you know do very well during this time and we are going to continue to follow ethereum every step of the way make sure you subscribe if you want access to the premium content
+
+[11:01] remember to check out my website into the cryptoverse.com we are having a sale an altcoin season sale if you want to link to that go to the description below the description below will have a sale price okay if you follow the link to the sale you can lock in the lower rate you'll be able to hopefully get a better understanding of what's going on now and then in the future be even more prepared for these types of bubbles if you find yourself having come in a lot later than you would have liked
+
+[11:31] So check it out. You get access to weekly premium reports, weekly premium videos, a Telegram alerts channel, a Telegram chat room, a risk dashboard, which is what I used to trade these macro moves in the market, as well as a whole lot of other stuff. Make sure you subscribe, give the video a thumbs up. Thank you for tuning in. I'll see you next time. Bye.

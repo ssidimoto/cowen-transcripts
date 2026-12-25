@@ -1,0 +1,66 @@
+---
+video_id: kHC5XpxCdCc
+title: "Bitcoin: The beauty of mathematics (Part 6)"
+date: 2020-12-01
+url: https://www.youtube.com/watch?v=kHC5XpxCdCc
+duration_s: 677
+words: 2204
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and the beauty of mathematics part six so if you're new to the channel on the first of the month we do this type of video where we looked at the total cryptocurrency market capitalization i know it's called bitcoin but we're actually looking at the total cryptocurrency market capitalization as a function of time
+
+[00:23] and putting on our fair value logarithmic regression fit. However, this includes all data, not non-bubble data, not bubble data. It literally includes every single closing.
+
+[00:33] price or closing market cap, I should say, for the entire cryptocurrency asset class for the last decade, going all the way back to 2010. And the fair value line you get is this red line that's basically cutting through the data. So this is what we would consider to be our fair value, or it's what I would consider to be our fair value. Now, if you guys like the content...
+
+[00:53] make sure you subscribe to the channel so that you can see future videos on the first of the month. We also do videos every single day, but to see these in the future on the first of the month, make sure you subscribe and turn on notifications. And we also have the Telegram channel, which you can find a link to in the description below. Let's go ahead and jump in. So we have our fair value.
+
+[01:14] logarithmic regression fit, and it includes all data. And then we have two bounds, we have the green, the lower bound here, and then the upper bound and recognizing that when we were above this upper green band, it's basically like the party's over mode, it's going to be coming to an end shortly, you know, a couple months, a few months at most, and we're likely coming back down. And so that's the purpose of the upper green band. And then the lower green band is just more or less to show our lower bound.
+
+[01:43] Now, one thing we could do is we could apply a shift to the lower bound curve like so and get an actually better fit to the lower bound region. So let me know what you guys think if you like. I just fundamentally shifted both curves like that.
+
+[02:01] So now the lower bound curve more or less lines up better with the data. You can see it goes slightly below it down here. But this market cycle accumulation phase is right on the bottom of it. This one's on the bottom of it. And then this one too in March came down to the bottom of that lower regression line. So let me know what you guys think of that. And then I also shifted the higher one.
+
+[02:24] the upper band a little bit higher because I often talk about, you know, how they're getting closer and closer to the line, but I figured if we shift it up, it can become more apparent the distance to the line here is much further than here, which is much further than here. This one, we don't even go above it. I mean, I basically just fit it or set it so that it would be at the top of this one to give you an appreciation of where it is with respect to this cycle and then this one. So we can see the returns are diminishing like we've talked about several times on the channel.
+
+[02:53] Now, one of the things that's important is to recognize what is the current under or overvaluation of the market. So as of December 1st, 2020, the entire asset class, as noted by the fair valuation, is overvalued.
+
+[03:14] by 26%. Now, some people might not want to hear that. But, you know, of course, I never heard anyone complain when it was undervalued for the last six months or so. Actually, last month, it was overvalued by 2%. This month, it appears to be overvalued by 26%. However, we can spend a long time in overvaluation territory, going up several hundred or several thousand percent. So I don't think that just because we're overvalued 26% means the show's over.
+
+[03:43] continue to rally up much higher for all we know but i just want to want you guys to know that in the past when we were you know when we're down here doing these videos we were undervalued by a lot more 30 40 we did those videos people were excited now we're overvalued by 26 so it doesn't mean it doesn't mean that we have to come back down here as you can see we've come up several times way past this fair valuation line but it's just something to keep in the back of your head so that in the future
+
+[04:12] If you find ourselves ever back in the undervaluation region, hopefully it'll help people see it for the opportunity that it is. If we take the price, the closing price, and divide it by the fair value line, this is what you get. If we take the percent difference, I should say. And you can see the general move all the way down to around 40%, around 40% or so, maybe a little bit less, meaning it's 60% undervalued.
+
+[04:39] all the way up to 2,000%, back down to around 60% or 40% undervalued, back up to less than 2,000%, then back down to the same region, around 50% undervalued, then back up to just over 1,000%, back down to around 50% undervalued, and then back up. So one of the nice things is we can draw on our macroscopic
+
+[05:01] downtrend, which helps us identify the diminishing returns of the cryptocurrency asset class. We can also look at the general undervaluation regime. Anything less than 100%, 100% represents fair value. So if it's 100%, it means it's exactly on the red line. So then we have our upper band. One of the things I wanted to highlight, which is what we showed in the last video, is there do appear to be similarities between this cycle and not the last cycle, but the cycle before. We came down to the red,
+
+[05:31] We had a short-term bubble. This one was a lot quicker than the one in 2019. It took us to 14k. You can see this one was quicker. This one was more extended back down to the yellow, back up to slight overvaluation territory to the green, back down to the purple.
+
+[05:47] so in march 2020 we also had something similar back over here and then back up now this does not always mean the price has to go down or does not mean the market capitalization is going down but how could that be well the reason it doesn't always mean the market capitalization is going down is because we're comparing the price or the market capitalization to a monotonically increasing function and if it's moving up then in order for the price to just stay at the fair value the price has to move up too if it moves up slower than the monotonically increasing function
+
+[06:17] then we would see this go down, okay? So just because this is going down does not always mean the market cap is going down, but a lot of times it means that, or it just means the market cap is going up, but it's not going up quicker than the actual fair value logarithmic regression band. Now, one thing we have to realize about this potential pattern is after this purple move, that's when it started to soar.
+
+[06:41] And in the same manner that the 2011 to 2012 short-term bubble, right, it was very quick. This one was extended. Then this move was extremely quick, right, happening over just a few months. You can see if we are repeating, this one is not nearly as quick. And we would expect this because we know the time, right, we're not going to see a cycle that comes...
+
+[07:04] This one was from 2011 to 2013. It was essentially only two years. And I don't think we're going to go from, I mean, we already know that we're not going from peak to peak in two years because that would have implied we already got there, which we haven't. So we can already see that this market cycle is well longer than this one. And of course, you guys know me. I contend that this cycle will also be longer than this one. However, I do understand that's a point of contention.
+
+[07:31] Let's just see what happens, okay? We can argue about it all day long. We'll see what happens and see how things turn out. I think this one will be longer than this one in the same manner that this one was longer than this one, but we'll see how things play out. Now, one thing that we need to recognize, too, is that in hindsight, we could come to realize that maybe this yellow circle should actually be down here, and that the purple one, you know, maybe it's went red, blue, yellow, green, purple, red, blue, yellow, or...
+
+[07:58] the yellow i guess i i shifted the yellow over i should have put the yellow in here green and then maybe purples all the way back down here um or maybe yellows here and then the green ones over here uh of course it's just a silly pattern that doesn't have to repeat or anything like that i just did do a good job of shifting these when i made the presentation but
+
+[08:16] I was meaning to put the green one over here. And then supposing that maybe we go back down to the purple and then it's even a larger pattern than this one than we may have otherwise assumed. So keep that in mind. Again, if it does go back down here, it doesn't mean that the market cap has to completely tank, although it could, it doesn't mean it can't.
+
+[08:36] It could just mean that cryptocurrency goes sideways for a few months. And if it were to go sideways for a few months compared to a monotonically increasing function, then we would slowly come back down to the fair value and then ultimately become undervalued because we're lagging behind where it should be. And we can identify these local tops and identify these general, what I would consider to be extending cycles, lengthening cycles, one, two, three.
+
+[09:05] speculating that the next peak could be in a few years. If we were to take this as where we're going to be overvalued, so if we're overvalued by approximately 800% in a few years, and we look back over here and see that in a few years, the fair value would be approximately $1 trillion, maybe just over $1 trillion, then that could lead us going up to around a $10 trillion market cap.
+
+[09:34] plus or minus a few trillion, right? We can't, we don't really know exactly where it's going to go. I would say 10 trillion plus or minus 3 trillion or so. And of course, I know all of us, every time we go to sleep at night, it's hard for us to sleep because we just think about what's a few trillion among friends. Let me know what you guys think of the content. If you guys like this series, we do it the first of the month, so you can expect it the first of the month just to get an update, to tune in. Are we undervalued? Are we overvalued? Where are we in the grand scheme?
+
+[10:02] of the cryptocurrency asset class market cycle and the total market capitalization so again if you guys like the content please subscribe to the channel so you don't miss future videos give the video a thumbs up we also do have a black friday deal going on for the premium list if you want to subscribe to the premium list you can sign up for a few more days a little less than a week or so probably
+
+[10:28] and you can get access to you can lock in the lower rates make sure you sign up in the next week you'll get access to weekly premium reports weekly videos a risk dashboard which is what i used to trade the market a telegram alerts channel a telegram chat room trading view indicators a dynamic dca selling dashboard you get access to a whole lot of stuff
+
+[10:49] So check it out, and if you sign up, I'll see you guys in there. So at the very least, subscribe to the channel. We also have a Telegram channel you can check out in the description below. We are getting closer to 10,000 people in that channel. I think we're currently at around 9,500 or so. So if you want to join a chat room during these crazy times, check out the Telegram channel and subscribe to the YouTube channel. Thought I'd wrap it up for the video. I hope you guys enjoyed it, and I'll see you next time. Bye.

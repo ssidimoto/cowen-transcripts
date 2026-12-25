@@ -1,0 +1,116 @@
+---
+video_id: UAtsWlei3gQ
+title: "Bitcoin: Price corrections to the 20 week moving average"
+date: 2020-08-20
+url: https://www.youtube.com/watch?v=UAtsWlei3gQ
+duration_s: 1173
+words: 3687
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:05 What we are looking at"
+  - "02:30 The script"
+  - "08:20 The analysis"
+  - "13:50 Natural log"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and we're going to be looking at the moves that bitcoin did during the last bull market to try to get a better understanding of where we may see short-term corrections during what's possibly the current bull market so if you guys like the content we we you know instead of looking at a lot of traditional ta
+
+[00:22] I mainly look at stuff from a more quantitative finance, data science approach. So if you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also please check out the Telegram channel, which you can find a link to in the description below. Now, one of the things we've mentioned many times is the corrections that we saw down to the 20-week moving average. But, and I should also mention that we've investigated that in the last market cycle.
+
+[00:49] the 20-week moving average was often held as support. And it was once the 20-week moving average broke with these weekly candles that the bear market blues really kicked in. So what we're going to be looking at now is instead of looking at these percent moves to the downside, we're going to look at how high above the 20-week moving average we were before these corrections took place.
+
+## [01:05] What we are looking at
+
+[01:17] to try to get us a better idea of what we might expect as local tops during a theoretical future bull market. Whether we're in one now obviously remains to be seen because we haven't even tested the 20-week moving average one time since we got above it. So we don't know yet, but let's suppose that we did. Let's take measured moves from the 20-week.
+
+[01:43] up to the local high before it corrected down to the 20 week. So you can see this one was about a 61% difference. This one here was also, this was around a 60%, maybe 55 to 60%. This one was not quite as much, maybe around 40 to 50%. There was one here too, but let's just keep going. This one was around 85, you know, 85, 90%, something like that. This one was around 85%.
+
+[02:12] but the last one you know the last major one if you go to the peak uh you know it was around almost 200 okay so it does it did stick out a little bit from the other ones so let's go ahead and remove these now what we're going to do is i quickly just wrote a little um pine script uh so we're basically looking at the price so the closing price
+
+## [02:30] The script
+
+[02:37] divided by the 20-week moving average okay so this is the closing price divided by the 20-week now if we draw a line at one so so one if i mean if we're dividing the closing price by the 20-week moving average then one would basically mean that you know the closing price is at the 20-week moving average okay so now let's draw a line across at one so you can you can see um where it is so anything right anything below
+
+[03:04] this yellow line means that the price is but the closing price is below the 20-week moving average so you can see right during this last bull market here we were we really didn't go below the 20-week moving average you can see that we were always uh essentially above it now there were wicks i know there were wicks below the 20 week but more or less you know we were above it during that time frame
+
+[03:29] So let's kind of partition that off so you can see it. So it started around October of 2015, so from that point to this point when we broke it. So that was essentially encapsulating our last bull market. The one before that was a little bit more chaotic because we had two major blow-off peaks, and you can actually see we did come below the 20-week for a very brief period of time. But in general,
+
+[03:59] if we take a, you know, once we got above the 20-week here, so let's go down here, and let's draw, say, a line when we got above the 20-week up, and then we're going to draw another one once we broke it, and then the bear market was in full effect. So yeah, I recognize that there was a slight dip below it in this one, but for the most part, right, for the most part, and this was after a blow-off peak here, but for the most part, you can see that this was, you know, this was that bull market, and let's make it a different color. So let's make that one blue,
+
+[04:30] And this one blue. So now you can see that this was the bull market, right? This was the bear. This was the bull market. This was the bear. And you can see that during the bear, we're below the 20-week moving average. So here, if we draw one more from when Bitcoin crossed the 20-week right there and go down and then draw that line up, and let's make that a different color too.
+
+[04:59] This was the first bear market. This was the second. This was the third, essentially. So if we measure the bear markets by the amount of time they were essentially below the 20-week without immediately correcting, and I get it's a little bit of a hand-wavy thing, you can see that the first one was around 147 days. The second bear market, according to this metric, was approximately 595 days.
+
+[05:28] And then this one, assuming that we are now above it and are going to hold it, has been about 826 days. And the reason we don't include these intermediate frames or intermediate phases where we went above it because we ultimately did not hold it as support. The only one that I'm really neglecting is this one. And that's because we essentially moved below the 20 week and then we moved right back above it and then went on to another paradigm shift in the price of Bitcoin.
+
+[05:58] um so with that said let me go ahead and delete this now the idea is okay if we're gonna see another bull market right let's go ahead and draw yet another line and we're gonna draw it here supposing that this is the start of a new bull market okay so let's suppose that it is we're gonna color code it a different color as well
+
+[06:20] Now we have the bear market. So we have 147 days, 595 days. If we hold the 20 week as support, this one will be 826 days. Okay. Now let's look at the bull market. So this, and we're defining the bull market from the 20 week being held as support. We're just neglecting this one time where it came below. So the first one, 784 days. And then the second one.
+
+[06:47] 847 days so about about a hundred or not even about a hundred maybe about 60 70 days longer but the difference right is you know the bull market was slightly longer as measured by this metric
+
+[07:01] But it was the bear markets that were really, you know, they were the ones that were really increasing. And you can see that this bear market has been substantially longer than the previous two. And we don't even know if the bear market's over. I mean, I think there's a good chance that it is, right? I think there's a good chance that we hold the 20-week and Bitcoin continues on up its merry way to its next paradigm shift. And if it is, then we'll look back and say, okay, this was the start of the bull market, right? And we might have...
+
+[07:24] these, you know, you can see these peaks that continue to more or less get higher and higher with some lower in between. And if we take out, which is where I think we're going to be, let's just take out a measured move and say, okay, well, what if we go, you know, 900 days out? So if we go 900 days out, which is approximately just adding another 50 or 60 days onto the last one from that point, then it puts us, right, Q4 of 2022.
+
+[07:53] And this is basically what I've said before. This is the earliest I could see the next blow-off peak happening would be the fourth quarter of 2022. I think that makes a lot of sense. I think that it's more likely to be in 2023. I think there's a good chance this will be extended even longer. But we'll see. Of course, we'll see. Now, the thing is, is if you look at this, let me go ahead and remove all the dates. The interesting thing, right, is, well, first, let's draw a trend line. We like to draw these.
+
+## [08:20] The analysis
+
+[08:23] you know, these macro level trend lines. And let's start from this peak here, and then just kind of draw it up. I don't think this is very meaningful in any way. And the reason I don't, and I'm just showing you why I don't, is because if you extend it, you know, if you connect those three peaks anyways, the last three, and you extend it,
+
+[08:42] you know eventually it's going to get to one right and once it gets to one it means the price never goes above the 20 week so this type of projection right just doesn't make a whole lot of sense and one of the reasons right is we've looked at the the decreasing volatility of bitcoin and we expect it to be fairly volatile for you know another one to two decades right i mean not as volatile as it has been uh but it'll i mean there is definitely some volatility there so i don't think it's fair
+
+[09:08] to to draw a line like a macro level trend line to ultimately say that okay eventually it's it's going to come back down to this region because if you look at the last cycle we noted that each peak not all of them but a lot of them they subsequently got higher and higher until the last one which broke through the 20 week and then continued on okay so uh what i think is more revealing is to let's say let's draw a rectangle
+
+[09:33] and this time we're just going to look at where it tended in the last market cycle where it tended to be um to be the local peak and let's color code this uh green okay so here it is um now you can see that you know there were plenty of times down here and even in the first cycle too that when bitcoin was overvalued by about you know you can see it was about 1.7 1.8 over the 20-week moving average
+
+[10:04] it was a place of correction in general. And you can see over here in 2019, it was also around that level of about 1.8. You can see we had similar drawbacks in the last cycle, a similar one in 2012. So if we see the price, right, get up to an overvaluation of 1.8, it could signify a short-term correction is going to be underway. And in the last cycle,
+
+[10:31] It took us a long time to get to the point where we were more than 2x over the price. So if it's over 2, then that means the price, the instantaneous price, was actually twice what the 20-week moving average was. So what I would do is look at this and recognize that in the last cycle and in some of the cycles before, there were a lot of peaks.
+
+[10:56] uh between the 20-week moving average and the price that were around 1.4 up to you know 1.8 or so in the last cycle we only had two that were higher than 1.8 with this one here in in the summer of 2017 right before we i mean a lot of people remember that correction and then the final one which was overvalued by almost 3x okay i don't think that during this cycle it will be overvalued by 3x compared to the 20-week moving average and maybe overvalued isn't the right word to use there
+
+[11:25] But, you know, I just want to show that this could be, you know, yet another tool in our toolbox that we can use to say, okay, you know, we have our risk metric, of course, but is there a way that we can look to see, okay, well, you know, given historical data, if the price is, say, you know, point, you know, like, let's say 80% or something above its 20-week,
+
+[11:51] then we know that we're getting we're probably getting close to a point if it hasn't already corrected that it is going to see at least a short-term correction and that potentially the immediate support would be at the 20-week moving average now i'm going to show you guys one more thing but i want to remind you that if you guys like access to the type of content i produce you should check out the premium list at into the cryptoverse.com you get access to six different things a lot of stuff you get access to an alert channel
+
+[12:16] okay the alerts channel i think is probably the thing that people like the most because it i i generally do daily updates there and i talk about a lot of markets not just crypto it's mainly crypto uh but check that out i also talk about a little bit about some some coins there that i don't talk about on the youtube channel so please check it out uh you also get access access to the private telegram chat room a premium weekly video a weekly report that goes with that video
+
+[12:44] risk dashboard that I use to make my long-term positional trades in the market
+
+[12:49] and then the strategies dashboard where you can learn how to different strategies for dcaing out of the market dynamically so this is what i use a lot of different tools into the cryptoverse.com the prices will be going up in either this month or next month so if you want to get grandfathered in at the lower prices i would encourage you to go ahead and sign up if you've been waiting to do it and you can pay with crypto if you prefer instead of paying with fiat you can pay with crypto and pay for six to twelve months
+
+[13:14] and get a 15 discount uh for paying for 12 months and then something a little bit less for paying for six so check out you can also check out patreon.com into the cryptovers if you would prefer to sign up there now let's go back into the chart now we showed right that this trend line doesn't really make a whole lot of sense right because it ultimately is is going to you know predict that the price does not go above its 20-week moving average if we just extend it out
+
+## [13:50] Natural log
+
+[13:44] sometime in 2023 from then on out right and this doesn't make a whole lot of sense uh but maybe maybe we can get a little bit more insight so what we're going to do is we're going to add on the log the natural log of the price divided by the 20 week okay so let's go ahead and move that up okay so you can see this one now if it's zero so the natural log of anything under one right would be a negative number
+
+[14:12] so the natural log of one is zero so the natural log of the closing price divided by the 20-week if that is one then the natural log of it would be zero meaning anything below zero means that the price the closing price is less than the 20-week moving average so again you can identify your bear markets right the bear markets are the ones that extend have these long-term moves that are below the 20-week moving average right so you can see them as they extend and then what we want to see
+
+[14:40] is the bear market form right where we are above the 20-week moving average for an extended period of time now here if you draw a trend line maybe it's a little bit more useful i mean eventually i mean at the same time it's just a line on a chart but you can see that these four peaks do line up nicely if we extend it out um for you know if we extend it all the way out i mean you can see this first p second p third p fourth p let's line it up a little bit better better
+
+[15:10] And then we extend it all the way out. And let's say it goes out to, you know, it's going to go out to, say, 2027 by the time it gets down to zero, which means the price is essentially at the 20-week. And again, once we get out to that point, it's not that it wouldn't go above it. It's just that maybe this longer-term trim will be broken. So there is a chance, right, that, you know, maybe during this cycle, you know, we slowly build up.
+
+[15:36] But maybe ultimately, you know, this is going to be the, you know, those local tops. And it doesn't mean, right, that at the very end we might have a blow-off top and then we come back down. But I will at least be looking at this trend line. I'm not necessarily going to make too many trades against it, but just to show you that there is a macro-level trend line spanning, you know, 10 years that does seem to encompass the four major peaks, right? Those four peaks being...
+
+[16:04] um let's go ahead and remove this one now uh those four peaks being you know this first one here this one this one and then this one so we're just measuring the lot the natural log of the price divided by the 20 week where the price divided by the 20 week is in parentheses there so um maybe it'll be useful maybe not but we can we can draw the you know our trusty rectangle right which takes us up from the 20 week up to these you know these uh areas where we saw these corrections
+
+[16:34] Okay. And you can know, right, that it does seem like, you know, in this area, there is a general high risk of seeing a short-term correction, right? So you can see in this region here in the first cycle, this one, I mean, these didn't all, you know, they didn't make it all the way up. Let's, instead of drawing it from the bottom, let's draw it. Let me delete this. So we're going to grab the rectangle and then draw it up to where we see the bottoms of those peaks. So essentially in that region there.
+
+[17:05] so you can see you know this was a peak here a peak this peak again another one another one another one these are all before these short-term corrections um and then we had this one in 2019 so right i mean it's possible that if we you know for me like if you know if we if you see us come up here in the short term right which what would make us get up there well i mean we know that the 20-week moving average is currently at 94.35 so to get up to that point
+
+[17:34] We're talking about maybe a $15,000, $16,000 Bitcoin in the short term. But remember, the 20-week moving average at present time is going up. We know it's going up because the price is going up. And so the slope is going to be changing as long as the price is higher than what it currently is. It's going to be changing from wherever it is to more positive. Or I should say, further away from zero.
+
+[18:03] Well, I guess that's not entirely true. I mean, you know, the slope could just stay the same, right, depending on exactly what the price does and the nature of the price movements during those 20 weeks, right? But what I mean to say is as long as the price is above the 20 week at this point, right, the 20 week is going to continue going up, okay? This is what I mean to say. So...
+
+[18:27] What that would look like, right, is if you see, you know, if you see the price kind of come back up into this region, then it might mean there's like a $16,000 Bitcoin in the short term. If it happens in, say, four months, maybe that means it's a $20,000 Bitcoin, right? Because maybe at that time, the 20-week moving average will be $11,000 or $12,000. So I hope this is making sense. I just wanted to introduce this, you know, looking at it in a little bit of a different way.
+
+[18:54] Let me know what you guys think about it. I'm probably going to be adding this indicator to the risk dashboard for the premium subscribers. So if you're a premium subscriber, make sure you check it out because I probably won't be adding that on. So let me know what you guys think, if you guys enjoyed the show, what you think about looking at analysis in a not-so-traditional way.
+
+[19:17] Yeah, give me your thoughts. Make sure you subscribe to the channel, give the video a thumbs up. Also, check out the premium list at intothecryptoverse.com if you want access to exclusive content that you won't find on the public channel. I think that'll wrap it up. See you next time. Bye.

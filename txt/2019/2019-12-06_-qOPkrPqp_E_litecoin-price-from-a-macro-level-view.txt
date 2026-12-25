@@ -1,0 +1,66 @@
+---
+video_id: -qOPkrPqp_E
+title: "Litecoin: Price from a macro-level view"
+date: 2019-12-06
+url: https://www.youtube.com/watch?v=-qOPkrPqp_E
+duration_s: 756
+words: 2113
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] Hey guys, thanks for jumping back into the cryptoverse. Today we're going to go over Litecoin. If you guys like this content, please subscribe to the channel and turn your notifications on. Also, please check out my Telegram, Discord, and Twitter accounts, which are linked in the description below. So we're basically just going to kind of complete this analysis where we look at the time derivative of the 50-week moving average.
+
+[00:24] And I can still do this with some more coins, but I definitely wanted to do it with Bitcoin, Litecoin, and Ethereum. And this is the last in that series of three. So first of all, this is the price of Litecoin, and we're looking at the number of days it's been around on the x-axis. And I'm sure many of you guys recognize this. We're going to go ahead and add in the 50-week moving average. Note that this is a logarithmic scale, so 10 to the 0 is 1, 10 to the 1 is 10, 10 to the 2 is 100.
+
+[00:54] So this would be 200, 300, and then this is around 385, if you remember where the peak was. So what we're going to do is, one of the things we've noted in prior videos is how the time derivative of the 50-week moving average has been, you know, once it kind of gets above zero for Bitcoin, it more or less stays there for, you know, the entirety of the next market cycle. So for Litecoin,
+
+[01:24] If we show on this right axis over here, which corresponds to this red line over here, you can see we're plotting the time derivative of the 50-week moving average, and we're multiplying it by the inverse price. Now, we don't have to multiply it by the inverse price, but the reason I'm doing it is because later I'm going to show Ethereum and Bitcoin on the same chart, and by kind of normalizing it like that, by dividing it out by the price, we can put them on the same graph, and it's really simple to compare them.
+
+[01:54] But essentially, when this dashed line going horizontally here, when we're above it, it means the 50-week moving average is increasing, and when we're below it, it means it's decreasing. So, you know, you can see over here, we're above it, 50-week moving average is going up. Here, we drop below it, 50-week moving average is going down. These dashed lines going down vertically down the page are the two, like, coin halvings that have occurred.
+
+[02:22] Now, you can see that in both instances, when we kind of went back above to that zero line where the slope is just flat, essentially, it was leading into the halving. So here we were going into the halving, and then over here we were going into the halving. So both times it was the halving. It appears that the halving is what ultimately kind of helps the price go back up, and then ultimately the 50-week moving average.
+
+[02:52] started to level out. Now you can see that in both cases the price spiked a very significant amount like four to five hundred percent both times leading into the halving but they both corrected by maybe like thirty to fifty percent.
+
+[03:13] going into the having so you know over here in anticipation of the having we see a run up but then immediately going into it like as we're crossing it we're actually decreasing both times and I did cover this a while ago as well so there are there is a key difference in in 2015 when we came up we held that 50 week moving average as support and now we have not held it as support in 2019 we're going to keep trucking along here we'll talk about this a little bit later
+
+[03:43] um uh so let's just keep checking along and look at uh how it compares to to bitcoin so here we're looking at days since inception and the time derivative of the 50-week moving average times the inverse of price for litecoin and bitcoin and you can see that with bitcoin um once we really get above that uh that zero slope the 50-week moving average does tend to you know tend to increase and really it's it's bitcoin is it's the market mover
+
+[04:12] You know, it will increase historically, and it'll do its own thing for a while before other coins will follow suit. And in the past, there's been key milestones at which point these other coins will take off. And for Litecoin, it is the last market cycle. It did not really take off until Bitcoin reached its previous all-time high, and then again at the end of Bitcoin's bull run. So you can see...
+
+[04:37] You know, once Litecoin gets back up to this zero slope, it kind of just stays at that zero slope for an extended period of time. And we're talking one or two years. And you can see back here, if we look at the price, I mean, this is what we were doing for one or two years. We were more or less just staying pretty flat until Bitcoin reached its previous all-time high. And then that is when Litecoin took off. And then it took off again over here at the end of Bitcoin's bull run.
+
+[05:06] So if we put Ethereum on here too, you can see they all seem to be fairly similar. I mean, they all rise together in a sense, they all fall together, and then they all eventually cross that zero slope where the slope goes from being negative to positive. Now, this is showing days since inception. I think it would be obviously wise to look at just the general time axis. So here,
+
+[05:34] you can see as each coin gets introduced we have bitcoin has its first bear market pops back above on this time derivative and then bull market bull market litecoin is introduced litecoin does really well bitcoin does really well bear market they both go above zero bitcoin enters the bull market first where it reaches its previous all-time high then litecoin enters it and then ethereum is brought into the party and then they're all doing really well really well
+
+[06:04] bear market again. Now we're all going back up to the zero slope and we're hoping that Bitcoin can maintain a healthy distance from the zero slope so that we can try to get back into that bull market, which we're not currently in for a variety of reasons. So let us, you know, I thought about showing the 100 week moving average, the time derivative of it, but I thought it would be a little bit redundant and I didn't want to
+
+[06:32] just hammer you guys with the same information over and over. So I actually want to pull up one of these charts, which you don't often see me pull up, so you know there's a reason. You know, as I mentioned, we're not really, you know, Litecoin isn't holding the, it's not holding that 50-week moving average. Let's go ahead and pull this up on the weekly, like it did back in 2015. So clearly this doesn't have,
+
+[07:01] Yeah, so you can see here we held the 50-week moving average, and then here we followed below it. And we're just going to go ahead and hide the 200-week because we don't really care about it right now. Let's just take a measured move here. So we're going to go from the bottom right here before this run all the way up to the top. I mean, we could go all the way up to the wick of that candle, but let's just go to the body of the candle, the top of the body. So it's around 280%.
+
+[07:31] And then we're going to, and it occurred over 77 days, and then now we're going to take another measured move to the bottom. So it occurred about over 56 days. So it was a 280% gain, followed by about a 50% loss. And then over here, we're going to do the same thing. We're going to take a measured move from candle bottom to candle top. Around a 465% gain, so pretty significantly more than this.
+
+[07:59] And then followed by a, so far, around a 68% drop. Now, let's note something here. So let's note these ratios to see if they're about the same. So 77 and 56. So let's just go to Wolfram Alpha. And let us just put that in. So we're going to go...
+
+[08:27] 77 over 56. We're going to set that equal to 189 over x. So we're just going to see what this gives us. We're going to solve for x. And it's going to give us something that we then want to say take the approximate form of. So 137 days.
+
+[08:50] So you can see we are past that currently if we were to follow that same ratio, but also I think I drew it out a little bit, or not entirely accurately, but more or less, I think it's pretty close. But you can imagine that when we see a larger gain over here, it was also followed by a
+
+[09:15] a steeper drop is or not maybe not steeper but just a more extended drop i mean you know this this run up here was in a sense almost dwarfed by this run up here if you're just looking at the candles and so this you know this correction here was not nearly as bad as this correction over here um now if we were to repeat the past then pretty soon um we would
+
+[09:44] you know, we would likely see something where we start, you know, leveling out, okay? So I don't know if that's going to happen. This is just if we were to repeat the past. And basically, you know, just did more or less stay, or if the price of Litecoin more or less just stayed the same until Bitcoin reached its previous all-time high, you know, plus or minus 10, 20 bucks, you know, those things aren't really that relevant.
+
+[10:11] And clearly, you know, what Litecoin does is going to be highly dependent on what Bitcoin does. So, I mean, if Bitcoin were to drop a couple thousand dollars tomorrow, then obviously Litecoin is going to drop with it. It's just how it works. So keep that in mind. But I do think it's interesting, you know, just looking at these, you know, how these are very similar, these trends, which is why I pulled this.
+
+[10:40] pull this up, I mean, you can see we had, you know, bull market, bear market, run up to the halving, going into the halving we decreased, and then we stayed flat until Bitcoin reached its previous all-time high. We've kind of repeated it so far, bull market, bear market, run up to the halving, as we go into the halving we're going down. The only thing we haven't done yet so far, if we were to continue to repeat the last cycle, is just find our bottom, and then just essentially
+
+[11:08] hover around that. I mean, and it can vary. I mean, you can see here we oscillated between, say, $3 and, you know, $5.52 or so. So, I mean, it's not out of the question that we would, you know, oscillate by several tens of dollars for an extended period of time if we were to continue emulating what Litecoin did in the last market cycle. So,
+
+[11:35] I hope that is somewhat informative for you guys. I mean, remember, the purpose of this video is to show these time derivatives and show that historically, once we get back to that zero slope, we hold that region. Litecoin holds that region. At least it has in the past. And so is Bitcoin, and so have a lot of other coins. Once they show that healthy growth back up,
+
+[12:02] we'd like to see at least maintain that for a little while, get that 50-week moving average slope to level out, and then ultimately have it increase again going into the bull market. So I think that's it for this video. I hope you guys enjoyed it. I will try to post some more videos in the coming days. Again, if you guys like this content, please subscribe to the channel and turn your notifications on, and be sure to check out the Telegram.
+
+[12:30] channel and my Twitter account in the description below. Until next time, guys. Until next time, bye.

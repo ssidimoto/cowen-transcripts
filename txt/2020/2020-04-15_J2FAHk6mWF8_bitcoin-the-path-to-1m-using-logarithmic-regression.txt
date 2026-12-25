@@ -1,0 +1,118 @@
+---
+video_id: J2FAHk6mWF8
+title: "Bitcoin: The path to $1M using logarithmic regression"
+date: 2020-04-15
+url: https://www.youtube.com/watch?v=J2FAHk6mWF8
+duration_s: 1020
+words: 2881
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "04:04 What is logarithmic regression"
+  - "05:00 Bitcoin price band"
+  - "06:42 How to get to 100000"
+  - "10:19 How to get to 3M"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today we're going to be talking about Bitcoin, and we're actually going to be looking at the path to $100,000 and $1 million. So if you guys like this content, please subscribe to the channel, turn your notifications on, and like the video. And also, please check out this Telegram channel here. If you want to download these charts, I will put all of these charts you're about to see in this presentation.
+
+[00:25] in the pinned message of this telegram channel so if you want them you can go download them there now we're going to step through this systematically so that i can ultimately explain you know
+
+[00:38] A lot of my views on this in one video, I posted a tweet the other day that talked about my views, and obviously people wanted something to show why I thought that, because a lot of people are new to the idea of lengthening cycles. Now, we're not going to be going over the evidence for lengthening cycles in this video. I've provided that video a week or so ago.
+
+[01:03] Today we're just going to be looking at logarithmic regression and a realistic path that we might take over the next one to two decades that can get us...
+
+[01:13] to that magic number. So again, let's go ahead and jump in. This is the price of Bitcoin on a logarithmic scale. So if you're not familiar with logarithmic scales, each major tick mark is 10x up from the prior one. So this would be 0.1. This is $1, $10, $100, $1,000, and so on and so forth.
+
+[01:36] These logarithmic regression lines are just made in an optimization package to try to show the overarching trend of price on the macro scale. And if you note, each time we peak, it's around 2.5 logarithmic regression lines lower than the last time. So let's go ahead and jump through some of this stuff.
+
+[02:02] One of the things I wanted to note here is, if you remember, we recently had a 50% drop in the price of Bitcoin. And that was on March 13th. Now, this, what I'm showing, is daily data. And we noted that in the first cycle, we came down to this logarithmic regression line. These are the same logarithmic regression lines, guys, that I've used for months now. We came down to this yellow one here. Then in the last cycle,
+
+[02:32] we came down to this one. And in the current cycle, we came down to the same one that we had come down to in the prior cycle. But it still wasn't, you know, we had not dropped another log line. And if you look at the primary regression band videos that I show, we had not gone to the undervaluation area of that line. And now we are there.
+
+[02:54] If you look, you can see where we dropped. Now, the issue here is that we are only looking at daily data. And daily data showed that the price closed, you know, around $1,500 or so higher than the minimum. Now, if you took the minimum of around $3,800 and put that in, then that's what it would look like. It actually would have come down to this bottom line.
+
+[03:15] But regardless, now we're back up to the orange line. It's possible that this could hold, you know, some level of, you know, I don't want to say resistance. I mean, at the end of the day, these are just imaginary lines and the price doesn't have to respect anything here. But just to give you an idea of what price has done, you can see that it respected the yellow line back in the first cycle. It respected this line, the orange one, in the last, or two cycles ago, and then in
+
+[03:45] in the current one, maybe we'll be between these bands. Or it's possible we pop back above. But ultimately, we want to show the logarithmic regression growth over a long period of time. So let's go ahead and go back, because we're just going to look at daily data. So we're just going to show it as dropping down to this point.
+
+## [04:04] What is logarithmic regression
+
+[04:06] If you're not familiar with the primary logarithmic regression band, what it does is it fits non-bubble data. So we're just looking at fitting data in these regions that's non-bubble data, quote-unquote non-bubble. And the way that I define that is somewhat discretionary up to me, just to identify phases where the price of Bitcoin isn't in this speculative mania-phased bubble.
+
+[04:35] And if you do that, you get this dashed yellow line. But we say, okay, this is theoretically a good time to buy Bitcoin based on prior historical performances. And this is not financial advice, but historically, this would have been a good time. Now, getting to that exact point on the line, waiting for that time can be...
+
+## [05:00] Bitcoin price band
+
+[05:00] rather difficult um so we provide a tolerance and say okay well when the price of bitcoin is within this green band if you're buying in this band
+
+[05:09] then you're probably doing a good thing. You can even see that in 2019 we came out of the ban right up to this purple regression line, but ultimately we came back down. And by the way, the dashed lines that are going vertically on the page, those are the halvings. So you can see we're getting pretty close to the halving that's going to occur next month. So what does this, you know,
+
+[05:34] we see the primary regression band but i've also had people say well what about a band at the top to show what that trend is so here is a yellow dash line to kind of show the trend if you just look at the peaks now i don't put as much weight in the peaks because
+
+[05:51] You know, the fact that Bitcoin got to $20,000, you know, it easily could have peaked at $15,000. It easily could have peaked at $25,000. The fact that it peaked at $20,000, I mean, it was just a mania growth phase. And I don't tend to put that much weight in an irrational...
+
+[06:10] time. Because when there's, you know, when dumb money is coming in, it's just irrational, you know, what's going on the price. And that's why, you know, a lot of people will measure coins based off where they are from their all-time high. And I think that's a completely ludicrous way to look at it. It's such an arbitrary metric that is created by dumb money, and you shouldn't measure it based on dumb money. You measure it based on smart money. And the smart money is coming in in the green band.
+
+## [06:42] How to get to 100000
+
+[06:37] Okay, not up here. Now, let's put a tolerance on this at least so that it looks similar. And we can see that ultimately, you know, if we were to come up and peak back in this red band, you can see that they do start to converge to one another. So let's take this a step further and say, well, how do we get to $100,000?
+
+[07:01] I've often said that I think we're in lengthening cycles. I don't think we're going to be peaking in 2021.
+
+[07:10] It's possible. And if that happens, I will be very happy. I won't be upset about it, you know, one bit. But I do think there is a significant amount of data to show that it is a LinkedIn cycle. But, you know, we've covered that extensively in other videos. Now, if it is a LinkedIn cycle, if that is the name of the game, then we might expect ourselves to peak. I would say the earliest, the hypothetical earliest I could see it happening would be, say, the fourth quarter of 2022.
+
+[07:39] I think, you know, around summer of 2023 is around there is pretty likely plus or minus some tolerance, you know, whether it's six months to a year, you know, I can't really say for sure. But I think it's going to be somewhere closer to the next halving than it is to the one that we're about to experience. Because, you know, you can look at...
+
+[08:03] at the first halving and the price, you know, following the first halving was, you know, about a year away. Whereas the second halving, you can see it was much further away. I think we're going to continue shifting closer and closer to the next halving, which means, and this is where a lot of people disagree, and that's fine. I don't expect everyone to agree.
+
+[08:26] And typically, you know, if you put out a theory that goes against the grain, a lot of people are going to, you know, get upset because it goes against what they think or, you know, very much want to happen. But again, I think it's important to at least hear out all the theories. That way, if your theory of, say, a four-year cycle doesn't come true, it doesn't mean that...
+
+[08:50] Bitcoin isn't going to peak again at, say, six figures. It just means that the nature of the cycles are changing and that they're getting longer. So that's the point I want to make there. So I basically just drew out a line out until, you know, say the middle of 2023, peaking somewhere, you know, slightly higher than $100,000, and then ultimately returning to the green band.
+
+[09:17] So this is ultimately what I see happening, or some element of it. I mean, obviously, exactly this won't happen. I can assure you, for full disclosure, had I drawn this line back in 2019, I would not have predicted us to go to $14,000 in 2019. But again, I mean, until...
+
+[09:40] I would say until we really get to 2021 and maybe even later 2021 at that, we're ultimately just playing in the sandbox right now. I think the goal is to accumulate as much Bitcoin as you can for as low of a price as you can. That's the main thing that I'm doing and the main thing that I'm telling people who follow me that I think that's what they should do from a non-financial advice perspective.
+
+## [10:19] How to get to 3M
+
+[10:10] So, now, I know many of you will say, okay, well, what if we extend these lines? Like, what if, you know, what if we just extend the regression lines? How long would it take us to get $3 million? Well, if you do, you can see that they ultimately converge somewhere around the year of 2040. And they converge closer to a value of $5 million in 2040. Now, a lot of people will note that if you look at the $1 million line and just scroll over, then theoretically, if
+
+[10:39] we just come up to say that middle dash line, then maybe we would hit it in 2030. And that would be if this trend continues where we stay exactly on that trend.
+
+[10:55] Is it possible we do that? Yes, of course it's possible. You know, there's no telling what dumb money can propel the price of Bitcoin to. But at the same time, we have to take into account the fact that, you know, things change over time. And if we had only fit the data in this region to a logarithmic regression curve, it would have looked something like this. It would have predicted us getting to a million dollars.
+
+[11:20] you know, in 2018. If we had taken, say, you know, out until this point or so, this is what it would have looked like. You can see the yellow line would have got us to a million dollars in, say, 2029.
+
+[11:35] So it really depends on how much data you have. And every cycle that we go through, I think it's going to pull down that regression line further and further and further because the growth is going to continue to decay more than this regression line is predicting. That is my theory. It's certainly possible that we follow this line and it converges and maybe we get to a million dollars in, say, 2032.
+
+[12:04] But ultimately, I think what's more likely is we're going to see something, and I'm just drawing the lines here at $100,000 and $1 million. I think ultimately we're going to see something like this, where it goes up to $100,000, maybe just north of it in 2023.
+
+[12:20] And then in the next cycle that I think will probably peak somewhere around 2031, something like that, maybe it'll be around, say, $300,000 to $500,000. And this is not just me throwing numbers out there. I do have a lot of other videos that talk about where I get these numbers from.
+
+[12:38] And then ultimately, I think that the final one to potentially get to a million dollars will be sometime out in 2040. And you can see how these cycles will continue to get longer and longer based on the way that I drew them. And some of you think, okay, well, this looks too flat. Well, there is a video also that I made that shows that the macro level volatility, or say the annualized volatility of Bitcoin, is decreasing. And so it can't always see these...
+
+[13:07] crazy returns in such a short period of time. It's just not going to happen. It's going to take more and more money to move the price. Ultimately, it's going to become less stable. It's going to become more stable. It's not going to fluctuate as much on a macro scale. That's primarily the point I want to make. Ultimately, this is what I see happening over the next two decades.
+
+[13:34] I see us getting to $100,000 sometime, you know, 2023 plus or minus some, you know, some tolerance, maybe six months to a year.
+
+[13:42] I certainly don't think it's going to happen in 2021. I think the next cycle is going to be even longer. So if you're at least in crypto right now, I would say consider yourself lucky because even if the lengthening cycle theory is true, then you actually only have to wait a few more years. Whereas there's going to be dumb money coming in at the peak up here. And if it's coming in there, then they might have to wait seven.
+
+[14:09] you know, say six or seven years just to get back to that price.
+
+[14:14] and then a few more years maybe for another speculative bubble. And again, here again, it might take a really long time. So, you know, I know everyone wants to see Bitcoin go to a million dollars tomorrow, and obviously we would all love it if that were to happen. We would all love it if it went to $100,000 tomorrow. But I think it's important to take into account other ideas and other, you know, I want to say evidence or theories that take into account.
+
+[14:41] certain types of information to come to different conclusions than what you are necessarily accustomed to seeing in, say, the four-year cycle approach.
+
+[14:54] So just at least consider it. Let me know what you guys think about it in the comments below, whether you think this makes sense or not, or if you really think it's four years. Or just, yeah, let me know what you think. And then also I want to point out that this does not take into account any fundamental factors. I mean, if governments...
+
+[15:16] take certain stances on cryptocurrency or the economy goes into a global depression for 10 years. Obviously, it does not take that into account. The only thing it's taking into account is the math based on what the price data has told us in the past and the way that it has increased and the rate at which it has grown.
+
+[15:42] And it looks at that and the time between valleys of bear markets and so on and so forth. So again, I know that's not for everyone, but that is what we cover here. And if you guys like the content, again, please subscribe to the channel. If you want to talk about these charts and you want to download them, then check out this public telegram channel here. And I will have them in the pin message if you'd like to download them, just so you can look at them instead of having to look at them on a video.
+
+[16:11] And then finally, if you want to support the channel, I do put out a weekly newsletter, as well as publish other reports. I published a 21-page report on Bitcoin in January called Bitcoin Letters. But anyways, if you guys want to support the channel and even join, there's a private Telegram group that I have, then check out this link here, patreon.com slash into the cryptoverse. Or I do have a...
+
+[16:39] You can also pay with cryptocurrency, if you would prefer. And that's just for people who want to support the channel and get a little bit of exclusive content that other people aren't getting. So regardless, please subscribe to the YouTube channel, at least for the free stuff. And we'll see you guys next time. Bye.

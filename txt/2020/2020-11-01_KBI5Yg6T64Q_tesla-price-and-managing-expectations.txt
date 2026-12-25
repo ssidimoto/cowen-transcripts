@@ -1,0 +1,78 @@
+---
+video_id: KBI5Yg6T64Q
+title: "Tesla price and managing expectations"
+date: 2020-11-01
+url: https://www.youtube.com/watch?v=KBI5Yg6T64Q
+duration_s: 541
+words: 1969
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction"
+  - "00:15 Tesla valuation metrics"
+  - "01:01 Using the risk metric"
+  - "02:10 Dynamic risk and strategy"
+  - "03:44 Trading Tesla with risk"
+  - "05:39 Market regression analysis"
+  - "08:04 Conclusion and risk update"
+---
+
+## [00:00] Introduction
+
+[00:00] hey everyone and thanks for jumping back into the tesla verse today we're going to talk about tesla so if you guys like the content please subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find the link to in the description below let's go ahead and jump in so the first chart we've spoken about many times it just shows that the valuation of tesla so the price on the primary y-axis on a logarithmic scale versus time
+
+## [00:15] Tesla valuation metrics
+
+[00:26] with a color-coded risk metric right so this risk metric just is meant to help identify periods of great accumulation you know these bluer regions and then periods of short-term bubbles one of the nice things about tesla of course is that it doesn't tend to drop 80 percent like a lot of cryptocurrencies do after they go up 10x but in fact you can see that sometimes it more or less moves sideways for a while and it can trend downwards of course
+
+## [01:01] Using the risk metric
+
+[00:53] But it doesn't necessarily have those, you know, manic drops where it drops like 80% in a couple weeks. Okay. So one of the things we talked about before, right, is this risk metric and trying to use it to identify these local tops. And the reason why we talk about it is if we take out the risk metric from the color and put it on just a secondary y-axis, so it's the orange curve, you can see that generally speaking, when it gets to this upper regime up here on the risk.
+
+[01:20] well you know in terms of its risk it means that okay you might want to consider taking profits this is not financial advice this is just of course looking at at historical trends and volatility and recognizing that once something has been you know oversaturated in a sense overbought
+
+[01:35] you know taking profits is not necessarily a bad thing now believe me i'm a huge tesla bull i've i love tesla i've you know i've invested for for a long time in tesla so you know when i say this i i say it lightly or i i say it you know with a with a
+
+[01:52] the attitude that i do think that tesla will do well very well over the macro scale we made a video about a month and a half ago acknowledging the fact that we were getting up here to this very overloaded regime and saying you know what guys historically speaking this is not a good place
+
+## [02:10] Dynamic risk and strategy
+
+[02:08] in the short term for us to be now one of the nice things about the risk level is it's dynamic so if the price of tesla were to move sideways for two years then the risk would actually drop back down because it's essentially establishing support at a new price level when the price drops you can see that the risk drops quicker and i've often said before that i would never buy tesla
+
+[02:29] above a 0.8 risk level, especially above a 0.8 risk level, arguably not above 0.75. You could even argue for 0.7, okay? But arguably, for sure, I would never buy Tesla above a risk level of 0.8. Now, the reason why I do that is because I just recognize that when it gets to this level, it might stay there for a few months, but it likely will come back down. And when it does, then that gives me a chance to take advantage of it.
+
+[02:54] Of course, if you do this, you might miss out on some very short-term gains, but recognizing that, you know what, a lot of this is very short-lived anyways, it's better to just sometimes wait for things to cool off a little bit. So we talked about this.
+
+[03:07] month and a half ago that we were you know the risk was way up here between 0.9 and one and now you can see it's dropped back down i think it's currently about 0.75 or so so the general idea is if you wanted to come up with a systematic strategy to you know to trade tesla you could do it based off the risk levels and the risk level for here is my own metric you can find it you can find access to the quantitative version of it at into the cryptoverse.com so check it out
+
+[03:31] um but it goes from essentially goes from zero to one you could only you could choose to only buy tesla when the risk is 0.5 meaning you take a very hands-off approach you you only invest in in tesla when you see the risk go down here we actually would have reached back down there during the dip that we had in in march
+
+## [03:44] Trading Tesla with risk
+
+[03:49] So it would have given you a chance for reaccumulation. And then only selling when it's way up here. You could also buy it at 0.6. You could buy it at 0.7. Of course, it depends on how risky you want to be, how much cash you have that you just want to put into some of these assets. But again, you also should, I mean, not financial advice. What I do is I come up with a region that I want to sell at as well, not just buy. Because if you buy forever and you never sell, then it doesn't really...
+
+[04:17] I mean, you could argue that you're just trying to go your investment. So there's nothing wrong with that. But if you're trying to like, you know, make an investment, see it go up a certain amount and then cash out and then use that money for something, you know, you need to sell it at some point. Otherwise, you'll never take advantage of that money. Now, of course, there is something to be said about people who just want to leave it in there for 20 or 30 years and don't want to bother with it. There's nothing wrong with that. My point is that, you know, these short-term bubbles do exist. And by selling...
+
+[04:46] when you get to these bubbles it can help you accumulate more once the risk level drops back down there's also you know the time value of money you watch it go up 10x you take out profits you put those profits into a more stable asset maybe an index fund maybe you put it in a cryptocurrency if you want to be incredibly risky or you just put it in cash for a while wait for the risk to come back down and then you just put the money back into tesla
+
+[05:07] if and when the risk comes back down if it doesn't come back down um then you just kind of have to accept it as well you know i was up a certain amount i wanted to take profits and it was a good trade maybe you didn't time the top exactly but again that's why i do it dynamically i dynamically dca myself so you know i sell a certain amount here but if it continues to go up then i would just sell more and more uh on a linear schedule there so that's what i do
+
+## [05:39] Market regression analysis
+
+[05:34] uh again you know on on when we look at the regression curve here it is on on trading view we we noted before that you know there are these bubbles that form at the top of this regression curve this one has popped a little bit slightly above it but it doesn't change the fact that we're seeing some of these you know these these smaller bubbles form or not smaller bubbles these larger bubbles form it kind of looks similar right we have a a bubble
+
+[05:57] it retraced back and then had a larger bubble so we had a bubble it retraced back and then we had a larger bubble something similar there from here i mean this one was shorter time period between them if we were to come back down and then go back up and you know it basically would be the same price more or less so you could you might see something like that if it were to repeat but one thing you have to recognize is that you know the price of tesla or the valuation that the regression curves monotonically increase so just by the fact that if we move sideways at this level long enough
+
+[06:25] we would get to the regression band does not mean that we have to lose a lot of value you can see that we just chop sideways for a number of years okay if the same thing were to happen and we just chop sideways for a few years it could just be that you know eventually we play we play catch up and then this one we meet it and then we move up from there um i know that's not necessarily what people want to hear if you if you've been buying it up up at this level you hopefully want to see it continue to go up
+
+[06:53] i'm not saying it can't do that my my my thesis here right is that from a risk management standpoint buying an asset when it's already up you know a thousand percent in a year and a half generally is very speculative you know as i've said before with with things like bitcoin this is an investment buying up here when it's 10x up is is more so gambling and so i just want to caution people
+
+[07:19] um at them it doesn't mean we can't pump back up to 450 500 it just means that it's a lot more risky to do so to be investing now than it would have been over here and by the way like we were talking about tesla over here and saying that this is generally a good accumulation zone so if you think that you know if you if you're if the thing is oh well in hindsight it you know it makes sense but you know we were talking about tesla at this point and at this point as well so you have to look at it for for you know for what it is recognizing that
+
+[07:49] If we're below the fair value line, it's probably a general great accumulation time. If we're above it, and especially up here at the top, it's generally going to be very overheated and a very short-term speculative play. So I hope you guys enjoyed the content. The risk level has come back down. I think it's around 0.75. So certainly it's still a very high risk level.
+
+## [08:04] Conclusion and risk update
+
+[08:15] but it's a lot better than it was a month and a half ago when it was like 0.95. Okay, it was a lot better. So if you have no intention of selling Tesla anytime soon, you're just looking for a good entry point, recognize that the risk has come back down some, it could still continue to come down a lot. And that's why, again, as I DCA my sales dynamically, I DCA my buy. So if I'm putting Tesla, if I'm buying Tesla right now, which I'm not, but if I were buying Tesla right now,
+
+[08:43] then I would be putting in a very small amount. And then if it continues to drop, I would actually increase the amount I'm putting in to decrease my cost basis as much as possible. So if you guys like the content, please subscribe to the channel, give the video a thumbs up. We also do have the premium list. You can find a link to that in the description below. And I'll see you guys next time. Bye.

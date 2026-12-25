@@ -1,0 +1,175 @@
+---
+video_id: ucV4HpOAaiU
+title: "Bitcoin: Dubious Speculation"
+date: 2024-01-03
+url: https://www.youtube.com/watch?v=ucV4HpOAaiU
+duration_s: 1974
+words: 5530
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:00 Bitcoin Volatility"
+  - "08:00 Fib Retracement"
+  - "13:15 Cool Off Period"
+  - "17:50 logarithmic regression"
+  - "25:45 one year ROI"
+  - "27:50 other charts"
+  - "31:00 social risk"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin. Dubious speculation. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com. Link is in the description below. Let's go ahead and jump in. So, in this video, I just want to go through a lot of the different indicators and levels that we've been looking at over the last several months.
+
+[00:30] provide an update on where we are today, and just take it from there. As far as the spot ETF stuff goes, I just want to remind people, I have no idea, you know, the resolution of that, whether it's going to be accepted or rejected. I don't, I have no idea. And frankly, I don't really care. Okay, so we're just going to look at the charts and stick with that. And hopefully it's useful to you guys. So the first thing is,
+
+## [01:00] Bitcoin Volatility
+
+[00:59] We did get a little bit of a drop this morning. It's funny because, you know, while we did get a drop, the weekly candle as of this point is still green. But this drop was about an 11% drop. So, I mean, it is enough to get people's attention, right? It's enough to sort of get the blood flowing and make you wonder, like, is it something more or is that it? Now, what's fascinating to me is when we think about Bitcoin price history.
+
+[01:28] One of the things that you may remember is that volatility is not something that Bitcoin shies away from. And in fact, back in like 2016, 2017, Bitcoin had 30, 40% corrections, right? This was a fairly normal thing for Bitcoin to get. In 2019, when we had some of these corrections, we had 20% corrections or so, right? That was a 13% correction.
+
+[01:58] You know, this correction right here, this was about a 20% correction. And then there was a larger correction of 72%. But you might say, well, that was because of the pandemic. But before the pandemic even was a thing, there was still a 50% drop. But what's interesting is so far, there has not been a 25% correction in over a year, right? And it's kind of weird to believe. I mean, it certainly feels like there has been, right? I mean...
+
+[02:26] If you think back to everything we experienced in 2022, if someone told you that Bitcoin did not have a 25% correction during that time, it would almost be hard to believe. It's like, well, how could that possibly be true that it did not have even a 25% correction? And you can go take a look, right? I mean, there's three main areas where the price of Bitcoin corrected.
+
+[02:50] February, you can see right here that Bitcoin had a 22.5% drop or so. We then had another drop right here in April that lasted until June. That was about a 20% drop. And then we also had another drop right here that started in July and lasted until September. It was about a 21.5% drop. So Bitcoin essentially had three 20% drops in 2023.
+
+[03:21] Nothing more, right? Nothing really more. No 25% drops. And so because even in recent history, we've seen Bitcoin has dropped 20%, it's always relevant to think, well, where would a 20% drop even put Bitcoin from the most recent high just to keep that level in the back of your mind? A 20% drop from this high would put Bitcoin right around 36K.
+
+[03:48] $36,000, $37,000. If it were to go down to 22%, which is what one or two of those last corrections went to, it would put it back down to about $35,000. So a pretty big drop. Now, one of the things we've talked about many, many times is the bull market support ban and the eight-week moving average. These are two very important levels that we've discussed in the past, that eight-week moving average and the bull market support ban. Now, the reason why we talk about the bull market support ban is because
+
+[04:17] oftentimes Bitcoin will pull back to that level, right? You can see it had to pull back to that level right here in March. It had to pull back to that level in June of 2023. We broke that level in August of 2023, but we also said we were likely going to break it back then because normally in Q3 of the pre-halving year, we go below the bull market swap band. That is nothing new. We went into that with that expectation.
+
+[04:43] I was actually surprised that we did not take out this low right here, right? We actually came really, really close to it within $100, $100 or $200, but we did not actually take it out. So when we look at price action today, and just keeping in mind prior moves that we've seen, nothing out of the ordinary, from this wick here down to the bull market sport band to the 21-week EMA is about a 20% drop to the 20-week estimate is about a 25% drop, right?
+
+[05:14] So that would still be in line with what we've previously seen. Now, there is the eight-week moving average that is currently at just below $41,000. Now, the eight-week moving average is important because we've sort of watched how in some of these prior uptrends, that eight-week moving average will hold support. But once it breaks, things can become testy, right?
+
+[05:43] You know, sometimes you get below the eight-week and you hold support at the 20-week SMA. Other times you get below it and there's nothing, you know, there's no real fight by the bulls to hold the line. So, so far, remember, the eight-week moving average is at around $41,000. It's just below $41,000, okay? So if you start to see weekly closes below 41K, that would imply...
+
+[06:11] that at the very least, you could start to see a pullback to that bull market support ban. So let me show you what I mean. So if you look back, every time we've dropped below the eight-week, we then went to the bull market support ban or lower, at least in this move that we've seen here over the last year or so. Going below the eight-week SMA right here eventually led to the bull market support ban. And then going below the eight-week SMA right here eventually led to the bull market support ban.
+
+[06:42] is the question, is do you get a weekly close below that level or not, right? So if you don't get a close below that level, then nothing's really changed, right? I mean, nothing's necessarily really changed at that point. There's been plenty of times where we sort of went sideways into the eight-week SMA, maybe got a fake out, but then still continued higher. There's examples over here as well.
+
+[07:08] But you can see that a lot of times when the eight-week moving average is lost, it's normally just a simple matter of time before we test that 20-week estimate, okay? So that's the first area that I would say is important is that eight-week moving average just below 41K. Weekly close below that likely means we're going back down at the very least to the bull market support band. Now, in the short term,
+
+[07:36] Who knows if this is even the local high? It could be. It certainly could be. And there are reasons to believe that it could be. There's also reasons to believe that it wouldn't be. But I will say, no matter what your bias is, if you want it to be the high, you'll find a reason for it to be the high. If you don't want it to be the high, then you'll find a reason for it not to be. And I'll show you a couple of examples. So, for instance, if you wanted to go into this and try to figure out...
+
+## [08:00] Fib Retracement
+
+[08:03] a reason why it could be a local high, you could take something like a Fib retracement tool. Now, you might say, well, Ben, I mean, we've looked at this before. We've looked at it compared to both peaks. But if you look at the second peak, you can see that the level has gone up. It hasn't even reached the 618, right? So the 618 would be at around 48.5K, 48.5K is where the 618...
+
+[08:31] uh fib retracement level would be which we clearly have not yet reached a counterpoint is to say well what if the first peak is where we should be measuring it from right so if you measure the fib retracement from the first peak down here you actually can see that it went to the 618 and then basically came all the way back down to the 0.5 retracement right so a pretty clear
+
+[09:00] local rejection at the very least. So that, I think, is one thing to look at. Another thing that's kind of interesting to me is we've talked a lot about the idea of a mid-cycle top. And the reason why we've talked about that is because when you look at interest rates, and we just look at, say, the prior cycle.
+
+[09:27] And again, if you've seen these, if you've been watching my videos, you already know what I'm going to say. But the general idea, as we've discussed many, many, many times, is that there is a reasonable chance, not something to take to the bank, but there's a reasonable chance that Bitcoin puts in some type of mid-cycle top around the time that rate cuts begin, or maybe just before rate cuts begin. Okay? Now, the market...
+
+[09:56] currently thinks that the first rate cut is not going to happen until March. I don't know when it's going to happen. It could be March. That's probably the base case. It could be May. It could even be January, depending on where the jobs data comes in this week. If the unemployment rate prints 4%, then maybe they would even cut in January. But for now, the base case still remains March. If you think about where Bitcoin put in its mid-cycle top last cycle,
+
+[10:25] it occurred a few weeks before rate cuts began, right? So local high, then rate cuts began, and then we bottomed out after rate cuts ended, essentially, or around that time. So that's one reason to sort of be...
+
+[10:48] on the lookout, right? On the lookout for something like that. And it's so hard to know if it's already occurred. It's hard to know if there'll be some type of approval with a spot ETF and then everyone will just rush in and lead to then a final move before a larger pullback. I don't know. I really don't. But I will say that sort of the thesis that I've talked about for a long time is some type of mid-cycle top.
+
+[11:18] just as rate cuts arrive. Now, that might seem counterintuitive. Rate cuts would imply looser monetary policy, which therefore should be good for risk assets, right? Well, a lot of times the reason it's not good for risk assets is because the Fed's not normally willing to cut enough in order to make a difference. If you think about it, why would the Fed cut if the economy is strong, right? If you think about it, why would they cut?
+
+[11:44] it's probably because they think that the economy is not as strong as some of the data would maybe lead you to believe. And so what they'll often do is they'll start cutting ahead of that. Now, if they start to cut, it's sort of an acknowledgement that the economy is starting to show signs of weakness.
+
+[12:02] But the issue is if they're only going to cut 25 basis points or 50 basis points, it's not like that's going to move the needle on the U.S. economy. You would probably need several hundred basis points for it to actually make a difference. So that's often the reason why when you get rate cuts, the market doesn't even find a local low because it's just simply not enough to move the needle. So that is the question is, is this playing out?
+
+[12:32] in a similar manner where we find some type of local high just before rate cuts begin so i would keep an eye on that eight week moving average and if we fall below it then the bull market support band is where you would look to if we hold the eight week moving average and we get weekly closes above it for the next couple of weeks you know going into whatever the resolution is to the spot etf then you could always make the case of
+
+## [13:15] Cool Off Period
+
+[13:02] of of you know of bitcoin's price still staying strong for for a little bit longer before a larger pullback and you might say well does bitcoin have to have a larger pullback well one of the things we've mentioned is that you know oftentimes you will see you know after a a move higher you will get a cool off period and you can see right here like if you take it from this low to this low it's about 15 weeks this low to this low
+
+[13:29] um was about 14 weeks and then that low to this low right here was about 13 weeks so you got about 13 to 15 weeks between these prior lows and we're already at 16 weeks and there hasn't really been a drop at all i mean you know there was this drop right here so if you want to say that that was the drop then it occurred after 13 weeks but if that is all that you get then
+
+[13:55] clearly the market is sort of deviating from the pattern that it was previously sort of respecting. About, what, three months, three to four months between these larger drops that always corresponded with interacting with the 20-week SMA and or 20-week EMA in some way. And again, the 20-week SMA is at $33,900. The 21-week EMA is at $35,800.
+
+[14:25] So it's a pretty big spread there, about a $2,000 range, and it's still well below where we currently are. So that's still relevant, I think, to think about is if we drop below the eight-week, that is where I would in fact look. Now remember, if you look at the Fib Retracement Tool from the first peak, it gets you, it shows you that we've already gone to the 618. If you take it from the second peak, if you take it from this peak right here,
+
+[14:55] We haven't, right? It would be all the way up to like 48.5K. So a much higher level than the current price is if it were to make it to the 618 from the second peak. But it's impossible to know if one is more relevant than the other. And it's also fair to say that those retracement levels might not play out at all anyways. So I just want you to see that...
+
+[15:24] in terms of these prior moves if you look at like say the short-term bubble risk we talked about you know something similar happening where you know you get that first move up and then you get a larger move up but remember this this peak here on the extension from the 20-week moving average did not correspond to the high you can see that a few weeks later we put in a slightly higher high
+
+[15:52] before fading to that bull market support band, right? And so far, the same thing has happened because, you know, this is a slightly higher high. And, you know, the question now is, does it fade back down to the 20-week SMA over the next few weeks? So that's basically what happened over here, right, is you got your first move up. The extension for the 20-week was what, like, so if you take it from down here, the extension was about 40% or so.
+
+[16:21] Just like it was right here, right? About a 40% extension. But in both cases, while it extended 40% from the 20-week SMA, it did not mark the local high. And in fact, the local high occurred here four weeks later. So we're now at four weeks later. So are we here, right? Are we right here is the question. Is it emulating what occurred earlier in the year where you get your initial spike up 40% above the 20-week SMA?
+
+[16:56] You consolidate for a few weeks. And then you get a larger push-up. But the extension for the 20-week is not as much as it was during the initial move. And then it fades back down. So that, I think, is what to look for. And look, if the spot ETF is rejected, then, of course, that would be a great narrative to sort of accompany Bitcoin price action back to the downside. If it's approved, then you could always stick out the local hot. Or maybe it's just to sell the news. I don't know.
+
+[17:25] That, I think, is sort of things to look at and say, well, look, I mean, this is what happened last year, and maybe it'll happen again. It's funny because, again, people, a lot of times it's like it's hard to imagine. For a lot of people, it's hard to imagine the price going back down if it's only been going up for, you know, two to three months straight. And then Bitcoin, you know, it can't eventually make that move. I also, you know, I also wanted to mention that.
+
+## [17:50] logarithmic regression
+
+[17:55] You still have your logarithmic regression. So this is the fair value logarithmic regression band. And what's interesting is, you know, it's basically getting hung up right here at that fair value. This thing was fitted back in like 2019. So forgive me for, you know, this right here. I mean, this was also below right here. But it's interesting because this level is the same level it got rejected at right here. So it's, you know, Bitcoin struggling to get above that right now.
+
+[18:25] If you look at the regression rainbow, you can see that it's struggling to do the same thing, right? Like, you know, to get above this band right here. That's sort of where it's still stuck between, which coincidentally corresponds to the 2.5 log line rule from this peak right here, which is 2.5 log lines below this peak, which is 2.5 log lines below this peak, which is 2.5 log lines below this peak.
+
+[18:56] It's interesting how this is playing out. Now, I know what you're all thinking. You're probably like, well, how does the Bitcoin dominance play in this? Well, I'm glad you asked. So the Bitcoin dominance is currently at 52.6%. If you followed my stuff for a while, you'll know that I've said before that what you'll likely see...
+
+[19:16] on larger pullbacks is bitcoin dominance going up this is a great example right where bitcoin is down but dominance is slightly up if you think back to 2022 there were many times where bitcoin would drop and then bitcoin dominance would go down now you're seeing periods where bitcoin drops and bitcoin dominance goes up and in fact if you look closely at this wick by bitcoin you'll see that it's it's actually you know it went slightly below this week from december 18th um not as bad as the wick from december 11th but if you look at like ethereum
+
+[19:46] Look what's going on. I mean, this wick takes you all the way back to November 7th. So the market's getting a little jittery, right? I mean, there's no denying it. I mean, this is, and again, we'll get into this in a minute, but Bitcoin is relatively stronger than the rest of the asset class. Okay, relatively. Then the collective altcoin market. Yes, I'm sure there are some altcoins that are up today. You know, I'm sure there's plenty.
+
+[20:16] that barely even blinked on this drop. But we know that most of them saw a larger drop than Bitcoin because the Bitcoin dominance is up. So the thing that I go back to, and I go back to it time and time again, especially as it relates to the dominance of Bitcoin, is what's going to happen if you do get a larger pullback? What would happen to the altcoin market?
+
+[20:45] I mean, as you can see today, the altcoin market is a lot more jittery than Bitcoin. I mean, again, look at Bitcoin's drop compared to this move over here. And then look at Ethereum. Yes, I mean, it's recovered a lot of it. But this is a big wick, you know, and this is a big wick. And so was this one where Bitcoin dropped 11% today. Ethereum, that was a 22% drop.
+
+[21:14] Right. So one of the things that I've mentioned before is that, and again, I get into a lot of trouble for saying this and it's a great dunking point for my critics. But one of the things that we have seen in the past, there's no guarantee that it happens this time. But one thing that we've historically seen is a secondary scare. I have no idea if it's going to happen.
+
+[21:39] I've seen it happen many, many times. And when it has happened, basically no one thinks it's going to happen because we've only gone up for so long that everyone thinks that it's immune to ever going back down. And so what ends up happening is Bitcoin gets some type of like 50% correction just when no one's expecting it, right? Like just as everyone's saying buy the dip, then you get a larger correction. And so I just, I don't know.
+
+[22:07] If it's going to play out like that or not, I talked about it a lot that sort of the window for it would be from Q3 of last year through about the first half of this year would sort of be that window. If it's going to happen, you would expect to see it happen. But we'll see. I mean, there's certainly no guarantee. And to be intellectually honest with myself,
+
+[22:32] A move back to 38K or 35K is not a scare. I mean, this is just what we've seen, right? A move from 46K to 38K is 17%, right? You could go down 22% and still be at 35K. Hell, even a move back to 31K would not be considered, in my opinion, sufficient to label it a secondary scare.
+
+[23:03] right it just wouldn't be the reason is because i mean like like look at look at 2016 bitcoin had a a a pullback back to the spot that it finally broke from you know broke out from right here right and maybe i should um right if you see that right so eventually you know it broke out here and then eventually it retraced all the way back i don't look at that and say oh there's your secondary scare right you don't
+
+[23:29] It's just not a valid way to look at it. In order for the secondary scare to be something that would be acknowledged, you would have to take out a prior low in the structure of the market. And I'm not saying it has to be this low, but it would need to be a significant low for it to really be a scare. If that happens, then it's playing out like it always has. It's playing out how it did in prior cycles.
+
+[23:57] If it doesn't happen, then it's deviating from prior cycles, right? Because like you can see over here, this drop, I mean, even if you exclude the pandemic, it took out that low. If you go back to this over here, this low took out that one. So that is something that has historically happened. Now, one thing to consider with all of this is that if you go take a look at...
+
+[24:27] Let's go take a look here at the social risk. So the social risk is interesting because, you know, it sort of came back up to that 0.3 risk level, but it hasn't durably broken above that. So I'm still of the opinion that we're kind of at this phase of the cycle, right, where social risk goes up as some people come back to the market. But what if in the same way that it happened last cycle?
+
+[24:57] While you get up to that 0.3 risk level, it then sort of fades back down as rate cuts arrive. So I still think that that's going to be my base case, that we're just in the process of a mid-cycle top, whether it's already in or whether it comes within a week or two or maybe in a little longer. I don't know. But I'm still of the opinion that that's kind of where we are. And I will continue to sort of...
+
+[25:24] think that until proven otherwise. And I'm open-minded. I'd like to think I'm open-minded to being proven otherwise on that. But it certainly hasn't happened yet. So with Bitcoin, some of the other things that we've looked at, like if you go look at the running one-year ROI, this is another interesting
+
+## [25:45] one year ROI
+
+[25:57] way to look at Bitcoin. So I actually clicked on Ethereum. If you look at the one-year running ROI, you can see that the current one-year ROI is actually at levels that we have had some pullbacks from. And it's not just because Bitcoin price has to go down, but it's also because when you look at the reference point a year ago, price was starting to go up. So if the price does not go up, commensurate with what was going on a year ago, then the one-year ROI
+
+[26:25] will likely start to come back down. So my guess is over the next few months, you will see the one-year ROI come back down. The only way that that doesn't happen is that Bitcoin goes up quickly enough to keep pace with the price appreciation that Bitcoin had a year ago, okay? The other thing that you can look at are monthly returns and look at it for, let me switch this over to crypto. But if you look at monthly returns and just look at, say, like a monthly count,
+
+[26:53] And you add one when the monthly candle is green, subtract one when it's red. Interestingly, we're at a monthly count of 24, right? Which is where the monthly count was back in March of 2021. And you can see the monthly count topped out at 23 in 2018. Or sorry, like late 2017, early 2018. So I think that's an interesting way to look at the market too.
+
+[27:19] By the way, if you're curious what this chart is, it's sort of just looking at the ROI to low after inversion of three-month tenure yield for the S&P 500 compared to the financial crisis. But I don't really think that these analogs never repeat, right? They all look the same until a certain point, and then they deviate. So I wouldn't put a ton of weight into this stuff, but it is just something to sort of think about.
+
+## [27:50] other charts
+
+[27:48] So I'm trying to think if there's some other charts that we should briefly talk about or if that's kind of... This is the other one I think that you could take a look at. And that's basically just comparing this cycle to the last couple of cycles. And this is kind of where Bitcoin is compared to the last couple of cycles. So you can see that last cycle, there was a pretty big drop. Cycle before that, there wasn't. And so a lot of that depends on if Bitcoin...
+
+[28:17] you know, does it, does it get that recession or, you know, does it get that secondary scare or does it not? And that's something we'll have to, you know, we'll of course have to wait and see. So I suppose what I'm, you know, what I'd be looking for over the next few weeks are, you know, does the eight week moving average hold? If it doesn't, then there's a good chance we're going to the bull market support band. Okay. So if the eight week, if the eight week does not hold on the weekly timeframe, then we're likely going to the 20 week SMA.
+
+[28:48] Because that's what normally happens when the eight week is broken. You'd be hard pressed to find a time where the eight week doesn't, you know, breaks and then doesn't eventually visit within a few percent of the bull market support band, right? Like it doesn't always happen, but a lot of times it does, right? Like a lot of times it does happen. And I'm sure we can find examples. And even you can see even over here, it happened like right here, breaking down below, down below there.
+
+[29:16] here when it did it there was this one's an example of really where it wasn't but it came within a few percent so that i think is what you should watch right if we break below the eight week then the 20-week sma is definitely in the cards and if history is any indication breaking the eight-week sma you know if we do go down to the bull marks work band that's about a 22 drop which is in line with what we saw with these drops over here now the question of course is if we do drop to the 20-week sma would it hold as support
+
+[29:46] That's the bigger question. And I think the answer to that will ultimately depend on if the Fed achieves a soft landing or not. If the Fed achieves a soft landing, then there's hope. But if not, if they've over-tightened, which is a real possibility based on the context of history, then you could go below that. And then you could potentially come back in and retest this level. And it just depends on how far the Fed went and how far...
+
+[30:14] the Fed funds rate potentially is above the neutral rate. So it depends on a lot of things as to whether Bitcoin would hold that as support or not. And as Bitcoin gets this move, it'll be interesting to see how Bitcoin pairs behave, like how Ether Bitcoin behaves during a move like that. Because so far, as we pointed out earlier, during these corrections by Bitcoin, it seems like Ethereum is getting somewhat jittery, right?
+
+[30:42] I mean, it's like Bitcoin sneezes and ETH goes down 20%. It's kind of interesting when you think about it, because one way to think about the market is to think about, you know, who makes up, you know, the market participants. Think about it like the social risk, right? Like, so go to the social risk. You know, when we were over here, there were not these big wicks, right? Not like daily wicks in the same way. Like, you weren't getting, like...
+
+## [31:00] social risk
+
+[31:16] 20, 30% or 25% flushes in a single day that frequently, right? I mean, it was mostly turning up. But what happened? Like what changed in December? Well, perhaps what changed is the social risk going back up. So basically like retail coming back and sort of YOLOing in and then getting spooked the minute that it drops and then selling.
+
+[31:42] and then leading to a liquidation cascade which is often where the secondary scare materializes from is you know people late to the party come in they buy the local high they get scared and then they panic sell and if it ends up being a mid-cycle top then it could be a larger correction just like in 2019 but we'll see you know those are my general thoughts on the market i think you guys pretty much know where i stand on the market um i don't think that's you know it's not really that surprising i think my views um
+
+[32:12] I think we're near a mid-cycle top is my guess. I don't know if this is it or if it goes a little bit higher. But once that's in, then I think we have to figure out, all right, how much damage did the Fed do? Will they be able to cut quickly enough to sort of lead to a soft landing or not? And that's where I currently stand.
+
+[32:37] So if you guys like the content, make sure you subscribe to the video, thumbs up. But again, check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com. And you can get access to these charts that we've been talking about, right? You can get access to those and peruse them at your leisure. We'll wrap it up. See you guys next time. Bye.

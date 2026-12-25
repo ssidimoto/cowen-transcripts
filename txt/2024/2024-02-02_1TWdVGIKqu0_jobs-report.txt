@@ -1,0 +1,247 @@
+---
+video_id: 1TWdVGIKqu0
+title: "Jobs Report"
+date: 2024-02-02
+url: https://www.youtube.com/watch?v=1TWdVGIKqu0
+duration_s: 2531
+words: 7366
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Latest jobs report analysis"
+  - "02:25 Unemployment level breakdown"
+  - "04:22 State-by-state employment"
+  - "09:25 Regional data comparisons"
+  - "12:04 Labor force participation"
+  - "14:06 Total nonfarm payrolls"
+  - "15:37 ADP and sector payrolls"
+  - "17:25 Temporary services trend"
+  - "18:21 Job openings and Fed policy"
+  - "20:41 Industry job openings data"
+  - "23:22 Job quits and initial claims"
+  - "25:08 Continued claims and risks"
+  - "27:58 Recessionary risk metrics"
+  - "30:24 Sahm rule recession signals"
+  - "33:41 Investor impact and strategy"
+  - "37:48 Market outlook and rates"
+---
+
+## [00:00] Latest jobs report analysis
+
+[00:00] Hey, everyone, and thanks for jumping back into the macroverse. Today, we're going to talk about the most recent jobs report. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com. Let's go ahead and jump in. So we had a pretty blowout jobs report today. The unemployment rate, well, stayed relatively flat. I mean, it's still at 3.7%.
+
+[00:30] If you were to go take a look closely, you can see that we popped up here to 3.8% for three months, and then we dropped down to 3.7%, and now we've been at 3.7% for three months. So the labor market in that regard still remains relatively strong. It has not shown a move yet above 4%. If you were to take a moving average, like a three-month moving average, you can see that it was going up, the three-month SMA.
+
+[01:00] but yet it has pulled back recently to where the three-month SMA is back down to 3.7%. So pretty good numbers coming from the unemployment rate. If you were to look at, and there's some other, we could also break it down by category. We could look at like 16 to 19-year-olds.
+
+[01:20] and see that it's fallen a little bit here it had reached a level of 12.4 percent by october and it's actually fallen a little bit here going into the latter part of last year in the early part of this year if we were to take a look at what it was doing a year ago you can see let me sort of zoom in over here you can see that for 16 to 19 year olds a year ago it was it actually found sort of a local high in november of 2022.
+
+[01:48] uh here it found a local high in october of 2023 and of course last year it it essentially and we just got the data point for january so we're essentially looking at at sort of comparing this data point to this one right here right from january 2023 and you can see that um sort of like a cyclical point of view this this metric trended down until may and then starting in may and then moving
+
+## [02:25] Unemployment level breakdown
+
+[02:18] you know, through October, that's when it started to go up. So that's an interesting metric. I also want to take a look at the unemployment level. This is something that we got today. We saw 144,000, 144,000 to the downside, meaning the unemployment level fell. And that's, of course, reflected in the unemployment rate, right? I mean, you can see that it was at 6.26, 6.27 million.
+
+[02:48] And then it dropped all the way down to about 6.12 million. If we were to take a three-month moving average of that, I mean, you can see it essentially just looks like the unemployment rate. We could also go take a look at the unemployment level by reason for unemployment. You have job losers, which dropped about 30,000.
+
+[03:08] still technically in an uptrend, but it has leveled off here recently. You could look at job losers on temporary layoff, also dropped by about 41,000. We could also go look at new entrants to the labor force. This is one of the ones that has been moving up probably the most aggressively for a little while. That one dropped off pretty big this last month, right? And if you take a three-month estimate of that one,
+
+[03:34] and you try to tune out some of the noise, you can see that it has been moving up from the mid 400K range all the way up to the near around 600K range. So pretty big move in a short period of time, but this month it had a fairly substantial drop. We can also go take a look at the unemployment rate per state. I'm not going to spend a lot of time here. This was actually updated about a week ago.
+
+[04:03] But just to go through a few states, some of them look better than others. And again, a lot of them still have relatively low unemployment rates, right? Like the unemployment rate in Alabama is 2.6%. But if we were to go look at some of the larger states by population, right? If you were to look at California.
+
+## [04:22] State-by-state employment
+
+[04:25] The unemployment rate continues to not do so well. It's all the way up at 5.1%. One of the reasons, I think, is because as we've gotten further and further into the tightening cycle, a lot of the tech companies, the smaller market cap tech companies, they just haven't done as well. It's certainly easy to look at companies like Apple and Meta and Alphabet and so on and so forth, Microsoft.
+
+[04:51] and see that they're doing well but they also have a lot of cash on hand they have healthy balance sheets and they're more likely to survive tightening cycles whereas a lot of the smaller market cap stuff that maybe doesn't have as good healthy of a balance sheet those stock those places are are struggling more and of course are laying people off and that might be one of the reasons why you see places like california
+
+[05:14] with an unemployment rate that continues to go up, while other places, for instance, like Connecticut, while it has gone up recently, I mean, there's no denying that the unemployment rating in Connecticut has started to turn up, right? I mean, it was 3.5, now then 3.6, and then it moved to 3.8. It's still nowhere near California, which is at 5.1. And there's some other places, I believe, up in New England. I believe like Rhode Island is one that has relatively
+
+[05:44] low unemployment rate. Again, one of these where it's moved up recently, but in September, it was all the way down at 2.6%, right? I mean, if you think back to the national rate was 3.4, but in Rhode Island, it was all the way down here at 2.6. Now, it has started to move up recently, right? 2.6, 2.7, 2.9, 3.2. I mean, it's certainly moving up, but it was moving up from a relatively low level.
+
+[06:12] We could go take a look at New York. Unemployment rate in New York is now at 4.5%. So back in August, it was at 3.9, and then 4, and then 4.2, and then 4.3, and now it's coming in at 4.5. And if we were to go take a look at Texas, that might be another interesting one to look at, and perhaps Florida. Texas is a state where you can actually see that the unemployment rate fell somewhat recently.
+
+[06:42] If the unemployment rate is still at 3.7%, there have to be some states where the unemployment rate is actually going down. I mean, so far we've looked at ones where it was going up, but there have to be some where it's going down if the unemployment rate is staying stagnant at 3.7%. But you can see that the unemployment rate in Texas, the lowest it went this cycle was around 3.7. It then moved up to in the 4.1% range for a long time, and then it just had to drop down to 4%.
+
+[07:11] think of anything else I wanted to look at was was Florida, Florida, and maybe the District of Columbia, Florida, the unemployment rate still relatively low. I mean, again, like we can always say, yeah, it is trending higher, right? I mean, of course, it is trending higher. It was also trending higher over here, right? But the angle of attack at this point wasn't that steep. And then the angle of attack steepened a lot. And that's where the economy, you know, that's where the economy actually slowed down.
+
+[07:39] Even over here, right, in the unemployment rate in Florida, in this cycle, bottomed out in the low twos, and it was slowly trending up. But it took until this hit about 4% before the economy really slowed down. And it's currently at 3%, right? And it was at 2.8% a couple of months ago.
+
+[08:07] And then I did mention we can take a look at the District of Columbia. This was one of the other ones, kind of like California, where it is higher, right? It's at 5.1%. It was a little optimistic after it had hit these highs back over here at 5.1 because it had come back down to 5%, but then it's right back up to 5.1. So starting to go back up.
+
+[08:30] Hopefully I can find some other ones where it's going down just to sort of show that in some states it has moved down. Colorado, it actually increased. Massachusetts, it has increased as well. Pretty big jump actually from 2.9 to 3.2. But you get the idea. I mean, again, like the unemployment rate in a lot of these states, it's going up, but still at this point at a relatively low level. Okay, but trending in the wrong direction.
+
+[08:58] but still at a relatively low level. And you could even look at the number of states where the unemployment rate is rising over the last month and see that over the last month, there's 27 states where the unemployment rate has gone up, right? So there's clearly some that have stayed flat.
+
+## [09:25] Regional data comparisons
+
+[09:17] um or have decreased this is only looking at ones that went up so right if it stayed flat then it's not included if you if you tune out a little bit of the noise and instead of looking at just one month ago you say all right well let's look three months ago you can see that it it is at about 43 states have an unemployment rate higher um today than they did three months ago but it's potentially you know i mean you can see that it over here it came up
+
+[09:43] to you know 242 back in october of 2022 um but then it fell right but then it fell as we got further into the year and then here it's found this at least local high in november of 2023 last year it basically fell until january right january 2023 right it topped out in october it then fell in november a big drop in december
+
+[10:12] and then it bottomed out in january here it's october november and then december right so this last year from october to november was a pretty big drop november to december was a pretty big drop here october to november it still went up november to december it did go down but only only slightly
+
+[10:34] So it could be interesting to see how the trend changes or what it does next month, right? Like, does it continue to go down? Is it lagging this one or is this just a very muted version of it and it's something more than just, say, cyclical? You could also look at it compared to six months ago, which really tunes out a lot of the noise. And if you look at it compared to six months ago, you can see that it's currently at 39 states, have a higher unemployment rate today than six months ago. In October of 2022, it reached 41.
+
+[11:04] So it reached 41 in October, and then it fell. Basically, it fell through April, and then it started to go up starting in April. So we'll see if it follows a similar pattern or if it deviates. We can also take a look at...
+
+[11:22] alternative unemployment rate measures, right? Everyone knows this one here, the standard unemployment rate, which is U3. There's also U1, which means greater than 15 weeks unemployed. This is one that had been moving up more aggressively than the other employment rates in terms of rate of change. But after moving up to 1.4, it's basically just hung around 1.4, 1.3, and actually went down slightly in this most recent report. We could also take a look at people not in the labor force.
+
+## [12:04] Labor force participation
+
+[11:50] Not super exciting of a metric to look at. It hasn't really done a whole lot. But if you were to look at a year-over-year percentage change, it will take maybe a three-month moving average. You can see that it's slightly positive. Continuing on, we have the labor force participation rate. That one stayed flat this last month. Looking at a year-over-year percentage change shows a pretty large drop basically from October.
+
+[12:20] And now it's looking at it, it's about 0.1%. Looking at the civilian labor force level, it looks like it dropped by about 175,000. This is the civilian labor force level is the number of people who are either employed or unemployed, but actively seeking employment. So that actually dropped by 175K, taking a year over year percentage change.
+
+[12:47] You can see that it was at 2.24%, and then now it's down all the way to 0.847%. So pretty large drop there in a short period of time. We also have the employment level. So this is total non-farm. This is the blowout jobs report that we actually had today. If you were to zoom in here, still trending higher, right? Still very much trending higher. But if you look at the month over month change, I'm trying to
+
+[13:18] remove the the pandemic stuff you look at the month over month change also last month i believe was revised higher as well and so you can see that it's it's actually starting to go back up right like it isn't i mean it hasn't the monthly change hasn't put in a new low since december of 2022 as as you know is maybe as hard to believe as that is
+
+[13:44] that's what this looks like now if you were to go look at the household survey it looks a lot more grim uh where where you know where they've lost jobs by about the same amount that on the establishment survey that they've gained jobs but this is just what the establishment survey says i'm looking at it on a quarter over quarter basis you can see that the quarter over quarter
+
+## [14:06] Total nonfarm payrolls
+
+[14:06] uh percentage change has started to accelerate slightly here at 0.55 percent and then finally looking at it on a year over year percentage change you can see that's now down to about 1.89 that's total non-farm we could uh switch it up and look at some other sectors uh there's like total private which also went up quite a bit i mean you might say well you know is it just because the government or or something but total private jobs
+
+[14:33] The unemployment level went up by 317,000. Pretty large month-over-month gain, right? Pretty large month-over-month gain. In fact, in order to see a gain this much in a single month, you'd have to go all the way back to, in fact, exactly a year ago, right? I don't know if you guys remember, but we had a pretty large blowout number in January of 2023, right? You can see here. I mean, January 2023.
+
+[15:01] we saw the month-over-month change at 0.27%. This January, it's at 0.236%, right? And taking a simple moving average, like a three-month SMA, you can see that it's accelerated into that. Maybe one other category, and we'll look at manufacturing. Manufacturing went up by about 23,000. So pretty, I mean, not a huge change.
+
+## [15:37] ADP and sector payrolls
+
+[15:30] but still a modest move up in manufacturing now let's go take a look at non-farm private payroll employment level uh if you're not familiar with this this is coming from the adp the automatic data processing research institute this is a lot noisier than the establishment survey that we just looked at but you can see that they also added 107 000 jobs when you're looking at total private if you would if you
+
+[15:55] switch this over to say manufacturing it they added only about 2 000 jobs sometimes looking at a year-over-year percentage change is interesting and you can see that it is shedding jobs right manufacturing jobs um have been have been dropping on a year-over-year percentage basis um but right they're still they're still basically at the same level that they were pre-pandemic
+
+[16:18] Right. So, yes, they've dropped year over year, but still the same level as pre-pandemic. And there is other times in the past, right, where they basically just trended sideways for a while. There's leisure and hospitality is one that's always interesting to check in with. It is basically flatlined since July. Right. It hasn't really made a huge move since July of last year. Looking at a year over year percentage change, it has come off its peak of 17 percent.
+
+[16:47] And it's now down to just about 5% or so. But, I mean, if this doesn't start to go up soon, then the year-over-year percentage change will, of course, continue to drop. Because, I mean, it's basically at the same level today in January as it was half a year ago, right? Now, of course, as we go into the summer, we might see that go up from sort of like a seasonality basis. But you get the idea as to why the year-over-year percentage change hasn't really...
+
+## [17:25] Temporary services trend
+
+[17:17] you know been going up as much because well it's basically been flat for the last six months um total temporary help services employees this has been one that has been in a in a decline for quite a while if you look closely it topped out in march of 2022 and it's been mostly moving down ever since but it actually did go up by about 3.9 000 jobs
+
+[17:40] In this most recent report, looking at a month-over-month percentage change, this is actually the first positive print that we've seen in this metric really since March of 2022. We had a couple, we had a few that came relatively close to putting in a positive print, but ultimately they were unable to do so. Okay, and this is one of those ones that looks a lot scarier when you look at it on a year-over-year percentage change basis. You know, it's still at negative 7%, and it's basically been around negative 7%.
+
+## [18:21] Job openings and Fed policy
+
+[18:10] you know, for about a year now. Job openings continues to slowly trend down over a macro scale. But in terms of locally, it has kind of leveled out here at this, you know, at around eight to nine million. So it hasn't made another drop just yet. And what a lot of this does is it really opens, it sort of raises the question, well, where is the neutral rate? You know, is the neutral rate
+
+[18:39] lower than where we currently are? Is it higher? Obviously, Powell has said many times that we are clearly in restrictive territory. But the question is, how restrictive is it? Or is it restrictive? I mean, if they paused here at 5.5% and the economy starts to reaccelerate, and by association, inflation starts to reaccelerate, well, that could certainly present a problem.
+
+[19:04] But is this just a fluke? And I think this goes back to why Powell is very resistant to the idea of a March rate cut. How can you cut rates in March when you have unemployment rate still at secular lows, when you have a blowout job report where you're gaining 300,000 jobs? And I know a lot of people are going to say the numbers are made up and manipulated, but that stuff doesn't matter. This is what monetary policy is based on.
+
+[19:34] These are the numbers that we got, right? The labor market is, it is and it has been resilient. It doesn't mean that it won't eventually fold. That's what usually happens in tightening cycles. But the process, the business cycle process can take years to ultimately play out. So we will see, you know, I think it's fair for Powell to say, like, we're probably not going to cut in March because we're only going to get two more data points for each series, for most series between now and the next Fed meeting.
+
+[20:03] And for this stuff, we're only going to get one more data point. We're only going to get one more unemployment rate print between now and the next March meeting. Because the March meeting is in late March, but we're only going to get one more unemployment rate reading between now and then. And I don't think there's going to be any, I mean, unless it comes in in February well above 4%, I don't really think they're going to cut.
+
+## [20:41] Industry job openings data
+
+[20:27] So I think it makes sense for them to just simply continue to hold their job openings in terms of manufacturing job openings. It also slightly went up. I'm still above the pre-pandemic levels. Some some categories look a lot more bleak, like retail trade is actually below pre-pandemic levels. But it actually did get a bit of a nice bounce here coming into the beginning of the year. And we can actually go back to last year and see that, you know, December.
+
+[20:55] marked a local high in job openings in the retail trade, and then it trended down through basically March. So we'll see if it does the same thing here or if it's a new trend. And I think that's what Powell's looking at is, you know, is this just like some type of seasonal behavior where there's resilience in the labor market, just like there was last January, and then the next following few months, it then went back down? Or is the economy starting to reaccelerate and people are starting to get...
+
+[21:24] You know, are more jobs being created? So I think, you know, honestly, I don't think they're going to cut in March. I think something pretty catastrophic would have to happen between now and March for them to want to cut. And I think really the question becomes not whether they're going to cut in March, but whether they're going to cut in May. And I mean, of course, it depends on how the labor market unfolds between now and then. But that's, I think, one thing we have to more so consider.
+
+[21:50] If you look at it from the other perspective, if you look at it not from the sense of job openings or people that have a job, but if you look at job quits, you can see that people are still relatively scared to quit their job. Normally, as we get further and further into tightening cycles,
+
+[22:13] You know, people are less willing to quit because they're less likely to find another job. A lot of people might not quit until they found another job. You know, if you think about it, most people don't go out and quit their job without having something else lined up. But there's maybe fewer people having stuff lined up because you can see that job quits continues to drop and is now below the pre-pandemic level. Right. And I mean, you can see that, you know, in prior economic downturns, this metric was going down. But the counterpoint.
+
+[22:40] to all of that is while it has gone down, it is still basically just back to where it was during pre-pandemic, right? So yes, this has basically just been getting a lot of the excess out. Now we're back to where we are pre-pandemic. And again, I think Powell's right. We have to get a few more data points here to make any conclusions. What if a lot of these metrics just sort of stabilize at the current pre-pandemic levels? If that's the case, then you don't really have any strong reason to cut.
+
+## [23:22] Job quits and initial claims
+
+[23:11] But if they continue to drop relatively quickly, then of course you would have more reason to cut. And I mean, you could also look at it in terms of like retail trade. I mean, you can see that in terms of retail trade, job quits are at $423,000. The last time they were this low was back in 2015.
+
+[23:33] So some sectors are certainly taking a bigger hit than others in terms of the flexibility of people to sort of quit their job and just go find a new job. And there's also the job quits rate, which is basically the same thing. Initial claims still coming in relatively low. As I've said before, if you're thinking about recessionary type initial claims, I think you'd have to see this in the 300,000 range.
+
+[23:58] for it to be recessionary. And so we're clearly not there at this time. And so I would not say that this constitutes as recessionary behavior right now. It has moved up here a little bit off the lows. Do note that in December, January 2022, or sorry, December 2021, January 2022, it had to move up. Same thing, January 2023, right? It had to move up. So I guess the question is, is it
+
+[24:27] Is it doing something similar where it comes down here, puts in a low, and then just trends higher going into the middle part of the year, which certainly could be the case, right? That certainly could be the case. But he didn't even put in a lower low compared to where it was last January, right? Last January, initial claims bottomed out at 194,000. This January, they bottomed out at 189,000. With that said, they've already shot up to 224,000, which last year, it took until the end of February for them to reach that level.
+
+## [25:08] Continued claims and risks
+
+[24:56] And so the stuff on the weekly is relatively noisy. I would always recommend putting in some type of moving average in there, whether it be a three-week SMA or a seven-week SMA to maybe get a better read on it. You can also look at initial claims per state, but it is really, really noisy, and this stuff is not seasonally adjusted. We could go look at continued claims. Continued claims continue to sort of show that while people haven't been getting laid off as much, there are still a significant number.
+
+[25:24] of people that are having a harder time finding a new job, right? So, you know, while people might be getting laid off at the same rate, there's still a lot of people that are having a hard time finding a new job. And that's why continued claims continues to go up. And really, you can see that a year ago, in January 2023, it was at 1.65 million. Now, remember, initial claims was the same, essentially, as it was in January 2023.
+
+[25:51] But continued claims in January 2023 was at 1.63 million. Today, it's at 1.9 million. Okay, so you have enough 300,000 people that are putting in continued claims compared to last year, right? So the layoff rate is essentially the same, maybe a little bit higher, but the number of people having a harder time finding a new job continues to slowly go up. And I mean, you can see that here.
+
+[26:18] January, it started to move up again. If you were to go look at last January, it essentially started, I mean, it was already moving up going into January, kind of like how it was over here, but it didn't find any type of local top until April. So that's continued claims. We also have continued claims per state, obviously not seasonally adjusted, so not that useful. But you can also look at the number of states where the percentage year-over-year change of continued claims is going up.
+
+[26:45] If you want to buy a certain percentage here, we'll say, okay, 30%. You can see that the number of states where the year-over-year change was 30% or more reached a high at 27 states back in November. It has now since dropped all the way down to 5, and now it's back up to 8, per the most recent reports. Number of states where the percentage year-over-year change in initial claims is greater than 30% hit a high last year in July at 18, and it just hit a pretty low level of 1.
+
+[27:14] in December, and now it's all the way back up to 16. And this is what, of course, it looks like in the grand scheme of things. Certainly some areas in the past where it had some spikes up, but it didn't do anything. It looks like in order to be squarely in recession territory, you would need to see this metric go up to above maybe 25 or so. Like if half the country, if half the number of states has a year-over-year percentage change of initial claims that are greater than 30 percent,
+
+## [27:58] Recessionary risk metrics
+
+[27:44] that has historically lined up with a recession. But we're just simply not there yet. And there's no guarantee that we get there. I mean, you can see that again, in July 2023, it went all the way up to 18. But then it just came right back down. Hires is another one that looks pretty weak, right? So some of the metrics look strong, some of them look weak. New hires still looks relatively weak, right? I mean, it did get a move up this past month, but still likely in a larger downtrend. Always possible it's going to bottom out.
+
+[28:12] I mean, it's going to bottom out somewhere. I don't know where that's going to be. And it's possible that it already has. But clearly the Fed, if you look at something like this, there's no way to know if it's bottomed out or not. And there's no way to know it because there's lags in monetary policy. We don't know the full extent of it until many years later. And it's only obvious, really, in hindsight. So again, I know a lot of that's confusing because there's so much data. But there's actually a cool thing we can do. We can actually look.
+
+[28:41] at sort of, you know, we can normalize prior behavior and look to see, you know, is it recessionary or is it not? And we actually have it by categories here, interest rates, production and business, national income and product unemployment. And in terms of employment, while some risks are slightly elevated, they're still relatively low.
+
+[29:01] And even across the board, the main risk that is elevated is just yield curve risk, interest rate risk. And the problem, of course, is that the longer they take to go to loose monetary policy, the more they risk this risk over here spilling over into these other categories. But again, it's really hard to know exactly when that's going to occur. And it's impossible to time that perfectly.
+
+[29:24] And there are cases in the past where the Fed has achieved a soft landing, and so I think that's always something you should keep in the back of your mind. 1967 was one, the mid-1990s was another. If you were to go take a look closer at some of the risk stuff, say the unemployment rate risk, it's at .005, right? Really, really low. It was starting to spike in October, but now it's come right back down. The one with the highest risk is job openings, because job openings has continued to fall.
+
+[29:52] that risk has been all over the place, right? I mean, it's gone up, it's gone down. But until it really goes up and stays elevated, it's hard to know exactly when it's going to hit. And then maybe finally, we could look at continued claims risk. It's popped up a little bit over recent months, but even recently, it's fallen back in a little bit. So interesting way to view the markets. We could also go look at, very quickly, we could go look at the SOM.
+
+## [30:24] Sahm rule recession signals
+
+[30:21] I believe it was the SOM rule recession indicator. So if you look at the SOM rule recession indicator, it actually dropped back down. So what this means is when it crosses the gray line, that is a recession signal. We haven't crossed it yet. So that signal has not yet been given. And again, I know people might be...
+
+[30:41] frustrated by certain things, whether you want it to just go back down and have a soft landing or whether you want there to be a surge in this stuff just so the Fed will finally pivot and maybe the smaller businesses will start to do well. It's important to remember that the business cycle takes years to play out, right? You should not be looking at this sort of stuff.
+
+[31:04] And saying, all right, this has got to happen on a really small time frame when we know it can simply take years for it to play out. So please keep that in mind. And we actually have the SOM rule recession indicator per state. So we've coded it up to have it per state. And you can see like in Alabama, it has not triggered. But I imagine it has triggered in California. Yeah, it has triggered in California. I imagine it has triggered in the District of Columbia.
+
+[31:34] right? It has. In Florida, probably not, right? It hasn't. It's getting closer, but it has not yet triggered. In Texas, it probably hasn't. We just saw the unemployment rate, I believe, go down. Yeah, so you can see that it actually went down. And New York, I don't think it has. I could be wrong. In New York, it is getting, I mean, it's getting relatively close, right? It's at 0.433.
+
+[32:01] So 0.5 is the threshold. So in some states, it's getting closer, a lot closer than others. And then you can also look at simply the number of states where the SOM rule has triggered. And you can see that it has been recently going up, right? It found a local top last year or in late 2022 of 13. It then went all the way back down to two.
+
+[32:23] for a lot of 2023 and now it's starting to go back up right so it went from 2 to 6 to 11 and then now it's at 18. so that means now 18 states have triggered the som rule now the som rule was not designed at a state level in mind but if you did take some leeway and and apply it to that then you can see that 18 states have now triggered the som rule we could also go take a look at smooth recession probabilities still relatively low
+
+[32:50] Only as of December 2023, the odds that we were in a recession are only 0.74%. So relatively low odds that they will backdate a recession to the end of 2023 at this point, given the smooth US recession probability indicator. We could also go take a look at the Kansas City Fed Labor Market Conditions Index. Continues to slowly drop, but still well above the zero line.
+
+[33:17] um it's currently coming in at 0.78 there's also the kansas city fed labor market conditions index which i think it's probably worthwhile to apply some type of a moving average to this and you can see that it's basically just sort of oscillating around zero so not a whole lot of growth but it also it clearly does not look like you know these drawdowns at this point so we've covered a lot
+
+## [33:41] Investor impact and strategy
+
+[33:40] As a reminder, in terms of how does this affect you as an investor, the one thing I will continue to reiterate, and I've said many, many times over the years, is that the further you get into tightening cycles, the more those higher market cap stuff outperforms the lower market cap stuff. And the reason is because the balance sheet of companies like Apple and Meta and Alphabet and Microsoft, right?
+
+[34:10] and NVIDIA, the balance sheet of those companies are really healthy. And a lot of investors can look at that and say, all right, you know, these companies, they will survive whatever comes next, right? They will survive it because they're not going to go anywhere even if the Fed does push us into a slowdown, right? The problem is that the lower market cap stuff, they're not getting that lifeline, right? Like think about all the small businesses that just started their company a year ago. They're not necessarily
+
+[34:39] They don't necessarily have, you know, billions of dollars of cash on hand to fall back on. And so what happened today, right? You have the S&P up, you have the NASDAQ up because the mega cap tech stuff are doing really, really well, right? Meta is up 20% today alone. By the way, you know, Meta was a company back in late 2022. I was very vocal.
+
+[35:04] on ITC Premium that regardless of if a recession ever does come, I said that $100, less than $100 is extremely deep value on something like Meta. And now what's crazy is a mega cap tech stock is up essentially 5x since then. We talk about Bitcoin and I also bought some Bitcoin back then, but Bitcoin is only up about 3x. I mean, you're talking about a mega cap tech company.
+
+[35:33] up 5x in just over a year. And again, the receipts are there on ITC Premium where we talked about how even if there is an eventual slowdown, Meta will likely not take out this low. And what will more likely happen is we'll just put in a much higher low. So the issue, of course, for lower market cap stuff is that
+
+[35:58] The money just keeps getting diverted into all these mega caps because investors are more confident that the mega caps can actually survive, right? And money wants to find a home. It wants to find yield somewhere. And so it gets diverted into the mega cap stuff. The problem is look at the Russell today, right? It's down half a percent, right? It's down. And why is that? Well, it's because a lot of the companies in the Russell, they don't have...
+
+[36:26] you know, tens of billions of dollars to fall back on. And all this means, all the labor market report means, is that the Fed is now further away from cutting than they were a few weeks ago. Now the market is thinking there's only a 21.5% chance there's going to be a rate cut in March. So the companies that are relying on looser monetary policy to increase demand, those companies now have to wait even longer to see that, right?
+
+[36:55] They have to wait even longer to get to the point where they can say, all right, great. We have lower interest rates. Therefore, we're going to get more demand. And then their stock price goes up, right? That has been pushed out. So that the issue for the smaller market cap stuff is the further and further and further that rate cuts get pushed out, some of these companies just...
+
+[37:23] They say enough is enough and they go bankrupt, right? And they lay people off. And so that's where we are in the business cycle is that a lot of these smaller companies, right? Those are the ones going bankrupt, laying people off. And a lot of the money is getting diverted into the higher market cap stuff that people are more confident will survive long-term. That's at least my interpretation of it. And you can really understand it even better by looking at, say, like the valuation of the Russell against the NASDAQ.
+
+## [37:48] Market outlook and rates
+
+[37:53] The Russell continues to bleed to the NASDAQ as we are continuing to go into looser and looser monetary policy. Do you see this as we're going further into tightening, not looser monetary policy? Do you see these months here? There's about half a year here where the Russell outperformed the NASDAQ. That was after we got back into QE and loose monetary policy. But the further we go into tighter and tighter monetary policy,
+
+[38:22] And by the way, you don't have to raise rates to go into tighter monetary policy. It could just be that you hold them there for a while, right? Think about how many companies would really like there to be lower interest rates. I mean, even on the earnings call with Tesla, I believe they were talking about how some of their demand issues are just because of rates are so high. And if rates could come back down, that would bring demand back. But if you're the Fed, how do you lower rates with blowout job reports like we just saw? Because if you do, if you do lower rates,
+
+[38:51] too soon then you run the risk of inflation re-accelerating just like it did in the 1970s where by the way it came down here to three percent and then it started to re-accelerate okay the fed doesn't want that we're at three percent right headline inflation has been at three percent since june it hasn't it's been sticky it hasn't made that move core inflation has
+
+[39:17] you know it it's been moving down but not as quickly as the fed would like and so the again the issue is that until we get back to lose to monetary policy those lower market cap stuff are not going to do as well as as the higher market cap stuff now that doesn't mean they can't ever go up in value right if the higher market cap stuff goes up it can lift the other stuff up but it just means there's not as much money
+
+[39:44] going into those other places just simply because investors are spooked if they can even survive the tightening cycle. And it goes back to all these ideas that we presented about higher market cap stuff doing better and lower risk stuff doing better than higher risk stuff. And the higher risk stuff will likely start to do better on the other side of rate cuts. But at this point, I don't think the argument is whether we get a rate cut in March. I think the argument is, do we even get a rate cut in May?
+
+[40:14] The Fed has said many times they're probably only going to cut. I think in their dot plot in the SCP, the Summary of Economic Projections, they've said they're likely only going to cut three times this year. And the market is still pricing in five rate cuts. They were pricing in six. Now they're pricing in five. But there's a good chance that the market still has too high of expectations. And if you go back to the last...
+
+[40:44] cutting cycle, you can see in 2019, in 2019, they only cut three times, right? They cut in July, September, and October. July, September, and October. So maybe the Fed cuts in May, but if they do, then maybe they cut in July. So maybe they do May, July, and November. Or maybe they delay it until June, and they do June, September, and December. That could be something that plays out.
+
+[41:13] I think it makes sense to be open-minded about that and to remember that as it relates to sort of cryptocurrency and whatnot, it wasn't until the Fed started to cut rates that Bitcoin showed a lot of weakness, right? Because remember, last cycle, just sort of remembering what happened, it was around the time of – if we just pull it up.
+
+[41:41] It was around the time of rate cuts that Bitcoin finally showed weakness. At this point, we're still pushing out rate cuts, right? So we don't know how long it's going to take in order to even get to rate cuts. But it's probably not going to be March. And it might be May, but we will have to wait and see. Anyways, if you guys like the content, make sure you subscribe, give the video a thumbs up. And again, check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com. I'll see you guys next time. Bye.

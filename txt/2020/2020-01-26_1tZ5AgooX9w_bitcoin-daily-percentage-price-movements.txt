@@ -1,0 +1,55 @@
+---
+video_id: 1tZ5AgooX9w
+title: "Bitcoin: Daily percentage price movements"
+date: 2020-01-26
+url: https://www.youtube.com/watch?v=1tZ5AgooX9w
+duration_s: 424
+words: 1149
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and context"
+  - "01:05 Daily percentage analysis"
+  - "02:32 Volatility trends and scale"
+  - "05:24 Future outlook and closing"
+---
+
+## [00:00] Introduction and context
+
+[00:00] Hey everyone, thanks for coming back into the Cryptoverse. Today we're going to be looking at Bitcoin daily price changes, but we're actually going to look at percentage change. Yesterday we looked at just the magnitude. So today we're actually going to look at percentages because in the last video I did say, you know, the percentage hasn't really changed a whole lot over the years. So let's actually dive into that. So if you guys like this content, please subscribe to the channel and turn your notifications on.
+
+[00:26] And check out the Telegram and Discord channel in the description below. So here, this is the graph I showed yesterday. And this is, all it is, is it's the daily price change of Bitcoin as a function of time. And this color code here is not a third dimension or anything. It's just color coding it based on the price change. And I did that just so you could more naturally see, you know, regions that correspond to one another. For instance, this peak.
+
+## [01:05] Daily percentage analysis
+
+[00:56] becoming kind of this median area, which has now become this low in terms of the magnitude of the price change. But let's actually jump into percentages. So if we were to look at the daily percentage change of Bitcoin since inception, you can see that most of it is actually clustered plus or minus 5% or so.
+
+[01:21] You know, there's a few data points way up here where you see, you know, daily changes of 70%, 80%, 90%. But that was in the very early days. And in fact, you know, in the last several years, we haven't really seen daily changes of Bitcoin, you know, that are greater than 25%. And in fact, it's really hard for us to even get up.
+
+[01:46] to a daily change of 20%. You can see we hit negative 20% at the beginning of 2018 and we were at positive 21, 22, 23% at the end of 2017 in a single day. But for the most part, Bitcoin, the volatility, the daily volatility is around
+
+[02:13] plus or minus, say, 5% or so. You will see regions where we get up to, say, 10% to 15% in a day. And it's those sustained 10% to 15% per day that are what ultimately causes those massive bull runs. Now, let's zoom in on this a little bit and look at it in a slightly different way. Because if you look at this figure,
+
+## [02:32] Volatility trends and scale
+
+[02:39] You know, it's hard to really see what's going on. So what we're going to do is we're just going to look at the absolute value of the percent change. So instead of looking at, you know, what negative and, you know, negative 20, negative 40, we're just going to be looking at the absolute value. So just the volatility, and we don't care which way it goes. And we're also going to be looking at it on a log scale to try to, like, you know, expand the data point so we can see where they're falling.
+
+[03:05] So you can see there's clearly this upper region that does seem to be somewhat decreasing, in a sense, and that would be the daily volatility. You can see that it is somewhat decreasing based on these imaginary lines that I've drawn. And, you know, I mean, starting at a daily volatility, you know, back in 2010, you know, upwards of 100% almost,
+
+[03:34] down to, you know, 20 to 25% today. So you can see it has been decreasing. And you can also see that the levels of, you know, or just the days in which we're seeing gains above 10%, which is 10 to the 1, the days that we're seeing gains or losses above 10% are becoming fewer and fewer as we move on. You can see early on we had quite a few of them, you know, anything above this line.
+
+[04:03] this right here and then as we've gone through time it has started to dwindle some and one of the interesting things as you can see you know right around in this yellowish greenish region it's very clustered in this region so you know there's just there's just a lot of days where the the daily volatility is is very low so I just want to highlight that and then of course there's also days where the
+
+[04:31] the percent change is basically negligible. I mean, you can see days where it might have only changed, say, 0.1% or 0.01%. Some days it was even lower. And because it's a log scale, this really stretches out the graph. So what I'm going to do is I'm going to basically just cut it off at 10 to the minus 2 and just say if it's 0.01%,
+
+[05:00] um we don't really care if it's any lower than that so let's stretch it out even further and here you know you can you can see that most everything for bitcoin falls between you know plus or minus 10 percent basically between this horizontal line at 10 to the 1 and then
+
+## [05:24] Future outlook and closing
+
+[05:19] align at 10 to the negative 1. So most everything falls within this window. So I know I said yesterday in the video that while the dollar amounts were changing because we've seen initially we saw volatility of say $10 over here in the first market cycle and then we saw it at $100 in the second and then at $1,000 in the third and I said well maybe in this next market cycle daily
+
+[05:49] Daily volatility will see of, say, $10,000. But if Bitcoin is already $100,000 at that point, that would still correspond to a daily percentage change of maybe only 10%. So I hope this is informative to everyone. This is more or less just a video to add on to the video from yesterday, just because I do try to keep the videos to reasonable lengths of time when I can, even though some videos are a bit longer.
+
+[06:18] So again, if you guys like this content, please subscribe to the channel and turn notifications on. Tomorrow the video will be on Ethereum, and we're going to be looking at daily percentage changes and price changes in Ethereum and the history of that. So if you want to see that, then tune in.
+
+[06:36] And I think that will wrap it up for this video. And I will say that we will be, you know, as we go through the week, we will be hopefully looking at some other coins with this sort of stuff. And again, if you guys want more content and want to jump in further, I do have a Patreon channel that you guys can see in the description below, where I do, you know, basically daily updates on those for people who are subscribed. All right, guys, that's it. Bye.

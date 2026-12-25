@@ -1,0 +1,70 @@
+---
+video_id: G-iaXvjqBaY
+title: "Bitcoin: Fear And Greed Index"
+date: 2022-03-30
+url: https://www.youtube.com/watch?v=G-iaXvjqBaY
+duration_s: 543
+words: 1849
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 <Untitled Chapter 1>"
+  - "00:04 Bitcoin and the Fear and Greed Index"
+  - "00:18 The Fear and Greed Index"
+  - "02:04 Moving Averages"
+  - "02:09 Moving Average"
+---
+
+## [00:00] <Untitled Chapter 1>
+
+## [00:04] Bitcoin and the Fear and Greed Index
+
+[00:00] Hey everyone and thanks for jumping back into the Cryptoverse. Today we're going to talk about Bitcoin and the Fear and Greed Index. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel, which you can find a link to in the description below. Let's go ahead and jump in. So the Fear and Greed Index is actually not one of my indicators. I'll provide a link to the website where you can follow it down in the description below. But the general idea is that we sort of sway back and forth from
+
+## [00:18] The Fear and Greed Index
+
+[00:29] being fearful to being greedy. Now, as you guys have probably experienced over the last four months, it can be an extreme fear for weeks on end, even with the price dropping. So you could see it at an extreme fear in like 49k. And then a few weeks later, you can still see an extreme fear at 39k, and so on and so forth. So in terms of a raw value,
+
+[00:53] it might not be as useful sort of tells you what you already know like if the price is going down obviously people are fearful the price going up obviously people are greedy one of the things we can do though is we can say well what if we so here's basically the fear and greed index by the way color coded um
+
+[01:10] over the price okay so we have the price on the primary y-axis on a logarithmic scale and it's color coded by the fear and greed index so sort of does a good job i think of sort of showing what i just said you can also see that in late 2020 and early 2021 we saw the fear and greed index at times in the 90s even when the price of bitcoin was still below its prior all-time high so if you had sold all your bitcoin just because the fear and greed index was flashing 95 at 19.71 k back on december 1st 2020
+
+[01:39] you would have obviously missed what came after it. So it's not necessarily the most useful in terms of looking at the certain raw value of it. And also in the downtrend, you can sort of see a similar thing. However, as I've said before, that doesn't mean it's not useful.
+
+## [02:04] Moving Averages
+
+## [02:09] Moving Average
+
+[01:55] Sometimes you just have to mine the data a little bit to find something that might be a bit more useful. And one of the things we often do with a lot of other things, we just look at moving averages, right? So one of the things we can do is we can first look at a seven-day moving average. And why don't we just go ahead and just look at that seven-day moving average? This is what it looks like. And it does a better job of sort of showing some of the trends, but it's still not as good as we might want to get it.
+
+[02:24] What if we switch it to 90-day? I really like looking at this metric on the 90-day moving average. So you're essentially looking at a three-month moving average of the fear and greed index. And with the most recent pullbacks below the bull market support band that have lasted, as we said, three to six months, one lasted three months, and the second one lasted four months, having a 90-day moving average of the fear and greed does seem to be a good way to look at it. One of the things you'll notice is that the 90-day estimate of the fear and greed
+
+[02:54] has actually never gone below approximately 2425, somewhere around that area, 2425. We saw that at the very end of 2018. Okay, you can see we went all the way down to like 24.43 for the 90 day moving average in February of 2019. So it was a bit of a lagging indicator because it sort of takes people a while to start to feel greedy again after the bottom has fallen out with a 40 or 50% capitulation. But this is what we saw.
+
+[03:23] phase over here we're sort of in a downtrend with a 90 day moving average of the fear and greed index we were putting in lower highs and and we were also sort of putting in a lot of lower lows as well until ultimately we we broke out of it back up to the upside but in the same manner we also have seen before where it's bottomed at around 26 or so all right so we saw that back in in in 2020 where where this fear and greed index the 90 day of it bottomed around 26.
+
+[03:53] What's interesting is that if you look at the fear and greed index and where it bottomed in the summer, it bottomed in early August. So it missed the actual price bottom by a couple of weeks or so. But what it does show is that when the 90-day moving average is, say, below 30 or something, like if it's below 30, as long as you have the right...
+
+[04:20] outlook, right? As long as you're not thinking that it has to go up tomorrow, because if you find yourself in some type of situation, like, let's say 2018, it could still be a few months away. But historically speaking, when the 90 day moving average of the fear and greed index is below 30, it tends to be a fairly attractive area to sort of move into the market. One of the things we've discussed are, you know, are when the market is bullish and when the market is bearish.
+
+[04:46] And overwhelmingly, it seems like most people just want to buy when the market is bullish. But really, if history is an indication, buying when the market is bearish doesn't work out a lot better. Because when you're buying when the market is bearish, you're sort of buying when most people don't want to. Typically, their herd gets things wrong.
+
+[05:01] over over a longer over a longer time frame and so it would make sense in general if history is an indication of dca bitcoin when the market is bearish and just want to wait for it to turn back to the you know back bullish which it historically always has done okay so looking at the 90-day moving average of this metric you can see that it's actually been below that 30 threshold um essentially since mid-february
+
+[05:25] okay and we're still below it even now we're still below it again it is a lagging indicator so it's not going to it's not going to work out perfectly if the price of bitcoin were to come back down i imagine the fear and greed index could still hang out below 30 for a while but if the price continues to sort of slowly move up like it has been then we should see the fear and greed index come back up higher on the 90-day moving average we can also quickly take a look at it on say a
+
+[05:49] a exponential moving average and ema and if we look at the 90 day on the ema the 90 day ema of the fear and greed index it tells a fairly similar story although there are a couple of differences noting there are some of the main differences between say late 2018 we can see that we actually were coming a lot lower especially as we got later on and then we also went lower back in in um in april of 2020. this time though what i find interesting
+
+[06:18] is that the 90-day EMA bottom that we just saw was also the same bottom that we saw at the bottom of the summer lull, which also occurred just within a few days of the actual price bottom. So the price bottomed, I think, on like July 20th or so. The 90-day EMA of the fear and greed index actually bottomed about six days later or so.
+
+[06:43] Not a bad catch. I mean, again, it is a lagging indicator, but the nice thing about EMAs is they react a bit quicker. But you can also see that it bottomed here at approximately 30.83, and then recently you can see it bottomed at around 30.75 or so. I mean, we're probably not getting these exact, but you get the idea, right? Around 30, 30.83, 30.8, and this one was also around 30.8 if you round, or maybe 30.7.
+
+[07:11] For 30.73. So it's interesting because you look at these things, you say, well, it sort of bottomed at the same area that the one over here did.
+
+[07:20] So interesting indicator. You know, this is one of the things we don't talk about a lot on the channel, the fear and greed index, because again, the raw values can really be kind of hit or miss, but it doesn't mean you can't mine the data and find something that might be a bit more useful. And when you do this, I think it does provide a more useful way to look at the market and to just really recognize that when it's fearful, when you're fearful, when the market is overwhelmingly fearful.
+
+[07:44] It doesn't mean the floor can't fall out, right? It does not mean that. There's always a downside risk. But as long as you have the conviction to just sort of keep DCAing through it, it tends to be only a matter of time before things shift back the other way, okay? So even over here, when we started to come back down, it can be really difficult to DCA through these phases, but you just have to be patient because eventually things, historically, they shift back the other way. Same thing during the summer lull.
+
+[08:08] right same thing here eventually it shifted back the other way where we find ourselves you know we found ourselves in a very similar position over the last several months where the 90 day has been the 90 day ema and the sma has been relatively low for quite a while kind of sucks to dca during those phases especially when it seems like the price could just go back down but ultimately as long as you have the right time frame it historically has worked out relatively well if you guys like the content make sure you subscribe to the channel get the video thumbs up you can access this chart
+
+[08:37] as well as at least the moving averages and whatnot of this chart through the website intothecryptoverse.com. We also have a lot of other charts as well. Make sure you guys check it out. A lot of on-chain charts, social metrics, ROI charts, regression charts, strategy dashboard, telegram channels, etc. So make sure you guys check it out intothecryptoverse.com. We have a sale. You can like in the low rate. Thank you guys for tuning in. Subscribe, and I'll see you next time. Bye.

@@ -1,0 +1,85 @@
+---
+video_id: rnVheFpS4WI
+title: "Tesla logarithmic regression and risk"
+date: 2020-09-12
+url: https://www.youtube.com/watch?v=rnVheFpS4WI
+duration_s: 710
+words: 2386
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "02:10 Risk"
+  - "04:07 Risk levels"
+  - "07:07 Similarities"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone and thanks for jumping back into the tesla verse today we're going to talk about tesla and we're going to be looking at the move that it's gone gone through over the last several weeks so if you guys like the content please subscribe to the channel to see future tesla videos please give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below let's go ahead and jump in so you know the last time we covered tesla was a few weeks ago and it was when we had just entered this you know
+
+[00:28] overvaluation region that we had actually never entered before so the first thing to note if you haven't seen this is the yellow line is our quote-unquote fair value logarithmic regression fit up tesla trying to identify you know what is say a fair value um our green lines show our undervaluation band and then our red lines show our overvaluation band
+
+[00:51] And the overvaluation ban was made, obviously back to encompass these points right here, these three kind of mountains over here. And you can see most recently, we actually went slightly above it for a very short period of time. Now, the first thing that I would anticipate people asking would be, well, what about the stock split? This was...
+
+[01:12] you know i i basically got the price data i went back and i just got the you know got that price data for all those different times it was just adjusted based on on the stock split right it was a five to one so for every one tesla stock you owned you ended up getting five back so it's a pretty easy adjustment um but ultimately the regression fit um you know that that part of it stays the same so you can see that you know these encompass these three moves here encompass this
+
+[01:41] overvaluation region that we saw back in 2014 2015 and even in some in 2013 and then we recently went above it again and where you know that the claim right is that this move here uh is is essentially unprecedented and that it does seem you know
+
+## [02:10] Risk
+
+[01:59] to be significantly overvalued now that doesn't mean that it can't continue to go up right we know that this is always a possibility but you also have to recognize the risk involved uh in purchasing tesla when it's up so much in in a very short period of time one of the things we talked about in the last video was the risk level of tesla right we we said you know what we we can we can look at prior prices uh prior volatility in time come up with a risk metric to identify uh you know times where it seems like the the market is
+
+[02:28] is overvalued and to systematically take profits in those regions so this is a risk metric it goes from zero to one uh zero being historically the best time to buy tesla you can see you know at this point here at this point here and then one being you know when it when it's getting into this orange red region so between 0.8 and one it historically is uh you know precedes a pretty sharp
+
+[02:53] uh you know correction in the short term but then again i mean it's tesla so it does tend to tend to recover quite quickly i'm a long-term tesla bull of course like i'm i expect really great things out of tesla over the next few decades i certainly think that the prices of today even even though they're overvalued right now in 10 years from now i imagine these prices will be you know
+
+[03:15] um something that people would wish for uh but with that said in the short term there is a lot of risk right and we identified that high level of risk when we were up here a few weeks ago go back and watch the video when we were nearing this region we said okay all right guys we are more overvalued than we already have been
+
+[03:32] we might expect a correction in the short term. And it seems like there has been one. Now, if you take out the color and just plot it here on a plot, the risk, which is the orange line corresponding to the secondary y axis, noting that the price of Tesla is on the primary y axis.
+
+[03:50] on a logarithmic scale which means each major tick to each major tick is 10x it's a 10x move right so ten dollars a hundred dollars a thousand dollars remember there was that stock split so we've adjusted historical prices to account for that um and then you can see that you know there
+
+## [04:07] Risk levels
+
+[04:08] if you go basically based on on say buying it very aggressively up to say 0.8 i'm pretty aggressive with with things like tesla and anticipate holding it for a very long time and i only really start selling it when the risk level gets above 0.8 as we've said for for a long time now so you can see that that's happened a few times back over here back in 2013 we we entered this region and you can see it proceeded
+
+[04:34] uh right before a pretty significant sell-off when it comes back into this less than 0.8 risk ban right then i just start dcaing my buys again because again i'm a long-term testable um for those of you that generally follow the channel and you you follow the the cryptocurrency stuff that i do you know buying at 0.8
+
+[04:54] uh or less than 0.8 is a lot higher than i would do for crypto but tesla you know tesla doesn't doesn't really have the same type of uh price movements as cryptocurrency does so it's completely different uh completely different bog game and the same goes with the s p 500 generally speaking um
+
+[05:12] So the idea, right, is when we get into these regions to take profits, right? And then if we come back down, it's just to reinvest those, right? So when we come back down into this region, you see the price came down. You reinvest because we came back into these buy regions. This is according to my own risk tolerance. And then when it goes back up, you know, I would not have sold here, right? Because it did not reach that.
+
+[05:38] new, you know, back to that 0.8 risk level. So I just essentially just keep on buying, keep on buying. And then eventually, you know, we get back into that into that risk band of 0.8 or higher, which to me does trigger, you know, one of those short term sales.
+
+[05:54] in the hopes of buying back in so you can see the the risk went up to between 0.8 and 0.9 came back down to around 0.45 and then it quickly went back up so you can see that it reached one which is basically the the highest level of risk it's ever been it was more overvalued than it ever had been and you can see we came straight back down to the 0.8 risk level and it bounced off of it a little bit so for now you know at these prices
+
+[06:22] uh i personally would not would not be buying tesla it doesn't mean it can't go up i still own a significant amount of tesla um but i would like to for my own risk tolerance right i would like to see this come back down a little bit uh before i would start purchasing again myself just because it seems like to me it's it's fairly you know i mean the price has gone up
+
+[06:42] you know, in order of magnitude, right, in a very short period of time. So just don't lose focus of like, you know, what's gone, what's happened in the last year, you know, remember how far it's come, doesn't mean it can't go higher, just recognize that the risk right now is incredibly high. So, you know, one of the things I wanted to just show really quick, or as a reminder,
+
+## [07:07] Similarities
+
+[07:05] is, you know, looking at it in trading view, a lot of you guys prefer to look at it in trading view rather than say on my own chart. And you can see those, you know, these general, some similarities, right, between this move here and then the move, so the move we saw in 2013 and then the current move, right? This one is even more pronounced, right? But I mean, essentially, there's a lot of similarities, right? We moved sideways for a while until we got into the green band or near it, right? We touched on it.
+
+[07:35] and then we came up to the red band we shot through it we shot through this region up to the red band right three peaks and then sideways down to the green band straight through it i mean yes there was this correction in the short term but more or less straight through it when you're when you're talking about the time frame of years straight back up to the red band we had our first peak here in june we came back down um and you might even consider this whole thing to just be one peak but then we had say a second peak
+
+[08:04] if you if you want to call that a second peak right so comparing you know maybe if this one these are our further spread out and we can't we don't really know until we've uh have a little bit more time but if you say like first peak second peak third peak and then say this one's a little bit more condensed say first peak second peak and then maybe another third peak coming but we're still in that overvaluation territory right we even came slightly above it for for a couple weeks and now we've dropped back down some um so keep that in mind i mean you know you take a measured move here
+
+[08:34] from you know just from say uh june of 2019 so about a little over a year ago right and at the top it was up 1200 so this is a pretty substantial move uh you know i i i
+
+[08:49] love tesla right i own a lot of it but i'm just saying you know be careful if you're buying it at these prices because it is it is fairly uh fairly overvalued right now in my opinion um so let me know what you guys think we do have the telegram channel make sure you uh join that we also have the the youtube channel oh there was actually one other thing i wanted to talk about um uh we have the youtube channel of course i meant to say please subscribe to the youtube channel one of the things that i was looking at too
+
+[09:15] uh which i mean it's not really i don't think it's that informative right but if you look at the 20-week moving average uh you can see some similarities as well um but it is there are there are some some differences here but you can see say this peak here and then a drop below the 20-week back up back to the 20-week and then one final peak before basically moving sideways for a long time so today you can see okay well we came up
+
+[09:44] Again, it's not an exact match here. Came back below the 20-week, back up.
+
+[09:50] then back down we haven't actually reached the 20 week yet the 20 week currently is at 261.77 so a pretty substantial drop from where we currently are but no the 20 week moving average is moving up rather quickly so you know give it a little bit of time and and it's going to be at 300 itself so watch out for this you know if it does come down if the price does come down maybe look out for that 20 week moving average as a potential support region
+
+[10:16] One of the things I also want to show is the 50 week moving average. If you look at the 50 week, you can see that we didn't even touch it as support. But once we got to it in December of 2014, we broke through it. And then that was essentially the end of this amazing move. So in the future, it's not really something you need to worry about too much right now. But in the future, if you see us breaking the 50 week, which is currently at only 163, note it will continue to move up, though, because the price has been very bullish.
+
+[10:45] over the last few months. So the 50-week will continue to move up if you see us break it. It could signify, you know, that things are going to cool off for a while. But for now, you know, if we do come down, I would say, again, look out for the 20-week moving average, which is currently at 261. And also, you know, if you want to follow the risk levels, make sure you subscribe to the channel. We actually have the premium list, okay? So we do the YouTube.
+
+[11:11] We do the YouTube videos to show you guys the risk levels occasionally. If you want access to more frequent risk levels of Tesla, I'm going to be adding it to the risk dashboard, which generally focuses on cryptocurrency, but I'll be adding it to the risk dashboard this weekend. So make sure you check out that. It's intothecryptoverse.com if you want to check out the premium list. It's mainly crypto, but we do a little bit of stock stuff too. Tesla is one of the stocks that I own, and I've been super...
+
+[11:39] interested in Tesla for a long time, which is why we cover it. But let me know what you guys think about the content. Please subscribe to the channel, give the video a thumbs up, and I'll see you guys next time. Bye.

@@ -1,0 +1,297 @@
+---
+video_id: JI7-s6YYRCM
+title: "Into the Cryptoverse: A year in review"
+date: 2020-06-20
+url: https://www.youtube.com/watch?v=JI7-s6YYRCM
+duration_s: 3068
+words: 9852
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Channel anniversary intro"
+  - "01:56 Channel history and origins"
+  - "04:30 Analysis of BOM token"
+  - "08:10 XIO Network overview"
+  - "12:28 Market insights and growth"
+  - "14:42 Nano performance analysis"
+  - "18:18 Litecoin market outlook"
+  - "20:56 XRP market strategy"
+  - "25:08 Chainlink evaluation"
+  - "28:09 Cardano and growth potential"
+  - "30:10 Ethereum trends"
+  - "35:37 Bitcoin long-term cycles"
+  - "40:42 Predictive market models"
+  - "46:54 Future plans and conclusion"
+---
+
+## [00:00] Channel anniversary intro
+
+[00:00] Hey everyone and thanks for jumping back into the Cryptoverse. Today I am actually celebrating the one year anniversary of the first video I put on YouTube and it's been a really long journey. You know, over the last year we've explored a lot of different coins, a lot of different types of analysis and I've definitely, you know, grown a lot during that period of time. I've learned, you know, things that have worked, things that haven't, things that people tend to enjoy and things that they don't.
+
+[00:29] But in this video, I'm going to go through kind of, you know, the history of the channel, the way everything got started. And then we're going to look at a lot of the different charts that we've developed over the last year or so. And basically just talk about, you know, talk about what's been developed and then talk about kind of what the plans are for the future of the channel.
+
+[00:51] So let's go ahead and jump in. So the first thing I wanted to point you to is I had this goal of reaching 21,000 subscribers by the one-year mark. Obviously, I did not start with this goal. My initial goal was to reach 1,000 members within a year. 1,000 subscribers, I should say. And then it took me about five or six months to get to 500 subscribers. And then it took me another five months to get to 20,000.
+
+[01:20] or maybe six, seven months to get to 20,000. So if you do think about starting your own channel, don't get discouraged by what happens early on. It's hard to get traction. I would say just stick to it because all you really need is a few videos to go viral and then your channel can really start to move. So if you've always been on the fence about, okay, should I start my own business or should I start my own YouTube channel, whatever it may be, remember that you just have to stay persistent at it and stay diligent.
+
+## [01:56] Channel history and origins
+
+[01:50] and continue to shine and I think it'll work out. So let's go ahead and talk about the history of the channel. So I did my PhD from 2013 to 2018 and during that time I had plans to launch a YouTube channel. But I knew that if I did it while I was in graduate school that I would never finish my dissertation. So ultimately I decided to wait until I graduated.
+
+[02:18] And then about a year after I graduated from graduate school, I decided to jump into YouTube.
+
+[02:24] But at the time, I was actually pretty nervous about the whole idea because there were so many people making videos on a lot of different coins. People everywhere were already discussing Bitcoin and Ethereum and a lot of the major coins, and it felt like the market was saturated in a sense. But I also had plans to make my channel unique in that we don't often pull up TradingView. I like to make my own charts and look at things in a different way that you won't find.
+
+[02:53] anywhere else really and so I decided to make my channel about this but I was still nervous to really go into the big coins basically because I was I was worried about just you know criticism hindsight obviously I think that was I I was a little bit too you know too worked up about it but I was waiting for the right opportunity to to jump in
+
+[03:17] And I feel like that opportunity presented itself back in early 2019. There was the launch of a coin or a token that, you know, it wasn't being analyzed by anyone. It was new. It was kind of a new idea. This was a way that I could test out my, you know, my videos and types of graphs that I could make on a smaller community to see how they would respond and to tweak.
+
+[03:43] you know, my methods, in a sense, before I really built up to larger coins. I'm curious if anyone can guess what token that was. I haven't spoken about that token on this channel in probably around maybe like six months or so. But it was the very first video of the channel. From this point on, from the video and this point on, this is going to be a longer video, so...
+
+[04:07] If you are interested in watching the whole thing, you might want to pause it, go get yourself a drink, get comfortable, because it's going to be a long video. But go ahead and guess if you know what token that was that I launched the channel on to really explore looking at different types of analysis. So go ahead and pause the video, try to think what was that first token I looked at. Well, it was actually a token called...
+
+## [04:30] Analysis of BOM token
+
+[04:34] BOM token. This token is fairly unique in that it was the first one that every transaction, 1% of the transaction or of the amount you're sending is burned forever. So basically the general consensus was it was designed as a social experiment. It had 1 million supply, 1% burned each transaction.
+
+[04:59] The current supply today is around 921,000, so about 79,000 have been burned. And the initial distribution, it took a different approach. It wasn't an ICO or anything like that, which I found interesting, especially after the ICO mania of 2017, where so many people were getting skimmed away from their money. And I just thought it was ridiculous. It was nice to see another approach.
+
+[05:21] So basically, you know, 75% was just given away to the community, 15% was put into a community fund, which is still being distributed, I believe, and then 10% to the developers. So before I, you know, what I'm going to do in the video is I'm going to go through a lot of the coins that I've looked at over the last year. So this was the first one that I launched the channel on. I was able to, you know, improve my analysis by looking at this token and getting feedback.
+
+[05:48] And I thought I would just briefly provide, you know, an update to what's going on. I haven't actually looked at this token in quite a while in terms of, you know, posting analysis to my YouTube channel. But you can see, you know, it had one of those explosive bubbles early on, like we recognize, you know, all over the cryptocurrency asset class. And then basically back for a return to normal. And if you put it on the log scale, you can really see it, you know, the initial accumulation, our bubble.
+
+[06:17] capitulation, and then now it's actually been going back up recently. I also like to sometimes, you know, show these, you know, three-dimensional charts where you have price versus time with a color-coded dimension. This color-coded dimension is the BOM ratio with respect to Bitcoin. But let's go ahead and make that on a log scale. So now the color's on a log scale, the price is on a log scale, and then we have time. So it's kind of interesting because, you know, you can see
+
+[06:44] this ratio basically going from close to 10 to minus 5 up to 10 to minus 3. In a relatively short period of time, then it basically retraced all the way back down. And that was actually, you know, somewhere around $1 to $2. One of the reasons, though, that I launched it on this token was because I thought the idea of burning, you know, burning tokens whenever you send it was an interesting idea, especially with, you know, the narrative within cryptocurrency of, you know,
+
+[07:12] uh inflation in terms of fiat and trying to get away from inflation um so i thought this idea was was interesting and you can see over the course of the last year a significant amount of you know a significant percentage of the token um has in fact been burned approaching eight percent this move here was because
+
+[07:33] the developer i think just burned like 25 000 tokens um in one transaction or something um but it's been you know it's had an interesting path and here you you know i'm plotting the price versus time with the color-coded dimension of percent burn and you can see that jump from you know close to five percent up to over seven percent burned
+
+[07:53] but this was this was quite the journey this is what i launched my channel on i started making reports on this token and then once i really kind of i built up a small youtube community i think i had like 50 subscribers 100 subscribers and then i started launching into into other tokens and talking about other coins um one of the coins i talked about was it was something called xio network and the reason why i i naturally went to this one was because it was developed
+
+## [08:10] XIO Network overview
+
+[08:21] by the same people who started this one, Zachary and Austin. So this one, it was similar in the thinking in terms of we're not going to do an ICO, but instead they gave a lot of the tokens away and then they incentivized people to participate in their ecosystem or whatever you want to call it in terms of getting rewards.
+
+[08:47] And the reason we covered this token was because I thought it was interesting in a couple of regards. One thing that they have is, and this is again as a token I have not spoken about since, I think the last time I spoke about this one was on December 31st actually. We said we were going to talk about this token in 2020 and then it kind of got put on hold because they were launching their...
+
+[09:11] uh their their dApp and i think that's maybe gonna launch soon but um the general premise behind this token that i covered back in in 2019 was that it's a it's like a startup incubator
+
+[09:23] in the sense that if you're creating a token and you really have no connections in the space and you need access to community, you need access to experts, all this sort of stuff, you can apply to be in this XIO network incubator. But another thing that they do that's actually quite interesting is that you can stake XIO tokens in the incubator.
+
+[09:48] So basically you're staking it and then you can receive whatever those incubated project is. You can receive those tokens as interest. So it's kind of a way that if you're really interested in, say, like micro caps or younger projects, I would say, like if you if you want access to younger projects and startups, but you don't have the time to go, you know, to go do your own due diligence, then one possible solution is to look into this because, you know, they're essentially doing a lot of that.
+
+[10:18] legwork for you in terms of say like screening various projects. And one of the nice things about it is that, you know, by continuing to just stake the XIO network tokens, you can get those other startup tokens in return. So you're then kind of building up your own little like mini portfolio.
+
+[10:38] of of micro caps if you will um so it's kind of interesting and you of course get these tokens back these these tokens come back home to you after you stake them and they bring home interest um in the forms of other tokens another thing you can do is you can just stake xio and receive interest but here's the thing on on a lot of different erc20s but the nice thing with it is that you receive the interest up front so let's say you wanted to stake a certain amount of xio tokens
+
+[11:06] you know you the idea is you stake them and then you can actually receive the interest you might say okay i want to receive link or something and then you actually get those tokens right away your your xio tokens stay locked up you can withdraw them early but if you do there's a penalty and i think some of your your xio tokens are burned because you already received the interest up front so if you want to you know this was one of those ones i talked about early on uh or i should say i talked about it in 2019 um
+
+[11:35] I thought the idea was interesting. It was one of those smaller tokens. It has grown a lot since I last covered it. And the reason we talk about these different coins from time to time is because we do believe, and on this channel, I talk about lengthening cycle theory quite often. And if this cycle is going to be lengthening, and maybe the next peak is somewhere out in, say, 2023,
+
+[11:59] then we're going to be here for a while. You might as well buckle up. You might as well get comfortable with the ecosystem of cryptocurrency. Explore what there is out there. You know, find projects you can get behind. And then just get along for the ride. I mean, we have plenty of time, you know, certainly Bitcoin and Ethereum, they're not going anywhere anytime soon in the terms of they're not, Bitcoin's not going to like 100k or anything tomorrow. So you have time. I would just say explore various projects. But some of the things that, you know,
+
+## [12:28] Market insights and growth
+
+[12:29] We're just going to quickly look at the price of this token. The last time I covered it was on December 31st, 2019. So it was actually the video where I talked about my plan for 2020. Since then, you can see it's had quite a remarkable price history. And it's funny because it's like every project you analyze in crypto, you end up having to put it on a log scale just because of how volatile it is. So let's go ahead and...
+
+[12:55] Well, let's go ahead and first add in our color-coded dimension with Bitcoin, put that on a log scale with price, and then put the log scale with the color-coded on XIA Bitcoin. So this is where I covered it. You can see that in the short term, it did go down, came all the way back up to, you know, a few pennies or so, all the way back down to less than 10 to the minus two. So this is less than a penny for a month. And then what's crazy is that it went from like less than a penny to 38 cents in a few weeks.
+
+[13:25] it was insane when i saw this happen um and i know there's some people that follow that that i talk to on say a telegram if you want you can check out this telegram channel here um we have around 3600 people in the group so so please go ahead and go check it out but you know i had people
+
+[13:43] messaging me about this i i was completely taken off guard by this um and even still it it actually is still hovering or i think around like six seven eight cents or something but it was quite a remarkable move by this token and it was only about a month ago or so so i thought that was interesting um you can see there is at least
+
+[14:02] some, you know, there's a decent amount of interest in the project. I mean, obviously there was a lot of projects really pumping last month, especially a lot of smaller coins. So obviously if you're ever going to, if you're ever going to enter like the micro cap space, you certainly need to be careful. But I mean, this was an insane, I mean, it was like a 30, like a 40 X return in like a month or two. So I just thought that was interesting. I should also reiterate that, you know, this
+
+[14:30] the the purpose of this channel is just to present like market analysis this is not financial advice i'm not saying you should go buy any specific token um but this is just to provide you know my insights into the market and relay them to you so the next token that we covered i i moved up from some of the smaller coins i moved up to to a larger a larger coin like around number 50 or so we looked at nano
+
+## [14:42] Nano performance analysis
+
+[14:52] And I thought this one is, if you're not familiar with, it's a peer-to-peer currency. It's fee-less and instant. So I think it really shines when Bitcoin fees are going up because then the narrative pushes that, you know, Nano is fee-less. It's instant. You don't have to wait six hours. You don't have to pay $30 to transfer $5. So it's kind of a neat story to tell. And now we're just going to talk about a lot of the different charts that we've made. So I'm going to try to speed it up here, start going through a lot of these charts. So this one was just the ROI.
+
+[15:22] normalized by days since inception. And you can see this compares Nano to Bitcoin. So that was kind of interesting because actually early on the ROI of Nano actually significantly outperformed Bitcoin if you normalize it with regards to time. In fact, Nano saw about a thousand extra term in a very short period of time, just in a few months. Whereas with Bitcoin, it wasn't nearly as high. I should reiterate that we don't have
+
+[15:51] Bitcoin history all the way back to 2009. So it could be that it would really go below this point. But for what it's worth, this is what we have. And you can see, you know, how Nano went up higher and then it came crashing back down lower. And we do expect, right? And remember, LinkedIn cycles, things are going to take a lot longer. But since the bottom, the Nano saw back in March, it's up like three or four X in the last two months. And it's still looking pretty strong. So
+
+[16:21] This was another one of those coins that I really did cover a lot early on, and I still cover it from time to time on the channel. Here's one where we're just also adding in a log, or we're making this a logarithmic scale as well, so times log scale, so you can look at that. No.
+
+[16:39] going into the rest of the charts i just want to reiterate the fact that we do talk about the 20-week moving average a lot and if you're not familiar with why it's because during a bull market 20-week moving average tends to hold a support and during a bear market it tends to be resistance so this is why we look at the 20-week moving average and you'll see it in a lot of charts in the future so this one here shows nano and it shows the price when bitcoin is above the 20-week and when bitcoin is below the 20-week
+
+[17:05] um and actually it's nano with respect to bitcoin not fiat so it's interesting because many of the times nano shoots up in the short term when bitcoin goes above its 20-week moving average the only time it didn't was here in 2019 where it actually still did it in the short term so every short-term move when bitcoin got above the 20-week except for maybe a few of these shorter term like you know um ones that only lasted a few days it
+
+[17:31] ultimately did move up in the short term and then this was the time where it actually retraced a lot but every other time it has gone up this one shows the logarithmic regression of nano prices so this was I mean a lot of these are just fun charts to play with these are ultimately imaginary lines but it's just to try to get you to try to understand where we might be in the market cycle and I even said you maybe you could use this to help identify this as our
+
+[17:58] local bottom and so far since then we've been moving from that green line our lower regression bottom up to our you know our next regression line which has seemed to be like an area of support and not that this line is an area of support but it just happened to correspond to something in the price metrics that was so
+
+## [18:18] Litecoin market outlook
+
+[18:19] Now I want to, this Litecoin is one of those coins that I do get asked about a lot and the reason why I don't publish many videos on it is because I ultimately expect it to move sideways for a while. The reason is because if you look at the history, you know, leading up to 2016, you know, in the 2015 halving, you can see it pumped, it dumped into the halving, and then it moved sideways for a long time. You can see here, it pumped, it dumped into the halving, and then I said back over here, I was like, I think it's going to move sideways for a while.
+
+[18:48] It clearly went up in the short term and then back down. But I think ultimately, and you can even see here, there was some shorter term spikes. I think for the most part, Litecoin is likely going to move sideways. And I think it's probably going to move sideways until Bitcoin gets to its previous all-time high of $20,000.
+
+[19:07] That doesn't mean that Litecoin can't go up 2x or something, or 3x, but I don't think you're going to see any remarkable moves until Bitcoin gets to its previous all-time high. And remember, I do think there's better projects out there than Litecoin, but at the same time...
+
+[19:26] you know, one of the narratives I've seen play out time and time again is, you know, people want Bitcoin, they come, they try to buy it during the peak of a market cycle, and they realize, oh, it's so expensive, I'll just buy Litecoin because I can buy a lot of those. So despite, I know there's, you know, there's a lot of stuff out there where, I mean, and if you look at the market cap since 2013, Litecoin has been moving down the ranks. So it started off at like, you know, two or three, and then it moves down like one to two spots.
+
+[19:55] like every couple years so you know now it's getting in closer to the bottom of the top 10. so i might actually expect this coin to drop out of the top 10 during this market cycle but it does not mean that it won't pump again if bitcoin you know gets to say its previous all-time high i think this could be a catalyst to really move litecoin again
+
+[20:16] Here is the logarithmic regression of Litecoin prices. So again, this is just one of those fun charts to look at to try to identify like, you know, our support in this region was also support here in 2019 and again here in 2020. And, you know, when I say we're probably going to move sideways, I would expect us to be between, say, like this lighter blue band to this darker blue band for the next 18 months. I don't really.
+
+## [20:56] XRP market strategy
+
+[20:43] anticipate Bitcoin getting to its previous all-time high and sustaining it until another 18 months from now. So because of that, I don't really see Litecoin moving out of this window for the next 18 months or so. We also looked at XRP. I don't really talk about this one, but this was one of the ones that I talked about. I even made a report on it called Ripples in Time. There was also a report I made on Nano called the Nano Newsletter. You know, this is one of the reasons why I don't talk about XRP. I mean,
+
+[21:11] I get it, there's a lot of FUD surrounding XRP. However, that has not kept it from yielding a significant ROI at key times during the market cycle. So maybe you just don't buy XRP for fundamental reasons, and that's perfectly fine. For me, I just look at the data and look at what the data suggests might happen, and I use that to inform my investments. And what I have noticed is that
+
+[21:38] You know, when the XRP Bitcoin ratio gets into this level down here during the bear market phase, so after, you know, after a peak or after, say, Bitcoin is doing something remarkable, you want to look for, say, a ratio of 10 to the minus 5 to be a really good buy region. And then a 10 to the minus 4 ratio of XRP with respect to Bitcoin for a, you know, historically good sell region.
+
+[22:05] again this is not financial advice now what would need to happen you know i've talked about this before i said you know and it wasn't a popular view but i saw i think xrp you know the last time i made a video was probably like over here and i think i said i think xrp needs to get back closer to this region before i would personally feel comfortable um putting putting more money into it and the reason
+
+[22:28] is because I just think that when it gets to this level, this potential final capitulation with respect to Bitcoin, then the risk reward on it could be really high. Now, there's a lot of people that just continue to buy XRP even in the bear market. And that's okay if you want to do that. But the thesis that I put out is why buy XRP during a bear market when it usually just bleeds value with respect to Bitcoin.
+
+[22:58] This is the thesis, and you can see that it has been continuing to bleed. It doesn't mean it will bleed forever. In fact, if you look at the spikes that XRP goes through, they only occur in like a few days or a few weeks each market cycle. So, you know...
+
+[23:14] plenty of time for FUD to surround XRP. But despite all of that, it's still sitting at, you know, near the top on CoinMarketCap. It's still sitting, you know, number three right now on CoinMarketCap. So with this in mind, you know, I get it. I get it if you really don't like this coin. But at the same time, for me, I would probably look into, look more into it if it were to approach this level. If it pumps before that.
+
+[23:42] Fair. I don't care. It was outside of my risk-reward tolerance, and I'm happy for everyone who picked it up beforehand. But what would need to happen for it to get to this region? Well, the same thing with Litecoin. If Bitcoin were to go to its previous all-time high of $20,000 and XRP were to just stay where it currently is at around 20 cents, then the ratio, guess where it goes? 10 to the minus 5. So this could be the final capitulation before a potential spike.
+
+[24:12] um and this might happen sometime in the next day like 18 months or so so this is what my thoughts are on this coin i'm talking about it because i have spoken about it before here's actually
+
+[24:23] figure i've never shown i don't think i've shown this figure on xrp on my channel but i i found it in my file so i just thought i'd put it up here it's like a logarithmic regression of xrp um it was kind of hard to do because it was launched in late 2013 you know right during that bull market so it's kind of hard to really know how to how to draw these lines how to fit the data but ultimately this is what i ended up doing so looking at you know this in 2017 was our
+
+[24:51] know was our low and then it really spiked up in a very short period of time and since then it has been bleeding back down um so you know i haven't pulled the trigger on xrp this market cycle yet but you know in the next two years it might become a possibility we've also talked a lot about link
+
+## [25:08] Chainlink evaluation
+
+[25:11] uh here's logarithmic regression of link prices we've also shown it with respect to bitcoin being either above the 20-week moving average or below the 20-week moving average i think this is useful um this yellow line is our fair value fit this kind of being our cell region and this kind of being our buy region um and and so i think it's you know it's it's
+
+[25:32] certainly been interesting over the last few days, few weeks. I do think when I made this chart recently, I think I accidentally put in a higher, I think I copied a price wrong because it did not go up to this level recently. I think it went up to around $4. So this spike you see there, I should just show this chart instead. So this is what it looks like up to the current day.
+
+[25:56] You know, you can see that it's actually still slightly above the fair valuation line. But what I would anticipate if Link, I mean, Link outperformed the entire cryptocurrency market cap. I mean, the entire asset class basically by several times during the bear market. If we really enter a bull market, it'll be interesting to see what Link does. And if we enter, say, the sell region that this is drawn by.
+
+[26:21] then it could reach $100 by 2023, which is ultimately where I see Bitcoin potentially seeing its next all-time high of, say, around $100K before retracing. Here's the days since inception, so price versus days since inception. Link compared to Bitcoin, you can see it's actually fairly similar history. I mean, it kind of peaked earlier on, then came back down, and then it came back up, close to where Bitcoin was, in fact, and then it's almost keeping pace. I mean...
+
+[26:50] Not quite, but a lot better than a lot of other coins, that's for sure. Here is the 30-day, 90-day, and 365-day ROI of LINK, and this is a logarithmic scale. So it's interesting because if you look at, say, the 30-day, there's several times where you're seeing a 2x in 30 days, 2x or more in 30 days. So this is, you know, I mean, LINK has been really great to hold during the bear market. I think it's probably been my...
+
+[27:18] my best asset in terms of just longevity and it continuing to go up in value and not just crashing like a lot of coins do you can even see the 365 day roi has been almost 20x in july 2019 so if you had bought in july 2018 you would have been up almost 20x by july 2019 so that's pretty incredible and that has been going down some just because if you had bought a year ago today you would only be up 2x a modest 2x
+
+[27:47] So I think these charts are useful. I'm just trying to give you guys a taste of the different charts. Please subscribe to the channel if you guys like the content and you want to see these charts more on a daily basis. I don't usually make videos this long, but I'm just doing this to kind of commemorate one year of the channel and to show you guys what the channel is all about. I mean, nothing you're seeing on this video is trading view at all. It's all my custom graphs. We also looked at Cardano. So we've looked at, say, the risk metric of Cardano, trying to identify...
+
+## [28:09] Cardano and growth potential
+
+[28:17] buy points and sell points based on past volatility. So this is one of the, this is my primary hedge against Ethereum. And I think many of you guys know that. But we were, you know, we've been talking about Cardano since it was at two cents. And it's currently at around eight cents. This is definitely one I am holding for the duration of the next market cycle.
+
+[28:38] We also put out a video recently and said, okay, well, a fun thought exercise. What if ADA had the market cap of, and then we did several different coins. You could see, you know, if it had the market cap of Litecoin, it would be a little over 10 cents. If it had the market cap of XRP, it would be at 30 cents. Of Ethereum, it would be at a dollar, and Bitcoin would be $6. Now, you might think, well, it's never going to reach the market cap of Bitcoin. Well, it might not reach the market cap of Bitcoin.
+
+[29:04] today but in in a couple years you know or say three years the market cap of bitcoin could be two trillion dollars and you know it's not that unheard of to think that ada could go to 170 billion market cap i know there's a lot of skepticism when i say that but you also have to remember during the last market cycle the market cap of ethereum was smaller i mean it was it was very small and today the market cap of ethereum is higher than what bitcoin's market cap was in 2015. so
+
+[29:33] You can see these incredible returns over many, many years. It's just that people often get discouraged during bear markets and they forget what bull markets are like. This is one of those fun charts just to look at, say, a logarithmic regression analysis of ADA and using this orange line to try to identify our baseline of support in terms of, okay, we're at this level. It's probably a good time.
+
+## [30:10] Ethereum trends
+
+[29:57] historically speaking, to DCA ADA, because usually when we're at this level, it doesn't take long before we start heading back up, and you can see that it happened again, so three times so far. Now let's go ahead and move into Ethereum. This first one I'm just going to show because it, well, I was going to show it to show the Ethereum graph, but I guess this is the Bitcoin chart, actually, on terms of expansion and contraction phases. I'll show this a bit later.
+
+[30:27] here we're talking about price versus the hash rate so we also do like an on-chain analysis on the channel i get that the hash rate could be drastically altered when ethereum moves to proof of stake but until that happens you know this is what we have to work with and if it doesn't change during this market cycle which some of you might think okay well it has to change well it doesn't have to
+
+[30:50] Again, in 2015, had you told me it wouldn't have changed now, it would have been shopped. So just keep an open mind. It might change to, you know, we might transition to proof of stake this market cycle. Nothing's a guarantee. I think it'll happen this market cycle, but I'm just going to use this chart to try to identify what could happen if it doesn't. You know, so this is the price versus the hash rate. You can see we kind of came up and then ultimately curled back down. So the hash rate went up as the price went down and we kind of accumulated in this region.
+
+[31:18] anticipate us moving up again at some point going up to a you know a new kind of paradigm shift and then recoiling again and accumulating so going up to potentially a five figure ethereum before returning back to a two or three thousand ethereum um where we've ultimately continued our our trend upwards
+
+[31:37] This is looking at the Ethereum Bitcoin ROI. So these are sub-cycles of Bitcoin. So the light blue is when Bitcoin got above the 20-week moving average during the last Bitcoin market cycle. This was the ROI. Cycle two is when Bitcoin got to its previous all-time high. This was the ROI. Cycle three is now...
+
+[32:00] I mean, we don't really know exactly when Bitcoin is going to get to some milestones. So until that happens, I was just plotting it from, you know, back when Bitcoin got above the 20-week moving average a while ago. We know we dropped below that. But until something, you know, drastic happens, I'm not actually going to try to figure out, you know, what sub cycle, what, you know, what exactly this is going to correspond to. I think it'll correspond to Bitcoin holding the 20-week moving average. But until that happens, we're just kind of playing in the sandbox in a sense.
+
+[32:30] Here is the price of Ethereum when Bitcoin is above the 20-week and below the 20-week. So again, you can see when it's above, Ethereum tends to go up. When it's below, Ethereum tends to go down. This is why I say it's good in general to consolidate out of a lot of altcoins when Bitcoin drops below the 20-week and potentially diversify when Bitcoin goes above the 20-week. Here is the Ethereum-Bitcoin ratio.
+
+[32:55] when it's above and below it and you can see a similar story again similar to cardano the only time that it didn't work out in the short term is in 2019 where the ratio actually bled when bitcoin was above the 20 week this chart i mean many of you probably remember a lot of these charts i'm just going through them to get everyone caught up on say like 40 of the charts that i make this one shows the one-year roi averaged out by month so you can kind of see it
+
+[33:23] kind of goes to these longer term trends, you know, like up and then down and then slowly back up, probably over the next several years. But these are, you know, these are some of those things that can help identify macro level trends. We've also looked at the risk metric of Ethereum to try to identify, you know, better times to sell and buy Ethereum, looking at historical support levels and potential times to sell. We've also looked at it with respect to Bitcoin to try to identify support regions and sell regions.
+
+[33:53] If you guys like this content and you want to see more of it, you can always check out my premium list at intothecryptoverse.com. This one was an interesting chart that I talked about. It was basically like times crossed various price points, or sorry, number of times crossed that Ethereum crossed these price points. So I thought this was an interesting chart just to try to get an idea of on a daily time frame, you know, how many times has Ethereum?
+
+[34:16] crossed various milestones you can see there was a peak at around ten dollars another peak at around two hundred dollars maybe there'll be another peak at three thousand dollars in say five years or something but it'll be interesting to see how everything plays out during the next market cycle this was when i published a while back showing the average one-year roi broken down by month so you can see that the average one-year roi
+
+[34:38] And this is not statistically significant in this sense because it's looking at tons of data that some months it would have been huge ROI, some months it would have been really bad. But it's interesting because it does go along with the thesis of buying Ethereum in December, January tends to be really, really good. And we even made videos back in October and November preparing people for December and January this past year.
+
+[35:06] and it did work out again we saw alletherium go up to 2.5x uh you know during the first quarter i mean it did retrace some but it's also recovered back this shows the average 90-day roi you can see the same general trend uh better to buy in december january february march and then during the middle of the year it becomes less
+
+[35:26] uh less obvious of a good buy in the short term or the average 90-day roi in june july august is actually less than one meaning you're you're losing um some money so you know that's interesting um now finally you know we're going to talk about bitcoin
+
+## [35:37] Bitcoin long-term cycles
+
+[35:42] I know this video is getting a little bit long, but I just want to really onboard people to the channel who are completely new. This is, you know, after a long time of talking about a lot of other coins, I really did decide to jump the gun and just start talking about Bitcoin and see what happened. And this is what did propel my channel kind of from 500 subscribers.
+
+[36:02] up to you know 21 000 it was it was talking about bitcoin using the analysis that i did for other coins and then applying it to you know to the coin that leads the market it's the index of the market
+
+[36:15] So this one shows the price versus the average transaction fee. I do like to do on-chain analysis for you guys sometimes. And it's an interesting trend to see these lines pop up. As you can see, it kind of flattens out each market cycle. It'll be interesting to see where the fees get during the next market cycle, especially if the price pushes up to $100,000. This one shows the price divided by the hash rate, which is interesting because you can see after each halving, you can see it goes up. The reason it goes up is because the price is going up.
+
+[36:46] a lot quicker than the hash rate. So you're dividing, you have a larger number divided by basically the same number. So this has to go up. So you can see we saw a peak here. This peak was more delayed. I feel like this other peak will be even more delayed and won't peak until again 2023. This one shows the price versus the hash rate. Again, similar types of similar stuff. We're still moving up. Don't get bogged down by the short term.
+
+[37:13] this is one of the favorite charts you know looking at market cycle roi from market cycle bottom and noticing that the cycles are lengthening we're looking at market cycle bottom okay not the peaks market cycle bottom and noticing that the cycles are lengthening in fact and that our next cycle we would anticipate
+
+[37:31] coming way out here before it peaks and this would be maybe a 30 to 40 x roi from the bottom which was around 3100 putting us at around a you know a 120 140 000 bitcoin you know sometime between 2022 late 2022 so quarter for 2022 to the second quarter of 2024. if on the chance that
+
+[37:55] we haven't bottomed this cycle then this is what the third cycle would look like and that means we haven't even started the fourth cycle yet i think we've already bottomed i think 3100 was our bottom but just for those bears who think we're going to go to 1k or something this is what the third market cycle would look like if we in fact have not bottomed here is the chart i meant to show earlier for ethereum but it's basically our expansion contraction so you can see the contraction phases are getting longer so one two points one two three
+
+[38:21] one two three four this is annualized and then we're preparing for our next expansion phase over the next several years this one was a video that a lot of people didn't it didn't get a lot of traction but i thought it was interesting it shows the frequency of daily five percent moves to the upside so every line is a day where the price of bitcoin went up five percent here it shows negative five percent so if you're if it freaks you out to see those moves where it moves five percent to the downside believe me
+
+[38:49] It's going to happen a lot this market cycle. You can see it happens constantly throughout many of the market cycles. So if this happens, it's just par for the course, okay? And then here's an example of, say, plus or minus 15% moves. You can see they were a lot common earlier on, and then they get less common as we move forward through time, which is showing that the volatility of Bitcoin is decreasing. We also showed the price of Bitcoin, and notice that we have this valley here.
+
+[39:17] this like peak here and we said okay well what if we average this this here to this point here and we just continue that and it turns out to look like a nice smooth curve here so this i think helps establish our longer accumulation phase so get rid of the noise look at our longer accumulation phase and and just see it for what it is it's you know it's a multi-year accumulation phase it's going to take us another 12 to 18 months probably before we really start start moving
+
+[39:47] This is a risk metric for Bitcoin. So this is definitely one of the favorites to look at. And this is based on diminishing returns, lengthening cycles. So it takes all that into account to identify the valleys of the risk and the peaks. So it helps. And I think it helps in terms of DCAing into the market and DCAing out. And if you want access to this, remember to check out my website. You can find that in the description below. Also, subscribe to the channel and check out the Telegram channel if you guys like the content.
+
+[40:18] This chart shows the price of Bitcoin versus the risk. So it's interesting because you can see these bands that form in the last cycle. You can see we had a loop that formed and then we're now in the process of making our loop in this cycle. Maybe we'll make a second loop. But I do think it's interesting in general to see the loops that form and to see that cycle repeat from one market cycle to the next. You can even kind of see the loop in the first market cycle right here.
+
+## [40:42] Predictive market models
+
+[40:44] This shows the one-year ROI of Bitcoin, again, broken down by a month. So you can see it kind of, it comes down, it goes back up, and then it comes down again, and it takes longer this time. And then this one, I think it's going to take longer and then take us out somewhere over here in terms of the one-year ROI. Let's go ahead and speed this up because I want to, I mean, I know the video is getting long. This is the 90-day ROI. I'll let you guys look at that. It's just so you can see in the long term, what is your three-month ROI if you're averaging out over every single month.
+
+[41:14] of every single year this one is an interesting chart i don't think i've actually shown it on the channel it shows the price of bitcoin on the left axis on the primary axis and it shows the time derivative divided by the price of the 20-week moving average on this axis on the secondary axis and you can see especially at the peaks you know in the bottoms you can see that the time derivative is spiking so it can maybe help identify these valleys here
+
+[41:40] Okay, a lot easier. So you can see when we hit these points, you can see that the time derivative of the 20-week moving average divided by the price is spiking to around 0.2 or higher. So this could be useful in terms of identifying an immediate shift in the short term. This shows our daily percentage change. So you can kind of see it's generally decreasing, but I mean, a lot of us were here for, and this, by the way, is the absolute value, and it's on a log scale, which is why.
+
+[42:09] You can see here we had like a 40% change in one day, but it was to the downside. This was in March. But in general, the volatility is decreasing. Don't mind one or two data points here or there. This shows our running ROI, our running one-year, two-year, three-year, and four-year ROI. So I think this is another way to identify bottoms because you can see that the running one-year ROI tends to bottom out here.
+
+[42:37] at around 0.2. So if you use this chart, you could say, okay, well, the one-year ROI is about 0.2. It means likely the price, you know, in terms of identifying where a bottom might be, it's likely going to be around that point. And you can see this one was the end of 2018, which is exactly where the bottom occurred. This chart shows the Bitcoin price, and this one shows the ROI time in days. So it's a band of 2x. So it shows
+
+[43:07] The amount of time, the amount of days you would have to wait to see a 2x on your investment had you bought Bitcoin on that day. So you can see they're steeper earlier on and then they're lower on the scale because it didn't take as long. And as we move throughout each market cycle, they're getting longer and flatter. So this next one, these bands up here are probably going to print like this, like really long and wide bands because it's going to take us a while to at least to see the one here where.
+
+[43:33] Because to see a point here, we need to get to a $40,000 Bitcoin. So this band is ultimately the one that we're going to want to see form sometime in the next several years. And then these are probably some of the favorite charts. The logarithmic regression fit to non-bubble data of Bitcoin showing our fair value out in, say, 2023-2024 will be around $30,000 to $40,000. And I anticipate a 300% to 400% overvaluation.
+
+[44:03] during that time. And remember, this will need to be refit during each market cycle. So far, it's fit to data through the beginning of 2019. It has not been refit to this data. But it still did a pretty good job of identifying the bottom if you look at, say, the tolerance band there. This one shows the price of Bitcoin versus time. So this is a log log.
+
+[44:26] it helps identify these you know longer term price movements and and look at looking at you can see 2023 just staying in this band is going to get us to around thirty thousand dollars or so so hopefully we can just maintain the integrity of this band
+
+[44:40] This is one of the first charts I made on Bitcoin that showed the logarithmic regression of Bitcoin prices. And again, we talked about, okay, the yellow line was our support in the first cycle. The orange one was the second cycle support. Maybe we'll come down and touch the blue line for our third cycle. And actually, we did come, basically, we came down to it. I mean, I'm missing the, I mean, if you look at it, so this is 1,000 to 3.
+
+[45:05] So three. So we did actually come down to it. It doesn't show it on here because this is daily data. But if you were to account the WIC that happened to 3800, it would have touched that line. So it is pretty interesting, I think, that we're coming down one log band each market cycle. But we're dropping two and a half log bands from each peak to peak. And if we drop another two and a half log bands, so we go from the red line down to between the purple and green.
+
+[45:33] by 2023 it's going to put us just over 100k bitcoin this shows the roi of bitcoin versus the days since the having so you can see the little light blue line is what's been going on so far for the third having um but you know you can see the time it took to get to our previous peak which is this dash line
+
+[45:53] is getting longer so i anticipate for bitcoin to get to a sustained twenty thousand dollars it's going to take another you know 18 months it's probably going to be somewhere out over here where it gets to a sustained twenty thousand dollar bitcoin and then goes on on a nice run and then finally we have the total cryptocurrency market cap fair valuation line that's our red line and then our undervaluation green and our overvaluation green so this helps identify speculative bubbles and this helps identify the bottoms of
+
+[46:22] the bear markets, or just not even necessarily the bottoms, but just our general support line if we get down to it. This price was lower than this price, but remember, this increases monotonically with time, so this came actually closer to the bottom of the band. So I would anticipate us spending a lot of time below our fair valuation time during this market cycle. We could always pop above it in the short term, just like we did in 2019, but I do anticipate us spending another year or two
+
+## [46:54] Future plans and conclusion
+
+[46:51] below our fair valuation line. So that basically sums it up for a lot of the different types of analysis we do on the video. I know this is quite long, a lot longer than most videos, but it's the one year anniversary of the channel. So I really wanted to do the channel a favor, just kind of compile everything into one video or at least say like 30% of the charts I make into one video so that you guys can appreciate.
+
+[47:17] the types of analysis that we do on the channel. So please subscribe. I would love to have you subscribe. It's kind of baffling when you look back on the last year to look at what all we covered. I mean, we covered so much stuff in the last year. What are we going to cover in the next year? So we're going to look at analyzing different sectors of cryptocurrency, including, say, like decentralized finance, looking at a lot of the peer to peer currencies, looking at, say, sort of store of value currencies. We're going to be looking at a lot of different sectors.
+
+[47:46] and analyzing those quantitatively, looking at how you can weight your portfolio. A lot of people will just say, okay, this is my portfolio. I'm just going to put it out there and see what people think. No, we're going to dive in further. We're going to look quantitatively. What would be various ways you could weight your portfolio so that you get exposure to the market to say the majority of the crypto market? And you might be hedging your bets based on various cryptocurrency sectors.
+
+[48:13] That's going to be taking place over the next year. We're probably going to look at a few more coins over the next year. There's definitely some on the list that I do want to talk about. Just off the top of my head, I mean, you know, Monero is a coin that I'll probably be covering sometime in the next year. I'm probably going to be covering a lot of decentralized finance applications like tokens that are built, you know, that are built on these decentralized, these dApps. So be on the lookout for that.
+
+[48:43] So definitely subscribe to see other stuff. We're certainly going to continue following Bitcoin, certainly going to keep following Ethereum, Cardano, Chainlink, and a few of the other coins mentioned. So definitely tune in. It's going to be another great year, I think, in terms of just continuing to research the markets and preparing ourselves for the bull market that we anticipate taking place, at least the speculative bubble part.
+
+[49:09] sometime in the next three years um so maybe sometime in 2023 so we have time uh let's just take it one day at a time we'll go through you know what i think you guys need to know um we'll be here every step of the way and that by me coming to you guys now um when we're doing the accumulation phase then maybe when i when i come to you over here you'll listen and not just say okay bitcoin's going to a million dollars but you know the crypto market cap's going to 100 trillion no we're gonna say okay guys
+
+[49:38] Based on these historical patterns, if we get up into this region, you really might want to consider how you want to proceed because the risk up here is going to be very high.
+
+[49:50] um we've also talked about other other assets we've talked about tesla we've talked about oil we've talked about gold we've talked about the s p 500 we're going to continue talking about these as well and we're going to even expand to other to other assets as well that we haven't covered like individual more individual stocks we're going to cover gold a lot more maybe even silver
+
+[50:09] So if you're looking for, say, a channel with a lot of different diversification, not just cryptocurrency, then this is the channel for you. Because, you know, assuming crypto does peak out here in 2023, you're not going to want to hold during a bear market. And even if you sell, you're probably still going to want your money to continue to make more money. So you need to learn about these other markets. Don't just be naive and ignorant of every other asset class. You need to learn about other markets if you're not familiar with them. And we're going to continue to cover those on the channel.
+
+[50:38] I hope that video has been informative. Thank you guys. I've really enjoyed the experience the last year. I look forward to the next year. And I would encourage any of you guys, if you really want to start your YouTube channel, the inertia to get going on it is hard. But once you get going, it becomes a lot easier. So please subscribe to the channel. Check out the Telegram channel, which you can find a link to in the description below. Check out my website, intothecryptoverse.com. And I'll see you guys next time. Bye.

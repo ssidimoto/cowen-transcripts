@@ -1,0 +1,60 @@
+---
+video_id: SSdBo5Cc_R0
+title: "Ethereum: volume vs. price with color-coded time dimension"
+date: 2019-11-19
+url: https://www.youtube.com/watch?v=SSdBo5Cc_R0
+duration_s: 422
+words: 1254
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and graph setup"
+  - "00:46 Analyzing Ethereum's history"
+  - "02:52 Price support and movements"
+  - "04:19 Future price predictions"
+  - "06:04 Conclusion and feedback"
+---
+
+## [00:00] Introduction and graph setup
+
+[00:00] Hey guys, thanks for jumping back into the Cryptoverse. Please like and subscribe with notifications on if you guys like this content. We like to do more of an analytical approach to things and show us some different content than most. Today we're going to be looking at a graph that I like to make, which is essentially volume versus price with a color-coded time dimension. So this is just one of the ones I like to make for some of the coins I'm looking at. And we're going to be looking at Ethereum today.
+
+[00:29] And the general idea of this video is to kind of get a feel for time. And, you know, when moves do occur, how quickly they occur. And then, you know, to give you an idea of how long in general, not a whole lot of movement is occurring. Now, you'll notice the dates here. I just want to clarify. I'm using the American format. So this would be like February.
+
+## [00:46] Analyzing Ethereum's history
+
+[00:53] 2016, this would be March 2017. So we're essentially moving from 2015 all the way up to present day. So basically these symbols will be color-coded based on when they're occurring. So 2015 will be dark blue. As we move up, you know, 2017 or 2016, we'll get a little bit lighter shade. 2017 is going to be this lighter blue to this green.
+
+[01:19] Yellow and orange will be 2018. And then as we move into red and darker red, that'll be 2019. So I'm going to go ahead and play this for you guys so you guys can get a feel of what's going on. So again, we have volume versus price. And we're just going to watch basically to see what we're doing. So here you can see back in 2015, we were primarily just in this region where Ethereum was around the dollar mark, 10 to the zero.
+
+[01:48] plus or minus a few dollars, and it more or less corresponded to volume of 10 to the sixth. And you can see that it has a move here, and there's not a whole lot of room between, you know, that accumulation range at the bottom and then kind of where it heads. You can see that the data points become somewhat sparse.
+
+[02:09] in between 10 to the 0 to 10 to the 1, and that they're cluttered on each side of that region. So each data point corresponds to one day. So there's going to be over a thousand of these data points that are popping up as we move through time. So I could just put the whole graph up, but I like to play it for you guys so you get kind of a feel.
+
+[02:34] for how the market is, how it behaves. So here you can see, you know, Ethereum spent a long time just in the price of around $10 corresponding to a volume basically of 10 million, which is 10 to the 7th. Here we're moving into 2017. I'll remember that each data point is one day and you can see we kind of had a little bit of a shift upward here.
+
+## [02:52] Price support and movements
+
+[03:02] They're not very cluttered in between this shift. So you can see each time we kind of jump forward. We don't really just steadily move. We stay in one region for a really long time. We build support in that region. And then we make a move up to the next region. So you can see we've done it. We did it at 10 to the 0, which is $1. And then we were there for a long time. We moved up to 10 to the 1, which is $10. And then the volume moved up commensurate with the price.
+
+[03:28] In this range, you can see that it's around $100 at a volume around 10 to the 9th. Okay, so we're basically just moving up this chart. Now as we get into 2018, you can see we hit that $1,000 mark, and then we're coming back down, and we're establishing our area of support. So you can see, and I'm trying not to move my mouse so that it doesn't...
+
+[03:55] pull up, make the video, have that bar at the bottom. But you can see that between 10 to the 0 and 10 to the 1, there's not very many data points. We didn't spend a lot of time in that region. And then between $10 and $100, we didn't really spend that much time in that region. And it tends to cluster around a certain point.
+
+## [04:19] Future price predictions
+
+[04:23] What does this mean? Well, it could mean that we're going to, if and when Ethereum does make a move, it's going to move, it's going to push further on this graph rather quickly. I mean, we might spend a few weeks in a given region, but it could mean that once it moves, it might not spend that much time, say, between...
+
+[04:52] you know, $200 to $1,000. If it does make a move, it's possible that it, you know, it has established its support and then it's just going to move up that, to move up the ladder basically.
+
+[05:04] which is basically what I said in the past. You can see, again, from 10 to the 0 to 10 to the 1, there's a huge amount of support at 10 to the 0, a huge amount of support, and I think it's probably stopped playing. So you can see there's a lot of support around here before we moved up, a lot of support here, and then we moved up, and now we're getting support here.
+
+[05:24] Now, part of the reason why the volume is shifted up here is I'm guessing it's probably from, you know, fake volume potentially. I know there's some exchanges where that's an issue. So I wouldn't really pay too much credence to that. But what we're going to be looking for is to really establish support like we did at 10 to the 0, like we did at 10 to the 1.
+
+[05:44] Now we're establishing support at around 10 to the 2, which is $100. I mean, clearly we're more than $100, but just in this general region. And then you can see that once it was established, we move up. And the time spent in this region in between, between these orders of magnitude, might only be a month or two or something like that. So hopefully...
+
+## [06:04] Conclusion and feedback
+
+[06:08] At some point, Ethereum will decide it's established enough support in the $100 range, which, you know, plus or minus, you know, I mean, up to $200. These aren't exact. I mean, we shift out here significantly. I mean, and note, these are both log scales, so it's log-log. So I'm hoping that, you know, we will see a push up again at some point.
+
+[06:33] If you guys like this video, let me know. Please like and subscribe to the channel. I just don't want to keep the content coming because I really like your guys' feedback. And let me know what you guys think about this type of a graph. Do you like this type of a graph where I show the volume versus the price with the color-coded time dimension? Do you have ideas for other types of graphs you would want to see? Are there other coins you might want to see this type of graph for? Just let me know down in the comments below, and I will see you next time. Bye.

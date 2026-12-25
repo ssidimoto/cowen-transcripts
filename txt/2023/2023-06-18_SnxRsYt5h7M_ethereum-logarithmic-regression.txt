@@ -1,0 +1,89 @@
+---
+video_id: SnxRsYt5h7M
+title: "Ethereum Logarithmic Regression"
+date: 2023-06-18
+url: https://www.youtube.com/watch?v=SnxRsYt5h7M
+duration_s: 756
+words: 2241
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to Ethereum"
+  - "01:29 Logarithmic regression fit"
+  - "03:21 Comparing USD and BTC value"
+  - "06:18 Potential price drop"
+  - "08:28 Market sentiment analysis"
+  - "09:55 Outlook and conclusion"
+---
+
+## [00:00] Introduction to Ethereum
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about ethereum and we're going to be looking at its logarithmic regression bands if you guys like the content make sure you subscribe to the channel give the video thumbs up and also check out the sale on into the cryptoverse premium at into the cryptoverse.com let's go ahead and jump in so we did provide an update to ethereum not too long ago but in that video we mostly spoke about
+
+[00:28] the Ethereum Bitcoin valuation, which to me is a much more important metric to look at, right? And we talked, it was like a 30 minute video. We talked about how likely that this was just a fake out and nothing more than a lower high and how that is the more relevant metric to look at. And I will stand by looking at valuations of these cryptocurrencies against Bitcoin is the best way to do so, is the best way to go about the cryptoverse, okay?
+
+[00:58] My mind cannot be compelled to change on that because it's all about opportunity cost. With that said, I can understand why some people would prefer to talk about their USD valuations. And it can be useful to better understand likely outcomes as the market cycle progresses. So I do want to spend this video mostly talking about the USD valuation of Ethereum.
+
+## [01:29] Logarithmic regression fit
+
+[01:24] over the bitcoin valuation of ethereum that we spoke about just a few you know just a few days ago so there's this idea that we've had for a long time and that's you know that we can fit a logarithmic regression band to ethereum's price data but to choose that data
+
+[01:44] based on what we think is considered to be quote unquote, non bubble data. So it is somewhat discretionary as to what someone might deem to be in fact, non bubble data. For instance, there will be a lot of people and I'm not saying they're wrong, right? There will be a lot of people that would argue that this here should be included in this logarithmic regression trendline fit.
+
+[02:10] And if you did that, of course, it would shift this just subtly upwards. I think the issue that I have with that is that normally when you go from one cycle to another, you have to adjust the regression band not to the upside, but to the downside, normally. To give you an example of what I'm talking about, if we were to pull up...
+
+[02:32] Bitcoin, so we're going to pull up Bitcoin's logarithmic regression trend line. And let me just go ahead and do that really quick. You will see that we actually dropped below it this cycle. Now, you might think that, oh, well, does that mean that Ethereum has outperformed Bitcoin since late 2021? And actually, that's not true. Bitcoin has actually held its value better than Ethereum from the high to the low. Okay, so Ethereum went down about...
+
+[03:02] uh 82 bitcoin went down about 77 okay so from that perspective even though bitcoin went below its regression band ethereum actually dropped more and so at this point and note that i i probably should update this regression band relatively soon basically because there was this deviation outside of it of course we have had deviations outside of it before and and i haven't i haven't updated it yet
+
+## [03:21] Comparing USD and BTC value
+
+[03:29] But normally, I wouldn't expect to update a regression band because it outperformed. It's more so because it would underperform, okay? Now, I know some people just think that I'm being too stingy with my view on Ethereum that I should just get with the times. And look, they might have a point. But at this point, I cannot yet be compelled to change my view. The Ethereum Bitcoin valuation has continued to play out how we thought that it would.
+
+[03:57] And given that we know that the pre-halving years wrecked both the bulls and the bears, right? We wrecked both sides in the pre-halving years. We just spent January, February, March, and April wrecking the bears. May, we wrecked the bulls. June, it remains to be seen, but I would still argue there's plenty of months throughout the rest of this year where we can wreck the bulls. Probably a couple where we wrecked the bears as well, just to get it in line about six and six or so. But at this point,
+
+[04:25] I still think that because Bitcoin has to wreck both sides before the year is out, and because the Ethereum Bitcoin valuation is what I would consider to be a downtrend, right, just putting in lower highs for a long time, that there is still a very high risk here of us going back to the fair value logarithmic regression trend line. Now, an interesting development is that the fair value, according to this fit to non-bubble data,
+
+[04:53] of ethereum is at 875 but the prior low was actually at 880. so they're essentially the same if if if ethereum went back down to its prior low that would get it back home and we talked about this a year ago right i said look guys what i think is going to happen is we either go down to the regression band or we go sideways until it catches up now if we were to dump now it would actually be
+
+[05:21] if we were to dump to the what i've called home before right it would actually correspond to the prior low that doesn't mean that you can't go below that level as you can see we did go entirely below the entire regression ban back in march of 2020 and in fact it went about 34 below the regression ban during that drop if we were to have another drop similar to that like 34 below this level that would correspond down to about a 400 ethereum which is why i've thrown that number out there in the past as
+
+[05:50] a potential outcome in sort of like a a worst case scenario environment or something like around that level plus or minus a hundred dollars right it could be could be a little bit higher uh it could be lower right but that would be sort of a a worst case um outcome that i i would i would consider so at this point the band ranges from 604 at the low end to 1266 at the high end
+
+## [06:18] Potential price drop
+
+[06:18] Right now, Ethereum is coming in right around $1,700. So we are still quite a bit a ways away from entering into the regression band, right? The Ethereum valuation would need to drop about 24% or so for us to just get back down to the fair value logarithmic regression trend line. I would also say too that when you look at Ethereum and you take a look at...
+
+[06:45] you know how it tends to perform in say the the pre-halving year uh looking at say year to date roi could be one way um to go about trying to figure out you know how would likely how would ethereum likely perform during the you know during the second half of a of a pre-halving year it's not loading at the moment but maybe if i reloaded it'll load
+
+[07:08] um i'll leave that for a minute and i'll come back to it but normally what you would expect normally right we don't really have a ton of data points but um we saw this in 2019 where it rallied for half the year and then it sort of faded uh you know after that and and if we were to look at at it for bitcoin you'll remember that in 2019 bitcoin had a positive year whereas ethereum did not and ethereum actually closed the year
+
+[07:36] below its yearly open now this is what it looks like for 2023 so far the yearly open for ethereum if you're curious if we were to go figure out what exactly the yearly open was um it was 11.95 so if it wants to follow the ghost of 2019 then that means that ethereum could in fact close the year below 11.95 which i mean i know that sounds
+
+[08:01] like a big drop, but it's actually not that large of a drop from the current valuations. I mean, you know, I mean, we're currently already at around 1700. And so, you know, to get back to that level, you're talking about, you know, a 30% drop. I mean, it can happen, right? I mean, it certainly can happen. So I do think there is a case to be made that Ethereum would in fact revisit its lower logarithmic regression trend line.
+
+## [08:28] Market sentiment analysis
+
+[08:28] Okay, now there's another logarithmic regression chart that we can look at, and that's sort of this logarithmic regression rainbow. We've had this one for a long time too. You can actually see that in 2019, we came up to the top of this gray band, which is kind of the same spot we just went to during this pre-halving year as well for Bitcoin.
+
+[08:47] Do note, though, that after it tagged that in 2019, in June, July, we then faded it basically until early the next year. So I would still say, yeah, there is certainly a chance here that it just kind of fades back down into the fair value logarithmic regression trend line. The other way to view this is to not look at the year-to-date ROI, but to actually look at the ROI.
+
+[09:14] after after the peak because that can tell you some interesting stuff as well
+
+[09:19] And if you look at it for Ethereum and draw it out to the next peak, but just sort of look at what happened in 2019, you can see that it came down or sorry, 2018, it came down and then it rallied and then it sort of faded again in the second half of the year. I think we're probably in this fade period where it doesn't mean that you're not going to have some rallies back up. Right. In fact, we probably will. Right. And there's no there's no reason that you can't see Bitcoin and Ethereum rally five to 10 percent occasionally. That would actually be fairly normal and expected.
+
+## [09:55] Outlook and conclusion
+
+[09:48] But arguably, we have just been putting in lower highs since about mid-April. And one of the things I've said before as well with regards to Bitcoin is that we need to see the dominance get back to around that 60% level. One way for it to do that is for in a downtrend.
+
+[10:09] which at least it is in right now i mean market conditions can change but it's been in a downtrend since mid-april um these rallies have a way of shaking off the altcoin market on their bitcoin pairs and also ethereum and you can see that's playing out right now you know again right i mean like ethereum's bitcoin valuation is down below 0.065 even though bitcoin is up so let's just let's just remember that ethereum does tend to fade
+
+[10:37] when Bitcoin is below its 20-week SMA. And again, right now, Bitcoin is only just below it. Maybe we'll get a weekly close back above it. We're still above the 21-week EMA, but we are in fact below still the 20-week SMA. We need to get back above, I mean, we're almost there, right? We need to get back above around $26,329 for us to be back above the 20-week SMA. But you would also need to see yearly closes back above that level as well. Or not yearly closes, weekly closes.
+
+[11:05] back above that level as well for it to be important. So my view on Ethereum is that it likely fades going into the back half of the year. We've talked about this many, many times. This should not be news to anyone. And that ideally, it would eventually return home before we actually gear up for a real bull market to potentially take us to new highs.
+
+[11:35] I only say that because this is what we've seen in the past. Doesn't mean that it has to happen. But, you know, back in 2019, when we were up here, I didn't think we were going to go all the way back down here. And we did. And it was, in fact, a 75% correction. Now, a 75% correction from this level for Ethereum would actually get it down to around $500. It doesn't have to be that. I mean, again, if you look at this initial drop, it was 95. So it was 95 and then 75. This one was about, you know, 80, 82.
+
+[12:05] So perhaps if it does fade in the second half of the year and our thesis is correct, maybe it only fades 60% and gets you down to 840. Or maybe it's like 65% and gets you down to 739. Or maybe it's 70% and gets you down to 622. There's obviously a lot of different things we could consider.
+
+[12:23] But these are the things that I'm currently looking at. If you guys like the content, make sure you subscribe to the channel. Give the video a thumbs up. But again, check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com. I'll see you guys next time. Bye.

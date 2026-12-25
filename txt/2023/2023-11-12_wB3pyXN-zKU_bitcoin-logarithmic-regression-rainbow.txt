@@ -1,0 +1,118 @@
+---
+video_id: wB3pyXN-zKU
+title: "Bitcoin: Logarithmic Regression Rainbow"
+date: 2023-11-12
+url: https://www.youtube.com/watch?v=wB3pyXN-zKU
+duration_s: 1247
+words: 3262
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Logarithmic regression model"
+  - "04:26 Diminishing returns trend"
+  - "10:45 Pre-halving correction"
+  - "14:15 Projecting future lows"
+  - "18:02 Bitcoin dominance outlook"
+---
+
+## [00:00] Logarithmic regression model
+
+[00:00] hey everyone thanks for jumping back into the cryptoverse today we're going to talk about bitcoin using logarithmic regression if you guys like the content make sure you subscribe to the channel give the video thumbs up and check out into the cryptoverse premium at intothecryptoverse.com we do have the sale running right now let's go ahead and jump in so bitcoin can often be best described
+
+[00:25] using logarithmic regression and the reason we use logarithmic regression is because the more explosive gains tend to have occurred earlier on in bitcoin's price history and fundamentally it makes sense it is an expression of diminishing returns from one cycle to another we do not see the same types of gains now
+
+[00:53] This specific logarithmic regression model we have used to navigate not only this cycle, but also the last cycle. And one of the things that I said back in 2019 that we pointed out was that every cycle peak tends to occur two and a half log lines below the prior peak.
+
+[01:22] And we can verify that quite easily. You can see here, this peak occurred at the top red logarithmic regression trend line. The next peak occurred two and a half log lines down. The next peak, go half, one, two, occurred two and a half log lines down. And so in 2019, you can find those videos if you want, but in 2019, 2020, we said,
+
+[01:54] the next peak could very well be two and a half log lines down it's one of the reasons why i i you know i said we're gonna have diminishing returns right why i said 300k is not a likely outcome last cycle it's also not a likely outcome this cycle although i i know it will quickly become um you know a a heavily viewed thing again but assuming diminishing returns continues to take place
+
+[02:22] I would assume that it's sort of out of the realm of reach, even the cycle as well. And then if you look last cycle, it was sort of interesting because it seemed like we deviated from the two and a half log line trend line or two and a half log line trend, because you can see we went down one, two, and then that's where we hit our April top. So I was sort of thinking like maybe it was no longer valid. But what's interesting,
+
+[02:50] is that we came back down put in a higher high that ended up being exactly two and a half log lines down one two and then halfway through the green one pretty interesting right two and a half log lines down the issue right now is that two and a half log lines down from where this peak was puts you half one two it puts you at this logarithmic regression trend line
+
+[03:23] which currently is only at around $45,000 to $46,000. So $45,000 to $46,000. Now, that might sound somewhat disheartening to hear, but you also have to remember that normally we've seen these major peaks occur in Q4 of the post-halving year. So while it is true, while it is true,
+
+[03:54] that two and a half log lines down now is only about 45 to 46k. Two and a half log lines down in late 2025 would look a lot different. And we can actually project this out here on the website. So if you were to go look at the website, that's this trend line. So by late 2025, that would correspond to just north of 100k.
+
+## [04:26] Diminishing returns trend
+
+[04:24] right by late 2025. So while it might sound disheartening right now to hear that two and a half log lines down would put you out 45 to 46k, just note that it's not really projecting a cycle peak by the end of 2023. Although I mean, anything can happen. It's projecting what two and a half log lines would be down, you know, in the in the in the q in q4 of the post having you
+
+[04:53] is essentially how I would interpret something like this. Now, what's interesting is that last cycle, we had a sort of a mid-cycle rally in 2019. It's kind of interesting that history tends to repeat in the sense that we had a rally in 2017 and in 2019 and in 2021.
+
+[05:19] And now in 2023, right, it seems like every two years, there's some type of rally, right, about every two years or so. And then in the year between, right, 2018, we saw a downtrend. 2020, it wasn't really a downtrend, but we had that secondary scare, right, that took us down another log line. And we'll get to that part of the analysis in a minute. But if you look at what 2019 accomplished,
+
+[05:46] it went almost up to where two and a half log lines would be. It only missed it, in fact, by half a log line, right? It almost reached that middle green band. So the middle green band, which it hit in late 2021, it almost hit in 2019 and even whicked into that band. It was sort of like that mid-cycle pump.
+
+[06:14] before we had our secondary scare and brief recession. Now, what's interesting is that where we are right now is about half a log line away from two and a half log lines down from this. So I think it's relevant to see what Bitcoin does here over the next...
+
+[06:43] couple of months with regards to these log lines. If Bitcoin were to rally up to 45 or 46k, that would correspond to the two and a half log line rule. If it were not to rally any higher than it currently has, and it tops out here, that would be sort of in line with what happened in 2019 in terms of topping out about half a log line down from what would eventually be
+
+[07:13] the the the cycle peak where where that occurred now in terms of other views like the bitcoin dominance and stuff i'm still of the opinion that these rallies just like in 2019 one of the things they're great for is that what you see happen is you see altcoins on their bitcoin pairs tend to go lower right
+
+[07:38] Now, not every altcoin does. There are always some that are popping off and going on some pretty interesting rallies. But through and through, the dominance of Bitcoin has just continued to go higher for two and a half years when you exclude stablecoins, which is a very similar pattern that it exhibited in the prior cycle.
+
+[08:00] It's sort of like in the stock market where the Magnificent Seven have basically held up the entire S&P 500. In fact, without the Magnificent Seven, the stock market returns this year have been pretty lackluster. The general idea is that people are seeking lower risk assets within the asset class that they're interested in.
+
+[08:26] If you're in equities, if you're an equity investor, then it tends to mean people fleeing lower market cap stuff for the blue chips of the asset class, like Apple, right? Like Apple. If you're an EV investor, it tends to mean that other EV companies are bleeding to the blue chip EV company, which is Tesla, arguably.
+
+[08:53] right and and you can see that i mean maybe i'll do separate videos on that but that's the same idea and so in this case what we've seen with crypto is instead of the magnificent seven it's basically just the magnet the magnificent one it's the one asset where the the it's the the highest market cap asset in crypto and it continues to go higher
+
+[09:18] even while many altcoins were putting in new lows just a few weeks ago. Now, I know that a lot of these altcoins have had pretty significant rallies over the last few weeks. But again, many of them put in a new low literally last month, right? I mean, like legitimately last month, a lot of these altcoins were putting in new lows on their USD pairs and their Bitcoin pairs. So when you look at the logarithmic regression tool,
+
+[09:47] I still wonder if there is a rally up to this regression line, it would actually correspond to the two and a half log line rule. We would just be hitting it a lot sooner than we hit in prior cycles. If that were to happen, I think it would break alt Bitcoin pairs down, meaning alts would drop on their Bitcoin valuations very quickly if Bitcoin were to get such a rally. If, on the other hand, it tops out here,
+
+[10:15] which is where it topped out in 2019 in terms of half a log line down from the two and a half log line rule, then you would still see some, you would still likely see alt Bitcoin pairs break down. Now, in addition to cycle highs, there has been one trend that I've previously pointed out and of course is a somewhat polarizing view, but I will still mention it just because it's valid, I think, until proven otherwise.
+
+## [10:45] Pre-halving correction
+
+[10:43] And that view is that every cycle, we tend to find a low at one regression line. And then sometime before the halving, we visit the regression line below the one that we previously found our low at. So in this case, it corresponded to a higher low in price. But remember, Bitcoin...
+
+[11:09] because it experiences diminishing returns, the early gains of Bitcoin were much more explosive. So the slope on the regression lines were much more, the angle of attack was a lot higher back then than it is today. So going down a log line, even though it was only half a year later, corresponded to a higher low. So you had a low, you had a higher low, but the higher low occurred.
+
+[11:35] at a log line that was lower than the first low. Then in the second cycle, and some people just actually, you know, look at this cycle as one big cycle, which I think does have some merit. I'm not going to dispute that. I think there's all sorts of ways, all sorts of valid ways that we can interpret the market cycles of Bitcoin. And some people would even argue that there is no such thing as a market cycle and they might have a valid point too.
+
+[12:04] But in the next cycle, if you want to call it that, the low that Bitcoin hit at the end of this year-long bear market was at this log line. And then you can see it dropped down another log line here before the halving. And in this case, because it did so in the pre-halving year, it corresponded more or less to a double bottom and even wicked below.
+
+[12:29] this line but because it did it in the pre-halving year it corresponded to a double bottom the general idea of course is that you know as money is printed and whatnot the asset market cap as a whole should grow so the longer the secondary scare takes the more likely it ends up being a higher low if in fact the secondary scare occurs in the first place the secondary scare that i've referred to before
+
+[12:53] is this idea that does not have to play, does not have to pan out. And, you know, I'm not going to sit here and say that it has to happen. But the general idea is that sometime before the halving, Bitcoin gets a 40 to 50% correction. Does it play out this time? I don't know. I really don't. I'm just looking at history and showing what has historically happened. And that sometime before the halving, you get a 40 to 50% correction.
+
+[13:22] in the price of bitcoin and some might say well last cycle was a black swan therefore you should not count it but i'm referring to a 50 correction even before the black swan took place right so every prior cycle you had a 40 to 50 correction in bitcoin just before that happened
+
+[13:46] One of the reasons that occurs or it has historically occurred is because everyone gets hyped up before the halving and everyone just sort of throws all their money in in preparation for the halving. There ends up being some unforeseen event occurs. Everyone's like, you know, super leveraged long. And then there ends up being some secondary scare where everyone gets wiped out just before the halving and just before, you know, the money printing. We go back to QE and whatnot. So that's what has historically happened.
+
+## [14:15] Projecting future lows
+
+[14:16] I cannot promise you that it will happen again. I don't know if it will happen again or not. But what I am saying is that if you look from one cycle to another, you had one low at one regression band, and then the next low occurred at the lower regression band. And the same thing happened here as well. And it ended up being a double bottom. And then in the next cycle, the same thing happened again, where we bottomed out in 2018, but then we still went to a lower regression band in the halving year.
+
+[14:45] And it corresponded to a higher low, right? It was a higher low, even though we went down another regression band. And so if you look at the current cycle and see what's going on, you can see that we bottomed out at this regression band, right? We bottomed out at this regression band right here. And I think what you look for is, does it eventually go down to the lower regression band?
+
+[15:13] just like all of the prior cycles that came before it. Now, the lower regression band currently corresponds to a price of $14,963. So it's around 15K, which is around where the prior low is. Again, I'm not saying that it has to go there. The longer that if we don't go there, the longer that the time goes on, this trend line will just continue to slowly go up.
+
+[15:40] right? Just like it did over here. So the longer it takes, like if you assume that the secondary scare has to happen, which is probably a faulty assumption, but if you assume that it has to happen, then the longer that it takes us for us, that the longer it takes for us to actually have it, the more likely it ends up being a higher low, right? Rather than like a double bottom or a lower low. Right now, if it were to happen today, this would tell us that it would be a lower low because it would be below 15.4k.
+
+[16:08] If it happens like say four months from now, then it's more likely to be like a double bottom or a higher low, just like last cycle. So that I think is something relevant to look at. And I've mentioned that many, many times as well. So I think in terms of where we are in the cycle, we are getting somewhat close to the two and a half log line rule. I pointed this out last cycle.
+
+[16:36] And I honestly, like I didn't even want to believe it myself. At one point, it was very hard over here. I actually sold most of my Bitcoin over here in the first peak. And then I bought some back over here. And then when it went back up to the two and a half log line area, I honestly didn't even want to believe it, right? Like I just didn't because I thought, honestly, I thought that it had been broken right here. But eventually it did end up being two and a half log lines down.
+
+[17:03] All right, and I'm not going to discount that this cycle. I would look for the two and a half log line rule, which currently is this trend line, which we're still not at and currently corresponds to about 46K, 45 to 46K. If we hit it when we normally hit it in Q4 of the post-tiving year, it would correspond to just over 100K, okay? And you could always have a scenario where you tag it
+
+[17:33] and then go down and then go up and tag it again two years later, right? That's a possibility as well and something that I think we should consider too. But that is sort of the view on the logarithmic regression trend line. Right now, two and a half log lines down puts you at 45 to 46K. By the end of the post-tabbing year, it'll correspond to just over.
+
+## [18:02] Bitcoin dominance outlook
+
+[17:58] a hundred thousand dollars so the logarithmic regression rainbow i think has been useful and it can be useful in identifying peaks as long as you remember it to allow for you know to go down a regression line each cycle um at the lows right you can see that um you know this one sort of bottomed out here this one bottomed out at that level
+
+[18:21] Right. So, I mean, the secondary scare went lower, but it bottomed out, price bottomed out at this regression line, then price bottomed out at that one. And then this cycle, it went down another log regression trend line. And this indicator has been on here for years. Right. And then you had the secondary scare that came sometime before the halving. So that has historically happened. We will see if, in fact, it happens again. And we will also follow the two and a half log line rule.
+
+[18:50] over the next couple of years to see how that plays out as well and if it plays out in the same way that it has in prior cycles. So the reason that $300K becomes a difficult target to achieve this cycle is because $300K, which I already see get thrown around some of these price predictions, but $300K would correspond right now to the gray regression trend line, which is actually above
+
+[19:20] the prior cycles regression trend line high which seems to be a an unlikely scenario now admittedly in two years it would not correspond to that one um you know probably correspond to one of these but from one cycle to another we've never gone to the prior
+
+[19:36] trend line, right? We've always dropped down about two and a half log lines. Last cycle, we did go down just two log lines on the first top, but then the actual top ended up being two and a half log lines. So I think that's why a $300,000 Bitcoin is unlikely to happen this business cycle, though in a few cycles, it certainly could be in the cards. So that is sort of the view on the logarithmic regression rainbow.
+
+[20:06] We'll see how it shapes up here over the next couple of years. And we'll see if we get the secondary scare or not. Obviously, you should be hedged either way. And as I've said before, regardless of what Bitcoin does, the Bitcoin dominance should just continue to slowly trend higher regardless. Because if we don't get a secondary scare...
+
+[20:29] then Bitcoin leads the bull market. And if we do get the secondary scare, then Bitcoin minimizes your downside risk. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com. Thanks, and we'll see you guys next time. Bye.

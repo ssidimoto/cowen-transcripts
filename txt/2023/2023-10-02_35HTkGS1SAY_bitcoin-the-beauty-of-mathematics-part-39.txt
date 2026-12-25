@@ -1,0 +1,69 @@
+---
+video_id: 35HTkGS1SAY
+title: "Bitcoin: The Beauty of Mathematics (Part 39)"
+date: 2023-10-02
+url: https://www.youtube.com/watch?v=35HTkGS1SAY
+duration_s: 567
+words: 1840
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "02:45 Fair Value"
+  - "04:50 logarithmic regression"
+  - "06:20 total summary risk"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone and thanks for jumping back into the cryptiverse today we're going to talk about bitcoin the beauty of mathematics part 39 if you guys like the content make sure you subscribe to the channel give the video thumbs up and check out into the cryptiverse premium at intothecryptoverse.com let's go ahead and jump in so again i know it's called bitcoin the beauty of mathematics but it is of course of the entire cryptocurrency asset class as of
+
+[00:23] October, we are looking at a total market cap of $1.109 trillion, where the fair value logarithmic regression trend line fit to all data is now sitting at $2.142 trillion. This represents an approximate undervaluation of 48.24%. The general expectation that we've had for the entire pre-halving year is that we will likely spend the pre-halving year
+
+[00:49] below the red logarithmic regression trend line the fair value but above the lower green regression trend line which is sort of that lower bound my expectation has been that eventually bitcoin will touch the lower green logarithmic regression trend line before going into in a sustained way the overvaluation phase you can see that we did this very thing
+
+[01:13] last cycle as well. It might not look like we tagged it, but this is just looking at daily data. If you actually look at hourly data and you go back and look at where total market cap went, it did go back down to around that level. We could actually just go double check right now, right? Don't take my word for it. What if I'm wrong? So let's go take a look here. So let me pull up total market cap. So we're going to pull up total market cap.
+
+[01:40] And from here, we're going to go look to see what it did in March of 2020. And you can see that the low, so if you look up here at this low, was $108 billion. $108 billion was where that low on total market cap went. And then if you go look over here, where was this lower bound? It was at $109 billion. So yes, it doesn't look like it tagged that trend line. If you include the WIC, it did. Maybe we should just put the WIC on there, just so people are aware.
+
+[02:09] We did tag that green trend line before going off into a more sustained bull run where we went into the overvaluation phase for a long time. I suspect the same thing is going to happen again, right? So you can kind of see here, right? I mean, like where we already were, you know, the fair value.
+
+[02:30] When we were back over here in December of 2022, the lower bound was at $500 billion, and we went all the way down to $800 billion. Now the lower bound is around $700 billion, and we're currently at about $1.078 trillion. So again, it's not about the exact price. Remember, the argument is that crypto adoption is occurring constantly. Therefore, the fair value of the asset class is a monotonically increasing function.
+
+## [02:45] Fair Value
+
+[02:56] We know that prices do not always reflect reality. Sometimes we go overvalued, sometimes we go undervalued. And right now the asset class is theoretically undervalued, but we can stay undervalued for a long time. And just like last cycle and like the cycle before that, I suspect that we will tag the lower green regression trend line.
+
+[03:16] before we have enough really juice to send this thing into a more sustained bull run that can take us well into the overvaluation phase. Now, whether that occurs because total market cap goes sideways until we hit it or whether we go down into it is obviously up for interpretation. But I'll say this, you know, if you look at where total market cap is today, it's at the same spot it was at a year ago. But altcoins or not,
+
+[03:41] Most altcoins are down significantly from where they were a year ago. The reason total market cap is the same is because Bitcoin went up, but most everything else went down. So this is a rotation of capital, right? This is the Bitcoin dominance rally that occurred, occurred while total market cap went sideways, right? It was a rotation of capital from high risk to lower risk. And normally when we tag the lower green regression trend line,
+
+[04:07] It is upon that secondary scare for Bitcoin, right? Once there's no longer enough liquidity in the cryptiverse to support the valuation of Bitcoin USD, it then drops. It crushes the altcoin market one final time. That leads to the end of the altcoin reckoning. We go into either a recession or recession scare of the Fed Prince money, and we all repeat the same process again. But that is where we currently are today, and my expectations have not changed. I think we'll be between these two trend lines for basically the entire year, and I think that eventually we will go down to about 65% undervaluation.
+
+[04:37] We're currently at 48%. And the way you get to 65%, of course, is either you go down into it or you go sideways long enough to where the fair value is so much higher because we've just gone further in time. So that's where we currently sit with regards to this. And again, you can always take the percent difference between the total market cap and the fair value logarithmic regression trend line. If you do that, you get a chart that looks like this.
+
+## [04:50] logarithmic regression
+
+[05:00] right and you can see that last cycle and the cycle before that we ended up going all the way down here sort of look at the horizontal line we are getting pretty close but we are still sitting just above it it is a very slow grind down
+
+[05:12] is my guess i mean i know bitcoin's up today and i'm sure a lot of people are hoping i would talk more about bitcoin short-term price action but these videos are important like the the bitcoin beauty mathematics series they're probably some of the more important videos i put out there they're not based on short-term price movements they're looking at the bigger picture and how we navigate the cryptoverse over the more macro scale it tunes out all the noise of daily moves and weekly moves and are we above you know are we above a certain technical level or are we not it ignores all that it doesn't care about all that you know when we look back at this
+
+[05:42] in a few years all we're going to see is that we became more and more undervalued throughout 2022 and 2023 and yes there was a little bit of a pop here by the asset class but the reason it kept going more and more undervalued is because the fair value was going up but the altcoin market was bleeding a lot and the way you get down here to these lower levels
+
+[06:04] is usually upon the the termination of the secondary scare by bitcoin where altcoins finally bottom out the altcoin reckoning you know is finally over so that i think is is what we are are still looking at today and the other thing the other thing we can overlay the risk on here right the we do have the total summary risk we've talked about this on the channel before but it's kind of cool to overlay that on this chart just occasionally um to sort of just remind ourselves of where we are
+
+## [06:20] total summary risk
+
+[06:32] And, I mean, what I like to do is to sometimes hide everything except for maybe the lower risk bands and then the higher risk bands, right? And let me just remove total market cap, right? So look at that. It's kind of interesting when you look at it like that, right? You're just looking at high risk and low risk. And we are currently in the undervaluation territory. Now, what's interesting, right, what's interesting, and again, like, this is why I said before,
+
+[07:04] It's dangerous to DCA altcoins in pre-halving years because many times they just keep going down and putting in new lows. Risk, total Bitcoin risk has been blue for a while, right? But altcoins just keep going down. So that shows you why, you know, if you want exposure to crypto, Bitcoin ideally is where you would want to be over the altcoin market, right? And if you isolate just the lowest risk band, you can see that we haven't even hit it yet.
+
+[07:33] in this pre-halving year and normally we do hit it in the pre-halving year right 2019 we were we hit these lower the lowest wristband 2015 we hit the lowest wristband in 2011 we hit the lowest wristband 2023 we haven't hit it yet will we we'll see
+
+[07:49] that's where we currently are hopefully you guys like the content of course we'll talk more about about bitcoin and everything as the week goes on we did get a close above the 20-week estimate which of course we'll talk about but this video i wanted to go ahead and get out because it is the first of the month it's actually about to be the second uh day of october so let's go ahead and get this one out
+
+[08:07] And then we'll move on to other videos as the week goes on. Thank you guys for tuning in. Leave any comments. If you have any comments about this stuff, make sure you leave that down below. And the last thing I'll sort of always end with is that I do, I mean, I still do expect total market cap to trend to 10 trillion, right? I do. I know a lot of people think I'm just sort of macro bearish, but what I'm more bearish on right now is just the recession risk that I think is going to materialize at the end of this year or early next year.
+
+[08:37] And I've talked about that for a long time now. We've talked about that forever. Just like it materialized in early 2020, just like a recession scare materialized in 2015, 2016. I think we're going to have that same thing come up again. And that is where we likely hit that lowest risk ban on Bitcoin total risk. And we'll see whether it's a higher low, a double bottom, or a lower low. Obviously, you can make a case several different ways. But we'll talk about that if and when the time comes.
+
+[09:06] So I do expect us to still trend to 10 trillion. I think we need to hit that lower green regression line first, really before that will happen. And so yeah, 10 trillion plus or minus a few trillion. And as we go to sleep at night, we cannot help but wonder what's a few trillion dollars among friends. Thank you guys for tuning in. I'll see you guys next time. Bye.

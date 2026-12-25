@@ -1,0 +1,137 @@
+---
+video_id: C2hrWI6FUd8
+title: "The Money Supply"
+date: 2023-05-26
+url: https://www.youtube.com/watch?v=C2hrWI6FUd8
+duration_s: 1363
+words: 3946
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "02:20 Money Supply"
+  - "09:00 Logarithmic"
+  - "13:00 Inflation"
+  - "13:45 Counterpoints"
+  - "18:20 Risks"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the Macroverse. Today, we're going to talk about the money supply, or M2. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out Into the Cryptoverse Premium at intothecryptoverse.com. Let's go ahead and jump in.
+
+[00:19] In this video, we are going to look at the money supply in a number of different ways. We're going to first look at the raw data and look at the year-over-year percentage change, maybe even look at it on some other timeframes as well. Then we're going to look at it in a different way, and that is to adjust for inflation, which I think is it opens up some insights that you will not get if you ignore inflation. So I want to go through this fairly systematically. I think there is some confusion on Twitter.
+
+[00:48] on how to read some of these charts and the ramifications of what it means or what it doesn't mean. So let's just cover everything as best we can. All right. So essentially what we have here is we have M2, the money supply, which is the orange line. The blue line is the S&P 500, and that's just there for your reference. I'm probably not going to talk much about it, but as we go through the charts, you can see where the S&P is. And then these gray shaded regions are recessions.
+
+[01:14] Now, clearly, all recessions are not brought on by changes in the money supply. I mean, it's obvious. They're normally brought on by the unemployment rate going up or something like that. But it's just there for your reference. Now, the money supply, in this case, we're talking about M2. And the way M2 is calculated is essentially M1 plus...
+
+[01:40] near money, which is savings deposits, money market securities, and time deposits such as CDs. We talked about CDs before, certificates of deposit. We've talked a lot about fixed income investing as rates have gone up. It's opened up different types of investment vehicles for millennials that, I mean, for everyone, but millennials haven't even really seen these types of investment options because interest rates have just been so low for so long. But now they've gone up a lot.
+
+[02:06] And so more people have gotten CDs. So it's M1 plus all that stuff. And again, M1 is the M1 money supply includes currency demand deposits and other liquid deposits. So when we think about M2, we can think about it would generally...
+
+## [02:20] Money Supply
+
+[02:25] expand, right? You would generally think that as the economy grows, as there's more people, we would expect for the money supply to generally expand. If it were going down, then you would have to start to wonder, well, how is that going to affect prices of things? If the amount of money in circulation is going down, what would that do to the prices of goods and services and risk assets, right? How would that affect things?
+
+[02:53] And the reason why that's important is because in 2020, when the Fed printed $6 trillion, we saw asset prices go up a lot. But we also saw asset prices come down a lot in 2022. And some of them continue to come down. And many have put in new lows even as recently as this week. Depends on what sector you're looking in. But it's important to understand what are the ramifications of the money supply going down. So what I want to do is, first of all,
+
+[03:23] If you look at this chart, you'll see that this is the first time, at least going back to, say, the 1950s, that M2 has gone down, right? Now, is it the first time ever? No. There have been plenty of periods in history where M2 has gone down year-over-year percentage change, just not that we have at least supported on this chart. But if you were to go back a few more decades...
+
+[03:49] before the 50s, you would find a time when that actually happened. But what I want to talk about more specifically is what are the ramifications of this? And, you know, there's certainly different ways to look at it, okay? There's sort of the glass half full approach and the glass half empty approach. Depends on kind of who you are and I guess what your bias is. But one way to look at this is we're going to just go look at the year over year percentage change.
+
+[04:16] And you'll see that it's at negative 4.63%, meaning the money supply is almost 5% less now than it was a year ago at this time, almost 5% less. If you look at it where it was last month, it was 3.95% less. Before that, 2.29. Before that, negative 0.887, right?
+
+[04:41] we've been getting increasingly negative, okay? The money supply has been contracting. Now, there has been some confusion on how do you read these charts. You might look at this chart and think that if it's going down, like it was, say, over here in the 80s, you might look at that and say that the money supply is contracting. But that is not true.
+
+[05:05] This is the derivative, right? It's a rate of change. It's like, you know, think about it this way. If this number is positive, then it's expanding. It might be expanding at a lower, at a slower pace, but it's still expanding.
+
+[05:24] Think about if you had real GDP come in one quarter at, say, 3%, and then the next quarter was at 2%. You wouldn't say that the economy is contracting just because it only grew at 2%. If it grew at 3% the previous quarter, you would say, no, it's still expanding. It's just the rate at which it expands is slowing down. It's the same thing with inflation that I think a lot of people get confused about. There's a difference between disinflation and deflation.
+
+[05:54] Inflation is coming down in many sectors. So we're seeing disinflation. But just because it goes from 8% year over year to 5% year over year doesn't mean that we're in a period of deflation. The prices of goods and services are still generally going up. They're just going up slower than they previously were. Okay, so we need to understand that. So if the rate of change is going down,
+
+[06:22] As long as it's still above zero, it still is expansionary, right? It still is. We're in a phase of expansion, okay? If it's below zero, if you see the year-over-year percentage changes below zero, then we're in contraction. This is a year-over-year.
+
+[06:44] okay now there's other ways you can look at it i mean you could look at at quarter over quarter and and see some you know some some different trends i mean there are definitely very brief periods like you can see in 1992 there was a period quarter over quarter where it dipped slightly negative and again in in 1993 where it dipped slightly negative and then um you can see right here in january of 2004 a quarter over quarter slightly negative as well
+
+[07:13] Maybe, no, not even here. So looking at it quarter over quarter, there's a few times where it dipped very, very slightly negative, but it was not a sustained move in any way. I mean, this has been going quarter over quarter for a while now. Okay, so clearly this one is an outlier compared to these. And when you look at it on a year over year basis, there's no contraction going on. Okay.
+
+[07:40] it's you know you could say that you know this is just noise quarter over quarter it's just noise and the more sustained trend is more so captured in the year over year percentage change it helps to reduce some of the noise um so in this case right if you're looking at it from the the early 80s until say the mid 90s you you know you might instinctually look at this and say well
+
+[08:02] m2 is contracting but that's not actually true it's still going up it's just going up a slower pace and if you think about it we can go look at the sort of just the raw data i mean you can see it clearly right in the 1980s through the 90s i mean m2 is going up it's just at various points the rate at which is going up is is slowing down but it's still an expansion right now it's not an expansion it's in contraction
+
+[08:29] Okay, so you can look at the year over year percentage change and see that it's a negative 4.63%. Now let's look at the quarter over quarter again, just to sort of see what direction it is. It's trending at least recently. And you can see recently quarter over quarter, it's getting increasingly negative, right? So the rate at which the money supply is dropping has been increasing quarter over quarter, more or less. And so that's something to consider.
+
+## [09:00] Logarithmic
+
+[08:59] If you just think about it in general, right? Like if asset prices go up when money is printed, you would sort of expect there to be a headwind when money is sort of destroyed. But there's also a glass half full approach to this as well. And that's to say, well, if we switch this over to a logarithmic scale, you might say, well, why switch it to a log scale? When you're dealing with something like, you know,
+
+[09:22] the something that's spanning several orders of magnitude like the money supply and stuff of that nature then you know looking at a log scale makes sense and you can see this trend emerge if you look over the last um you know several decades there was a clearly well-defined there's a pretty well-defined trend uh in the money supply and it wasn't until march of 2020 that it really expanded upward
+
+[09:43] You can see that it expanded from around $15 trillion all the way to over $21 trillion. So we essentially added $6 trillion into the system in a relatively short period of time. Now, had this not occurred and we had just stayed on trend, we probably would be closer to maybe like $19 trillion or so by this point. So the fact that it's still a well above trend, you could argue, an optimist might say, well, that gives us some wiggle room, right? We're just trying to get back to trend.
+
+[10:13] uh it sort of recognizes that right i mean there's and we've talked about this before as well right like when you look at job openings there's this idea of let's just get back to trend you know one of the reasons the labor market hasn't softened up is it's not because people haven't been getting laid off a lot of people have been laid off but it's just that when you look at things like job openings
+
+[10:33] uh for various sectors let's just look at total non-farm there's a trend here as well and we're still technically above trend it's coming down but it's above trend and so that's i think one of the reasons why um it's important to consider well what was the previous trend and where are we in relation to it so in this instance we're still above trend right we are coming back down
+
+[10:55] But there's still plenty of wiggle room for us to come back down and get back to trend and then start trending back up again. And hopefully, between now and then, inflation comes back down to earth so that we can have another phase of economic expansion. But there's another way to look at this as well, which I think it's important. And it's not a way we've looked at it, I believe, not on this channel anyways, although I'm sure some people have covered it. And that's to adjust for inflation, OK? So to recap, right? To recap.
+
+[11:26] When you look at the money supply, it generally goes up. When you look at it year over year, you can see that there's only one phase of sustained contraction in the last 60 years or so. You'd have to go back a few more decades to find a period where the year over year money supply change was negative. You'd have to go back a few more decades. So that's one thing to consider. But when you adjust for inflation,
+
+[11:58] there's a completely different story that can be told, okay? So now we're going to do that. Inflation adjusted, you can see it's false. Now we're going to click on true. Now it looks a little different, doesn't it? Now, this is not the only period where M2 has gone down, right? I mean, you can see that, I mean, it has gone down a lot when you adjust for inflation, but there's also periods over here during the 70s, which was also during an inflationary period.
+
+[12:28] where adjusted for inflation, M2 was going down, okay? So let's look at that year over year percentage change. Negative 9%, negative 914% to be exact. So inflation adjusted.
+
+[12:44] M2 is down over 9% year over year. When you don't adjust for inflation, it's only down 4.63% year over year. So clearly, right, inflation has had a pretty big impact here. And we know that. I mean, you know, headline inflation is around 5%. So this gives us something else to compare to in recent history. Again,
+
+## [13:00] Inflation
+
+[13:07] If you were not to include inflation adjusted, you'd have to go back to say like a few more decades, like the 1920s, 30s, that sort of timeframe. But when you adjust for inflation, there are periods that you can compare to, okay? Now, the first thing we'll note is that this is more negative.
+
+[13:30] than it's been on this chart, right? So there are periods where it's gone negative, but the furthest it's gone negative is maybe around negative five, negative 6% in the early 1980s, okay? At least on the timeframes that we have on this chart. A counterpoint is to say, well, that may be true, but we also just went more positive than we have on this chart as well. So what you're sort of seeing here
+
+## [13:45] Counterpoints
+
+[13:57] is you're seeing things swing aggressively in one direction, and then just as aggressively, more or less, going back in the other direction, okay? So rather than have just a normal period, it's just we printed a lot of money really quickly, and now a lot of that money is being taken back, okay? So negative 9.14%.
+
+[14:24] year over year percentage change and if you look back at other times where it was like this you can see here's an example in the early 1980s where you can see that it came down to about negative six and a half percent or so the market was you know during this period you could see that it was going into it it it trended down for a little while we popped back up had a correction trended higher a little bit and then we had you know and then we had this um
+
+[14:51] longer, longer bear market in the 1980s, where, you know, it basically we had a we had a double a double.
+
+[14:57] sort of like a double dip recession. We had one very brief recession. The market continued higher. And then like, oh, well, we actually do need to get inflation under control. So let's just induce another recession and get it under control. And then you can see we had another bear market that essentially lasted from, say, early 1981, January 1981, February 1981, all the way until, say, July of 1982. So it lasted about 18 months or something like that. And that came after...
+
+[15:26] That bear market came after the money supply year-over-year change started to go back up, right? It was after that period. And that's not the only thing we compare it to. If you compare it to, say, 1973, you can see that it went negative. During that period, we were already in a bear market, and we continued that bear market. And that bear market essentially lasted until...
+
+[15:55] this turned back up, right? And it wasn't really until this turned back up that the market, that the S&Ps turned back up in a sustained way. And then there's one more example here where it went down to about negative 4% or so. And you can see in this case, the market, by the time it turned negative, we were already in a bear market. And the bear market continued until just after the year-over-year percentage change started to go up, right? So year-over-year percentage change of M2 money supply
+
+[16:24] inflation adjusted, started to go back up here. So it was still negative, right? It was still negative, but it was getting less negative, right? So it was still contraction, but the contraction wasn't as bad. We were trending in the right direction. And the market continued to go down for a little bit longer. And then once this trend became sustained, you can see that the S&P started to really recover, okay? Now there's another period here.
+
+[16:51] in the and you can see in like 1989 um and uh 1990 where it went slightly negative like negative two percent or so during that period um you know the stock market so it first rallied for a little bit and then in september 1989
+
+[17:06] It basically just went flat until February of 1991, so about 18 months or so where the market was just relatively flat during this period. But then you can see that it was slightly negative, between 1% to 2%, and the market just sort of slowly grinded higher for a couple of years.
+
+[17:29] Where are we here? Right. I mean, like there's not really a great spot to compare, at least not going back to, say, like the late 1950s. The times that appear the most similar to this would, of course, be the 1970s. But two of those examples, you can see that the S&P was already in a bear market and the bear market did not really get over. We did not really finalize until the year over year percentage change in the money supply M2 was starting to become less negative.
+
+[17:56] And then the last one, again, in early 1980, the market was sort of trending up into this negative period. But then eventually, once it started to become less negative, then you can see we started another bear market that lasted, you know, basically, again, from the early 1981, from early 1981 until about August 1982. So again, about 18 months or so.
+
+## [18:20] Risks
+
+[18:19] So, of course, when you're looking at it right now, it's important to consider how far will this go before it turns back around. Certainly, money being destroyed would be a headwind for risk assets. It doesn't mean that risk assets can't go up some. I mean, like a lot of risk assets have gone up some. Some have put in new highs. Some have put in new lows as recently as this week, right? It all depends on what your bias is, right? If you look at, say, NVIDIA.
+
+[18:47] it's been doing pretty well, right? It just put in a new high. If you look at regional banks, you know, they didn't get the memo that the economy is doing well, right? I mean, a lot of them have not been doing that well. And I mean, there's some other stocks that haven't been as well. And it really all depends on where you look, right? It really does depend on where you look. Crypto, I mean, Bitcoin has been doing fairly well this year, but it's also coming off the back of 2022, which was more or less down only.
+
+[19:15] One other way to look at this, and I don't want to go too much longer because I know these videos aren't really that appealing, but when you look at just sort of the inflation adjusted rate or not rate of change, we're just looking at the raw data. So remember, non-inflation adjusted, a log scale, you can see we're well above trend. We're still well above trend, even though it's rolled over. If you adjust for inflation,
+
+[19:45] I don't know that you can necessarily make the case that we're well above trend. You might say that we're back to trend right now, wouldn't you? If you were to just look at the screen and sort of draw an imaginary line through this right here, you would argue that we're already back to trend based on what we've currently seen. So I think the risk, the inherent risk, is if this continues to go down and becomes increasingly negative, like it has been,
+
+[20:15] I mean, you're looking at negative 0.4, negative 2.27, and negative 3, and it just keeps getting worse and worse and worse. That is something that could be a very strong headwind for risk assets. Now, you also should, I suppose, we should look at where it started to really start to roll over here. And it was in December of 2021.
+
+[20:43] And so, I mean, of course, when you compare April of 2023, you're comparing it to April of 2022. So I guess the downtrend had already started. But the point in all this is to say, like, you know, when you don't adjust for inflation, it certainly seems like we're well above trend. So it doesn't look that bad. If you adjust for inflation, we're not that far above trend. OK, so it all depends on how you look at this data.
+
+[21:09] And I also suppose that it probably depends on what your bias is. I mean, you know, if you're a bull, you're probably just going to say, well, non-inflation adjusted, we have plenty of room to go down. And it's still not a big deal. If you're a bear, you probably would say, well, we're kind of already at trend. And normally when the money supply contracts, that's going to be a headwind for risk assets, as we saw, you know, about 90 years ago. So just something to think about. We'll see where M2 ends up.
+
+[21:36] in the in the coming months and if it and if it does turn back around and if it does turn back around then we'll start more so comparing to sort of these three prior times over here where you can see it went pretty negative and then turn back around note that the furthest negative it went in 19 uh in the 1970s 1980s was around negative six and a half percent and right now it's already at negative 9.14 the biggest counterpoint of course is that
+
+[22:03] before this negative 6.5% move, the highest it went back over here was 7.93%. The highest it went here was 24.75%. So it's not comparing the same thing. A lot of money was printed, and now they're trying to undo some of the mess they created because it created all this inflation that they're trying to get rid of.
+
+[22:28] So, but hopefully this has been useful to you guys. I'm not going to keep you any longer. Thank you for tuning in. Make sure you subscribe. If you're not subscribed, give the video a thumbs up. And again, check out Into the Cryptoverse Premium at intothecryptoverse.com. See you guys next time. Bye.

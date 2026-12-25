@@ -1,0 +1,249 @@
+---
+video_id: zW6Ktg0GygE
+title: "Bitcoin: Lengthening Cycles, Stock-to-Flow, and the Four Year Cycle"
+date: 2020-12-18
+url: https://www.youtube.com/watch?v=zW6Ktg0GygE
+duration_s: 2998
+words: 8579
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to bitcoin models"
+  - "01:58 Analyzing stock-to-flow"
+  - "14:48 The four-year cycle theory"
+  - "19:49 Evidence for cycle trends"
+  - "37:31 Dave the Wave and short-term moves"
+  - "41:54 Concluding thoughts"
+---
+
+## [00:00] Introduction to bitcoin models
+
+[00:01] hey everyone thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and what does the future hold lengthening cycles stock to flow or the four-year cycle if you guys like the content please subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below so i'm going to be going over a few different models and we're going to go through them systematically
+
+[00:29] and try to be as fair as we can to each model. I'm going to try to come at this from a pragmatic point of view, and we're going to give credit where credit is due, and then pose questions that can be somewhat open-ended. Now, the main people I will be covering in this video will be, of course, myself.
+
+[00:52] Dave the Wave, who is also a proponent of lengthening cycle theory, which also comes with diminishing returns. $100 trillion USD, who is the author of this, well, I mean, he's the author of the stock-to-flow model for Bitcoin. The stock-to-flow model, of course, can be applied to other assets, but he is the main one promoting it for Bitcoin. And then the four-year cycle promoted by Bob Lucas.
+
+[01:20] and you might you might say well the stock to flow model and the four-year cycle model are one and the same but in fact all right we can we can actually look to see okay well maybe there are some differences between the two uh based on on some of the charts that these guys have put out so we're going to go through this systematically hopefully i do a good job i i did this entire presentation tonight it's going to be a long video but hopefully we we kind of bring everything out into the open
+
+## [01:58] Analyzing stock-to-flow
+
+[01:49] and simply walk through all the charts, try to come to some conclusions, and then just continue along the way. So the first thing we're going to do is we're going to look at the stock-to-flow model. And this is the chart, this is one of the charts that 100 Choi and USD typically puts out on his Twitter account.
+
+[02:13] And what it shows is the price of Bitcoin on the y-axis, on this y-axis here, on a logarithmic scale versus time. And it's color-coded by the months until the halving. And one of the things you can note is that we are trending up right now.
+
+[02:34] And it's color-coded by the halving, or months until the halving, same sort of area we were last time when we started trending up. And also you can see a similarity over here as well. Now the first thing I noticed when I looked at this chart was, well, it only goes back to 2013, which I didn't know if there was a reason for that, but I looked a little bit harder, and there it was, right? He provided another chart that, you know, stepped into it even longer. But what I want to...
+
+[03:04] first say if you're not familiar with the stock to flow model i just want to quickly say what it what it is used for it's it's used to evaluate the instantaneous stock supply against new production flow of the asset and so this could be applied to gold to silver and he is applying it to bitcoin because bitcoin is has an instantaneous stock supply we know what it is and
+
+[03:29] This is where he's, you know, ultimately coming up with a valuation for Bitcoin and ultimately what trend he sees it on based on the supply. OK, so it's mainly about the supply and the new production flow of Bitcoin, which is why the halvings in this case and for this model, the halvings are very important. Right. So the halvings are very important for this model because it's primarily built around new production flow, the supply of Bitcoin.
+
+[03:58] Now, if you go to his other chart, he has one that goes back even further. And there are some slight differences. For instance, you can see the first two peaks were color-coded orange-ish yellow. This one was orange. This one was yellow. So you can see that this one sort of took place slightly after.
+
+[04:20] this one because by the time that this one got yellow it was already heading back down um and then the first peak it was it was green up here so there are some some some differences i think and maybe they can correct me if i'm wrong i think that they would say that this cycle was very early on it was before a having had even taken place and so the argument then becomes well it's not as important as later cycles okay
+
+[04:49] Another argument that I've seen, and there could be some validity to this argument, I don't necessarily agree with it, but I just want to present everything, is that this cycle was the same as this one here. So the argument goes that this first peak here and this subsequent 85-90% retracement is actually, in fact, part of this cycle as well. So this is one big cycle, and then this is another major cycle, and then we're in a third major cycle.
+
+[05:20] So I think those are the two main arguments that they would say. So he recently published this chart on his Twitter account. And what it does, and I've actually also shown this chart before, it shows Bitcoin, and he's actually scaling it to the 2020 halving month close. And what he's doing is he's normalizing it. So you can quickly see how each...
+
+[05:48] you know how the price performance of the price performance of bitcoin did after each having from each market cycle so the blue line the dark blue line would be maybe purplish would be after the first having the this blue line would be after the second having and then the third line would be after the third having and quite notably we are ahead of schedule in reference to this market cycle
+
+[06:17] Okay, and we're going to talk about this a lot in the video. So right now we're ahead of schedule in reference to this market cycle. Now, he put out a tweet recently that said, RIP LinkedIn cycles and diminishing returns. And, you know, the first thing I want to say is in terms of, you know, poking fun at the various theories and, you know, getting jabs in when we can, I'm guilty of it too.
+
+[06:46] So I'm not going to be here to try to pretend like I'm going to take the high road because in March, when Bitcoin crashed down to $3,800, it certainly seemed like we were further away. But he put out this tweet, RIP, lengthening cycles, and diminishing returns. And we're going to systematically go through this. And first, I'm going to break it down on his chart.
+
+[07:13] So the first thing we notice, if we look at the time as measured from the halvings, he's actually showing on this chart a time frame difference of five months. So I don't know if people would consider almost half a year as lengthening, but suppose the next one were another five months out. Could we continue to say that they are...
+
+[07:39] you know, exactly four years if each one is, say, getting longer. The other thing that you can easily note from this chart is that we have diminishing returns. So saying things like RIP lengthening cycles and diminishing returns, I would respectfully say, well, what about this cycle? Is the argument that this cycle did not have diminishing returns? Is the argument that it did not take longer? Because from my perspective,
+
+[08:08] as measured from the having which i don't know that that's necessarily the best place to measure it from anyways as measured from the having both tend to hold up according to this chart now of course his argument is not that this one is you know that we're diminishing from here to here and i'm sure he's not arguing about you know this this time frame here i'm i'm fairly certain and he can always correct me if i'm wrong that he's referring to this one in which we are ahead of schedule
+
+[08:38] And in fact, the ROI as measured from the halving is actually higher than it was during the last market cycle as measured from the halving. So with that in mind, I suppose he's suggesting that lengthening cycles and diminishing returns are not true. Again, my contention with this respectfully would be how do you reconcile that necessarily with this move?
+
+[09:08] Clearly diminishing returns, right? Clearly diminishing returns. Just because we're ahead of schedule now does not necessarily mean we will stay ahead of schedule for the next year. It's possible and I will contend, of course, it's possible that we do. And I'm sure if we do, I will be there to congratulate him on such an accurate model. But I just want to say,
+
+[09:37] to some degree this is claiming victory on a theory and we're in game one of the nba finals right it's it's too early to call i think you know we still have we still have 12 months before we're at the end of 2021 and bitcoin has a tall order if it's going to not experience diminishing returns as measured from the having and in fact i didn't calculate it out as measured from the having
+
+[10:05] but i know for as measure i have before but i don't know what it is off the top of my head as measured from the bottom for us to not experience diminishing returns bitcoin would need to go to approximately three hundred and ten thousand dollars the reason we say this is because in 2015 the local low of bitcoin was around 200 i think it was closer to 176 let's just say 200 we know that it peaked at around twenty thousand dollars that would represent a 100x move
+
+[10:34] But in 2018, in December of 2018, Bitcoin went to $3,100. So if we were to measure the ROI as measured from the bottom, then it would actually indicate that Bitcoin would go to $310,000 in order for there not to be diminishing returns. And it would need to do so, according to this model, to not be lengthening. It would need to do so in the next 12 months. So what that would imply is that from this point,
+
+[11:01] Bitcoin, we need to go up more than 10x from here. Now, I don't think that he has actually suggested that it would be $300,000. I'm pretty sure he's thrown out the number $288,000, which I still think is pretty optimistic to get to a price of $288,000 within 12 months.
+
+[11:26] and i think i've also seen him say things along the lines of 100k by the end of 2021 which i still think would be very optimistic but i do you know that would certainly be a lot more likely than almost a 300 000 bitcoin by the end of 2021. so uh with this in mind he's claiming victory here in saying that okay lengthening cycles are wrong diminishing returns are wrong
+
+[11:56] despite the fact that the first two cycles we can see that both were actually true so i guess his suggestion is that the price of bitcoin is going to do something like that the roi in fact as measured from the having is going to do something akin to this where it's basically just going to increase from here and i'm sure he would he would agree that there would be pullbacks along the way nothing goes up monotonically of course um but
+
+[12:23] this is this is the suggestion for for diminishing returns to be false for lengthening cycle theories for lengthening cycle theory to be false we would need to see bitcoin essentially just go up and up and up for the next 12 months and and barely look back right barely look back at all a few corrections of course back down would would almost certainly happen but you know we would have to
+
+[12:49] during those corrections we would have to quickly turn back around and continue pushing higher so my contention is that is it not still possible even at this point okay even at this point is it not possible that we eventually fall back down below this line
+
+[13:06] I think it's a distinct possibility. I think it's too early to call yet. This is my contention here, is that it's too early to call, that in fact we will stay ahead of schedule, and that I also think that this could be a reasonable path. I think this could be a reasonable path that would yield still diminishing returns and lengthening cycles.
+
+[13:31] And then, you know, peaking somewhere around this point. And this was just randomly drawn. I don't know exactly where this would even line up. You could push it this way. You could push it that way. And it would still, we would still see diminishing returns if something like that were to happen. Now, there's another theory.
+
+[13:47] posted and discussed a lot specifically by Bob Lucas. And before I actually segue away from the stock to flow model, I will say that despite the jabs at my theory, but I've done the same. So I'm guilty of that myself. He does put out a lot of good content.
+
+[14:11] and has grown the space for bitcoin which i think is a very good thing i think he's been able to capture the imagination of a lot of people and get people interested in bitcoin that maybe would not otherwise be interested in it and to his credit to his credit if you go back so far we in fact are on schedule okay so to his credit we are on schedule again game one of the nba finals i don't think we can we can
+
+## [14:48] The four-year cycle theory
+
+[14:41] for sure say that this cycle is correct yet or this theory is correct yet but we will keep an eye on it the next one i want to talk about is bob lucas and if you guys like analysis on not only bitcoin but also precious metals as well um stocks this guy has a lot of good stuff okay he's got a lot of good stuff uh he talks about the four-year cycle theory uh but
+
+[15:08] he talks about it in a slightly different way than the stock-to-flow model. So his argument is that you can, I guess, essentially break these cycles down into four-year cycles. However, the cycle peaks can in fact be shifted from, you know, they can be left shifted or they can be right shifted. And because they can be shifted, what's more important is where the bottom is, not the peak.
+
+[15:35] okay it's more important where the bottom is and you can see this one was in late 2014 early 2015 this one was four years later and then he's suggesting in this picture in this chart that he put out that the next bottom could be in fact maybe around uh i don't know exactly where this would fall on this on this log chart but it looks like maybe around 40 to 50 000 in um in a few years in 2023
+
+[16:03] But you can see that he has the peak sometime in 2022. So his suggestion is that this is the bottom, another bottom here, and then the next bottom will be here with a peak that is left shifted from, you know, instead of, say, some of the other cycles where it maybe was shifted in a different way. So the funny thing about this is that it actually lines up fairly well with lengthening cycle theory.
+
+[16:33] albeit according to this chart i think he has it around almost four hundred thousand dollars i'm sure and again he can correct me if i'm wrong i'm sure he would say that this was you know this number is not set in stone and that it you know he would not be surprised if it peaked at a lower number or even a higher number right a lot of this stuff is just educated guesses it's not meant to be taken literally it's not you know a lot of times when i put out a specific price prediction or something very specific
+
+[17:02] my argument is I know this is what it will not do, because as we say, all models are wrong and some are useful. So I would argue that all the models that all of us are presenting are going to be wrong in some way. But I think that all of them are useful in some way, and that's the reason why I'm talking about them. So I suppose...
+
+[17:26] that you know again i'll show that his other tweet in a minute i suppose that he's he's talking about here that it would rally up to around 100k in 2022 come back down in late 2022 and then go up for a final peak for this market cycle uh or maybe this one will be in the next market cycle but left shifted in summer of 2023
+
+[17:51] And again, the funny thing about this is that it is a four-year cycle because he's doing it from, say, bottom to bottom, bottom to bottom. I'm not really sure what he's defining as the bottom over here. Maybe he's choosing a number. I don't know exactly. I think he has showed up before, so I will say I'm sure he has something. But he's saying, okay, bottom to bottom, bottom to bottom, and that this peak will be right shifted in this four-year cycle, and that this peak will be left shifted in this four-year cycle.
+
+[18:20] And again, I hope I'm doing the model justice because I really do want to do the model justice. I think that is the argument that he's putting forth. So one thing, however, I found on his Twitter when I was doing my research was he made a post where he said, OK, well, from a price perspective, the difference between gold and Bitcoin is we need to wait a decade between bull markets for gold. But between bull markets for Bitcoin, we only need to wait three to four years.
+
+[18:48] He goes on to say, in the future, you'll wait decades for both. Today with Bitcoin, you're not buying dollar devaluation, but Bitcoin appreciation towards its settling intrinsic value. So I think what he's suggesting quite clearly is that in the future, we will have to wait decades for both. And so I imagine that the implication of that is that the four-year cycle will not hold up forever.
+
+[19:14] Again, he can correct me if I'm wrong, but that is what I would assume the implication would be, but that he does think that we're in an early stage now to where it still will hold up. So I suppose that maybe this is something he could think, you know, he might project to happen because this chart was actually published, I think, a few months ago. So I just kind of filled it in up to where we currently are.
+
+[19:37] Just a rough drawing. And then I just took the liberty of filling this into this peak, back down to the bottom, and then back up to a new peak. So I assume this is what he thinks will happen. Now, I want to present...
+
+## [19:49] Evidence for cycle trends
+
+[19:51] some of the stuff that I do, right? And hopefully this stuff is useful to you guys. And then at the end, we're also going to talk about someone else who talks about lengthening cycle theory and diminishing returns. So the first chart that I would say in defense of lengthening cycle theory and diminishing returns is we can look at the running one-year ROI of the price of Bitcoin. And if you look at this macroscopic trend between the bottoms,
+
+[20:20] of the one-year ROI, we can see from this bottom here to this bottom, we had two and a half years. And then from this one to this one, we had four years. So the implication for the four-year cycle, I guess, and again, I think with Bob Lucas, it might not be exactly set in stone because of how he has his chart and how peaks can be shifted. But maybe with, say, the stock to flow, if it is a fact of four-year cycle,
+
+[20:47] this would actually not continue the trend. It would basically just be saying that, okay, this cycle is going to be the same trend as, or it's going to be the exact same amount of time as last cycle. So that would be the implication. And so my argument is, well, why can't it be longer and continue the trend of lengthening? Maybe somewhere between five to seven years before the one-year ROI gets back down to a bottom.
+
+[21:14] And if you look at the macroscopic trend line, you can see that we have these three peaks on this trend. Of course, this will not hold forever because eventually we'll get down to an ROI less than one. But for now, it does seem to be a pretty good indication as to where the local top might be. If we look at some of these moves, you can see the first one had a more rapid acceleration up, back down, and then up.
+
+[21:43] This one was not nearly as rapid. So the argument is that, well, maybe this one, while it's doing well so far, maybe it does something like this and then ultimately peaks out way over here. And then we end up going back down, something like that. If we overlay the two-year ROI, you can see a similar trend, where the peak would also somewhere fall in this region. We also will quickly put on the three-year.
+
+[22:08] and the four-year ROI, just so you guys can look at it. I'm not going to talk about three-year and four-year ROI because you get the idea, and when you're looking at a four-year ROI, there's just simply not as much data because it took four years to get data in the first place. Now, what if we denominate it by month and look at it in discrete values averaged out over each month of each year and we look at the 90-day ROI? Well, we can see, in my opinion,
+
+[22:36] Based on the data, and this is my interpretation of the data, it appears to be diminishing. You know, you can look early on and see that we had fairly high ROIs and that each market cycle later, they appear to be lengthening and diminishing. And so it could look something like this. And you might say, well, this is over these candles or these bars. Well, I mean, we've seen stuff like that before. If I just draw it from, say, this bottom to this top, we've undercut it as well. So all I'm doing is connecting bottom to top.
+
+[23:06] bottom to top, and so on and so forth. So I see this trend continuing. And to me, it seems undeniable that the 90-day ROI is diminishing. We're just not simply getting to these levels where we're going to see a 90-day ROI of over 10x. If you look at the one-year ROI, you can see a similar pattern. The time frame between these peaks is lengthening. The ROI is diminishing.
+
+[23:36] So I would project something out like this. Diminishing, lengthening. This shows the price of Bitcoin. This is the risk metric that I use on the channel a lot. And I've used this to measure what I deem the risk of Bitcoin at key phases in the market cycle. So this is a logarithmic scale of the price of Bitcoin versus time color-coded by the risk level.
+
+[24:05] If we just take a quick look, all four peaks, we get into the red zone. And because we get into the red zone, we know that this model accounts for diminishing returns. Because the market cycle ROI, as measured from bottom to top, has been decreasing each time. So the only way for it to really stay in the red is for us to account for diminishing returns in the model. One of the things you can note is that we were actually at this level in terms of the risk in 2019.
+
+[24:35] And that did not stop us from cooling off for a while. It did not stop us. It doesn't mean we're going to cool off again like we did in 2019, but if the argument is that we just got into this region, therefore we have to continue going up, then I would say, well, what about 2019 when we went from $3,100 to $14,000 in a few months? If we take the color out and plot the risk on the secondary y-axis,
+
+[25:01] It's also a pretty interesting pattern as well. The first one went almost straight up. The second one had two peaks that was elongated and took longer. The third one was a little bit calmer and took even longer than the second one, which took even longer than the first one. This is what the fourth one looks like so far. My contention here is that we could still, you know, there's still not a guarantee that we're just going to go straight up.
+
+[25:27] back to the risk level of one by the end of 2021 which is what the four-year cycle theory would somewhat imply or the at least the stock to flow model would imply that we basically would be going back up to the top almost monotonically similar to say this cycle over here or similar to the very end phase of this market cycle this chart shows the price of bitcoin annualized
+
+[25:55] It shows the average price of each year. It shows the minimum and it shows the maximum price each year. And one of the things we can note is that, well, the first thing is, you know, putting these in discrete values by year might not be doing the model justice because it's kind of a silly way to do it. But let's just make sure we cover all of our bases. We can see that these were our general areas of expansion and that these were the general areas of contraction.
+
+[26:22] My argument is that potentially this market cycle will have another area of expansion. So that means that 2020 could be an expansion, which, well, it is. I mean, it's moving up from 2019 almost assuredly. In fact, it's probably mathematically impossible for it not to, unless the price of Bitcoin were to just completely go to zero or something. 2021 could trend higher as well. I mean, it might not, but it could. And then maybe 2022, the average price is also higher.
+
+[26:51] and not lower like it would have been in, say, the prior cycle. But you can see that as measured annually, these two are the same, but from here to here it's increasing. And then this one is increasing from here to here, but then these two are the same. So maybe this one will be longer. Maybe it won't. And we'll say that that is a possibility. Maybe it won't. But if we trend up, it's possible that we trend up to 2022.
+
+[27:19] It's even possible that we trend up to 2023. It's possible that our peak is in 2023, but then we still trend down because maybe the peak happens at the beginning of 2023, and then we trend all the way back down to, say, a much lower number, and so the average price is a lot lower. So maybe the maximum would be higher, but the average could then theoretically be lower. And then maybe this would be a future contraction phase.
+
+[27:49] Another thing we can look at is if we take the maximum minus the minimum divided by the minimum, and then I just multiplied it by 100 to get a percentage, we can look at a measure of volatility and see that we are generally decreasing. So this is further evidence, in my opinion, that the ROI, whether you want to measure it from the halving or the bottom, is decreasing each market cycle. And this is why I think it is unlikely
+
+[28:18] that we get to $300,000 or $288,000 this market cycle. I think it's heavily unlikely that it happens. It could happen, right? We're not going to say it can't happen. You know, I honestly, I didn't think we would get to 20k in 2020. I'm not sure. I mean, you know, for a long time, I've been saying a sustainable 20k. It remains to be seen if this is a sustainable 20k. But you know,
+
+[28:44] Sometimes we put the models together and then we see what happens and we'll see if Bitcoin can keep moving up from here. And if it can, great. We all stand to make a lot of money in the event that it does, assuming we're all holding Bitcoin. So we can also look at this chart. And the reason I like this chart is because we're going to measure the cycles in a couple different ways. So the first way we're going to measure it is from bottom to bottom.
+
+[29:12] The first one, if you think of this one as the first market cycle, took 15 months. The second one took 37 months from bottom to bottom. The third one took 46 months from bottom to bottom. So the implication for, say, the stock to flow model, I think, would be that the next one would also be 46 months, which would be, in my opinion, it would be changing the trend.
+
+[29:39] OK, and you could try to look at these and say, OK, well, this is a 22 month difference. This is a nine month difference. I don't know what this one would be, maybe four to seven month difference. Maybe you could argue that it'll just go to zero and therefore it'll still be 46 months. Again, it's a possibility. I don't necessarily buy it, but it is a possibility. So let's say it's let's say the difference is another, say, four to seven months. Then maybe maybe the time between, say, bottom to bottom is.
+
+[30:08] is 53 months or you know 50 to 53 months and that could imply that it the bottom comes later than you know than the end of 2022 because in order for us to be on the same schedule as last time then the bottom we need to come at the end of 2022 just like the last one came at the 20 at the end of 2018 and then this one came at the end of 2014 but this one came at the end of 2011. okay so if we continue on
+
+[30:36] What if we measure it from bottom to peak instead of bottom to bottom? Well, the first one was nine months, the second one was 23 months, and the third one was 34 months. Those look lengthening to me. Again, maybe the next one will be 34 months, which is the implication of the stock-to-flow model. But what if it's longer? What if this trend simply continues in some fashion? Of course, we could try to figure out, we could maybe take ratios, we could look at the difference.
+
+[31:06] whenever i do that i often get criticized for only using three data points and again the criticism is fair but if if we if we had 10 cycles of data and we could see it more clearly then it probably wouldn't be as big of an argument like we would just kind of be like yeah this is what it is we're still early on that i think it merits discussion on how will the market cycles play out this is an interesting chart so this shows the price of bitcoin on a logarithmic scale
+
+[31:34] versus time. And then on the secondary y-axis, we have the return on investment time in days, also on a logarithmic scale. So the white line corresponds to the price corresponding to the primary y-axis. The yellow lines correspond to the secondary y-axis. And what it means is if you bought Bitcoin here, how long would you have to wait to experience a 2x on your investment? One of the things you note clearly
+
+[32:03] is that as we continue on through each cycle, the bands are getting higher, right? They're simply getting higher. You might say, well, this one isn't higher, right? This one up here will be, right? Most likely will be. I haven't actually looked at it, but in order for us to be printing a 2x from 20k, we need to get to 40k, and we're not there yet. So until we get to 40k, we're not even going to be printing the 2x point from this region.
+
+[32:33] And you can see that some of the ones from later, I mean, like if you look at this peak, it went up higher than this one. But over each market cycle, you can see the bands generally get higher and they start to flatten out, which means as you get on in the market cycles, it takes longer and longer on average to see a 2x ROI. Because if it didn't and diminishing returns were not a thing,
+
+[33:00] then we would basically see bands like this that were almost vertical lines where you could buy Bitcoin and see a 2x a few days later, right? Or maybe 20, 30 days later. But that's not the case. We're getting to the point where it's taking much longer. And once we start printing this band here and then a band over here at higher prices, I think it'll become evident that these are going to be even higher and they're going to be even flatter. This one just also shows
+
+[33:30] 2x it's just 2x 10x 50x and 100x the same exact idea you know with with 10x you can see the bands are getting flatter the time to experience the 10x is going up because these correspond to days over here so maybe these are around 200 days these are around closer to you know a thousand days and maybe these are closer to like 1500 1500 days so it is getting longer to see a 10x return on your investment this chart shows the price of bitcoin
+
+[34:00] on a logarithmic scale versus time. And if you take the trend angles, which we know would be dependent on the aspect ratio that you choose, I'm just choosing this aspect ratio because this is the default chart that the plotting utility I use gives me. We can note that from market cycle bottom to peak, we have a 74 degree move. The next one is a 51 degree move. The next one is a 34 degree move. If we continue on in this path, maybe the next one will be a 21 degree move or so.
+
+[34:29] somewhere in that ballpark. And maybe it could look something like that or like that. I don't know. But ultimately speaking, we're just drawing it from bottom to top. The trend angles are decreasing. We would expect the returns to decrease. It seems like each one is taking longer and longer. This is the chart that obviously gets the most criticism for lengthening cycle theory. If you look at as measured, this is the ROI of Bitcoin as measured from market cycle bottom.
+
+[35:00] Cycle one is blue. Pretty impressive run. Cycle two is orange. Three is yellow. Four is purple. Four is currently ahead of three. This is the reason, part of the reason they measured it from the halving, but if you measure it from the bottom, you see the same thing. We're ahead of schedule as measured by the last market cycle. But what you notice is say, well, this is where he put out RIP. This is where 100 trillion USD.
+
+[35:27] put out RIP lengthening cycles and diminishing returns. If just being ahead of the prior market cycle were evidence enough that it was going to not take as long, or basically be just as long as the prior market cycle, if you look over here at the second market cycle, it was completely on par with the first market cycle for the first month or two, maybe even longer than that. And you can't see it with this resolution, but early on,
+
+[35:54] the third cycle even outperformed the second cycle okay you can see the yellow line actually goes above the orange line very early on so if the if if all we needed was to see the cycle be on course with the prior cycle then how can we how can we necessarily say well the second cycle was on course with the first one but it ultimately did not keep pace with it once you know once it tested time so the argument here
+
+[36:22] Is it possible that we continue on up this trend line and go to a $300,000 Bitcoin, which is what we need to go to to get to 100x ROI from the market cycle bottom around $3100? It would imply a $310,000 Bitcoin. Is it possible in the next year? Maybe it's possible. I don't want to discount anything. In my opinion, it's not likely. It's not likely at all. And I just simply don't see it happening. That's ultimately what we need to do to keep up. It's a tall order.
+
+[36:52] We'll see if it can do it, but it is a tall order because it would imply a $300,000 Bitcoin by the end of the year 2021. However, as I said, this cycle kept pace with that one. Also, at one point, cycle four was ahead of cycle two. Yet another reason to say just because it went above a prior cycle does not mean it has to keep up with it because cycle four went above cycle two, but it did not keep pace with it. In fact, now it's...
+
+## [37:31] Dave the Wave and short-term moves
+
+[37:22] much further off so is it not possible that maybe we come up to here and then ultimately come back down and don't keep pace in my opinion it's possible now i want to talk about someone else uh this guy's his twitter handle is dave the wave you can see the source he puts out some useful charts on linkedin cycle theory and diminishing returns this first chart he describes it as histogram expansion a measure of momentum you can see he's taking he's looking at the macd
+
+[37:50] currently on par with a relatively earlier stage of the cycle as compared to the previous. He also has these logarithmic regression lines, and he's projected out that it will also take a few more years, not the end of the year 2021. He's noted, but if you look at this indicator of momentum, that we're on par with an earlier stage of the last market cycle, maybe
+
+[38:13] mid-2016 or even a little before mid-2016, not 2017. So his argument is that in terms of momentum, we're still relatively early compared to the last market cycle and that we will still see lengthening cycles. He has another chart where he looks at the prices off the mean. So this one was saying negative 47% down, 143% up, negative 43% down, negative 45% down.
+
+[38:43] 142% up would take us to $24,000. And then another negative 41% down is he's projecting back to the mean, which if I look, it looks like around $14,000 potentially, which could end up being around the point the 20-week moving average is at the time. Another interesting chart that he put out is he took out this fractal from over here. He said that interesting that the preference is evenly split. Looks like we got the second option based on this fractal previous mini parabola.
+
+[39:13] the possibility of near 30 000 bitcoin i guess is the implication before the correction this is also by dave the wave so here he's saying that according to this fractal the price could go up to 29 637. i think all four of us me dave the wave bob lucas and 100 toy in usd would agree that trying to predict short-term moves are very difficult
+
+[39:39] In fact, I'm sure if you go and look at any of our Twitter accounts, you can find several places where we got things wrong in the short term. But again, no one's going to tell you exactly what's going to happen in the short term. As I've mentioned, I think the short term moves are more or less a random walk or geometric bounty in motion. That's what I think it ultimately boils down to. That's why day trading can be so difficult because it's so hard to predict short term moves.
+
+[40:04] Now he's suggesting that maybe it could go to a $29,000 Bitcoin before it comes back down. Well, I took a look at this other metric. So if you take the natural log of the price of Bitcoin divided by the 20-week moving average, you also get a nice macroscopic trend line. We know that this one will not last forever because eventually it would imply that the price has to be below the 20-week moving average perpetually.
+
+[40:31] eventually once it gets below zero because the log of the price divided by the 20 week if these are the same it gives you a value of one if you take the natural log of one you get zero whenever this goes below zero it would imply the price has to be below the 20-week moving average so we know it will break eventually one interesting thing though is that the second cycle had two peaks at this level maybe this one will will maybe this one will too maybe we'll go up to the top
+
+[40:56] a couple times maybe three times maybe we'll go through it and and start disrespecting the trend line this cycle but i was just curious what happens if we did go up to this level today or tomorrow so let's suppose that we want to solve for the price in this situation this would put the valuation at 0.71 the log of the price divided by the 20-week moving average well
+
+[41:22] We don't know what the 20-week moving average will be by the time we get there, but if we suppose that it's $14.5K and we solve for this equation, it would put the price of Bitcoin at $29,492, which is similar to $29,637. Again, I think predicting short-term moves is almost impossible, and I'm not saying by any means that it's going to go to $30,000 in the short term. I'm just saying that if it did, it would hit the peak here.
+
+## [41:54] Concluding thoughts
+
+[41:53] So, wrapping all this up, okay, 100 trillion USD published this chart implying that diminishing returns and lengthening cycle theory is not true. I would contend that even on this chart, as measured from the first two cycles, we see both lengthening cycles and diminishing returns as measured from the halving, which I guess is the way he likes to do it since his model is built around supply and the production flow into the market. This chart, however,
+
+[42:23] shows that the time between the ROI, as measured from the one-year ROI bottoms, it looks to be lengthening. So how do we necessarily explain this, as well as the diminishing returns in the one-year ROI? How can we say that Bitcoin will not experience diminishing returns, when so far, that is all we've seen. So far, we have not had a later cycle give a one-year ROI peak higher than the cycle before.
+
+[42:51] Even if you don't want to consider them cycles like I do, you don't even have to think of these as cycles. Just think of them as just the running one-year ROI. The peaks continue to go down. The time between bottoms continues to increase. If you look between the time between peaks, it also increases, but I did not draw it on this chart. This chart, as measured from bottom to bottom, shows lengthening cycles as well.
+
+[43:15] How do we explain that necessarily? How do we explain these 2x, 10x, 50x, 100x ROI bands? They're getting flatter and they're taking longer. That implies diminishing returns and lengthening cycles. If we're not seeing diminishing returns and lengthening cycles, why are the angles as measured from bottom to top, which depend on the aspect ratio, why are they decreasing?
+
+[43:43] Why, if we say that because we're on track now, why does it imply that we necessarily will stay on track for the rest of the market cycle? As we can see, we did not always stay on track in the past, even though the fourth cycle at one point was ahead of cycle two, it did not hold it. At one point, cycle two was on par with cycle one, it did not hold it. We also see that macro level volatility annualized in terms of the maximum and the minimum is decreasing, implying
+
+[44:14] you know, diminishing returns, lower volatility. We can see that the risk metric that I have here shows that we are moving up. We're getting close to a risk of 0.66 or so, 0.67. If that were the implication that we have to continue up, well, what happened in 2019? We were at the same level. If you look at the one-year ROI, the returns are also diminishing and lengthening.
+
+[44:41] and again we're not even i'm not even trying to arbitrarily pick cycles here right i'm not measuring it from market cycle bottom or even from the having for that matter we're just looking at the running one-year roi you know discretized in terms of months and averaged over each month so that's what we're essentially looking at in all these charts so to summarize 100 trillion usd bob lucas dave the wave and myself
+
+[45:08] I think we all have models that are worth discussing and worth talking about. And it's fine, you know, I think it's fine to get the jabs in. I'm sure when there is a correction, hopefully at that time I will try to restrain from putting my own jabs in. But I think that there's some evidence for everything, right? There's some evidence for stock to flow.
+
+[45:37] given that we are currently on track there's evidence for the four-year cycle theory as presented by bob lucas considering that he measures it from each each bottom uh i i think he's not including this bottom here though or maybe he's combining these two i'm not exactly sure but um maybe there's some evidence there in terms of a shifted peak i also think there's evidence for diminishing returns and lengthening cycles i think we all just use the data to try to back up
+
+[46:07] our argument, and it's our different interpretations of that data, which is what leads us to different theories. So, you know, when I talk about diminishing returns and lengthening cycles, it's not that I don't want to see a $300,000 Bitcoin in 12 months. I would love to see that, right? I would absolutely love to see a $300,000 Bitcoin in 12 months. My point is, is if we don't see it,
+
+[46:37] Then I think we'll look back and say, well, the data did suggest that the likelihood of seeing, you know, a $288,000 Bitcoin in a year was very low to begin with. So if in fact we do hit it, if in fact we do get to, you know, a $300,000 Bitcoin in 12 months, if we can get to that level.
+
+[46:58] then we are setting a new trend. And maybe you want to argue again at that point that it's like the institutional money, that we're on like an S-curve of adoption. I don't know what exactly, you know, there's a lot of different theories. But at that point, we will have new data and maybe we can project out from there. All I'm doing is I'm using the data that I see and trying to interpret it in the best way that I can to provide a realistic view of the market cycle.
+
+[47:27] and to temper expectations so that if in 2021 we're not at a 288 000 bitcoin or if we're not at a hundred thousand dollar bitcoin it doesn't mean that it won't continue to go up from there it could continue to run into 2022. i'm very bullish on bitcoin i i think it's going to trend up over the next few years i think all four of us think it's going to trend up
+
+[47:52] The main difference is how quickly it's going to trend up and how high it will go. I think everyone here watching this video or this early on in the market cycle, I think we all just, you know, we're here. Hopefully we're going to make a lot of money. We're all sort of on the same side, right? We're watching Bitcoin go on this, you know, momentous paradigm shift. And so we're going to experience that together. And there's going to be people coming in later in the cycle.
+
+[48:21] that will come in at the wrong time, and they're going to learn the lesson the hard way. And whether that's in late 2021, 2022, or 2023, there will be people buying at the wrong time. If you're looking at the price of Bitcoin now, at the time that I'm making this video, I think it's around $23,000. There's definitely a high probability that it will go lower than $23,000 at some point after this video, but it's not necessarily required.
+
+[48:51] It's not necessarily required. So hopefully this video has been informative to everyone. I hope I did every model justice. I hope I did it in a respectful manner because I think that it would be good if I could at least try to present each model in a light that is respectable and that I'm not just glossing over key aspects of each model. If it comes to light that I missed something important, then maybe I'll come back later and clarify that.
+
+[49:21] But hopefully this video has been informative. Hopefully we can come back to this video in a few years and see which model played out. And then continue to tweak the models as we go forward. And as we go on into whatever the next paradigm shift of Bitcoin will be. Hope you guys enjoyed it. Subscribe to the channel. I appreciate you guys subscribing. Give the video a thumbs up.
+
+[49:46] Share this video with your friends so that they can see all the different theories and why we're so bullish on Bitcoin. And I think that'll wrap it up. Thanks for jumping into the Cryptoverse. I'll see you guys next time. Bye.

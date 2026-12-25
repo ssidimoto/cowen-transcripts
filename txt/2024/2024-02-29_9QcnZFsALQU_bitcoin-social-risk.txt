@@ -1,0 +1,214 @@
+---
+video_id: 9QcnZFsALQU
+title: "Bitcoin: Social Risk"
+date: 2024-02-29
+url: https://www.youtube.com/watch?v=9QcnZFsALQU
+duration_s: 2535
+words: 6427
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Social risk metric explained"
+  - "01:31 YouTube viewership analysis"
+  - "06:14 YouTube subscriber trends"
+  - "09:44 Twitter follower data"
+  - "11:42 Exchange and layer 1 data"
+  - "12:51 Social risk summary"
+  - "16:51 Bitcoin dominance and altcoins"
+  - "31:04 Market cycle scenarios"
+  - "35:10 Risk assessment and conclusion"
+---
+
+## [00:00] Social risk metric explained
+
+[00:00] Hey everyone, thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin and we're going to be looking at the social risk. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com where you can, of course, get access to the metrics that we're going to be talking about.
+
+[00:26] in this video. On this channel, we talk a lot about risk. We'll talk about price risk, on-chain risk, and also something that I find very interesting, and that is the social risk. And the social risk is essentially an approximation of the retail interest in crypto at any given time. Now, with a risk metric accounting for
+
+[00:54] social interest in an asset class that is theoretically going through various rounds of adoption as the cycles go on, it's important to recognize that the base level of participation of retail interest in the asset class should go higher from one cycle to another. So this risk metric accounts for that, right? It accounts
+
+## [01:31] YouTube viewership analysis
+
+[01:20] for a base that should theoretically be going higher to ultimately support those higher valuations that a lot of people would ultimately like to see so the way that the social risk is constructed is by looking at five different things so we're looking at youtube views to various cryptocurrency youtube channels now
+
+[01:46] I acknowledge that I could update this to add in more channels, and at some point I probably will. But just for the sake of completeness, I wanted to just let this thing run for a while to see how it ultimately plays out. And when you think about YouTube views to various YouTube channels, what's fascinating to me is that despite the fact that Bitcoin...
+
+[02:14] is nearing all-time highs there isn't really a lot of retail interest in the space now of course there's a lot of people on twitter that take that idea and they run with it to imply that it has to mean one very specific outcome and that outcome would be of course that you know that retail inevitably arrives generally speaking i would agree that more retail interest will
+
+[02:44] inevitably arrive. I would agree with that statement. But there are periods in history where you go on massive price rallies where you don't necessarily see retail come back in the same way that a lot of people think that they're going to. In 2019, I think a lot of us thought that retail should be coming back in mass, but they just simply were not.
+
+[03:11] And eventually, we just sort of faded back down. And then once the Fed pivoted, we went back to all the money printing. Guess who showed up? Retail, right? And they took the altcoin market soaring. Now, how many times have you heard someone call for altseason over the last couple of years, right? Probably heard it a lot. And by some measures, I imagine that you could say, you know, there has been an altseason.
+
+[03:41] For my purposes, when I talk about alt season, what I would generally think of as alt season would be a collapse in the dominance of Bitcoin. And I'll talk a little bit more about that at the end of the video. Because if retail is coming in droves, they typically like the new shiny stuff over the king, over Bitcoin, right? So they'll flock to that stuff.
+
+[04:08] But if retail is not coming back in mass, then Bitcoin should continue to outperform the collective altcoin market. Because the people that are still here are a lot of people that watched a lot of altcoins, you know, get completely rinsed out in 2021. And while some of them have had some nice rallies, they're still nowhere near the all-time highs, whereas Bitcoin is, right?
+
+[04:32] stands the test of time. A lot of altcoins do not. But I hope that if you have some altcoins, I hope that they have. So we first have YouTube views. And you can see that near the peaks, these channels that are listed over here were averaging, you know, anywhere between two to, you know, two to three million views per day. Per day. Certainly not my channel, right? I mean, my channel is relatively boring. Let's be honest, right?
+
+[05:02] But some of the larger channels, they were pulling in a lot more views. And if you add the sort of the punier views on my channel in with theirs, as well as a lot of other YouTube channels, those channels were collectively averaging around 2 to 3 million views a day, which is a lot. But now, these YouTube channels are only averaging around 650,000 views a day. Which again, I mean, all things considered, sounds like a lot, right?
+
+[05:31] But it's still well away from the highs that we saw back over here. And I think that's interesting, right? I mean, I think it's somewhat interesting. And, you know, there's a case to be made that retail interest will come back if and when Bitcoin makes new all-time highs. There's a case to be made that that will be how it plays out. There's a case to be made that, well, hasn't made an all-time high yet. Doesn't mean it can't, but it hasn't done it yet.
+
+## [06:14] YouTube subscriber trends
+
+[06:00] And there's a case we made that, well, what if it plays out like 2019, right? Where it's just a rally into rate cuts and then the minute Bitcoin tops, so too does the altcoin market. And we'll talk a little bit about that later too. So the first metric that goes into constructing the social risk is YouTube views. And it's been relatively flat. In fact, if you look at a 30-day SMA, it's actually been putting in lower highs.
+
+[06:30] If anything, retail has been leaving during this rally, right? You might expect that retail would be coming back at least. But it almost seems like retail has been leaving during this rally. Look at like the 30-day SMA of this metric back in December of 2022. It was at 1 million. Then 900,000 in April. And then by August, 730,000. And then recently, 717,000, right? It almost seems like...
+
+[07:00] And despite the fact that the price of Bitcoin has been going higher, the retail interest has been going down, which is very different, you know, than what we saw over here where we were putting in like higher highs in YouTube views. Very, very different. And so that is one way. That's one component of the social risk, right? So when you look at the social risk, we had total social risk. We can look at the YouTube views risk, which is exactly what we just talked about. And it looks like that.
+
+[07:31] YouTube views risk has continued to just go down. It's been going down really ever since 2021, May of 2021. Remember that, May of 2021. It'll be important later. So that's YouTube views. The next component of it that we can talk about are YouTube subscribers to those same YouTube channels. So look at YouTube subscribers. What do you notice? There's a little bit of interest over here.
+
+[08:04] right? Averaging around 3,000 subscribers a day. I'm not getting 3,000 a day. So someone is, but it's certainly not me. 3,000 a day, 3.14k, pi k. What were those channels getting back in early 2021 collectively? 30 to 40,000 a day. This is an order of magnitude less. Order of magnitude less. So, you know, there's a lot of people that keep saying, right, well,
+
+[08:36] Like, you know, the dominance of Bitcoin is going to collapse as retail comes and buys up all your altcoin bags. And then they've been saying it forever, for two years. You give it enough time, Bitcoin dominance just keeps going higher. It's because those people, they keep relying on new retail interest to come into the space, right? And it just hasn't come yet. I mean, there has been some interest, right? I mean, altcoins have gone up. I'm not going to dispute that. But it's nowhere near what was happening.
+
+[09:06] in 2021, right? Look at 2019, right? Relatively low interest. I mean, there were some subscribers, right? But relatively low, especially compared to what happened in 2021 during all the money printing. So when you take that and you construct a social, a risk metric for it, you get something that looks like that. YouTube subs risk. Here's YouTube subs and YouTube views. Kind of similar. Not quite. YouTube subs risk bottomed a lot earlier.
+
+## [09:44] Twitter follower data
+
+[09:37] YouTube views kept going down. Twitter analysts, what is that? Well, if you go look at Twitter, there's a lot of different people on Twitter that like to talk about crypto. And what we have here is essentially just looking at new Twitter followers to Twitter accounts that enjoy talking about Bitcoin and Ethereum and whatever else.
+
+[10:04] Some people only talk about Bitcoin. Some people only talk about altcoins or collectively, right? But at the peaks, these accounts were averaging around 40,000 to 50,000 new followers a day. In fact, in late 2021, that essentially marks the top, the social risk of new Twitter followers, as crazy as it sounds. Where are we today? So we were at 40,000 to 50,000 per day.
+
+[10:36] Right now, these Twitter accounts are averaging 2,000 a day. Think about that. That's more than an order of magnitude less. It's kind of crazy to think about. Again, it shows you just how crazy 2021 was, right? And I mean, I know there's a lot of people that want that same euphoria to come back. And I mean, at some point, it probably will. But if you're curious, why?
+
+[11:05] altcoins keep on bleeding back to Bitcoin and dominance of Bitcoin keeps going up, it's because of this, right? It's because retail, they just simply have not arrived. And I don't really know what to tell you. Yes, there's some euphoria, but retail, they haven't arrived yet. I mean, in fact, if you look at this, new Twitter followers, I mean, it's been putting in lower highs so far this year, despite the fact that the price of Bitcoin's gone up.
+
+## [11:42] Exchange and layer 1 data
+
+[11:34] So that's another one, right? And so we can add that one in. And now you have these three. You can average them out. But we have two more to talk about. There's also Twitter followers to various exchanges on Twitter. And we've added several different in here. And you can see this one at the peaks was these Twitter accounts were averaging anywhere between 70,000 to 80,000 new followers per day. Today, averaging about 20,000. Okay?
+
+[12:05] So not an order of magnitude less, but still noticeably less, right? Still noticeably less. And one, there is one, I think, issue with the new Twitter followers to exchanges. And one of those issues is that...
+
+[12:22] At certain points during the cycle, some of these exchanges will be advertising on Twitter, and they'll just be getting new followers through marketing campaigns rather than organically. So that kind of throws a hiccup in there. But again, it's something to follow, right? And I mean, it has been putting in lower highs here. Maybe it's going to break the trend here. I don't know. I don't know. But still relatively muted compared to what we saw in 2021.
+
+## [12:51] Social risk summary
+
+[12:50] And then finally, the last one that we use to construct the social risk is Twitter followers to various layer ones on Twitter. And if we pull that one up, it looks like this. What do you notice, right? Well, today, these different layer ones are averaging around 6,000, 6,500 new followers per day. What were they averaging at these peaks? 80,000 a day. Over 100,000 a day at one point in November of 2021.
+
+[13:20] 77,000 a day, 79,000 a day. What are they averaging right now? An order of magnitude less. An order of magnitude less. Look what they were averaging in 2019 despite a 300% rally. Relatively low, right? So we take these five social risk metrics. They look like this. And we combine them into one. We take the average.
+
+[13:53] And when you do that, you get this, where when retail arrives in mass, it can mark blow off tops. And when they don't arrive in mass after parabolic rallies, Bitcoin can slowly fade. So the ultimate question that everyone really should be asking themselves, and again, I should clarify, I don't know the answer to it, right? I mean, I can provide my...
+
+[14:24] reasoning for why I think certain things could play out. But at the end of the day, there's no way for me to actually know how it's going to play out. But we know there have been crazy rallies in the past where retail never came back. And we've also seen rallies in the past where retail did come back. So it ultimately comes down to whether will retail come back or not. Now, there's a lot of things I want to talk about, but
+
+[14:54] One thing to think about is I know some people might look at this and say, well, you know, I really like the YouTube views component and the YouTube subscribers, but maybe not, you know, followers to exchanges on Twitter because, you know, of like marketing ploys and all this other stuff. And by the way, some of the layer ones do the same thing. So let's just say you want to turn that off. Turn that off. You can do that. You can turn it off for those two.
+
+[15:22] and see how it would change the social risk, right? Or maybe you think, hey, I want to weight these three equivalently and then average, you know, I want the exchanges only to be weighted half and layer ones to be weighted half. And that way, it allows for some flexibility in what you find more important, right? Who cares what Ben thinks, right? It's what do you find more important? So when we think about
+
+[15:52] why people keep talking about alt season and why people keep fading the dominance rally, right? It's because they are all under the impression that retail is about to come back in droves, right? That is the reason. And I don't think you can necessarily blame them.
+
+[16:18] If you look at 2021, that's exactly what happened, right? Bitcoin put in new highs. It went parabolic. Retail came FOMOing back into the market. Altcoins went crazy for the better part of a year. And that brought a lot of you here. And you've been wishing for that ever since, right? You've been wishing for those times to return. And again, I'm not saying that there haven't been some good times. Some of these altcoins are up a lot. But the reality is that Bitcoin continues to take more and more.
+
+## [16:51] Bitcoin dominance and altcoins
+
+[16:47] market share. Now, let me show you something really, really interesting. If we go over to the workbench on the website and we look at Bitcoin dominance, we're going to relate it, you know, we're certainly going to relate it to the social risk. We're going to add this metric on here of the social risk. And we're going to look at it in relation to the dominance of Bitcoin, excluding stable coins. What do you notice?
+
+[17:15] As social risk, which is the orange line, as it goes down and stays at low levels, the Bitcoin dominance goes up. But as the social risk durably goes back up, Bitcoin dominance goes down. And the reason for that is as retail market participants come back to the cryptoverse, they normally only come because Bitcoin makes headlines. But by the time they actually get here, they don't actually want to buy Bitcoin.
+
+[17:46] So they go buy altcoins. So that is ultimately the question. Is retail going to come back in droves or not? Now, some people might say, well, retail is already here, right? I mean, you can't go on Twitter without seeing everyone talk about Bitcoin. But I would still put forth the idea that this is nowhere close to what 2021 was like in terms of engagement, in terms of viewership. There was a month in 2021.
+
+[18:16] where my channel gained like 100,000 subscribers in a month, right? In a month. It's insane, you know? Now I'm lucky if I get 1,000 subscribers in a month. So I think it's important to say like, look, there's a chance that retail comes back and there's a chance that retail does not come back, right? I think that's fair to say. No one can know.
+
+[18:47] Now, some people might say they know. No one can possibly know what's going to happen three months from now, six months from now, a year from now. There's no way for anyone to actually know. And so if we go through these potential outcomes, we have to think about, well, if as long as retail does not come back, then the dominance of Bitcoin should go up. Meaning that the nebulous alt season that everyone wants, where the dominance collapses,
+
+[19:17] is delayed, right? If you're not familiar with what I'm talking about when it comes to Bitcoin dominance, the whole idea is alt season is defined, in my view, as this, where the dominance of Bitcoin is collapsing. That is the alt season that you want, right? The alt season that you've been promised for the last two years are just these tiny little periods in here where dominance goes down. Everyone dunks on it.
+
+[19:49] And then it just ultimately keeps going higher, right? So nothing like this has happened anytime recently where the dominance collapses by a large amount. And again, I think we know why. You go look at the social risk and you say, well, hasn't really done anything. And in 2019, we had a low. We saw social risk kind of rally up to that 0.3 risk band or so.
+
+[20:20] And then it just kind of topped out. It just kind of topped out. And then it came back down. And dominance just kept on going up. It just kept on going up. Despite the fact that Bitcoin rallied off the low, it rallied like 300-something percent. I mean, that was actually still more impressive than this rally. The thing why this rally is getting a little bit more press is because it is up 300%, but it happens to correspond.
+
+[20:50] to these highs, right? If these highs over here were much higher, let's say they were over 100K, you know, it likely wouldn't be as euphoric right now. But because we're close to it, I think that's kind of the idea of if Bitcoin hits a new high, will retail come back? What if Bitcoin doesn't hit a new high? Will retail come back? Or what if there's a situation where Bitcoin does hit a new high and retail still doesn't come back?
+
+[21:17] So in 2019, retail didn't come back, but Bitcoin also didn't hit a new high, right? Pretty clearly, it just didn't hit a new high. And then the rally was fated. In 2021, retail came back. But Bitcoin also hit new highs and then went parabolic. If you look at the social risk, though, you can see that it was actually putting in higher lows starting from October or really even December 2018.
+
+[21:47] This time around, we've only recently set these lows here just a few months ago. And so, you know, you wonder, does it have to go through a period like this where, you know, we get ahead of ourselves for a little bit because you got all the things, you got the spot ETF, you got the halving and everything, and then maybe cool off a little bit and then see it, you know, see the social risk rally up later on. I don't know. But I think that is ultimately...
+
+[22:12] And I think some people have sort of like, you know, these thoughts of like, well, why wouldn't retail come back? If prices are going up, I mean, it would make sense. I think it ultimately does come. And again, like, I mean, at the risk of just being repetitive, right? But I ultimately do think a lot of it boils down to the economy and monetary policy and all that stuff. That's what I think a lot of it ultimately boils down to. And, you know, back over here.
+
+[22:42] We had high interest rates, right? Let's just overlay it. Go look at the effective interest rate. Yeah, we had high interest rates, right? Retail came back a little bit, but not a lot. But look what happened when rates went to zero. Retail came storming, right? Because they were seeking yield. They were seeking yield. And when you go to very loose monetary policy, stuff like altcoins,
+
+[23:22] that's when they do the best, right? When you have very loose monetary policy, all that money printing, that's when they typically start to outperform Bitcoin. But over here, during tighter monetary policy, during higher interest rates, and also the Fed was reducing the size of the balance sheet back then, social risk struggled to really see that same type of move that we saw in 2017 and in 2021.
+
+[23:49] Note that in 2017, we were seeing the Fed slowly raise rates, but they were still relatively low, right? I mean, they were only like 1% or so. I mean, where in late 2017, rates were still at like 1%, right? November 2017, rates were 1%, right? Today, they're at over 5%. Fed funds rates, 5.5%. So that's one thing, I think, to think about. And what would be interesting is...
+
+[24:17] is how will it play out, right? Like, will retail come back in mass if Bitcoin continues to go up? Or will they be stuck worrying about other things, right? Like making sure that they are set up to, you know, to afford everything in life. I mean, everything's gotten more expensive. I don't think it's any surprise that a lot of people might not have as much cash to spend as they used to just because
+
+[24:44] you know, of inflation and how much everything's gone up. Counterpoint to that is wages have gone up as well. So maybe that's not such a big thing. But I mean, I do think there's some confluence, right? Like there's some confluence with the fact that rates are high, Bitcoin's going parabolic, yet dominance keeps going up. And everyone keeps saying, well, you know, just you wait, you know, alt-season is around the corner and they'll start to outperform.
+
+[25:11] That could be true if retail returns, if they return. Are they going to return? I don't know. I mean, you know, just think about it. How many of your friends are asking about Bitcoin? I've had a few. I've had a few. Not like it was in 2021. And so I guess that ultimately comes back to like, you know, will they? You know, first of all, will Bitcoin put in a new high?
+
+[25:41] And if it does, does that bring retail back? Or what if the rally fades before it puts in a new high? Which I know most people aren't even considering that outcome. But what if that happens? This is what happened in 2019. I think a lot of us in 2019 were also caught off guard by a 300% rally that happened in like six months, right? I mean, imagine the rally that we just got that occurred over 14 or 15 months and then compressed that to less than half that time. That's how crazy the rally was. And it still went higher.
+
+[26:09] than where Bitcoin has gone from the lows in 2022. And it still didn't bring retail back. What brought retail back? Looser monetary policy. But it also happened to correspond to Bitcoin breaking out to new highs as well. So I think the social risk is really useful for understanding shifts in the cryptoverse from phases where alts bleed against Bitcoin to phases where alts expand against Bitcoin.
+
+[26:38] And where alts expand against Bitcoin is when retail is coming back, right? Where the social risk is putting in higher lows. That's where alts start to outperform Bitcoin. And that's where the dominance goes down. But when you have the social risk going down, that's where Bitcoin outperforms alts. Now, I said earlier, you guys remember...
+
+[27:04] the social risk where it topped out in May of 2021. And I said, remember that as you relate it to Bitcoin dominance, you might say, well, Bitcoin dominance didn't bottom until September of 2022. So how can you say that, you know, it really reflects that? Well, again, a reminder that the TradingView Bitcoin dominance includes stablecoins.
+
+[27:31] I'm not using the dominance of Bitcoin to tell me what's going on in the stablecoin market. I want to know how altcoins compare to Bitcoin. That's what I'm more interested in, not the stablecoin market, when it comes to that specific metric. I'm not saying the stablecoin market is not relevant. In fact, I've frequently spoken about the stablecoin market. In fact, we talk somewhat regularly about the USDT dominance and how whenever it has tagged this trend line in the past, it marked a local high or a major high.
+
+[28:00] And we've been talking about this forever. But the point is, if you look at dominance including stables, it is true that it did not bottom until the merge, September of 2022. If you look at it excluding stables, when did it bottom? It bottomed in May of 2021, which is precisely where the social risk topped out. Social risk topped out right here.
+
+[28:30] May 17th of 2021. Where did this bottom? Where did the Bitcoin dominance bottom, excluding stables? Let's go take a look. And we'll get it down to the day. I don't really know exactly what day it was. I'm just looking here, right? So that wick there was the low, I think, 41.74. Oh, here, no. Here it was. 41.67. So the low...
+
+[29:02] for this metric occurred on May 18th. Bitcoin dominance, excluding stablecoins, this approximation of it, where we're getting rid of USDC, market cap, USDT, DAI and BUSD, dominance bottomed May 18th. When did social risk top? May 17th. I don't think it's a coincidence, right? I think it's fairly clear that as retail leaves,
+
+[29:38] Altcoins bleed against Bitcoin because that's what they've been doing ever since retail started to leave in May of 2021. By the way, if this goes back up to the top of the channel, you can see that it's hit the top of the channel right there. It hit the top of the channel right there. The top of the channel today is at 63%. Now, again, this is excluding stables, but to go from 58 to 63, that's a 5% move.
+
+[30:07] What would a 5% move do for the dominance including stables? Well, it's at 54.5%. It gets you close to that 60% target, right? If you think about putting like a price label, right? You got 52%. You got here, you got 56%. And right now, if it were to go up here, it's 63.5 from 58. That's a 5.5% move if it were to occur in April, which is around the halving.
+
+[30:41] Bitcoin dominance, 5.5% gets you to the 60% target. And remember, the 60% target is useful because that is precisely where the 618 Fib retracement is, is at 60%. And that's exactly where the Bitcoin dominance rallied to in the last cycle, the 618 Fib. So when we think about, you know,
+
+## [31:04] Market cycle scenarios
+
+[31:04] what will actually cause the alt season that everyone loves and they they yearn for ever since 2021 to arrive you need retail to come back and at this point despite the fact that there has been some renewed interest in the space retail has not yet come back they just haven't it doesn't mean they won't right there does exist a scenario where they do it just it's been it's been further out than i think a lot of people thought
+
+[31:32] And the thing that you have to remember is that if retail comes back, then total market cap should top theoretically after Bitcoin or even total three. Right. If you overlay the altcoin market or actually total two, let's overlay total two, which includes ETH. If you overlay the altcoin market with Bitcoin, look what happened in.
+
+[32:02] 2021, right? Bitcoin topped April 12th, but total two kept going up for several more weeks. Same thing in 2017. What happened? Bitcoin topped the week of December 17th or on December 17th. Total two still rallied until early January. So about three more weeks, right? But in 2019, what happened? Bitcoin topped here right around the time that total two topped.
+
+[32:33] You might say, well, it looks like Total 2 topped before Bitcoin did. They really topped the same week. This is just looking at weekly levels. So if you were to look at the daily, I believe they topped the same week. It was the week of June 17th. I'm pretty sure. So, yeah. So you can see how here in 2019, Bitcoin topped and Total 2 also topped. So essentially what happened...
+
+[33:05] is the people in 2019 that were waiting for retail to arrive and were hoping that the altcoin market would continue to rally after Bitcoin, they were let down. And what ended up happening was that total two topped when Bitcoin did. So everyone that rotated their Bitcoin into alts were let down because the altcoins just bled back to Bitcoin, even while Bitcoin went back down. But in 2021...
+
+[33:33] after Bitcoin went on this parabolic rally, total to continue to go up aggressively for three more weeks, just like 2017. So the reason why I'm making this video is to say, look, I don't know if retail is going to come back or not in the same way they did in 2021. I just want to inform people that this here was during QE. This here was during QT.
+
+[34:04] But it's not so simple because also this occurred after Bitcoin hit new highs and we're not that far away, right? We're not like that far away from new highs. Like it could theoretically happen.
+
+[34:16] And so it'd be interesting if you had the combination of QT and a new high, would that bring retail back? And I don't know. But I do just want to provide an opinion that's not just simply what you see on Twitter, which is, oh, just wait until retail comes back. Because I remember in 2019 thinking that same exact thing, we'll just wait till retail comes back. And then they just didn't come back, you know, even though Bitcoin rallied 300%. Again.
+
+[34:45] Maybe this is different and it plays out in a different way. And to some degree, it likely will play out in a different way than in any of these three prior cases that we're talking about. But it is just something to, it's not a sure thing, right? Like it's not a sure thing that the retail sector will come back 10x more than what we see right now, right? It's not a sure thing. And what I would look for is what is the social risk doing? Is it putting in higher lows?
+
+## [35:10] Risk assessment and conclusion
+
+[35:14] like this, implying that retail is slowly coming back? Or does this just, does it just bleed back down to the zero to 0.1 wristband? You know, what happens? And that I think is ultimately the question that we're, you know, we're trying to answer and we're trying to, you know, be more aware of. And again, the, you know, the whole Bitcoin dominant stuff, I know it's not popular again, but it's all about how do you preserve the Satoshi valuation of your portfolio?
+
+[35:43] And when you see people leaving crypto, alt Bitcoin pairs bleed. When you see people coming back into crypto, alt Bitcoin pairs tend to go up. And it takes a while to turn the corner, right? I mean, even over here, when we finally turned, we still had to come back down and put in a macro higher low with it. Could that be this? Maybe, right? Maybe. But there's still some proof there, right? I mean, if you've taken the risk and you're hoping that they come back,
+
+[36:12] It could work out. If they don't come back, then I still think Bitcoin would preserve the Satoshi valuation of your portfolio because it would theoretically minimize your downside risk, right, if there is a larger pullback. So that is something to think about, right?
+
+[36:34] I think, and by the way, you know, there's been a lot of things that we've talked about recently. And I did want to provide an update on this one because, you know, in terms of where we are in this cycle, you really have to wonder, like, are we here or are we here? You know, has the altcoin market bottomed against Bitcoin or does it need to go down another leg?
+
+[36:57] And you guys obviously know my opinion on it. My opinion is that altcoins should bleed against Bitcoin until loose monetary policy arrives. And so if we are here, it implies a more 2019-esque feel. If we're here, then it would imply a more 2021 type feel. So that is something to be aware of. And you could get a scenario. There's two different scenarios here, right? Where in one scenario,
+
+[37:27] alt Bitcoin pairs broke support, and then they just bled down and stayed there for a year. And then over here, when alt Bitcoin pairs finally broke support, it was a fake out, right? There's no free lunch, right? There's no way to know, you know, exactly which way it'll play out. Well, you know, I'll try to provide as much evidence as I can to support my view. But at the end of the day, it's probably going to be somewhat different than what we've historically seen. So that is just something to keep in mind here, is that altcoins have come back down.
+
+[37:57] to support. We whipped down to 0.4. And the reason why that's important is because if it breaks below 0.4 on a weekly close, which is what happened in 2019, the week of June 24, 2019, that's what marked the local high for Bitcoin. So, you know, if you're hoping for new highs by Bitcoin, keep an eye on this. If this breaks down before Bitcoin puts in a new high,
+
+[38:24] then that could be a headwind for Bitcoin because it implies there's no longer that liquidity in the altcoin market to continue supporting Bitcoin. Keep an eye on it. Do you remember earlier today when one of the exchanges went down and there was a massive drop by Bitcoin? Do you guys remember that? It was, if you blink, you might have missed it, right? But there's a pretty big drop by Bitcoin right there from 64 all the way down to 58 relatively quickly.
+
+[38:55] What's interesting about that is that during that time, during that move, let me move this to a new scale. During that move, what do you notice happened? All Bitcoin pairs went to 0.39. So that's sort of the danger of altcoins breaking down against Bitcoin is that that liquidity dries up. And you can see that Bitcoin got this big drop.
+
+[39:34] right as alt Bitcoin pairs broke support and went to 0.39. But altcoins were able to get back above that 0.39 level, right? We know that they were. And so the question is ultimately, will they hold it or not, right? You can see the wick down here all the way down to 0.39. And the reason why that's important is because if you get a weekly close below 0.4 at 0.39,
+
+[40:09] then it might imply a similar type of outcome that we saw back over here. I've said a lot, right? Bitcoin stays risk on until altcoins break support on their Bitcoin pairs. That's close. We're at 0.41, not 0.39, but we did wick to 0.39 today. And when it happened, Bitcoin did see a $6,000 correction almost instantaneously, just on a wick down there.
+
+[40:39] So just something to think about. Anyways, that is the social risk. We've tied it to the Bitcoin dominance. No surprises there. We've tied it to, you know, we've looked at retail interests in a lot of different ways. We've looked at all sorts of things. If you guys like the content, make sure you subscribe to the channel. Give the video a thumbs up. And again, check out the sale on IntoTheCryptoverse Premium at IntoTheCryptoverse.com. You can get access to the social risk metric as well as thousands of other charts that we have on the website. And we have, you know, we have charts not only for Bitcoin.
+
+[41:09] but also for a lot of altcoins as well. So if you're someone that would really appreciate more analysis on altcoins, you're like, well, why doesn't Ben just talk about them? I don't really like talking about a lot of like smaller market cap stuff, but know that we have a website here with an asset filter that we have tons of altcoins on here. And you can click on one. I'm just going to click on ETH.
+
+[41:33] um and then it'll it'll it'll filter out all the charts we have on that cryptocurrency right and and a lot of we also have a lot of on-chain um like a lot of on-chain stuff right so like like for instance right if you click on it you can see all the on-chain stuff for ethereum if you then go click on the chart and if you like just load it right if you load the chart from like an asset filter it should for at least most of the charts it'll it'll just automatically update what that chart is for that cryptocurrency
+
+[42:03] So anyways, we'll wrap it up there. Thank you guys for tuning in. Link to ITC Premium in the description below or the pinned comment, or you can just go to intothecryptoverse.com. I'll see you guys next time. Bye.

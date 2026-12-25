@@ -1,0 +1,61 @@
+---
+video_id: ekSi5E7qgHg
+title: "Altcoin Letters Abbr: Optimization strategies (March 2020)"
+date: 2020-03-30
+url: https://www.youtube.com/watch?v=ekSi5E7qgHg
+duration_s: 403
+words: 1116
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:11 Historical patterns"
+  - "02:09 Market cap"
+  - "02:21 Portfolio value"
+  - "03:55 If we had waited"
+  - "04:20 Conclusion"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. So it's March now, so I published altcoin letters. It's very different than Bitcoin and Ethereum letters. Essentially, it goes through various optimization techniques over different time frames for certain altcoins, different portfolios of altcoins, and so on and so forth. So if you guys like the content, please subscribe to the channel. Check out the Telegram channel in the description below.
+
+[00:29] But this is the free version of the report. It's only about a fifth or so of the report, but I do like to publish part of it for free just so for outreach and so people can kind of see what I'm doing. So we're going to go through several different investment strategies in the...
+
+[00:49] in this video, but know that there are a lot more that I'd go through in the premium version. So if you want to buy the premium version, you can find the link to that in the description below through Patreon, or if you just want to pay with crypto, you can do that too. So let's go ahead and start. So this is not financial advice. We're just looking at historical patterns. So the idea is what if we had invested $1,000 a month
+
+## [01:11] Historical patterns
+
+[01:18] into into these coins so in this video we're just looking at bitcoin ethereum xrp and litecoin investing every 30 days since october 6 2015 which is around you know where we really started to get on the on the bull run um in the last market cycle so what if we had just invested in these four coins so this dashed line here shows you the amount of cash that we've added to our portfolio
+
+[01:44] and the reason it's not a straight line is because this is a logarithmic scale so you have to take that in consideration um but yeah so basically it's saying we're putting in a thousand dollars every 30 days since the middle of 2015. how would different portfolios have fared so for the same four coins but if we had weighted them differently so the the first way we're going to weight it is
+
+## [02:09] Market cap
+
+## [02:21] Portfolio value
+
+[02:08] just by looking at market cap. So market cap to the first power, so it's just waiting by market cap. This is what our portfolio value would have done over the last four or five years or so. It would have peaked at $729,000, and the current value would be worth $231,000. And this is investing $1,000 every 30 days. So you are putting a significant amount of money into it.
+
+[02:37] you know, $50,000 or so over the course of time. You can see here where the dash line goes up to around $50,000 or so. But if you had been doing this strategy, weighting these four by market cap since 2015, you would have peaked at $729,000 and your current value would have been $231,000. So you would still be up 5x.
+
+[03:00] If you had weighted it by the 0.75 power, so you lower the power a little bit, which allows you to put less into Bitcoin and then more into the other coins, you would have peaked at $957,000. And your current value would be $249,000. And the reason I do this, and some people ask me why I make so many videos. Well, you know...
+
+[03:25] A decimal or a slight reweighting of something can make a huge difference. And I'm not saying everyone should go and reweight their portfolio because in the actual report, the full report that goes through all this, we also look at how this would have fared in a bear market and how it would have fared with a lot of different weighting strategies as well as with a lot of different coins. So that is important to remember.
+
+## [03:55] If we had waited
+
+[03:55] If we had weighted it at 2.5 power, so basically taking the square root of market cap, you would have peaked at 1.5 million, and the current value would have been 288,000. Weighting it to the 0.25 power, you would have peaked at 2.25 million, and the current value would be 353,000. Raising it to the 0.1, you would have peaked at 2.77 million, and the current value would be around 400,000.
+
+## [04:20] Conclusion
+
+[04:25] this would have given you a peak of 2.78 million compared to a peak here of 729,000. Their current values would actually be a lot closer. And if you consider what you would have had at the peak to where it would be today, and you look at the loss, so from the peak value minus the current value, the loss by weighting it to the, you know, just by market cap would have been about 0.5 million.
+
+[04:54] as opposed to 2.4 million if you'd weighted it to the 0.1 power so what does this tell us well it says you know diversifying into altcoins tends to be a good idea in a bull market at least historically speaking it does not mean that the next cycle is going to perform the same way um but then during a bear market you know having a huge diversification of altcoins is likely not a good idea um and uh
+
+[05:20] sorry i should move this so so basically the reason why lowering the power did so well during the bull market was because coins like ethereum and other coins like xrp and litecoin did very well and so allocating more to them is accomplished by by lowering the power on on the way you weight the market cap um so i just thought that would be interesting for for some people now in the in the premium version we go through
+
+[05:46] A different time period as well going through the bear market and investing and you know four or five coins and looking at like 16 coins We also do a lot of running ROI charts for everyone to see For for like 24 different coins that are completely updated. So if you guys like that Then be sure to check it out in the description below if that's not your cup of tea fine Just please subscribe to the channel
+
+[06:12] And check out the Telegram link in the description below if you'd like to continue seeing the videos. Also, there is a subreddit, IntoTheCryptiverse, where you can post your own ideas and see what the community thinks. And there's also Discord and a Twitter and even a Facebook group that you can join if you want to get involved everywhere. So that'll wrap it up for the video. I hope everyone enjoyed it. And let me know what you guys think in the comments below.
+
+[06:41] Bye.

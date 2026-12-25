@@ -1,0 +1,60 @@
+---
+video_id: jxtm-Vlenyg
+title: "Bitcoin On-Chain Analysis: MVRV Z-Score"
+date: 2024-03-23
+url: https://www.youtube.com/watch?v=jxtm-Vlenyg
+duration_s: 494
+words: 1315
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to MVRV"
+  - "00:23 What is MVRV Z-Score"
+  - "01:18 Historical analysis"
+  - "02:57 Using the metric for DCA"
+  - "04:41 Cycle timing and conclusion"
+---
+
+## [00:00] Introduction to MVRV
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be discussing the MVRVZ score. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on IntoTheCryptoverse Premium at IntoTheCryptoverse.com. Let's go ahead and jump in. So, the MVRVZ score stands for the Market Value...
+
+## [00:23] What is MVRV Z-Score
+
+[00:28] to realized value z score and this is something we've done a few videos on i don't really make that many videos on it but the reason why i'm bringing up today is i actually saw about three people i think within the last like week asked me if i could talk about it so i just figured we'd do a very short video today and just take a look quickly at the mbrv z score if you're not familiar with what it is uh here's a a brief description of it and and sort of a little paragraph on how you use it but
+
+[00:56] Essentially, the NBRBZ score is just equal to the market cap of the asset in question, in this case Bitcoin, minus the realized cap divided by the standard deviation of the market cap. It compares the market value and realized value in order to assess when the market is either overvalued or undervalued. So essentially, when it is below zero, it is a relatively attractive
+
+## [01:18] Historical analysis
+
+[01:26] zone for Bitcoin. You can see we've been in that zone a number of times over the years. And actually, you can see the last cycle, we went into it a couple of times, right? We sort of went over it over here in late 2018 and 2019. And we also went into it, obviously, in March of the halving year. The cycle before that, we essentially went into it in December 2014. And we mostly stayed in it until about October of the pre-halving year.
+
+[01:56] The cycle before that, it was from September 2011 up until about December of 2011, so a relatively brief period. And what you'll notice is that all of the prior market cycle tops, if you want to call them that, had an MBRVZ score that ultimately topped out above six. Last cycle, that is only true if you take the first peak as the peak.
+
+[02:26] If you take the second peak as the peak, the NVRBZ score was actually much lower. But all things considered, whenever the NVRBZ score goes above six, there's a warning sign, right? It's a warning sign whenever you see it go above six. When you see it go below zero, that is a relatively attractive area to DCA into the market. So again,
+
+## [02:57] Using the metric for DCA
+
+[03:00] You know, when I think about DCAing Bitcoin, what I do is I just stick to the risk metric. But when I make those risk metric videos, I will often say, you know, there's plenty of indicators that you could use. Doesn't have to be the risk metric. This is a fairly decent one.
+
+[03:23] in and of itself right uh as a as a potential metric to follow so it is i think it's relatively useful in understanding you know how risky is the current market um and and you can see that like certainly not every major rally by the mvrbz score it's not like every single one leads to going above the sixth level um we actually had a rally over here in in
+
+[03:50] May, June 2016, that took us to not even as high as we are right now. But we did have a fairly substantial pullback at that point. We also saw the MVRBZ score rally up to, in 2019, we saw it rally all the way up to 2.67. And then it sort of fell back in as the Fed cut rates. Right now, it is at...
+
+[04:19] 2.5 but you can see that the recent local top was actually 3.04 which basically represents half of the level before you get sort of that sixth target of of where it becomes a warning for a potential market cycle topic a cyclical top that lasts for many years okay so again you know there's no guarantee in any single one of these rallies that you're going to immediately go above six
+
+## [04:41] Cycle timing and conclusion
+
+[04:49] But what I like this metric for is really two things. Number one is whenever it goes below zero, it's a relatively attractive time to get into Bitcoin. In fact, I mean, you know, back in late 2022, people often asked me like what I was buying and I was like, well, just Bitcoin. And not all, it's because of sort of my views on liquidity flowing back to the king and just wanting to stick with the safest asset.
+
+[05:18] But you can see how there's times where it goes below zero. That's a relatively attractive time to get into the market. Times that it's above six, historically, you want to be running for the hills, right? I mean, you could argue like between zero and two is still relatively low risk, all things considered. But there are certainly times where you're still, you know, dealing with a 60, 70% correction.
+
+[05:50] even in that case. But I think that the MVRVD score is really useful for identifying near the lows, right, near the lows and near cyclical highs. It doesn't tell you when you're going to go to those highs and it doesn't tell you when you're going to go to those lows. For instance, I mean, over here, we were at those lows in late 2011 and then again in early 2015.
+
+[06:21] Right. I mean, it's not exactly every four years. I mean, it's close. Right. It's close, but it's not exact. And if you think about this, right, I mean, four years before January 2015 would have been January 2011. But I mean, January 2011, you know, was way back over here. We didn't get into the zero or below zero on the NBRBZ score until late 2011. And then, you know, sort of.
+
+[06:49] In the early part of 2012, we were sort of flirting with that level. So again, it doesn't tell you when you're going to go to the higher levels. It doesn't tell you when you're going to go to the lower levels. And in fact, last cycle, when we went to the higher levels, it was actually in February, right? It was actually in February of 2021. And the time before that was December of 2017. So I mean, it's not exact. It does show you that some of the peaks come at sort of an irregular schedule. Some of the lows.
+
+[07:20] Sort of an irregular schedule, but at least in sort of recent cycles, about every four years or so. When you got a black swan, if you get a recession, obviously it could occur even whenever, no matter where you are in the cycle, as this last cycle showed us. So it doesn't tell you when it's going to occur, but it just says, hey, if it's below zero, it's usually a good time to DCA into the market. When it's above six, you're likely looking at a cyclical top.
+
+[07:46] at some point in the not so distant future. So that's what I like the MVRZ score for. Again, if you guys like the content, make sure you subscribe to the channel, give the video a thumbs up. And again, check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com. I know we mostly talk about Bitcoin with a lot of these videos, but do note that a lot of these charts, we also have the same charts for a lot of different cryptocurrencies. And so make sure you guys check that out. Link is in the description below. I will see you guys next time. Bye.

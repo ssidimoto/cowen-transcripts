@@ -1,0 +1,56 @@
+---
+video_id: i1Wn3mWrLME
+title: "Bitcoin: What Is The Fair Value?"
+date: 2022-01-24
+url: https://www.youtube.com/watch?v=i1Wn3mWrLME
+duration_s: 417
+words: 1199
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:00 Fair Value"
+  - "03:50 logarithmic regression"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin. What is the fair value? If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel, which you can find a link to in the description below. Now, talking about the fair value is certainly a testy subject. And if you remember back to 2019 and 2020,
+
+[00:28] we spoke about the fair value all the time we spoke about it though we can speak about it in two separate definitions okay and therefore you're going to get two different answers doesn't mean that either one is more correct than the other it's just up to your interpretation which one you prefer okay and it also sort of depends on the state of the market at the time so the first way we'll show and we've shown this many times on the channel before
+
+## [01:00] Fair Value
+
+[00:56] is to show the fair value according to all data. And if you guys follow this channel, you guys know I'm a big fan of using logarithmic regression bands to model the price of Bitcoin. The reason we use logarithmic regression is because we basically assume that as a function of time, Bitcoin experiences diminishing returns.
+
+[01:18] And if it does experience diminishing returns, then logarithmic regression is really the way you want to go. Because what logarithmic regression does is it basically shows you that the more impressive gains happened earlier on. And then as you go through time, the gains aren't quite as good as they were in the past. It doesn't mean you can't make money from Bitcoin, but it just means that it's probably not going to go to as high of the valuations as you perhaps once saw.
+
+[01:48] you know we're not treating any data differently than any other data but just taking it all into account the fair value according to this fit is approximately 32 885. so right around 33 000 is is the fair value of of one bitcoin according to a logarithmic regression fit to all data now
+
+[02:13] that doesn't mean that we can't go below that level i just thought it was interesting because we went down to that level today you can see that we went down to around 32 946 and the fair value is around 32 885 so that's what the
+
+[02:29] the logarithmic regression band would say the fair value is when you fit it to all data. Now, you do spend periods where you're over the fair value and under the fair value. It doesn't mean that if you're over it, it doesn't mean that Bitcoin is necessarily worth that amount. Like if Bitcoin's at 68K or something, that doesn't mean that that's the fair value. It just means that that's what the market maybe perceives as the fair value. And it's part of this bubble phase. And during bubble phases, it's hard to really...
+
+[02:58] um have any sense of of rationale at the time um so technically i guess during during
+
+[03:05] you know if the market values it like at that at that level then you could argue that it's the fair value but uh when you when you sort of zoom out and and get your head out of a a bubble then you can see okay well this is the fair value line by the way the fair value when bitcoin was at 20k in 2017 was only about four thousand dollars the fair value in say july of 2019 according to this metric according to this regression band was around ten thousand dollars
+
+[03:32] And by now, it's around $33,000. Now, this is one way. This is, again, using all data. And then I also wanted to show one more way, which only uses what I, and a lot of people used to kid me or make jokes about this other one, is the logarithmic regression band fit to non-bubble data, which, of course, is very subjective, but it was a very rigorous process once upon a time. And it's the green band.
+
+## [03:50] logarithmic regression
+
+[04:02] And it's basically fit to data that I more or less deem to not be part of bubble territory. And if you're curious, this green band was fit back over...
+
+[04:14] It only included data up until the very first few months of 2019. And so since then, you know, it's expanded out this way. And we actually did respect this relatively well in 2020. If you guys go watch some of my videos, you'll see that we were basically just riding up this logarithmic regression, fair value.
+
+[04:33] that's fit to non bubble data. So if you're if you are curious where that one is, it's actually at 19.1 K. So the difference is approximately, you know, $14,000. So basically, the idea is the fair value, according to the logarithmic regression fit to all data is approximately $33,000. And the logarithmic and the fair value fit to quote unquote, non bubble data.
+
+[05:01] is approximately 19.1 thousand dollars okay so a pretty wide range but no they are both moving up relatively quickly and i know that people would love it for these curves to go up quicker and for us to say that that bitcoin should already be at at 300 000 but it is a long game and i think you just need to to recognize that bitcoin is in a macro uptrend
+
+[05:25] And we are generally slowly trending higher. So let me know what you guys think. Do you think 33K sounds reasonable? Do you think it sounds low? Obviously, I know a lot of people would say 19.1K is low. But remember, that is data that is basically outside of any type of bubble, okay? Any type of mania phase, it's completely outside of that. So it's more so you could consider it almost an undervalued.
+
+[05:55] bitcoin like what is the the the lowest price that you can get it for uh in in say the the bottoms of a bear market and it more or less ranges right around that level obviously you get oscillations you know around it but you spend a lot of the time right around that that fair value line and so right now we're trying to we're trying to see if we can hold it up here
+
+[06:17] And if we do, then I mean, I imagine we'll make another run later on to the top. If we don't and we come down into this region, then I mean, that's about as good of a buy, I think, as you're really ever going to get on Bitcoin is going to the regression band that's fit to, quote unquote, non-bubble data. But for now.
+
+[06:38] this is what the the two metrics say the one fit to all data says 33k is the fair value and then the one fit to quote unquote non-bubble data says that it's 19.1k if you guys like the content make sure you subscribe to the channel give the video a thumbs up thank you guys for tuning in i'll see you next time bye

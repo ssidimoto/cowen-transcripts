@@ -1,0 +1,278 @@
+---
+video_id: YnHvdHCbGcU
+title: "Running return on investment for 24 cryptocurrencies"
+date: 2020-03-06
+url: https://www.youtube.com/watch?v=YnHvdHCbGcU
+duration_s: 3008
+words: 8418
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and methodology"
+  - "01:46 30-day ROI analysis"
+  - "08:19 Reviewing diverse altcoins"
+  - "24:12 60-day ROI analysis"
+  - "29:20 90-day ROI trends"
+  - "31:02 180-day ROI analysis"
+  - "34:34 One-year ROI trends"
+  - "43:26 Two-year ROI analysis"
+  - "48:13 Concluding thoughts"
+---
+
+## [00:00] Introduction and methodology
+
+[00:00] Hey everyone, thanks for jumping back into the Cryptoverse. Today we're going to be looking at close to 150 charts on 24 coins. So if you guys like this content, please subscribe to the channel and turn your notifications on and check out the Telegram channel in the description below.
+
+[00:16] So, you know, over the last several months, I've gotten a lot of people that are interested in the content I produce. They follow the stuff that I produce on Bitcoin. They follow everything I produce on Ethereum. But there are also a number of other coins they may have in their portfolios. And they want some information on it from, you know, more of a data science perspective or a macro level analysis. Something more than just what you might find on TradingView.
+
+[00:44] I've created, you know, return on investment charts. So we're going to be looking at 30-day charts, 60-day, 90-day, 180-day, 1-year, and 2-year ROI on 24 coins. So it totals almost 150 charts. I hope this will be valuable to people. And to the people that are watching on your phones and are going to be upset that you can't really make out everything,
+
+[01:10] I will say that one option, I will be providing all of these charts. You can download them in a PDF form. Just either join my Telegram group in the description below, and I'll put it up in a pinned message. Or you can check out my website at intothecryptoverse.com.
+
+[01:30] And from there, you can just sign up for the newsletter and I'll try to send the PDF out there after a few days have gone by and everyone has had a chance to sign up. So without further ado, let's go ahead and jump right in. So the first thing we're going to be, you know, I need to say a few things. So on the y-axis here on every chart, I first started letting it or fixing it. But the issue with fixing it is that each coin.
+
+## [01:46] 30-day ROI analysis
+
+[01:57] has very different cyclical patterns, and some coins see, you know, 50x ROIs in 30 days, that has happened, while other coins haven't seen more than, say, a 3x in 30 days. And so by fixing it, it really can make it hard to identify what some coins are doing because it gets lost in translation because the y-axis on other charts would be so high. So that's why we're not going to keep them the same for every chart.
+
+[02:25] So what I did is I just let the y-axis vary to accommodate the price data for that cryptocurrency. Now, it works out some of the times pretty well. When you have a log scale, you can see 10 to the minus 1, which is 0.1, so this would be a 90% loss. 10 to the 0 would be 1, so that means you're breaking even.
+
+[02:49] And 10 to the 1 is 10, so that means you'd be seeing a 10x return on your investment. Where it isn't so pretty is on charts like this, where just the y-axis, and yes, I could have gone in manually and added more tick labels, but it's kind of cumbersome doing it for 150 different charts, so please forgive me on that. But if you're not familiar with log charts, the way to read these is this is 1, and then the next tick up would be 2.
+
+[03:15] And then this would be 3. So this would be 1x, 2x, 3x, 4x. This would be, again, 1x, 0.9, so a 10% loss, 0.8, 20% loss, so on and so forth. So I hope that makes sense. So let's just go ahead and start. So the first thing we're going to be looking at is just Bitcoin, Ethereum, XRP, and Bitcoin Cash on this first slide. So you can see the 30-day return on investment.
+
+[03:41] For Bitcoin, it's fairly obvious that there is this trend in decreasing volatility over time. And this is one of the reasons why we see diminishing returns.
+
+[03:53] each market cycle, the volatility at any given time is likely going to be reduced. And we've been seeing this for the last decade. You can see that in 2011, we had a 30-day ROI that was nearing 10x or so. In 2014, it was 6 or 7x. In 2018, or I should say 2017, because that was when it peaked. So at the end of 2017, you can see that the 30-day ROI hit around 30%.
+
+[04:22] 3x or so, and clearly we're not near the top of this trend line, but if it, and note that this is an imaginary line, it's not actually meaningful in any sense of the imagination, we could easily pop above this line, but if you were to take it as something that maybe could be used as an indicator to identify where we've peaked out in short-term volatility, then maybe something like this would be useful. So, if in the near term,
+
+[04:52] you know, you could say that this is 10 to the 0, so 1, and this would be 2. So if we were to, say, see a 2x ROI in 30 days, then that would basically be corresponding to the top of this channel. Again, in 2018, I guess, so in early...
+
+[05:10] Well, I guess the peak was in 2017, and then you can see it came down. You can see that that was around 3x, and so now we're getting around 2x. So imagine if Bitcoin were to, say, go to $20,000 in 30 days, which I'm not saying that's going to happen. I don't think that's going to happen. This is not financial advice, anything like that. But if it were to go to 20x, then you can imagine that we would be bumping up against this decreasing trend line on 30-day or monthly volatility.
+
+[05:40] Now, other coins behave quite differently. You can see that for XRP, it basically is more or less humdrum for most of its life, and then when it moves, it moves quickly. You can see that in 2013 it had a 10x return in 30 days. In 2017 it had two separate times where it reached a 10x in 30 days, and maybe one of those was briefly into 2018.
+
+[06:08] With XRP, it's one of those coins that, not to say that it has to see amazing returns again, but it's one of those coins that is just dead forever until it's not. And then you might see a 10X ROI in a month, and then you might not see anything else for another four years. So it's kind of interesting in that regard.
+
+[06:27] Ethereum, you know, pretty much mimics Bitcoin in a sense, which I think makes sense because I think Ethereum, I like to think of it as, say, the altcoin or the index for altcoins. I know it technically is, you might, most people might say it's an altcoin. I don't really consider it an altcoin. I just think, I mean, there's more devs on Ethereum than any other project. There's decentralized finance, which is, you know, Ethereum is basically the backbone. We have smart contracts, all sorts of stuff with Ethereum. It's hard to imagine Ethereum.
+
+[06:56] not continuing to at least emulate what Bitcoin's doing, you know, notwithstanding some catastrophic thing in the code or some exploit or something like that. Now, Bitcoin Cash is a bit different. It more or less, I think, you know, follows a lot of times it'll follow what Bitcoin's doing, but to a larger extent. So, you know, when Bitcoin's moving up,
+
+[07:21] A lot of times with Bitcoin Cash, the volatility is a lot higher. The downside is that when Bitcoin drops, Bitcoin Cash tends to drop a lot more. Case in point, if we look at, you know, right before 2019, you can see that 30-day ROI on Bitcoin went down, so this would be 90, 80, 70, 60, 50, around maybe 50% loss, whereas Bitcoin Cash saw 9, 8, 7, 6, 5, 4, 3, 2, I don't know, like around an 80 to 90% loss.
+
+[07:51] in 30 days. That's pretty impressive to see. I guess it's probably an 80% loss or so in 30 days, which is no easy task. Now since then, Bitcoin Cash has rebounded, and it's trading back up around $300 or so. But it did get quite low at one point, and it's one of those, it's definitely a lot more speculative, I would say, than maybe like, say, Ethereum.
+
+## [08:19] Reviewing diverse altcoins
+
+[08:19] So, all right, we got a lot of charts to get through, so let's just keep moving. Again, if you don't want to listen to me talk about all the charts, then you can check out my Telegram channel in the description below, download the PDF, or you can go to the website and sign up for the newsletter. Or not a newsletter, just sign up. Yeah, subscribe to the newsletter, and I'll send it out in a few days. So here we have Litecoin, 30-day ROI. You can see it even reached a peak at one point of over 20x.
+
+[08:49] but it hasn't seen that since. And again, each cycle tends to be less and less in terms of the volatility, because in the 2017 cycle, you can see that the 30-day volatility only reached, say, like 5x or so, as opposed to the 20x that it had in 2013. We would expect that to continue to reduce in future cycles. Now, that's not to say you can't see amazing returns.
+
+[09:13] It just means that you're likely not going to see 20x in 30 days. Maybe you'll see 20x, but maybe it'll take two years. So that's just something to consider.
+
+[09:25] We have EOS. You can see that it's one of those ones that the tick marks didn't quite work out that well. But, you know, it more or less has started at around 1. Then we saw basically like a 50% or 60% loss. Then we saw an increase of 5x. And then it has been oscillating quite a bit. And, you know, other than that, there's nothing too, you know, too noteworthy. You can see that for the last, you know, year or so, it never has...
+
+[09:52] quite reached a 30-day ROI of 2x. So maybe you can stick that in your back pocket for future knowledge with that coin. BNB, it had a really impressive run in 2017. In fact, it had a 30-day ROI of between 30 and 40x, which is quite incredible. One of the nice things about having this running
+
+[10:15] you know, this running ROI is that it doesn't actually depend on just, say, one point in time, but that point in time is constantly moving. So it gives all coins, you know, a fair evaluation by saying, you know what, maybe you had a good ROI or maybe you had a bad ROI according to this month, but maybe this other month it was actually a lot better. So this way, you know, we can actually track it easier. And then we have XTZ and, you know, it...
+
+[10:43] It started off seeing a pretty significant loss, even down to around 20% to 30% of what you put in. But you can see it is nicely recovered, and it peaked up out here at around a 2.5x ROI in 30 days, which, again, is one of those coins that also saw a 2.5x in...
+
+[11:05] April of 2019 and in June or so of 2019 so some of these coins seem to have these These you know local tops in a sense in terms of the 30-day ROI You can see it here for EOS and you can see it here for XTZ And so on and so forth so let's keep moving we have OKB
+
+[11:26] You can see it also behaves with these local tops. It doesn't seem to ever get above 2.5. It can get to, say, between 2 and 2.5 on the 30-day ROI, but it hasn't been able to get any higher than that since it's been around.
+
+[11:43] We have Cardano, which, I mean, a lot of people remember that move back in 2017. It's probably 20x or so in 30 days. And since then, it's more or less been humdrum, which kind of is similar to XRP, in a sense, if you remember that one, where it didn't really do much for a long time.
+
+[12:03] from 2013 to 2017, but then in 2017 it had, you know, not one, but two instances, if you include just like the first couple weeks of 2018 in that, where it did go up by about 10x or so. We have Lync, and, you know, Lync has seen obviously very different results.
+
+[12:23] going up to as high as, you know, maybe 5 or 6x on your 30 days to as low as, you know, 70%, 80% losses or so. But again, you know, the last peak on the 30-day ROI for Link was around a 4x. So it might be something to consider the next time Link, the 30-day ROI on Link, gets back to a 4x or maybe even a 3x as you could treat it as
+
+[12:50] preemptive. And that's not to say that link can't keep going up over the long haul. It just means that maybe it has to, maybe it'll correct and then, you know, go back into this accumulation region and then it'll start moving up again. So that the 30-day ROI will kind of get reset in a sense and it won't continue to just take off. XLM, you know, it had a really good run in 2017 as well. And a lot of times you'll notice some of these charts have
+
+[13:20] really, really remarkable moves in, you know, early 2017 and then late 2017 or early 2018. And again, the one in early 2017 corresponded to Bitcoin getting back to its previous all-time high. And the one in 2018 was kind of after Bitcoin ended its bull run. So remember, you know, a lot of people are just, you know, like to say that they're all in on a specific altcoin. But a lot of times...
+
+[13:46] altcoins don't perform nearly as well, or at least they don't see the big gains until Bitcoin gets to its previous all-time high. Now, the other thesis we have is that when Bitcoin is healthily above the 20-week moving average, then confidence does return back to altcoins, and I think we saw that in February, where Bitcoin spiked above the 20-week, and actually right now we're trying to hold that 20-week as continued support to try to...
+
+[14:12] you know, give confidence to the fact that the bull run might be here. But again, waiting until or at least, you know, in anticipation of Bitcoin reaching its previous all time high of $20,000, you can imagine why
+
+[14:25] coins sometimes really take off because you look back and say, okay, well, the last time Bitcoin was $20,000, all these coins were at a valuation maybe 10 times higher than what they are now. And a lot of people also like to take their profits from Bitcoin and they almost in a sense treat it as monopoly money and they just throw it into altcoins and hope in the hopes that something sticks. And then a lot of times in the last cycle,
+
+[14:52] A lot of coins went up, and then most of them came crashing back down and have not returned to those all-time highs. Well, some of them have, but most of them have not. And I should say, some of them will never again return to their all-time highs. So I think it's important to pick coins that really are doing something. Not just a coin that has a fancy name, or you saw it showed on Reddit.
+
+[15:16] But what are they doing? And I should remind you that, you know, there are a lot of YouTubers out there that will shill various altcoins. And I would just, you know, I would just caution you in a sense because anytime you see some random coin shill, just always, you know, ask yourself in the back of your head, well, why is it being shilled? Well, clearly that person probably has a vested interest in it. And, you know, maybe they're getting paid to promote it. So consider that.
+
+[15:43] So far, we have not had any paid promotions on this channel. I'm not saying we won't ever, and if we do, I would inform everyone of it. And we don't have any ads, and we don't have any referral links. We just try to give you the information so that you can trust it, so that you can know that you're just getting something that I didn't... I'm not saying, okay, well, give me this in return. This is just the cold, hard data.
+
+[16:09] And it's being delivered straight to you in PDF form. Just join the Telegram group and you'll find it there. So let's keep moving. We've got a lot of charts. XMR, you can see it has also seen actually a fairly volatile history, especially throughout that 2016-2017 bull run where you could regularly see 30-day returns of 2 to 3x. And that went on for years. Granted, it did come down, but, you know.
+
+[16:38] Seeing something like that is remarkable. And XMR had an incredible run in the last cycle. And a lot of people like to equate XMR or privacy coins in general to cash. You know, I mean, you can't track them. And you might think, well, if you can't track them, how can people...
+
+[17:02] you know, in terms of, say, like, taxes and whatnot, but, I mean, it's really not, there's really, there's a strong analogy to be made between, say, privacy coins like Monero and just cash. And another thing about them is that, you know, you can't, because you can't really identify different ones, you know, like, you can't say, okay, well, this one was part of a bad transaction or a...
+
+[17:29] transaction that wasn't necessarily up to up to snuff so you're not necessarily as worried about your coins that you might purchase being frozen by an exchange or something because as far as it's concerned they're all the same so that's a little tidbit about XMR so Tron you know I'm sure many people remember this massive move it had at the end of 2017 and like XRP like Cardano it's more or less been fairly humdrum since then with 30-day
+
+[17:56] returns peaking typically at around 2x and not really going above that. So NIO, again, also saw a really good 2017, but you can see that it had an amazing return in the middle of 2017. So that's slightly different than some other coins. It's important to identify that not all coins, there's not just an altcoin season. I think that's kind of a myth. People say, well, there's just altcoin season. And maybe there are times where most altcoins are doing well, but there are other
+
+[18:26] times where a few altcoins are doing well and others are not. Link is a great example. XTZ is a great example, recently anyways, of coins that have been, I would say for the most part, outperforming the market. Dash is another good coin. Or another coin that I should say that has recently been outperforming the market. So just stick that in your back pocket. And here you can even see Dash. You can see that 30-day return that it had.
+
+[18:54] It went up to a 3x, which is quite remarkable and, again, also corresponded to its move back in 2018. A lot of these repeat, and a lot of people, if you're not looking at return on investment, you might miss things like this that typical technical analysis is not going to tell you. It's just not, and by looking at the larger picture, the macro-level view, you can get a lot more out of it.
+
+[19:24] Here we have Atom. It looks kind of funny just because it hasn't had a super high level of volatility, but you can see it basically is isolated between 0.5 and 1.5, 1.6, or something like that. But you can see it came up, it came down, it came up, and it's currently coming down. I don't really think there's a whole lot to say about it just because there's not a ton of history with it.
+
+[19:52] We have IOTA here, and again, it also had a really good middle of the year, 2017, and then it had a really good end of the year, 2017. And since then, you can see that its 30-day ROI has never gone above 2x. So again, if you notice, you say, hey, IOTA's at a 2x, take that into consideration if you're managing, say, swing trading or anything like that. VAT is over here.
+
+[20:22] You know, because it doesn't go back to 2017 here, I mean, well, it did, you know, obviously transfer into this new ticker, but it was around back then, just it was slightly different and under a different ticker. But it is oscillated between, say, like 0.4 and 2.
+
+[20:40] And again, we had a peak out here between 1.5 and 2. It peaked here between 1.5 and 2, and it peaked here just slightly higher than 2. So a lot of these coins, when we're in, say, accumulation phases or the bear market, you're not really seeing a typical return of more than 2 within 30 days.
+
+[21:01] We have the basic attention token. So this is the token that is sort of the native token of the Brave browser. So that is a browser that I do use sometimes. So you guys can go check that out. And one of the nice things about this token is that if you're using the Brave browser, then you can...
+
+[21:24] you can tip your favorite websites, and you can set it up so it automatically tips them. And I have actually gotten a lot of tips, and I haven't even advertised it. So I guess what I'm trying to say is, if the idea is to convince people, convince other creators of content that isn't necessarily related to cryptocurrency,
+
+[21:49] you know, this could be a way to onboard them to the idea because, you know, you could tell them that, hey, I can tip you some cryptocurrency for, you know, when I'm watching your videos or when I'm on your website, you just have to go sign up for it and you can receive it. And it's a way that people that are content creators can help support themselves. So I think it's a great tool, you know, I mean, it's great to spread awareness and that's certainly one way to do it.
+
+[22:16] And then the last chart for the 30-day ROI is we have DCR, ICX, Ravencoin, and Nano. And again, you can see similar patterns as before. And in the last couple years or so with DCR, you can see that the 30-day ROI never really gets much above 2. And with our Ravencoin,
+
+[22:41] it actually did peak in in actually april of 2019 which is uh you know just this last year because it hasn't been around as long and it peaked at around five let's see one two three four five five x or so so that's actually a really incredible 30-day roi especially you know as late as 2019 um so that's really good icx recently saw a really good move and was one of the
+
+[23:07] biggest winners if you watch the video i made the the other day about return on investment um and then nano is is actually similar to you know it seems like it's similar to coins like xrp and and cardano um tron in terms of its return on investment not necessarily not in terms of its fundamentals but just in terms of um you know it more or less just oscillates uh around one for for most of the time
+
+[23:33] But when it has moved historically, it was a big move. And, you know, I mean, obviously we don't know if this will ever happen again. And, again, we didn't know that it was going to happen again with XRP because it happened in 2013. And then it didn't happen again until 2017. So, you know, just, you know, consider these longer-term trends. The next time we might see a huge jump in coins where we see, you know, like a 5 to 10x in a short period of time.
+
+## [24:12] 60-day ROI analysis
+
+[23:58] might not ever happen, or if it does, if we see a 10x in 30 days, it likely won't be in 2020 if the idea of lengthening cycles is true. So now we're going to move quicker now because I've talked some about the coins, so let's just move quicker. We're looking at the 60-day ROI. You can see that with Bitcoin, originally it got up to around 15x or so, and then it peaked at around 10x.
+
+[24:27] uh you know back in in the 2013 time frame in in the end of 2017 we we saw it go up um around almost 4x or so within 60 days and in 2019 it went up around you know 2 to 3x in 60 days um so it is it is decreasing and um again we're gonna we're gonna have to wait longer and longer and with ethereum
+
+[24:55] You know, and also you can see these diminishing returns. And I don't, I mean, I don't think it's just going to keep going like this. I mean, it's possible that it's something like, like the trend line would be something like that, where this is not necessarily represent the trend line going down so quickly because then we'd actually be below one soon. But that's for Ethereum. Again, with XRP, you can see how it just seems to spike.
+
+[25:19] um at at certain times and then it basically does nothing for for years and years at a time and in fact it's all a a 60 day return on investment of um 30 40 50 like 50 or 60x which is quite incredible um and bitcoin cash off 60 day return of 10x
+
+[25:39] So some of these charts, I'm just going to skip through just so you can look at them. And if some of these coins are ones that you're really interested in, then again, head over to the Telegram channel and you can download the PDF and then you can view all of them. You don't have to listen to me talk about all of them either. So here you can see on EOS has seen 60 day returns of...
+
+[26:01] around 20x back in 2017 and since then it is is pretty much stayed below the two to three range um while litecoin saw again a 20x so these are actually fairly similar if you if you compare them um and and since then in 2017 it was just below 10 maybe in in the mania phase of the next market cycle i mean this was 20 and this was maybe eight so maybe the next one will be like
+
+[26:30] two or three or four 4x return in 60As. So just, yeah, that's something to consider. Moving forward, we have OKB, which has had a really good 2019 in terms of your two-month ROI, seeing two-month returns of 3 to 4x three times, which is really remarkable because, you know, in April...
+
+[26:59] if you had bought in february you would have seen a 4x again in like late summer you could have seen like a 3x and then in in um 2020 again you could have seen um like a 3x or so uh so then uh link the nice thing with link is that it it really has had a really good run over the last year so i know some people do compare it to ethereum and if you look if you plot the roi of link with ethereum
+
+[27:29] uh from days since inception it does seem to mimic it to a large degree now xlm stellar lumens had these two peaks again and again these peaks corresponded to bitcoin getting to its previous all-time high and then the end of its bull run um so a lot of altcoins i think will have a
+
+[27:50] have a good short-term return once Bitcoin gets to $20,000. And I know a lot of people don't want to hear that. And that's not to say that altcoins can't go up. In the meantime, they could go 2, 3, 4x. But I think there's going to be some that outperform that by a lot if Bitcoin can get back to $20,000. So here's XMR, Tron, Dash, and NEO.
+
+[28:19] We'll just keep on moving, but I would like to point out how good of a 60-day ROI that NIO had back in July of 2017. I mean, look at this. This is, you know, like 60x or so. This is incredible. And for those who think that this can never happen again, just go back to Bitcoin.
+
+[28:40] And you can see that, you know, even though these are spaced out, we still do see nice local peaks where you can still see a several times return on your investment. But we would expect it to not obviously reach that point again. I don't think NIO would ever reach a 60x in 60 days. I mean, that's insane. So we have Atom, IOTA.
+
+## [29:20] 90-day ROI trends
+
+[29:07] that and that again i i'll let a lot of you guys just uh look at these on your own time um but let's let's let's uh move forward some so we can look at some longer time frames so i'll just quickly show you 90 day rois they sell to tell very similar stories um and you know it's interesting because uh binance coin bnb saw a really good run in 2019 and it's it's one of those coins that outperformed most of the market
+
+[29:37] and, you know, got above its all-time high from 2017, while most altcoins have not. And you can see that here because the 90-day return on investment, you know, was hovering at 2 to 4x for many months in 2019, which is a really good return to see at VAL.
+
+[29:56] that you know stay above that level that long because most of the time you know it's it's really short-lived uh and obviously these these time scales are are different from one another but to see to see that is quite remarkable um
+
+[30:10] Let's keep moving. We want to keep going. These things you see here back in middle of 2019, obviously these were those moves that a lot of coins saw. And you can see that Cardano, we saw that 2x return over 90 days. And again, in going into early 2020, we're moving on up. And obviously nothing just moves straight up.
+
+[30:36] But we are, you know, we're not quite to the 2x or 2.5x return on investment. But we are getting close. Link saw, I mean, Link in July saw a 5 or 6x return, which is crazy. And then again, you can see XLM. And a lot of these are somewhat repetitive since stuff doesn't really change too much in the shorter time frames.
+
+## [31:02] 180-day ROI analysis
+
+[30:58] So let's keep scrolling. Let's go ahead and look at the 180 days. These are six-month return on investment in the space. And while time in the market is important, and obviously timing the market is important as well, because buying here and then selling six months later is a lot better than buying when it's already gone up 50x and then waiting six months.
+
+[31:25] It just seems like common sense. But, you know, Ethereum, this is one of the reasons why so many people are bullish on Ethereum. Not only because of its fundamentals, but I mean, just look at its history and look how strong it came out swinging in 2017, where it saw, you know, a 50 to 60x.
+
+[31:46] and and then even spiked back up to around a 10x after it had after it had actually lost um or after it is after its six month roi had gone down because it's hard to keep that keep up that level of momentum for for that long um and then in 2019 it peaked at around 3x and currently it's between uh one and two so it's 90 day roi or 180 day roi is between one and two so it's still
+
+[32:12] pretty low compared to what we've seen in the past with peaks as high as 20 or 50 or even, you know, three. We're between one and two. XRP, you can see the big six-month spike in return on investment. But the thing is, is, you know, you have to take profits because if you don't take profits, you'll just see this happen. You'll just see it come right back down. And a lot of what you gained, you're going to see it
+
+[32:40] Essentially disappear because instead of just going back down to one where you know, just kind of is holding steady it You know, you're looking at 80 to 90 percent losses So, you know, keep that in mind Again BNB really great 2019 Litecoin You know, it typically does make a decent move right before the halving it did it, you know
+
+[33:05] four and a half years ago, and it did it in this last cycle, and then moving into the halving, it sees a decrease, it drops like 50% or more, and then finds a kind of a steady point, and in the last cycle, it stayed there for a long time before then moving back up. You can see that on EOS, the 180-day ROI is certainly, you know,
+
+[33:34] decreasing in a sense and in terms of its volatility peaking at around 30x and then the next time it was around 3 to 4x and the next time that was around just over 1x so you can see how how different coins show different patterns like whether it's a decreasing or where it kind of just shoots back up to what it was before I mean like Litecoin look at Litecoin back in 2014 it had a
+
+[34:01] half-year return on investment of around 10 to 20. Same thing in 2017, 10 to 20. Not quite as high in 2019, but I would argue we're not really back in the bull market. Maybe we'll see another 10x out in 2022 or 2023 on a six-month time frame. Whereas other coins behave differently. They don't really see these patterns. They tend to go more with the diminishing returns and lower volatility of the overall market.
+
+## [34:34] One-year ROI trends
+
+[34:31] all right we'll just skip through these so let's let's look at the one year roi so i think this one will be interesting so 360 365 day roi this one is is pretty obvious with bitcoin you can see the 360 so this is one year so if you're holding bitcoin for one year um it would have peaked over here back at around a little over 100x in one year
+
+[34:55] Hopefully that would have satisfied some people. Again, another almost 100x back at the end of 2013 in one year. In 2018, it saw, you know, like a 20 to 30x in one year. And if we were to continue decreasing, then maybe the next peak will, you know, be like a 3 to 4x in one year. So you could imagine Bitcoin slowly moving.
+
+[35:23] from where it is now to say twenty thousand dollars and then it maybe it would see a short-term correction accumulated twenty thousand for a while start to move up uh you know picking up speed at i'd say thirty thousand and forty thousand maybe it does that throughout the next two years and then sometime in 2022 2023 it goes
+
+[35:43] parabolic and goes up three to four X, goes from 40,000 to say 130, 140,000. And then that would still match this curve at looking to see a three to four X in one year. It's just about how you get there. Ethereum, I mean, it also, you know, it's mimic Bitcoin. And we've talked about this. It has seen a one year ROI of around a little over a hundred.
+
+[36:08] just like Bitcoin. And if we were to continue, let's say if it corresponded to this, then we might expect, and you can see that while it came all the way down to around a 90% loss, so did Bitcoin. It came down to around an 80% loss. And even after seeing an 80% loss, after seeing a 100x gain on the one-year ROI,
+
+[36:28] then it still went up to see another 25x gain. And currently, if Ethereum were emulating Bitcoin, its one-year ROI is only at around 1.8x or so. And theoretically, to emulate Bitcoin, we would continue slowly moving up to 20x over the next several years. But that would be in one year. Again, you can see how XRP does not behave like the rest of the coins, doesn't do much of anything, then has a great year.
+
+[36:58] um and uh you know it behaves more like a step function um rather than more of like a it's not exactly you know smooth and continuous obviously but if you just want to think about it as more gradual rather than like say a step function and then bitcoin cash is is obviously more gradual which is is similar to um to bitcoin and ethereum
+
+[37:21] The one-year ROI on Litecoin even hit 100x as late as 2017. So maybe we would also be looking for 20x on that at some point out in the next several years and to see a return on investment of 20x in one year. Obviously, we can't say for sure, but we're just looking at the patterns. And obviously, EOS didn't have nearly as good of a time. XTZ, it hasn't been around as much or hasn't been around as long.
+
+[37:50] But you can see in terms of the one-year ROI, you know, if you look at, say, shorter timeframes, it, you know, it goes up and it goes down. But in terms of the one-year ROI, just buying XTZ and continuing to hold it, you're actually doing quite well. And currently, your one-year ROI would, you know, you'd be up almost 10x or so. So, and then Bitcoin, or sorry, Binance Coin even saw a one-year ROI of over 200x.
+
+[38:20] back in in 20 in 2018 or so which is incredible and then you can see it crashed in terms of the one-year roi but then it's nice because it's basically stayed above uh one for the last
+
+[38:34] you know year year and a half or so where the one-year roi ongoing is around 2x so it's been continuing to to move up because you know for this for the one-year roi to be 2x here then the price had to be 2x again what it was over here um so it has to keep on moving up um another another interesting chart is is looking at at you know okb you can see that it's one-year rois is continuing to go up cardano
+
+[39:05] Obviously, it crashed down here in January 2019 because if you had been buying it in January 2018, then you would be at a significant loss, upper 90% loss. But you can see over the last year, we've really started to make up some of that ground and that that one-year ROI is steadily climbing.
+
+[39:31] um and and currently it's it's back to around one um so essentially if you had bought cardano a year ago you know today then you'd basically be at a break-even point but this is a nice macro level trend to observe you know this this a lot of times gets lost in in translation um link also
+
+[39:52] looking really good over the one-year ROI, even peaking in 2019 at a one-year ROI of 20x. It's no wonder that, you know, there's so many people that are really bullish on Link. I mean, if you hold Link, how could you not be? I mean, look at its trend. Whereas XLM has, you know, to put it mildly, has not really been performing that well.
+
+[40:19] recently but but i mean you know there is maybe a little a light at you know light at the end of the tunnel you can see it has started to move back up some but it doesn't look as promising as some of the other coins right now but you know obviously it could it could change now xmr looks really interesting because you can basically see this concave down pattern that arches between 2015 peaks in 2017
+
+[40:45] and then it comes back down to 2019. So it was a 90% loss to 50 to 60.
+
+[40:51] X gain, back down to a 90% loss, and then we're moving back up. And the one-year ROI on Monero is currently at around 1.5x. And remember last time, it peaked at 50 to 60x. But the next concave down pattern, if we were to emulate something like this, I imagine it would not go as high, and it would take longer, so it would be flatter. So maybe it would do something like this, and then bounce like that over the next several years.
+
+[41:19] Tron, obviously not looking that great. You can see that the one-year ROI, for the most part, has actually been less than one, meaning continuing to buy Tron over the last year or so. In general, you're losing money with times where you would have gained some. And I mean, obviously, it's also been part of the bear market as well, but clearly there have been other coins that have...
+
+[41:48] performed much better. So consider that. Neo looks to be in a decent uptrend now. Coming in from this, you know, also this concave down pattern that you can kind of see. Maybe we're, this is kind of what I would imagine for XMR to kind of see this bounce. And then we see a smaller bounce. So something like that over the next several years. Dash also looking pretty healthy in this.
+
+[42:16] you know uptrend and then downtrend and then uptrend um so again these are i know i'm getting a little bit redundant uh this one's pointless because it's just a few days if you look at the one-year roi iota finally getting back to a one-year roi of around equality so keep an eye on that maybe that will continue to move up um let's just keep moving we got a lot of charts to get through um
+
+[42:42] A lot of these coins, you know, are actually doing quite well. ICX even, once it, you know, it got above one and then it spiked up to around a 3x ROI in one year. And even, you know, coins like DCR and Ravencoin have been doing, you know, pretty okay recently.
+
+[43:03] But actually, I guess I should say recently, Ravencoin has actually been dropping quite a bit. Nano, one-year ROI continuing to increase, so seeing some healthy movement there. And we're just about to the quality level, so hopefully we can move above that, just like we've seen other coins do so as well.
+
+## [43:26] Two-year ROI analysis
+
+[43:26] Now, finally, we're going to look at the two-year ROI, so 730 days, and it's really impressive because you can see that with Bitcoin, the two-year ROI peaked at, what is this, so 200, 300, almost 400x. The next one was, let's see, so 20, 30, 40, like around 50x. So what the moral of the story is, is holding Bitcoin, obviously, for longer and longer, you can see how, you know, it's just,
+
+[43:55] historically it's just been a matter of time um so you you know i would expect us not that this is financial advice to continue to to repeat this pattern and it looks like we found that local bottom again and that we've started a you know a trend reversal whereas we're gonna you know move up down up down next time we move up it'll likely be flatter slope and then we'll it'll take longer to get to the peak and then we'll come back down
+
+[44:21] um now ethereum is really interesting because you can see that i think you know this identifies as the bottom uh now clearly we can't be sure but the reason it's january of 2020 is because if you compare it to buying two years before you would have been buying it around 1400 so that's why i think this is the local bottom because even if
+
+[44:42] the price of Ethereum stays constant now. The two-year ROI will continue to improve. I mean, it'll be a while before it gets to equality, but it'll continue to improve just because we're comparing to prices back in 2018. XRP, so I would really, I would expect Ethereum to continue to eventually break equality and to keep moving on up in its two-year ROI. XRP saw a phenomenal 2017
+
+[45:12] you know getting up to several hundred times your investment if you just held it for two years maybe we've reached this local bottom over here in january of 2020 because again you're comparing to 2018 and it seems kind of commiserate with back over here in in 2015 this local bottom as well bitcoin cash you know it actually does look a bit different than the other coins but
+
+[45:39] you know, it does have a ways to go to get to equality, but it's also currently in a downtrend, whereas a lot of the other coins are, you know, moving, starting to move up more. Litecoin, again, you can see that concave down pattern that so many of the coins have, and that many of them have started to repeat a move back up above equality, which will likely peter out at a lower ROI compared to the last big market cycle.
+
+[46:09] Let's just keep moving. Some of these graphs don't have anything because they don't have two-year ROIs. Cardano, two-year ROI. Moving on up, but again, you can still see we are a long ways from a quality in Cardano because if you had been buying Cardano two years ago at around a dollar or probably less than a dollar at this point, and I guess if you had been buying it, then you would still be sitting at a really significant loss.
+
+[46:38] But, you know, we'll see what happens with Cardano. XMR, again, the concave down pattern. A lot of these, it looks like we've maybe found these local bottoms, like in Dash and maybe in Neo. Maybe in Tron, but Tron hasn't really been performing that well recently. Finally, we have, or we have a few more. IOTA.
+
+[47:02] You know, it looks like it's kind of in a downtrend here. The same with that. But again, maybe these are local bottoms because, you know, we're comparing them to 2018. And, you know, it's nice and all if you can look back at charts where they bounced up and we saw a really good return. But what we're wanting to do is identify where these bottoms are so that we can anticipate, you know, moves back to the upside so that it isn't just in hindsight.
+
+[47:29] And I know I'm probably starting to sound like a broken record, and I'm mainly just doing this long video so that everyone who, you know, there's something in it for everyone. You know, there's 24 coins here, so hopefully, you know, if you hold at least one of them, this is valuable to you. And if you are in cryptocurrency and you don't hold any of the coins that I'm going over, then I am seriously wondering about you.
+
+[47:54] Here are a few more coins. You can access these in the PDF, of course. And maybe we're finding these local bottoms again because, again, we're comparing to the bull market of 2017 and the beginning of 2018. So that's a lot of charts. Sorry that I was long-winded, but I wanted to get through a lot of them so that everyone could see them. If you want to download these again, I would say check out.
+
+## [48:13] Concluding thoughts
+
+[48:23] the Telegram channel, and I'll put it in the pinned message, and you can download it. If you don't really want to bother with Telegram, then I would suggest going to my website and signing up for the newsletter. You can find that here. So just go down here, put in your email, and in a few days I'll send it out to everyone. And if you guys like this content and appreciate it and want to see more of it,
+
+[48:49] then go to patreon.com slash into the cryptoverse. And we're actually going to be publishing altcoin letters, which is going to be an intensive report on altcoins at the end of this month. So if you guys like this content, then maybe this would be a good report to receive. And if you're not sure, you can always go to this website and go to reports and follow.
+
+[49:14] follow you know bitcoin or some other reports and you can get an idea of what it's going to look like but of course altcoin letters will will be including a lot of different altcoins we're going to be looking at you know different types of optimization for weighting your portfolio based on historical returns and whatnot so here's here's an example of of a long report that
+
+[49:39] we have for Bitcoin. So I would expect something, you know, somewhat related for altcoins. So check that out. And if anything, if none of those things interest you, but you want to follow along, then at the very least subscribe to the YouTube channel and you can continue to remain updated on a lot of the charts I'm making and you can see some of this macro level analysis and continue to follow along. So that'll wrap it up for this video, guys. I will talk to you next time. Bye.

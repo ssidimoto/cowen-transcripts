@@ -1,0 +1,61 @@
+---
+video_id: 5WEdROxGDO8
+title: "Bitcoin: Modern Portfolio Theory and The Sharpe Ratio"
+date: 2022-07-18
+url: https://www.youtube.com/watch?v=5WEdROxGDO8
+duration_s: 355
+words: 1110
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction"
+  - "00:19 Understanding risk"
+  - "01:56 Bitcoin and ETH analysis"
+  - "03:02 Adding more assets"
+  - "04:06 Specific portfolio examples"
+  - "05:05 Conclusion and resources"
+---
+
+## [00:00] Introduction
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about cryptocurrency through the context of modern portfolio theory. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out the Telegram channel, which you can find a link to in the description below.
+
+## [00:19] Understanding risk
+
+[00:18] let's go ahead and jump in so we've done a few videos on modern portfolio theory in the past it goes back several decades you can find a whole lot of literature on it but the general idea is that for a given portfolio combination there exists a single portfolio which maximizes your risk adjusted returns based on the expected return and the volatility of those assets that's the general idea
+
+[00:41] Now the Sharpe ratio is your risk-adjusted return. So it's the unit return per unit risk or volatility. So what you're maximizing is the risk-adjusted return, not the actual return. The way to read this chart for Bitcoin and Ethereum is the expected return of, say, 0.75 means your expected return would be 75% annually, plus or minus the volatility of, say,
+
+[01:10] 90 so for this portfolio right here if we click on this one you can see that it would be 44 bitcoin 56 eth your expected return would be 75 with the volatility of plus or minus 90 so so within to within one senior deviation or a 68 probability
+
+[01:28] your expected return is going to be between, say, negative 15% to 165%. I mean, again, welcome to crypto. I know that's a large range, but that's just what the data tells us. Again, this is based on historical returns, not projected returns based on other models, which is normally the secret sauce of, say, hedge funds that use variants of modern portfolio theory to manage their assets. So that's where we currently are.
+
+## [01:56] Bitcoin and ETH analysis
+
+[01:56] In this situation, we provide an update to the Bitcoin and Ethereum modern portfolio theory, sharp ratio maximum every once in a while on this channel. If you just go to the YouTube channel or my YouTube channel and search modern portfolio theory, you'll find a lot of videos where we talk about this in probably greater detail than I'm going to talk about it in this video. But the portfolio that maximizes your risk adjusted returns for Bitcoin and Ethereum right now is actually 73% Bitcoin.
+
+[02:23] 27 percent eth and if you wanted to increase your your potential return at the expense of increased risk or volatility you would need to go up the efficient frontier which is what this is and as you go up it which is
+
+[02:38] you can see here in terms of the volatility as you go higher volatility generally speaking you're going to see in general not every single step you'll see bitcoin the bitcoin percentage going lower and then the ethereum percentage going higher you are taking on more risk though to have less and less bitcoin rather than less and less e
+
+## [03:02] Adding more assets
+
+[02:55] okay so as you go up here you can see it generally means more more bitcoin and less eth except for maybe one or two data points so the whole idea is that you can solve for this or you can try to find it using monte carlo you can use quadratic programming to just identically solve for the portfolio but the whole idea is that again there exists a portfolio which maximizes your sharp ratio
+
+[03:15] or your risk adjusted returns. And then we'll just check out one more asset. I'm not going to go through all of them. This is part of Into the Cryptoverse Premium. You can find a link to that in the description below. IntoTheCryptoverse.com, you can get access. If you just want to calculate it out for, say, Bitcoin, ETH, and Litecoin, you can do that as well.
+
+[03:29] And you can find out, you know, what is the Sharpe ratio that max or what is the portfolio that maximizes your risk adjusted returns with a combination of Bitcoin, ETH and Litecoin. And the interesting result is that it's the same 73% Bitcoin, 27% ETH, 0% Litecoin. And the reason it's 0% is because, you know, yes, Litecoin can go up in a bull market, but it's not worth the downside risk.
+
+[03:51] of of the bear market and bitcoin and ethereum do generally outperform it in a bull market regardless so the whole idea is that you have this efficient frontier up here the inefficient frontier down here but along that efficient frontier is where you really want to be so for a given expected return
+
+## [04:06] Specific portfolio examples
+
+[04:09] I should say for a given volatility level, right? On this efficient frontier, there exists a portfolio which maximizes your risk adjusted return. So if you want to be 80% volatility, you would come up here and find out what portfolio that is. And it's 65% Bitcoin, 34% ETH, and like 0.3% Litecoin. If you want 85% volatility, you would come up here and find that. And it'd be like around 54% Bitcoin, 44% ETH, 1% Litecoin. If you want 100% volatility, then you'd be like...
+
+[04:39] and it's something like this, where it's 26% Bitcoin, 72% ETH, and 2% Litecoin. These are the portfolios which would essentially maximize your risk-adjusted return or close to it on the efficient frontier. We also have a table over here, so you can figure out what that is. But again, the one that maximizes the risk-adjusted return or the Sharpe ratio in this situation would actually just be 0% Litecoin and 73% Bitcoin, 27% ETH.
+
+## [05:05] Conclusion and resources
+
+[05:05] I know this is maybe somewhat of a convoluted video. If you're not familiar with modern portfolio theory, again, I would urge you to go watch the prior videos that we've done on modern portfolio theory on the channel. We've probably done four or five where we just sort of go through a lot of the definitions and whatnot and talk about various strategies for using this as you navigate the cryptoverse.
+
+[05:25] So I do think that it's also useful to talk about other types of ratios as well, like the Sortino ratio and whatnot. And we'll try to talk about that in the future on this channel. But hopefully that gives you at least a sort of an introduction to modern portfolio theory and how you can use, say, like the expected return and the volatility to find a portfolio which maximizes your risk-adjusted return. Thank you guys for tuning in. Make sure you subscribe. Check out Into the Cryptoverse Premium at intothecryptoverse.com. And I'll see you guys next time. Bye.

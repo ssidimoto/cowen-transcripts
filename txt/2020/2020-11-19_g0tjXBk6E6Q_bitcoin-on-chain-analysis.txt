@@ -1,0 +1,62 @@
+---
+video_id: g0tjXBk6E6Q
+title: "Bitcoin On-Chain Analysis"
+date: 2020-11-19
+url: https://www.youtube.com/watch?v=g0tjXBk6E6Q
+duration_s: 442
+words: 1466
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 <Untitled Chapter 1>"
+  - "00:16 Hash Rate versus Time"
+  - "01:27 Hash Rate versus Time"
+  - "02:29 Price of Bitcoin versus the Hash Rate"
+  - "06:00 Price versus the Average Transaction Fee"
+---
+
+## [00:00] <Untitled Chapter 1>
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today we're going to talk about Bitcoin on-chain analysis. So if you guys like the content, please subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel in the description below. Let's go ahead and jump in. So the first chart is just simply the hash rate versus time. And you can see that, yeah, it goes up. It pretty much has been going up for the last decade. It doesn't...
+
+## [00:16] Hash Rate versus Time
+
+[00:25] typically go down but the rate at which it goes up obviously has has been decreasing note this is a logarithmic scale and it's also in tera hashes per second but we're not here just to look about uh to talk about the the hash rate we want to know how does it fit in with the price well this chart shows the hash rate since 2019
+
+[00:44] on the primary y-axis and which is the white the white line the price is on the secondary y-axis and it's the red line so you can see that you know when when the price is rallying it looks like you know the hash rate is chasing it when the price is dropping the hash rate is chasing it now the price is rallying again i would i would anticipate the hash rate to start chasing it again note that people with the price of bitcoin going up a lot
+
+[01:11] um you know there's people that are going to become more profitable and then there's going to be competition i would anticipate uh you know i would just anticipate that we're going to see continue to see the the hash rate continue to climb over the next over the next few weeks and months
+
+## [01:27] Hash Rate versus Time
+
+[01:26] So if we plot the hash rate versus time, we've overlaid the three Bitcoin halvings. You can see that after the first halving, we almost instantly started moving up. After this halving, it was more or less just a slower move up. And this one so far on the macro scale, we're more or less horizontal and we haven't actually started increasing that quickly in terms of this scale. Yeah, if you zoom in, you can see it going up. But in terms of the macro scale, we haven't made any crazy moves yet. This shows the hash rate since inception.
+
+[01:56] the primary y-axis and the price of bitcoin on the secondary and again you can see that in the first cycle uh price came up with the hash rate and then after the peak hash rate went sideways then after this peak you can see that the hash rate was moving up during this time and then it leveled off after the peak
+
+[02:14] and then now we're getting into the phase where it's not even making as big it's not making nearly as big of a difference right we're just we're slowly chugging along some slight moves down but we're more or less just slowly chugging along the same path that we've always been on if you plot the price of bitcoin versus the hash rate you get a pretty interesting chart color coded by time this is years so ranging from 2010 all the way to 2020 we came up
+
+## [02:29] Price of Bitcoin versus the Hash Rate
+
+[02:41] And then we retraced, right? We came up and retraced, came up again, and then came back down, and then came back up again, and then came back down. The next move, hopefully, is going to take us up to 10 to the five. So this would be $100,000 per Bitcoin. And likely, we're going to see the hash rate increase, you know, probably another order of magnitude or so during that run. And if you look at the hash rate divided by the price, I love this chart, because I think it really does show
+
+[03:10] what's going on in the cycle this is the first one right we came up and then down this was where we had that that final capitulation of the hash rate against the price because the price was going up very quickly and if you're dividing a number by a number that's getting larger and larger then the value you're getting is smaller and smaller so it this this metric capitulated into the price going up and then this was the second one here a third one and then this is the
+
+[03:38] fourth one. And you can see during this cycle, we had kind of an intermediate one, this was in 2019, our move to 14k, that was completely overvalued at the time. And we had to move and again, we are we decreased right going into that 14k move. And now we're decreasing again, as we're going into 17k 18k, we'll see how high we go. But you can see we're still actually higher than where we were than where we were a year ago.
+
+[04:07] We would expect this to continue to continue to climb. If we continue on, this shows the price divided by the hash rate, which I think is interesting, right? You have a little scoop here, scooping it like a left check mark or something where it comes down and then quickly appreciates. Down, appreciation into the peak.
+
+[04:29] down appreciation into the peak down wherever we're going to appreciate into the peak this was a mini peak a short-term speculative bubble if you look closely you can see we have some some of these bubbles each cycle right here's you know these there's these smaller bubbles that occur within the macro the macroscopic bubble this shows the active addresses divided by the price so this way it gives you an idea of how how active
+
+[04:56] are people right how many how many active addresses are there but it's basically showing it divided by the price so you can see a general trend i don't want to get too hung upon it because it essentially is the same thing i'm just providing these charts so that you guys can look at it maybe pause the video and kind of try to digest what's going on but you can see that the the number of active addresses if it's going up quickly or the price is going down quickly or both then this metric will go up quickly
+
+[05:24] okay because if you're if if this number is going up if the numerator is going up or the denominator is going down then this should be going up and you can see that 2014 was a bear market we went up 2018 was a bear market we went up when we're going down it indicates that either the price is going up a lot quicker than the number of active addresses or it means the active addresses are dropping um rather quickly so we know now the price is going up rather quickly
+
+## [06:00] Price versus the Average Transaction Fee
+
+[05:52] And that's why we've started this downtrend again. And then this just shows the reverse of it, the price over the active addresses. And then finally, I just like to show the price versus the average transaction fee. You can see this like come up and retrace, come up and retrace, come up and retrace. And each time the new bull market has a slope that's slightly less steep than the prior one, right? If you just kind of imagine this is the first one, second one.
+
+[06:18] Sorry, first one, second one, and then this would be our third one maybe coming out over here. Hopefully we don't see average transactions that are pushing $100, but it would not be the most surprising thing, right, if something like that would happen. So let me know what you guys think. Remember, if you guys like the content, subscribe to the channel, give the video a thumbs up. I just will remind you we do have a Black Friday sale going on. If you want to sign up for the monthly subscription and you follow the link in the description below to the Black Friday sale, you can sign up.
+
+[06:47] for a slightly lower price than you otherwise would, and you can lock that in in recognition of the fact that it's November and a lot of businesses are promoting Black Friday deals. And so we'll do the same thing. We'll play ball and say, you know what, if you want to get into the premium list and you've been kind of waiting, this is your chance to get in.
+
+[07:09] at a slightly lower price and lock that in. So check it out. Make sure you check out the description below for the link. Again, if you guys like the content, please subscribe, give the video a thumbs up, and I'll see you next time. Bye.

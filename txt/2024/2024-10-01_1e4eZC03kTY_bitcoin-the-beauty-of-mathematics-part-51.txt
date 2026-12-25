@@ -1,0 +1,76 @@
+---
+video_id: 1e4eZC03kTY
+title: "Bitcoin: The Beauty of Mathematics (Part 51)"
+date: 2024-10-01
+url: https://www.youtube.com/watch?v=1e4eZC03kTY
+duration_s: 672
+words: 1857
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Market valuation overview"
+  - "01:46 Historical cycle patterns"
+  - "03:55 Risk and fair value metrics"
+  - "05:55 Analyzing undervaluation"
+  - "08:36 Future market expectations"
+---
+
+## [00:00] Market valuation overview
+
+[00:00] Hey everyone, and thanks for dropping back into the Cryptoverse. Today, we're going to talk about Bitcoin, the beauty of mathematics, part 51. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out Into the Cryptoverse Premium at intothecryptoverse.com. As of October 1st, 2024, the total cryptocurrency market capitalization is approximately $2.142 trillion.
+
+[00:26] Whereas the fair value logarithmic regression trend line fit to all data is saying that the fair value is at 2.997 trillion. This represents an undervaluation of approximately 28.51%. Now, as I've said before, the asset class can go through years of undervaluation and years of overvaluation. And clearly, you know, we've been in the cycle, the phase of the cycle where it's years of undervaluation so far.
+
+[00:53] But this is actually very familiar, right? We actually saw something very similar last cycle and the cycle before that. In fact, you can make comparisons to both cycles. Last cycle, for instance, we talked about this 2019 comparison where Bitcoin puts in lower lows and lower highs for at least six to nine months or so following the mid-cycle top when gold breaks out and when USDT dominance hits its long-term trend line.
+
+[01:18] typically it goes overvalued and then it just kind of well typically it happened once before right but it went overvalued and then it came back to being undervalued which is basically what we've seen happen again now eventually we did get a hard landing last cycle um and it's hard to know yet exactly if and when that's going to occur this cycle but that is how you know that's how the cycle played out but what i'd really like to focus on is you know and we've talked about this before this
+
+## [01:46] Historical cycle patterns
+
+[01:47] phase of the cycle here back in 2019 right this is where there is this rotation of capital from altcoins to bitcoin when the asset class goes overvalued durably usually after qe returns and looser monetary policy which we're in the process of getting that's when
+
+[02:07] there is a rotation out of Bitcoin into altcoins. Now, I think a lot of people are getting really frustrated with the altcoin market because they keep thinking like altseason is here and that it's just around the corner. And they keep getting disappointed, right? But we must remember that there are certain mechanics in the cryptoverse that play out just like traditional markets have. And historically speaking,
+
+[02:31] you know, as long as rates are high and QT continues, there's going to be a flight to safety. And within the asset class, that safety represents Bitcoin. Okay, now, I think there's going to be a rotation out of that trade, starting in 2025. But this whole rally we saw is very similar to one in 2019. And then it wasn't really until
+
+[02:57] after about 75 basis points of rate cuts that the market really started to move again yes we had a hard landing we got more rate cuts but the market really started to move after the 75 basis points of rate cuts so far we've had 50 well the total rate's a lot lower um but right now again the asset class is still below the fair value by about 28.51 now you should know that we've seen this before as well in
+
+[03:24] 2016 right you can also look at there's 2019 you can also look at 2016 the asset class actually stayed below the fair value until april of 2017 right so even throughout all of 2015 through most 2015 through 2016 and even the early part of 2017 the asset class stayed below the fair value and you could argue that it might do the same thing again where it just stays below the fair value longer than people really want it to um
+
+## [03:55] Risk and fair value metrics
+
+[03:54] and so one of the things we can do a couple things we can first of all we can overlay say like the summary risk onto this chart and i always think it's a little bit interesting to look at it and and see you know kind of where where these different risk levels line up right if you were to look at at zero to point two risk and let me get rid of the total market cap line but if you look at zero to point two risk you can see where that occurs on the chart if you look at
+
+[04:23] point eight to one risk you can see where that occurs right now that doesn't mean that everything has to only go up or only go down when it hits certain points some of the times altcoins will make new lows like some of them are even if bitcoin is still well off of its low and it's just because bitcoin is frankly a better asset um than the altcoin market
+
+[04:48] But the reverse can also be true, right? Near the tail end of bull markets, when you're way back into being overvalued, a lot of times the altcoin market can continue running for a couple months, even after a couple weeks to a couple months, even after Bitcoin has topped. But I think this is always an interesting way to view the market. Now, one of the things that I like to do is I like to take the percent difference between the total market cap and the fair value, right?
+
+[05:16] Because when you do that, you get a chart that looks like this. And it clearly shows us how the asset class goes from overvalued to undervalued. And what's interesting is that last cycle, the most undervalued the asset class got was in the halving year, March of the halving year. Now, the thing we have to remember, though, is that the fair value is a monotonically increasing function.
+
+## [05:55] Analyzing undervaluation
+
+[05:50] right so that would explain the question you should be asking is to how are we more undervalued in march of 2020 when the asset class at that time put in a higher low right i mean if you go look at at total market cap um i'm gonna take a look at a total market cap at the time the asset class put in a higher low in
+
+[06:20] march of 2020 right let's go take a look so you can see right here march 2020 the asset class put in a a higher low right right here but somehow it was more undivided the reason is because the fair value is different right the fair value in in march of 2020 was you know 284 billion whereas the fair value in december of 2018
+
+[06:46] was like 128 billion. So that was why it was more undervalued, even though the total market cap was actually at a higher level, right? Total market cap was actually at a higher level in March 2020. But because the fair value had gone up, it made it a much more attractive trade. In fact, you could argue that buying total market here
+
+[07:13] is even better than doing it down here. Now, why is that, right? Well, look what came next, right? I mean, you know, this is a much more impressive rally than what we got over here. There's also opportunity costs, right? I mean, you know, if you held from December 2018 until March of 2020, you didn't really make a whole lot of money, right, if you didn't take any profits up there. And I imagine during that time, there were other asset classes that fared a lot better, right? I'm sure the S&P...
+
+[07:40] And some of the asset classes were actually doing quite a bit better from December 2018 until March of 2020 than the total market cap did. But with that said, I do think you have to remind yourself of how the mechanics work and how you can go to that undervaluation territory even if it's a higher low.
+
+[08:06] and it still be more undervalued than it was previously. So this time, you know, in October of 2023, it was more undervalued than in December of 2022, because the fair value had gone up. And if the asset class were to go back down to the levels in, you know, a year ago, right, a year ago, in terms of undervaluation, that would actually still be a higher low as far as total market cap is concerned. So I hope that makes sense.
+
+## [08:36] Future market expectations
+
+[08:36] But I did just want to highlight this because we saw a very similar move last cycle where it came down, got a big bounce into overvaluation territory, and then it gave it all back. And then we popped back up and got a hard landing. And then we got our QE bull market, you know, after QE returned, after low interest rates returned. So we saw it happen last cycle. We also saw it happen two cycles before that, right? Overvaluation and then come back down. Okay.
+
+[09:04] So basically 2012 and 2019 even look somewhat similar in terms of going undervalued, overvalued, and then being back to undervalued for a while, even going back up to the fair value, tagging it and then selling off again. Right. And then the market durably went up. So, I mean, it's interesting, right? It's certainly interesting to follow. And it's interesting to follow that rotation of capital. So, you know, as far as I'm concerned, the asset class is basically playing out how it always does.
+
+[09:33] where you have your bear market year, where the asset class transitions from being overvalued to undervalued. You can see it in 2014, in 2018, and in 2022. And then at the end of the bear market year and the pre-halving year, the asset class stays undervalued for the most part, except for maybe popping up above it a little bit, but not really durably going above it.
+
+[09:58] And then the more durable rally above the fair value historically doesn't occur until the very end of the halving year or the post-halving year. Last cycle, we went durably overvalued by the end of the halving year. But the cycle before that, it wasn't until the first or second quarter of 2017. The cycle before that, it wasn't until the first quarter of 2013.
+
+[10:25] we might experience a market that doesn't durably go overvalued until potentially next year. And if it did that, it wouldn't really be out of the ordinary. It would actually still be in line with what we saw the cycles do previously. So I just wanted to reiterate that.
+
+[10:47] Over the long haul, obviously, I mean, I still do think cryptocurrency will grow as an asset class. It doesn't mean you're not going to be undervalued for a while. It doesn't mean you're not going to be overvalued for a while. But I ultimately do think that it will head to approximately 10 trillion as the asset class grows and matures, plus or minus a few trillion. And as we go to sleep at night, we cannot help but wonder what's a few trillion dollars among fronts.

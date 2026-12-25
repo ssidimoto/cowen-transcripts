@@ -1,0 +1,100 @@
+---
+video_id: Q9KuvOmGNeA
+title: "Bitcoin On-Chain Analysis: HODL Waves"
+date: 2022-01-12
+url: https://www.youtube.com/watch?v=Q9KuvOmGNeA
+duration_s: 1098
+words: 3687
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] Hey, everyone, and thanks for jumping back into the cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be putting back on our on-chain analysis hat. And we are going to be talking about HODL waves, or HODL waves, if you prefer. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel, which you can find a link to in the description below. Now, I should say, a lot of people think that HODL has always meant hold on for dear life.
+
+[00:30] and certainly when bitcoin drops 40 that really does feel like what we are doing but i will take this this uh moment to remind people or to inform you that hodl originated not from an acronym of hold on for dear life but just someone simply misspelling the word hold when they say what they were holding after there was a pretty significant drop in prices many years ago okay so
+
+[00:57] let's go ahead and jump in and and i i would like to say with a typical disclaimer when we talk about on-chain data it is you know it can be manipulated by by people if they want to just send a lot of different transactions or send a lot of bitcoin over you know tons of different transactions to a lot of different wallets it is possible to to have an effect on what we see with that disclaimer though let's go ahead and jump in so one of the things we we've talked about before is
+
+[01:24] wallet sizes and i thought it would be interesting to visualize the percentage of all of all of the the current bitcoin in wallets of various or in wallets for various time frames okay and to break it down by percentage as to
+
+[01:42] what percentage of wallets that have been holding their bitcoin for say one month to three months make up the entire supply and perhaps we can use these trends to better understand when when the market is getting really overheated and a lot of new players are coming in or when it's a fairly decent time to accumulate with a macroscopic mindset all right now with that said let's go ahead and dive into this chart so the first thing we should look at
+
+[02:08] is perhaps the shortest time frame and and just for your reference we have many different times frame here many different time frames here we have less than a day one day to one week one week to one month one month to three months three to six months six to twelve months one year to two years two three years three to four years four to five five to ten and then greater than ten years and so one of the things with this chart is it really does take a while i think to digest it okay
+
+[02:37] you might look at this chart and say well two to three years does that mean it's 70 of the supply and you know the answer is no right it's not 70 of the supplies been held in two years or it's been been held for two to three years it's just it's a stacked chart and so if you hover over you know say the two to three year mark like if you look at where this is and just look for the two year to three year mark you can see it's at seven and seven point seven seven percent so the distance on this chart
+
+[03:05] on this y-axis would be 7.77 so you can get an idea of how these things work so let's isolate each one and see if it tells us anything interesting about investor behavior for bitcoin so this is what less than one day looks like and i actually am hard pressed to imagine that there would be many people that watch this channel that are very uh you know that are that are trading their bitcoin every single day or moving it moving it back and forth on on a daily basis
+
+[03:34] but maybe they just like to check in to see how how us um you know people who don't like taking on as much risk how they live and and so congratulations if you are moving your bitcoin you know um and you've only had a new wallet for for say a day you are actually part of this chart right here
+
+[03:54] and so you've been holding that bitcoin for for less than one day and you are accounting for this now you might notice that early on the one day percentage actually accounted for a lot more but you also have to consider back then when it was first launched i mean you know on the very first day that was the only option right you only had held your bitcoin for less than one day and so it comes down relatively quickly and then during this run
+
+[04:16] you know, not a lot of people knew what even Bitcoin was, or if they bought it, they were just selling it because it just went up like crazy. And so you can't really fault them necessarily for just wanting to take profits. And for also for people that are, you know, constantly buying and selling back then, I mean, it wasn't this thing that we thought necessarily was going to one day go to $69,000. You know, I mean, it was just trading for pennies or a few dollars.
+
+[04:42] But what I would say is you sort of notice that over time it does become a smaller and smaller percentage. And I think this is because just a lot of people feel that conviction to continue holding Bitcoin for longer periods of time. One day to one week, not really a whole lot that you can see. I mean, there are definitely some brief spikes. And you'll actually notice those spikes.
+
+[05:06] you know uh leading into two major major tops but if you actually hover over to see the percentage of the one day to one week for instance if we go to say the the market cycle bottom back in 2015 the one day to one week crowd was made up five percent by the peak of the cycle the one day the one week crowd made up about almost eight percent so a slight difference if we go to the bottom of this cycle
+
+[05:32] the one day to one week crowd made up seven percent and then if we go to say at least the 64k region it made up only three percent which i i actually think is somewhat interesting there but again on the long on the lower time frames it can be hard to to really understand what's going on especially because you're fighting the narrative of holders who some of them never sell their bitcoin and so they're always going to be contributing to the larger percentages
+
+[05:56] as we go into longer time frames you can you can start to understand a little bit more about about what's going on and then furthermore stacking and grouping them
+
+[06:04] I think also paints a nice picture. And we'll look at that after we go through each individual one. So looking at, say, the one week to one month, you'll notice that there certainly are expansion and contraction phases in it. For instance, here at this local top, back in 2017, the one week to one month was about 19%. It then fell all the way down to 11%, probably because some people thought that that was it, and that we weren't going to have this final leg.
+
+[06:31] And so you see this sort of this behavior over and over again, and then it then goes back up into the market cycle peak, and then it comes significantly down. Because in a bear market, these people aren't going to necessarily be trading it as constantly because they bought, potentially they're underwater in their investment, and they're just going to hold on for better or for worse. If we go to the one month to three months, this is what you get.
+
+[06:56] all right and and interestingly you see some similar patterns again that play out right going into going into market cycle peaks you can see some you know some level of of uh contraction or sorry expansion here going into a market cycle peak and then it and then it contracts significantly just after it all right and this and this is the the one month to three months
+
+[07:19] And then most recently, we saw it start from all the way at around 9%. And then it dropped down a little bit early on. And then by the distribution phase, it was all the way up at 15% to 16%. So there were a lot of new retail investors coming in and getting Bitcoin for the first time. Or maybe seasoned investors were just getting more Bitcoin. But they do tend to go up during those mania phases.
+
+[07:45] and then following it you can see that it actually drops off significantly in terms of the percentage all right now going to three to six months this is what three to six months looks like here is six to twelve months this is probably where it actually starts to get somewhat interesting because with the six to twelve months you'll really notice a contraction going into a a a final mania phase okay you notice that in 2017 uh how it contracts significantly like
+
+[08:12] from from just before let's say the beginning of 2017 the six to 12 months was at about 14 but by the market cycle peak the six to 12 months was at about eight percent okay so it did reduce significantly so basically the idea is that it's going to become a smaller and smaller percentage
+
+[08:31] and it's hard sometimes understanding why is it because they're taking profits and and it's no longer there or is it just because a lot of new people are coming in and then sort of diluting the percentage of of bitcoin and other because you know all these people that are buying bitcoin for the first time obviously it's probably a combination of both but you sort of see that play out um right there in 2017 and then you also see a similar thing over here in early 2021.
+
+[08:57] as the percentage of the six to 12 months was about 11 or 12% at the end of 2020. And then as we got into early 2021, you can see that it dropped back down to about 8% or so again. And then right now, the percentage of six to 12 months is actually at around 18 or 19%. So I think if you look at this chart, the moral of the story is that
+
+[09:20] buying it buying bitcoin when these things are when the 6 to 12 month anyways is peaking out historically is not necessarily the best time to buy bitcoin but in fact once it you know once it comes down significantly and starts to level off a bit you could argue that it actually starts to become a much better buy uh just like it was over here where it started to really level off um
+
+[09:43] And then where it currently is today. And basically, what I mean by that is that this thing is actually contracting significantly. Okay, so it are expanding significantly, it contracts here, and then it expands here to take up a larger and larger percentage. If we go to one year to two year, you see a very similar thing, you see contraction around the peaks, and then expansion during the phase.
+
+[10:07] following you know following that phase okay and in 2013 if we go to say the 2013 you'll see you know it expands and then contracts around the first peak and then it also you know it continues contracting actually by the second peak and then it starts expanding later on and then so if we highlight that you can see that it did contract going into into april or sorry earlier this year like january february and march but that really it didn't it didn't do a whole lot
+
+[10:36] during that, say, that period where we were between
+
+[10:43] uh the move from 29k to 69k it didn't really do a whole lot and only recently it started to expand again and one of the reasons you could argue that it's expanding again is because people you know the people that bought before over the last six months they're just less likely to take profits at this point or they probably don't have profits to take because they're underwater on their investment so they're more likely to just hold it for a longer period of time and then wait for better times which i do think is is not a bad strategy uh here's two to three years
+
+[11:11] Definitely periods of contraction and expansion as we go through it. Here's three to four years, four to five years, five to 10, and then greater than 10 years. But I think one of the things that's worth noting, and we put this on here, is that during the 2013 and 2017 bull runs, the percentage of short-term supply held for 180 days or less reached about 50%, which corresponded with market cycle tops. And so what if we isolate just 180 days or so?
+
+[11:41] um so this is this would be all of these wallets that you can see uh sorry this is showing wallets that held for at least 180 days okay and the argument is that if it's held for 180 days or less let's go look at the reverse of that so here's here's all the wallets stacked holding it for less than 180 days what you'll notice is that we tend to see major peaks in in this like the percentage reaches a fairly high point
+
+[12:09] up near local tops or market cycle top so you see one here you see it again here and then right after this one right after this one and again right after this one and so right now when we look at this we say where are we today are we at a peak no i mean it doesn't certainly look like we're at a peak in in terms of the
+
+[12:27] um you know the number the percentage of bitcoin being held in wallets for for less than 180 days it looks like we are in my opinion we're just in a longer accumulation phase and in that in that sense again we've been in it between 30 and 60k ever since that phase um you just have to be okay with the volatility here in the short term you know whether it means 40k holds and we go up whether it means we dip down to 35k or something and then go up it just doesn't really matter in the long term
+
+[12:54] okay now if you think bitcoin's going to go back to five thousand dollars and okay maybe it matters to you i don't think it's going to go back down to those values um i don't think it's going to go to 10k either and so with that in mind i i more look i more so look at the long-term picture and say you know what there's going to be short-term volatility to the upside and the downside we don't really care about that it's just a matter of basically stacking sats in my opinion not that it's financial advice until we get another mania phase and it's just another it's just a matter of time
+
+[13:23] and until we get another in another surge in the market and it you know it could be it could be three months away it could be eight months away it could be 15 months away we simply do not know i i my argument though is that i don't think we're going to have to wait until 2025 or something to see a new all-time or 2024 i don't think we're gonna have to wait until 2024 2025 to see a new all-time high i do think it will come before then so i look at this chart and say well the short-term supply
+
+[13:50] uh has has gone down significantly back down to about 30 we can see that this was you know this was the level that it was bad back in uh the end of 2018 2019 and 2020 before we saw another surge saw the same thing over here so i say you know is it possible we have many more months of of playing in the sandbox before we do anything exciting it is but real you know realistically this is probably my favorite time in the cryptoverse is is when when the the people that are
+
+[14:20] um only in it for a few weeks once they they kind of leave because they're not really that interested in it and then you just sort of you you flush out all of that you also flush out all the garbage projects in the space or at least some of them and and you you you get stronger right bitcoin gets stronger so this is what it looks like you can see these peaks that form relatively well on the uh short-term holders if you want to go look at say long-term holders this is people that are holding it for say at least six months or more
+
+[14:48] what you'll see is that you get you get peaks but the peaks on this tend to occur to the best time to buy right so a peak here best time to buy right came up again over here in december 2018 such a great time to buy again you see and actually this entire phase was a great time to buy right this was an entire great time to buy leading into the parabolic rally
+
+[15:17] this was a great time to buy leading into this parabolic rally and look where we are i mean we're not we're not at a at a bottom here where it's at a market cycle top right so it's not like it's not like we're looking at this chart and saying oh it's it's coming down significantly as if we're at a major market cycle top no it doesn't look like that at all in fact it's just been going up i think there's a lot of evidence to suggest that this move to 69k that we saw
+
+[15:43] while it was technically a new all-time high i still would argue we're just in long reaccumulation between mostly 30 and 60k with some deviation to the to the to below it and above it so we went to 29k we went to 64k and 69k i think that this is just a long reaccumulation phase and i think that long-term holders support this claim in fact i mean look where we are today it did come down here
+
+[16:07] during the during this distribution phase early in 2021 but it didn't come it didn't really come down at all in this most recent one so what this tells me one of the things this tells me is that the people that sold over here
+
+[16:20] um there are a lot of people that probably sold back over there that have not returned so we you know they they probably bought bitcoin at 60k they watched it go to 30k they said all right i'm just gonna cut my losses and leave and not come back and now they're gone if you're still here watching this video in early 2022 then unfortunately for you maybe i say that you know fortunately but you know
+
+[16:40] sort of say a tongue in cheek, right? Unfortunately for you, for better or for worse, I do think you are stuck in the cryptoverse and you aren't going anywhere for a, you know, you're just here, right? This is where you are. This is where you reside now in the cryptoverse. So make sure you get comfortable. And I look at this and say, you know what? We had a period before where long-term percentage or, you know, percentage of supply in long-term holders' hands was high. This was an accumulation phase.
+
+[17:06] See it over here in 2019, 2020, early 2021. It was an accumulation phase leading into the blow off top, or at least distribution phase. Again, where do we find ourselves? We find ourselves in a accumulation phase. Doesn't mean we can't go, I mean, doesn't mean we can't go to 50K, 30K, 45K, 60K, whatever. Who cares, right? It's just a long accumulation phase, in my opinion, before we ultimately break to six figures. Hopefully this video is useful. I think these, these...
+
+[17:32] you know how to waves or hotel waves however you want to call them i do think they are somewhat interesting if you want access to to the website again into the cryptoverse.com you'll get access to a whole lot more than this you get access to weekly reports three weekly premium videos on tuesdays thursdays and sundays uh the telegram alerts channel telegram chat room the risk dashboard all these you know these on-chain charts and and more
+
+[17:54] whole lot so check it out you can always cancel after one month if it's not your thing but I do think that diving back into the on-chain analysis is useful and we will continue to do so on this channel as we have said it would be nice if we could step up our game as we continue on in 2022. thank you guys for tuning in subscribe if you're not subscribed give the video a thumbs up click the bell icon to turn on notifications and I see you next time bye

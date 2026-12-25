@@ -1,0 +1,122 @@
+---
+video_id: vAc5Y2Ws7WQ
+title: "Coronavirus, Crude, and Cryptocurrency"
+date: 2020-03-10
+url: https://www.youtube.com/watch?v=vAc5Y2Ws7WQ
+duration_s: 1133
+words: 3293
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to virus trends"
+  - "01:36 Exponential vs logistic growth"
+  - "04:29 Analyzing global infection data"
+  - "10:25 Oil market crash and impacts"
+  - "14:42 Cryptocurrency in a recession"
+---
+
+## [00:00] Introduction to virus trends
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to be talking about coven 19 or the coronavirus we're also going to be talking about oil and you know where this all fits in with cryptocurrency so i made a prior video on the coronavirus and we looked at relationships between you know the s p 500 and bitcoin and with gold so this
+
+[00:23] And we also talked about the growth of the coronavirus primarily in China, as well as other places around the world. However, at the time, it hadn't really spread much outside of China. But now it's starting to spread, and we're going to make a video talking about the rate at which it's spreading and how this is affecting the global economy.
+
+[00:44] Here we have, we're just plotting the number of cases on the y-axis versus time, and you can see with China that it more or less took a shape like this, like a logistic curve. This, you know, it leveled off here and then jumped just because they changed the way that they were testing, essentially. And of course, you know, it does also call into question how accurate these numbers are with China. I know there is a lot of speculation that they might not...
+
+[01:13] you know be that accurate and and so you can take it with a grain of salt but what we're primarily going to be focusing on in this video is the growth of the coronavirus everywhere else that it's being reported um so let's go ahead and dive in if you guys like this content please subscribe to the channel and also check out the telegram channel in the description below if you would like to talk about the charts and follow along um so
+
+## [01:36] Exponential vs logistic growth
+
+[01:37] first of all let's ask ourselves what is exponential growth because you know we need to understand are we seeing exponential growth and if we are what is what is the nature of that exponential growth so essentially exponential growth would mean the ratio of the cases from one day to the next day is staying constant so essentially if you know saying it's it's multiplying by 1.5 times every single day you would call that exponential growth
+
+[02:00] um now if we were to plot exponential growth you would expect it to do something like this where it you know you you first start off with zero cases and then you start to slowly pick up and then you just shoot upwards we also have something called logistic growth and it looks like this it kind of looks like an s curve and this is when this is when the the virus first starts spreading and it first starts making its way
+
+[02:25] into the population it looks like an exponential curve uh you know up until this point they're they're fairly similar and then at some point it levels off now you know nothing stays exponential forever um as if you are you know if you follow this channel we mostly talk about cryptocurrency and and most of you are aware that things don't just stay exponential forever and i'm sorry if that hits home a little too too hard but
+
+[02:50] Essentially, that's the point that we're trying to make is that exponential growth will eventually decay. So here we're looking at the growth of COVID-19 everywhere else. So everywhere but China. And you can see that it looks more or less like that, like the exponential growth curve. And if we put those back on here, you can see the similarities. But of course, it also looks like the logistic growth curve. So at some point, or I should say we've already...
+
+[03:18] you know entered into this exponential growth region but at some point we would expect to level off and and the reason we say that is because it wouldn't take too long for us to theoretically infect the entire world population if we were to continue moving at the rate that we are so i mean you know we would be at hundreds of millions and in just a few months if if the rate were to continue now
+
+[03:43] One possible scenario is that, you know, it immediately starts to level off and maybe it starts to level off in the near term and it levels off by May and we can start to resume normal functions. It might take a little bit longer, you know, and we might continue to grow exponentially for a while or...
+
+[04:05] We might continue to grow exponentially for the foreseeable future and only level off much later down the road. And if you look at the history of epidemics or pandemics, they really vary in how many people they infect and how far they spread before leveling off. So it's really hard to exactly say when this would happen. Now, we've already mentioned that exponential growth does not last forever.
+
+## [04:29] Analyzing global infection data
+
+[04:32] But one way we can really look at exponential growth is by plotting it on a logarithmic scale. So the idea here is that each major tick mark is a factor of 10x more than the last one. So this would be 10 people are infected, this would be 100 people, 1,000, 10,000, 100,000, and a million. Clearly with China, at least with the data they're reporting, it seems to be leveling off.
+
+[04:58] just shy of 100 000 but you can see with the rest of the world we are definitely increasing linearly on this logarithmic scale and if we're increasing linearly on a logarithmic scale then that means we have exponential growth and here you can see that we're moving up by a factor of 10x each major tick mark now if we highlight let's just look at
+
+[05:22] cases everywhere else we're not interested in china's anymore let's look where it's growing in the rest of the world and let's let's actually plot a a regression curve um so this is our best fit regression curve you can see you know that it's it's linear on this logarithmic scale and while the the cases do tend to pop above this line earlier on you can see that essentially since mid-february we've been the the coronavirus coven 19
+
+[05:49] has been spreading exponentially we've we've maintained this curve just isolating slightly below and above it now the way that you can you can calculate the um the amount of people infected is you would essentially take the current population would equal say the population from yesterday
+
+[06:11] and then you would add in the population from yesterday times k times epsilon where k is the probability of infecting someone and epsilon is the number of exposures each day and of course you can factor p naught out so the initial population and just call this one plus k times epsilon
+
+[06:28] and if you want to if you want to create it as a function of time so instead of just say looking at from one day to another you just raise it to the t power where t is in the number of days and and you can calculate you know what your population would be after a certain number of days given you know given a k
+
+[06:47] epsilon and your initial population size so this is just basic mathematics and you know you can see right now that we are continuing to grow at an exponential rate now the the rate at which we grow is important because if it's above one then that means that we're still on this you know it essentially means that we're still going up exponentially because we're continuing to see more cases
+
+[07:16] more and more cases each day, and we can look at that in terms of the ratio between one day and the next. So if we look at our daily growth factor, you can see early on it was around 1.8, but it's come down, and it's been oscillating between 1 and 1.2 for the last month or so.
+
+[07:38] uh maybe even longer than a month you could even say up until the end of january it's mostly been between um or not one and two it's mostly been between one and around 1.3 so consider that you can see recently we're actually coming back down from a local peak at around 1.3 the last time we saw daily growth of that outside of china was back in um early february so it has been actually
+
+[08:03] or even late January. It's been quite a while since we've seen growth that high, and recently we have been coming down. So once this gets to one, then the population that has the coronavirus is just increasing by the same number each day, and eventually, once it gets below one, then the number being infected each day will start to decrease compared to the prior day.
+
+[08:30] If you think back to that equation that I showed, it also depends on if you're already infected, then you can't get infected. So that probability would have to be taken into account as well. So if we were to plot this regression curve on this logarithmic scale and extend it out, you can see, and this is obviously extrapolation in the sciences and engineering, extrapolation.
+
+[08:59] is you know is extremely dangerous and and you really shouldn't uh be extrapolating but it is something that um i i will do just for the sake of argument here so you can see that if we were to continue going up at this rate then it would only take um you know early april we would be at a million uh people with the coronavirus and then in late april we would already be at around 100 million um so
+
+[09:28] I'm certainly not saying this is going to happen. I think this would be certainly an overkill in terms of fitting that equation and saying, okay, we're going to run up this line for the foreseeable future. At some point, we're going to level off because we know that exponential growth does not last forever. Maybe we'll level off sometime this month. Maybe we'll level off in April. Maybe we'll level off later.
+
+[09:55] We don't know when we're going to level off, but it's going to happen at some point. And, you know, remember that extrapolation is very a finicky business because otherwise it'll produce, it'll predict that the entire world will be infected within a few short months. Because you can imagine extending this line even further, the next major tick mark would be 1 billion, and then the one after that would be 10 billion. And that's more than there's people on the earth. So take that into consideration.
+
+## [10:25] Oil market crash and impacts
+
+[10:24] Now, something else that's been going on is, as many of you have noticed, the oil prices have plunged. They've dropped significantly in the last day or so, dropping by as much as 34%, stabilizing by the end of the day at around 20%, and the Dow Jones Industrial Average and the S&P 500 both dropped around 7%. The Dow Jones was down by about 2,000, over 2,000 points in one day, which I think is the worst since the financial crisis in 2008.
+
+[10:51] Now, the reason that these stocks plunged, the reason why oil plunged, originates from the fact that Russia and Saudi Arabia recently had a meeting at OPEC in Vienna, and the purpose of the meeting was to cut the number of barrels produced each day that were being released on the market so that they could focus on a certain price point.
+
+[11:19] Now, I should say that Russia is actually not part of OPEC, but OPEC made a deal without Russia, which ultimately anchored Putin, and, you know, they didn't like that. Well, Saudi Arabia is actually, they can actually produce crude oil at around $3 a barrel. And because of this, they, you know, if...
+
+[11:41] they can drop the prices significantly and still see a really good profit whereas russia cannot drop them as significantly and see a good profit so in an attempt you know as a you know basically sticking it to russia but also in an attempt to regain market share that they had that saudi arabia has been losing in recent years saudi arabia you know just they're going to flood the market and they're they significantly
+
+[12:05] cut um uh the prices of of crude oil um so it currently it just dropped to around 32 a barrel it was obviously significantly higher than this just a couple days ago um but but ultimately because this originates from the fact that you know oil this is a picture of vienna but this originates from the fact that oil
+
+[12:30] the demand for oil has been decreasing because people aren't traveling. You know, people aren't, you know, and it's not always because they don't want to. Sometimes they're just not allowed to. Governments are restricting travel. Italy recently issued a lockdown on the entire country. Before it was only certain regions, and now it's basically the entire country. Other people are choosing not to travel out of fear of contracting the virus or being quarantined when they return to their home country.
+
+[12:57] conferences and workshops are being canceled everywhere south by southwest which is a major conference in austin texas was canceled which is going to significantly hurt a lot of small businesses because they depend on that conference to really get their name out there
+
+[13:12] and kind of prop up the revenue that kind of will carry them for a while. So that's not happening. So small businesses are hurting. I've even heard that Chinese restaurants are hurting significantly because of fears there. And so the economy, the world economy, is definitely hurting over this. Now the argument a lot of people will make will be that the economy was already...
+
+[13:34] you know irrationally propped up and this is just the catalyst uh whatever your your stance is on that you know you can't really deny that coronavirus is affecting manufacturing in china which is ultimately getting back to the united states and getting back to other countries like apple like your companies like apple and they're not able to produce you know the products that they want to in the time frame that they're wanting to so it's affecting their bottom line um so you know
+
+[14:00] cutting oil they they went in you know saudi arabia and russia went into this argument over um over the production of oil saudi arabia just got mad slashed the oil prices now because they did this in an already fragile market it sent the prices of stocks tumbling all around the world and that's why you saw even like the s p and the the dow jones industrial average down seven percent today even though you know they were already down significantly in in prior weeks also this is gonna
+
+[14:28] likely form some type of collateral damage on other forms of energy because they're just not going to be able to compete as easily if oil is as cheap as it is. So that's something to consider as well.
+
+## [14:42] Cryptocurrency in a recession
+
+[14:42] And we talk about cryptocurrency on this site. So what does this mean for cryptocurrency? Well, we know that Bitcoin was born out of the 2008 financial crisis. That was one of the reasons, the primary reason it was created. And since then, we've been in an 11-year bull market.
+
+[15:03] it hasn't really gone through a recession we don't know how cryptocurrencies will behave during recession almost certainly a lot of altcoins the majority of altcoins would not behave that well just because they already are you know even way more volatile than bitcoin but you know there have been a lot of people that'll say well you know bitcoin's meant to be digital gold it's meant to be a store of value but that remains to be seen and you know while
+
+[15:30] well it's hard to it's hard to necessarily say that they're not correlated because the last time you know the the smp dropped by this much
+
+[15:39] bitcoin also dropped but then we also have seen you know historically if you look at the historical price of bitcoin there have also been days where the s p and the dow jones did poorly and bitcoin performed well um you know 10 10 losses in bitcoin have happened you know count i wouldn't say countless times but they've happened many times in the 11 year history of bitcoin
+
+[16:03] uh but that doesn't mean that if we go into a recession bitcoin's not going to be affected because people do tend to liquidate their high risk assets during a a recession and and they go to cash because they want the security to know that okay well you know i don't have my money invested but at least i have this money that i know um i i can spend to pay my rent or i can spend to pay whatever it might be uh whereas in the bull market you know people are more cavalier with their investments and they're just they're investing and
+
+[16:31] trying to increase their net worth. So I would like to hear what you guys think in the comments. Do you think that Bitcoin will prove to be a store of value during a recession? Do you think that it will perform poorly during a recession? I think for me, if the entire global economy is doing poorly, it's hard to imagine that a ton of people are gonna start
+
+[16:58] uh pouring money into a very risky asset because bitcoin still is certainly far away from being globally adopted or anything like that um so
+
+[17:10] that's kind of where i stand but i will be interested to see what happens and i don't i don't claim to be clairvoyant over the matter i know what's going to happen um but we did talk about in terms of in terms of bitcoin you know the 20-week moving average if it breaks bitcoin dominance will rise that's exactly what happened so the bitcoin the 20-week moving average broke bitcoin dominance rose even though the price of bitcoin fell other cryptocurrencies fell more that's more or less what we were expecting i know a few people
+
+[17:37] did use that to their advantage and are continuing to just watch the market. So if you guys like this, please again subscribe to the channel.
+
+[17:47] Check out the telegram channel in the description below. Here's the here's the address for it, but you can find the link in the description below and if you want more content and You know even to suggest other videos you might want to see you'll get access to reports that are only for patrons and check out my patreon channel at patreon.com slash into the cryptoverse and then finally
+
+[18:10] I am launching, and I'll probably make another announcement about this later, but I am launching a logo design contest. So if you want to learn more about that, check out the Telegram group, and the winner will get a free subscription to this Patreon and private channel for a year and all the content that comes with it. So if you're interested in that, check that out. If you want to just talk about these charts, talk about the coronavirus and how it might be affecting...
+
+[18:38] uh global markets crypto markets then again check out the telegram channel all right guys that'll wrap it up for this video i hope you guys enjoyed the content and i will talk to you next time bye

@@ -1,0 +1,72 @@
+---
+video_id: Z2nonDGPrVk
+title: "Bitcoin Logarithmic Regression"
+date: 2022-07-25
+url: https://www.youtube.com/watch?v=Z2nonDGPrVk
+duration_s: 628
+words: 2081
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:10 Refitting"
+  - "05:50 Bear Market"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin using logarithmic regression if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out into the cryptoverse premium at into the cryptoverse.com let's go ahead and jump in in an effort to practice what i preach i actually took the last week off i went on vacation in an effort to enjoy
+
+[00:25] the summer right trying to get out get out from the charts for a little bit and and try to do some other stuff but i am back now and we'll try to make regular videos once again now you guys know that we like to talk about bitcoin through the lens of logarithmic regression and the reason is because using logarithmic regression we can fairly adequately model the price behavior of bitcoin over the macro scale
+
+[00:47] where more accelerated growth occurs earlier on and it tempers out as you as you continue to navigate through time this is one of the reasons why a lot of people prefer altcoins is because they can you know they can potentially give you higher returns in a bull market we also know they can lose a lot in a bear market but
+
+## [01:10] Refitting
+
+[01:04] i want to talk about this because we're only a few months away from where i'll likely refit the lower regression curve you might wonder why does it need to be refit well first of all that curve is fit to quote unquote non-bubble data meaning the data that's used to go into this green band to fit it is only data sort of at the end of bear markets and preceding a future bull market so like in these in these areas right here okay
+
+[01:32] And the reason is because or the rationale is why fit the data to, you know, to a period that is irrational? Why not fit it to data when the tourists are no longer here? Right. What is the, you know, everything they like to say, everything reverts to the mean. If you imagine that the green line is more or less sort of like where Bitcoin eventually reverts to, that is ultimately the area that gives you a lot more bang for your buck, so to speak.
+
+[01:58] Now, we do have to refit it every market cycle. This is something I said in 2019. We said it in 2020, 2021. And as we are sort of waiting for the next cycle to get underway, it does beg the question, well, eventually, when will we actually refit it? One of the reasons why it's important, in my opinion, to refit it every cycle is because you have more data. So why not?
+
+[02:26] slightly tweak it every you know every few years so that you can so you can potentially get a better fit and the reason is because if you could imagine only fitting the data to say or only fitting this curve to say data over here you would have actually actually did a whole video on this i was trying to find it maybe maybe someone can find it and put it in the comments but there's a video where i show if you only fit it to say this data and this data you know you would actually get a curve
+
+[02:53] um you know that that maybe looks something like this where it would have been a lot more optimistic as to as to where it would have ultimately gone right and and so you would ultimately need to refit it and if you would only fit it to say this this and then say this data over here it would have given you a curve that that perhaps looks something i mean this is just i'm just you know eyeballing it right um but it would have given you a curve that looks something like
+
+[03:19] maybe like this, right? And then eventually you can see that every cycle is sort of converging to what it actually should be or where ideally it's ultimately going. And so the current green band is fit to this data, this, this, and then also the first few months, the latter part of 2018 and the first few months of 2019. It in fact does not include any data from...
+
+[03:44] late 2019 or 2020 like so none of this data is included in this fit and it still did a relatively good job of showing the accumulation phase before the next bull market we talked about this at length in 2019 and 2020 right the idea that crypto provided basically the best risk adjusted returns we could find given the fact that we were all the way down here we were gearing up and we were likely gearing up for another bitcoin bull run now we find ourselves in a very similar
+
+[04:11] in a similar circumstance where the tourists have left and we are back, you know, in fact, back in this region. And we can spend a while in this region. Now, the reason it's important to refit, as I said, is if you don't refit it, then eventually it starts to become not as good of a...
+
+[04:32] curve to identify exactly where is that reaccumulation zone my plan is as we get closer to the end of this year will be to refit the green band so that it's just slightly more accurate again each cycle it it subtly shifts just a little bit you know just a little bit but after every cycle like the delta in the shift is shrinking right so you know if you'd only fit it to say a little bit of data over here
+
+[04:56] and then you continue to add more data, that difference in the curve from one cycle to another is actually shrinking. Because ultimately, I think Bitcoin is just sort of converging or the curve is slowly converging to where it ultimately will be. But when you look at this curve, we know right now that we are, in fact, below the fair value fit to non-bubble data, right? So the fair value of Bitcoin fit to non-bubble data, according to this curve, is around 24K.
+
+[05:25] right? And we're currently sitting just below that. But I think it's important to remember that a refit will only slightly adjust it. My guess is a couple thousand dollars, you know, a few thousand dollars is how much it might affect it. I don't really think it's going to affect it that much. But one of the reasons why I like looking at this is also in the context of our bull market support band. Why? Well,
+
+## [05:50] Bear Market
+
+[05:51] Because one of the things that we know with the bull market support ban is that, first of all, it becomes a bear market resistance ban when we're in a bear market, right? We've been in a bear market for quite some time. But usually it takes Bitcoin getting back to the regression ban, fit to non-bubble data, before we actually can realistically sustain.
+
+[06:11] a a you know at least hold the line at the 20-week sma right before we have a chance to right so you can see in 2019 you know we were basically just rejected by this for the entire bear market and then we ultimately got above it once the fair value was or once the 20-week sma went below the fair value okay
+
+[06:30] So that's something we should look at. And then you can also see in 2015, the same type of thing, right? It wasn't until the 20 week went below the fair value that Bitcoin actually was able to get back above it and start us off on another bull run.
+
+[06:43] Now, remember, you might be looking at this and saying, well, does that mean we just have to wait for the bull market support band to get back below the fair value? Now, the 20-week SMA right now is currently at around 31K. The 21-week EMA is at 29K. So it's coming down quickly. I mean, it ranges from 29K to 31K. It's not that far away from where we currently are. I mean, give it a few more months and we'll be there. Two months, right? Two, three months. We'll be there. But it's important to remember, again, that when we refit this, it's going to shift down.
+
+[07:12] very, very subtly, okay? So it might shift down to the tune of a few thousand dollars. The point in all this is to basically say, look, I mean, right now the Fed hasn't pivoted yet, right? Interest rates are still going up. The halving's out in 2024.
+
+[07:29] um we got some work to do for a while right and there's probably going to be a lot of chop in this range remember the regression band is going to shift down very very slightly uh to the tune of a few thousand dollars but what we're ultimately looking for is for this bull market support band the bear market resistance band right to come down into this range so that we can finally try to try to actually overtake it and then gear up for another bull market
+
+[07:51] That is what I'm trying to look forward to. And recognizing that the chop right now is sort of, I know it's a boring time. I know a lot of people are wishing Bitcoin to be a little bit more lively. And perhaps we will see some volatility over the next few months, maybe not only to the downside, but also to the upside as well, where it just kind of chops for a while. You can see that it does do that in these types of markets. It's not like it just goes flat, right? It'll chop around for a while. And you can also see that even in 20, you know, over here, it chopped around for a good bit.
+
+[08:20] But I do think it's reasonable to, you know, to expect a continued grind for a while with Bitcoin. And to eventually, you know, eventually we will see that bull mark swarping come down very, very likely go below the fair value. And after that, then you could argue we have a much more realistic chance of, you know, trying to actually fight back above it and in a more sustained way than something that just looks like this, where it sort of just pokes its head above it.
+
+[08:50] for a couple days, and then decides, nope, and goes back down. So give us some time, and you'll see this eventually come back down. The top band, I know a lot of people have asked if I'm going to refit that one. I probably will, but honestly, I'll probably fit it to 64K, not 69. I do think there's a lot of evidence to suggest that 64K was a more important peak this cycle than 69K. There was a lot more interest at the time. It was a lot more manic.
+
+[09:18] There were a lot more social interest. On-chain indicators suggested early 2021 was a more technical top. Therefore, I will likely refit the red band as well, but it'll include four data points as opposed to only three, right? So this current red band was only fit to three data points. And, you know, when we made that fit, you know, two or three years ago...
+
+[09:40] it always seemed very far away and in fact we actually made it back to it right despite the fact that we were down here at 10k or you know 8k 7k whenever we did this despite the fact that that seems so far away we in fact did make it there but we will also refit the upper band as well just so it includes that 69 000 or 64 000 range it'll it'll very subtly shift it down as well but then hopefully it gives us an idea of what's at least more realistically achievable
+
+[10:08] during a future market cycle. Anyways, I hope you guys enjoyed the content. Make sure you subscribe. If you're not subscribed, give the video a thumbs up. If you guys want access to this and a lot of other charts, remember to check out IntoTheCryptoverse.com. That'll wrap it up for this video. I'll see you guys next time. Bye.

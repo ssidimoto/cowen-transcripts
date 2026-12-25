@@ -1,0 +1,67 @@
+---
+video_id: tjse5uiT_Ls
+title: "Bitcoin nears the peak logarithmic regression band! Will it hold or break?"
+date: 2021-02-20
+url: https://www.youtube.com/watch?v=tjse5uiT_Ls
+duration_s: 581
+words: 1722
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "02:20 When will I refit the band"
+  - "03:55 Peak logarithmic regression band"
+  - "08:40 Regression band indicator"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone and thanks for jumping back into the cryptoverse. Today we're going to talk about Bitcoin and the fact that it's nearing our peak logarithmic regression ban. This is another model that we use on the channel and we're going to see how well these things hold up now that we are approaching it. The current price of Bitcoin, while it shows 51,615 here, this just shows the daily closes, we know that right now it's at 56,104.
+
+[00:28] If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up. Also check out the Telegram channel, which you can find a link to in the description below. So we need to really dig into this model to understand how it's useful and some of the uncertainties associated with it. As I've always said, the green band is instrumental in helping us figure out the accumulation phase, okay? And I feel like we can look back at this and say, you know what? This was...
+
+[00:57] one hell of an accumulation phase. And our regression band helped identify that. Now the lower regression band is fit to one to 2000 data points. And so I trust it a lot more it's fit to quote unquote, non bubble data. You may not know what non bubble data means. But essentially, what I'm doing is is for this indicator, not all of them, I have some that don't exclude it. But for this one, I don't I don't include
+
+[01:25] these what I've deemed to be bubble data. Okay, I just look at at what I've considered to be in a mathematical and somewhat rigorous mathematical form, what I've considered to be non bubble data. And that's what the lower regression band is fit to. And I do think it's instrumental in helping identify the accumulation phase, the general idea that I've showed before on prior videos, is if you fit it to the last bear market, and then the bottom
+
+[01:53] or what you think the bottom is of the current bear market, whenever you're there, it tends to project out that accumulation phase. Okay, so imagine now we have all of this data, if you only fit it to this point, over here around like plus or minus one month around the around the bottom, it does a really good job of projecting out the next bear market or the next accumulation phase, I should say. And in the same manner, we we we had all of this, right?
+
+## [02:20] When will I refit the band
+
+[02:22] we fit it to basically this point right here and let it ride and it's so far has done a really good job of helping identify this accumulation phase okay now that we've exited this band here we will the only time I will ever refit this curve is once we come back down to whatever our future bottom will be
+
+[02:46] Obviously, it's hard to know exactly what it is, but one way that you can do it, you can try to get an idea, historically speaking, as many of you guys know, the 200-week moving average tends to be a fairly decent spot to assume that we might be having a bottom. The 200-week moving average is where we bottomed right here, and we rode the 200-week moving average for a while, and we also bottomed here and here with a width to the 300-week.
+
+[03:14] The only time I will refit the bottom curve will likely be whenever we go back to the 200-week moving average, however many months or years that is in the future. And by the time we get to the 200-week moving average, currently it's at 9,262, by the time we ever get to it, it could be the current price of Bitcoin, for all we know.
+
+[03:34] Okay, it's going to take a long time for us to ever get back to that level. You can see last cycle, we, you know, the 200-week moving average rode sideway or slightly up, and then it started to really pick up steam and then level off again. It's starting that move where it's starting to pick up steam. But remember, it's a lagging indicator. Okay, it's a lagging indicator. Now, the peak regression band has some more uncertainty than the fair value regression band.
+
+## [03:55] Peak logarithmic regression band
+
+[04:01] And both of these are fit to the equation y equals 10 raised to the power a ln of x minus b. a and b are fitted coefficients. x is the number of days. So in this situation, it's only been fit to three data points. And I picked the three peaks. So we took this peak, this peak, and this peak. And applied a tolerance.
+
+[04:31] on on those on the on that curve fit okay and when you do that this is what you get right this is what you get you get a nice curve that goes through more or less the peaks here with a wick up to the up close to it here we came just above it in fact if you zoom in we had a wick above the regression band and then here we also had a wick slightly above the regression band the reason why this is important we're approaching it
+
+[05:02] Now, first of all, if these types of models make you mad, then again you can push the vein in your forehead back in because I'm not saying that it necessarily predicts the top. What I'm saying is it's a simple mathematical exercise to fit this curve, three data points, to the prior peaks for this equation. That's all it is. Nothing more, nothing less.
+
+[05:30] we will have to see how well its predictive power is during this market cycle. Now, it currently ranges, the regression band for the theoretical top, according to this model, ranges, right now, it ranges from $57,665 up to $85,000. So if the price next week, or sorry, in the next two days,
+
+[06:00] or a day or two were to go above 85 000 then we would be going above the regression band it is possible to go above the regression band okay we're not we're not going to claim it's not this is simply one more model that we can use just like we did a video on another model
+
+[06:17] We have so many models that we use to try to get a sense of where are we in this euphoria? Where are we in this cycle? This is one more model that we can use, and we are approaching it. We're not in it yet. Again, to get into the regression band, we need to get to at least...
+
+[06:35] around 57.7k. If we make it to 57.7, which we're really only a couple thousand dollars away from right now, we're at 55.7. So if we were to go to 57.7 in the next day, then we would make it there. You might say, well, why the next day? Well, it actually does increase by maybe 30 to $40 per day or so. So it's going up every single day.
+
+[06:58] And the longer it takes us, the higher the band will go. You can see it as a monotonically increasing function, and it will continue to go up. Now, this doesn't mean in any way that it can't do something like this, right, where it comes in it. Maybe we do get a correction, but ultimately maybe it comes above it for a while and then comes back down or something like that. What does that mean? Well, what that would mean, if something like this were to happen, then all we would do...
+
+[07:27] is we would then take this data point, this data point, this data point, and this data point, and we would refit it and try to get an even better model because then we have four data points as opposed to only three. So every cycle, every time we have these mania phases where everyone and their mom is buying Bitcoin, it will allow us to have more data points that we can ultimately fit to. So we are approaching it.
+
+[07:56] we're still not in it yet and remember that it does currently extend all the way up to 85 000 over 85 000 in fact and the last two times we came into the ban we actually went to the top of it here and here we actually went slightly above it by about five percent or so so we'll see how well this model holds up we'll see if it stands the test of time but it's one more indicator that we can use to try to navigate these
+
+[08:24] crazy markets if you guys like the content please subscribe to the channel give the video a thumbs up also check out the telegram channel which you can find a link to in the description below remember you can check out the premium list we're having a sale check it out in the description below you'll get access to these indicators as well another indicator that we like to show up sometimes is the the regression band indicator and and we have shown before that historically speaking we from each
+
+## [08:40] Regression band indicator
+
+[08:52] peak all these peaks never quite make it to prior peaks in terms of where they were in the regression band that might be one of those limits that we can never really hit because they continue to get further away from us for instance if we were to go back up to the peak of this regression band it would correspond to almost 170 000 today but it's only going to get further and further away as time goes on by the end of 2021 it could be 250 000 we're not saying we can't get there
+
+[09:20] But if we did make it there, it would be the first time in history where a peak is able to extend to the same regression band as a prior peak did. Make sure you guys subscribe to the channel. Give the video a thumbs up. Check out the Telegram channel in the description below. And the premium list sale, you can find the link to that in the description below as well. Thank you guys for tuning in. I'll see you next time. Bye.

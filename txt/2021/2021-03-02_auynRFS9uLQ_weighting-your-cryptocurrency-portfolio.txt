@@ -1,0 +1,62 @@
+---
+video_id: auynRFS9uLQ
+title: "Weighting your Cryptocurrency Portfolio"
+date: 2021-03-02
+url: https://www.youtube.com/watch?v=auynRFS9uLQ
+duration_s: 545
+words: 1830
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] Hey everyone and thanks for jumping back into the cryptoverse
+
+[00:04] today we're going to do another video on modern portfolio theory and coming up with appropriate weights for various cryptocurrencies if you guys like the content please subscribe to the channel give the video a thumbs up also check out the telegram channel which you can find a link to in the description below we like to do a little things a little bit differently on the channel so i hope you guys enjoy the content so the last video we did on modern portfolio theory was coming up with appropriate weights for bitcoin and ethereum and then we added on litecoin at the end to show how it
+
+[00:33] affected things or how it really didn't affect much of anything and how bitcoin and ethereum based on your risk adjusted returns or maximizing your sharp ratio actually comprised mostly of just bitcoin and ethereum a majority of bitcoin uh slightly less ethereum but then if you want if you wanted to increase your volatility at the expense of or increase your expected return at the expense of more volatility then you would have more ethereum
+
+[00:59] Now that video received a fairly decent reception had there's a lot of good reception on that video So I thought I'd expand it to six coins now We're looking at Bitcoin aetherium litecoin Monero dash and XRP you might say well, why did you choose these coins? Do you own these coins? I do not own a lot of these coins and I would say that
+
+[01:19] the reason i'm doing these coins is because they have the history for it so on the you know i sometimes discuss newer coins uh you guys know that the primary coins that i like are bitcoin ethereum link ada and dot unfortunately when you have such new coins to the market that have not been through one market cycle the usefulness of such an exercise
+
+[01:40] is not nearly as much and we actually i showed this exercise on the premium list uh if you guys are interested but anyways this one we're looking at bitcoin ethereum litecoin monero dash and xrp these are coins that have been around for several years and we have a lot of data they've all been through at least one market cycle so we have relatively useful data to look at what does maximize the sharp ratio of these six coins based on your expected or based on historical returns and historical volatility
+
+[02:08] Now, obviously, you could argue that historical returns are not necessarily a great projection of future returns, but that's where the secret sauce can often be for, say, hedge funds and whatnot as to what they think the expected returns could be. And then that is what...
+
+[02:23] they would base their portfolios on so they would implement what they expect their the future returns of these cryptocurrencies to be so the way this works is every dot you see on this chart is in fact a portfolio with various weightings of bitcoin ethereum litecoin monero dash and xrp and we might you know as we as we look at this chart you should know that this curve right here is known as the efficient frontier that means that for a given
+
+[02:48] volatility there exists a single portfolio which maximizes your risk adjusted returns or maximizes your sharp ratio the the data points here are
+
+[02:58] color coded by their sharp ratio okay and the sharp ratio is essentially just your your returns minus your risk-free minus the risk-free returns divided by the standard deviation of the excess returns and you can solve for this by doing a monte carlo brute force method like running a million simulations this one's 250 000 you can also use a little bit of quadratic programming to solve for the portfolio that maximizes your risk adjusted returns at a given volatility now
+
+[03:27] regardless of the volatility there is one portfolio identically one portfolio that exists that maximizes your sharp ratio and it happens on this chart to be this portfolio it has to exist on the efficient frontier and it more or less corresponds to a volatility of approximately 60 uh 67 or so
+
+[03:46] Now, for those who are unfamiliar with this type of chart, you might not understand what it fully means. What does it mean to have an expected return of one? Well, this means your expected annual return would be approximately 100%. That does not guarantee you 100% in one year. It means that your expected return is 100% plus or minus 70% if you're looking at, say, this data point.
+
+[04:07] plus or minus 70%, and this should be accurate to within one standard deviation, which is 68%. So there's a 68% chance that your expected return is within 100, is 100% plus or minus 70%. So that would range from 30% up to 170%, up to a 68%.
+
+[04:25] probability now the reason why this is important is because if you're picking out portfolios of these six coins you don't want to pick out one that gives you a high volatility like 90 but gives you an expected return of 65 if you're going to chew off the volatility of 90 you want the expected return of 110 that's why for a given volatility you want to pick out the portfolio on that efficient frontier so maybe you say well maybe this maximizes my risk adjusted returns but i would prefer to have slightly higher returns
+
+[04:55] maybe above 100%, maybe 110%, and I'm willing to pay for it with more units of risk. So when people say rate my portfolio, you should simply say, well, what is your risk tolerance? What is your timeline? What are your goals? Because everyone's risk tolerance will be different, and there's not a one-size-fits-all solution. Now, if you look at the portfolio of these six coins, which maximize the Sharpe ratio on the Efficient Frontier, it actually corresponds to 51.
+
+[05:20] 51.6 bitcoin 29.6 ethereum so essentially you're looking at a portfolio that's made up of 80 bitcoin and ethereum then you come in with 0.7 xrp 0.8 litecoin 12.6 monero and 4.6 dash so out of these six coins if you wanted to maximize your sharp ratio based on historical returns and historical volatility it would correspond to this portfolio now if you said you know what i recognize that bitcoin is likely to give me the safest returns but what if i want more
+
+[05:50] What if I want to increase my expected returns at the expense of more units of risk well what you can do You can go up this way on the volatility curve. So you essentially go up volatility
+
+[06:00] and the expected return so you go up this curve so at say 75 volatility you would maximize your risk adjusted returns here and this portfolio would correspond to 28 bitcoin and 41 ethereum so you can see that as you increase your risk you're having less and less bitcoin and we can continue on and see that as you go through this as you increase the volatility that you're okay with you get less bitcoin and generally more ethereum as we go all the way up so this goes from 51.6 bitcoin down to five percent
+
+[06:29] Bitcoin at 90% volatility.
+
+[06:32] um and then starts at 29.6 ethereum all the way up to 74 ethereum at 99 volatility so if you're okay if you're okay taking on more units of risk and you want a higher expected return then having more ethereum would likely give you that but again it's based on historical returns and historical returns is not always the best indication of what will happen in the future however this is a good place to start because a lot of people will say you know the majority of your portfolio should be in bitcoin and i agree with that it's not financial advice it's just what i've done with my you know i try to keep
+
+[07:01] to with my own portfolio so if the majority of it should be is there any math to back it up and there is based on historical returns and historical volatility since 2015 anyways because we have to keep them all on the same timeline we can't take bitcoin data from before 2015 they have to be the same length the vector has to be the same length in the time series like the array so with that in mind with that in mind decreasing the amount of bitcoin
+
+[07:22] will and say increasing the amount of ethereum could increase your expected return however you are taking on more risk and therefore you're opening yourself up to the potential downside more than if you say had a majority of bitcoin so hopefully this video is useful let me know what you guys think about it in the description or in the comments below
+
+[07:40] What do you think about modern portfolio theory? Obviously, there's a lot of different ways we can explore this, but hopefully by looking at six coins that covers a little bit more ground of some of the coins that you guys may hold rather than just looking at Bitcoin, Ethereum, and Litecoin. And I understand that some people might be frustrated because I'm not putting in your pet project into this analysis. But remember, if it launched in, say, late 2017, then there's not going to really be enough data to have a worthwhile...
+
+[08:05] um or it's not going to be a worthwhile exercise necessarily to calculate out your risk adjusted returns i did it with bitcoin ethereum link and ada and it really does depend on exactly how far back you go as to as to what the portfolio weight should be but for bitcoin at least for bitcoin and ethereum it tends to fluctuate between the same between the same numbers you know i've seen it go as low as 60 bitcoin
+
+[08:26] uh for maximizing your your risk adjust returns if it's just bitcoin and ethereum and i've seen it go much higher up to 75 80 percent it all depends on kind of where you are in the cycle but if you guys like the content remember to subscribe to the channel give the video a thumbs up check out the telegram channel which you can find a link to in the description below and remember we also have the premium list which you can find a link to the sale in the description below as well if you're looking to lock in the lower rate you get access to the weekly reports the weekly premium videos the telegram alerts channel the trading view indicates
+
+[08:55] the Telegram chat room, the RISC dashboard, and more. Make sure you guys check it out if you guys like the content. Thank you guys for tuning in. Subscribe. I'll see you next time. Bye.

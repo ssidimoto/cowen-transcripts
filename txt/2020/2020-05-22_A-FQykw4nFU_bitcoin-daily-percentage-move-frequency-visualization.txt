@@ -1,0 +1,143 @@
+---
+video_id: A-FQykw4nFU
+title: "Bitcoin: Daily Percentage Move Frequency Visualization"
+date: 2020-05-22
+url: https://www.youtube.com/watch?v=A-FQykw4nFU
+duration_s: 1542
+words: 4809
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "04:44 Negative 10 moves"
+  - "09:56 Positive 10 moves"
+  - "14:47 Negative 5 moves"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone and thanks for jumping back into the cryptovers today we're going to talk about bitcoin and we're going to look at daily percentage moves so we like to look at at the history the historical data of bitcoin from a slightly different perspective than most so if you like more of the data science perspective and looking at mathematical models rather than just trading to you all the time then please go ahead and subscribe to the channel so we'll provide a different perspective for you here
+
+[00:26] if you want to discuss these types of charts and join the community then check out my telegram channel you can find a link to it in the description below or you can see it up here in the upper right hand corner of your screen and finally if you want to join the premium list with premium content and weekly reports and weekly premium videos as well as a few other things check out my website at intothecryptoverse.com so let's go ahead and jump in so the reason this graph just so you're aware
+
+[00:53] is is basically showing negative 5 moves and the reason i'm showing you this is because you know today we more or less had a negative five percent move and there's a lot of newcomers into bitcoin right now because there's a lot of people that have been brought in
+
+[01:09] by the move from 3800 to 10 000 so you know naturally when when an asset is going up and up and up it brings more eyes to the table and also the having you know there is a there is a decent amount of publicity regarding the having which i think also brought some new new investors into bitcoin and a lot of these investors might not be so familiar with how bitcoin moves you know they you see it go up and up and then you see a negative five percent move in one day and you think okay well what is this this clearly
+
+[01:39] can't be a good thing now you know this is not financial advice obviously i'm just showing you the data and i'm the data messenger and you can you can choose to interpret it however you wish um so each bar represents a single day and in that day so you can see we have over the course of several years so
+
+[02:01] each each bar is a single day that saw a negative five percent move so what do you notice i mean you notice that every year we have plenty of days that have negative five percent moves um if you go you know if you look in 20 2010 2011 they were especially clustered together with you know negative five percent moves were just almost a weekly occurrence
+
+[02:24] in 2012 there was a noticeable gap uh between you know between negative five percent moves and then again and later 2012 and early 2013. um but during you know during this long extended bear market uh that we saw i mean this so 2013 was a bull market up to the peak and then even even in that bull market we saw negative five percent moves and in the bear market we saw negative five percent moves on the daily time frame the bear market being mostly the year of 2014.
+
+[02:54] In 2017, we saw a lot of days with negative 5% moves, even though you have classified 2017 as a bull market. Note, too, that the year before 2013, there wasn't a whole lot of negative 5% moves in a single day compared to other years. In the same manner, in 2017, there was a lot of negative 5% daily moves, but the year before, there weren't that many.
+
+[03:22] So it's kind of interesting. It shows you that even when Bitcoin is skyrocketing in a bull market, it's still going to be accompanied by days that see negative 5% moves. You can see in 2017, 2018, we have plenty of them. And then in 2019, we had a gap again. And then in 2020, we have another gap.
+
+[03:47] if you follow this channel you know that we we talk about lengthening cycles and the idea that the next peak will likely not occur until 2023 plus or minus say six or eight months the you know people ask me where the earliest i could see it happening would be the earliest i could realistically see it happening would be in maybe the fourth quarter of 2022 and then maybe the latest i could see it happening would maybe be in like the second or third quarter of 2024.
+
+[04:16] But I think the sweet spot is likely 2023, but we'll obviously see what happens. And if you follow the channel, you know that we have tons of custom indicators that will help us identify a speculative bubble. And again, if you want to join that premium list, then again, check out my website at intothecryptoverse.com. So basically, the point of this chart is to just show you how negative 5% daily moves are just par for the course.
+
+## [04:44] Negative 10 moves
+
+[04:44] if you take it up a step further if you look at negative 10 moves well we still have plenty of these every single year we have days where we see bitcoin drop by 10 percent um you know there there are some years where it's less frequent again it seems to be the year the year before a bull a strong bull market uh we don't really have as many so you can see in say 2012 there's not as many before the 2013 move before the 2013 bull market
+
+[05:14] And then in 2016, there's not as many before the 2017 bull market. So right now, again, I think what we're in right now is just simply an accumulation phase. And I also think 2019 was an accumulation phase as well. So I think 2019, 2020, and maybe even early 2021 are going to be our accumulation phase that will then launch us into 2022 and 2023.
+
+[05:40] um where we might see a new paradigm shift in the price of bitcoin if we continue stepping up the ladder or maybe down the ladder since it's negative these are negative 15 moves so you can see that this also helps show you that macro level volatility is decreasing in one sense because you know we're having fewer and fewer days that have uh negative 15 moves you can see early on they were clustered um you know in 2010.
+
+[06:07] There is another cluster in 2013 and then maybe a couple more in 2018. But oftentimes we don't see negative 15% moves. And I should make sure you know that when I say, say, negative 5 or negative 10 or negative 15, I mean, you know, negative 5 or worse or negative 15 or worse. So clearly this move here in 2020 was the day where Bitcoin, you know, it really went down by 50%, but by the close of the Daily Candle,
+
+[06:36] it was you know it wasn't 50 it was like 30 or 35 or so so remember that this is daily data and does not include like hourly wicks we're just looking at market open and market close if we take it further you can see these are negative 20 moves so these are are fairly significant you know it's while they don't happen that often when they happen you know people really feel the pain
+
+[07:03] And you can see the capitulation we had in 2015. Of course, this was followed by this was a negative 20% move we had here. We had a strong 20% drop in a single day in 2018. And then we also had one in 2020. So it's interesting because if you look at it from a LinkedIn cycle perspective,
+
+[07:29] 2015 was our you know this was our single capitulation before this market cycle and then in this one you know we have had we had this capitulation candle here in 2018 um but again you know this was this was right after the peak okay this was right after the peak so it's not even this wasn't even at say like the end of the bear market and like the final capitulation candle because we know bitcoin went down to 3100 dollars
+
+[07:57] back in um back in the end of end of 2018 or so so in this time frame but on the daily candles it was not negative 20 in a single day so again you can see how you know unsporadic these 20 moves are um but it does tell you that it's it's happened before and almost assuredly a negative 20 move in a single day will happen again especially
+
+[08:24] after say a new all-time high uh shift and or a new a new paradigm shift we'll likely see a 20 move to the downside in a single day so um here we're looking at negative 25 so obviously few and far between i think it's kind of interesting um or just scrolled way forward um it's kind of interesting that
+
+[08:45] you know look how many years i mean we're talking about seven years we had a 25 move back in and again this is daily data not hourly we had a 25 move back in 2013 and the next one did not occur until 2020. i think that's actually pretty pretty remarkable that we went seven years without a day where we saw a 25 move and it shows you it just it really puts into perspective how you know
+
+[09:11] in a sense, catastrophic. March 13th was when we saw a close of negative 25% a single day. It hadn't happened since 2013. So it was a significant move. And we've also talked about primarily on the premium list, we've talked about, you know, if you see these strong moves in a single day, then what happens normally on the next day? It usually reverses because a 25% move in a single day is not usually sustainable to continue going down that quickly.
+
+[09:40] Here's negative 30%. So you can see we mainly have three days during the history of Bitcoin where you saw a daily to daily close of negative 30% in 2010, in 2013, and 2020. And then finally negative 35%, same data. Here we're looking at, let's be a little bit more optimistic. Well, what about positive percent moves? So let's look at daily positive moves. So this is plus 5%.
+
+## [09:56] Positive 10 moves
+
+[10:06] I mean, this is interesting in another sense because, I mean, in a somewhat remarkable manner, well, it's not remarkable, it's expected. I mean, you know, when we're seeing these huge bull markets, like in 2011, 2013, at the end of 2013, at the end of 2017, daily 5% moves to the upside are also par for the course. And during accumulation phases or bear markets, while they're not as...
+
+[10:35] as necessarily as plentiful you still have plenty of them i mean even in 2018 there were plenty of days where we saw five percent moves to the upside now in later 2018 they're clearly not as as prevalent because bitcoin was mainly just going down during this time but it's interesting because you can see how volatile the asset is no matter whether it's in a bull market a bear market or an accumulation phase
+
+[11:00] Here we have 10% moves. So you can see the clusters in 2011, at the end of 2013, at the end of 2017. And then again, we'll probably have another strong cluster of them again at the end of the next bull market. Here we have 15% moves. This is interesting because they are very sporadic. You can see a couple in 2014, a couple in 2015.
+
+[11:28] a none in 2016 this was when bitcoin was moving up but it was moving up you know more methodically and slower than it was later on um a couple in 2017 none in 2018 one in 2019 we'll see if we have any in 2020 but again these are you know they're sporadic but it goes to show you how volatile bitcoin is at all times i mean even even 15 moves to the upside are are it's just
+
+[11:56] Par for the course if you're holding Bitcoin for a long time. Here's 20%. So it's interesting. Bitcoin has not seen a 20% move to the upside since the end of the 2017 bull run. So throughout all of 2018 and all of 2019, and so far throughout 2020, we have not seen a 20% move to the upside.
+
+[12:17] um if you look here you can see in 2015 we saw two of them and this was preceding you know the the bull market from 2016 to 2017 um so we still haven't even seen that yet so we'll see maybe we'll see that in 2020 maybe we'll see in 2021 a 20 move to the upside it seems if you just look at you know um
+
+[12:40] the clustering of the data say 20 moves you know it's clustered over here and we're becoming a little less frequent it it seems like we're getting due for one in a sense you know it seems like it's been it's been over two years you know we're going on two and a half years since bitcoin went up from from candle open to candle close 20 in a single day um so be on the lookout for that it could maybe it'll help
+
+[13:09] help signify that maybe i mean i really don't know but it could maybe help indicate that okay well maybe we're in the beginning stages of the bull market we're getting that huge kick uh i'm sure it would retrace some after that but you know maybe that'll be coming up in the next few months we'll see but it does feel like it could be due for one um sometime this year
+
+[13:29] Here we have 25% moves daily. It's interesting because you can see how unfrequent they are. I mean, we had one in 2013. The next one was in 2017. The next time we see a 25% move could be, maybe it'll be in 2023 or something at the end of the bull run or close to the end of the bull run. Here we have 30%. So this is actually quite remarkable. We haven't even had one since 2013. So even in the last bull market, there wasn't a single day.
+
+[13:56] where we saw a move of 30% to the upside. So it could be that with Bitcoin, we never see a 30% move in a single day again. I mean, it's been so long since it happened. And judging by the fact that it didn't happen in the last bull market, it makes me think that, well, if we're going to see diminishing returns,
+
+[14:18] Why would we expect a 30% move to the upside in a single day? The only way I could see it potentially happening is something like where you see a huge capitulation candle and then maybe the very next day or a few days later, the bulls just come to the rescue and there's just a huge move in a single day.
+
+## [14:47] Negative 5 moves
+
+[14:38] or maybe at the last day of the bull market of 2023 or something maybe there's a day where we see a 30 move but um it could be we never see that again and then 35 is the same stuff here is plotting them on the same chart so red lines are negative five green lines are positive five what do you notice basically you know it seems like there's so many days where you see a five percent move in bitcoin that once you've been holding bitcoin long enough you even hardly notice it i mean it's just
+
+[15:08] It is what it is. You're going to see 5% moves to the downside. You're going to see 5% moves to the upside. This is par for the course for Bitcoin. Don't get discouraged by it. This is why I say have a plan. If you're dollar cost averaging, I do it dynamically. I know a lot of people don't like that idea. A lot of people just want to put it, say, every single month they put in the same amount. But from my perspective,
+
+[15:35] By always having cash on the sidelines, well, it also helps minimize your risk to the market if there's a move to the downside. But also, if there is a move to the downside, then you have that extra capital to capitalize on it.
+
+[15:50] if you don't have the money then you don't capitalize on it so people say well you know i'm in a sense i'm risking that there won't be a move to the downside and then what happens if bitcoin goes up you know what if it if what if tomorrow it starts moving up and you know my answer is i have plenty of bitcoin if it you know if it goes up then i'll be happy because i i have that money um you know already invested in bitcoin
+
+[16:16] If it goes down, then I'm also happy because I have the money sitting aside to purchase more Bitcoin. It's all about risk management. I mean, you know, there's no free lunch at the end of the day. If you have, you know, the money you have in Bitcoin, obviously, you know, the more exposure you have, if it goes down, then, you know, obviously you'll be wishing you probably had more cash on the sidelines. If it goes up, you'll be wishing you had more invested. But if you just look at it from a simple risk management perspective, you say, okay.
+
+[16:43] I recognize that I could miss out on some gains in the short term, but I also recognize that I don't want to risk not having the money. And this is a perfect example. I mean, there's people asking me last week, well, why don't I just go ahead and lump sum all of my money into Bitcoin now if I don't have any? And you can do that. But I mean, here's a good example. I mean, we see negative 5% moves all the time. It's not necessarily the worst idea. This is not financial advice, but it's not necessarily the worst idea.
+
+[17:13] to dynamically dollar cost average because if you can manage to hold on to extra capital then when it does drop and believe me the one thing i can tell you about bitcoin that it will do is it will drop now it always matters of course what happens in between those drops but if you if you want to take something to the bank i mean there's going to be days where bitcoin drops five or ten percent it's just it's the nature of the game and you either can handle that
+
+[17:40] or you can't and if you can't then crypto will you know chew you up and spit you out um it's the simple fact so here's uh 10 moves um again less sporadic uh but you know i mean even even in bull markets you can see the clustering of plus 10 moves earlier on and then at the end um at the end of say a shorter term move you'll see these negative 10 and then again at the end of the bull market a ton of those green candles and then that's the beginning of it
+
+[18:09] other it's the beginning of the end i should say so the beginning of the end of this bull market and then the clustering of red candles at the end again in 2017 a lot of green candles clustered at the end of the bull market and then after it a lot of the clustering of the red candles so another indicator could be if in 2023 or somewhere around there we see a huge cluster of these green candles you might start thinking all right well you know the last several times that we saw this
+
+[18:38] it was usually followed by a cluster of red candles um where we saw negative 10 moves and and it could happen during the middle of this of the of the bull market maybe it doesn't happen at the end maybe maybe you see a lot of green candles and then we see a few red followed by you know some silence for a while and then we see that see it happen again and this is why if you follow the risk metric that i made and again if you want to find access to that into the cryptoverse.com
+
+[19:06] uh then you know it allows you to capitalize on it because it's not i mean it you can tailor it to your own approach but the the the fundamental idea is that you know if bitcoin's going up a lot in the short term then the risk is going to go up significantly and when the risk goes up then there's you know there's a higher and higher probability that the risk is going to go down in the short term and so you can always capitalize on it and you can sell them a certain risk level and then buy in at a at a risk level you're comfortable with and if
+
+[19:35] If the price continues to go up monotonically, then you're happy because you keep selling. And if it drops back down, then you're also happy because, hey, you sold some of your Bitcoin and now you can buy it in for cheaper so that when the end does come, you can sell it and you have more Bitcoin to sell. Here's 15% moves, plus and minus. Still somewhat interesting. I mean, I think you guys get the idea. Again, I just want to show a couple more things.
+
+[20:03] um check out the website intothecryptoverse.com if you want a weekly newsletter a premium video that i do every week for people that are are on the on the premium list and in addition to all this you get access to a dashboard that i'm slowly building out on google sheets so you can follow along live with risk metrics and a few other things like under an overvaluation of the total cryptocurrency market cap finally i want to pull up
+
+[20:33] trading view all right so here you know this is what was being celebrated today by the bears we saw you know basically uh if we let me take a measured move here so you guys can see it if we take a measured move um well this is actually this is a weekly candle let me go to daily candles so from the top to the bottom of the wick we saw you know negative six or seven percent currently it's maybe around negative five percent but hey what did we just show
+
+[21:04] negative five percent is par for the course even in a bull market we don't even know yet if we're in a bull market in order for us to be in a bull market again we're going to have to test the 20-week moving average and if we go back to the weekly chart you can see you know the blue line is the 20-week moving average and currently it's close to eighty two hundred dollars if you're new to the channel why do we say the 20-week well simply because during a bull market it tends to be the support line during a bear market it tends to be our resistance
+
+[21:34] okay so if we hold the 20 week as support which we will need to do at some point it's not like uh it's not like a like a switch that you just flip on and off we're likely going to need to confirm it for weeks if not months like we did in the last bull market you can see a long confirmation here before another spike off of it and then a long confirmation again and then spike off a bit um and then the late later on the spikes you know basically just touched the 20 week and then went back up
+
+[22:02] uh so the first few times i imagine we're gonna we're gonna stay close to the 20-week moving average so we have to test it at some point um whether we test it at 8200 or whether we tested it at 14 000 is somewhat irrelevant we're gonna test it at some point because the price is not always going to stay higher than the 20-week moving average so
+
+[22:23] if if if you have bitcoin or you say hold a lot of other coins as well we've also talked about the idea that if if the price goes below the 20 week then bitcoin while it performs poorly it tends to perform better than most other coins so you know if you're holding if you're holding not financial advice but if you're holding say 30 different altcoins
+
+[22:43] then most of the time you'd be better off just consolidating to bitcoin and stable coins if you see it go below the 20-week moving average so keep that in mind and the 20-week is at around 81.71 currently we are just above the 50-week moving average so you can see the 50-week is at around 87.85
+
+[23:02] i don't talk about the 50 week that much but it has played you know it does play a role sometimes you can see here it was a resistance area um back in the bear market we've also seen it um over here it was a resistance point two back in the last bear market interestingly enough during the last bull market we never even came close
+
+[23:23] touching the 50 week um so i clearly wouldn't say that we're in a bear market or a bull market yet because in the last bull market we you know we just we hugged the 20 week all the way up so what we want to see ultimately is you know us to confirm the 20 week for the 20 week to slowly get above that 50 week moving average and then for the price
+
+[23:45] to stay close to that 20-week moving average for a few months. And then maybe we'll see it start to pop above the 20-week moving average and we'll see the risk go up in the short term and then over a trace. And we'll likely repeat this for 10 different times over a few years before we see the new paradigm shift in the price of Bitcoin. Now, we know that the bull market has not started yet. We are seeing a golden cross printed today.
+
+[24:11] you know this is obviously one of the necessary but not sufficient conditions like being above the 20-week moving average is necessary but not sufficient so we're going to follow what happens in the short term we're going to follow it you know see if over the next several months we can confirm the 20-week moving average if we don't it's no big deal
+
+[24:31] um if we don't you know maybe we go back down to the 100 week maybe we go back down to the 200 week and if we do then you you know i would say you need to be able to capitalize on that um you don't want to be the person capitulating at the very bottom like here you don't want to be the person capitulating at the very bottom even at the 200 week i mean we had a wick down to the 300 week but i mean
+
+[24:52] You know, what's a few K among friends? I mean, this was only a few minutes that you could have taken advantage of this price. We were following it in the private group. We were following it. And, you know, at this bottom point, the risk was 0.12. And there's only been a few weeks in the history of Bitcoin where the risk is that low. So, again, if you guys want access to the premium list, then check out the website intothecryptoverse.com.
+
+[25:17] If you guys like the data science approach that I take and want to see more of it, then definitely subscribe to the channel. So we'll see you guys next time. And then finally, if you want to talk about this stuff with close to 3,400 of your closest friends, then check out the public Telegram channel in the description below. All right, guys, that'll wrap it up for this video. I hope you guys enjoyed it. See you next time. Bye.

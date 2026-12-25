@@ -1,0 +1,143 @@
+---
+video_id: c6hkX2L3Djc
+title: "Bitcoin On-Chain Analysis: Trends In Wallet Sizes"
+date: 2022-01-08
+url: https://www.youtube.com/watch?v=c6hkX2L3Djc
+duration_s: 1440
+words: 4195
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:30 OnChain Data"
+  - "03:45 Bitcoin Market Cycle"
+  - "07:05 Bitcoin Participants"
+  - "13:43 Bitcoin Wallet Sizes"
+  - "17:00 Bitcoin 100"
+  - "17:54 Bitcoin 1000"
+  - "20:53 Bitcoin 10000"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be diving into some on-chain data. Specifically, we're going to be looking at long-term trends in wallet sizes.
+
+## [00:30] OnChain Data
+
+[00:17] holding various amounts of bitcoin so the number of wallets holding various amounts of bitcoin as a function of time to try to understand if there are any trends that are worthwhile to consider if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below now the reason i'm doing this is because i do think it would be beneficial
+
+[00:45] for viewers of this channel to also be exposed to on-chain data okay uh it is an important part of of the cryptocurrency asset class and up until now i haven't done the best job of communicating on-chain data that well we've talked about it some but but certainly we've left a lot to be desired so we're going to try to provide some periodic updates to various on-chain metrics all right
+
+[01:15] so and by the way all of this you can access through the premium list into the cryptoverse.com so what we're looking at here is the amount of unique bitcoin addresses that hold at least 0.001 bitcoin now before we get into this there are some caveats i should say to on-chain data theoretically speaking a lot of this stuff could be easily easily manipulated
+
+[01:43] okay so do consider that and and you guys know i don't say that lightly in terms of you know price manipulation because anytime the price goes down so many people yell out price manipulation if it's not hitting their hitting their price targets which i think is is ridiculous but there is some truth to the idea that on-chain analysis on-chain metrics could be subject to some type of manipulation if you think about it if someone bought one bitcoin
+
+[02:11] they could theoretically send one one thousandth of a Bitcoin to, you know, a thousand different wallets, and then it'll look like you have a thousand different people that just picked up 0.001 Bitcoin, when in fact it was one person sending it to a thousand different wallets. Now, I hope there's no one out there sending Bitcoin to a thousand different wallets. I hope they have a better use of their time than that. But you get the idea.
+
+[02:39] right there are going to be instances where what you see in the on-chain data might not be the most reliable but that doesn't mean we can't learn some things all right so the first thing we're going to look at here wallets the addresses that hold at least 0.001 bitcoin so this is not wallets that just hold 0.001 bitcoin it's wallets that hold point zero that hold at least at least 0.001 bitcoin they could also hold 100 bitcoin and they would still be included in this chart
+
+[03:09] all right what do you notice when you look at this chart well um i mean it's mostly up right uh you know i've i've a lot of on-chain analysts they always you know everything always looks so bullish right and when you look at these charts it's hard to hard to um fault them for right you just look at the chart it looks like wow i mean there's more and more more and more addresses that are holding at least a little bit of bitcoin so why shouldn't the price trend up with time and i mean
+
+## [03:45] Bitcoin Market Cycle
+
+[03:39] to be frank that's what the price does right the price of bitcoin does trend up with time through various boom and bust cycles but what i think is the most interesting on this chart specifically is the fact that in 2017 there was actually a fairly big drop off right here right after the peak okay and fairly soon after the peak you can see that the number of addresses holding at least uh one one thousandths of a bitcoin sharply declined from approximately
+
+[04:09] around 15 16 million or so uh or sorry not maybe around 14 million or so all the way back down to 11 to 12 million okay and then it took until the end of the bear market for it to start trending higher again okay so it took a full year during that time what do you notice though about this market cycle well
+
+[04:34] During this first local top that we had earlier in 2021, we had a slight drop off, right? A slight drop off. And then we sort of leveled off a little. Then we started going back up. So right now, I mean, I think if we were to zoom in, you would actually see it's going down very, very slightly. But in the grand scheme, this cycle saw a huge sell off in terms of
+
+[05:04] or at least a huge delta, a huge change between wallets holding at least 0.001 Bitcoin. So basically, a lot of people who had Bitcoin, even a very small amount of it, were probably just sending it and getting rid of it and then not thinking about it for a long time. I do think that as the years go on, more and more people are wising up to the idea that Bitcoin isn't just going to go to zero if it goes through...
+
+[05:29] a correction phase so more and more people are having the conviction that they should actually hold on to their bitcoin rather than sell it during a correction but you know and i understand i mean people people i think most people understand that prices can always go lower right they can always go lower but as long as you have the investment mentality of hey we're here for the long haul what happens tomorrow is completely irrelevant the fundamentals of bitcoin are the same today as they were at 69k therefore
+
+[05:58] just going to keep stacking sats right so this is what it looks like for 0.001 bitcoin but what if we change this can we learn something if we change the amount or the addresses that are holding a certain amount so what if we get rid of some of the noise of smaller wallets that are holding say only 0.001 bitcoin and say you know what what are the trends in wallets that are holding at least a hundredth of a bitcoin
+
+[06:28] okay and a hundredth of a bitcoin is a i mean it's a reasonable amount okay so the price of bitcoin is currently trading for around 41 42 000 so i mean a tenth of a bitcoin will be 4200 so for people to have a one one hundredth of a bitcoin they're having at least 400 worth of bitcoin okay so that could be you know that that's certainly
+
+[06:52] reduces the the footprint by having you know people who have only say forty dollars worth of bitcoin but to at least have a few hundred dollars and if you look at that chart this is what you get well what does this show well it shows an actually similar trend to what we saw uh on the last one namely that after the 2017 sell-off
+
+## [07:05] Bitcoin Participants
+
+[07:14] there was a huge drop back down and we didn't really get back into an uptrend slight uptrend during the bear market but we didn't really get into a a more solid uptrend that we've been on ever since until until we were until we put in the market cycle bottom what do you also notice participants market participants so far seem relatively unfazed by what's happened in 2021 and
+
+[07:43] The number of wallets that have at least one one hundredth of a Bitcoin, it's still growing. I mean, it's just simply still growing. And so maybe this shines some light on why on-chain analysts can, you know, continue to remain macro bullish. OK, I'm macro bullish, by the way. I'm definitely macro bullish. But I wanted to talk about this.
+
+[08:06] And so hopefully by going through some of this on-chain stuff, which we're going to do somewhat regularly now, we can improve the channel and also improve the content that you get to see on this channel. Let's continue on. What about one Bitcoin? Is there anything that we can learn by looking at one Bitcoin? So wallet's holding at least one Bitcoin. It looks a little bit different. Okay, this one looks a little bit different. One Bitcoin is not...
+
+[08:36] a negligible amount of money i mean you're talking about someone who's who's legitimately sitting on at least you know 42 000 or so of of bitcoin okay well what can we say well in 2013 we continue going higher one thing you should note when you think about this is that in 2013 it was a lot easier to purchase a bitcoin okay
+
+[09:04] in terms of an entire bitcoin because all you needed even at the peak was like a thousand bucks right um and then after the sell-off you know down here you only needed a couple hundred dollars to own one full bitcoin so it it wasn't nearly as difficult to own a bitcoin
+
+[09:22] right to own at least one bitcoin so we have to keep in the back of our our minds that as the price of bitcoin grows it is going to become harder and harder for people to own at least one bitcoin which does still seem like a realistic target for a lot of people now obviously not everyone but if you've been in the crypto space for a while and you've been investing for a few years and you're watching all coins you know potentially go up 10x at various phases
+
+[09:48] there's a reasonable chance that a lot of investors are either working towards getting to one Bitcoin or they have one Bitcoin. Or it might still be a long ways off. But you can still get there, theoretically speaking, assuming you have some good altcoin picks. They go up, you take profits back to Bitcoin. So what can we learn from this chart? Well, after 2017, we saw a bit of a sell-off.
+
+[10:16] and then we actually slightly trended up during the bear market to the same level that we were at during 2017 and then we saw another sell-off from the bear market bottom we increased and here you can see that there were people taking profits okay and and back during the the the january february march and april time frame
+
+[10:37] for for bitcoin i was actually also taking profits as i as i said many times at least on the premium list of course um but i also was pretty adamant on the public youtube channel that bitcoin was ahead of schedule we needed a pullback we needed very least a three to six month summer law before we could put in new all-time highs which more or less came to pass now right now obviously we've experienced yet another dip but we're still working through that to see where it takes us so what you'll notice though is that bitcoin during the first
+
+[11:07] local top phase the number of addresses holding at least one bitcoin pulled back significantly but during this one it hasn't pulled back not really we saw a slight pullback here just very very slight but then we're back at an uptrend
+
+[11:24] This uptrend over here started, the uptrend basically started when we were in the last few couple of weeks or so of the summer lull, right? You can see that's where the uptrend started. Not at the very bottom, but a few weeks beforehand. And if you look at the top wallet addresses, there are several hundred of them that were actually accumulating then, right? They were accumulating in the summer, okay? And so what you notice is that the first peak,
+
+[11:54] the first peak over here tons of profits were taken but the second peak not really a whole lot right not really weren't really that many profits taken up here not compared to the first one and the reason i'm saying that is just because you can see there hasn't really been you know a huge change here in the number of of wallets that are are holding at least one bitcoin so there are still a lot of people that have the conviction to hold now
+
+[12:21] Theoretically speaking, you can imagine a situation where if a thousand people hold one Bitcoin and they all decide to go sell their one Bitcoin to a thousand different people, then that one coin could change hands from a thousand people over here to a thousand people over there. And this is going to stay the same. But I do think, and by the way, I'm sort of learning this as I go along as well.
+
+[12:45] I do think that one way to look at this chart is to say, well, look, I mean, there's a pretty clear sell-off here during this first local top over here. There's a pretty clear sell-off in 2017. There hasn't really been a clear sell-off here at the second local top, okay? It really hasn't, okay? And it's actually still trending higher. So, I mean, what it shows to me is that people are still accumulating, all right? I mean, you know, it could be a number of things, right? It could be...
+
+[13:12] It could be some of the smaller wallets are capitulating and stronger hands are adding to their stacks. It could be that whales, some whales. I mean, we know there are some whales selling. There are some whales buying. So, you know, if one whale sells like a thousand Bitcoin and they sell it to a thousand different people, then, you know, you can go from having one wallet owning a thousand Bitcoin to having...
+
+## [13:43] Bitcoin Wallet Sizes
+
+[13:36] a thousand wallets only one bitcoin and then this this would go up right because the number of addresses holding that certain amount of cryptocurrency would go up now let's continue on let's look at 10 bitcoin does that tell us anything as we get into higher amounts it's going to become harder and harder because you know at this point to have 10 bitcoin you're talking about having over 400 000 worth okay so still there's there are definitely a lot of people in the asset class that that have that much money in crypto as you can see right i mean there's
+
+[14:05] there's there's legitimately 148 000 addresses or somewhere around that area currently maybe around a hud a little bit less than that 147 148 000 wallets addresses that hold at least 10 bitcoin think about that for a second like think about that like so 10 bitcoin is for you know about 41 or sorry 420 000 almost um and
+
+[14:35] there are 148 000 wallets that hold at least 10 bitcoin okay which is kind of crazy i mean that's like at least 10 bitcoin for 147 000 wallets then you're talking about you know 1.4 to 1.5 million bitcoin out of a total of 21 million are are held in these wallets which is kind of which is kind of crazy to think about
+
+[15:05] But are there any trends from this one that we can look at? Well, maybe slightly. But again, as the price of Bitcoin goes up, it's going to be harder and harder for people to have, you know, to get 10 Bitcoin. So it's not we're not really comparing the same types of things. But after the 2017 peak, you can see there was a nice sell off. And then it continued to more or less stay flat for a while. It sort of increased here at the at the market cycle bottom. And then during the April.
+
+[15:34] march or january february march and april a huge drop right a huge drop and the drop occurred before we got up there right i mean like the drop occurred around this level around the prior all-time high which kind of makes sense right there's probably a lot of people that said all right bitcoin's at 20k gonna be a lot of resistance here and maybe we go back down i even thought at the time that it would it would take a bit longer to break through 20k but we didn't right we we continue to move higher and
+
+[16:04] A lot of whales, you can see, a lot of wallets that held at least 10 Bitcoin sold off around the prior all-time high, right around here. And they continued selling off throughout the entire distribution phase, Wyckoff distribution phase up here, okay? In anticipation of what? What we said, the summer lull, right? The three to six month phase where we have to go down for a little bit. Since then, it's mostly been going sideways. It recently went up a little.
+
+[16:33] um when we first had this drop and now it's come back down a little but what you are you're not seeing the same type of sell-off that we saw back over here so what that shows me is that there are at least a decent number of wallets holding at least 10 bitcoin that are not filling you know the a strong desire to just sell off their stack and call it a day right so mostly flat after a huge sell-off earlier this year right
+
+## [17:00] Bitcoin 100
+
+[16:59] let's continue on a little bit let's look quickly at 100 bitcoin um which i mean at this point at this point you know you're getting into having having you know meeting at least four million dollars uh to have at least 100 bitcoin
+
+[17:13] and and i mean you can see that we basically in 2017 it was already going down and then since then it's just been continuing to to more or less go down and again part of the reason is because as the price of bitcoin goes up you're going to have fewer and fewer people that are willing to just throw four million dollars to accumulate 100 bitcoin um but i mean you know you can see that it did continue to decrease through the distribution phase very very slightly but actually um during the september dip it actually went up
+
+## [17:54] Bitcoin 1000
+
+[17:43] some okay and now since then it's actually come right back down to just below where it was but you can see that with 100 bitcoin it's mostly just been flat for for quite a long period of time continuing on we have a thousand bitcoin which does seem a little bit ridiculous because a lot of people aren't going to have i mean a thousand bitcoin is a lot a lot of bitcoin to own um are there any useful trends though 2017
+
+[18:10] we sold off going into 2017 so while it addresses holding a thousand bitcoin we're selling off already when bitcoin was at three thousand dollars and they continued to sell off throughout the peak and then once we got to the peak it went flat okay so basically what it shows is that there were a lot of people that probably acquired a position somewhere over here they started taking profits at around three thousand dollars they continued taking profits all the way up and
+
+[18:35] um and then of course the number of addresses holding at least 1000 bitcoin went down we went flat for the bear market and then we started trending up and what do you notice look at that it spiked seems really interesting doesn't it right it seems really interesting it spiked during this phase going into the distribution phase right one of the reasons i think that's interesting is because you you didn't really see major spike like that over here you do see that over here
+
+[19:10] Clearly what it says is some bigger fish are coming to the party, right? We've connected our lake that was once, you know, I mean, obviously that was not connected to the ocean where all the big fish are. We've connected that lake to the ocean. And now the ocean, which is full of much bigger fish than had really ever looked into the crypto asset class before, they've decided to get introduced to it. And they picked up a thousand Bitcoin.
+
+[19:39] right now could it be one wallet that's decided to you know if they had a hundred thousand bitcoin maybe they split it up into a hundred different wallets i mean could that be affecting it yeah it could right it could i mean it's not like it's not like there's that many addresses here i mean we're currently at around two thousand addresses holding around holding at least one thousand bitcoin um so uh but what you can see is that it spiked during this phase and then during the distribution phase it came right back down what's going on today though
+
+[20:10] it's just flat right it's just flat again nothing's going on and and i mean i wish i could say well what is it what does being flat mean in terms of this curve well i mean we were flat over here for a while and it led into an uptrend but we were also flat during the bear market which then didn't start an uptrend or the uptrend started right at the end of the of the bear market and then it just continued on after we had the final capitulation so i don't really know that there's a whole lot we can we can learn from this
+
+[20:39] It's just that there aren't a lot of wallets that hold at least 1,000 Bitcoin that are completely liquidating their positions or at least getting to the point where they no longer hold 1,000. Huge spike here. It's come back down since and it's just been going sideways. 10,000 Bitcoin. That's just going to be in a downtrend, right? I mean, it's going to be next to impossible for most places to have 10,000 Bitcoin. You can see there's only about...
+
+## [20:53] Bitcoin 10000
+
+[21:05] 85 addresses 90 addresses or so that have 10 000 bitcoin and it's basically you know it entered a pretty brutal downtrend starting starting in november of 2020 right when we getting close to when we passed the all-time high and a pretty brutal downtrend it was even going down as far into uh it actually went down all the way until until we got up to close to this second local top
+
+[21:33] Okay, so if I if I hover over that you kind of see where that where that crosses there So it's actually been in a local uptrend during during the drop here. So there are some people there are some some wallets accumulating 10,000 Bitcoin a hundred thousand Well, we went from 3,000 sorry, we went from three addresses holding At least a hundred thousand Bitcoin now we have
+
+[22:03] four addresses holding at least a hundred thousand bitcoin so if you are one of those addresses um then i i admire your conviction i certainly do uh and then finally one million bitcoin at least one million bitcoin right uh zero so at least one million bitcoin hopefully this has been useful to you guys i mean this is just me sort of exploring on-chain data it's certainly possible that i i've misinterpreted it if i have
+
+[22:33] tell me right tell me because i'm just exploring it for the first time uh like you guys are and um i mean i think this is is some interesting stuff and and i'll continue to follow it if you want access to these charts um again you can go to into the cryptoverse.com and sign up and no we also actually have the same type of analysis here
+
+[22:57] For Ethereum, Cardano, Polkadot, Chainlink, Algorand, Maker, Ripple, Tezos, Aave, Litecoin, Decentraland, Stellar, Uniswap, and Crypto.com coin. So just wanted to provide an insight into some on-chain analytics for Bitcoin and say, you know what? It's 2022. How are we going to make the channel better? One way we can make it better is to not only focus on long-term trends in the market and trying to mine data.
+
+[23:28] like data science we can also look at some on-chain data which can give us useful insights that perhaps we wouldn't have had before if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below we also do have the premium list at into the cryptoverse.com where you can find this chart as long as a lot of other charts okay and we are continuing to develop that and and grow that so thank you guys for tuning in subscribe click the bell icon to turn on notifications
+
+[23:58] See you next time. Bye.

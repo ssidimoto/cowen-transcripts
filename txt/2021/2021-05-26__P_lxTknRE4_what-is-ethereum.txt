@@ -1,0 +1,171 @@
+---
+video_id: _P_lxTknRE4
+title: "What Is Ethereum?"
+date: 2021-05-26
+url: https://www.youtube.com/watch?v=_P_lxTknRE4
+duration_s: 1785
+words: 4552
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "02:18 What is Ethereum"
+  - "10:44 Why use Ethereum"
+  - "15:06 Roadmap"
+  - "18:25 Sharding"
+  - "26:30 Ethereum Improvements"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about ethereum what is ethereum if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below
+
+[00:17] let's go ahead and jump in so a lot of times people enter cryptocurrency and they start buying random assets because they were shilled somewhere but a lot of times you don't necessarily know what it is you're buying and i see a lot of misinformation out there about ethereum and a general lack of understanding as to what it actually is and a not a great understanding of what is it trying to accomplish
+
+[00:45] And what is it not willing to sacrifice in order to accomplish those goals? So in this presentation, we're going to systematically go through what is Ethereum. Now, to start with, if I were to ask someone, some people might just say, well, it's a ticker that's up more today than it was a year ago. And hey, the price has increased over the last year, but that's not why we're here. Another person might say, well,
+
+[01:14] It's a chain that requires me to take out a second mortgage on my house to pay the transaction fees. And while the transaction fees can be high at times, I will grant you that, they are working on solutions that are not going to compromise decentralization. And that's what we're going to get to later in this presentation. And then finally, you might say, well, something about a flipping, the idea that one day maybe Ethereum will flip Bitcoin by market capitalization. But so far, that remains to be seen.
+
+[01:44] So these are general things that I see around about related to Ethereum. But let's actually dive in to what Ethereum actually is. Before we do that, I just want to mention contributors to this presentation. Me, of course. No one really cares about that. But Knox Lumen, he's got a Medium page. You can follow him here. And then Sudoku Q, you can follow them.
+
+## [02:18] What is Ethereum
+
+[02:08] on Reddit, and this is their username. So just a quick shout out to those people, and I will link that in the description below if you want to follow them. So what is Ethereum? What is it? Well, we know what it is is a Turing-complete virtual network that runs applications and stores information on a blockchain. A Turing-complete virtual network.
+
+[02:35] I guess that's a wrap. I'm glad we got that out of the way. I'll see you guys next time for some price discussion. All kidding aside, it just begs the question, of course, what is a Turing-complete virtual network? What is that? Well, to understand that, it just means that Ethereum has the ability to understand and implement any future agreement, even ones that have not been thought about yet. This is very important for Ethereum.
+
+[03:02] okay imagine if it were not turing complete and it could not handle future agreements that were not thought about then it would really limit its capabilities but because it is turing complete it has the ability to understand and implement any future agreement even ones that have not been thought about okay so turing completeness originated from a mathematician and computer scientist named alan turing and he created
+
+[03:29] essentially a machine that can run a program, or it can take a program, run that program, and then give an output. Now, if you've been to college or in high school or middle school, wherever, if you've taken a computer science course, basically most programming languages are Turing complete, meaning you come up with your code, you feed it into the program, you execute the code, it runs it, and then it gives you some type of output.
+
+[03:57] Hopefully a good output if you actually programmed it correctly. So we know that virtually all programming languages today are in fact Turing complete. If it were not Turing complete, it would not be successful in a lot of what it's trying to accomplish. And what that would be would be it would not be able to create a protocol used for smart contracts because a lot of these smart contracts, we still haven't thought about what they're going to be yet.
+
+[04:20] it would not be able to have decentralized autonomous organizations uh and decentralized applications so ethereum being touring complete allows it to go after these goals okay so that is what touring complete means so going back to what is ethereum again it's a touring complete virtual network that runs applications and stores information on a blockchain
+
+[04:51] There are two types of wallets or proofs of ownership for Ethereum, and they are private key accounts like Bitcoin and contract accounts, which you can use to read and write smart contract code. Ethereum's transactions have three important differences, okay? Those important differences are they can be created by a contract or an entity.
+
+[05:18] they contain data based on the specifications of the smart contract and finally the transactions can have responses by the recipient so these are three key differences of ethereum transactions and additionally contracts we know that can they can also be layered on top of other contracts and in order to complete these transactions on the ethereum network you have to use ether you have to use ether also known as gas
+
+[05:48] and again for it to go through it has to have a valid argument uh for instance a well-written smart contract and enough ether in your in your wallet uh from here okay we have the ethereum virtual machine now the ethereum virtual machine or evm again is a turing complete protocol which is used to understand
+
+[06:07] other types of protocols and code languages so you need some level of interoperability to make everything work so the evm again or the ethereum virtual machine stacks memorizes and stores data while accessing all information regarding transaction information as an output that's what it does so it stacks memorizes and stores all this data
+
+[06:34] A lot of you guys are familiar with Solidity, I'm sure, but it's Solidity and other programming languages are used on Ethereum and they're compiled through the Ethereum virtual machine. And when it executes code on a node, the blockchain documents its state.
+
+[06:52] a theorem's virtual machine and the solidity language is important for interoperability this is what i was mentioning earlier this is key you need some level of interoperability so that ethereum can seamlessly communicate with and understand other blockchains this is crucial to some degree
+
+[07:08] for you know for ethereum to have this level of interoperability okay now the architecture behind ethereum uh ethereum's blocks contain the previous state with its current state okay so because you know ethereum can essentially comprehend prior states by referencing previous blocks that point towards the current state unlike most blockchains ethereum has a multitude of clients that come together to form
+
+[07:38] a consensus okay and from here users can choose whatever clients they want and they can use you know they can they can choose whatever clients um uh to use or basically run on the ethereum network now researchers and client implementers write papers proposals and possible updates you may be wondering well you know what's really driving the development of ethereum it's from you and me it's from
+
+[08:05] anyone it's it's you know it's decentralized anyone can theoretically contribute um proposals people get together possible talk about possible updates and then they ultimately agree on protocol upgrades which finalize the specifications now i should say that after the specifications are locked the client implementers and build the upgrades into the various clients but it's different clients using different languages
+
+[08:33] while remaining interoperable this is key this is different than a lot of other blockchains because the client implementers are independent developer teams unrelated to the ethereum foundation the point here
+
+[08:47] is that it keeps the protocol development decentralized this is the key it keeps it decentralized this is different from many other chains which only have one client with one development team though in the case of bitcoin even though there's one client developer team is still decentralized but this is not generally true of most other blockchains okay so the key here
+
+[09:10] is decentralization bitcoin and ethereum are massively decentralized protocols and nothing else comes even close to them in terms of their level of decentralization this is a fact okay this is a fact and when we talk about gas fees and whatnot and why they're high the reason they're high is because ethereum is simply not willing to sacrifice
+
+[09:40] a level of decentralization.
+
+[09:42] to lower the gas fees. So it's a trade-off. So there are other blockchains where you might say, well, these are leaps and bounds ahead of Ethereum. A lot of them aren't. A lot of them aren't. Some of them are Ethereum clones or maybe they're not cloned from Ethereum now, but previously, and they just raised the gas limit. Now, the downside of raising the gas limit, again, is you make it more computationally intensive. Therefore, the average user is going to be less likely to be able to run a node. Therefore, it makes it more sense.
+
+[10:12] centralized so ethereum ethereum's goal is to accomplish these things accomplish
+
+[10:19] these goals that it has while remaining decentralized. And that's the reason why the fees have not come down is because they're simply not willing to sacrifice any level of decentralization to accomplish lower fees. They're on the cutting edge technology trying to figure out what are the best solutions and they're pushing ahead with those solutions and those are going to be implemented. And we're going to talk about those later in the presentation as well.
+
+## [10:44] Why use Ethereum
+
+[10:44] So, generally speaking, why would one want to use Ethereum? Well, again, it's decentralized. If you think about it, this is a reason why some of us are here. Of course, most people are here for the prices. I'm here for the prices. Not gonna lie.
+
+[10:58] a lot of the a lot of crypto it's all about decentralization now when it actually comes to making money people start to care less and less about decentralization and they just care about what's going to give them the highest return but in terms of decentralization that is one reason to use ethereum it's also censorship resistant cryptographically hard trustless trustless is important as we always say don't trust
+
+[11:25] verify there's no reason you need to trust anyone you don't need to trust a third party a centralized bank right it's trustless don't trust verify and permissionless those are some reasons why to use ethereum some other reasons include a lot of the applications being built on ethereum such as decentralized finance or defy this is one of the main catalysts of this market cycle i would say the top three
+
+[11:55] are probably institutional investors, decentralized finance, and non-fungible tokens. Those are probably the three biggest. There's obviously a lot of others that are probably close to it, or you might say that there's some that beat those three. But to me, decentralized finance, NFTs that have gotten really the attention of a lot of, you know,
+
+[12:17] Artists and whatnot with large followings and institutional investors are largely responsible for how well the cryptocurrency asset class has been doing. And DeFi, essentially, we're just talking about a collection of smart contracts to execute an end goal run by a collection of peer-to-peer permissionless networks. The benefits of DeFi, you have privacy, security, censorship, resistance, and trustlessness. And so...
+
+[12:44] hey it's great when you can take out a loan and you don't have to go to the bank to do it there's a lot of things you can do with defy you can you know there's liquidity pools um there's lending there's all sorts of things you can do with defy yield farming and and you just it makes it so much easier than having to worry about some centralized party so some advantages
+
+[13:05] Now, let's be honest, there's some downsides too. It's difficult to maintain, scalability issues, and the user experience leaves a lot to be desired. Also, if you're trusting smart contracts in general written by someone you don't know, you have to be somewhat cautious. So there are definitely limitations to decentralized finance that need to be overcome. But of course, this is a booming asset class and people are working towards overcoming them.
+
+[13:34] Beyond DeFi, we have things like ENS domains. So, you know, one application of this could be you take a wallet address and you turn it into an easy to understand domain to receive. Some people don't like dealing with these long addresses, these long strings of characters, but with ENS domains, you can just take a wallet address and turn it into an easy to understand domain in order to receive transactions. But...
+
+[14:00] ENS domains, they can also be used to access websites and protocols. And essentially, it's a decentralized alternative to the fairly centralized DNS the internet world uses today. Non-fungible tokens, which are essentially digital assets on the blockchain. In this most recent bull market, the main catalyst or the main area that was being explored with NFTs was in the digital art space.
+
+[14:27] I'm convinced that this space is going to extend beyond maybe into things like real estate and other asset classes that will make crypto even more desirable and blockchain and non fungible tokens. I think we've only scratched the surface as to as to the usefulness of NFTs. And then finally.
+
+[14:47] at least on this on this slide we have decentralized autonomous organizations also known as dals they're smart contracts that we can they can be used for things like long-term payments as a mortgage or monthly service they can also be involved in uh they're also used in things like prediction markets identity etc
+
+## [15:06] Roadmap
+
+[15:07] Now, let's actually get to the roadmap for Ethereum because, you know, everyone wants to talk about, well, there's a lot of issues. Ethereum has to get worked out. Let's talk about what are they doing, what's already been done, and what's coming up. So first of all, the roll-up-centric roadmap involves a transition to proof-of-stake. There's proof-of-stake, sharding, statelessness, roll-ups. And we know that the transition from proof-of-work to proof-of-stake, sometimes called ETH 2.0,
+
+[15:37] they're actually upgrades being built on the consensus layer before they're being moved over to the execution layer. There's no quick solution. And I shouldn't say here before being ported, I meant to remove that. There's no quick solution because developing computer code is easier than going back into the code and changing.
+
+[16:01] piecemeal various parts of it okay so it's a it's a long process it's cutting edge technology and i think we need to be patient now the goals of these upgrades are to improve decentralization network resilience security
+
+[16:16] make things more user friendly and longevity including dealing with things like quantum computing now the beacon chain which i believe was launched in december 2020 will essentially make the transition of ethereum from proof of work to proof of stake right now ethereum uses proof of work wherein miners are paid in ether for their work to secure and run transactions through the blockchain so this is proof of work
+
+[16:43] But Beacon Chain will implement staking on the Ethereum network, a model that uses Ethereum to run transactions and secure the network. Currently, Ethereum's proof-of-stake work is held on the consensus layer, whereas proof-of-stake work operates on the execution layer. But later this year, staking should be fully implemented.
+
+[17:09] Maybe early next year. We don't want to get it too ahead of ourselves because we know how timelines can change over the years. But theoretically speaking, later this year or maybe early next year, staking should be fully implemented. The consensus layer will be merged with the execution, negating the need for proof of work. So we know Bitcoin's proof of work. Ethereum's currently proof of work. This transition will make it so that Ethereum will be proof of stake.
+
+[17:36] So staked Ethereum run through a node will be paid out to Ethereum holders who, you know, who are running the transactions on the network. And again, note that the beacon chain was already implemented in December 2020. They just have not, it has not made the transition over, or it has not had Ethereum made the transition over from proof of work to proof of stake yet.
+
+[17:57] Now, proof of stake, we know Ethereum node operators basically just lock up their Ether to, I should say, their Ether to run transactions and secure the network. And proof of stake held on the consensus layer, layer to be merged with the executable layer, means that there will be no more miners. Okay, so there will be no more miners.
+
+## [18:25] Sharding
+
+[18:23] i know a lot of people are excited about this transition now sharding is something we really should talk about because after the after beacon chain data shards will be implemented okay they will be implemented and essentially data shards just store data and make it available they store it and they make it available they will not be placed on the execution layer but they will be used to accelerate roll-ups by feeding data to them
+
+[18:52] from the ethereum network now you might ask what roll ups are again we'll get to that in a minute but data shards are essentially being used to to accelerate roll ups so afterwards even if ethereum's network continues to be congested congested by the time sharding is implemented in its stateless form most people are already going to be using some type of roll up as an alternative to layer one solutions so roll ups are are basically a new type of blockchain that do not need consensus
+
+[19:22] or a permanent data layer their sole purpose is to execute transactions compress them bundle them up together and port them over onto the blockchain that they are attached to they are a sec they are effectively a second layer underneath the underlying chain while using its consensus mechanism and data so it's using the same consensus mechanism but they're effectively a second layer underneath
+
+[19:49] Currently, Ethereum is the best smart contract and layer one blockchain to run decentralized applications on. I'll say that again. Currently, Ethereum is the best smart contract and layer one blockchain to run decentralized applications or dApps on. Now that statement is going to be met with a lot of criticism. A lot of criticism.
+
+[20:14] But that is generally my thinking here. And that yes, the fees are high. They will not stay high forever. And if you're looking for a decentralized network, Ethereum, a decentralized network with all these different applications, Ethereum is the best option. It's the best option when you take everything into account. Now, if you prefer
+
+[20:41] lower gas fees, if you prefer really, you know, really quick transactions while, because Ethereum's sort of, Ethereum's continuing to make progress towards that, then that's fine. There's nothing wrong with that. You're just making a trade-off. And there's nothing wrong with making a trade-off as long as we recognize that it is a trade-off.
+
+[21:04] again it does not make other chains superior to ethereum because if ethereum wanted to it could easily accomplish what these other a lot of other chains are doing it just doesn't want to sacrifice some of what some of the other chains are doing because it doesn't want to sacrifice some level of decentralization it wants to remain as decentralized as it can so basically allowing anyone to run a node and it wants to do so
+
+[21:32] and and continue to solve the blockchain trilemma which again we'll show in a minute uh we also know that roll-ups have actually already been live they've been live since early 2020 loop ring was the first one um so we already know that it's proven and battle tested technology there's over here a dozen roll-ups and and more on the way okay so we know they work uh it's not like this thing where we have to wait to see if they work we already know they work and and um
+
+[22:01] They're already here, right? They're already here. They've already been providing thousands of transactions per second with dirt cheap gas. Many rollups like Loopring, DYDX, and ImmutableX, they already subsidize it to the end user in terms of zero gas a lot of times, okay? And that's how cheap it is. What's missing for Ethereum right now is a smart contract rollup, and those are coming starting with
+
+[22:31] Arbitrum later this week. Okay. Technically, optimistic Ethereum has been live since January 2021, but it's currently only synthetics on there. The Uniswap V3 is coming soon. So you can see all this development in the space. A lot of people are, you know, a lot of different...
+
+[22:51] teams and chains are sort of building with a theorem in mind and they're not competing with a theorem because they recognize that a theorem is not it's not going to be you know it's very very likely not going to be killed by any other chain it doesn't mean that other chains won't carve out their own niche but those chains very likely not compete directly um with theorem and what it's trying to do okay so
+
+[23:18] You can see the development in the space. The development's there. It's been there for a long time. Battle proven technology. We're still developing. We're still developing. So patience. Patience. Now, again, you might say, well, the fees are too damn high, Ben, and all this stuff is good, but if I have to take out a second mortgage on my house just to provide liquidity to a pool, then what's the point?
+
+[23:44] And so again, we have to say, well, why are they high? We look at the blockchain trilemma and we recognize that it's, you know, Ethereum is trying to solve decentralization, scalability, and security. And it's really hard to have all three at once without some levels of breakthrough in technology. And that's what Ethereum is trying to do. And it is doing. That's what it's doing. And it's been trying to do for a long time without sacrificing decentralization. Some chains sacrifice decentralization for security and scalability. The trilemma.
+
+[24:16] decentralization security and scalability it's hard to have all three there's a lot of there's a lot of research going on now to to try to try to make it so you you can be decentralized and you can be scalable and you can have a high level of security so roll-ups as i said they're you know it's the best contract in my opinion and layer one blockchain to run decentralized applications on
+
+[24:44] As they increase in popularity and implementation, we should see the Ethereum protocol decongest, essentially reducing cost while increasing transactions per second. So it's sort of like two things at once, reducing cost and increasing the transactions per second. Normally you would think that increasing it would increase the cost, but that's what it's effectively trying to do is reduce the cost while increasing the transactions per second.
+
+[25:11] There are only two rollups that are the most significant in the space so far, optimistic and zero knowledge proof. The main difference between optimistic rollups and zero knowledge proof lies in, or ZK rollups lies in their security. Most ZK rollups implemented today are public and in fact are not encrypted. They use ZK proofs for scalability rather than privacy.
+
+[25:36] They are used to ensure all data is 100% valid between roll-ups and N01. The main exception, again, is Aztec, which uses ZK tech for both scalability and privacy. Optimistic roll-ups, okay, so we mentioned optimistic roll-ups. They use fraud proofs instead of ZK or validity proofs to ensure correctness.
+
+[26:01] This is not necessarily the case with optimistic rollups, as they need some information or proof that the contract is there, what it does, and what it does to validate it. And I mean, regardless, we can expect cryptocurrency to adopt these solutions going forward as they are more effective L1 solutions. And as Ethereum is working towards becoming the default host settlement layer for rollups, I would say its future looks bright.
+
+## [26:30] Ethereum Improvements
+
+[26:31] So beyond Ethereum, beyond ETH 2.0, we also have the Ethereum Improvement Proposal number 1559. Note that it is not part of ETH 2.0, but it is a significant update coming relatively soon. It essentially changes the way Ethereum handles fees. Okay, it makes transaction fees stable, reduces transaction delays.
+
+[26:58] automates the fee bidding system and creates a positive feedback loop between network activity and the and the supply of eth now if you've done any transactions on ethereum anytime ever you'll know that the fees are chosen by the user and put on an auction and then people bid on these fees for the highest fees and those fees are sent through to the nodes and the validators with with with the update with this proposal there will be a base price
+
+[27:27] with an extra fee of plus or minus 50%, depending on how many transactions are being run at the time. And essentially, it means that peak times will have more transactions run on the chain while reducing fees. And it's expected that 75% of all transaction fees will be burned post the improvement proposal number 1559. The effects on the issuance rate
+
+[27:56] of the transition the transition from proof of work to proof of stake is substantial when it's fully implemented the issuance rate will drop from four and a half percent to a very modest point five to point eight percent depending on the number of validators and node operators including the proposal this means we could potentially see a deflationary monetary issuance rate on the ethereum network so
+
+[28:27] We have the issuance rate coming down to potentially being deflationary monetary issuance. Roll-ups. Of course, we have proof of stake coming. We have the proposal we just mentioned. We have DeFi. We have NFTs. We have DAOs. So many different things. So many different things coming for Ethereum. And some are already here. Some may say. Some.
+
+[29:00] may say it's potentially promising i think it is potentially promising these are the references if you guys you know if you guys want to want to want to check up on the work and and see where everything's coming from uh remember if you guys like the content definitely subscribe to the channel uh give the video a thumbs up check out the telegram channel which you can find a link to in the description below definitely subscribe let's go for 450 000 subscribers
+
+[29:29] Thank you guys for tuning in. I hope this presentation was useful in trying to better understand what Ethereum is, what are its current limitations, and what is it trying to do to overcome them. Subscribe. Thank you guys for tuning in, and I'll see you next time. Bye.

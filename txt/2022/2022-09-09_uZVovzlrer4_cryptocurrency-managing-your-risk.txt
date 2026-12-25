@@ -1,0 +1,107 @@
+---
+video_id: uZVovzlrer4
+title: "Cryptocurrency: Managing Your Risk"
+date: 2022-09-09
+url: https://www.youtube.com/watch?v=uZVovzlrer4
+duration_s: 929
+words: 2903
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:52 Risk adjusted returns"
+  - "05:18 How to minimize volatility"
+  - "08:11 Altcoins"
+  - "11:33 Portfolio weights"
+  - "13:46 Outro"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the cryptoverse. Today, we're going to talk about modern portfolio theory and how you can use it to understand your risk-adjusted returns in cryptocurrency. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out Into the Cryptoverse Premium at intothecryptoverse.com. Let's go ahead and jump in. So we've spoken about this topic on my channel.
+
+[00:28] quite a few times. We did it in the bull market. We did it in the bear market. And we'll continue to talk about it. I think it's an important topic. So we're going to talk about a few things here. We're going to talk about the Sharpe ratio. We're going to talk about the Sortino ratio. And we're going to talk about minimizing your overall volatility using Bitcoin and Ethereum in a portfolio. And then maybe we'll go a little degen and add an altcoin or something. But in general,
+
+## [00:52] Risk adjusted returns
+
+[00:54] The Sharpe ratio is a measure of your risk-adjusted returns, and it takes into account positive and negative volatility, and it punishes positive volatility. And you might not like that it punishes positive volatility, but it does. And there's a remedy to that, and that's the Sortino ratio, which we'll talk about afterwards. But if you're curious about these risk-adjusted returns, the idea...
+
+[01:20] is that there exists a portfolio that maximizes your risk-adjusted returns. And you might say, well, what are risk-adjusted returns? It's not always about your return. It's about your risk-adjusted return. So the amount of return you're getting per unit risk, okay? That's the idea that's important because volatility...
+
+[01:43] can affect people in different ways you know you might get you might get nervous about certain types of volatility it might make you want you want to sell so perhaps some people prefer less volatility rather than more volatility but if you run this simulation where you where you calculate out your expected return based on historical returns which is somewhat dubious to use historical returns in fact i think a lot of hedge funds
+
+[02:08] use their expected returns are not necessarily just based on historical returns or at all based on historical returns, but they could be projected returns based on a number of different factors. In this example, we're just looking at expected returns based on historical returns and your volatility. So for instance, if you wanted an expected return of 80% annually with a portfolio consisting of Bitcoin and ETH, then you would go to 80% and then you would scroll over, you would find the portfolio.
+
+[02:37] on here which would give you 80 expected return and it happens to be about 41 bitcoin 59 ether now what's interesting though is that you're not guaranteed an 80 return obviously i mean 2022 is a great example of that this is on average based on historical returns and you should also expect um
+
+[03:00] that it could easily be 80% and then you're sort of within one standard deviation is plus or minus 90, 92% or so. So there's a 68% probability within one standard deviation. There's a 68% probability that your return is somewhere between, let's just say 80% plus or minus 90% or something. It's like negative 10% up to 170%.
+
+[03:26] Again, I know that sounds like a wide range, but that's just what it is in crypto. I mean, some years are really good. Some years are really bad. You know, 2018 was really bad. 2022 has been really bad. 2014 was bad as well. And so on and so forth. And then some years are good, but they're not great, right? Like some years you might get, you know, like a 20% return. Well, it's great for, you know, for the stock market. But, you know, in crypto, some years maybe you get like a 20% return. And then the next year you might see a 200% return. And it sort of averages out.
+
+[03:55] in this situation the portfolio which maximizes your sharp ratio is 70 bitcoin 30 e now you might say well i don't want to punish positive volatility you know why punish something that is is giving you a higher return well there's the sortino ratio and it does not punish positive volatility interestingly enough though for the bitcoin and eth valuation
+
+[04:21] or the portfolios, it still turns out to be 70% Bitcoin, 30% ETH. Even if you don't punish negative volatility, it basically gives you the same thing, which I do find somewhat interesting. It's not the case for everything, for every portfolio combination. Now, let's suppose you don't care about maximizing your risk-adjusted returns. You say, well, I don't really care about that. What I want to do is I want to minimize my volatility.
+
+[04:49] Well, the way you could do that, theoretically, is in this situation between Bitcoin and ETH, it'd be 93% Bitcoin, 7% ETH. Okay, that would help you minimize your volatility if you wanted to do so. I mean, I'm not saying if you should do that or if you would want to do that. But if you said, you know what, I just can't stomach the volatility of crypto, I'd rather minimize my volatility with a portfolio of only Bitcoin and ETH, then it'd be 93% Bitcoin, 7% ETH. Now, some of you are probably like, well, you know, that's not enough Ethereum. That's not enough Ether.
+
+## [05:18] How to minimize volatility
+
+[05:18] then maybe you follow something different, right? Maybe you follow something different. This is if you just want to minimize your volatility. You might say, well, why is it not 0% ETH? I mean, if Ethereum is more volatile than Bitcoin, why would it not just be 100% Bitcoin? Well, you have to remember, it's not just the volatility of each individual asset. Some days...
+
+[05:35] you know having some ethereum having some ether maybe it cancels out some of the some of the volatility that bitcoin's getting so maybe there's a down day for bitcoin but perhaps it's up for ethereum so there are examples where having you know some you know some
+
+[05:49] slight amounts of other cryptocurrencies can actually improve or can actually help minimize your overall volatility. There's lessons to be learned, I suppose, by looking at the covariance matrix, which we have talked about. If you go back to 2019 on the channel, it's been quite a long time. But these are sort of lessons we've talked about in the past and in the prior bear markets in preparation for future bull markets and so on and so forth.
+
+[06:17] you might be sitting there thinking, well, I don't want to maximize my Sharpe ratio because maybe you want to take on more risk, okay? And you can do so at the expense of more volatility, right? You can theoretically try to chase a higher return, but it might lead to more volatility and it could be negative volatility.
+
+[06:38] okay so as you go up the efficient frontier this curve right here is called the efficient frontier you can see that the percentage of bitcoin goes down and the percentage of ethereum goes up and the reason for that is because to chase higher returns you generally need to have a more volatile asset
+
+[06:57] I mean, it's also correlated to Bitcoin. So if Bitcoin is doing well, then Ethereum can often do better than Bitcoin. But if Bitcoin is not doing well, then Ethereum can often underperform. Now, right now, Ethereum is actually doing fairly well because of the merge hype, right? It's actually doing fairly well. But from the all-time high, I do believe Ethereum has actually dropped more from its all-time high to its current low than Bitcoin did, right? I mean, if you think about it, like Bitcoin went from 69K down to 17.5.
+
+[07:27] know 4800 down to less than 900 so it actually dropped a little bit more than bitcoin and it's showing you that it can be more more volatile so the higher up on this curve you go then theoretically the more risk you're willing to take on and you're also willing you're trying to chase a higher return
+
+[07:43] at the expense of more volatility so there's there's no guarantee you'll achieve that return that you're looking for but you're hoping you do at least get it on average annually so some years it could be really bad um maybe worse than if you were a little bit more moderate but then maybe some years it's really good okay so i mean it really can can vary depending on on the year and so maybe you change your weights based on on whether you think we're in a bull market or a bear market or an accumulation phase whatever it might be
+
+## [08:11] Altcoins
+
+[08:11] Now, we can spice it up a little bit and add an altcoin. The only altcoins that I have included on this right now are XRP, Litecoin, Monero, Doge, and XLM. I'm going to be adding more in a few months. The reason why I've chosen these is because we actually have data for them. Not necessarily because I particularly like them. It's not because of that. It's just that we actually have data for them.
+
+[08:31] um going back more than just say like one market cycle really i mean really you need a couple cycles of data for this stuff to at all be useful and this stuff is used in the stock market but they have decades of data to to really plug into it oftentimes so you know if we were to look at for instance say litecoin and recalculate this then what you're going to see is that the portfolio which maximizes your risk-adjusted returns is
+
+[08:58] So unsurprisingly, still 70% Bitcoin, 30% ETH, 0.0% Litecoin. This is one of the things I've often said is that Litecoin doesn't really make a whole lot of sense if you're trying to maximize your risk adjusted returns. Now, surprisingly, to minimize your volatility, it actually does call for 3% Litecoin and 5% ETH and then 92% Bitcoin. But, you know, this is a fairly dubious portfolio to take on.
+
+[09:23] You know, just to minimize vault sold, especially when it shows you that it really has no place in a portfolio to maximize your risk adjust returns. And a lot of these on the efficient frontier are just simply going to have either zero or a very low amount of Litecoin, right? Where do you think about the inefficient frontier? Down here, look at how much Litecoin it is, like 44% Litecoin, 49%. And as you go further on the inefficient frontier, it gets more and more Litecoin. The reason is because Litecoin, it can go up in a bull market, but it's just not really...
+
+[09:53] it's not really worth it based on the returns of either asset. So like maybe Litecoin goes up, but Ethereum could go up quite a bit more than Litecoin. You know, for instance, if we were to just go, like if we were to just quickly go take a very brief look at the Litecoin Ether valuation, right? So we're going to go look at the Litecoin Ether valuation just to give you, you know, just to give you an idea of what I'm talking about. Like Litecoin USD can go up in a bull market, sure, but like the Litecoin Ether valuation just tends to bleed.
+
+[10:21] I mean, it just tends to bleed over the macro scale. And that's why you see that it's on the inefficient frontier part of it. Now, we can spice it up a little bit more and maybe add one that gives you something on here. Let's say Monero and see what that comes back as. So the portfolio that maximizes your Sharpe ratio with Bitcoin, ETH, and Monero is actually 67% Bitcoin, 29% ETH, and 4% Monero.
+
+[10:49] To maximize your Sortino, or sorry, this is your Sortino ratio, excuse me, this is your Sortino ratio is 6, 7, 29, and 4% Monero. And to maximize your Sharpe ratio, it's 63% Bitcoin, 27% ETH, and 10% Monero. So by not punishing negative volatility, you actually get less XMR, a little bit more ETH, and a little bit more Bitcoin.
+
+[11:13] So you see the point here? So you don't want to punish positive volatility. Maybe I said negative, but you don't want to punish positive volatility with the Sortino ratio. And if you're not punishing positive volatility, then it actually would say you should have more Bitcoin and more Ether and then less XMR. Okay, does that make sense?
+
+## [11:33] Portfolio weights
+
+[11:36] And then to minimize your overall volatility, you'd be looking at 92% Bitcoin, 5% ETH, and 3% Monero. So it's an interesting tool that you can use.
+
+[11:45] um to sort of navigate crypto and and sort of like figure out what portfolio weights do you want to be a lot of times people tell you know ask me like well what do i think about various portfolio weightings you know like well you know the whole rate my portfolio thing there isn't a right answer to this stuff you know and you'll see all these posts on reddit about rating portfolios and stuff remember there's no right answer to this stuff what's right for you might not be right for someone else um you know if you want to be heavy in one asset
+
+[12:12] it might work for a long time, and then it might not work for a long time. And you have to be okay with that. So again, remember, it's not about your return. It's about your risk adjusted return. And it ultimately comes down to what is the risk that you are willing to take, not what is the risk that someone else is willing to take. And as long as you can come to terms with the risk that you're willing to take, and you live by it, then you just sort of go through the cryptoverse with those portfolio weights that you're comfortable with. And you just wait.
+
+[12:40] right i mean a lot of the a lot of the big secrets to the cryptoverse are are just accumulating crypto when when the market's boring i mean i know we spent a lot of time talking about is the bottom in is it not in i mean at the end of the day it just
+
+[12:53] Like in 10 years, we're going to look at the back of these videos talking about is the bottom end or not. We're just going to laugh at it. It's not going to matter. So in the grand scheme of things, you need to figure out what portfolio weights make sense for you. Now, I get some common questions about this stuff. And you can see I'm actually looking at around 50,000 portfolio simulations. I'm only displaying 5,000 of the data points just for loading computational purposes.
+
+[13:20] But we're looking at 50,000 simulations. And I've had some people say, well, you know, what if you're not running enough simulations to actually get the right one? The simulations are just for aesthetics. We're using, you know, there's quadratic programming that goes into actually solving identically for the portfolio that does maximize these ratios that we're talking about. So I did want to provide that clarification. I did see some, I've seen some prior comments asking about that.
+
+## [13:46] Outro
+
+[13:46] And it's a fair comment. I mean, you know, like if you only ran 50,000 simulations, and it might beg the question, well, what if you ran 500,000 simulations? Would it actually find something better? You know, it's like if you're trying to say...
+
+[14:03] I mean, if you're an engineer or something and you want to find the minimum on a surface and you're sort of searching, maybe you're using a gradient type method or something like that, it really depends on...
+
+[14:18] I mean, it can depend on the exact approach that you take. Like sometimes you might get stuck in a local minimum or a local minima, but really there's a global one somewhere else. You just have to get out of that local one and get somewhere else. So that's the reason why that is an interesting question from a Monte Carlo perspective is because, yeah, like maybe you are leaving something.
+
+[14:37] untouched by not really scoping out certain portfolio weights. But again, you can use quadratic programming in that case to just simply solve for it. You don't have to leave yourself constantly guessing. And remember that the aesthetics on the chart are just more so that we can visualize things and kind of see how things trend. But to actually solve for this, you don't actually have to run the Monte Carlo simulation to solve for it.
+
+[15:03] Anyways, I hope you guys enjoy the content. Make sure you subscribe. If you're not subscribed, give the video a thumbs up. Also, check out Into the Cryptoverse Premium at intothecryptoverse.com. You'll get access to this stuff. There's a whole lot of other charts and whatnot, not only for crypto, but for the stock market as well. I've been building it a lot during the bear market, so hopefully it'll be a great tool for the next bull market. Anyways, thank you guys for tuning in. Subscribe, and I'll see you next time. Bye.

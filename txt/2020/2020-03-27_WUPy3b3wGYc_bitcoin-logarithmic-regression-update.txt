@@ -1,0 +1,88 @@
+---
+video_id: WUPy3b3wGYc
+title: "Bitcoin logarithmic regression update"
+date: 2020-03-27
+url: https://www.youtube.com/watch?v=WUPy3b3wGYc
+duration_s: 817
+words: 2300
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Bitcoin logarithmic update"
+  - "01:03 Current market position"
+  - "03:44 Risk and future projection"
+  - "05:54 Long term price targets"
+  - "09:35 Buying and selling strategy"
+---
+
+## [00:00] Bitcoin logarithmic update
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today we're just going to be looking at Bitcoin and doing an update on the logarithmic regression curve that was fit to non-bubble data. I still have not re-optimized it, so basically the red data points that you can see were what this curve was fit to, so excluding quote-unquote non-bubble data. So none of the data over here has been fit.
+
+[00:29] are used to fit this curve. And this curve is just of the form 10 raised to the power a times the log of x minus b. So if you guys like this content, please subscribe to the channel and also check out the Telegram channel here, which you can also find in the description below if you guys would like to talk about the charts or talk about a lot of other stuff.
+
+## [01:03] Current market position
+
+[00:55] Hopefully we'll get to 2,300 members soon. We're at like 2,250. So it's still growing. So if you want to be part of that growing community, then check it out. But one of the interesting things is when the price of Bitcoin was falling, I got a lot of questions about where it was on the log curve. And I haven't changed anything. Fortunately, it actually came straight down to the bottom of it. And then it's actually rebounded somewhat right back up to the center line.
+
+[01:23] And we've talked before about how in the last market cycle, we saw the price, you know, above that center line and below that primary regression curve, and it was below it during these accumulation phase. And during this accumulation phase, we were mainly above it or straight on it, but we really didn't go below it that much. Now we're below it.
+
+[01:50] Even if we're at, you know, similar prices as when we were above it because we're, you know, we're forward another year in time. And as we move forward in time, then the primary logarithmic regression band will continue creeping upwards. Now, obviously, it will be important to, you know, refit this at some point so that we can take into account later data. I haven't decided when I'm going to refit it.
+
+[02:18] Or, you know, maybe I'll just wait till another market cycle. But we'll refit it at some point because you have to remember that this will decay. If we had just fit this data over here, then as we've mentioned, the log curve would look something like that. And if we had fit it to just this data, then it would do something like this. And if it had been to just, you know, this data, this data, and then this data over here.
+
+[02:41] then it would continue going higher. So we want to keep refitting it. It doesn't mean that the model is not valid. It just means the exponential growth of Bitcoin is decaying. And we just want to get as accurate of a picture as possible. But for now, we have not updated it. We're looking at the fact that we are currently oscillating between the bottom of the band and the center line and historically buying in this region.
+
+[03:10] um has been has been a a good choice if you just have a two or three year time frame in the past it was actually you know just a six month time frame or one or two years we prescribe here to the lengthening cycle theory unless at least i do i know many of you don't but i do appreciate the fact that you listen to me anyways um so again with the lengthening cycle theory then you know we're we're i'm more or less expecting to stay in this band
+
+## [03:44] Risk and future projection
+
+[03:39] uh for the most you know for at least for the most part of of 2020 um and you know obviously i think a lot of people were caught off guard by this um i was too but it's also a reason we have the risk metric to identify these bubble phases and as well you don't even i mean in terms of trying to identify a speculative bubble you can just use this and you don't have to wait for an updated video i mean just go to
+
+[04:07] intothecryptocharts.com and i have a live version of this on the website so i think three of those charts are updated live but one of them is not the market cycle roi one is not updated live but the other ones are updated live so you can just go there and check it out and if you have trouble getting to it i need to i need to fix it but you should be able to access it if you just type in https colon slash slash www.intothecryptocharts.com
+
+[04:33] So just check that out if you want to see a live updated version of it so you can follow along even when I'm not making videos on it. But I will obviously make videos to continue showing where we are. So you can see we have popped up basically bouncing off the 200-week moving average.
+
+[04:51] which was essentially where the bottom of the band lined up, coming back up to the center line, which is around the 100-week moving average. So that's basically where it is. And we'll continue to follow this to identify potentially even better times to get into the market if it drops or identifying the emergence of some speculative bubble.
+
+[05:18] mania or something if that were to occur you know I don't know what's going to happen in the short term I tend to think that it's going to go up in the long term and if you look at say the annualized percentage growth of this logarithmic regression curve would expect it's about I think it's about 60% annually now that doesn't include speculative bubbles obviously so you know
+
+## [05:54] Long term price targets
+
+[05:43] bitcoin has had many of these bubbles and i imagine that it will have them in the future as well and you know if you follow this channel i think you'll be ready you'll be ready when that happens um if we look at the again the the percent difference between the the top and the primary regression band um you can see this is what it looks like so you you can basically see decreased um
+
+[06:10] uh distance between the the price and the log line as we as we march forward in time and this is also showing you how we're continuing to see diminishing returns because each time we go into a speculative bubble we don't go quite as far off this primary regression curve um and so i would expect something similar i i think the next bubble if we have one say in 2022 or 2023 i think it'll go higher than this above it um but it'll be lower than this one so you could imagine
+
+[06:40] Maybe something in this region or so. Here it is if you extend it out for a couple decades. And I've talked about this in terms of Bitcoin getting to a million dollars. I don't think it's anything we're going to see in the short term. Though I know a lot of people would like to think that. But what I envision happening is...
+
+[07:05] refitting this log curve as we go forward in time, if we didn't refit it, then ultimately I would expect the price to fall below the regression line. Because again, we said the exponential growth is decaying. So at some point, I do think we would drop below it. And eventually, maybe even this would be the top of a speculative bubble. And I do have another video that you can find in my videos that it basically talks about a...
+
+[07:33] what I would consider to be a realistic path to a $1 million Bitcoin sometime, you know, between maybe 2038 and 2040. Because I actually do think that that's probably three cycles from now. So I think our current cycle will ultimately get us, and this is obviously a bullish scenario in terms of Bitcoin continuing to remain on course.
+
+[08:00] Just based on the math behind the price, assuming there's not some black swan event or something that causes something that's not good in Bitcoin land, then I think the math would suggest that we would get to $100,000. Let me try to find a good spot for this. So I think we would get to $100,000 sometime out in maybe 2023 or so.
+
+[08:30] And then we would come back down probably, I would say, maybe getting up to $300,000 to $400,000. Again, if we stay on course with lengthening cycles and diminishing returns, to $300,000 or $400,000 maybe by 2030, 2031, something like that. And then getting to a million dollars, you know, almost a decade later. So that's kind of what I think.
+
+[08:58] I know many of you don't want to hear that, but we'll see what happens. We'll see what happens. So that's at least my outline for the price, assuming, obviously, a bullish scenario and that we continue our trend just based on math alone, not including any other fundamental factors. And yes, this obviously discounts the four-year cycle. I don't really believe in it. And it also assumes that at some point, which many of you have probably already realized, that
+
+## [09:35] Buying and selling strategy
+
+[09:28] we will have more than one having per cycle in the future. I do think that is the case. Many of you will disagree. Let's keep going. So I just wanted to show again the log-log curve, just so you get an idea. So this is having log on not only the y-axis, but also the time axis. So you can kind of see a little bit more clearly when we're in these bands.
+
+[09:54] But, yeah, you can see at the very end dropping down to the very bottom of it, and now we've recently popped back up some. So, again, historically, obviously, you know, this has historically been a great time to buy Bitcoin. Obviously, you know, buying at the 200-week moving average is typically the best. Turns out this cycle there was a wick down to the 300-week moving average. I, you know, I will say it now. I usually have buy orders set up at those.
+
+[10:21] In fact, I had a buy order set up at $5,500 a few weeks ago, and also one at the $300 week, and yeah, I was a little disappointed to see price go down below the $200 week in the short term, but then you can see we've actually since recovered. So, you know, typically I think the $200 week does work out fairly well, but if we do drop below it, $300 week I think is where you want to be looking. And if we do continue going up in price, then as we mentioned in a video a few days ago,
+
+[10:50] The 100-week is likely going to be an area to focus on, and that is around $7,100. The 20-week, which is what we need to get above before I would, for myself, consider diversifying some of the Bitcoin into altcoins, I think the price of Bitcoin needs to get above the 20-week, which is currently at around $7,900.
+
+[11:16] So we have a lot of milestones. Don't expect necessarily to tackle them in the next week. This could be something that we're kicking the can down the road for several months. But again, if your goal is to accumulate Bitcoin for the next cycle, then this does present a...
+
+[11:36] a somewhat unique opportunity to do so at reasonable prices. I mean, buying at $6,500 is certainly better than buying it at $10,500, which is what you would have been buying at a few weeks ago. So if you're looking at the macro scale and you can live with the downside in the short term, even a drop, you know, even a 50% drop or something, if you can deal with that, then, you know, I don't think that investors, you know, people that were buying in
+
+[12:05] you know, this region and then bought here and then bought here are kicking themselves because they didn't buy everything down here. So just accept that you will not get the bottom right, you will not get the top right. There's always going to be, you know, a price that's higher or lower, but if you're just, you know, getting into the market, you know, even during these times where there's a lot of fear,
+
+[12:32] In three years or so, you can look back and when people say, well, why were you buying Bitcoin then? We were basically on the edge of an economic recession globally because of the coronavirus. You're going to probably look like a genius to some people if, in fact, we do continue these cycles. And by that point, when the dumb money starts knocking on your door asking how they can buy Bitcoin, you are going to be selling to them, basically.
+
+[13:02] Now, that's your cue to start getting out if people start really asking you where they can buy Bitcoin. And again, we've talked about how you would get out. You would do it, hopefully, dynamically. Not that this is financial advice. This is just how I do it. But I do it dynamically. So at a lower risk level, I would sell less. But as the risk rises, I would sell more. So again, if you guys like the content, want to follow along.
+
+[13:29] Subscribe to the YouTube channel and also check out the Telegram channel, which you can find the link to in the description below. I will talk to you guys next time. Bye.

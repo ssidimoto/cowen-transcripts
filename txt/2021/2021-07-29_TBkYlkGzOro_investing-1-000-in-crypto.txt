@@ -1,0 +1,141 @@
+---
+video_id: TBkYlkGzOro
+title: "Investing $1,000 In Crypto?"
+date: 2021-07-29
+url: https://www.youtube.com/watch?v=TBkYlkGzOro
+duration_s: 1229
+words: 4026
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Investment strategy intro"
+  - "00:36 Modern portfolio theory"
+  - "02:14 Risks of micro caps"
+  - "03:46 Risk management"
+  - "05:26 The efficient frontier"
+  - "07:25 Portfolio optimization"
+  - "09:31 Litecoin analysis"
+  - "12:20 Bitcoin vs altcoins"
+  - "14:06 Risking for higher returns"
+  - "16:12 Opportunity costs"
+  - "17:37 Long-term outlook"
+  - "19:24 Conclusion"
+---
+
+## [00:00] Investment strategy intro
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about strategies for investing a thousand dollars or any amount into crypto if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the sale on the premium list which you can find a link to in the description below let's go ahead and jump in so if you're new to crypto or if you just feel like you've been uh navigating it without any strategy for however long you've been in it
+
+## [00:36] Modern portfolio theory
+
+[00:30] One useful tool that I think makes a lot of sense is modern portfolio theory. Now, modern portfolio theory has been around for decades. It's been used a lot for the stock market and that sort of stuff. There's, of course, there's criticisms against anything. But I think this is an interesting perspective into the market. So the question is, let's say you want to invest in the market. Where do you put the money? What do you weight it towards?
+
+[00:57] you see all sorts of people saying hey rate my portfolio and um and people will often give an answer the problem is that the answer is is is biased toward whatever that other person has in their own portfolio okay so if you know if you say you have a portfolio of a certain amount of coins and it doesn't match one of the coins that they have and they might say oh your portfolio is not that great because you don't have this other random micro cabinet so what if we just take a look at at you know
+
+[01:25] mainly bitcoin and ethereum and we're also just going to throw litecoin in there just to show you how some coins are really not worth your time uh again don't take it up with me take it up with the data if you are a litecoin enthusiast now the first thing we're going to do this is the first chart what are we plotting we're plotting the expected return the expected return as always is our historical return so it's based on historical returns annually then you have it versus volatility or risk if you will
+
+[01:54] it's color-coded by the sharp ratio okay so expected return versus volatility color-coded by the sharp ratio this is a combination of portfolios bitcoin ethereum and litecoin so you're probably looking at this and you're wondering like what the hell is going on you know you just have a random chart with a few a few dots on it well again this is where the brute force method comes into play because only analyzing 10 different portfolio wings of bitcoin ethereum and litecoin isn't going to give you anything that insightful
+
+## [02:14] Risks of micro caps
+
+[02:25] But what you could do is you could run 100 or 1,000 or 10,000 or 100,000. And then you start to see this shape take form. And you look at this and you say, well, what does this mean? What does this mean? Why does it form such an elegant bullet shape? Well, essentially what's going on is there exists...
+
+[02:54] a single portfolio out of all the portfolios that you can imagine portfolio weightings that you can imagine that based on historical data maximizes your risk adjusted returns it's not about your returns everyone's always so concerned about your you know your your identical return what people fail to take into account is your risk right you have to understand the risk you're taking because for every micro cap out there that does really well there's 10 more that went to zero
+
+[03:24] and it's easy to to look at the ones that do really well and say well if i had only put a lot of money into that single micro cap i could have made such and such well this is some degree that's survivorship bias okay for every one crypto that went up like crazy there's you know there's tons more that were rug pulled by you know anonymous developers or they had an issue in their in their code um so so keep that in mind it's all about the risk you take and the nice thing about this analysis is that
+
+## [03:46] Risk management
+
+[03:54] It's useful for everyone, right? It's useful for everyone. You can use it to understand portfolio weightings that you might be interested in depending on the risk that you are willing to take, okay? Not what your neighbor's willing to take, what I'm willing to take, what some troll on Reddit's willing to take. No, it's on what you're willing to take. The risk that someone in their early 20s would want to take on
+
+[04:20] probably far outweighs the risk that someone in their 60s would want to take on. The younger you are, you can essentially afford to take more risks because you have plenty of time to sort of continue investing and make it back. Because again, with investing, the main thing you need is time. Time is really what you need. But if you're older and you're looking to retire, you probably don't want to be playing around.
+
+[04:48] with you know a ton of your a ton of the money that you have saved for retirement so you don't want to take on nearly as many risks so where does that leave us well this is a modern portfolio theory the expected return versus volatility color-coded by the sharp ratio which is in fact your risk adjusted return so again it's per what is your return what is your expected return per unit risk that you're taking on
+
+## [05:26] The efficient frontier
+
+[05:13] And what you see is you see this nice shape. And the yellow dot represents the portfolio that would have maximized or that does maximize your risk adjusted returns. Okay. So what does this mean? Well, this up here is known as the efficient frontier. What it means is for a given volatility, for every volatility, you know, over here, discretized however you want to discretize it, there exists.
+
+[05:42] a single portfolio that maximizes your risk adjust returns now the yellow dot is the one that gives you the best bang for your buck okay but there are some people that say you know what i'm not interested in a 90 annual return i'm interested in 120 annual return what does that mean can you always expect 90 annually if you're if you're if your portfolio corresponds to this yellow dot no
+
+[06:11] it just means that on average that's what you would expect and for some people who think that might sound crazy i mean just go back and look at the math i mean this is what crypto does right i mean crypto generally goes up like crazy it corrects and then it goes up like crazy again so the expected returns are quite high but the downside is also quite high so again it's within one standard deviation you would expect your return to be 90 plus or minus say 68 okay so it varies
+
+[06:39] based on that because it's within one standard deviation so like um like 68 or whatever so there's still a 32 chance your portfolio returns do not fall within the 90 plus or minus 68 bounce which would be quite a quite a range in and of itself okay so like the lower bound on let's just say it's 90 70 the lower bound on that would be a 20 annual return the upper bound would be 160 annual return and so it should it should fall within 20
+
+[07:08] to 160 annual return to within one standard deviation or with like a um you know a 68 probability so then we have to look at this and say well what are all these you know like how do you what are the portfolio weights i mean all you're showing me so far is just you know lots of dots on a chart how does that help me well first let's actually talk about
+
+## [07:25] Portfolio optimization
+
+[07:35] the the actual method that we're using okay so this is the sharp ratio the rp is your return rf is the is is the risk um minus the risk free rate um and then sigma p is the standard deviation of the portfolio's excess return so what you're essentially doing is you're taking the excess return that you would have gotten between the risk and the risk free rate
+
+[07:59] and you are you're taking the the standard deviation of that excess return because you're assuming you know you could have gotten some return that was basically essentially theoretically risk-free okay so there's two main approaches you can take to this um and it's monte carlo brute force method or at least there's two main main approaches or quadratic programming okay so the the nice thing about monte carlo is that you know you should
+
+[08:25] converge to the correct solution as long as you run a sufficient number of of portfolio weights right so i mean if you run 10 you're probably not going to find it if you run 100 probably not if you keep running more and more then you're more likely to converge to whatever the optimal portfolio weights are the challenge is you just really never know if you were to if you were to run 100 more would you have found a better portfolio weight so that's where quadratic programming comes in where you can just essentially solve for it now there are some
+
+[08:54] nuances with convexity and whatnot i'm not going to get into that in this video because i imagine most people don't care about it but there are ways where you can just solve for the portfolio that does maximize your risk adjusted returns for a portfolio of whatever cryptocurrency your cryptocurrencies you're interested in
+
+[09:09] I know some of you are going to be like, well, why don't you run it for these other cryptocurrencies that just launched because they're going crazy? Well, you need a lot of data. You need a lot of data. Otherwise, if they haven't lived through the full bear market, if they haven't lived through a phase of the cycle where we just go down for a year or something, then you cannot really assume that the data in is going to give you anything useful. As they say, garbage in, garbage out. If you only feed in data for an altcoin that was in a bull market and then look at data for Bitcoin.
+
+## [09:31] Litecoin analysis
+
+[09:38] um at a very select moment in time you just don't really get great results you need to go back years and years and years also you can only go back as far as the youngest coin you're analyzing so if we're doing bitcoin ethereum and litecoin then the only we can only go as far back as where litecoin started back in 2015. so where does that bring us now well it brings us to the useful part of the video the sharp ratio
+
+[10:03] which again is what maximizes your risky jets returns for bitcoin ethereum and litecoin in order to maximize your your sharp ratio it will correspond to 65 bitcoin 35 35 ethereum and 0.0 percent litecoin now again anytime i make these videos and i've been making these videos for years all you know the
+
+[10:24] the the litecoin um holders like to say well yeah this isn't fair litecoin goes up blah blah blah yeah it does but again you know you look at look at bitcoin look at look at it right now right look at it right now bitcoin is 2x its prior all-time high okay 2x ethereum is not quite 2x right it's not quite but it's still doing relatively well what's like going to right i mean it's still between one to two hundred dollars
+
+[10:52] Prior all-time high of Litecoin was like 385. As I said back in 2019 and 2020 and in 2021, the opportunity cost of holding Litecoin is too damn high, right? I expect Litecoin will trend up with the market. I would fully expect it to trend up with the market with time. I would be surprised if it didn't break its prior all-time high again and then continue higher. Maybe go to $500, maybe $1,000 if we're lucky.
+
+[11:22] But, I should say if you are lucky, but every dollar you hold in Litecoin is a dollar you don't have in another project. And those projects that you don't have dollars in could be giving you much better returns than Litecoin. Again, this is expected returns based on historical returns. If all of a sudden Litecoin were to go to $20,000, then of course a lot of people are going to laugh and say you were wrong. And fine, right?
+
+[11:52] i could be wrong but i look at it and say well you know based on on litecoin's historical data it doesn't really seem to be the best the best candidate so the reason i'm including it in this analysis is so that you guys can see how this type of analysis could be useful for excluding certain coins from your portfolio figuring out you know what i'd rather have a dollar in ethereum than have it in litecoin okay because i expect a theorem to outperform like like coin
+
+## [12:20] Bitcoin vs altcoins
+
+[12:19] so then you look at this you say okay well that's what maximizes the sharp ratio and you're going to get an expected return maybe of of um just over 90 percent with a with an with a volatility of approximately like maybe like 68 or so but some of you are like wow you know this seems nice and all and you also might look at this and say you know a lot of people always say well bitcoin should be the max or the bitcoin should be the largest holding in your portfolio which is what i always say a lot of people don't really agree with that
+
+[12:47] but again you sort of see it when when the market goes down like it did for the last several months obviously the last week it's gone back up some but over the last three months most altcoins have bled against bitcoin by 30 to 60 percent so in the bull when we were super bullish back in you know january february march and april and early may a lot of newcomers were like well why would you hold bitcoin bitcoin never does anything right i mean so well it went 58k then 61k then 64k no one's going to get out of bed for three thousand dollar moves especially if they bought the top
+
+[13:15] But that's what I told you back then. I'm like, well, wait till the market goes down and then you're going to wish you had that Bitcoin. Now, the market's gone down and, you know, a lot of altcoins are holding up relatively okay, but their Bitcoin valuations have still bled. You should be valuing your portfolio in its Bitcoin valuation because by holding altcoins, you're taking on more risk. And if you're not getting a performance that at least matches Bitcoin, then you're basically taking on more risk and you're getting...
+
+[13:40] a worse performance so you want to have a portfolio on the efficient frontier if you have a portfolio that's on this on this end you're basically taking on the same risk that the people up here are taking on but your expected return is like 20 percent lower who wants to be that guy like who wants to be that person that that is taking on more risk but their expected return is is lower than the other people taking on the same amount of risk okay that doesn't really make a whole lot of sense but what you could say is well i want to be on the efficient frontier
+
+## [14:06] Risking for higher returns
+
+[14:09] But I don't want to be on here. I want to go after an expected return of say like, you know, 100% or something. So what we can do is we can go up volatility. So if you're going to go after a higher expected return, you're going to have more downside risk. And you'll see that if you go up to a volatility of 70%, which is a little bit higher than the one with the Sharpe ratio, it would correspond to 60-40.
+
+[14:30] 60 bitcoin 40 ethereum if you continue down 0.75 volatility you're looking at 48.52 so this is an example where ethereum would actually be a larger percentage of your portfolio if you want to come up here you keep going down 80 volatility you're going to see at 38.62 at 85 volatility you're looking at 29.71 90 volatility 21.78 one percent litecoin so
+
+[14:56] i was surprised to see this honestly but at 90 volatility with an annual or expected annual return of 110 there was one percent litecoin in there i don't know 95 one percent litecoin 13 bitcoin 86 ethereum 100 volatility six percent bitcoin 94 ethereum litecoin went back to zero and then let's go up to 103 which is basically the top
+
+[15:23] 1 bitcoin 98 ethereum 1 litecoin so what you see is that it sort of tells you what you already know like if you go heavier in ethereum you are hoping you get higher returns but it's also telling you that you're taking on more risk by doing that so yes you can go gamble with altcoins or maybe don't call it gambling i mean
+
+[15:41] You know, first of all, I don't consider a theme in altcoins. So I'm saying you can go invest in altcoins that you expect to give you higher returns. But the principle is that you can do that. You're taking on more risk by doing that. So just know that you're taking on more risk. A lot of people bought altcoins at the end of 2017, early 2018. It took years for many of them to get back to their prior alt-time highs. And most of those altcoins never even got close to the prior alt-time highs. Fortunately, a lot of the ones we covered do. But a lot of them never did.
+
+## [16:12] Opportunity costs
+
+[16:08] Okay, a lot of them never even came close to their prior off-time highs. So there is an opportunity cost of your money. And that doesn't just go with crypto. For every dollar you put in crypto, you're not putting it somewhere else. For every dollar you put in the stock market, you're not putting it somewhere else. For every dollar that goes into real estate, you're not putting it somewhere else. A lot of people talk about buying houses and buying real estate. Well, again, there's an opportunity cost in the down payment that you're using. Yeah, maybe you're not paying rent.
+
+[16:32] um and etc but there's an opportunity cost on the down payment like you know let's say you put like 30 grand down on a house or something there's still the opportunity cost on that had you put that 30 grand into the stock market or into crypto what would that 30 grand have done i'm not saying you shouldn't own a house right i'm not saying you shouldn't own a house i'm just saying you should consider it as an opportunity cost it's not all about do you have to pay rent or do you not have to pay rent
+
+[16:56] It's about what's the opportunity cost on you not paying rent. If you rent, it does give you some flexibility. You can move. You don't have to pay for repairs. You don't have to give a down payment on the house. If you don't get 20%, you don't have to pay PMI. There's a lot of advantages to renting. There's also a lot of advantages to owning your house, right? I mean, you're building equity. You don't have to worry about the landlord kicking you out. You can do whatever you want to to the house. You don't have to get anyone's permission.
+
+## [17:37] Long-term outlook
+
+[17:23] um there's you know there's some security and just simply owning your own house maybe you want to rent out your house and you could get income so there's advantages and disadvantages there's opportunity costs to everything right to everything so we're specifically talking about it with regards to crypto for every dollar into litecoin is not a dollar into ethereum for every dollar into ethereum is not a dollar into bitcoin bitcoin is the safer play bitcoin will have less downside risk
+
+[17:51] but it will also give you less upside potential. What this shows is that the risk you would be taking on if you bought Litecoin is probably not worth it, right? I mean, like, honestly, there's a decent, what this shows is there's a decent chance that it's just not worth the risk, right? You'd be better off just putting it into Bitcoin, okay? Remember, it wasn't that long ago that Bitcoin was trading at $3,100.
+
+[18:20] Now it's trading at $40,000. At the same time, Litecoin was at like 20 bucks or so. And now it's gone up. Bitcoin has actually been performing really, really well, even against an altcoin, Litecoin. So Bitcoin, we know, at least if we're going to be deterministic about anything, which we probably shouldn't be, but if we are, Bitcoin is going to stick around. We can't say the same thing for any other crypto. If I were to have to say the same thing about another one, I would just say Ethereum. After that, my third one would sure as hell not be Litecoin.
+
+[18:49] so bitcoin and ethereum those two i think are absolute musts in a portfolio if you're new to crypto i always think i mean it's not financial advice i don't think you should start with anything other than bitcoin after you have some bitcoin i would personally go to ethereum after that i would explore all coins i would not include light coin right i'm using this to show you why
+
+[19:09] i would not include light coin because there's plenty of other coins that given the risk you're taking on would give you would give you a better a better theoretical return based on historical returns hopefully that makes sense okay so
+
+## [19:24] Conclusion
+
+[19:25] we've covered modern portfolio theory we've looked at the efficient frontier we've looked at the shark ratio you want to be on the efficient frontier you want to have a portfolio that that has you know a decent weighting of bitcoin in it so it protects you against the downside risk when things get bearish like they have been for the last few months obviously things go bullish again you might say well you want less bitcoin well no bitcoin can go on a crazy run remember what bitcoin did in october november and december and early january before any other coin did anything more or less
+
+[19:49] don't forget that when bitcoin goes to six figures you'll want to be there for you want to have a position in it you don't want to miss out on that i don't know if it's going to happen now six months from now whenever whenever it happens you don't want to miss out on it if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below remember we do have a sale on the premium list we have no ads here we have no affiliate links my words are not paid for no adsense no paid promotions nothing
+
+[20:15] If you want to support the channel, check out the premium list. We have a sale on it now. You can find a link to that in the description below. You'll know how I'm navigating these markets. Thank you guys for tuning in. Subscribe. Click the bell icon to turn on your notifications. And I will see you next time. Bye.

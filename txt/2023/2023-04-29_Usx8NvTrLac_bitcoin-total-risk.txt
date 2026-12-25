@@ -1,0 +1,87 @@
+---
+video_id: Usx8NvTrLac
+title: "Bitcoin: Total Risk"
+date: 2023-04-29
+url: https://www.youtube.com/watch?v=Usx8NvTrLac
+duration_s: 735
+words: 2302
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Defining the total risk metric"
+  - "00:47 Components of the risk index"
+  - "02:27 Analyzing current risk levels"
+  - "04:40 Historical context and outlook"
+  - "07:56 Investment strategy in crypto"
+  - "10:09 Bitcoin vs altcoins outlook"
+---
+
+## [00:00] Defining the total risk metric
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and we're going to be looking at the total risk which includes the price risk the on-chain risk and the social risk if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the sale on into the cryptoverse premium at intothecryptoverse.com that sale of course is ending at the end of the month let's go ahead and jump in so
+
+[00:29] the last three videos that we did were on the price risk the on-chain risk and the social risk and hopefully i've done a decent job of explaining all three of them but the point is to combine all three of them into a single risk metric to sort of rule them all if you will and you can see that this risk metric includes the price the on-chain data
+
+## [00:47] Components of the risk index
+
+[00:57] and the social data so if you're unfamiliar with what these with what what each one incorporates the price risk includes the the legacy risk metric for bitcoin that we've had since 2019 the total market cap risk for the entire asset class
+
+[01:10] logarithmic regression for bitcoin total cryptocurrency market cap regression the corridor that i've previously used on the channel the fear and greed index the on-chain risk includes the mvrv z score the peel multiple the mvrv score the minor cap to thermo cap ratio the transaction fees the market cap to thermo cap ratio and the terminal price and the social risk includes youtube subs youtube views twitter analysts twitter exchanges and twitter layer one followers all right so if you put
+
+[01:40] all of them on the chart price risk on chain risk and social risk this is what it looks like now the social risk only becomes a thing here in 2016 because you know there wasn't really a whole lot of people talking about crypto uh you know in in the early days i mean there were a few people but not really a lot to really gauge what the traffic was in any meaningful way but these are the three different
+
+[02:08] three different risk metrics. And if you just look at, say, the last couple of cycles, they tend to track each other fairly closely, although it is certainly not exact, right? So then the purpose is then to combine all three of them into a single risk metric. And if you do that, this is what you get, right? So the idea is that it goes from zero to one and low risk is, you know,
+
+## [02:27] Analyzing current risk levels
+
+[02:35] near zero high risk is near one and the idea is to dca into bitcoin at low risk and to dca out of bitcoin at high risk uh theoretically you would do it dynamically where you know if it reaches some of the lower risk levels then or at least if it if it reaches some of the the higher risk levels but the lower part of them if you sell it would only be a smaller amount theoretically and the higher up you go
+
+[03:02] then the more theoretically you would sell. I mean, you could see that in 2019, this risk metric made it all the way up to around 0.5 risk before doing a U-turn and coming back down. And in 2015, we sort of just kind of hung out in the 0.1 to 0.2 risk band.
+
+[03:20] uh for for basically the entire year except at the very end of the year where we went up to around 0.3 risk or so now right now the total indicator risk for bitcoin is sitting at approximately 0.286 now one of the reasons it's so low is because the social risk is so low and i've shown this on the channel there's not a whole lot of people interested in crypto right now
+
+[03:44] There just isn't. We've seen views go down. We've seen subscribers go down. A lot of the larger channels are having difficulty finding new subscribers. Not that they're not finding any, but it just looks night and day compared to what it used to be. And so the social risk is one of the reasons it's still so low. If you turn the social risk off, it looks like this. Now, if you turn it off, you can still see it didn't go quite as low.
+
+[04:12] as it previously has at least not at this point um but you can also see that in last cycle going into that very brief recession that we had in 2020 we did come back down into that lower risk band but it took until you know march of 2020 approximately two months before the bitcoin having now the next bitcoin having is i i believe going to be about a year from now right so we still have plenty of time before the next having gets here
+
+## [04:40] Historical context and outlook
+
+[04:40] You know, plenty of stuff can happen. I mean, you can see in 2019, we rallied until June and then we came back down. In 2015, it was sort of a three-month rally and then a three-month fade and then a three-month rally and then a three-month fade where basically, or maybe reverse that, but basically it was just sort of, you know, both sides sort of flipping who gets wrecked for the entirety of the year. In 2019, it was just six months straight.
+
+[05:06] of of the bears getting wrecked and then six months straight more or less of the bulls getting wrecked and so that's typically what we see in pre-halving years right you just get
+
+[05:16] You get both sides sufficiently wrecked before going into the halving year, which is typically when we go back up to the higher risk bands, like the 0.8, 0.91 risk band, either in the halving year or say the year after the halving year, right? The post halving year. That's what we historically have seen. And I'm still operating on that general assumption. You could also turn off the on-chain risk and just include price and social risk and kind of see what that looks like if you look at it like that.
+
+[05:45] um you can see where we currently are it's 0.267 and if you just care about the on chain and the social risk and don't care about the price risk then the risk will be 0.260 this is an interesting way to sort of create a risk metric and one of the interesting things about it if there's a certain indicator you don't think should provide as much weight or you think one should provide more weight than the others you can actually play around with that right like you can say all right well you know maybe the the um
+
+[06:11] transaction fees shouldn't play as much of a role in the risk metric that you want to use. So you could lower that down to say 0.5 risk and see how it might affect the total risk chart. Now, any individual metric isn't going to make a huge difference just because it's an average of all of them. But I mean, you know, again, if you turn all of these on, I mean, you can see how the risk metric does subtly shift, right? And if you turn all of them on that we have on here, this is what it currently looks like. So
+
+[06:41] hopefully these videos are useful we can also color code this stuff to see what it looks like right here as well um let me go back to sort of the the default setting that we have it on if you have it if you if you look at it like this with all three price on chain and social this is what it looks like right so you go from high risk to low risk and back and forth and and back and forth and i mean right now so far this looks somewhat similar to to 2019.
+
+[07:07] um really not that dissimilar from what we saw back in 2019 where we rallied for a few months mainly the rally back in 2019 it started in um we started gearing up for it in in the early part of the year but we broke above the 20-week sma in april and then we rallied from like april may and june and then we spent the second half of the year fading that rally this time we broke above the 20-week sma i believe either i think it was in january um and then since then we've had so basically january february march and april
+
+[07:36] And now we'll see if, you know, we'll see if Bitcoin can push up again in May. We put out a video not too long ago talking about, you know, is the move in April, mid-April sort of the final one or will it push up, you know, again to a slightly higher price, kind of like 2019 did in May? We will, of course, wait to find out. But the point is, is with the risk metrics, right? No one knows exactly what the market's going to do on any given day. So the idea is to...
+
+## [07:56] Investment strategy in crypto
+
+[08:04] Just follow a strategy and stick to it no matter what. Right. That's the idea in terms of navigating the cryptoverse rather than concerning yourself too much with what's going on in the news and the headlines. Just finding a strategy, sticking to it no matter what, DC-ing in at low risk levels, DC-ing out at high risk levels and so on and so forth. Right. Now, I will say, I mean, you know, I've said this many times. Right. This applies to Bitcoin.
+
+[08:32] You know, and I will reiterate that DCAing into the altcoin market at this phase, while it can lead to making some money, a lot of altcoins won't recover in the ways that a lot of people think they will. It doesn't mean they can't go up if Bitcoin USD goes up, but a lot of them will likely just put in new lows regardless later this year and early next year.
+
+[08:54] right that's reality and and so for me personally you know i i will remind people uh i know i know a lot of people don't like this reminder but i i when i when i talk about this stuff i'm referring to bitcoin right bitcoin is is essentially the only cryptocurrency i've bought in in in 16 months i haven't bought any other cryptocurrency um
+
+[09:18] Really, since the end of 2021, mainly because I think that the Bitcoin dominance is heading higher. And so the argument, of course, is, well, if you're going to buy something, why wouldn't you buy the thing that you think is going to be increasing in dominance over everything else? Right. That's the general idea. And the dominance theory, remember, is that it should go up no matter what. Right. No matter if Bitcoin USD goes up.
+
+[09:44] Or if Bitcoin USD goes down, which I think it'll do both of those, of course, this year, the pre-halving years, we normally get everyone wrecked, both the bears and the bulls. You know, we say that time and time again. And I think people then act surprised if the price goes up. Well, it's like, well, we said the bears are going to get wrecked. We're also going to say the bulls are going to get wrecked. By the end of the year, everyone's sufficiently wrecked. And then we go into our halving year. So again, the DCA stuff.
+
+## [10:09] Bitcoin vs altcoins outlook
+
+[10:13] at this phase of the cycle typically favors bitcoin right and even late last year and even in the summer of 2022 you know we were at relatively low risk levels but as you get later on into the pre-halving year like say q3 q4 and maybe early early in the halving year then the altcoins can start to make some sense
+
+[10:36] if they've really devalued on their Bitcoin pairs sufficiently. Typically, that doesn't really occur until the end of the third quarter. So until we really get to the end of the third quarter, I'm still going to be in the camp that Bitcoin dominance should continue much higher to the dismay of the altcoin market and to the dismay of altcoin Bitcoin valuations and so on and so forth.
+
+[11:05] That's where I stand on crypto. Bitcoin dominance should continue to go up no matter the direction of Bitcoin USD. We'll see what Bitcoin does here over the next few weeks as we go into the summer months. And of course, the risk levels will respond in kind. Again, right now, the total indicator risk for Bitcoin is 0.287. Still relatively low. If you turn off the social risk, it's at 0.333.
+
+[11:31] So slightly higher if you turn off the social risk. The social risk is turning down, actually. So I imagine that will help suppress the risk level for some time to come. If you guys like the content, make sure you subscribe to the channel. Give the video a thumbs up. And also check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com. I also want to mention one more thing. I will be going to... I don't really go to that many conferences, but I will be going to Bitcoin Miami. And if you want to...
+
+[12:00] I'll probably be doing like a meet and greet at some point. So if you want to go to that, feel free and I will send out more information later on the meet and greet. Anyways, that'll wrap it up. Thank you guys for tuning in. I'll see you next time. Bye.

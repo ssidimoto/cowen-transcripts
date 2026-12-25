@@ -1,0 +1,644 @@
+---
+video_id: x1LvKmW_lXk
+title: "A Bitcoin Discussion With Michael Saylor"
+date: 2021-06-30
+url: https://www.youtube.com/watch?v=x1LvKmW_lXk
+duration_s: 8038
+words: 20938
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro."
+  - "00:30 Why do you like BTC and why do you see a future for it?"
+  - "20:10 Portfolio diversity, volatility and how to decide what to allocate towards BTC."
+  - "46:40 Duration of investment."
+  - "49:45 Diversification."
+  - "1:04:20 Opinion on ETH as an investment."
+  - "1:17:50 Main regulation risk in BTC."
+  - "1:26:15 Process of buying BTC as an institution."
+  - "1:30:45 Where do you see your career in the next 10 years?"
+  - "1:36:20 Speculation and modeling."
+  - "1:45:55 Last words. (Debt, financial literacy and more)"
+---
+
+## [00:00] Intro.
+
+[00:01] Hey, everyone, and thanks for jumping back into the cryptoverse. Today, we have Michael Saylor on the show. We're going to be discussing Bitcoin primarily. We might touch on some other cryptocurrencies. We're going to be going over general investment strategies, portfolio theory. Michael is the CEO of MicroStrategy. He's been really paving the way for institutions to come into Bitcoin for a long time now. Michael, it's great to have you on the show. I really appreciate you being here.
+
+## [00:30] Why do you like BTC and why do you see a future for it?
+
+[00:30] Yeah, thank you. So, you know, I think most people are very familiar with your stance on Bitcoin, but could you give us just maybe like a brief sort of discussion or insight into what you view Bitcoin as and why you're sort of investing in it and why you see it as the future of monetary policy or something?
+
+[00:58] I think that the most important point is that this is a technology investment. It's a technology theme. If you look at the most successful investments of the past 10 years, Facebook started from nothing and it dematerialized human relationships. It was a social network and that meant that they channeled social energy onto a digital network for a billion plus people and it's worth a trillion dollars a day.
+
+[01:29] So Apple is a mobile network. What they did is they dematerialized mobile devices. They dematerialized your communications, your cameras, your videos, your documents, and it's worth a couple trillion dollars. And Google is a trillion dollar business because it dematerialized information network, search network. So what's the theme with all these things?
+
+[02:01] I want to give music to five billion people. I have to suck the music out of the CD, the record, the phonograph, the Steinway piano, the orchestra. And if I do that, I can give you a catalog of 50 million songs that cost $15 a month for the family plan. And for $3 a month, you can give infinite music to everybody on earth.
+
+[02:25] And if I want to give everybody infinite free education to 5 billion people, I have to suck the information out of the books, out of the libraries, out of MIT, out of Harvard. And I do that with iBooks and YouTube. And so that's digital education. The other is digital music. Bitcoin is digital property.
+
+[02:55] houses and bars of gold and silver and bonds and stocks and collectibles and anything else that we monetized in the world. And, you know, if I have a billion dollars and I want to put it in gold money, I have 30,000 pounds of gold. And if I want to move 30,000 pounds of gold from New York to Tokyo, it's $5 million and it takes three months.
+
+[03:25] And it's pretty obvious that if you leave all the money in the gold, you can't program it to be a million times faster and smarter, and you can't move it at the speed of light. So we have to dematerialize things to make progress in the 21st century. All of the trillion-dollar networks all dematerialized something, you know, Google, Apple.
+
+[03:51] Amazon dematerialized every retail storefront. If you basically obliterated every retail store and you put it into software and put it in the palm of a billion people's hands, right? I'm not saying they obliterated the stuff they ship, but they obliterated the retail distribution channel. So Bitcoin is digital property. Here's the big idea. I want to give joy to 5 billion people. I give them digital music. I want to give...
+
+[04:18] education and information to 5 billion people. I give them digital books and I give them digital video. I want to give wealth to 5 billion people. I give them digital property. The future of the world is 5 billion people. They're already there, right? There's 5 or 6 billion mobile phones running Android or iOS.
+
+[04:41] How do the 6 billion people with mobile phones carry around $387 worth of property for the next 100 years? Right? I can't ship them gold. If I shipped one ounce of gold to everybody on earth, that's all the gold. But try to take $387 worth of gold possession. It's a 40% markup. It takes you six weeks. If you want to sell it, it's a 30% markdown. You can't program it. You can't carry it on your iPhone.
+
+[05:12] It's illegal to ship it. It's not going to work. Okay, so what's the hope for 5 billion working class people to own property? If I can't hold gold, land? How do you buy $387 worth of land? Good luck with that, right? It's six months to buy and sell land. You've got a real estate broker. How are you going to break up $387 worth of land in Kansas? And is that the land you want? Or buy $387 worth of land in New York City. Good luck with that.
+
+[05:41] Even if you could buy property as real estate, you've got property tax. So if you own a million dollars of property in Florida, it's 2% property tax. In 30 years, you're losing your property. So property taxes and property restrictions and the fact that land is heavy impairs the value of property.
+
+[06:05] Gold is impaired. I famously did a gold debate. It's been seen by a million people. I give you a million reasons why gold is defective. Gold miners keep dumping gold on the market. They inflate the gold supply by 2% a year. 85% of the monetary value of gold is destroyed over the course of 70 to 90 years. And in 95% of the cases, the government or a hostel seizes your gold and kills you, or they just steal the gold. So gold doesn't work.
+
+[06:33] Property doesn't work. So where are you going to store your monetary energy and property? Your next thing is bonds. All bonds have a negative real yield. If you're holding sovereign debt that yields 2% interest and the monetary inflation rate is 7%, over the course of 100 years, your money is zero. Cash, the U.S. dollar lost 99% of its value over 100 years. You can't hold monetary energy and cash. That's the winner. The U.S. dollar is the winner.
+
+[07:03] Every other currency lost more. If you had your money in Zimbabwe or Lebanese or Syrian or Iranian or Argentine or Brazilian or Venezuelan or Russian or Japanese, if you had it in German currency, you lost your money three times in the last 100 years. So cash doesn't work. Gold doesn't work. Land doesn't work. Now you're down to equity. Okay, give me a company you can hold for 100 years. Right? Where?
+
+[07:31] Okay, so what's the best equity in the world? Big tech. NASDAQ has performed the best. I made a lot of money, I mean, holding Apple, Amazon, Facebook, Google. They're up by a factor of 10 to 20, right? On the other hand, Apple's a monopoly. There's an antitrust issue. Google is a monopoly. There are antitrust issues. Facebook has antitrust issues. They've all got...
+
+[07:58] They've all got the risk of income tax. They've all got employees, employment tax. Amazon wants to be unionized. There's unionization risk. They've all got CEOs. They've all got products. They've all got execution risk. They've all got competitors. So what if I wanted to take all the big tech companies and get rid of the CEO, the board of directors, the product risk?
+
+[08:23] And the tax risk and the employment risk. What would you have left? Bitcoin. Bitcoin is big tech without the company part, without the product risk part. It's just a big tech network. It's more global. And the product is simple. It couldn't be a simpler product. I have a Bitcoin. Well, what's the plan for next year? A Bitcoin. What's the plan for 100 years? A Bitcoin. Well, what if you don't change it?
+
+[08:52] I don't want to change it. You don't want to change it. What is it? It's a creature in cyberspace. It's like plankton. I've created the elemental container to hold monetary energy. What's the goal? To not lose your money. That's the goal. So the value proposition of Bitcoin is it's digital property on an open, decentralized network given to the world. Nobody can control it. No one needs to improve it.
+
+[09:23] It doesn't, you know, all it needs to be is to exist. And if you want a metaphor, like how do I see it? It's like if you could go back 200 years and you could buy Manhattan, all of it, would you? Would it be a good investment? When would you sell it? What's the best? Would you short it? Would you trade it?
+
+[09:52] What's the best time to sell Manhattan? If your family owned it in the year 1800, when would you have wanted to sell Manhattan? Right. The answer is never. Never. Never. Right. Okay. Now, what do you own? You own a city block. What's great about it? It's on granite.
+
+[10:10] Manhattan is granite. What's good about that? Well, if you actually own sand and you build a building on sand, it might collapse, right? The Surfside tragedy is what happens when you build a 100-story building or actually that's 12 stories on a weak foundation.
+
+[10:25] Manhattan is special because it's a great piece of real estate. It's sitting at the Hudson River mouth, so it's geographically well located. It was a shipping center. It's the greatest city in North America. Maybe it's the greatest city in the English-speaking world. New Yorkers think it's the greatest city in the world. But it doesn't displace the need for Paris, London, Beijing, Singapore, or Tokyo.
+
+[10:52] So it's just one of 20 great cities in the world. But if you had actually bought 25 city blocks in Manhattan 200 years ago, your family could have held it and it would still be valuable. Now, that's what Bitcoin is. It's buying a block in cyber Manhattan. Might it be good for 100 years? Sure. Might it be good for 1,000 years? Yeah. One day a billion people might live there. There's already 150 million people there now.
+
+[11:20] What if 5 billion people lived there? Well, why wouldn't they? Everybody in Japan can't move to Manhattan, but everybody in Japan can own Bitcoin. Why wouldn't you? It's the dominant digital property network in the world. It's the most secure with the greatest integrity, with the most durability, with the least likelihood of being impaired or broken of any kind of property.
+
+[11:45] So that makes it the apex crypto property. It also makes it the apex property of the human race. There's nothing better. Everything's riskier. Everything is more likely to be impaired. And what do you do on top of a block in Manhattan? You build a building. Okay, so your family can build the Rockefeller Center. Good building. Lasted 90 years. I think, what, 1932, 1933? 90 years old.
+
+[12:12] Okay, good. Will it last for 1,000 years? No. Will it last another 100 years? Maybe. What do you put in the building? Businesses. Name a business in 1800 in New York that's still here. Name a business that was in the Rockefeller Center that's still around. Some, 5%. So what do you have? You can either buy property with a 500-year time frame. You can buy a building.
+
+[12:37] a platform for business with a 50-year time frame or 100-year time frame, or you can start a business which goes in the building, a restaurant, a discotheque, an insurance company, a bank, a brokerage. Okay, so how does that compare to the crypto world? Bitcoin's the cyber property. Ethereum is probably the cyber platform. It's the crypto platform. They want to be a platform for other businesses.
+
+[13:06] And then everything running on it, that's the application, and that's the business. The businesses have a much higher risk profile, right? I mean, there's 100 restaurants that come and go. They have lower capital. You know, it's capital intensive to buy it. How much does it cost you to buy a block of Manhattan right now? Pretty expensive. How much would it cost you to build a building? Less expensive. How much does it cost you to start a restaurant?
+
+[13:33] Not that much. I can rent some space for two years and start a restaurant. If you don't have capital and you're trying to actually create something new, you're going the application route. If you have a decent amount of capital, you're going to build a building. It's a billion dollars. If you have a lot of capital, you might just buy all the land underneath and wait. They're different business propositions. They're on different frequencies. They have different risk profiles.
+
+[14:00] So that's my view on Bitcoin. I think that the idea of Bitcoin is you're literally buying a city block in cyber Manhattan with the opinion that it's a billion dollars of monetary energy. Why do I want it? Because the 21st century economy is going to be built on money. Who can use it?
+
+[14:25] Look, people in Ethereum and smart chains, smart contracts, they can use Bitcoin. They can move it around. You can use Bitcoin to stake Lightning applications. So Layer 2 apps like Lightning can use it. You can create your own side chains. They can use it. Square and PayPal can create centralized CeFi applications using Bitcoin. They can use it. Coinbase and Binance can use it. It's pretty obvious.
+
+[14:54] Fidelity can offer funds on Bitcoin. Insurance companies can build Bitcoin into insurance. MicroStrategy built a treasury on top of Bitcoin. MicroStrategy issued equity, converts, and secured debt, which are derivatives of Bitcoin. Okay, would it be interesting for a company to use Bitcoin as part of its treasury? Well, my stock went from $120 to $600 a share, and we made billions and billions of dollars for our shareholders.
+
+[15:24] Doing what? We didn't build a proof of stake network. We didn't even build a square cash app network. We just bought billions of dollars of Bitcoin and made billions of dollars. Okay, what's the right application of Bitcoin? I don't know. I don't care. Right? I think it's very competitive.
+
+[15:50] So my view on this is Bitcoin is good because it's Apex property. It's Apex digital property. It's the most secure crypto asset in the world, the least likely to be impaired. But it's also the Apex property. If I have a billion dollars and my choice is a billion dollars of gold, a billion dollars of silver, a billion dollars of lumber, a billion dollars of Apple stock, a billion dollars of FANG index.
+
+[16:18] A billion dollars worth of land in California. A billion dollar building. A billion dollars of S&P 500 index. A billion dollars worth of sovereign debt. A billion dollars of U.S. dollars or a billion euros or a billion yen or a billion fill in the blank. Or a billion worth of Bitcoin. Or a billion worth of any other crypto. Bitcoin is, in my opinion, the least risky, most useful.
+
+[16:46] thing for the 21st century economy, if your time horizon is five years, it's probably a good idea. If it's 10 years, it's a better idea. If it's 100 years, it's a great idea. And if your plan is, I'm just going to buy a billion dollars of it and sit on it for a decade, yeah. Do I have to do anything? No. If you owned 25 city blocks in Manhattan, if your family bought
+
+[17:13] If your family bought 25 blocks of Manhattan in the year 1900, what's your safest business strategy? Hold it. Maybe you would rent it out. Maybe you would give someone a ground lease on it. Maybe you would borrow against it. You know, the richest families in London, you know, if you go to London and you look, they've got a lot of buildings that are sitting on a 100-year ground lease. They don't own the land.
+
+[17:43] The Duke of Wales owns the land. Last I checked, the royal family owned a lot of the land in downtown London or the nobles or whatever. They don't even sell you the land. They just own the land forever. If you really want to be wealthy, what if you just owned the square mile in the middle of Manhattan or London? And what's your business strategy? Hold it forever. As long as you can generate yield on it via rent.
+
+[18:13] You can pay your bills. And if you don't want to generate yield on it, then you borrow against it. If you have an asset that's high quality and it's, you know, why does owning land in New York work? Because my family buys a billion. I buy $100 million of land. The Fed prints 7% more money a year. The value of the land goes up by at least 7% a year.
+
+[18:41] Eventually, I have a billion dollars of land. I eventually remortgage it. I refinance it every year. I'm borrowing money at 3% interest or 4% interest or 2% interest. It's going up 7% a year. I'm paying no capital gains tax. I'm paying no income tax. Eventually, 100 years later, my family owns $2 billion worth of land. I've got a $900 million mortgage on it.
+
+[19:08] Put another $100 million on it. I borrow the money. I live off of it. I never sell it. I never do anything. I just live off the assets. That same idea worked with Bitcoin. If the Fed prints 20% more money, well, Bitcoin's up 275% this year. As long as we keep printing more money, if I can finance the stuff that I'm holding, it will...
+
+[19:34] appreciate in value faster than the rate that the currency supply expands. And the arbitrage is obscene. I can borrow money against it at 1, 2, 3, 4% interest. It's appreciating at 20%, 30%, 50% interest. As long as the appreciation is north of the interest rate, you've got an arbitrage. The more assets you have, the better off you have.
+
+## [20:10] Portfolio diversity, volatility and how to decide what to allocate towards BTC.
+
+[20:00] And so what you really want is you want the most durable, highest integrity property that's least likely to be impaired, that's easiest to improve. And so that's my thesis on Bitcoin, if that helps. Yeah, I mean, it does. I do want to touch on a few different points. You know, I agree with you. If I had a billion dollars and I had to pick one asset to buy, I would buy Bitcoin. I agree with that. I mean, you know, in terms of everything else you mentioned.
+
+[20:29] You know, there's no there's no fixed supply. I've heard your discussion before about why it's thermodynamically sound, you know, obeying the laws of thermodynamics with Bitcoin. But I guess my question for you is, yes, if you only could buy one thing with Bitcoin or if you could only buy one thing for a billion dollars, it would be Bitcoin.
+
+[20:52] But we're not constrained to only buy that one thing. And I'm sure you, well, I guess I don't know. I'm guessing in your portfolio, you have more than just Bitcoin. Maybe not your crypto portfolio, but I imagine you have exposure to other assets as well. I mean, I know you've done very well investing in equities in the past. How do you manage that, you know, some type of portfolio theory?
+
+[21:18] How do you figure out, you know, what sort of allocation you want towards Bitcoin and or stocks? Now, I would agree with you 100 years ago if you had bought any business. Yeah, I mean, there's a good chance they're not around anymore. But I mean, today you don't have to buy a single business. You could just go buy.
+
+[21:36] an index fund or a mutual fund, you're still doing relatively well. And I know the general idea is you can take a loan for 2.5%, and as long as your annual returns are easily beating those, there's no reason not to do it. But I'm also curious, is there... Sorry, I'm hearing a little bit of an echo. Is there a level of volatility that is okay
+
+[22:06] um so we know with like the s p 500 there's going to be some volatility but we know that annually you expect to do pretty well over the long haul and that's why you could argue taking out a loan could make sense as long as you have the income to make the loan payments you're applying the same thing to bitcoin which has better returns than the s p 500 annualized but ethereum i mean ethereum has has great returns too so i i guess my question is
+
+[22:32] Are there ways when you look at what you want in your portfolio, are there certain volatility restrictions that you would imply or that you would have to have before you would say it's worth the risk? And furthermore, how do you sort of figure out what allocation to put towards each asset? Because again, yeah, like if you could only pick one asset.
+
+[22:54] It might be just a billion dollars to Bitcoin, but you don't have to just pick one. So how do you figure out how you split that up among various assets? I think if you want to construct a portfolio, you have to start. I mean, let me just start with one observation. This whole idea of, oh, well, the right thing to do is have a diversified portfolio is in and of itself just a prejudicial bias. It's like it's not even true sometimes.
+
+[23:25] It would be true under certain circumstances, but just allowing people to put that in your head is ridiculous. For example, if I knew that everything was going to zero except for one thing, if I knew that, right, then it doesn't make sense to have a diversified portfolio. And you have to actually think.
+
+[23:54] more deeply about the macroeconomics here. And the macroeconomics and the political and the socioeconomic dynamics would determine what is your state space of potential choices. You're on the Titanic. The Titanic is sinking. You're going to die. And there's a one lifeboat. And you've got 10 people in your family.
+
+[24:17] Okay, do you actually put one person in the lifeboat and the other nine stay on the Titanic? Or do you all get on the lifeboat? Because you're going to die if you stay in the Titanic. Everything is sinking, right? I mean, you're on an airplane and we blow out the window and oxygen is coming out of the cabin. You know, an oxygen mask dropped down from above. Does everybody put on the oxygen mask or does just one person or two people or 10% of the people put on the oxygen mask? If you're in a life or death situation.
+
+[24:46] Portfolio theory is ridiculous. And if you're an engineering situation, if you're building a building and you have a portfolio of clay and bricks and aluminum and brass and copper and steel, and you can choose anything to build a building with, diversifying and using some clay and some copper and some steel is not the right answer. There is a right answer under an engineering constraint. You build a plane in aluminum, you build a building with steel,
+
+[25:16] When we didn't have steel, we had iron, and before iron, we had masonry, and the buildings were six floors high. And when there's a new technology which is better, it completely invalidates the previous science. So let's look at portfolio theory. Well, you know, there's a lot of arrogant presumption in portfolio theory. Like if I put you – let's take this example.
+
+[25:44] If you were in Lebanon and the pound is 1,500 pound to the dollar, and if I were to tell you that the currency is going to crash, you're going to lose 85% of your value in every locally denominated currency and currency derivative. And your choice is a market basket of Lebanese stocks, Lebanese real estate, Lebanese currency, Lebanese bonds, you know.
+
+[26:16] or Lebanese savings accounts, or the U.S. dollar. So what's your portfolio theory tell you? Tell me what your diversification strategy is. Should you diversify? Because every single thing other than the dollar is going to go to minus 80% next week. No diversification makes sense. They're all correlated to the currency.
+
+[26:47] And so you think you're diversified, but the real question is, like, let me put you in a different situation. You're in Germany, right? And the Nazis are about to take over, or you're in Germany and they're about to lose the war. Okay, tell me what your diversification strategy is across all German real estate, bonds, stocks, or whatever. If the government fails, or if you're Jewish and you're about to get thrown into a concentration camp,
+
+[27:20] The overarching issue is everything you can invest in is correlated to the political situation. In Russia, you know, when the communists take over, they're going to seize all the private property. So having a diversified portfolio strategy of properties that are about to be seized by the government is a waste of your effort. So the real question is, is this portfolio of things correlated?
+
+[27:48] Because most of these things, like for example today, every stock is a currency derivative. Every stock is valued based upon the expected cash flows of mostly U.S. dollars and to a smaller extent euros. And every bond is a currency derivative. And all the derivatives are currency derivatives. And all the commercial real estate is a currency derivative. And all the ETFs are currency derivatives.
+
+[28:19] So, and all the currency, obviously it's currency derivatives. So 90% of what people think they're diversifying into is all correlated to the U.S. dollar. And the U.S. dollar, the U.S. dollar was devalued by something on the range of 30 to 40% in the last 12 months. If you look at, if we look at performance over the last 12 months, S&P is up 39%.
+
+[28:50] The S&P generally is up 10% a year for 100 years, so 39% means a 29% collapse. Plus, the dollar was already being devalued at 7% a year. So you could say that backing out the risk premium of holding the stocks, which is traditionally 3% a year, you had a 36% devaluation of the U.S. dollar in the past 12 months.
+
+[29:17] which meant that was a 36% devaluation of all value stocks, all cash, all bonds. If you're holding a bond that's yielding 4%, you've got a minus, a negative real yield of minus 34% in one year. So to be extreme, what's your diversification strategy if you're holding Argentine equity and debt and real estate? Because the inflation rate there is 85% informally right now.
+
+[29:47] So when you say, should we diversify? The answer is, let's come back to Lebanon. The only answer is you had to convert the dollars, but that didn't work either because they seized all the dollars in the banks. Like they froze all the accounts. So it only works if you diversify to a hard asset and then you get it out of the political jurisdiction where it might be impaired. So we come back to your question, like how do I view the world today? I think that the first issue is.
+
+[30:17] The currency is being devalued everywhere in the world. It's being devalued at the rate of 20% or more, at least, in the U.S. Every other currency is pegged to the U.S. currency. If the U.S. currency actually just collapsed 37%, which is what the S&P index is pointing to, that means the euro collapsed 37% against scarce assets. That means the Chinese yuan collapsed, the CNY collapsed 37% because it's pegged.
+
+[30:46] That means that the Saudi currency, the Emirati currency, the Swiss currency, the Singaporean currency, every first world peg currency collapsed 37% against scarce assets. Second and developing world collapsed 20% more. And the third tranche, the weak currencies, you know, Zimbabwe, Venezuela, even Argentina, Syria, Iran.
+
+[31:15] Lebanon, they're collapsing 80% against scarce assets. So now you've got to ask the question, if I don't want to own 100% Bitcoin, it's like people think it's risky to own Bitcoin because it's volatile. That's basically myopic thinking because what you're doing is you're putting blinders on and you're fixating upon the volatility of Bitcoin instead of looking.
+
+[31:44] Looking out, you know, how much did the volatility of Bitcoin hurt you if you own Bitcoin in Lebanon? Because they devalued the currency 90 percent and they seized and froze all the foreign assets. So you lost 90 to 100 percent of everything in 12 months. OK, so the volatility of Bitcoin, which is up 280 percent in U.S. dollars and going back and forth is a friend of mine says, you know.
+
+[32:13] When there's blood on your collar, your dry cleaning is the least of your concerns. You know, that volatility is second or third order. If the airplane is depressurizing, you're worried about the hygienic standards of the oxygen mask, who gives a crap? You're going to be dead in 60 seconds, right?
+
+[32:39] When the ship is sinking and you're worried about whether you got the best seat on the lifeboat or try to figure out whether you wanted this one or that one, you're going to be dead in two hours. So if you're Jewish in Germany in 1932, the only answer is you needed to leave. That's the only answer. There was no other answer. It was just going to get progressively worse. And you're screwing around debating whether you should take a 25% haircut to sell you.
+
+[33:09] Everybody, if you read the history, first they sold their property for a 40% discount, then a 50%, then a 60%, then an 80%, then a 90%, then a 95%. Then they lost everything. Then they had to pay a ransom to get out. And if you were lucky and you paid a huge amount of money that came from somewhere else, you might have got out. That's what happens when you have...
+
+[33:36] collapse in a socioeconomic system. So the summary is there's no diversification strategy that works in Venezuela, Benjamin. None. There's nothing that works other than you got to go orthogonal to the monetary system. So let's say in the U.S. we buy the notion that the dollar is collapsing.
+
+[34:05] 20 to 35% against scarce assets. And we can debate what it is, but it's at least the M2 money supply is 21% or something. The S&P is telling you that the currency is collapsing 37%. That's what it's telling you based on history. So if you don't want to own all Bitcoin, then my advice would be buy a bunch of residential real estate. You're going to live in the rest of your life.
+
+[34:34] Buy a beach house. So I buy a house I want to own the rest of my life because the Federal Reserve can't print that away. They're not going to take 37% of my house away each year. Okay? That's good. Then I buy scarce assets. You could buy collectibles. You could say, I mean, what is a good investment? Something that a wealthy person will want to buy from you in 10 years. Buy a franchise trophy asset.
+
+[35:01] If you have an asset, like maybe the Jets, maybe a sports team, if you have an asset which you think is going to hold its value and appeal for the affluent for a decade, regardless of what a politician might do, then you might want to hold that. Do you want to hold a building in New York? Well, you know, your property rights can be impaired. The Supreme Court this week just ruled against eviction.
+
+[35:27] for non-paying tenants so if you were holding an apartment building thinking that was an asset that was impaired during the lockdown and you can't move it so i don't know maybe i wouldn't own cash i wouldn't own a bond bonds have a negative 20 real yield now what about gold i wouldn't own gold gold is gold is um if we look at the results what is the market telling you this year about store of value
+
+[35:56] Bitcoin is up 276%. Gold is down 2%. S&P is up 39%. NASDAQ is up 43, 44%. And if you bought long-dated bonds, 10 to 30-year treasuries, you're down 12%, which totally makes sense because it'd be stupid to buy a 30-year sovereign debt that was yielding 1.2% interest, which is where you were 12 months ago.
+
+[36:25] Should you buy Picassos, baseball cards, comic books? Maybe buy a portfolio of rare art because wealthy people will probably want to buy the rare art off of you. What worked well? Single-family housing is up 25%, according to the headlines in the Wall Street Journal last week. 25%. Hampton's houses are up 50%. Luxury real estate. Things that are highly desirable that people with money want.
+
+[36:55] Right? You want to buy it. You would say Ethereum is up even more. Yeah, I mean, there's certainly small – Tesla, meme stocks. You can find other things out the risk curve that have also performed well. So, I mean, you could look at those. My issue here is you have to – there's two existential macroeconomic questions you've got to ask yourself. One.
+
+[37:23] Will a political activity impair the value of your capital? For example, will Amazon get unionized? Will Apple or Google get broken up? Will there be an antitrust action? Will it be positive and negative? Will China ban Apple from manufacturing iPhones? Will there be a tariff? Will your property get impaired by a tariff, a tax?
+
+[37:52] Or a regulation. Because, Ben, the most valuable companies on Earth, in theory, should be the water utilities and the power companies. Electricity and water. But they're not. Because they're regulated as monopolies. But at the end of the day, right, everybody in New York would be dead within...
+
+[38:19] 48 hours if I turned off electricity in New York City. And I could kill you with the water supply faster. So if it was really as simple as providing a utilitarian value, then the utilities would be much more valuable. But what happens is eventually the politicians regulate the utilities and then the profit leaves those businesses. So the question is, if I'm holding an equity, will it be impaired by a political act?
+
+[38:47] And the second question is, if I'm holding real estate, real estate is the same way. You own a building in New York, you know, is it going to be impounded, seized, regulated, you know, taxed? I can tax away your property, right? You can't move. A billion dollar building in New York isn't moving, whereas a billion dollars of Bitcoin can move.
+
+[39:12] If the state of California passes a property wealth tax that seizes 10% of all your property in California and it's a building, good luck with that. Can you sell that to a billionaire in Beijing or a billionaire in Tokyo? Not likely. Can you move it to Tokyo? Not likely. Now, here's the thing about Bitcoin. If I owned a billion dollars of Bitcoin and California taxes 10% of it, I can move to Wyoming.
+
+[39:42] If the United States government taxes it, and let's say the worst case, the United States government taxes it, I'm a U.S. citizen. I could move out of the country, but they still want to tax U.S. citizens. I can sell it to someone who's a Monaco resident, and they can take possession of it in Monaco, subject to Monaco tax laws. And so the value of the property is less impaired because I can transfer it to someone in a different political jurisdiction.
+
+[40:12] And I don't have to worry about the mayor of New York passing an anti-eviction law on me that says, is the mayor of New York going to say you can't generate yield on your Bitcoin? Because he said that to people that own apartment buildings. He said you can't generate yield on your apartment building. So there's risk in real estate. There's risk in equity that's political risk. You have to assess it. Then the question is, what about the currency risk?
+
+[40:42] If the value of the Venezuelan currency goes to zero, then every piece of real estate, every company, every bond, and every currency derivative in Venezuela or linked to Venezuela is going to zero, right? The Argentine peso was one peso to the dollar 20 years ago. It's 155 pesos to the dollar today. If you're a business person in Argentina.
+
+[41:09] There is no diversification strategy. There is no investment strategy that works if it's related to anything that's a peso derivative. And you can't keep your money in dollars. I converted all my pesos to dollars. I had a million dollars of dollars. It was in a bank in Argentina. On one day, the politicians passed a law. Actually, by edict, they simply converted all the dollars forcibly back into pesos.
+
+[41:36] The next day, they devalue the peso 10 to 1. And in 48 hours, they seize 90% of all the currency values in all the banks in the country from 45 million people without due process. That's what happened in Lebanon, too. That's what happened in Cyprus. That's what happened in most of these countries. That's what's happening all the time right now. So you're like, well, that's not a problem in the U.S.
+
+[42:03] Well, it is. The currency of the U.S. has been getting devalued 7% a year for 50 years until March. And in March, it started getting devalued at a number which I thought in March, I thought it was triple. I thought it went from 7% devaluation to 21% devaluation. If you devalue the currency by expanding the money supply by 21% and you're getting a 3% yield on a bond, you're getting a negative 18% real yield. You're losing all of your money over the course.
+
+[42:32] Well, you're losing half of your shareholder value in three years. Half. But if the currency collapsed at 37%, you're losing half of your money in two years. Okay. Great. So most people in America have, I believe, they have a frame of reference bias, Ben. The frame of reference bias is you're such an egotistical person that you're standing on Mount Everest and you jump off a cliff.
+
+[43:03] And you think the world revolves around you. And so you look at the other mountains and you think, wow, that's a bubble. They're really going up quite fast. There's going to be a regression to the mean. Eventually, they're going to come down. There's a lot of volatility in that other mountain. Well, the volatility is not in the mountain. You're falling, right?
+
+[43:22] It's not because the other mountain is not a bubble. The problem is you're falling to your death because you fell off the mountain. Your frame of reference is just egotistical. So the same is true if you hold a portfolio of S&P stocks. If you had a billion dollars of S&P stocks in March, you made $400 million in the last 12 months. Okay, so is the system screwed up?
+
+[43:45] If your frame of reference is fiat currency, you think you're a genius because you have a 40% return this year. It's the best year of your life. You know, I hear stories about people sitting on their floaties in the Hamptons. They're hanging out by their pool. It was the easiest year. They spent it with their family. They made a fortune. They're getting paid a percentage. They're getting paid 20% of a 40% gain on assets. Everybody in Wall Street got rich this year.
+
+[44:13] So in that environment, you don't think there's an existential risk. You think you're getting rich. But if you take the other frame of reference, you say, every company in the S&P, do you really believe that the U.S. economy is healthier by 40% this year than it was last year? No. Main Street is impaired badly by 10% to 15%.
+
+[44:38] The companies are actually 10% to 15% weaker because of the lockdowns. The equities are 40% higher. There's a delamination of Main Street, of reality from Wall Street. The reason that the stock is 40% higher is the currency is 37% weaker. The reason the S&P went up 10% a year was because they kept making the currency 7% weaker a year. The real growth was the 3%.
+
+[45:06] You know, that's what's going on in the real world with risk. And if you adjust for the risk, it's like, well, it's not clear where I'm getting with this. So here's the summary. If you're actually holding a diversified portfolio of commercial real estate, bonds and stocks and cash, you're not diversified at all.
+
+[45:32] You're about as diversified as having your kids sitting on 10 different deck chairs on the Titanic. They're all sinking. It's not diversified. So you're at this intellectual laziness where you've told yourself you've diversified. But if you actually reason from first principles from broader frame of reference, it's like, you know, I had all my money in dollars in an Argentine bank.
+
+[46:00] I didn't want to be invested in the peso. Was I diversified? No. Why? Because the government seized the dollars, converted them to pesos. If you're in Lebanon and you had all your money in dollars or dollar derivatives or anything at a centralized custodian, are you diversified? No. The government took everything. So the question here with regard to portfolio theory is, what do you think you're diversifying, right?
+
+## [46:40] Duration of investment.
+
+[46:29] And so you could come back and say maybe crypto is diversified from every other fiat asset. And we can talk about that if you want. But I'm going to pause because I spoke quite a bit and get your feedback. Yeah, I mean, I guess there's different types of diversification. Obviously, there's the intra-asset class and then inter-asset class. And obviously, you were speaking about inter-asset class among precious metals, stocks, bonds, real estate. It's certainly easy.
+
+[46:59] in 2021 to you know to make the case that that you know bitcoin's giving you the best returns and it is i mean i i spend my my youtube channel is focused on quantitative analysis showing you you know why bitcoin has been such a great a great tool as long as your horizon is more than like a year or two because if you go back and look there's plenty of times when bitcoin performed really poorly for for more than a more than a year at a time
+
+[47:23] I mean, how can you even call yourself an investor if you don't have a 10-year time horizon? A four-year time horizon is short. A 10-year time horizon is reasonable. Warren Buffett says infinite forever is the right time horizon. If you're saying your time horizon is a year, you're not an investor. You're a gambler. I mean, if you don't actually run the stock exchange or run the casino, you're not a trader.
+
+[47:52] I'm not disputing that. I'm not saying that my time horizon is a year. But I mean, I'm going based off what you were saying in terms of like, you know, Bitcoin's up a certain percentage over the last year. That was the reference you were giving. I'm only giving that. I'm using that number to suggest the rate at which the currency is devaluing in the last 12 months based on market feedback.
+
+[48:21] If you're asking me what time frame would I take for an investment, it's a decade. If you're asking me, like, here's the issue. Like, you can look back a decade and you can consider how things have performed, but it still doesn't really solve the problem. Okay, I'm telling you, next Tuesday, you're going to get arrested. Next Tuesday, you're getting arrested, and the government's going to seize all your stuff.
+
+[48:51] Are you going to tell me you need to wait a decade before you determine whether or not you should flee the country? I'm telling you, you're going to be dead in three minutes due to lack of oxygen. Are you going to wait a decade before you take action? If there are fundamental principles, like Facebook is operating, how many years do you wait before you conclude that Facebook is a viable business and you invest in it? Do you want to wait 30 years, 20 years, 10 years, 5 years? How about Google?
+
+[49:21] 30 years? How long do you wait before you come to a conclusion based on first principles? The ship is sinking. The currency is collapsing in Argentina. Should the Argentines wait for 30 years before they decide to buy Bitcoin? Or do you have enough information based upon the fact that the peso has been collapsing every year for 15 years to conclude that you should buy something not correlated to the peso?
+
+## [49:45] Diversification.
+
+[49:49] I mean, I agree that anyone who's buying Bitcoin with a one-year time frame, it's pure gambling. I mean, I'm not making the case that this is an investment by any stretch of the imagination. But in terms of having some slight diversification into...
+
+[50:07] other asset classes i mean people who bought bitcoin at the time in 2017 had to wait three years just for their roi to to be won and that doesn't even include inflation yes okay well i guess i guess my issue there is is like that sounds like in 2012 i met with everybody all these wall street funds and i just written the mobile wave and my thesis was apple's gonna win
+
+[50:32] And they said, well, we think people should invest money with us because we exercise diversification. I said, tell me about that. They said, well, we don't want too much of your money to be in technology. So when technology is more than 15% of your portfolio, we'll diversify into other assets, into other industries. I said, well, the problem with that is that if technology eats everybody else in the world, technology will be 80% and you're basically selling the winner to buy the loser.
+
+[50:59] And if Apple stock – oh, by the way, if Apple gets to be more than 20% of technology, we'll sell Apple and buy IBM and HP. I said, well, that's stupid because if Apple – Apple is going to eat HP and IBM and one day – do you know Apple was 150% of all the profit in the mobile phone industry? So your diversification strategy is an awful idea if there's a winner. Like in this particular case, every company in the mobile phone industry lost money.
+
+[51:30] to sell mobile phones and apple made 150 of all the money so if there if you are looking at a portfolio winner like there are 20 000 retailers amazon's the winner walmart barely kept up everybody else lost ben and so your diversification strategy doesn't work for retail it doesn't work for for mobile it doesn't work for for google and search either and it doesn't work
+
+[51:59] It doesn't work for mobile apps. Instagram destroyed everybody and there were 10,000 applications that they had to do with Instagram. They all lost. And so if there is a winner, what you're going to find is that there's going to be a long tail of 99.9% losers. If you do a calculation of return of the S&P 500, I think you attribute most of it to like five stocks. 1% of the 500 companies, the FAANG stocks,
+
+[52:29] destroy everybody, and diversification is a losing strategy. You don't diversify steel. It's steel. It's not steel plus aluminum plus copper, and that's my point here, which is you really got to think hard about what you think you're doing because you're actually buying something which is 100 times riskier thinking that you're diversifying.
+
+[52:58] And it may not be. I mean, if you're buying Apple, Amazon, and Facebook, that's kind of diversification if you bought three winners. But if you bought the 100 companies that competed against Apple, you bought the loser, sold the winner, and you destroyed yourself. Well, what about just within cryptocurrency? What about slight diversification just within cryptocurrency? Because that's primarily what we talk about on my channel is not over. I mean, I agree with you.
+
+[53:28] Leave all the random altcoins to the side. I don't care about that. But if you want to talk about diversification in terms of crypto. Look, crypto is only $2 trillion out of $500 trillion in assets. Are we agreed that $400 trillion in assets are highly correlated to the strength of the currency? And therefore, they're not really diversified if you're holding a market basket of them.
+
+[53:56] in a given country are we agreed on that yes but my point is if with bitcoin if if the idea is that there's only one winner like why would you pick everything else that's sinking relative to the returns of some other what i would consider to be somewhat interesting investments like ethereum you can argue that ethereum has significantly outperformed last year before we go on i just want to make sure that we're agreed on the other point which is
+
+[54:24] Most assets in the world are not in the crypto system. Yes, I agree with this. Of course I agree with this. And there's a lot of political economic risk that's all correlated. Most assets in Venezuela are all correlated because of the political risk of government control of Venezuela. And assets in the dollar or the Lebanese pound or Syria, they're all correlated. So we've got to just keep that in mind.
+
+[54:54] So when people talk about portfolio theory and diversification, if you're diversifying in a market basket of assets that are politically correlated or currency correlated, you didn't diversify at all. Are we agreed on that? I mean, I think that there's... I'm sort of not...
+
+[55:13] saying that you need to go out and buy everything out there in the world, but I'm saying if you have some crypto, if you have some Bitcoin, are you arguing that your entire portfolio should just be 100% Bitcoin? You don't want to talk about alternate assets. All you want to do is talk about crypto. No, I do want to talk about alternate assets. We talk about alternate assets. This is what I'm saying right now. Let's come back to that because we still can't get to a conclusion. Can you agree that all of the businesses
+
+[55:40] and all the commercial real estate in Venezuela is correlated. Yes, but why do we keep talking about Venezuela? I don't think anyone here, most people I don't think are that interested right now in exactly, you know, someone investing in Venezuela. I'm speaking about, are you suggesting that a 100% Bitcoin portfolio is the only way to go that makes any sense at all?
+
+[56:05] We'll get to that. Okay. Because I know you've made a lot of money on stocks. I'm trying to expand your frame of reference because your frame of reference is pretty narrow. It's basically 0.2% of the assets in the world. 0.2%. So that's not true because I own more equities than I do crypto.
+
+[56:27] i'm i'm i think you're misunderstanding i'm not saying we're only talking about crypto we talk about plenty of other things besides crypto this is what i asked you about originally was slight diversification i think is fine are you suggesting that a 100 bitcoin portfolio is the only way to go and if not
+
+[56:45] I don't want to ask you your own personal stuff, but it just seems like if you think there's only one winner, then anything short of 100% Bitcoin is a losing portfolio. Yeah, I mean, again, you keep using these broad words portfolio, but what you really mean is crypto portfolio, right? No, I'm not asking about crypto. I'm not asking about it. I'm saying let's just pretend Bitcoin's the only cryptocurrency.
+
+[57:15] Is a 100% Bitcoin portfolio the only one that's the true winner? Is it better than having other things? I think Bitcoin is the apex property. So it's definitely the safest, least impaired property. So I would be overweight, if not substantially, Bitcoin. What else would I hold? I would have a small amount of working capital in a local currency because you have to pay your bills. So like MicroStrategy carries one year worth of cash.
+
+[57:45] I would own trophy assets that I love. I would own a house, own a second house. If you're a business, you could own your own building. If you want to own a sports team, if you want to own a basketball team, if you love the asset, if you love art and you want to own trophy art, I think that my view in the current environment, because we've got...
+
+[58:14] The first most important point is everywhere in the developing world, the currencies are collapsing. And in the developed world, the currency is falling 20 to 30 percent or more devaluing and scarce assets. So if I'm constructing a portfolio in the US or Europe, I would construct a portfolio where my primary investment would be Bitcoin because it has the potential to go up by a factor of 100.
+
+[58:43] It has a massive upside and it also serves as a large monetary inflation hedge. And it's apex property and you can take custody of it. And then the other things I invest, I wouldn't expect this. You're not going to get 100x return on your house. If you're owning your home, you can probably expect it to be a monetary inflation hedge. Single family homes up 25% maybe.
+
+[59:11] If the dollar collapsed by 25%, what you got was a straight inflation hedge on a high-quality piece of real estate. And then if you owned a market basket of high-quality tech stocks, if you own technology, then if anybody's going to be able to navigate a collapsing currency market, it'll be big tech. It'll be the Facebook, Google.
+
+[59:39] Apple can ship a new product to 2 billion people over the weekend for a nickel. And so they have hope, at least they have a possibility, either between their power and their distribution and their dynamic, there's hope for them. I think that the value stocks, if you own low-growth value stocks or low-growth commercial real estate based upon rents,
+
+[1:00:08] Those are actually, they're like bonds. They're all fixed fiat cash flows. And if the discount rate goes to 20%, then the value of all those things collapses, right? So the riskiest thing would be to hold bonds and bond-like real estate and bond-like equity.
+
+[1:00:34] Because there's no way for them to increase their cash flows by a factor of 10 or 100 by inventing a cure for cancer or something. So that's what I think about that. And now if we go to cryptos, look, I think the issue there is if you look at the entire crypto ecosystem, you've got three types of things going on. You've got digital property, you've got digital currency, and you've got digital applications.
+
+[1:01:01] Digital property wants to dematerialize or demonetize existing property. So if I can convince you to buy a Bitcoin instead of a building or a Bitcoin instead of a block of gold, right, then that's property. And those are optimized for integrity and durability. What I want is something that will last 100 years without anybody screwing it up.
+
+[1:01:29] And so you'd want to have a network that's got the highest hash power. You'd want the most conservative ethos. You don't want to change it. You don't want bells and whistles. And you don't really want innovation going on on the base chain. You don't want innovation, right? The theory of property is I own a block of granite in Manhattan.
+
+[1:01:55] I don't want to change that. You can build buildings on top of it and you can launch businesses on top of it, but the land is the land. Okay, so all the innovation in like a Bitcoin property ecosystem goes at layer two or layer three. It's Lightning, it's Square, it's PayPal, it's Fidelity, it's MicroStrategy. We're the innovators. We're taking the risk. We might fail.
+
+[1:02:22] But Bitcoin doesn't need to do anything other than just like stay secure with integrity. So a property crypto, the architecture is proof of work. And the ethos is durability, integrity. You don't want big blocks. You don't want to screw with anything. Don't change anything. Just leave it the way it is. It's fine. It's already done.
+
+[1:02:49] You know, occasionally you might tweak it to make it more secure, more private, you know, tap root, right? Things like that, reasonable upgrades, maybe one day we'll improve, you know, some small piece of it. But 21 million coins running a block every 10 minutes, clearing up to 350,000 transactions a day, 100 years from now, it's going to be fine.
+
+[1:03:16] You could store $100 trillion of energy on 21 million blocks of Bitcoin 1,000 years from now. It would work great. You don't have to change it. And you could build 100 million businesses on it, and they could all integrate with it different ways. And then when you go to the next layer, the platform layer, well, the risk increases, right? And that's fine.
+
+[1:03:45] I mean, the second part of the crypto ecosystem is digital currency, like Tether, stablecoin. There's no upside to them. They're basically fiat derivatives. It's like running a money market fund in cyberspace, and Tether could scrape off a 70 basis point yield off of $50 billion. And maybe that's a good business for them, and maybe not, but it's not that interesting. So let's just leave it at that.
+
+## [1:04:20] Opinion on ETH as an investment.
+
+[1:04:13] They'll be regulated as currency with KYC AML restrictions, and they're primarily going to need to be compliant and compatible. Are you at all interested from just like, and let me know if we're running late or anything like that. No, we're good. Okay. Are you at all interested? So I agree, Bitcoin, it's the apex, right? I don't contend that any other crypto even comes close to it in terms of what Bitcoin's doing.
+
+[1:04:42] In terms of, you know, where the world is today, in terms of Ethereum being, you know, programmable money, the ability to have smart contracts, decentralized finance, etc. Do you think that is interesting in any way to merit an investment, not an investment that, say, competes with, you know, not something that's saying to overtake Bitcoin, because I don't think that is, but just as a...
+
+[1:05:10] As an investment like you might make in Apple, like you did one day, or Microsoft, or whatever it could be, or Facebook. Do you think there is any merit from what Ethereum is doing? Yeah, so let's go to that. So how do I analyze that entire part of the ecosystem? Once you've gone beyond digital property and digital currency, you've got digital platforms and digital applications.
+
+[1:05:36] Okay, the idea of a digital platform is you want to dematerialize. I guess you're dematerializing AWS or some other operating system. You're dematerializing a little bit of what are the platforms people use today. They use AWS, they use Azure, they use iOS, they use Android, they use Windows. They use those platforms to build applications.
+
+[1:06:03] And Ethereum is decentralized platform to build applications. Massively. I mean, yeah, Bitcoin and Ethereum are the two most massively decentralized protocols. I don't think anything else comes close to that. I get it. So Bitcoin wants to dematerialize or demonetize property. Ethereum would like to dematerialize insurance companies and banks.
+
+[1:06:24] It's a real question. Are they dematerializing the operating systems that are competing with AWS and Google and Microsoft and Apple? Or are they competing with Fidelity and JP Morgan and insurance companies and NASDAQ and New York Stock Exchange? You could say the platform is competing with raw technology and the big tech companies. And the applications that run on the platform are competing with finance companies.
+
+[1:06:54] and other types of banks. So what do I think about that? Well, I think it's complex and competitive, and it lacks regulatory clarity. I mean, the three big risk factors, the risk factors are clarity, competition, and complexity. It's a lot more complex to create a decentralized exchange, right?
+
+[1:07:23] Look, a decentralized exchange is competing with Binance and Coinbase in addition to competing with NASDAQ and New York Stock Exchange and the like. So obviously you have to build more functionality. Applications need to be optimized for functionality and performance. Bitcoin doesn't need, property needs to be optimized for integrity and durability. So if you're going to add functionality and performance,
+
+[1:07:52] That creates an additional risk factor. You got a lot more competitors, right? So is Ethereum competing with big tech or is it competing with Binance and Coinbase or is it competing with, you know, Solana and Binance Smart Chain? I mean, or is it competing with Cardano? I mean, yeah, but I mean, so, I mean, Binance Smart Chain and Solana, they're very different. Binance Smart Chain is...
+
+[1:08:18] to some degree, is very centralized compared to Ethereum. I get it. I get it. So I guess my question... The risk factors, by the way, I mean, the fundamental risk factor is if these things become viewed as centralized, then you've got a regulatory risk that the regulators will call your token a security and shut it down. Right, yeah. And I'm not saying that, I mean, you could argue, there's always an argument about decentralization versus centralization, and there's just sort of...
+
+[1:08:48] You know, there's trade-offs between the two. Of course, there's trade-offs between the two. But with Ethereum, I mean, it's regularly settling like two to three times the value that Bitcoin is. And that doesn't even include decentralized finance. So my question is to you, like, is it interesting enough for you to ever invest any of your own dollars into Ethereum? And if, like, what would have to happen? Ben, it's venture capital, right? This is...
+
+[1:09:15] You're speculating that you're going to replace centralized exchanges, and you're speculating that you're going to replace other businesses that do this, and you're speculating that you're going to compete favorably against big tech. And you're speculating that you won't get beaten by another competitor, and you're speculating that the regulators won't regulate it.
+
+[1:09:40] Look, the regulatory risk of using crypto as a currency is much higher than using crypto as property. Right. So if I have a billion dollars and I start in a regulated exchange forever and I don't move it, that's least risk. If I try to move a billion dollars around as a stable coin every minute of the day, that looks like it's violating money transfer laws. And so the regulatory risk of using stuff high speed goes up.
+
+[1:10:09] The regulatory risk of trying to replace a stock exchange or a trading exchange or a commodities exchange with a decentralized exchange, DeFi is non-KYC. So is it the obvious issue that if you're trying to dematerialize or replace an exchange, you're inviting the regulators of the exchange to regulate you? So the CFTC will have an interest if you're actually trading commodities.
+
+[1:10:38] If all of these things are deemed as, have you noticed what's going on right now? What they'll say is we're not regulating spot market ETH and spot market Bitcoin because there's a general consensus that ETH 1.0 and Bitcoin are property and it has not been overturned. That's about the only regulatory consensus in the world.
+
+[1:11:05] There isn't consensus about the definition of a security token versus a commodity token. And certainly there's a lot of resistance to trading and futures and derivatives of these underlying commodities. So if you're actually creating something, we have centralized exchanges right now. Centralized exchanges that are trading derivatives of commodities and they're getting regulatory heat.
+
+[1:11:32] Right. We don't have to talk about it, but you can see it. Now, if you have a decentralized exchange that also trades potentially trades commodities without KYC AML, which is the whole point of these things, then they're also going to get heat. So here's the way I would break it down. I would say if you have a bucket of capital that you want to invest conservatively for a decade or longer.
+
+[1:12:02] You would buy digital property. If you have a bucket of capital that you would invest in companies, right, then like a Apple or Google or that, then maybe you think about the dominant crypto. But I would say.
+
+[1:12:22] If I had to boil it down, I would say you've got Bitcoin as a risk-off asset. Ethereum is like a unicorn. It's like an Airbnb or an Uber. And you may get extreme amounts of money. But it also could be WeWork. And you have to think that through. And then you've got all the other cryptos which look like ventures. And if you have a venture capital fund and you're looking for 100x return.
+
+[1:12:46] on your money but you're ready for 95 or 99 of your ventures to go to zero then i think you could play in that there's a 99 failure rate with mobile apps there's a 99 failure rate with with most ventures and so i think most of the cryptos you're you're speculating it's either a gamble or it's a venture i think that
+
+[1:13:11] that Ethereum has been the most successful because it was the most decentralized of the smart contract platforms, and that's an advantage for it. But there's just a lot of complexity, a lot of uncertainty. Like, what happens between ETH 1.0 and 2.0? When will that happen? Right. I mean, that's a big thing. Yeah, that's a big thing that carries some uncertainty. It's ambitious. And the problem with the ambition is...
+
+[1:13:37] You're inviting insurance regulators, commodity regulators, securities regulators, intellectual property regulators, and money transfer and banking regulators all into your world as you pursue ambitions. And the less ambitious you are, the least ambitious you are, the less you invite that scrutiny.
+
+[1:14:01] So if your use case is, I'm just going to buy a billion dollars worth of something and put it in a regulated custodian and not touch it for 100 years, you can probably jump through the KYC AML hoops and you don't actually touch on the issue of futures trading and regulatory arbitrage. And, of course, the likelihood that you're going to do a flash loan trade and lose your money goes way down. You're sitting in cold storage.
+
+[1:14:30] The right answer to this is you've got to figure out what your risk profile is. If you define the world as the only thing I'll ever invest in is crypto and I need to be diversified, I think you might be taking too much risk in some of the cryptos. That's the same as defining the world as the only thing I invest in is stocks in Venezuela, but I must be diversified. I think 100% crypto portfolio is not a good portfolio by any stretch of the imagination.
+
+[1:14:59] You have the big uncertainty is regulatory behavior because we don't have clarity right now. I agree. And the world, it'll be three to four years before you have clarity. If someone were saying to me, what should you think? I would say, go on YouTube and watch 25 hours of Gary Gensler's lectures on blockchain and money that he did at MIT in late 2018 and listen to him.
+
+[1:15:28] And I think that, you know, he takes the position that he says, I'm not a maximalist or a minimalist. I think it's possible to have permission to block change. But there's this question of what are you trying to do? And you're going to have to come into a regulatory compliant environment for that. So I think you've got to consider that thing very carefully. And then as an investor, I think the message of investing is that 99% of the ventures fail.
+
+[1:15:58] And 95% of the big companies don't perform. 90% to 95% of the S&P 500 is a loser in the last 10 years. The winners are Microsoft, Apple, Amazon, Google, Facebook. I mean, the winners are outstripping the losers. It's a winner take all. So you have to really find the winner. And if you're actually selling the winner to buy the losers, then you're in trouble.
+
+[1:16:29] There's a lot of investors that have pools of strategic capital where they have to buy certain things. So if you have to buy fixed income, then of course you're going to actually diversify your portfolio with that constraint. If you have to buy equity in the U.S., that's your constraint. If you have to buy small mobile ventures or tech ventures, that's your constraint. I think for the individual, right, if you're talking about an individual investor,
+
+[1:16:59] You know, it all comes down to what country are you in? What country do you expect to be domiciled in? And then you have to just work your way through your currency exposure, your political exposure. And, you know, what portion of your money do you want to gamble with? Like, if someone wants to buy GameStop or they want to buy AMC and a meme stock.
+
+[1:17:26] I wouldn't begrudge them that. If you want to go to Vegas and bet a ton of money on black, it's your business. If you want to bet on sports, that's fine. If you want to buy some stocks because you like the CEO, that's fine. If you want to buy some whatever, you're just taking different types of risk, probably a lot more risk, in my opinion. Oh, I agree. Yeah, I mean, I agree. I agree it's a lot more risk in terms of crypto.
+
+## [1:17:50] Main regulation risk in BTC.
+
+[1:17:52] past Bitcoin is definitely riskier. I have a question because you've mentioned a lot about regulation, regulatory risk. What is the main regulatory risk, if any, that you see for Bitcoin? Bitcoin has the least risk of any crypto by an order of magnitude, maybe two orders of magnitude. I agree, but are there any types of risk? Because it's the least ambitious. Because its ambition is to just sit there for 100 years. By the way, if it is properly understood as property,
+
+[1:18:23] When people start to say we want Bitcoin to be currency and you move beyond it, the risks are as you pursue the extra use cases on the base layer. And if you pursue the extra use cases on the layer two and the layer three, the risks all accrue to the layer two and layer three applications, which are companies or projects, right? Right.
+
+[1:18:48] I prefer Bitcoin as you prefer it. I don't think about going and buying my coffee with Bitcoin personally. I know some people do, but that's not what I use my Bitcoin for. So I think the only real risk to Bitcoin is FUD. If you're holding Bitcoin for a decade, I don't see the risk. If you're asking me what's the risk in the next three weeks, well, somebody might say this or somebody might say that.
+
+[1:19:17] Random media opinions are the big risk. Are you worried about any type of government intervention or anything like that? Is that something that you think is worth considering or you think it's sort of one of those things where there's nothing they can really do anyways? Well, Ben, the government's already intervened. The government is intervening, right? So in 2014, the government designated Bitcoin as property and not currency.
+
+[1:19:45] Probably the single most important intervention was the IRS saying it'll be taxed as property. What that meant was that every single transfer of Bitcoin was a taxable event, an accounting event. And that meant that it's not currency in the U.S. That's very clear. For it to be currency, it has to be non-taxable on transfer. So that designation as property was really material.
+
+[1:20:11] I think the government's been pretty clear that they're shutting down any exchange that doesn't exercise AML-KYC. Right. Right? Look at the BitMEX thing, right? I mean, didn't they bring charges? So the government's going to put in place anti-money laundering rules, know your customer rules. You're going to have to pay tax on it.
+
+[1:20:36] When you transfer more than $10,000 of it, they're going to ask, they're going to track it. So I expect that. The real question, the questions are going to be clarity around trading derivatives, Bitcoin futures. The questions are going to be around trading tokens. Can you take an equity and turn it into a token, put it on a smart contract chain and trade a DeFi?
+
+[1:21:06] Well, a lot of the world would like to do it. I somehow think that the, you know, the SEC is not going to like the idea of you being able to trade securities derivatives without AML KYC. Like, I don't think you're allowed to trade. You can't trade with more than 50% margin right now. Like, so you can't have more than 2x leverage on regulated securities exchanges in the US.
+
+[1:21:36] And there are very defined regulations about how much leverage you can take with derivatives like interest rate swaps. Like if you want to take a 10-year or 30-year interest rate swap. You know, that was all driven by Dodd-Frank, actually Dodd-Frank, I think. And the regulator that oversaw that was Gary Gensler while he was at the CFTC. And so there's a lot of regs around leverage and counterparty risk and transparency.
+
+[1:22:06] with commodities and with securities. And then there's a lot of question about what's a commodity and what's a security in the crypto ecosystem. And there's a lack of clarity there right now. And of course, that changes country by country. So as regulators in Japan, in the UK, in the US, start to get their hands around what constitutes a commodity, what constitutes security,
+
+[1:22:36] then they'll actually start to form views on jurisdiction. I think in Gary Gensler's testimony to Congress a few months ago, he actually noted that there are areas of question where it's not clear the SEC has jurisdiction to regulate certain parts of the crypto ecosystem. Well, the implication being that maybe as policymakers form opinions,
+
+[1:23:04] they will get, will that jurisdiction go to the CFTC or the SEC? Or, you know, if it's with the CFTC, the SEC doesn't have jurisdiction. If it's with the SEC, they do, right? And so there's, so you've got a delay, and as they actually roll out those rules, then that will ripple into, you know,
+
+[1:23:32] pronouncements about what centralized exchanges can do. You know, you see the regulators are actually giving guidance to centralized exchanges, right? Their exchanges shutting down, you know, in Japan or closing off certain services in Japan and China and UK. I can't trade as an American citizen. I can't trade futures, you know, on some of these exchanges like Binance and FTX. I'm blocked from it, right?
+
+[1:24:01] So if there's regulatory guidance coming to centralized exchanges, don't you think that it's also coming to decentralized exchanges and smart contract platforms after that? And so you got to expect – if I was looking at this, I would be studying what the regulators give or what guidance they give to Binance and FTX and then what –
+
+[1:24:29] What can you do in the U.S. as a U.S. citizen? If you can't do it on a regulated custodian in the U.S., I would assume that you're not going to be able to do it on a decentralized exchange. There's no way an American citizen is going to be able to trade. They're not going to be able to trade futures of Bitcoin on a DeFi legally.
+
+[1:24:55] If they can't legally do it on Binance and FTX, they're not going to do it on DeFi. So if you're constructing that business, that business is a gray market business, which might be legal for some pool of capital somewhere in the world. But if it's not legal for capital in the United States and Western Europe, then it's going to be a small segment, never a mega segment.
+
+[1:25:25] You know, there's a big question, all sorts of interesting questions like, you know, PayPal and Square allow you to buy Bitcoin, but they don't support Lightning. Right. Why? Like, ask yourself that question. Yeah. And so where will that land? I think it's going to be a regulatory haze. Like, I'm not saying that they're going to actually clarify everything.
+
+[1:25:51] They probably won't. They'll probably be just this rippling stages of it's getting a little bit clearer, a little bit clearer. For example, you can see that institutions are getting more comfortable holding Bitcoin in the past six months than they were 12 months ago. But, you know, it would just be like unpeeling the onion bit by bit. Yeah.
+
+## [1:26:15] Process of buying BTC as an institution.
+
+[1:26:16] i want to ask you a question about that i'm really curious because i know you've been paving this you've been paving the way in that world so now that i have you i just want to ask you like if if an institution decides like hey we want to buy bitcoin
+
+[1:26:30] What sort of process, like how long does it take them from having the idea to actually having Bitcoin on the books? Is it something they can do in a week, a month? I know you guys have it sort of streamlined more now, but when you first started, how long did that process take? Okay, well, it's changing because a year or two years from now, most of the major banks will actually handle Bitcoin.
+
+[1:26:55] And then you'll be able to call up your existing prime broker or existing bank, and you can probably do it quickly. A lot of times institutions have accounts with banks or prime brokers that they've had for 20 years or 30 years. Like if I'm using Bank of America for 20 years, it might take me a year to set up a new banking relationship. So the on-ramps...
+
+[1:27:21] The on-ramps to all these asset classes are these existing institutions. So if I look at where it is right now or where it has been, if a big institution or a big player wants to get in, well, now the question is, are they public or private? If they're public, you're going to spend six to 12 weeks just going through the internal deliberation. And then you're going to spend at least another six weeks.
+
+[1:27:52] getting onboarded. And so you're talking two quarters, six months is the fastest it would happen if you're public. And the real impediment for public companies is, is this consistent with my charter and what about my shareholders and what do they think? And I have to rotate my shareholder base or I have to telegraph this. So that's the challenge in the public market.
+
+[1:28:18] And that's the most problematic because I have a very complicated shareholder relations problem to manage. And also accounting in the Western world for digital assets is indefinite and tangible. So it's not a terribly good accounting method or it's not desirable. If you're a public company CFO, you can only write down the asset. You can't write up the asset. You can't recognize your investment gain. So it's prejudicial versus investing in.
+
+[1:28:47] Other types of financial assets like debt or equity. So that's that. If you're a private company, you probably spend six weeks thinking through it yourself and six weeks to get onboarded. Twelve weeks. Okay, so about three months or so. Three months if you're private. If you're a private investor though, right? Like if you have a fixed income fund, you couldn't buy charter to do it without changing the fund.
+
+[1:29:14] Right. You can't go back to all the pension funds or whatever. It might take you a long time. So people often ask, like, well, why would someone buy a bond from you instead of buying the Bitcoin? Well, the answer is because they have $10 billion in a fund and they're only allowed to buy fixed income or they're only allowed to buy public equity on the NASDAQ or the New York Stock Exchange. They're not allowed to buy Bitcoin. It would take them three years to go back and change their charter to buy Bitcoin. Right.
+
+[1:29:43] A lot of investors have mandates and they have limited partners. And if I raise $10 billion from 47 pension funds and they expected me to do convertible arbitrage, and that's my business strategy, then when I bring a convert that's got some Bitcoin exposure to it, then they can buy $25 million of that in 10 minutes. But if they wanted to buy the Bitcoin and do it themselves, it would take them three years.
+
+[1:30:11] Maybe they can't arbitrage because they don't like the futures. They don't have the prime brokerage relationship. The counterparty risk is huge. If I'm going to lay on a $500 million or $100 million trade with you that settles in two days, you think I'm going to do that with an exchange in Singapore that I've never done business with in 30 years? No, that would take me a year. What you have is a lot of inertia in the system, if that's helpful.
+
+## [1:30:45] Where do you see your career in the next 10 years?
+
+[1:30:42] What other questions do we have? Yeah. Sorry. I know you don't. I've watched some of your talks and whatnot. I know you don't necessarily subscribe to any type of cycle theory. I generally think that this cycle or whatever you want to call it, that Bitcoin is just going to generally move up over the next several years. And I mean, I think from a...
+
+[1:31:06] institutional perspective i mean like you know it's going to take these institutions a while to come on board i will say that i think you know i i think i speak for everyone and saying you know everyone's really appreciative for all the work you've done with you know on on and sort of paving the way there and that brings me to this you know to me to this question of like what do you see for you your career over say like the next five to ten years like are you do you see this like doing continuing to do this um like where do you see yourself going over the next say ten years you know
+
+[1:31:37] I think that the creation of digital property is more profound than the creation of digital music or digital photos. But clearly, digital photos, digital art, digital music, digital education, digital property, these are the digital relationships. These are the things that define the 21st century, right?
+
+[1:32:06] Facebook and Amazon and Apple and Google, they all did digital something. I think Bitcoin is digital property. I think that digital property is the apex property. If there's $500 trillion worth of money in the world and half of it wants to find a long-term store of value, we've monetized a lot of physical 20th century things as property.
+
+[1:32:31] We've monetized art and gold and stocks and real estate and land and currency, you know. And I think that when Andrew Carnegie wanted to educate the world, he created a system of libraries, right? And you see them in every city in America. He spent a lot of money at thousands of libraries. Well, digital books.
+
+[1:33:00] Right. Dematerialize the libraries. And now when that happened, you released all of this energy because you collapse to a more efficient crystalline structure. When steam collapses, the water collapses to ice. You give off energy. Right. Exothermal reaction. So it's a it's a chemical reaction when we collapse.
+
+[1:33:26] And all of the information content falls out of the libraries, the universities, and the books. You give back tens of billions, hundreds of billions of dollars of energy. And in theory, what's the value of giving 100,000 books to 5 billion people as electrons, right? It's a trillion-dollar, multi-trillion-dollar capture of energy or avoidance of friction when I did that.
+
+[1:33:56] take all of the monetary energy out of gold and out of land, and it collapses into the Bitcoin blockchain, any kind of digital type network, then what you've done is you've released tens of trillions of dollars of energy, perhaps hundreds of trillions of dollars of energy into the human race. It's basically humanity operating at a much more efficient level.
+
+[1:34:26] It's like putting electricity into every house. If I give you 400 horsepower worth of electricity in your kitchen, it's a lot easier than putting 400 horses in your kitchen, right? I mean, that's impossible. This changed things. And so my view for the next decade is I simply want to make sure that we commercialize digital property, Bitcoin as electric money, and figure out how to roll it out to billions and billions of people.
+
+[1:34:55] Ultimately, I think that 8 billion people on the planet have a mobile device, and that mobile device has a digital wallet, and a digital wallet has digital currencies like the dollar or the euro, and it has digital assets. And I certainly think Bitcoin will be the apex, the best one, but there'll be other assets, your favorite stocks, maybe your favorite NFTs, maybe your favorite smart, you know, maybe some Ethereum, whatever it is, it'll be digital assets and digital currencies.
+
+[1:35:23] And the market will determine. The weak currencies will get destroyed, like the Venezuelan currency, the Argentine currency. There's a hundred of them. They're all losing their currency privileges. And the world's collapsing to like dollars and CNY, probably. And the weak assets will get destroyed. You know, you're not going to use, you know, who wants to store value in a 30-year bond that yields 2% interest, right?
+
+[1:35:49] presumably they'll get demonetized. And gold, for example, is getting demonetized. And the strong assets will accrete. So that's my interest. Like, how do you make that happen? You know, there are a lot of ways. Introduce this to institutions. Work to educate the public. Work with the regulators to provide clarity on how to do it. You know, deal with the FUD. Stretch out people's time horizons.
+
+## [1:36:20] Speculation and modeling.
+
+[1:36:20] Can we talk a little bit about speculation and modeling? I think this is an important point to make. I don't think you can look backwards at charts to figure out what's going to happen next when you get a technology. If you were trading commodities with no technology influence, like you're trading corn versus soybeans versus...
+
+[1:36:48] you know, cattle futures. You could probably study your charts all the time and look for regressions to the mean, and you could plug in your weather patterns and the like, and you might come up with some trading algorithm. That doesn't work if I invent the new magic corn that you grow at once and it feeds someone forever. You know, all of your models don't work. If I create fusion and a little sugar cube,
+
+[1:37:16] If I have nuclear-powered cars that operate on a nuclear reactor that big, all your historic models don't work anymore. When you manage to create digital photographs and you upload them to an iPhone, all of your models about competition in the PC industry or which of the camera companies are going to succeed, Kodak or Panasonic?
+
+[1:37:45] You know, none of them, right? If you introduce a new technology that's two orders of magnitude or three or four better than all of the trading algorithms, all of the wisdom of traders, of speculators, of chartists, none of it matters.
+
+[1:38:09] I try to explain this to people. I look for the most brutal way. You're a very educated person. You have a PhD in nuclear physics, nuclear engineering, right? And you know everything there is. Yeah, I'm the first to say on my channel that all models are wrong, and some provide useful insights, but they're all...
+
+[1:38:30] At their core, they're going to be wrong. And I don't make any claims that any model is going to tell anyone what's going to happen by any stretch of the imagination. So if I walk into your room while you're doing all this trading and I take a gun. What trading are you talking about? I'm not a day trader. I don't trade. Let's say every single thing you know, if I walk into your room and I hold a gun to your head, the only question is, is it loaded and will I pull the trigger?
+
+[1:38:58] and everything you've learned in your entire life is irrelevant there's one thing you need to figure out is is it loaded will i pull the trigger how do you keep me from pulling the trigger everything else becomes meaningless and i i feel like that why is that because i introduced a new piece of technology or a new possibility into this system if the system is closed and adiabatic and there is no new energy source you can solve the problem in a closed system
+
+[1:39:28] But if the system is open and it's possible for someone to show up with a new approach, which is a – it might be a – for example, if Bitcoin is digital property and it demonetizes all other physical property, then $100 trillion of money is flowing into Bitcoin. And everything you've studied about Bitcoin in the past 15 years, all billion pieces of information are irrelevant.
+
+[1:39:57] One of my beefs that I have with the crypto community and with the traders is they're very myopically self-centered and they're focused upon their experiences and they try to relate everything to what they've lived through. And none of them hasn't expressed an opinion as to whether or not a fixed income mutual fund will buy Bitcoin. And my point is, if there's a hundred trillion dollars of money in fixed income mutual funds.
+
+[1:40:27] Whether they will buy Bitcoin, which you don't know, is more relevant than everything you do know and everything you've ever done and every single success you've ever had. They're all irrelevant compared to whether or not someone that is not in your ecosystem chooses to enter with amount of energy, which is 100x greater.
+
+[1:40:51] than the amount of energy you currently have under your control so i also to some degree i think you're projecting what your experience on other channels maybe onto mine on mine we look at a lot of charts that just show things like you know while the one-year roi it can be bad sometimes the people that stick around for for years and years these are the these are the people that gain the most it's basically complementary to what you do
+
+[1:41:14] I just stick to the data. I don't project my opinions. I show the data for what it is. We have all sorts of charts showing the ROI over various timeframes and whatnot to try to educate people on why. A lot of times people get scared off from Bitcoin because they buy whatever the local top is and then they capitulate when it's 50% down. I try to educate people on, hey, look at the models, look at the data, look at what it's done.
+
+[1:41:42] It's not going anywhere. My point is, the question is what data? Like, for example, what if I told you that all of the data of every trade of Bitcoin and Ethereum since the beginning of time and every other crypto trade and every result and outcome of everybody in the crypto ecosystem is all irrelevant data? The relevant data is whether or not one dude with $10 billion decides to buy Bitcoin tomorrow.
+
+[1:42:10] And that's not in any of your charts and any of your data. So you can look at any data you want, but saying, well, we look at data can be a crutch because people just look at their data.
+
+[1:42:22] Are you looking at the data of whether the 10 richest people in the world are going to actually invest $100 billion in Bitcoin tomorrow? But you also look at data. You spent a long time talking about how everything's depreciating, the US dollar's appreciating, everything's depreciating, Bitcoin's up a certain amount in a year. This is what we do on the channel as well. I just do it visually with charts, the same thing that you're doing when you speak. I like to visualize things as well.
+
+[1:42:48] I'm not saying that I can predict what's going to happen. I make no claims to know what's going to happen. I'm not critiquing whatever you've covered. I can't presume to know. What I'm observing is that if I look at Twitter, I look at what I see, and most of the chatter...
+
+[1:43:06] people tend to be very myopically focused upon their own trading data. And they want to extrapolate Bitcoin's future from Bitcoin's past, or they want to extrapolate some crypto from the crypto past. And so they tend to take a very closed system view. They think that they're a closed system. And I take an open system view, which is, for example, what will every politician in the world say?
+
+[1:43:36] The relevant issue is what about the $400 trillion that's not in crypto? That's relevant, right? The other point is I think that most of the traders, they're not technologists. So they're trading this stuff or they're talking like they're thinking it's commodity and they're comparing it to other commodities or other things they can trade. But like, for example, let's take Apple.
+
+[1:44:05] Apple was the winner, and you could not have predicted Apple was going to be the winner in 2010 based upon all the historic trading data of every company imaginable. But you could have predicted it would be the winner if you simply used the phone. If you used the Apple iPhone and you compared it to Windows and the Internet, you could have said,
+
+[1:44:32] It's very obvious this is a better user experience and one day a billion people will want that. And if you combine that with one other observation, I travel around the world and I see the Apple software is better and I see every wealthy person is using an Apple phone and an iPad. And the conclusion is Apple is going to win the entire affluent market and then they're going to build the entire ecosystem of Apple everything. And you're extrapolating from a product.
+
+[1:45:01] experience about where the world is headed just like google maps you look at google maps say this is better than a physical map you could have said one day five billion people will want to use google maps because it's better but there is no data in in the trading world that you could look at that would support that you would the data set that would support it would be
+
+[1:45:26] How many people live on Earth? How many people can eventually afford a $50 Android phone? If you look outside of the system and you pull macro trends and technology trends from outside the system, then you can forecast the impact of technology. But if you look inside the system, then all you're going to do is look at trading patterns and you're...
+
+## [1:45:55] Last words. (Debt, financial literacy and more)
+
+[1:45:53] You know, you're playing with these closed models, and I just feel like the closed models don't really give you, they don't give you that much insight. They're generally pessimistic, and the people that have an interest in pushing them, they typically want people to trade in and out of things because they're looking for some signal.
+
+[1:46:14] Bitcoin is cheap or Bitcoin is expensive or whatever, right? For the record, I'm not day trading. I have no interest in people trading. I don't even post affiliate links or anything like that. I don't have any interest in that. I think that that's not a good thing and that most people are probably going to lose their money if they go out and try day trading using whatever algorithm they want to use. So that's not what we cover on.
+
+[1:46:38] on my channel i mean to give you an example like if you if you just want to see an example like i mean here's
+
+[1:46:44] like here's a here's a chart that i i sometimes present on my channel and i mean you know i'm not necessarily saying that bitcoin has to follow any type of trend but in terms of educating the public on yeah like sometimes bitcoin can have a bad year but it generally trends up with time you know this is a logarithmic scale the one year two year three year and four year roi you look at this and you you can see exactly what you were saying earlier that you know no no
+
+[1:47:10] no investor is buying bitcoin with the idea of holding it one year it's gambling right it's pure gambling but if you hold it for a long period of time
+
+[1:47:20] At least what Bitcoin's history shows is that it works out really well. I would agree that it's a very deterministic view to say that just because it's happened before is a reason for it to happen again. But by showing these charts to people, you know, I've been doing the channel for over two years now. By showing these charts to people, it did allow some people, I think, to have a different view on Bitcoin and to stick it out for the long haul rather than capitulating whenever it drops, you know, a few percentage points or whatever.
+
+[1:47:49] I mean, but you're not really showing the future. And it's like if I said to you, you can build your building with steel, or you can build your building with clay or bricks. I mean, isn't there a different observation, which is like, I have a gun, you have a bow and arrow. Here's a gun, let me shoot it, okay? Are you going to show me the statistical history of all the fights with bows and arrows versus...
+
+[1:48:17] Guns? Are you just going to show me the gun? With Bitcoin, you could just give property to 5 billion people.
+
+[1:48:24] The historic ROI of Bitcoin isn't really as relevant as giving the thing to 5 billion people, right? I agree that it's not necessarily as relevant, but I'm just visualizing the same things that you discussed when you were discussing the annual returns of Bitcoin in your tweets and on this video versus other assets. The other problem, Ben, is you've got all these charts, but you're still missing...
+
+[1:48:51] the big thing. The big thing that happened was the currency collapsed 37% in the last 12 months. All your charts are an environment where the currency was collapsing 7%. Once you go, Pat, before March of 2020, the currency was weakening at 7% in North America. I mean, I have charts that plot the value of Bitcoin against other assets as well. I don't only look at the US dollar.
+
+[1:49:18] I'm just saying that if you live in charts and you want 10-year charts, well, you didn't have 10 years of the currency collapsing at 37% a year. You have one year. And so if you have jarring, jolting changes, you didn't have institutions buying Bitcoin for the 10 years. Institutions started buying Bitcoin in August of last year, eight months ago, nine months ago.
+
+[1:49:47] So when you actually spend tons of time looking at historic trading charts, you underweight technology and socioeconomic developments that are material, and you overweight statistical patterns in the closed system as it no longer is. I'm not calling them trading charts. That's what you're calling them. I've never mentioned them as trading charts. Yeah, but you're showing me ROI of Bitcoin in 2016.
+
+[1:50:14] It's like it's the it's the running ROI. It's basically to educate people on the fact that, yeah, like there's going to be volatility and you just sort of have to live through it. It's basically the same stance that you have. It's just I'm visualizing it. I mean, we just had downward volatility in Bitcoin. It dropped 50 percent. Right. So who cares? Right. I know you don't care. MicroStrategy doesn't care. I guess my issue is.
+
+[1:50:37] People are looking at these things and debating them. But if I told you the currency was going to collapse by 90% next Tuesday, wouldn't it be more material to point out to people that the currency is going to collapse by 90% next Tuesday?
+
+[1:50:50] than to have them study the last 10 years of trading of a lot of complicated things. I don't think it has to be black and white. It doesn't have to be one or the other. And also by saying something's going to happen next Tuesday is also a very deterministic thing. I mean, you're basically saying that something has to happen. But it is black and white in Argentina and in Lebanon this year. It is black and white. It's not black and white everywhere.
+
+[1:51:12] But it's black and white in a lot of places. Just because it's black and white in a few countries doesn't mean it's black and white in every single country in the world. Yeah, so I guess we come back to this issue of either you're a technologist, I hold the iPhone and I say Apple's going to win because it's good.
+
+[1:51:30] Or you're a chartist and you say, I just want to look at the statistical performance of Apple stock versus other stocks for the past decade and see what I like. Why can't you be both? Why can't I believe in Bitcoin from a fundamental perspective and also be interested in looking at the charts? Because you would have been wrong with the one and you're right with the other, right? What would I have been wrong about with the charts? Facebook went to a trillion dollars.
+
+[1:51:58] And it had eight years as a private company. I've used the charts for my own self to say, you know what, Bitcoin's going to appreciate over time. I've used the fundamental analysis to say, you know what, Bitcoin's going to appreciate over time. And Bitcoin does appreciate over time. I don't really think there's a problem with that. I mean, I don't understand why.
+
+[1:52:17] I think the problem, it's not that much, but if you're throwing in 27 altcoins, you're putting a lot more. I'm not talking about altcoins. I haven't mentioned altcoins once. I mentioned the theory. We're still back to the fundamental issue, which is the currency collapsed 37% in the last 12 months. That's the single probably most important macroeconomic driver.
+
+[1:52:41] I talk about the U.S. dollar all the time on my channel, and we talk about where it is. I mean, we talk about these things. I think that you think that I only just talk about algorithmic trading. I don't talk about that at all. Okay. We can go on another subject. We've covered this one enough. I agree. I think I made my point. I think that people should be reasoning more from first principles looking out over the next five years.
+
+[1:53:10] And there are a lot of jarring things that happen in the technology environment. It's more important that Square sells or PayPal rolls out Bitcoin to 400 million people than it is important what happened between the year 2010 to 2020. I agree. If Apple and Google roll out Bitcoin on their devices, that will be the single most important signal.
+
+[1:53:37] that we could have i agree hey i agree from a fundamental perspective i i completely agree i'm just saying hey some people need a little bit more guidance and to say that volatility is natural it's been around for a long time we're going to keep having it it generally appreciates with time we can agree to disagree on the importance of that but that's what i one of the things i find important the obvious conclusion that comes from that is since we know it's volatile you just need to take at least a four-year time frame and ideally a 10-year time frame
+
+[1:54:05] Because if you try to take a shorter time frame, you're going to be unhappy a lot of the time. Exactly. I completely, completely agree with you. What's the next thing you want to cover? I want to make sure we cover all of your issues. At least we have a thorough discussion of them. I mean, that wasn't an issue for me. You brought that one up. Yeah, I know. I brought that up.
+
+[1:54:25] yeah i mean i didn't i didn't really have anything else my last question for you was just you know what what were you planning on doing for you know the next 10 years i think you gave a pretty good answer to that and then you brought up the models so i was just sort of defending why i use models not to say that they're 100 right but just to say hey let's just look at the data and try to become somewhat educated on what can happen not what will happen but what can happen um but anyways i i do appreciate you you coming on the channel um if you have any any if
+
+[1:54:53] last words to summarize or, um, we can just call it here. Um, I, you know, I guess my, my last summer is in the Western world, we've got a devaluing currency. So you just got to find scarce assets that are going to hold their value over long periods of time. And everybody has, I think everybody's entitled to figure out what their favorites are.
+
+[1:55:19] I think that Bitcoin is going to emerge as the apex digital property. And I think that we're still early in that cycle of education. So I would say 99% of the world didn't really understand what Bitcoin was a year ago. And now I guess I would say that it's 98%. I think we're double the understanding, but there's still just a lot of education.
+
+[1:55:44] I think you find a lot of people can't even agree that it's digital property or they're not quite sure about the idea of digital property or what the definition of that is. So I think that the primary drivers are going to be the rate at which the market gets educated and the spreads. And I think the other drivers really going to be technology adoption, the big tech companies, the PayPals and the squares and the behavior.
+
+[1:56:11] of um of apple and google and the like and i think there'll be you know regulatory uh fud and also adult there's going to be clarity coming but it won't come all at once it'll come in every different country at a different rate with a different degree you know and they'll probably be these rippling things like two steps forward one step backwards and right and the like all of that all of that suggests that if you're
+
+[1:56:41] an investor in bitcoin you just you just gotta suit up and wait and be be ready for uh the jolting environment but um and on one other point we were we were might want to discuss which is just views of debt you know i think that the by far if the if the the dollar collapsed at 37 percent
+
+[1:57:08] against scarce assets or desirable stocks in the in the past 12 months and if the average house is up 12 percent then and and if other things like cryptos are up hundreds of percents and if nasdaq's up 50 then if you can actually buy a home and pay two and a half percent mortgage or two and a half percent interest for the next 30 years
+
+[1:57:34] That's a pretty good idea. Or that was a good idea 12 months ago if we look ex post facto. And if you have the ability to take out a home equity line and borrow 2%, then that's probably the cheapest, most stable money you're ever going to get. And probably if you were saving up your money waiting to buy the house and it's 25% more expensive today than it was 12 months ago, you probably lost. That's not good.
+
+[1:58:04] In general, if you have a portfolio, if you owned Bitcoin and you sold the Bitcoin a year ago to pay off your loan, you basically sold something going up 280% to buy dollars that collapsed in value 37%.
+
+[1:58:27] in order to get paid a yield of two and a half percent you're basically loaning money to the bank if you know people sometimes think that they don't want to be in debt but if you choose not to take the loan it's the same as giving the loan to the bank unless you have no assets to invest unless you're not invested if you're invested right it's it's you're in essence selling your asset or going short to go long the dollar
+
+[1:58:53] So it seems that one of the most rational things anybody could do is make sure they find long-duration, secure sources of financing that are cheap. And probably the cheapest money in the world I can find is people are getting mortgages at 1.5% interest on five-year arms right now. It's incredible. To clarify, I think the main problem comes, and this is not...
+
+[1:59:21] related it's not you of course but the main problem is when people you know take out debt um but they don't act they don't actually have the income to cover the loan payments like this this is what people did in 2017 like i was around back then there were tons of people that did this obviously it's not a smart decision if you don't have the income to cover the loan but some people do that so assuming assuming that everyone is financially literate it could make sense but that's also taking a huge assumption that's not actually true
+
+[1:59:48] Yeah, I'm sure we can find examples of people that have taken on debt that they couldn't cover. Yeah, so I just wanted to clarify that. I think if you can cover it, it's one thing. But if people are taking on debt that they really can't afford, that's a completely different thing. So I just wanted to clarify that. Yeah, I think that the point that's worth making is that this last 12 months, we are in the one year in the last 100 years.
+
+[2:00:18] With the lowest mortgage rates and the lowest interest rates for like borrowing money from the bank and the highest rate of inflation, the highest rate of monetary inflation, right? If we have 37% inflation and you can get a 30-year loan for 2.5%, right? That spread.
+
+[2:00:42] of interest rates at two and a half percent and inflation rates north of 30 that's unprecedented maybe in the history of the united states but certainly in my lifetime and so when the inflation rate was seven percent and the mortgage rates were four percent you know it's like i could borrow money at four four percent and invest in the s&p at ten percent and i take the risk so you're you got a six percent arbitrage
+
+[2:01:07] But when the S&P goes up 40% and you can borrow money at 2%, you got 38% arbitrage. And so conventional wisdom born over the last 40 years to be careful about debt. Again, it makes sense until somebody punches a hole in the window of the airplane and the oxygen is running out. And then conventional wisdom is like, I need to act with a bit more alacrity or more aggression. I feel like right now.
+
+[2:01:35] Right now, the risk to the average person is much more heavily weighted toward inflation than it was, right? It's like, again, it's 7% to 37%, six times, five times as much inflation, right? That's the issue. The number one issue is to debate just how bad is it, and maybe the number two issue is how long is it going to stay this bad?
+
+[2:02:03] It's not going to be 7% a year for the next five years, but hopefully it won't be 30%. Maybe it'll be 15% to 20%. But we're in a new environment where it seems that the political policy is to keep interest rates low, but at the same time to create monetary expansion high. If you're actually working for a salary, that means your salary in cash is being devalued at 15%, 20%, 25% a year in purchasing power.
+
+[2:02:33] It got devalued 37%. Literally, the same share of S&P stock cost 40% more today than it cost 12 months ago. I know that you can't cherry pick that one date because if you had a rolling thing, annualized, figure out what day of 2020 or what annual number in 2020 you want to compare against now. Let's just say that we know that the monetary inflation rate is much higher and the spread.
+
+[2:03:02] between interest rate and then that and the monetary inflation rate is expanding which means the real yields are flipping negative in essence paying off a loan is the same as giving a loan which is the same as basically accepting a minus 15 percent real yield on the money that you that you had and so this maybe everybody's not sophisticated to figure it all out but if you don't figure it out you're
+
+[2:03:31] the one that's getting diluted, right? Right. Well, I mean, I think, you know, some people, they, you know, they have their income, they use it to pay their bills. And then maybe like they, you know, if they don't have the actual income to pay the loan, that's where it becomes an issue, I think. Which, I mean, I know for you, this is common sense, right? This does not need to be said that you need to have the income to pay off the loan, right? I'm not implying that. I just want people to be careful like that. Like, I just, you know, want to clarify that. The issue there is you could basically finance the asset to pay off the loan.
+
+[2:04:01] Or sell the asset. If the asset went up by 40% in the past year, you could have sold 2% of it to pay off the loan, right? Right, but then if someone...
+
+[2:04:12] You know, if it drops and then they need to pay it off, then that becomes an issue if if they have to pay it off at a very specific time. So, you know, having the freedom to hold it for 10 years, this is what you need. But if you have to pay off the loan in, say, six months, this would be a huge risk for people. Well, the real problem is every every government in the world is conspiring to drive up the price of assets. So I guess the question you got to ask yourself, Ben, is that.
+
+[2:04:39] If everybody on Wall Street is 40% richer doing nothing this year because of political policy, who paid them? Like, where did the money come from? If 10% of the population is 40% richer doing nothing, then who's poor? Clearly, the dollar is being somewhat devalued here. I'm not arguing against that. No, but you're still not answering the question.
+
+[2:05:08] Think really hard. If 10% of the people holding all the assets are 40% richer, who's poor? Because it must be everybody else. And so everyone that paid off their loan or doesn't have the loan is the one that actually had the wealth stolen from them. It's a zero-sum game. We have the same amount of stuff. Yeah, I would agree that it's a zero-sum game. Some people own 40% more of it, which means that the other people own less of it.
+
+[2:05:37] And the ones that own less of it are the ones that have a conservative strategy, which is to go cash rich or not be in debt, you know? Right. Right. So that's the dilemma here, which is, yeah, this is the enraging dilemma. Because if you're responsible and you save your money and you don't take on debt, then you're asset poor.
+
+[2:06:04] And you've got no debt, you're asset poor, you have no liabilities, but you have no asset. And then the political system just made all the assets 40% more expensive so that you're 40% poorer. And they took it from you. And they gave it to the people that took the other side of the trade. And so it's a massive wealth redistribution. And that's the real moral hazard.
+
+[2:06:32] that we're stuck in today. I mean, I agree that debt is, yeah, I mean, it can easily be a good thing. I just bought a house a week ago, in fact, and I have a mortgage, so I don't think it's a bad thing. I don't think that debt's a bad thing by any stretch. I don't want to imply that it is. I just think there's a...
+
+[2:06:51] People just need to be smart with their money. I mean, people need to be financially literate. And if you're going to be taking on a loan to do anything with, you just got to make sure you can pay it back regardless of what it is. You know, whether that thing that you're buying appreciates or depreciates in the short term, you need to make sure that that's not a problem for you. And if it's not, then it's fine. I think probably the key thing to end this with is that with regard to investment, the right view is you're either a saver, which means you're holding the money for 100 years.
+
+[2:07:20] Or you're an investor and you're holding the money for 10 years. A saver says, I'm going to put a million dollars in Bitcoin and hold it and give it to my great grandchildren. An investor says, I'm going to buy Apple and Amazon and Facebook and hold it for a decade and I'm not going to look at it. A trader and a speculator is trying to make money in a week, a month, a year, a day, a minute.
+
+[2:07:45] And that's on the asset side. On the liability side, if someone would give you a loan for 100 years at 2% interest, you should take it. You'll be dead before it comes due, right? It's a no-brainer. If they'll give you the loan for 30 years, you probably should also take it. If they're not going to market to market and it's long-term, then they're just giving you free money. If, on the other hand, someone is going to give you a loan that they mark to market every minute,
+
+[2:08:14] And force liquidate you like, you know, go ahead and trade on 10x leverage force liquidated the stock trades down or the Bitcoin or the crypto trades down 10%. You lose your life savings. Not smart. So I think that when you think about debt financing, you should have the same view that you have with with asset investment, which is you want to have a long duration. And then you want to have a you want to not be marked a market like it.
+
+[2:08:44] If it were to trade down 50%, you should still be willing to hold it, and you should know that your bank isn't going to call your loan. And if you have that situation, like MicroStrategy, we have debt, but none of it's marked a market, and Bitcoin could trade down 85%. It could trade down 99%. It could trade down 100%. The loans don't get called, right? And so we have patient capital that's fixed capital.
+
+[2:09:11] The people that get themselves in trouble or struggle are people that have capital that can get withdrawal. Like my limited partners will withdraw the money if they don't make money every quarter. That's why the hedge fund guys can't take risk. Because if they have one down quarter or one down month, everybody withdraws their capital. And so that constrains them.
+
+[2:09:31] And they have to fight the carry, right? They have to be able to outperform over the next several quarters to be able to take the same fees and whatnot. And that's why the hedge fund lifespan is not very long, because if they have a bad quarter or two, they might just close the hedge fund down and go start a new one. Yeah. Yeah, so what you want is permanent capital. And you could even say, look, I'm going to tell...
+
+[2:09:56] I have a million dollars. I'm going to put $400,000 in savings for 100 years. I'm going to put $200,000 and invest in my favorite five ideas, but at least for a decade. If I can't hold them a decade, they're not investments. They're speculations. I'm going to take my next chunk of money and I'm going to trade with it or speculate with it.
+
+[2:10:16] And maybe even just and the last chunk of money is entertainment and gambling. I'm just going to do it because it's fun for me to do it. I'm going to bet on random team. And if you actually divide your money into those buckets and then you and you're honest with yourself, then you'll probably be fine. And then on the back end, you know, just stay away from short term debt. Always.
+
+[2:10:39] If you're going to take a mark to market, even if it's a loan to value 20%, there's always a risk that the thing could trade down 80% for a single minute or a single day or a week. You get a collateral call. You can't make it. You get wiped out forever. That's the problem with mark to market. On the other hand, borrowing 20% against your assets for five years or 10 years means that...
+
+[2:11:02] If you're 80% wrong for a decade, then you've got a problem. But there's a big difference between being wrong for a decade consistently versus being wrong for a week or a day. So everybody's got to search for that. In theory, in a monetary inflating environment, if you can find a way to build up an asset portfolio of high-quality assets that are not too correlated with each other.
+
+[2:11:30] That's the real big issue. Are they correlated because of political risk, counterparty risk, or currency risk? If you do that and then you finance them at a very low rate on long duration, then if the money supply expands by 10% and your financing cost is 3%, you have the 7% arbitrage for sure. And if you're smart and you get the alpha and you pick the winner, then you get another 10%. And that's how you generate wealth.
+
+[2:11:59] or maintain it and getting upside down the other way right paying off paying off everything and having no debt and then going to cash or going long cash or cash derivatives that that's put you against the headwind and then then the world's working against you and that would be a large portfolio of cash or fixed income stuff and of course the worst idea
+
+[2:12:24] go and invest in a country where the currency is collapsing with currency derivatives, right? Like that's the worst idea. And most people wouldn't do that willingly, but sometimes, you know, it does happen. The best ideas if you're in one of those countries, get out or at least get your money out. I can't move. And you can't do it with conventional instruments because you have to sit with counterparties like banks, but you can do it with Bitcoin. So if you're in Syria or you're in...
+
+[2:12:51] lebanon or argentina and you can buy bitcoin you put it a bank in cyberspace and at least that way you avoid the counterparty risk of a local bank you avoid avoid the local tax and political policy and you avoid the local currency headwind that undermines you oh well anything else we want to cover
+
+[2:13:13] You know, we've been going for almost two and a half hours. If anyone is still watching the video at this point, I would be pleasantly surprised. I really do appreciate you coming on the channel. I feel like you've given us all some insight into, you know, obviously your views on Bitcoin, but giving us insight into institutions and what challenges they have to get into Bitcoin and sort of the timeline there, which I think a lot of people are interested in.
+
+[2:13:40] And yeah, I really appreciate this discussion. Thank you for coming on. You're always welcome to come talk about Bitcoin and Ethereum if you want on the channel. And yeah, thanks for coming. And I will see you guys next time. Great. Thanks for having me.

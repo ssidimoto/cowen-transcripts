@@ -1,0 +1,135 @@
+---
+video_id: ire3HDdmzZE
+title: "Coronavirus cases continue to grow exponentially"
+date: 2020-03-12
+url: https://www.youtube.com/watch?v=ire3HDdmzZE
+duration_s: 1299
+words: 3883
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Impact of the pandemic"
+  - "01:57 Economic and market reaction"
+  - "04:07 Data trends and growth"
+  - "06:40 Extrapolation and projections"
+  - "08:26 Comparing virus statistics"
+  - "11:05 Doubling time analysis"
+  - "13:26 Bitcoin and market cycles"
+  - "17:16 Risk management and community"
+---
+
+## [00:00] Impact of the pandemic
+
+[00:00] Hey everyone. Today we're actually going to talk again about COVID-19 or the coronavirus. This is affecting markets everywhere, obviously, which is the reason why we're talking about it. Normally we just stick to talking about cryptocurrency, but today we're going to dive into COVID-19, give an update on some of the stats that we're getting. Obviously there's uncertainties in the data, but we're going to go ahead and press forward. So if you guys like the channel, please subscribe. We'd love to have you here.
+
+[00:30] looking to expand the channel some and focus on some other things, including things that are affecting markets like coronavirus. So some of the recent headlines, if you haven't really been following the news, today the World Health Organization declared COVID-19 as a pandemic. So that was pretty eventful in that we're finally saying it is a pandemic. It is spreading globally. A lot of people are going to be getting infected.
+
+[00:59] Later this evening, we had an announcement that travel from Europe to the USA is restricted for 30 days starting Friday for foreign nationals. So if you're still a, the recent headline is that if you're a US citizen, you can still come back. But if you're a foreign national, then you're going to face restrictions for the next 30 days starting Friday, maybe not including the UK, but including the rest of Europe.
+
+[01:28] We also saw that the NBA season was canceled. So, you know, there's a lot of people out there that kind of ignore whatever is going on in the media and what's going on worldwide. But they are avid basketball fans. And this is really now affecting people, you know, that maybe weren't otherwise affected. You know, the NBA has canceled their season. March Madness. Crowds are not going to be allowed. So only, you know, only family members and people, you know, people that are close to the teammates.
+
+## [01:57] Economic and market reaction
+
+[01:57] um other news italy obviously we know that it's been under lockdown they've shut down nearly all the shops except for like grocery stores and pharmacies basically everything is shut down and i think even today the number of cases went up by like 2000 or something so they're really trying to to put a stop to this virus in italy the dow jones industrial average entered a bear market so it officially ended its
+
+[02:25] 11-year bull run, which I believe the anniversary of the start of that bull run was exactly 11 years ago. And of course, the NASDAQ and the S&P 500 are very close behind and could also easily enter into a bear market. And clearly, we can tell that, you know, crypto markets are responding negatively to the news. We've talked about this in the past in terms of a recession, what would happen if the world economy is, you know, is
+
+[02:55] um kind of going down the tube in a sense well people tend to liquidate high-risk assets and there's no exception for cryptocurrency um it's not you know bitcoin is it's not adopted worldwide yet it's still going to be you know it's still responsive to news and even in bear markets you can
+
+[03:14] I like to say that, you know, when the news comes in, it reacts according to what the market is in. So in a bear market, any bad news is, you know, people usually react really badly to it and there's sell-off. But in a bear market, if there's good news, it's often ignored. Well, on the other hand, in a bull market, people tend to ignore bad news and just react positively to good news. These are some things that I've, you know, noticed over the years.
+
+[03:45] But anyways, you know, the global economy is definitely in shambles right now with a lot of stocks being down significantly. And of course, this travel restriction is really going to hurt airlines. And of course, also cruise ships are also going to be affected with all the restrictions placed on them. So let's go ahead and jump into some of the data because I posted this a couple of days ago and I wanted to give an update.
+
+## [04:07] Data trends and growth
+
+[04:13] two days ago i posted a video that showed you know china and everywhere else and obviously there's especially with china i imagine there's going to be some uh you know the number of cases reported are is not necessarily that accurate but this is the data we have uh if you feel the need to
+
+[04:29] Talk about the reliability of the data. You can feel free to do that in the comments. But this is what was going on everywhere else in the world. This was two days ago. So let's update this. You can see that we've continued this trend. So we're still in the exponential growth phase. We have not transitioned to logistic growth, I should say. To remind you, this is exponential growth and this is logistic growth. So at some point, we would expect this to level out.
+
+[04:58] you can see that for china that's basically what it looks like you know you can see that we start off we enter exponential growth and then we we turn it over eventually and start to level out now obviously you're going to say well this isn't necessarily reliable i'm not arguing that point i'm just saying this is what it would look like um if we were to see you know at some point this will level out it won't go up forever uh and it's just a matter of of when it starts to level out and a lot of that will have to do with
+
+[05:24] you know the response of nations and governments and towns and and just everyone if if people can you know distance themselves social distancing you can stay away from other people and try to uh reduce the the chances that you're infected and obviously if you are infected then taking the appropriate precautions um but one of the things i i wanted to talk about too is is this daily growth factor and this is basically if you take the number of cases yesterday and multiply it
+
+[05:53] or you take the cases number of today and then divide it by the cases yesterday, you'll get the growth. And you can see that, you know, as long as we're above one in this region, we're going to be seeing exponential growth. And recently it even started going back up again. So that's, I just wanted to alert everyone that we're not continuing to go down in the short term. It actually started to move up, but also recognize that even in this, there's a lot of uncertainty just because a lot of places.
+
+[06:18] You know, there's still a lot of testing that needs to be done. And in the U.S. especially, I would say that there's a lot of people that want to be tested that are hopefully going to get tested at some point soon. And we're likely going to see the number of cases skyrocket in the United States, just as more and more people get tested and even as the infection spreads. So I also wanted to show...
+
+## [06:40] Extrapolation and projections
+
+[06:41] this logarithmic scale so this is the number of cases on on the y-axis and um this is the the red dots is are basically all the all the cases except for in china and this was our regression line and this was as of two days ago
+
+[06:57] And we drew an extrapolation, and we talked about the dangers of extrapolation. Obviously, it's not wise to typically extrapolate, but that we did it because we want to get an idea of where this could be headed. And obviously, at some point, we would expect this to level off and not continue up this curve. But if we update this, you can see that we have continued to stay exactly on that curve. So this was two days ago, and then the next two data points basically fall right on that curve.
+
+[07:26] As you can see, as I toggle back and forth. So again, we're probably going to continue to move up this curve. I wouldn't even be surprised if we started to move above it as more people actually get tested. Because I get the impression that there's probably a lot of people that have it that just haven't been tested yet because they either don't have access to the tests or maybe they're just self-quarantining themselves at home, assuming they have it and they're just not reporting it.
+
+[07:55] But anyways, maybe they will report it if they get sick enough. And maybe as more and more people are tested, we might see a spike. And I think what's going to be interesting is how the public responds to that spike. Because in the United States right now, there's just a little over a thousand cases. And I would expect that to move up substantially several times over the next several days. So we're obviously going to follow that and see what...
+
+## [08:26] Comparing virus statistics
+
+[08:24] what transpires there um i wanted to to talk about you know because there's a lot of people that will compare the coronavirus with infection rates and and and whatnot with the flu and of course there are some differences between the coronavirus and the flu uh you know coronavirus is
+
+[08:42] You know, it's fairly new and there's just no immunity to it right now. And actually, I think I've heard of some cases where people get up more than once. The death rate is pretty high. Obviously, the flu has killed a lot more people this year. But there's still a lot of unknowns that come with the coronavirus in terms of is it going to dissipate as temperatures warm up? You know, there is even news today that Tom Hanks got the coronavirus and he's in Australia.
+
+[09:13] And, you know, clearly it's a lot warmer in Australia right now because they're in the southern hemisphere. So let's talk more about the infection rate because this is the average number of people infected for each sick person that has it. So let's say if I were to get sick, how many people on average would I infect? So for a regular seasonal flu, it's about 1.3.
+
+[09:41] We've had a few pandemics in the past. So we had the 1957 flu pandemic. It was around 1.6. The 1968 flu pandemic around 1.8. The 2009 flu pandemic around 1.5. Now the Spanish flu back in the late 19 teens, 1918 or so, it had an infection rate, an average number of people infected for each person of around two to three. And that killed millions and millions of people. Now COVID-19 is currently at 2.2.
+
+[10:10] And I think one of the reasons why the Spanish flu killed so many people, too, was just because people minimized it. And people didn't take it seriously. And by the time they did realize it was a serious threat, you know, it was kind of too late at that point. Now, the pro, I guess, with COVID-19 is that if you're young and healthy, it tends to not be as lethal.
+
+[10:37] than the Spanish flu was because the Spanish flu killed a ton of people that were young and healthy. Whereas COVID-19 seems to be a lot more deadly towards elderly people and people with underlying conditions. Now, obviously that's still concerning because if it's any population, if there's a very high death rate, then it's concerning. But I just wanted to highlight some of the differences there.
+
+## [11:05] Doubling time analysis
+
+[11:05] And I also wanted to talk about the doubling time. So this is a graph that I showed a couple videos ago. I didn't show it in this video. But if you go back and look two videos ago, or I said two videos ago that I was talking about coronavirus, we looked at the doubling time, but we were just looking in China. Now we're looking at the doubling time of everywhere in the world except China. So we're just trying to take the information that we have and obviously recognizing the uncertainty in the data, but trying to understand
+
+[11:35] this growth rate by looking at the number of days it takes for the number of people infected to double. And you can see that early on it was only taking two days and then it shot up to three days, four days, as high as eight days. This was kind of like during that initial phase where it was starting to slowly spread to different countries.
+
+[11:56] But then it started coming back down. And this is not good because that means the time to double is coming down. So we've even gotten to the point recently where the time to double has only taken three days. So the number of cases in the world, other than China, if you were to, you know, see how long it took that to double.
+
+[12:14] It's been as little as three days at the end of February. And then in late February, early March, it was four days. And currently, we're at around five days or so. And the reason it doesn't go out until our present day is because we just haven't doubled yet from whatever the number of cases was on March 7th or whatever it was. So these are just some statistics that I think are interesting.
+
+[12:43] obviously we would like to see this move back up uh and we would ultimately want to to see our our our curve here kind of flatten out some however as i mentioned with the with the cases that are continuing to be shown positive and as more and more people get tested and naturally a lot more people are going to test positive we might even go above this line and in fact you can see over here we went above it and then we've we've been on the line for about a month or so
+
+## [13:26] Bitcoin and market cycles
+
+[13:13] So I don't even know that we would continue to stay on it. I think it's possible that we come above it in the short term, especially if people start to get testing, if the masses can start to be tested. Now, the reason we're talking about this video is because it's obviously a big topic on everyone's minds right now because it is affecting everyone's lives. And whether you think that people are overreacting or not, that's pretty much irrelevant to the fact that it probably will affect your life.
+
+[13:41] considering that schools are closing, travel is being restricted. So even if that is your mentality, it's still important to note that it will affect your life and it is affecting the global economy. And because it's affecting the global economy, we've seen things like the Dow Jones going into the bear market territory with the S&P and Nasdaq likely to follow. And additionally, we're seeing these moves in cryptocurrency where we are seeing corrections.
+
+[14:10] You know, a lot of people might say, well, this is just a Tuesday for Bitcoin or this is just another day, you know, and that could be true. But I think it's also important to consider the fact that Bitcoin has never experienced a recession and that there are going to be some people who choose to sell because if the rest of their portfolio is performing very poorly, then they might.
+
+[14:34] liquidate their high-risk assets for cash it's just it's that simple it can't be that they're completely you know unequivocally uncorrelated it seems natural that they would be correlated because we've already in the past we've seen you know the crypto markets react to other other news um that happens all the time now i i still think that
+
+[14:57] Bitcoin is still on track. Right now it's still within that primary logarithmic regression band. It hasn't really fallen below. I would say if we were to get the lower part of the band that we have is at a price of around $5,000. The 200-week moving average is around $5,500, which we've always held as support. The 100-week moving average, which we held as support a few weeks ago,
+
+[15:26] is at around $7,200, $7,300. And Bitcoin is just sitting north of that. So we obviously will continue to monitor that. But again, if you see that Bitcoin drops a few thousand, then it doesn't necessarily mean that...
+
+[15:45] you know it's it's crashing to an irreparable state it just means that maybe people are are you know liquidating some of their assets in the short term and that bitcoin is going to trade near the bottom of the band for a while um and and if you think about it you know in this channel we do push the cycle or the theory of lengthening cycles uh as opposed to the four-year cycle theory and already if you were to compare us with four years ago
+
+[16:13] You know, the state of Bitcoin four years ago, which was a lot better than it is now in terms of where it was with respect to other key indicators like the 20-week moving average or what the relative strength index was and things of that nature. You can just look to see that it was a healthier market at the time. And I do expect that to return to Bitcoin. But if the entire global economy goes through a recession...
+
+[16:40] and or even a depression then i i really can't imagine that bitcoin is going to be going to six figures in in the short term which is you know further supporting the idea that we're more likely to see a a run to say six figures um sometime out in two or three years from now could be late i think the earliest i could really see it um would be late 2022 um i could also see it in 2023
+
+## [17:16] Risk management and community
+
+[17:10] it's possible even 2024 but uh you know i i don't i really don't see it happening in 2021 and i just want people to be aware that you know there's there's no such there's no such thing as a sure thing you know cryptocurrency obviously comes with its risks and that needs to be taken into consideration so if you if if you're investing more than you can afford to lose then you are doing something wrong and if you're investing you know money that you're going to need in a month if it you know no matter what
+
+[17:40] then it probably doesn't make a lot of sense to be putting it into high-risk asset. Now, this is not financial advice. This is just the way I operate. You need to manage your risk and not be super speculative that you think that something has to go up in the short term because you prescribed to a four-year cycle theory.
+
+[17:58] that is somewhat preconceived over just the prior cycle and the fact that the halvings are spaced approximately every four years but if you really dig into the data i think there's a lot of evidence that supports the fact that it's likely a lengthening cycle now if it's a four-year cycle i would love it i'm sure most people would love it because then it means that we can take profits at you know likely really nice gains um quicker but let's let's be level-headed about this let's look at the data
+
+[18:28] the data makes it seem like the cycle is going to take longer and if it does then we need to be prepared for it if it doesn't we're also going to be prepared for it and this is the reason too we're analyzing other aspects that affect markets you know it's it's important i think that
+
+[18:45] global markets are healthy and in fact bitcoin has performed very well over the last 10 to 11 years and and during that time global markets have also you know the the traditional markets like the dow jones and the s p the nasdaq they've all been in bull markets for that entire time because you know bitcoin was born out of the 2008 recession so let's not completely discount the fact that
+
+[19:09] you know we can't just say oh well there's no correlation there there's you know i've looked at the correlations before so if you look at the bitcoin bear markets so if you look at a bear market for bitcoin and look at the correlation coefficient between the bitcoin bear market and what the s p was doing at that time there actually is no correlation
+
+[19:29] However, we haven't had a bear market in traditional markets to then compare to Bitcoin. So this will give us some data that we can then use to try to give ourselves more information down the road because this channel only started in 2019. I'm planning to continue to grow this for years and years and years. So this is just going to be more data that we can look back to in the future to try to identify these macro level trends in the market and help people plan accordingly.
+
+[19:58] So, with that said, I hope you guys enjoyed the video. I know some of you prefer me to just stick to, you know, looking at Bitcoin and whatnot, but I am hoping to expand the channel a little bit and to look at markets and things that are affecting markets and how it ultimately plays into Bitcoin because, you know, some level of fundamental analysis, I think, can go a long way.
+
+[20:19] than only looking at price charts. So if you guys like this content, again, I would really appreciate it if you subscribe to the channel. And if you want to talk about this stuff and dive into the charts, then check out this Telegram link here. You can find it in the description below. And go check the Telegram channel out and talk to everyone about what your opinions are. We try to keep the group well moderated. And actually,
+
+[20:47] um we're approaching 2 000 members so we will be getting a second person to moderate the chat we already have so there's me there's one other guy named the dawson and then we're going to get one more person to to help moderate that chat i feel like every a thousand members or so i'll add someone to help moderate so that it doesn't get too crazy in there and so that we can continue building you know a community that can is you know they're we're level-headed
+
+[21:12] We're not, you know, I'm not here to just show referral links to you guys so that you go leverage trade and lose your money. That's not the purpose of the channel. We try to take a serious approach, a disciplined approach, so that, you know, we can all benefit from the analysis that is presented. So if you guys like that and want to be a part of that, then check out the Telegram link. And I hope that you also subscribe. And I will talk to you guys next time. Bye.

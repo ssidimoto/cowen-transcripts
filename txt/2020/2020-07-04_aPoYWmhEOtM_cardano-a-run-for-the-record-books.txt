@@ -1,0 +1,169 @@
+---
+video_id: aPoYWmhEOtM
+title: "Cardano: A run for the record books"
+date: 2020-07-04
+url: https://www.youtube.com/watch?v=aPoYWmhEOtM
+duration_s: 1665
+words: 5258
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Cardano ADA risk analysis"
+  - "02:08 ADA regression chart review"
+  - "03:45 ADA market cap comparison"
+  - "07:37 Future ADA ROI projections"
+  - "13:11 Understanding one-year ROI"
+  - "15:43 Technical analysis of ADA"
+  - "20:05 Taking profits and strategy"
+  - "24:17 ADA outlook and summary"
+---
+
+## [00:00] Cardano ADA risk analysis
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about cardano and its native token ada so if you guys like the content please go ahead and subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below let's go ahead and jump in so as we've you know we've been following cardano for a long time now uh congratulations to everyone you know who is buying in this region down here if you if you were let me know in the comment section below
+
+[00:25] um but what you can see is this is a risk metric for for ada goes from zero to one zero being you know the dark blue region where it's a historically low risk level um and dark red meaning historically high so we have this for other coins like bitcoin and ethereum obviously the one for ada isn't as you know isn't as mature of an indicator just because it hasn't really been around that long but remember the risk levels are dynamic
+
+[00:52] You can even see that the risk level here was lower than it was over here. So one of the things you can note is that we really have been moving up the price ladder and subsequent risk ladder, and we've recently crossed into that new risk regime of 0.4.
+
+[01:10] And while it's fairly commonly known that for Bitcoin, I don't actually consider personally, and this is not financial advice, but personally, I don't actually start selling Bitcoin until a risk level of 0.5. But you have to be careful with altcoins, you know, just because of how finicky they are and how easily they can move up and down in the short term, especially with respect to Bitcoin. And you also have to remember, too, that
+
+[01:37] the the risk metric for bitcoin is optimized for lengthening cycles and diminishing returns whereas the ones for the coins uh are not optimized that for that yet just because we don't really have enough data i don't have enough data to project you know in any confident fashion what i think it would you know it would look like um so with that said i mean you know ada is now at around 10 cents so we did make it um but the risk level is is now around 0.4
+
+## [02:08] ADA regression chart review
+
+[02:05] And we'll talk a little bit about that later. I want to go through some of the other graphs. This is the regression chart I've shown for ADA a few different times. This was what it was the last time I showed it. And I said, as long as Bitcoin continues to stay above the 20-week moving average,
+
+[02:23] then I think the price is going to continue going up in the near term, primarily on anticipation of, you know, the rollout of the mainnet, Shelley. And especially since the incentivized testnet was going so well, it seemed likely that the price would continue to increase, and it has. And, you know, you have to remember, though, you know, we like to stay level-headed on this channel. We're not like a, you know, I'm not just going to tell you that ADA is just going to go increase monotonically.
+
+[02:51] you know to a dollar because it's not i mean there's going to be several several corrections along the way um and and 10 cents could be an area where we where we pull back some i mean we don't really know at this point uh but this is where we currently are on the regression chart
+
+[03:06] You can see we are kind of climbing that ladder, you know, from the orange band to the yellow and then to the yellow to the purple. The next one would be green. You know, I mean, we're really not that far away from it, just a little bit more because, I mean, up here, the blue line would be at around 20 cents. So getting to the green line is, you know, only a few more percentage points to go and we'll be there.
+
+[03:30] um so you know this regression line again isn't as useful as the one for bitcoin but i i do show it because i think a lot of people that follow the channel just like to kind of see where we are even if it even if it isn't as predictive or as useful as the one for bitcoin so this was a chart i showed for ada uh you know what if ada had the market cap of
+
+## [03:45] ADA market cap comparison
+
+[03:50] eos litecoin xrp ethereum and bitcoin we did this one about a month ago or so and you can see that at the time the price of ada was around eight cents and you know if it had the market cap of eos um then you know you know if it had the market cap of of all these different coins you can see that we would have that the price would have continued to to increase um but now uh ada has taken over uh you know some some coins and one of the ones here obviously you can see that
+
+[04:20] that the red dots are what it was last time and then the blue dot is what it was this is what it is this is what it is now so the price has moved up from eight cents to ten cents okay and if ada had the market cap of eos then in fact the price would be lower last time the price would have been higher because uh it was higher up on the on on the market cap ratings um but what's interesting is you can see that with respect to every coin up here
+
+[04:49] uh you know ada has gained value since that video against each of these coins and the way you note that is because in the last video we know that if ada had the market cap of these other coins it's the red dot now it's the blue dot which means um you know the the the valuation of of those other cryptocurrencies like bitcoin and ethereum we know that those market cap the market caps of those coins have um have decreased okay
+
+[05:18] But at the same time, while they have decreased, ADA has gone up. I mean, we know that Bitcoin has been fluctuating between $8,600 to $10,000 for quite a while now, for a couple months. And despite the fact that it's kind of at the lower range right now, ADA has continued to move up. And this is one of the reasons why I really like covering this coin. It's not because the price is going up. We covered it even when it was $0.02. It was just because I think it is a promising project.
+
+[05:47] To have on this market cycle, I've said many times that it is my primary hedge against Ethereum because, you know, they really are rolling out the main net very soon. And I do think that, you know, proof of stake and also decentralized finance, these kinds of things will likely help catalyze the bull market.
+
+[06:09] But note that if you go up the rankings here, I mean, if ADA had the market cap of something like Ethereum, then the price per ADA would be 10 to the zero, which is $1. And of course, some of you may think, why would I even show Bitcoin on here? Because if ADA had the market cap of Bitcoin, the current price of ADA would be around $5 or $6. You might think, oh, that's ridiculous. ADA would never get to the market cap of Bitcoin. You have to remember, like I said in the last video,
+
+[06:37] uh this would be the market cap of bitcoin today if ada were to ever get to this point which obviously is a big if um
+
+[06:44] it automatically assumes that bitcoin would likely be over six figures uh you know ada i don't see going to just you know to five or six dollars if bitcoin is still around ten thousand it's just it's not going to happen most likely um and for those who still think that it's completely ridiculous i also will remind you that in the last market cycle if you if you go back and look at the market caps of ethereum and bitcoin in in 2015
+
+[07:12] And then, you know, the market cap of Ethereum was, you know, was absolutely tiny. And it overtook easily what Bitcoin was back then.
+
+## [07:37] Future ADA ROI projections
+
+[07:23] So you have to remember that when we project out these prices, we're talking about, okay, well, this is encapsulated in the fact that Bitcoin would likely need to go to 100K or a little bit higher to realize these types of moves. This shows the return on investment of ADA and Bitcoin days since inception. So they're normalized to show kind of where each project is at. Now, one of the things with ADA that it's kind of, you know,
+
+[07:51] to be completely honest uh you know with regards to ada i don't actually think it had any business um you know really being part of that last tell into the market cycle uh it would almost be better just to kind of forget about this because i mean really back over here we were still two years away from from the test net
+
+[08:12] because we're talking about, you know, December of 2017. And then the testnet was finally launched in December of, you know, the incentivized testnet, I should say, was launched in December of 2019. So we were literally two years away. So to some degree, you know, ADA had no business being part of this in the first place. Now...
+
+[08:32] it does have it does have all the business in the world of being part of this market cycle as far as i'm concerned i do think it's certainly one of the more promising projects out there and you can see that you know since our um we did return to a a return on investment since inception you know we returned down to one meaning you your your value is your the valuation of of what you're holding is worth the same as when you would have invested had you bought you know at the the early prices
+
+[09:01] um and you can see we return to that level over here and we return to it once more um and now we're hopefully starting to continue to make our way up but we know that things do not monetarily increase in this space if if we're lucky you know this would be sort of you know maybe the most bullish case i could i could see for ada uh in terms of in in the confines of thinking that bitcoin will go to 100k over say the next three years then this would
+
+[09:28] theoretically project eta to also do well if it's part of that bull run and i think it will be so this would be more my most bullish scenario basically seeing the roi from inception go up to somewhere between you know 100x to 1000x so to give you an idea 100x from uh from you know the bottom over here because the bottom is is around two cents uh is where i have as the reference point so
+
+[09:56] 10x would just be 20 cents, and 100x would be $2. So 100x would be $2. So I could see it getting somewhere between, say, like 100x and maybe like 500x from the bottom, which means you're looking at somewhere between $2 to $10. And I know that sounds crazy, and a lot of you would be entirely skeptical, especially if you watch the channel and you're not invested in ADA and you think it's not worth investing in.
+
+[10:25] But you also have to remember that these moves that occur, you know, a lot of them occur in like a week or two, and it's but a fleeting moment in time. So if you're thinking of, oh, you know, the next paradigm shift will be a $10 ADA or a $5 ADA, that's most likely not true. I mean, if it were to make it to that point, which is a huge if.
+
+[10:46] it would only likely be there for a very short period of time. And then it would come, you know, come back down. Not all the way to two cents, probably. But I mean, you know, it could certainly come back down to, you know, one or two dollars. So you have to consider that any type of move like this would, you know, if it's up here in this region, then it would be but a fleeting moment in time and it would not be sustainable in the short term. It doesn't mean that you couldn't build back up to it. I mean, you can see that Bitcoin has gone up and crashed several times.
+
+[11:15] But the thing is, is that I think each coin, you know, you can't, the market's becoming more efficient. We know the market's becoming more efficient. You can't just, the days of, well, I shouldn't say completely the days of printing ERC-20s and just, and watching them skyrocket or over because it is actually still occurring even today.
+
+[11:33] But as we go forward in time, it's going to occur less and less frequently as more and more people realize how ridiculous it is. I mean, I could go print an ERC-20 in five minutes if I wanted to. I'm not. But, you know, so many people buy into this and just throw their money at it. The market will become more efficient, I think, over time. And people will realize, you know, okay, this is ridiculous that people continue to...
+
+[12:01] to pump these things up, especially when they have no use case. So with that said, because the cycles of Bitcoin are lengthening, you can't assume that ADA
+
+[12:14] but necessarily go on its own, say, Bitcoin track and go up, say, you know, to a 10,000 X in another year or so. This is just not like it's not going to happen. Bitcoin is the market mover. It is the index of the market, whether you like it or not. It's just the fact of the matter.
+
+[12:32] So I think it's better to just accept that and realize that the reason that it is is because the entire asset class, for the most part, is completely speculative. And if Bitcoin's not doing well, then speculators aren't going to be as likely to speculate. And that's just, you know, that's the truth of the matter. So one of the things, and by the way, this line here is by no means predictive. I mean, we could...
+
+## [13:11] Understanding one-year ROI
+
+[12:57] come back down and move sideways for a while and then maybe go up. We could stay flat. This is just an idea of one of the most bullish scenario that I could essentially imagine for ADA would be hugging this curve to some degree. Now, if we want to talk about all things under the sun, one of the things I like to show for different coins is the one-year ROI. And this chart for ADA...
+
+[13:24] doesn't look so great um but the good thing is it is improving if you look at the one-year roi i mean obviously early on it doesn't look so bad because you could have gotten in at like a couple cents and a couple cents and even even um uh you know or even say i mean this would be this would be if you're buying in say november of 2018 or 2017 and then or
+
+[13:49] and then selling a year later so in november of 2018 um you still would have seen a little bit of an roi there just because it hadn't crashed down to that two cents uh point again but you know we have been we have been working our way up now this is a logarithmic chart so we're going from 10 cent to one dollar um to 10 or sorry not even we're not talking about us dollars it's getting late here i apologize uh an roi of 0.1
+
+[14:17] 1 and 10, so a one-year ROI. And you can see that for the most part, ADA has spent a lot of its time below 1, meaning that if you put your money in ADA and then cashed it out a year later, your return on investment would actually be lower than what you would put in a year ago. And I mean, if you think about it logically, this makes sense, because a lot of people, you know, Cardano, ADA hasn't really been around that long. If you purchased it in 2018, of course, you're not seeing a good ROI.
+
+[14:46] And during 2018, ADA was basically just decreasing the whole year from those highs that it had. So it's hard to have a good ROI when you're comparing it, you know, back then. But if you look to recent days, you know, if you look at if you start in, say, January of 2020 and just look right from there.
+
+[15:05] It hasn't been as bad. I mean, we spent some time below it, some time above it, below it, above it. And this would be, I would say, this is our accumulation phase. While it's certainly exciting to see ADA go from $0.02 to $0.10, at the end of the day, I still think that the cryptocurrency market as a whole is still in this accumulation phase that's going to last us another 16 months or so.
+
+## [15:43] Technical analysis of ADA
+
+[15:34] ADA, while it could be bullish, you know, I mean, it could certainly go up in the short term, the asset class as a whole will be in that accumulation phase. Now, I want to talk about, I want to pull up TradingView just to give you guys, you know, another perspective. So this here is the chart of ADA versus the US dollar. And I drew these lines a while back. You can see that, you know, we've kind of been range bound between this area.
+
+[16:02] um for quite a while actually we've been here for 644 days um noting that around two cents is the bottom here and here and that 10 cents has been the top here here another one here and then this entire region over here and then again we just reached it
+
+[16:23] This also corresponds with a 0.4 risk level, as I said. But you guys know that I dynamically DCA my way into the market, and I also dynamically DCA my way out of the market.
+
+[16:34] It's not a bad thing to necessarily take profits. I mean, I'm not saying that you should. If you're a long-term believer in ADA and you're here for the long haul and you want to ride it out for the next three years, you're not really concerned about what happens in the short term, you're looking more for, say, like a...
+
+[16:54] You're basically thinking, okay, I'm not even going to get out of bed for a 10-sun ADA. You're talking about a dollar ADA? Maybe I would. If this is you, then obviously it's kind of irrelevant if it comes back down in the short term because you're just accumulating. You're more of the macro-level investor, obviously, like a lot of people who watch the channel. So you're looking out way over here.
+
+[17:20] even further out you know you're looking out until 2022 2023 or something and saying this is my time horizon and i don't care if we come back down and stay range bound for a bit longer you also recognize that we don't know while this is a key resistance point in the same manner that we could come down i mean we could break through it and one of the ways that we would break through this i think uh one of the likely ways to continue just moving on up to say 15 cents or so
+
+[17:49] Bitcoin has to pick up steam. I think this is something that really does need to occur. I've been saying for a long time that as long as Bitcoin is above the 20-week, I expect ADA to do well. That has been the case. Since we've crossed the 20-week, ADA is up significantly. But we are getting to that region where we are testing previous areas of resistance. And it could be that it does hold as resistance again.
+
+[18:17] i personally don't put too much credence into imaginary lines as you guys know i you know while there is a decent chance we come back down it also wouldn't be that surprising if bitcoin went to 9400 like tomorrow and then ada just busted through this and and just kept on going up and then you kind of look back at it and say well yeah i mean we you know you could say hindsight's 20 20 or you know hindsight 2020.
+
+[18:42] You could say, OK, well, it makes sense because we tested it once, we tested it twice. It makes sense that the third time we tested it, OK, we're going to break through it this time. In fact, Bitcoin has done a very similar thing in the past. You know, I mean, it tests different levels and then eventually it breaks through. And even if you scroll back in time and look at Bitcoin's price history.
+
+[19:03] you know there have been key levels and i mean actually i don't even need to scroll all the way back i mean there's there's somewhat of a of a metaphor if you if you just take into account what bitcoin has currently been doing it's it's tested ten thousand dollars several times in the last couple months um and and at some point if we were to continue testing it i think we'll break through it if you do scroll back um and say look at the last market cycle we know that around um
+
+[19:32] This point over here, around $1,000, $1,100, was our previous all-time high from the last cycle. And it took us a few tries to break through it, okay? So it's not, you know, the more you test something, you can continue to test it, and eventually you could break through, and then you look back and say, oh, yeah, we tested it so many times, it makes sense that we broke through it. On the other hand, you could just as easily say, well, this is an area of resistance, so then if we go down,
+
+## [20:05] Taking profits and strategy
+
+[20:02] You say, oh, well, yeah, it makes sense that we went down because this was our prior level of resistance. On the other hand, if you just consider prices to act like geometric Brownian motion and assume it's more of a random walk and that no one can actually predict it, because one of the things that could just propel ADA right through the $0.10 mark would be Bitcoin going back to $9,500 or $10,000. Then it's clear that ADA would likely continue to move up. So if you prescribe it to that,
+
+[20:29] and you're a long-term holder, then this is fine. I mean, you could continue accumulating and just building your position. If your goal, if you watch my channel because you want to see, you like the way I analyze things, and you want to capitalize on something, if I see an opportunity, remember, this is not financial advice, then remember, there's nothing wrong with taking profits. And that doesn't mean you have to take it at this point. Maybe you take it now.
+
+[20:58] Maybe take it at 20 cents. Maybe take it at 50 cents. There's nothing wrong with taking profits and putting those profits in another asset class. I know that's almost blasphemous to say in the crypto space that other asset classes do exist. But you could also put it in another cryptocurrency, potentially. I'm not saying you should. But again, remember, when things move up this quickly, it's often not sustained.
+
+[21:24] At some point, we will see a correction. You have to recognize that. It's not just going to go straight up and straight up and straight up. And so far, I've been very optimistic for ADA, and I still am, just because of everything that I had going on. But you have to recognize that things do not go straight up in the crypto space and sustain it. And so you have to be on the lookout for the fact that, okay, well,
+
+[21:53] if ADA does come back down to say you know six cents would you be okay not having taken profits at 10 cents okay if the answer is you would be okay not taking profits then this is your answer you know just you're in it for the long haul if your answer on the other hand is well I would regret it then it's something you could consider and I'm not trying to you know scare anyone or anything like that I really do believe in ADA
+
+[22:20] and it's you know it's definitely it's it's in the top four i would say for sure of my crypto holdings i mean i i hold i do hold ada it's one of the four main cryptocurrencies i talk about on the channel and will continue to talk about for the next several years um but again you know it's until you actually take the profits on a coin uh it's you know it's all
+
+[22:44] I mean, let's just say like a realized profit is a lot different than an unrealized profit. And I know that seems intuitive, but you wouldn't believe that a lot of people don't actually think that way. So again, this corresponds to the 0.4 risk level. I told everyone back when it was two and three cents that I would continue to buy ADA up to 10 cents. And I said this because I believe in ADA and I believed in it.
+
+[23:12] And I still believe in it. The reason I won't continue to purchase it above 10 cents is not because I don't think it has the ability to go above 10 cents. I do. I think it has the ability to go to 20 cents, 30 cents and beyond. It's just that my risk appetite has been saturated. You know, when something is up, and especially in this case, when it went up so quickly, when something is up, you know, 300%.
+
+[23:37] in 100 days, my risk appetite at that point is completely saturated in terms of, say, putting more money into the market, into that specific market. And I think it would be obvious why. Now, if you're an ADA bull, I mean, you're probably just, oh, this guy, he doesn't know what he's talking about. Again, I am a very strong supporter of ADA, and I do think it has great potential. Just recognize that things do not just monotonically go up.
+
+## [24:17] ADA outlook and summary
+
+[24:06] Forever and if you're okay with that and you're okay with the corrections in between then this entire Monologue I've been going off on is largely irrelevant to you Now let's look at this chart because I think this is even a more interesting chart than the US dollar chart And this one just makes me thrilled for ADA So I drew these lines a while back. I haven't removed them I just I wanted to keep them there to kind of see what happened back when I made the last video a few weeks ago
+
+[24:36] um or the last video a few weeks ago i mean we've been talking about ada for a long time but when i made the last ada video a few weeks ago it was at this point here and just saying okay well this could be an area um that takes a little bit of time to break it took us you know a few weeks took us about a month and then we just accelerated through um and what's interesting is we you know we basically accelerated through if you take this candle um and you just draw a straight line across
+
+[25:04] You could say that it roughly corresponds to, you know, like this region, this region in here, this kind of like support bouncing region before dropping into this one and then ultimately dropping into our accumulation range. And we covered ADA a lot back in this accumulation range and said, you know what, guys, this is one of the most beautiful accumulation regions I've seen for any coin. Because during this time, a lot of coins bled with respect to Bitcoin. And there's some coins that went up, sure.
+
+[25:34] and this one ada just basically went sideways and it kind of it tested the waters it said okay well we're gonna hold off tested it again just kidding one more time uh we'll take one more dip and now we're gonna blast off and now we're coming back up to this level um and i thought maybe we'd spend a bit more time in this region and maybe we do come back down but you can see in one weekly candle we just shot from right from this range here all the way up and um
+
+[26:04] You know, it certainly does have me really bullish on ADA. And I'm really happy to see the project grow. I'm really happy to see the incentivized testnet going so well. I'm really happy to see, you know, Shelley rolling out really soon. And I'm just excited to see where the project takes us. And it would not be a coin that I would not want to hold for this market cycle. Because while there is a risk to holding any cryptocurrency, there's a risk to holding Bitcoin. There's a risk to holding Ethereum. And there's a risk to holding ADA.
+
+[26:34] There's also a risk to not holding, not holding these coins. You know, if you're not invested in cryptocurrency at all because you say it's too risky, my counterpoint would say, well, there's also a risk of not being invested because if things do, you know, if things do go up and Bitcoin goes up to 100K, there's a huge level of risk of not being, of not having some exposure to that when so many other people would. So for me, ADA is my biggest head.
+
+[27:01] biggest hedge against Ethereum. And, I mean, this is known by you guys at this point. So, I hope you guys enjoyed the video. That'll wrap it up for this video. We'll continue to follow ADA over the coming years, over the coming weeks, months, whatever. So give the video a thumbs up if you like it. Please subscribe to the channel. Check out the Telegram channel. And we also do have a premium list if you're interested in the premium content of one video per week, premium video, one...
+
+[27:31] weekly newsletter and also access to the google sheets dashboard that has the live risk levels of ada as well as bitcoin and ethereum so that'll wrap it up for this video i hope you guys enjoyed it i'll see you next time

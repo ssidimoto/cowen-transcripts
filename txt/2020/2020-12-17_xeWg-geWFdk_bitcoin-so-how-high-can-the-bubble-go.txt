@@ -1,0 +1,68 @@
+---
+video_id: xeWg-geWFdk
+title: "Bitcoin: So how high can the bubble go?"
+date: 2020-12-17
+url: https://www.youtube.com/watch?v=xeWg-geWFdk
+duration_s: 507
+words: 1508
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Bitcoin valuation metrics"
+  - "01:30 Price targets for 2019 levels"
+  - "03:14 Long-term downtrend analysis"
+  - "05:10 Market outlook and risk"
+  - "06:54 Summary and future outlook"
+---
+
+## [00:00] Bitcoin valuation metrics
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and we're going to be looking to see how far overvalued we would need to get to reach the same level as we did back in 2019 with respect to over extension from the 20-week moving average so if you guys like the content please subscribe to the channel give the video a thumbs up and also check out the telegram channel in the description below
+
+[00:24] Let's go ahead and jump in. So we talked about this on the live stream earlier, but I wanted to do a dedicated video on it because I think it does deserve the attention. So what we want to do is we just want to look at this chart here. The white line is just, again, the natural log of the price divided by the 20-week SMA. And we have this macro downtrend that we've been observing for a while.
+
+[00:49] and anyways we want to look to see well what level would bitcoin need to get to to reach where it was back in 2019 so if we just draw it over here to this point you can see that it's approximately 0.61 0.62 somewhere in that ballpark but again remember that this chart is the logarithm log of the natural log of the price divided by the 20-week sma
+
+## [01:30] Price targets for 2019 levels
+
+[01:19] meaning that if they're identical, you would be at zero. So anything above zero means the price is above the 20-week estimate, and anything below zero means the price is below the 20-week estimate. So how do we solve for this? Well, I mean, it's fairly straightforward, right? If we know, if we go over to Wolfram Alpha, and let's actually go here. If we take the log, right, of the price,
+
+[01:47] and then divide it by the 20-week SMA. Well, we know right now the 20-week SMA is around $13,700, right? It's somewhere in that ballpark. And then we want to set it equal to 0.62 or so. And we just solve for that. Then we know that in order for us to get to the same level overvaluation, then Bitcoin, we need to go to $25,467. So if Bitcoin were, in fact, to go to $25,000...
+
+[02:14] 467, which is right here, then we would reach the same level of overvaluation from the 20-week moving average that we reached in the summer of 2019. Pretty interesting that that would be the level we would need to get to. Now, another caveat though.
+
+[02:32] is the 20-week moving average is a moving target. So if we were to, you know, project that we would reach 25K, let's say it happens in two weeks or something, you know, and I'm not saying this is going to happen, of course, I'm just saying let's suppose that it does. By that time, the 20-week estimate might be closer to 14.4. Let's just say 14.4. And in that situation, if the 20-week estimate is at 14.4, and we want to be at the same overvaluation that we were in 2019,
+
+[03:00] it would put Bitcoin at 26,768. So it would put it slightly higher. It would put it right up here. So basically just right above that level. Now, the third thing that a lot of you might be interested in is, well, what if we go back to this macroscopic downtrend line?
+
+## [03:14] Long-term downtrend analysis
+
+[03:24] right what if we go back up to this downtrend and we know this downtrend isn't going to last forever because eventually as we've said before right it would it would cross zero implying that the price stays below the 20-week estimate which doesn't really make a whole lot of sense um and that and i mean that that would take quite a while for us to reach that point but what if we were to go back up to this macroscopic trend line where we in fact see four peaks that are on this trend line right one
+
+[03:51] two, three, and four. Where would we need to go? Well, instantaneously, if we were to go there tomorrow, it would correspond to a valuation of around 0.7, 0.71, somewhere in that ballpark. So if we were to go to 0.71, and the 20-week SMA were 13.7, to get to the top of the trend line, it would put the price of Bitcoin at 27,865. But again, we know that
+
+[04:21] By the time we get to this point, the 20-week SMA would obviously be different at that point. So here we're using $13,700. What if we were to say $14,400? Let's say that's what it is by the time we get there. In that situation, it would put Bitcoin just under $30,000. So if Bitcoin were to go to $30,000,
+
+[04:49] let's say in the next two weeks in that scenario it would in fact get back to this long-term downtrend right it would get back to this long-term downtrend that we see with the with the the natural log of the price divided by the 20 week so
+
+## [05:10] Market outlook and risk
+
+[05:10] It's exciting times, of course. I mean, Bitcoin right now is at $21,999. Maybe we'll watch. I mean, it's already been over $22K, and it just hit $22K again. So definitely exciting times in the market. Remember to stay level-headed. I still say, as I've been saying for several videos now, for months, in fact, if you're in it for the long haul,
+
+[05:31] and you don't own any Bitcoin, then as I've always said, it's too risky not to hold Bitcoin for the long haul. And if I didn't own any, I would buy Bitcoin. But because I already own a lot,
+
+[05:43] i i'm not because i don't want to take the risk anymore i would rather just let my investment ride it's all about the risk adjusted returns and and i'm and i'm happy with my bitcoin position and i'm happy to you know to invest in other in other assets in the short term if we do come back down then i'll probably buy more bitcoin uh but for now i'm just gonna let it ride so
+
+[06:07] That basically covers you know that that indicator here that I wanted to to touch back touch base on and again You know if you if you look at the the macroscopic move, we're still only Not that far above the fair the fair valuation band, right? Let me remove these drawings. So we're not even that far above it
+
+[06:29] in fact if we were to take a measured move from the top of the band to where we currently are we're around 31 above it and to get up to the top regression band up here we would need to go up another 160 from this point which would put the price of bitcoin at around 54 000 at the bottom of the band
+
+## [06:54] Summary and future outlook
+
+[06:47] or at the top, it would put it at around $80,000. And that's if it were to go there like tomorrow. So hopefully this video has been useful. We're just kind of speculating on some short-term moves if the bubble in fact does continue. And if it does in fact continue and we were to see levels of overvaluation or overextension from the 20-week moving average that we saw from 2019, we'd look to see where that would put us, maybe around 25K or so.
+
+[07:14] And then we also look to see, well, what if we go back down to the macroscopic downtrend? Where would that put us? And it would put us closer to 30K. So again, we're not saying we have to go there, but just recognize that if we do go to those levels, that would be on par with where we've seen prior short-term bubbles or the macroscopic downtrend line that we've been observing for the last 10 years.
+
+[07:36] so hopefully this video has been informative to you guys and i i hope that i hope that you know we have many more many more bullish days ahead keep an eye on the altcoin market with bitcoin volatility so high all coins are still going to hold off likely against gains against bitcoin whenever bitcoin calms down we'll probably see that market move off as well so if you guys like the content remember to subscribe to the channel uh give the video a thumbs up also we do have the premium list you can find a link to that in the description below check out the holiday sale it'll last
+
+[08:05] a little bit longer so make sure you sign up you get access to the risk dashboard the premium telegram alerts channel the telegram chat room the um trading deep indicators if you guys like these trading indicators you'll get access to those and you also get access to you know to a few more things weekly reports weekly videos etc make sure you guys sign up subscribe to the channel thanks for tuning in and i'll see you next time bye

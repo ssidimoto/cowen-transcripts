@@ -1,0 +1,96 @@
+---
+video_id: W8inteEpS6I
+title: "Bitcoin: The friendly neighborhood bears"
+date: 2020-08-19
+url: https://www.youtube.com/watch?v=W8inteEpS6I
+duration_s: 947
+words: 3000
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Bitcoin market outlook"
+  - "05:31 Historical analysis"
+  - "09:06 Short-term technical view"
+  - "10:54 Risk management strategies"
+  - "14:33 Community and closing"
+---
+
+## [00:00] Bitcoin market outlook
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today we're going to talk about Bitcoin. Nothing really that impressive is going on, despite what many of you might think. But I just wanted to provide an update. We're going to be looking at Bitcoin. If you guys like the content, please subscribe to the channel. A lot of times we do a more data science approach. Of course, I do pull up TradingView from time to time. So make sure you subscribe to the channel if you like the content. Check out the Telegram channel in the description below. And please give the video a thumbs up. Let's go ahead and dive in.
+
+[00:29] One of the things we made a video earlier on Bitcoin, back to the basics, looking at if you're a beginner, how can you look at moving averages? Of course, this is a snooze fest for most of you, but let's just bear with me. But we mentioned it's not all just a monotonic move up. We know this. We know it's not a systematic move up. We know that Bitcoin goes up.
+
+[00:53] that bitcoin goes down and that but bitcoin mainly goes up right but a lot of people like to pretend that it doesn't go down right they just want to they just want to buy it and then watch it continue to go up day after day but we know right that uh you know as we've said before that there's a good chance that it's going to take us another 14 months
+
+[01:16] right to get to a sustainable twenty thousand dollar bitcoin and we've been saying this for a long time i mean this is the narrative of the channel right and and it's going to be pretty hard for me to hide from that if if bitcoin goes to a sustainable twenty thousand dollar bitcoin in two months right i mean this is the premise of lengthening cycles is somewhat articulated around the fact that it's going to take us a longer time to get to our prior all-time high and hold it as support now
+
+[01:42] will give you right i'll give you the fact that it could go to 20k in the short term but i i think if it does it'll hold it as resistance right and and you know just drawing that uh you know just drawing a general trend line out if you see it right around that level if we get if we can get oh so lucky that it does go to 20k you know in the short term
+
+[02:05] I do think it would be held as resistance for the first time, and we would significantly kick the can down the road in terms of actually breaking the 20-week, going above it, and then coming back down to it to hold it as support. So, you know, when Bitcoin's going up day after day, you know, I get a lot of comments on the channel that say, you know, lengthening cycle theory is just crazy. There's no way that it's going to take that long.
+
+[02:30] And then, of course, when it does go down, even by a few percentage points, all the friendly neighborhood bears will come out and reclaim, you know, the fact that, you know, they were right, right? The fact that they're right. And I would just like to remind them that, you know, if you missed out buying in this region, a short-term move like this, it's almost like you don't even get out of bed for that, right? You don't even, who cares? I mean, it's just business as usual, as we've said over and over again.
+
+[02:59] uh business as usual we know that bitcoin is going to go up and we know that it's going to go down but ultimately speaking when you hide the price you hide the noise you see the general moving averages right i mean we we generally move up with some periods of of these corrections right i mean this is business as usual and i would argue
+
+[03:21] Right. That that it's again, it's going to take us a longer period of time this cycle to build up to 20K as it did last cycle to build up to 1100. So it's going to take longer than it did last cycle to get there. And and it's funny, right, because when you when you talk about it and Bitcoin's at 11K and you say, you know, we're not going to get there. We're not going to get to a sustainable 20K most likely for another like 14 months or so.
+
+[03:50] When you say that, it's mostly not, or I guess not mostly, but there's certainly a number of people that think that that's preposterous that something like that could be on the cards. But I'll remind you that, you know, not everything is always as it seems, right? When things move up quickly, the narrative changes, right? And most people who, you know, they...
+
+[04:16] They play the game of crypto based on their emotions, right? But as far as I can tell, I mean, we're still lower than we were in 2019. And I mean, you could have even made the argument stronger here that lengthening cycle theory is not true, right? Because if we had continued that trend, it would not have taken very much longer for us to get to 20K. I mean, it would only take a couple more months, right? Now we're here and I'm happy with where we are, right? I mean, I'm happy with where Bitcoin is.
+
+[04:45] uh and i would love to just see us slowly move up to 20k over the next several you know like over a year like you know probably my my goal right is is end of 2021 beginning of 2022 to see a twenty thousand dollar sustainable bitcoin this is my goal um and this is what i would like to see right and we made a video a long time ago called um bitcoin the bull the bear the tortoise and the hair
+
+[05:13] And the general idea behind that is not just, oh, let's think of some funny animal names. If we draw on here, let me actually go to the BLX, because the BLX will have data that goes a little bit further back. So let's look at the BLX. And we know that the first move from the bottom to the last all-time high, not the wick, just the candle,
+
+## [05:31] Historical analysis
+
+[05:42] tends to be slower right it tends to be slower and then after we get there it's more of a parabolic move you know from that point to wherever the all-time high does end up being so that was the first cycle let me let me remove some of these moving averages so you can actually see this a little bit better so this was the first one the second one let's take it from the bottom over here to the prior all-time high which is right here okay something like that once we got there
+
+[06:11] Actually, I drew that a little too high. Let me draw a candle over here, or a line over. So if we just draw it to that point, so you can see this first move is more of a slower, methodical move up, right, within the regression band. And then the next one is parabolic, okay? And then the same thing looking at this market cycle. So if we draw this out,
+
+[06:39] to say let's say the end of 2021 beginning of 2022 we know you know we've showed before that this regression line will i mean it's hard to extend it out on here i guess but if you extend it out more or less um it's going to be around uh 20k in this region it's going to be around 20k i'm just not drawing it that well but it's going to be around 20k uh and and if if history repeats right we're going to be within the regression band when we get to that prior all-time high and sustain it
+
+[07:09] okay so if that is the case right then we're gonna you know there's a good chance right i mean there's a good chance we go into speculative bubble mode and then come back down and and then go back up but again there's always there's always a chance that we just continue on up our merry way in the regression band which is exactly what we did last time right i mean this is exactly what we did in the last cycle we didn't even go into that many you know into any huge speculative bubble like we did in 2019 we just slowly
+
+[07:38] came up, right? We just slowly came up. Once we got to the prior all-time high, then we went parabolic, right? And in this area, we saw a lot of Bitcoin retracements. We saw tons of them. So, I mean, again, par for the course, you know, business as usual. We're going to see it go up. We're going to see it go down. Hopefully, it generally trends up, right? And remember, the 20-week moving average, as we've said many, many times,
+
+[08:07] is what we want to hold as support for the bull market, right? I mean, we would like to hold it as support. And currently, the 20-week moving average, let me switch back over to a chart that has the live price that you guys can see up. So currently, the 20-week moving average is currently is 94.33, okay? So we still have, I mean, you're talking a pretty significant drop, right? I mean, if we were to drop from our current price down to the 20-week, it's approximately a 20% drop.
+
+[08:37] This would still be business as usual, right? I mean, it would completely be business as usual if that were to happen. What I would like to see, right, is us to hold that as support just like we did in the last bull market time and time again, okay, which were accompanied by 30 to 40% drops. So, you know, we're going to follow this. One of the things, I don't normally talk about these short-term moves. If you follow the channel, you know that I think that short-term moves are more of a free walk.
+
+## [09:06] Short-term technical view
+
+[09:06] more so attributable to geometric brownian motion than any type of traditional ta would tell you um but something that you know i have spoken about before is that not always but when bitcoin is super bullish right in the short term uh it does tend to somewhat respect the 20-day moving average not entirely right i mean we can see it's it's uh ish that it actually respects it uh and i would never trade based on this like i don't
+
+[09:34] But it does sometimes seem to hold the 20-day as support when it's in a very bullish mode. And if you zoom in, right, so if we zoom in here, you can see that it wasn't that long ago that we held the 20-day as support at around 11,100. And then we bounced off of it and continued on up. And then we've come back down. And guess where we came back down to?
+
+[10:01] Right at, and we actually, I actually said, it's funny because I said this earlier in the video on the, back to the basics, I said that I mentioned the 20 day. At least in the short term, right? I mean, it's possible that I go to sleep tonight and I wake up and Bitcoin is at 10,500 or something. But at least in the short term, it seems to have gone down approximately to the 20 day and is now back above it a little bit.
+
+[10:26] We'll see if it holds. If it does hold, I feel like it's really bullish for Bitcoin in the short term and that it will quickly reclaim 12K. If it doesn't, and you see us head back down to 11K, 10.5 maybe, something like that, if you see that happen, still business as usual. If we get below 10.5, by the time we get there, of course, the 20-week will probably continue trending up. We anticipate that the 20-week...
+
+## [10:54] Risk management strategies
+
+[10:56] It's, you know, it's currently at, let me switch back to the weekly chart. So the 20 week is currently at, as we said, it's 94.32. So, you know, if we go back to the 20 week in like a week or something, this will obviously be a lot higher. So just be on the lookout for that, right? Because if we go down to that and we fail to hold it as support and not on the daily timeframe, if you see weekly candles printing below it, right?
+
+[11:24] this is when you want to get a little bit i don't want to say a little bit this is when i would be getting way more conservative right you know all these alt coins it's time to call it a day on some of those uh take the profits and run back into stable coins run back into bitcoin protect what you earned right protect what you earned don't watch bubbles come and go right without without taking advantage of them so uh still a long way to go before we get to that point
+
+[11:53] But I would remind you, right, that when Bitcoin does move down, again, this is really nothing to even get out of bed for. But if it does move down significantly, you know, maybe even back to 10.5, rest assured that most altcoins, not all of them, but most of them would bleed against Bitcoin and bleed against USD. So they're probably going to bleed against both if Bitcoin drops back down to say like the 10.5 regime.
+
+[12:19] I'm not saying that it will. I think there's at least a decent chance that we just quickly bounce back up and are back over 12K in no time. But again, we recognize that it's a ride, right? I mean, we're going to be on this ride for several years. So my recommendation to you guys is to just get comfortable and enjoy it, right? I mean, look at the moves down, any move down as an opportunity, and look at speculative bubbles as an opportunity.
+
+[12:48] to you know to sell this is my this is my goal right because we don't know where the top is we don't know that you know we don't know that if we if we come up to uh 20k in the short term there's a good chance if we do that we then retrace back to 12k or you know or something so we don't know where the top is uh ben does not know we ben has models i have models that i use
+
+[13:16] but all models are wrong some are useful but all of them are wrong uh so we're obviously just it's all about how you react to the market it's about how you react are you the person that watches bitcoin go from like 12.3 down down to 11.6 and then you capitulate and then maybe watch it then go back up to 12k or are you the person that just continuously you know moves into the market systematically and and then you move out of the market whenever we do get to a bubble mode right because we know i mean there's
+
+[13:44] I guess we don't know anything, but there's a really good chance that at some point Bitcoin is going to go into full-out bubble mode again. And you're probably going to want as much Bitcoin as possible to take advantage of that situation. So just a friendly reminder, you know, the local neighborhood bears will come out. They'll pat themselves on the back for whatever ground they can gain. The people calling for 20K Bitcoin, you know, will kind of retreat a little bit. But tomorrow could be a different story, right? Tomorrow Bitcoin could go straight back up.
+
+[14:13] the bears go back in their caves, the bulls come back out, and then it's just business as usual. So I hope it's been informative. I know it's a little bit of a rant, but anytime stuff like this happens, I tend to get bombarded by people asking me what's going on. So those are my candid thoughts on the market. If you guys like the content,
+
+## [14:33] Community and closing
+
+[14:33] please check out the the premium list into the cryptoverse.com you'll get access to six different things the the premium report the premium video the private telegram alerts channel the private telegram chat channel the google sheets risk dashboard which is what i use to make these swing trades and then the um uh the strategies dashboard where you can learn how to dca out of a market and and and how various uh strategies would theoretically play out
+
+[15:01] and if you'd prefer you can also sign up at patreon.com into the cryptoverse if you would prefer to sign up there as opposed to the website let me know what you guys think i would love to have you join the telegram channel make sure you give the video a thumbs up right i feel like i don't say it enough it really does help in the algorithm so give it a thumbs up subscribe to the channel let's go for 40 000 subscribers let's show the world that it's not all just uh bitcoin you know
+
+[15:26] moon videos when it's going up and not you know bitcoin like fud videos when it's going down but there is a way to have a systematic and level-headed approach based on data science that i think will ultimately win out so thank you guys for tuning in make sure you subscribe and i'll see you next time bye

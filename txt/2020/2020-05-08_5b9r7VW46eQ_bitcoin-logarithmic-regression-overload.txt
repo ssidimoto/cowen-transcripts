@@ -1,0 +1,117 @@
+---
+video_id: 5b9r7VW46eQ
+title: "Bitcoin: Logarithmic regression overload!"
+date: 2020-05-08
+url: https://www.youtube.com/watch?v=5b9r7VW46eQ
+duration_s: 1152
+words: 3469
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "04:17 Macro analysis"
+  - "06:27 Long term"
+  - "14:40 Other regression lines"
+---
+
+## [00:00] Intro
+
+[00:01] Hey everyone, and thanks for jumping back into the Cryptoverse. Today we're going to dive into several different logarithmic regression charts for Bitcoin. So if you guys like the content, please subscribe to the channel. Check out the Telegram channel here in the upper right hand corner, which you can also find a link to in the description below. And also check out my website if you want to sign up for the premium list and get access to exclusive content. So let's go ahead and dive in.
+
+[00:27] You know, I've covered a lot of different types of analysis on the channel. We've looked at logarithmic regression, risk metrics. We've looked at, you know, time derivatives of moving averages. We've looked at a lot of different things over the last year or so.
+
+[00:43] But one of the things that I think people tend to like the most are the logarithmic regression curves. And these are curves that you've seen before. But a lot of them have been, say, in different videos. So in this video, we're going to go through the majority of these different types of analyses using logarithmic regression.
+
+[01:03] You know, while many people may have seen this before, I think a lot of times when the price is doing well, people just want to look at pretty charts. So here I am to deliver that to you for your enjoyment. So I hope you guys enjoy it. So the first thing we're going to look at is just, you know, we have the price of Bitcoin here, logarithmic scale versus time. And if you're unfamiliar with this, this is our primary logarithmic regression ban, fit to somewhat discretionary.
+
+[01:31] non-bubbled data, and that essentially allows us to fit these regions where we're essentially at our accumulation zones, kind of like our bear market mode slash accumulation region. This historically is our support line in this region. You can see that in the last market cycle we spent a couple years in this primary regression band.
+
+[01:56] In our current cycle, we first dropped down into it at the end of 2018. We did pop out of it for a period of time in 2019. And now we've come back down into the regression band and we've been in it for a number of months now. But I like to use it because it can help us identify various levels of support. And one of the interesting things is this bottom here that occurred right at the lower end of the regression band.
+
+[02:25] also happened to correspond to the 200-week moving average and interestingly enough right now the middle part of the ban corresponds to the 20-week moving average which historically is what needs to be held as support for the bull market to really get going and you can see that
+
+[02:44] we've actually moved above this regression, the line, and now we're kind of in our area of uncertainty in terms of where exactly we want to be within this regression band. So the premise is that if you're buying in this regression band, then you're, historically speaking, you're doing something right.
+
+[03:08] you should theoretically see profit it's not that this is financial advice based on historical data you would have seen profits you know within a few months maybe a year or so you would have really started to see a significant roi clearly that does not mean that it always has to occur that way but the idea is to use these prior market cycles to inform our future decisions so
+
+[03:32] uh consider this as something that it could just be a tool that you use it doesn't have to be the primary thing but it could be a tool that you use um so we're nearing the upper part of this band and the upper part is is somewhere between i think 10 5 and 11 5 just if you're if you're curious if
+
+[03:54] If you haven't seen this chart before, you can actually find it live on one of my websites. It's intothecryptocharts.com. So you'd have to put like https colon slash slash slash intothecryptocharts.com. I'll link it down below. But that way you can see like an updated version of it and you don't have to wait for, say, a new video. Now, we're going to go ahead and go through this just so we can kind of cover everything. I think people just, you know, again, when prices are up.
+
+## [04:17] Macro analysis
+
+[04:24] people really like and appreciate the macro level picture, especially the people that were diligent to be buying in these regions when the market was crashing. Because you can kind of sit back and pat yourself on the back in a sense and say, yeah, I knew, you know, emotions were terrible at the time. People were capitulating like crazy. Bitcoin, everyone thought was going to like 1.8 thousand. But I was level headed and I, you know, I continued to stay focused. I continued to.
+
+[04:52] dynamically dca dollar cost average into the market and now i'm sitting on a lot of you know positive roi because of these decisions so again this is the macro level picture and i want to explain here you know you can see that if you were to as a thought exercise just to extend this curve out then it would put us at getting to a hundred thousand dollar bitcoin in uh 2026
+
+[05:20] and a million dollar Bitcoin by 2033. But the thing is, this is our fair valuation. You can see that we have these speculative bubbles during each market cycle that pop above this fair valuation trend line. We've spoken about this before. And if you measure the difference, the percent difference between the price and the regression line,
+
+[05:43] then you can you can extract a trend that looks like that we'll draw our favorite imaginary line and then you can see you know you can extrapolate out to say 2023 which is when i think the next peak will likely be and say that okay it's going to be a few hundred percent higher than the fair valuation um something that looks like that and if you come back over here and look at say in 2023 the fair valuation will be say 30 to 40 000
+
+[06:09] but the speculative bubble might overvalue Bitcoin by about, you know, two to 300% or something, and that would get us to $100,000. So a lot of the analyses that I'm showing you are basically coinciding with $100,000 Bitcoin sometime in 2023. If you look at it this way, so if you just draw from bottom to top, bottom to top, bottom to top, you can see that these slopes are getting less steep.
+
+## [06:27] Long term
+
+[06:37] each time so if we were to extend this out in the same manner and draw what i think will likely happen uh something like this obviously you know we could clearly come back down to the bottom of the regression band that's not out of the realm of possibility but ultimately coming back up to peak over i think i accidentally drew this to 200 000 which i mean it's possible that it could go to 200 000 but i you know somewhere between 100 and 200 000 out in 2023 and then retracing back into the ban
+
+[07:06] following that now this is actually what i think will happen in the long term and some of you are probably puzzled and you say okay well then if you think this is the regression brand why would why would the price eventually fall below it and the answer is is fairly straightforward if you fit logarithmic regression if you fit a curve to say just this data then it would have predicted you know a million dollar bitcoin like a couple years ago if you fit it to say this data
+
+[07:35] the first couple of market cycles then it would have lowered that prediction down and then continuing on you lower it and lower it so ultimately you're going to converge onto something that isn't going to change significantly from one market cycle to another but it's important that
+
+[07:51] this data is used to, say, refit each market cycle. Not to say that it wasn't valid for the market cycle that it was in. I think in the short term it is useful. But if you use, say, this data and you never refit the curve, then, you know, if you're, say, excluding the data from over here, then you're still going to be biased to, you know, the price of Bitcoin earlier on and the fact that the returns weren't as...
+
+[08:19] as low as they are in the future because we know we're going to see diminishing returns and they're likely going to continue to diminish over time and and so i think that it's more likely that we're going to see this continue to curve over so what that would look like essentially would be you know peaking say 2023 plus or minus some tolerance coming back down potentially coming down below this regression line back to the say the 30 to 50 000 region
+
+[08:48] um this i i think i think the next bear market accumulation whatever you want to call it um is going to be a long time i think it could last you know four or five years potentially the one after the one we're currently in so if you're impatient now just wait till you know the people that the people that are buying bitcoin you know and a hundred thousand dollars are going to have a really long time to wait um to see a
+
+[09:13] you know to potentially see their their investment come back if they choose not to sell within this speculative bubble um so then you know you can imagine as kind of gearing up this regression line might even be kind of a resistance in a sense but i think ultimately when we refit it that will continue to tell the same story that we want to tell um and this will put us say peaking again sometime in say 2031 2032 time frame
+
+[09:40] at a few hundred thousand dollars so i think this could range between 300 to 500 thousand dollars and this is probably a decade from now so realistically speaking you know there's a lot of people that'll say we're going to go to a million dollars this year next year i don't think it's going to happen and again the people buying bitcoin at a hundred thousand are going to probably be those people that think it's going to a million in the short term and then those people will be clearly identified as the dumb money and hopefully
+
+[10:10] If you're watching this video now, you are, you know, and you've been following my video or my channel for a while now, where we cover, say, like the risk metric and all these other things, and hopefully even dynamically dollar cost averaging into the market for a while now. So, you know, just continue the good fight in that sense, I think. And hopefully over the macro scale, things will work out well. Clearly on a day-to-day basis, it's hard to make...
+
+[10:34] any any useful predictions um but then again finally after say this peak which again we're going to see diminished returns from here to here as we've continued to see diminished returns from each peak to each peak um then ultimately i think it's you know the cycle after that is probably going to last a decade realistically speaking and and then it might finally get us to over a million dollar bitcoin by around the year of 2040.
+
+[11:02] So this is ultimately what I see as Bitcoin's path. And I just want to show this, and I've spoken about it many times, but I do have a lot of new subscribers since the last time I made a logarithmic regression analysis video, so I just wanted to reiterate some of these points.
+
+[11:20] Now let's go back and look at this. So this is, you know, this is just the primary regression band. But what if we draw on here, say, a regression fit to the peaks? Now this I don't think is as useful because you really shouldn't measure too much.
+
+[11:36] You know, you really shouldn't measure, or I guess you shouldn't extrapolate too much from speculative bubbles where, you know, everyone in the world is essentially buying Bitcoin and there's no rhyme or reason to its value at that point. They're just buying it because they're greedy and they're just FOMO-ing into the market. But anyways, you can see that if you fit this and the non-bubble data down here, ultimately they will converge.
+
+[12:03] um you know to a specific value and i did a video where we drew this out and they essentially converge by around 2040 or so and this is where we would expect volatility annualized volatility that to reduce down to say maybe one percent which if the price of bitcoin is a million dollars then one percent is you know say ten thousand dollar fluctuations but it's still a fairly small percentage compared to say the the annualized volatility that we see today
+
+[12:31] And again, if you just take this premise that we're seeing lengthening cycles, which is the pinned video on my YouTube channel, and draw this out, you could easily imagine that...
+
+[12:43] potentially staying within the regression band for another year or two, maybe we'll get lucky and we'll pop back out of it just like we did in 2019. That clearly, you know, it obviously could happen. But if it doesn't, then as long as we're in the band, we're still going to be trending upwards. So again, we're above the 20-week moving average.
+
+[13:03] The bull market has to start at some point. I mean, well, I guess I should say, you know, if a bull market is going to occur, it has to start at some point. And if you're new to the cryptocurrency world and you're seeing, you know, things play out right now in real time and you're just sitting there in disbelief, like, how could this be possible? We were at $3,800 a couple months ago. You know, this is the general sentiment in each cycle. You know, not only do you have to be above the 20-week moving average.
+
+[13:29] But you also have to have that element of disbelief in the market. You know, people are constantly putting down, okay, it's going to retrace back down to 3,000. It's going to go back down to 6,000. But ultimately, these people get...
+
+[13:40] left behind at some point. Now, clearly, we could retrace. There's no doubt that it's not impossible for Bitcoin to go back down even to the 200-week moving average. It could go back down to, say, $6,000. But there's no guarantee that it will. And for those saying that, you know, I wish I could buy Bitcoin at $5,000, well, I mean, why didn't you have that opportunity a couple months ago?
+
+[14:05] And I think this helps fuel a bull market because there's so many people that were sitting out of the market because they're sitting there in disbelief because they've watched Bitcoin go up so many times that they just think it has to come crashing back down to like $3,000 or $4,000. It has to. But eventually these people realize that, okay, maybe I was wrong. And then they come back into the market. They reverse capitulate out of fiat into Bitcoin.
+
+## [14:40] Other regression lines
+
+[14:32] And they just, you know, continue to give the bull market a fire to continue going on. So if we were to draw, say, these other regression lines, so one of the first videos I made on Bitcoin, I think, had these other regression lines here that you can see. So basically several bands of them. So it looks like this. And, you know, the basic idea is that if you just, they're not meant to be that predictive in and of themselves.
+
+[15:01] they're basically meant to allow you to identify kind of where we are within a market cycle. So if you notice again, from peak to peak, we're dropping down approximately two and a half log lines. So if we were to draw that out, you could see something like that. We're dropping down two and a half, again, two and a half, dropping down another two and a half by say 2023 would, you guessed it, put us at around $100,000, just over $100,000, if that were to happen.
+
+[15:29] And so this could be maybe the path we take to get there. And then ultimately retracing back down into a bear market. So I hope you guys enjoy the content. You know, this is really meant for people who are following the channel for a long time. You want these updates on where we are, on the macro level view of things, not say the day-to-day movements. If you are interested in becoming on the premium list and getting access to a weekly newsletter that will include...
+
+[15:58] logarithmic regression analysis quite frequently as well as risk analysis that'll enable you to confidently dollar cost average your way in and out of the market rather than relying on say your intuition as to where the the peak might be and access to say a private telegram chat room we have around 150 people in this chat room now so it's a pretty good place to go if you want to filter out
+
+[16:21] A lot of the noise that you might find in either my own personal Telegram chat room or many of the other ones that exist on Telegram. So it's a nice way to filter out a lot of the noise and to have really candid and focused discussions on the market in an atmosphere that isn't open to, say, millions of people. And then you'll also have access to a Google Sheets document that will provide you updated risk analysis, not only on Bitcoin, but also on Ethereum.
+
+[16:49] also on the s p 500 and currently also on cardano so currently it has those three or those four i should say three cryptocurrencies and even traditional markets so i'll continue to add more to that as we go throughout as we continue marching forward it also has undervaluation and overvaluation of the total cryptocurrency market cap so this not only takes into account bitcoin but also other coins like altcoins so consider that
+
+[17:18] This is, I think, the tier that you should sign up for if you're interested. If you really want, say, one-on-one help with your understanding some of these models or, say, trying to get a second pair of eyes to look at your portfolio and try to identify maybe some levels of risk that you have in there that you would like to reduce, then you can look at the VIP patron, which is obviously significantly more expensive, but it's because I'm usually talking to these people on the phone.
+
+[17:48] several times a month so that's the basic idea there and if you aren't a fan of patreon.com this is by the way patreon.com slash into the cryptover so you can find this in the description below and then also i have my own website
+
+[18:02] So if you want to sign up using my own website, you can check that out. You can actually pay with credit card or cryptocurrency. And if you do pay with cryptocurrency, you'll have to pay for six or 12 months subscriptions. But the nice thing is you get a discount. And another nice thing, I guess, is cryptocurrency is up a lot recently. So you get a lot more bang for your buck in a sense that way. If you want to look at it from that perspective. But we have a lot of people in the group.
+
+[18:31] And they've given a lot of good feedback. So I would urge you to check out the website that I have again, intothecryptoverse.com. It recently changed. It did look a lot different previously, but I've changed it over to this so that I can easily manage an email list and have everything automated.
+
+[18:51] Again, I would love it if you guys subscribed to the YouTube channel. If you want access to the premium content, then subscribe to the premium list. And if anything else, also check out the Telegram channel in the description below if you want to come join. We have around 3,200 people. So that'll wrap it up for this video, guys. I will talk to you next time. Bye.

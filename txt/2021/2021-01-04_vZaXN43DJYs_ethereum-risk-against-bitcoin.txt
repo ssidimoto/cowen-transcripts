@@ -1,0 +1,97 @@
+---
+video_id: vZaXN43DJYs
+title: "Ethereum risk against Bitcoin"
+date: 2021-01-04
+url: https://www.youtube.com/watch?v=vZaXN43DJYs
+duration_s: 839
+words: 2560
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to risk metrics"
+  - "01:02 Analyzing ETH/BTC valuation"
+  - "02:13 Market volatility and strategy"
+  - "04:22 Implementing the strategy"
+  - "06:18 Avoiding emotional trading"
+  - "08:29 Portfolio management techniques"
+  - "11:00 Market sentiment and bubbles"
+  - "12:51 Channel offerings and conclusion"
+---
+
+## [00:00] Introduction to risk metrics
+
+[00:00] hey everyone and thanks for jumping back into the crypto verse today we're going to talk about the ethereum bitcoin valuation and the risk metric that we have to go along with it if you guys like the content please subscribe to the channel give the video a thumbs up also check out the telegram channel which you can find a link to in the description below let's go ahead and jump in so for those who are unfamiliar i have these different risk metrics for different cryptocurrencies uh to try to help me
+
+[00:27] take profits whenever things get overextended okay so these things are are basically just based on price time and volatility um and i use them to remain level-headed even when things are getting really heated in the market and it seems like things can only go up forever however anyone who's lived through 2018 knows right that it's simply not true so this chart shows the ethereum
+
+## [01:02] Analyzing ETH/BTC valuation
+
+[00:56] bitcoin evaluation on a logarithmic scale this is a 10x from here to here and here to here color-coded by the risk metric and you can see that there's been two key times when it reached a risk level of between 0.9 and 1. and the idea of it reaching these levels is that historically it would be a good time to convert some of that ether back to bitcoin on the contrary there's times where it makes sense to do the reverse right convert some bitcoin
+
+[01:25] back to ether one of the things that i find in these markets is you know it's it's good to not get married to any single coin but to use them as vehicles to increase your wealth right if you get if you get too attached to any single coin especially if it's some obsolete altcoin that bleeds against bitcoin forever it can negatively impact your portfolio so sometimes you just have to take a cold hard look at your portfolio um and and cut the losers
+
+[01:55] it's hard right and and there there have been times in the past where i cut some and later on they they do pretty well but you also have to look at the fact that if you cut them you probably allocated that reallocated it to a different project and how did that project perform so ethereum is one of the coins i'm most bullish on this market cycle i i do think it will have a better roi than bitcoin as measured from market cycle bottom
+
+## [02:13] Market volatility and strategy
+
+[02:24] but the volatility on the way there is going to likely be a lot higher than it is for bitcoin okay there's probably going to be even more impressive moves to the upside and the downside okay you don't have moves to the upside without also sometimes getting moves to the downside even during the last bull market that lasted from 2016 to 27 to the end of 2018 or the end of 2017 early 2018.
+
+[02:47] There is a lot of downside volatility to the Ethereum Bitcoin valuation. It did not preclude Ethereum from going up three orders of magnitude over a little over two years. So just keep that in mind. There will be downside risk. There will be upside. There's risks both ways. But at the end of the day, I generally do think Ethereum will perform well this market cycle and will be there every step of the way.
+
+[03:14] When we look at this risk metric, we identify two major times where it reached a blow-off top, right here and right here. And for the astute observers, you may notice, well, in 2018, it didn't go up as high on the risk metric.
+
+[03:30] you may say well this doesn't make sense right how does this make sense because 2018 was the law off top it's the ethereum bitcoin risk bitcoin was also in a bubble at the time so the ethereum risk against bitcoin didn't go that high because you could argue it wasn't that obvious um that converting to bitcoin when bitcoin was up like 100x in two years that that was a good move either maybe it's an indication of out to stable coins you go um but be that as it may
+
+[03:58] you can see that these two moves were much more substantial than the final move we had in 2018. In terms of its valuation against Bitcoin, the Ethereum valuation against Bitcoin, you can see that it was these other two moves in 2016 and 2017, early 2017, were much more impressive than the late 2017, early 2018 move, because again, it's the Ethereum Bitcoin valuation. So this strategy is for people who primarily
+
+## [04:22] Implementing the strategy
+
+[04:26] do not ever want to trade out to fiat or stable coins for whatever reason everyone has their reasons but would prefer to just stay in crypto and try to increase their positions systematically um and not and not caring if you sell some in the short term and the other asset keeps going up you recognize the risk associated with it remember it's not about the return it's about the risk adjusted return one of the things we can do is take the risk out and plot it on the secondary y-axis which is the yellow line
+
+[04:55] and generally note that maybe there's generally good times to be buying and good times to be selling uh ether against bitcoin right now we're still below 0.5 so you could say generally good time to accumulate ether it does not mean we can't go lower it does not mean we cannot go to 0.3 risk or even lower right anything's possible it just means that if you were if you were trying to focus on balancing a portfolio you know do you
+
+[05:23] It might help guide where you allocate new funds, right? It might help guide where you allocate new funds based on historical moves. And of course, there could be some limitations to historical moves, but that is the focus of this channel. So with that said, well, how do you navigate this? Well, one thing to note is that the risk has reached 0.6 a couple times here in 2018.
+
+[05:50] here in uh 2020 and it was when it reached 0.6 in 2020 when i did sell a portion of my ether back to bitcoin okay and it only looks like on here that it went above 0.6 once it actually did it a couple times actually this line i actually drew slightly above 0.6 but when you look at hourly time frames it actually did go about 0.6 on several different days back in the summer of 2020.
+
+## [06:18] Avoiding emotional trading
+
+[06:17] So the general idea is whenever the move does occur, to not get too attached, but to remember that the market has a way of shifting on a dime. Just like Ethereum was doing well in the summer, Bitcoin took over from late summer until at least early January. Maybe Ethereum's turning around now, maybe it's not.
+
+[06:40] If Ethereum does turn around, maybe Ethereum will take the reins for a couple months. We just don't know. But what we do know is that if we follow a systematic metric that tries to help us convert between one asset to the other and do it without any emotions at all, then it might be a much better indicator than going based off, oh, well, Ethereum needs to get to this valuation so that my portfolio can be worth this before I sell it. Remember, Ethereum does not care at all.
+
+[07:10] about what your portfolio is. It simply does not. And I know a lot of people in 2018 who were waiting for their portfolio to reach some nebulous milestone. And because it didn't quite make it, they watched it go to zero. I also know people who had a milestone that was hit and it kept going above it. So they raised the milestone rather than cashing out.
+
+[07:32] It never hit the second milestone or the third milestone, right? We always have a way of moving the goalposts further and further back because we get into that mindset that it has to go up forever. And I will contend that it could go up for a long time. It could. Ethereum, I still think, you know, Ethereum, while I'm not sure that it'll make it to a five-figure Ethereum this market cycle, I think definitely, as I've said all along, you know, four figures and probably in the upper four figures.
+
+[07:59] is possible it's possible we're not saying it's definitive if we are up there i'll definitely be moving most of my funds out of the market at that point it's not to say that it can't go higher it's just to say it's it's not worth my risk it's not worth the risk to me anymore i would rather take the profits and run and use that to better my life rather than nebulously holding out for an ever increasing imaginative ether bitcoin valuation that i have in my head
+
+## [08:29] Portfolio management techniques
+
+[08:29] so that's my strategy it is a conservative strategy it is not necessarily the most lucrative strategy okay we need to be clear about that if you just hold ether from now until eternity um and sell it identically at the peak whenever the next peak is then you probably are going to do pretty well the problem we don't know where that is right we don't we didn't know that this was the ether bitcoin peak right here we didn't know it was peak right here
+
+[08:57] We also didn't know that these were going to continue much higher. So what I do is I split them up. Y, 2Y, 3Y, 4Y, and 5Y. Imagine you have, let's just say, 15 Ether. You could sell 1 to Bitcoin when it gets to 0.6 risk, 2 when it gets to 0.7, 3 when it gets to 0.8, 4 when it gets to 0.9, 5 when it gets to 1, or something like that. That way, if it does peak at that level, if it peaks at 0.6 or something, at least you took some off the table.
+
+[09:27] right a small amount of course but at least you took some off the table and you can look back and say you know what i took some off however it comes with the idea that you sell a small amount at the lower valuation so that it gives you the room the flexibility to sell the most at the higher valuations okay so one thing that i i commonly find when people use this type of metric is that they might sell a small amount here
+
+[09:55] And then it goes up to this level and they're instantly left regretting why did they sell here? The thing is, is we just simply don't know how high it will go. And if you go in with that mindset, that mindset to me is better than going in with a deterministic mindset of it has to go to this by this date. It just has to, right? It has to. Now, I will contend that those people that follow that type of strategy...
+
+[10:20] sometimes it can work out right it sometimes can work out but i feel like there are going to be several times in life where that strategy just simply does not work out for instance anyone who was waiting for a 25 000 bitcoin in 2017 or for anyone who was waiting for like a two thousand dollar ethereum in 2018 we just never quite made it there and at the time it wasn't obvious that we wouldn't it seemed like there was a good chance that we would
+
+[10:45] but hindsight obviously elucidates the truth and makes things seem so much more um easy to navigate you look back on it and you say oh well it makes sense it was a bubble back then it never feels like a bubble to a lot of people right it never feels like a bubble i ran a i ran a poll on my channel a few days ago and i said you know like is is bitcoin in a bubble and 50 of people said no and
+
+## [11:00] Market sentiment and bubbles
+
+[11:10] You know, maybe it's because they're thinking it's going to go to 100K in the next three months, which it could. But I would still contend that even if it did, it does not preclude the idea that it's currently at least in a bubble. This is my opinion. Take it for what it's worth. I understand that people disagree with me, and that's fine. Tons of people disagree in this space, and we're all just trying to use different theories to navigate the markets as best we can.
+
+[11:37] Not that trend lines are that useful, but I did notice that there is a general trend line here with the Ether Bitcoin value or the Ether Bitcoin risk, I should say, slowly moving up, right? Slowly moving up and got to draw the upper line, right? I mean, who would I be if I didn't draw a general channel here? So if we come back up, we're still pretty low now. You can see we're still between 0.4 and 0.5. If we come back up and we get to 0.6,
+
+[12:08] and FOMO is just through the roof, it can't go down, etc., etc., it might be worth considering taking some off. Not to say that that's the top. Biggest misconception on the channel. Just because I take some profits does not mean it's the top. It means it's not worth the risk. To me, it might be worth the risk of someone else. But if I do take it off the top, I'm still holding the majority of my Ether if I am trading it back and forth to Bitcoin.
+
+## [12:51] Channel offerings and conclusion
+
+[12:39] And I would only trade the majority of it to Bitcoin if I follow just an Ether Bitcoin strategy. It would have to go up to a much higher risk level than it is right now. We're not even above 0.5. If you guys like the content, remember to subscribe. If you want access to the risk metric, the quantitative version, just the valuation of it, remember to check out the premium list. You can find the sale in the description below if you're looking for a way to navigate the market cycle. Again, this is my strategy.
+
+[13:09] um this is what i use we have the sale it ends today so when i wake up in the morning the sale ends if you want to get access to it make sure you sign up today it comes with weekly reports weekly premium videos occasional premium live streams trading view indicators the risk dashboard a telegram alerts channel and a telegram chat room
+
+[13:33] and we have some more things coming in 2021 so if you want access to it and want to get grandfathered in at the lower price make sure you sign up today it ends when i wake up in the morning thank you guys for tuning in let's go for 80 000 subscribers we'll see how this how far ether can push it before we do see a pullback it's an exciting time stay level-headed like subscribe see you next time

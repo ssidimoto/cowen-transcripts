@@ -1,0 +1,95 @@
+---
+video_id: qujl_BxcpK8
+title: "Bitcoin: When will the macro-level trendline break?"
+date: 2020-06-22
+url: https://www.youtube.com/watch?v=qujl_BxcpK8
+duration_s: 804
+words: 2477
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:30 Bitcoin Analysis"
+  - "01:55 Macrolevel Trendline"
+  - "03:15 Date since each test"
+  - "05:20 CryptoVersecom"
+  - "10:00 Other indicators"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today we're going to talk about Bitcoin, and we're going to be looking at the trendline that we've been trying to break for a long time. Now, we've argued too that this trendline is obviously an imaginary trendline. We could break it at any moment, but there is a significant amount of the market, participants of the market, watching this trendline and waiting to put capital in until once it breaks.
+
+## [00:30] Bitcoin Analysis
+
+[00:26] That's what we're going to talk about in this video, and we're going to actually dive into the math probably a little bit more than you're expecting. So if you guys like the content, please go ahead and subscribe to the channel, give the video a thumbs up, and also check out my Telegram channel and the premium list, which you can find a link to in the description below. So let's go ahead and jump in. So we printed a new weekly candle. You can see here it is, the June 15th weekly candle, and we've just started a new one corresponding to June 22nd.
+
+[00:55] So far, it's business as usual. We are still above the 50-week moving average. People pulling hairs out every single day wondering what the price of Bitcoin is going to do. But for the most part, you can see that it hasn't really done a whole lot the last two weeks. And we've even said, you know, we've even said it's a good thing. You know, the longer that we can spend in this price range, it really is building the case that we're consolidating at a key level at around $10,000, at which point we can launch off from. Now, we always reserve.
+
+[01:24] the you know the the chance that we come back down to the 200 week moving average we know that's a possibility and we're ready for it but what we're going to do in this video is we're going to show you mathematically and basically we're going to we're going to investigate if there's any type of mathematical trend between testing this trend line so first thing we're going to do so you guys can follow along you can do this yourself so you can you know if you want to pull up trading view you can follow along so draw a trend line down down like this
+
+## [01:55] Macrolevel Trendline
+
+[01:54] Okay. And basically it's just showing, you know, our first test of this line, our second test, our third test, and our fourth test. Now what we're going to do is we're going to take a measured move from the top. And this is, I understand this is a bit hand wavy, but I'm just going to choose essentially the middle of this test because really we tested it one, two, three times during this macro level test. So let's take it somewhere.
+
+[02:20] somewhere in this region maybe a corresponding to say the second test that happened so we'll take it here okay whoops so we'll take it right here so the second test we're going to take it from this point so this is we're looking at the number of days between each test of the trend line the second test goes from here to approximately maybe this region right here um and then the next one is from this point right here all the way over to you know somewhere
+
+[02:50] in this area okay so what do we notice well we can see that the first the time between the first test and the second test was 581 days this is a long period of time the time between the second test and the third test was 210 days the time between the third test and the fourth test was 98 days so is there a trend here well let's look first let's plot out
+
+## [03:15] Date since each test
+
+[03:19] the days since each test. So we have one, two, and three. We have three data points. So we have one up here, one right here, and one right here. If we fit this to a power function, this is what it looks like.
+
+[03:33] You can see it has a nice fit. I should warn you that if you're going to fit stuff, you don't want to use polynomials or something that are really poorly behaved when you extrapolate them, but something that is more asymptotic, so it's maintaining the same behavior even outside of the interpolated region, or I should say the fitted region.
+
+[03:54] So this is the curve that you get. Now, if you want to investigate this curve for yourself, all it is is y equals a times x to the power b, and here are the fitted coefficients. So you can chart this out yourself. So these are the times between the first three tests, because we've had four tests, but there's only three times between each test. There's n minus one. So where would this put testing it a fourth time?
+
+[04:21] You can see that we would test it a fourth and potentially a fifth time if we were to continue this test. Now, some of you are probably rolling your eyes over this. I mean, I get this is...
+
+[04:30] a little bit far-fetched to assume that it might follow this trend but it's just noting that between these three data points we fit it fairly nicely to a power function um so it's it's it remains obviously somewhat speculative to identify when our next test of this trend line may be but if it followed this trend then the next test you can see the the first three days would be 581 days 210 days 98 days
+
+[04:57] the next one would take place in 69 days and then the one after that 49 days from each test and remember please check out my telegram channel here which you can find a link to in the description below and if you guys like this content if you if you enjoy the public channel um and and want more content we have a lot more content i spent a lot more time on the premium list so check that out at intothecryptoverse.com
+
+## [05:20] CryptoVersecom
+
+[05:23] Would love to have you guys join. You can see what it looks like here. You get access to a weekly report, a weekly premium video, as well as a Google Sheets dashboard with live risk metrics. And as I've mentioned in a previous video, we're going to be looking at the efficient frontier this year and identifying weighted portfolios that give you the best return given an expected value for each unit of risk, which is measured by volatility. So if you guys want access to the premium content,
+
+[05:52] We have a weekly report every single week. And like, for instance, this week, we really dove into Bitcoin dominance. So I'll see you guys there. You can pay with fiat if you want. If you want to get a discount, you can pay with cryptocurrency. Just scroll down. You can pay with crypto. You can pay for 6 or 12 months, and you'll get a discount for doing so. So let's go ahead and go back to our primary chart here. So we know that if we continue this power function trend, then the time between this test,
+
+[06:21] which i mean obviously is somewhat approximate and the next one will be approximately 69 days which could correspond to a month from now so this would be july 20th could be say another
+
+[06:37] clear test of the trend line because right now we're certainly below the trend line now the next test could occur in 70 days 69 days from our last test and again again this is a little bit there you know there is an error bar associated with this because it depends on exactly where i say the test occurs and then we noted that the next test would occur 49 days after that if we still haven't broken the trend line this would look like something like this okay so
+
+[07:07] So this would take us out to September 20th, okay? Now, let's look at our macro trend again. If we, and again, I don't usually draw trend lines. You guys see the videos that I do. I don't pull up trading view very often. But let's show this trend line that is also a popular trend line that people enjoy drawing. And then let's draw it out like this. And then...
+
+[07:34] if you it's kind of hard to see the price in here um but let's remember that the final one would take us out to around september 20th okay so let's go ahead and remove it so let's go ahead and remove these the other one would take us out until um next month so a month from now so we're just going to go ahead and remove these so we can see what's going on so if we fit this trend line basically to the bottom of this data here
+
+[08:01] And I definitely was not the first person to draw these trend lines. I'm just observing that a decent amount of market tends to respect these to some degree. So we're just going to draw that trend line there. Where would it cross? So it would cross so that the earliest it might start crossing would be in late October. And remember, two more tests of it would get us in total.
+
+[08:27] uh you know sometime in in late september so it's possible you know it's certainly possible that we we you know we come down we test it again in a month and then again we test it again in in say um in say july or so so or sorry in september
+
+[08:45] Now, the reason why you might be wondering, well, how could we be testing it next month? Well, the reason is because I'm taking the test to have occurred way back over here. And we've been around this level for quite a long period of time. So again, coming back up to test this point would occur at around $9,700 in late July, $9,800 in late July. Now, again, I get it.
+
+[09:11] It's somewhat preposterous that I'm extrapolating like this, but I think it's kind of fun to do to see if there is a mathematical trend between the number of days between each test of this trend line, and it did seem to fit a power function fairly well, and then we could extrapolate to identify when the next Clio test of this trend line may be, this one being 69 days from the last test, and then the one after that, 49 days.
+
+[09:39] So we'll certainly see what happens. Again, Bitcoin reserves the right to break this trend line any time that it wants. It also reserves the right to come back down to the 200-week moving average and hang around there for another six months. We know this. We accept it. This is just a fun thought exercise in a sense.
+
+## [10:00] Other indicators
+
+[10:00] As far as the rest of the market that we look at or the other indicators primarily on the channel, we're still clearly above the 20-week moving average. We anticipated in a prior video, we anticipated a slight move down because when you take a date range and go back 20 weeks, you can see that we're starting to not include these.
+
+[10:27] points up here so we expected this move down and then if you go to the 50 week moving average and go back um 50 weeks you can see we're probably it's probably going to start really decreasing soon because we're going to continue to not include these higher candles
+
+[10:42] as we continue marching forward and we're placing a higher value with a lower value. So I would anticipate the 20-week moving average to not decrease for too long, because again, it's at some point in the next few weeks or so, it's going to start ignoring all of these drops and subsequent candle week after week, so it'll be higher and higher. So I would anticipate...
+
+[11:05] eventually over the next month or two, to see a cross of the 20 week and the 50 week, which I think will be, I mean, it's not anything huge, but I think it'll be somewhat bullish to see the 20 week be above the 50 week. And remember, during the last market cycle, I mean, this isn't the BLX, so it doesn't go back too far, but the 20 week, when we held the 20 week as support the very first time during the market cycle, the 20 week was already well above the 50 week.
+
+[11:35] okay it was it was the 50 week was around 300 and the 20 weeks around 350 so in fact if you if you were to just say take a measure move between where this was you can see it was around 20 percent um 21 difference or so between where the 50 week was and the 20 week so i would anticipate seeing the 20 week and the 50 week cross obviously they're they're fairly close together at this point so
+
+[12:01] in the coming months i would anticipate seeing them cross and we're going to want to hold the line at the 20-week moving average this is it's something we know that needs to happen at some point we may test it tomorrow we may test next week we may not test it for six months from now and by the time we test it the 20 week could be at 11 000 for all we know
+
+[12:19] But at some point, we need to test it and we need to hold it. If we don't hold it and you see us fall through, then I would anticipate a drop down to the 100-week moving average or even the 200-week moving average. And if that happens, then it's important to keep capital on the sidelines to take advantage of such a move. As you can see, we hit the 200-week down here, here, here, and here. Because we talk about lengthening cycle theory on the channel a lot, you guys know that it's...
+
+[12:46] more likely than not that the next peak is not occurring in late 2021 or even early 2022, but more likely going to occur at the earliest quarter for 2022, more likely summer 2023, and then even less likely maybe the second quarter of 2024.
+
+[13:04] i hope you guys enjoyed the content if you did remember to check out my premium list at intothecryptoverse.com if you want access to exclusive content with tons of regression analysis statistical analysis of risk metrics and etc and at the very least please subscribe to the channel and i will see you guys next time bye

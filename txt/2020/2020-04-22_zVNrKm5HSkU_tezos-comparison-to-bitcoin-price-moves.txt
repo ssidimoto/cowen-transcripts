@@ -1,0 +1,103 @@
+---
+video_id: zVNrKm5HSkU
+title: "Tezos: Comparison to Bitcoin price moves"
+date: 2020-04-22
+url: https://www.youtube.com/watch?v=zVNrKm5HSkU
+duration_s: 995
+words: 2896
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "02:00 Bitcoin"
+  - "07:45 Valuation"
+  - "10:32 Trading View"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone and thanks for jumping back into the Cryptoverse. Today we're going to be talking about XTZ or Tezos. We're going to be looking at the price with respect to Bitcoin, how it behaves with respect to Bitcoin's 20-week moving average, and a few other things. So if you guys like the content...
+
+[00:16] please subscribe to the channel, turn your notifications on. And also check out this Telegram channel here in the description below. I know a lot of people here have Telegram and like to discuss things on a daily basis with other people who are involved in the crypto scene. So if you want to join, check out this channel here. We have around 2,500 people. So let's go ahead and jump in. So if you're not familiar with my channel, which I assume many of you might not be because this is the first time I've covered XTZ.
+
+[00:43] A lot of times I make my own charts, and I do that so that I can more easily manipulate things or views that I can elucidate here better than I could, say, on TradingView, where I have to kind of conform to whatever tools they have. But anyways, you know, here we have...
+
+[01:02] the price of xtz on the y-axis and we have time on the x-axis and note that this is a linear scale now one of the things we talked about many times in cryptocurrency often it's better to use a logarithmic scale to get a better idea of percent changes when the price can be very volatile so it can you know change orders of magnitude
+
+[01:24] in this case you know we haven't seen as much volatility um with tezos as we have with many other coins but the main reason for that is that it did not um you know it wasn't around back in the 2017 early 2018 bull market
+
+[01:40] that a lot of coins experienced and so it hasn't actually had one of those blow off peaks yet now we hope it gets there obviously but you know so far the price is more or less been around two dollars all the way down to around 35 cents or so and now we're back up to approximately two dollars so let's go ahead and put on the price of bitcoin so on the secondary y-axis on a linear scale
+
+## [02:00] Bitcoin
+
+[02:07] we have the price of bitcoin so the yellow line is xcz corresponding to the primary y-axis the red line is bitcoin corresponding to the secondary y-axis so one of the things i wanted to show on here is is some of the price movements that we're going to get into a little bit later in the video um the first thing is you know it they do seem fairly correlated now there are a lot of coins that are not as correlated but most are correlated fairly significantly
+
+[02:36] to bitcoin i did not actually calculate the correlation coefficient for this video um but you can see that you know xtz tends to drop when bitcoin drops and it tends to go up when bitcoin goes up and when it goes down again tends to go down and when bitcoin goes up xtz goes up i know that sounds like it might be fairly straightforward but it's actually not the case with all coins
+
+[02:57] So one of the things that I want to highlight, and we've talked about this many times, is the Bitcoin 20-week moving average and how we can use that to, you know, optimize our holdings in, say, altcoins like Tezos. And the reason we do this is because, historically speaking,
+
+[03:17] um altcoins tend to perform much better when bitcoin is above its 20-week moving average than when it's below its 20-week moving average and when it's above its 20-week moving average it tends to indicate a bull run as you can see the last bull run holding support on the 20-week moving average many times over when we're in a bear market the 20-week tends to be resistance when we're in a bull market it tends to be
+
+[03:43] a support line. However, we have not started our current bull market because we were not able to hold support on the 20-week back at $10,000 in 2019 and $8,500 earlier this year. And you can kind of see a similar pattern with this current cycle and the last one. We had a period of time at the beginning where we were having that blow-off top speculative bubble phase followed by resistance in the bear market and then followed by the 20-week moving average.
+
+[04:12] uh oscillating or so the price going above and below the 20-week moving average and testing it before ultimately holding it as support and going off to the races currently we're still in that phase of you know bitcoin is it's below the 20-week moving average right now but it's been above it twice so far and it's failed to hold it as support so where does this leave us with xtz so this chart shows the price of xtz on a logarithmic scale
+
+[04:41] when Bitcoin is above the 20-week and below the 20-week moving average. So if it's below the 20-week, it's color-coded yellow. And if it's above the 20-week, XTZ, the price is color-coded red. So you can see that when, historically speaking, when Bitcoin is below the 20-week, the valuation of XTZ isn't really increasing significantly. Now, there are other coins that tend to drop.
+
+[05:08] more so when Bitcoin falls below the 20 week and also when it goes above the 20 week they tend to perform very well. You can see though in April 2019 XTZ when Bitcoin got above the 20 week so it kind of front run it a little bit XTZ started going up before Bitcoin got to the 20 week but once it got to the 20 week XTZ further went up from 70 cents or so
+
+[05:33] up to close to two dollars so a fairly significant gain before it got to the 20 week it was only up from around 40 cents to around 60 70 cents or so and then it went from 70 cents all the way up to almost two dollars before ultimately retracing back down to one dollar and then bitcoin broke the 20 week and then the the change between you know the period of time when bitcoin was below the 20 week between say this point and this point
+
+[06:00] is not that significant it may be from around a dollar to a dollar 30 or so so not a huge change but the minute that bitcoin again got above the 20-week moving average you can see a huge spike up in the valuation of xtz so we have two keep two key times where bitcoin got above the 20 week and you can see the move that xtz had immediately so in april of 2019 we went from around 70 cents up to almost two dollars
+
+[06:28] And in the first quarter of 2020, we went from around $1.30 or so, close to $3.60 or so, close to $4. So what are we looking for? Well, we're looking for Bitcoin to get above the 20-week moving average, and that currently is sitting at around $7,800. So if that gets there, then...
+
+[06:51] you can use historical data to help inform your idea of what might happen with xtz this is not financial advice this is just how i look at the markets and how i try to use past patterns to inform future decisions so we had this move here when bitcoin was above the 20 week and this move here some of you might say well you know you could have bought in in this region down here and that is true but at least
+
+[07:17] you know the valuation of xtz would have gone up but also the valuation of bitcoin was going up at the time too if we if we just draw some imaginary lines like i know many people like to see we can see this general uptrend channel does not mean that we cannot break above it or below it as at one point in time we were above it in a downtrend but this just is to guide the eye as to more or less the trend that xtz has been on for the last year and a half or so
+
+## [07:45] Valuation
+
+[07:44] Finally, here is the chart I really wanted to talk about at the end because this is the valuation of XTZ with respect to Bitcoin. So it appears that approximately 1 times 10 to the minus 4 in terms of its valuation with Bitcoin seems to be its local bottom. You can see that is ultimately where it has held support.
+
+[08:07] And both times that it held support for about three or four months or so, it then saw a nice move from around 1 times 10 to the minus 4 up to 2.5 times 10 to the minus 4. And you can see that happen both times. Now, if you put on the 20-week moving average, though, you can see that its valuation with respect to Bitcoin is not quite as bullish.
+
+[08:30] as we have seen for some other coins. The first time was in April 2019, but there actually, while there are some coins that outperformed Bitcoin during this time, most of them did not. So while the price of XTZ was going up, this is when Bitcoin went from around $4,000 to $14,000 between April and the summer of 2019.
+
+[08:54] So during that time you can see the valuation of XTZ fell from around 2.5 times 10 to the minus 4 back to 1. But ultimately it was in the second time that Bitcoin held the 20-week moving average that it went from around 1.5 times 10 to the minus 4 all the way up to around 3.5 times 10 to the minus 4. So while I don't think the trend is as significant in XTZ as some of the other coins that I covered on the channel, I do know a lot of people...
+
+[09:23] of my channel like xtz and like tezos and so i wanted to cover it and i like it too i think it's i think they're they do they are at least doing something that um uh you know could help this help the cryptocurrency space grow as a whole and obviously they're fighting for for market share from a lot of other coins and you know it's going to be a big competition and they have a there's an uphill battle waiting but um
+
+[09:48] You know, we'll certainly cover this coin in the years to come to see how it is faring as the months go on. So here I'm just breaking down the data for you. How does it tend to fare when Bitcoin is above the 20-week moving average or below? You can see that with XTZ, with its valuation in respect to Bitcoin, it does not seem to show a clear trend one way or another. But when you look at it,
+
+[10:14] um just in terms of the price of xtz it does tend to see a nice gain immediately after the bit the immediately after bitcoin gets above the 20-week moving average again going from 70 cents up to around two dollars and around a dollar 30 up to over you know three dollars and 50 cents so the last thing i wanted to show you guys is uh you know a lot of the stuff on my channel is you know is unique in the sense that i'm making it myself i'm not just
+
+## [10:32] Trading View
+
+[10:41] pulling up TradingView. So if you guys want to check out what else I have to offer, I just made a couple videos, one on Bitcoin and one on Ethereum, looking at logarithmic regression bands and evaluation and overvaluation using the lengthening cycle theory that I've laid out in other videos to show where another speculative bubble might be.
+
+[11:03] if you're not into bitcoin that's fine but that this is i think informative information for anyone in the crypto space because bitcoin does tend to be you know the market mover if bitcoin's moving then a lot of other coins are moving as well and note that a lot of coins will not see the same type of gains they saw in 2017 that they might in say speculative bubble in 2023
+
+[11:26] Just as there were many coins that had peaks in 2013, they did not see the same all-time highs in 2017. So it's important to pick your coins, pick your tokens, whatever you're investing in, pick them appropriately so that at least you can stand by your decision and not just say, okay, I just threw it at some random coin. And at least XTZ does seem to be one of the better coins in the space.
+
+[11:53] Again, if you guys like the content, subscribe to the channel. I do have a Telegram channel that you can also check out. But speaking of TradingView, I do like to pull it up sometimes because a lot of people do like it. And I can quickly identify some things. So here is Tezos with respect to USD. And I just wanted to identify a pattern that I saw. It's not necessarily that impressive.
+
+[12:20] Going from, you know, we've had this pattern here where we saw a drop from this point down of, you know, this was negative 75%. Okay. In March of 2019, we saw a move up. And I just want to measure these out so you guys get an idea. So we saw a move up and it was around a 400% move.
+
+[12:46] And this started back in February of 2019. The real move started going in the middle of March of 2019. Following this 400% move, we then saw a fairly significant drop. So we saw a drop of around 60%. 60%. Yes, around 60%. 57.85%. So we have, you know, down 75, up 400, down 60.
+
+[13:16] And then if we take another measured move to see what happened after this, we went up another 400%. So a fairly similar trend here, you know, down, you know, 60 to 70%, up 400. Down 60%, up 400. I'll leave it as to you guys as a guess as to what do you think this drop here was. So if we take another measured move from this point up here down to this point,
+
+[13:52] Well, what do you know? 70% drop. If we were to continue this trend, so we see a 70% drop, a 400% move, a 60% drop, 400% move, 70% drop, you can already see we have seen a move already of around 100%. Where would a 400% move put us? Well, if we went up to 400%, then it might put us
+
+[14:16] at a value of around 585 from that bottom. And note that, you know, I really, I should try to get as close as I can, but let's just say, you know, it's somewhere over here and we're going to draw it out. Let's say it takes another 90, let's say 100 days or so. Then it would put us at around, you know, five or six dollars or so.
+
+[14:45] in July of 2020. Now clearly this pattern does not have to keep repeating and I think one of the key things that needs to happen for this pattern to have a chance of repeating again would obviously be going back and seeing Bitcoin again get above the 20-week moving average so that we can see a nice move like this or a move like this where it's going up you know
+
+[15:09] over over 50 percent i mean this case it went up over a hundred percent um but we need you know we want to see a a a hundred two hundred percent move
+
+[15:21] if Bitcoin can get above the 20-week moving average. So if we see another 400% move like we've seen, then that would get us to a valuation of around $6 in the summer of 2020. So if Bitcoin does not get above the 20-week moving average and instead it holds that 100-week moving average as resistance and then heads back down to the 200-week, then obviously we're going to kick the can down the road.
+
+[15:47] And getting out to $6, it could take a lot longer period of time. So I hope this has been informative for everyone. I will obviously be covering XTZ now on the channel. We also cover a number of other coins like Bitcoin and Ether, Litecoin, Cardano, Chainlink, and a few others. So if you guys like the content, want to see the approach that I provide that I think is different than most people.
+
+[16:16] then please subscribe to the channel and if you want to talk about the charts and join a community then check out the telegram channel in the description below and also i do have a patreon for those who want to support and get access to some premium content but that'll wrap it up for this video i hope you guys enjoyed it and i will talk to you next time bye

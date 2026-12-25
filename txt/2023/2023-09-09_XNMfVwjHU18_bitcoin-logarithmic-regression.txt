@@ -1,0 +1,125 @@
+---
+video_id: XNMfVwjHU18
+title: "Bitcoin: Logarithmic Regression"
+date: 2023-09-09
+url: https://www.youtube.com/watch?v=XNMfVwjHU18
+duration_s: 1360
+words: 3525
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to bitcoin"
+  - "00:33 Logarithmic regression model"
+  - "02:38 Analyzing historical cycles"
+  - "05:11 Comparing 2019 to 2015"
+  - "07:33 Current cycle projection"
+  - "11:56 Potential bottom price targets"
+  - "15:07 Predicting future market peaks"
+  - "18:56 Conclusion and summary"
+---
+
+## [00:00] Introduction to bitcoin
+
+[00:00] Hey, everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin using logarithmic regression. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com. Remember, we also do have a free tier available, which will get you access to a weekly newsletter, as well as a few charts on the website. So make sure you check that out.
+
+## [00:33] Logarithmic regression model
+
+[00:29] It is free to sign up for that one. Let's go ahead and jump in. So it's been a while since we did this video on logarithmic regression using the logarithmic regression rainbow. But I thought because of where we are in the cycle, this would be a timely point to sort of provide an update on the logarithmic regression model. Now, what's interesting is we've talked about this model for four years now. Four years now. And we've used it.
+
+[00:57] to identify secondary scares and where they bottomed, but also where you might find peaks in a bull run. And we're going to go through each and every one of those. So let's first look at the lows, look at what we've seen so far, project out what that would mean if it were to follow that pattern. Once we've done that, then we'll look at the highs. So let's start.
+
+[01:27] After the first peak, what do you notice? We had a low. We had a low here, right? And at this sort of regression band up here, this light green one. But eventually, we went to a lower regression band and sort of rode that one up in the bull market, right? So you have a low at one regression band. And then you have a higher low, but at a lower.
+
+[01:59] regression band. Now, how can that be? How can we go to a lower regression band even though the price is putting in a higher low? Well, remember, logarithmic regression assumes that the more exponential gains occur earlier in that asset's history, right? So the earlier the asset is, the more likely it can experience those exponential gains. The further you get out, it's harder and harder to move the price because the market cap is so much greater.
+
+## [02:38] Analyzing historical cycles
+
+[02:28] You have a low that's sort of set at one regression band, and then you have a higher low, but a lower regression band. Now keep that in mind, because you're going to see this pattern emerge every single time. Next cycle, what happened? The first low, so you have your bear market year, right? And it occurred at this regression band.
+
+[02:55] Which, by the way, was the same regret. This was the low of the cycle, right? Right here. We had a double bottom, but this was the low of the cycle. The same regression band that we were moving off of back over here. That was the lowest regression band we hit. That's where this bottom occurred. But then we eventually found support on a regression band lower than that going into the next sustained bull market, right?
+
+[03:27] In 2015, you get your pre-having your pump, which, by the way, is not that dissimilar from what we've seen this cycle. I mean, about 100% moved to the upside. I know everyone thinks that it's not sideways, but everyone looks at 2015 and calls it sideways, even though you had a 2x rally in here. The other reason it looks sideways is because of what came after it. But if you were living through it, it might not have felt sideways at the time, but 100% rallies and 50% drops should be considered sideways for an asset that goes up 100x at some point, right?
+
+[03:57] So in this case, you have the same thing that happened, right? The low, the first low occurred at the same regression band that the last bull market was built out from, right? That regression band. But then we had another low in the secondary scare that came later on, right? The secondary scare that occurred at the regression band below it.
+
+[04:28] You have your bear market year. You then get your secondary scare, which occurs at the lower regression band right here. And what do you notice? You drop one regression band from this cycle, from the lowest regression band we hit this cycle to the next cycle, you drop one regression band. Do you see the pattern? Low, secondary scare.
+
+## [05:11] Comparing 2019 to 2015
+
+[05:02] At a lower regression band, in this case, it was a higher low. In this case, it was a double bottom. Go to the next cycle. Where did the low occur? In 2018. It occurred at the same regression band that this bull market was built out of. But in the secondary scare, we went to a lower regression band. You see? It's the same pattern. It's the same pattern again.
+
+[05:35] You get one low, and then you get your typical pre-halving year pump. Everyone calls for new highs. The new highs don't come. We then sell off into the end of the year. We got a recession. A higher low in price, right? A higher low in price, but a lower regression band from where the bull market that took us to new highs was built from. The reason that this was a higher low
+
+[06:09] and this was double bottom, two reasons. First of all, in, well, in this case, the main reason, I guess I should say, this is the main reason, is that this occurred much further out in time. This one occurred in Q3 2015, right? So if the secondary scare last cycle had occurred in, say, August of 2019, then it would have corresponded to a price lower than $3,000, right?
+
+[06:37] It's just that the secondary scare was not over until Q1 of the halving year. And by that point, the lower regression band below this one was at a higher price than where that bottom was. Do you see the pattern, right? Do you see the pattern? A low and then a secondary scare. A low and then a secondary scare. A low and then a secondary scare. But every secondary scare took us down a regression band.
+
+[07:06] Okay, every one. It took us down a regression band. In two of the cases, it was a higher low. And in one of the cases, it was a double bottom. If the secondary scare in 2015 had occurred in, say, December, then it would have also been a higher low, right? But it occurred earlier on. Therefore, it was a double bottom. So you should be able to see the pattern here. So let's project it for this cycle. What happened? Where did the low occur?
+
+## [07:33] Current cycle projection
+
+[07:36] that we've seen so far. The same regression band that this bull market was built from. Is the pattern not the same? This model, by the way, we've had for four years. It's not like I didn't just code this up yesterday just to fit it. We've talked about this model back in 2019, right? So you can see that this low here was where this bull market was built from.
+
+[08:10] If we stay the course of prior cycle behavior, then it means the secondary scare will take us to the next regression band down. Okay, that's what it means. Again, will it happen? I have no idea. But if the pattern continues, that is what it would mean. So then where is that price currently?
+
+[08:39] That is what the question you should ask. What does the price correspond to right now if we were to have the secondary scare finalized now? So let's suppose that the secondary scare is not over, because I don't think it is. Let's suppose that we still see it, you know, Bitcoin price fade into the end of the year, maybe even into early the halving year, although I think we should be ready for it at any time. Where is that price? Well,
+
+[09:08] If you were to draw a horizontal line across from where this prior low was, you can see that the price corresponding to that lower regression band, which we've always hit in every prior secondary scare, is actually currently lower than the price we hit back in November of 2022. But not by much. Not by much. In fact, it's currently sitting at around $13.
+
+[09:38] 0.8 k just below fourteen thousand dollars that's curious don't you think one of the reasons that's curious is because that corresponds to the 2019 high in fact so what i would put forth is the idea that if the secondary scare were to occur in the next few months then it could easily correspond to a lower low
+
+[10:09] if this pattern were to continue. If the secondary scare, on the other hand, did not occur until, say, March of the halving year, then like last cycle, it might be more likely to correspond to a higher low. It all depends on when it occurs, right? When. And I don't know the answer to that question, unfortunately. In 2015,
+
+[10:41] It would have already occurred. It occurred in August, right? Last cycle, it didn't occur until March of the halving year. Right now, we're in September of the pre-halving year. Right now, it would correspond to a lower low. Well, you might say, well, Ben, that doesn't make sense. In 2015, it didn't correspond to a lower low, even though it occurred in August. You're right. But remember, this is a logarithmic regression model. The longer we go out in time,
+
+[11:10] the more this slowly curves over, right? You can see how it curves over as you go further out in time. So the returns diminish, right? We get diminishing returns from one cycle to another. So that is why I say the secondary scare, I think, is still ongoing. I do not think it's over. And I think it will terminate after or, you know, at some point whenever we get the resolution of the old curve.
+
+## [11:56] Potential bottom price targets
+
+[11:42] I think that's where it terminates, the secondary scare, somewhere around there, you know, plus or minus a couple months. And that could mark the end of the secondary scare, right, wherever the lower regression band is. Now, if it occurs in a few months, then it would be different, right, than a lower low. Let's look at it over here because I actually have it drawn out. This is on the website, right? So you can see now that lower level, right, if you look at the, if you look at
+
+[12:10] at some of these lower bands, right? It's in that 13 to 14K region, right? So like the first band here is right around that 13 to 14K region, which right now would correspond to a lower low, right? But if you were to say, take this out until the end of the year, it would more so correspond to a double bottom, right? So a lot of it, of course, depends on when it occurs. And again, you could have something like 2015,
+
+[12:41] where it even wicks below that one right it's like this one dropped a regression man but it even wicked below that as well just a very brief wick uh which could take you you know could take you a little bit further down as well so that's something you have to be aware of as a potential outcome too but i just want to point out because we've talked a lot about the secondary scare and sort of the the nature of the secondary scare and history shows us that the secondary scare terminates
+
+[13:10] Whenever we hit the lower regression band from wherever the first one bottomed out, right? So this one bottomed out around here, secondary scare took us down another regression band, right? Took us down. This one bottomed out here, secondary scare took us down a regression band. This one bottomed out here, secondary scare took us down a regression band. This one bottomed out here, theoretically, secondary scare takes you down a regression band, okay? That, you know, that's why I've said before, you know, some people ask me, well, like, what's your,
+
+[13:42] What's your worst case scenario? I mean, like, look, worst case scenario, you could always make a reason that it goes lower. But I mean, you know, a 13 to 14K would also correspond to the 2019 high. I have to imagine there's going to be a significant amount of support at that level if we were to hit it. Now, if time goes on and the months pass us by and we're out in, say, you know, February or March of 2024.
+
+[14:08] and we're still just kind of hanging out around 20K or something, then perhaps the likelihood of it just simply being a higher low becomes more likely. Because again, these trend lines just keep slowly going higher, right? A lot of people discount these models because they'll just say, oh, well, you can draw another line. But anyone who looks at these patterns can tell that every cycle, we drop down a regression band. Every single cycle, we drop down a regression band.
+
+[14:40] So we should expect, in my opinion, that there is a chance here that we could drop down a regression band again, right? Why not? It happened every other time. It just depends on when it happens, okay? Does it occur next month? Does it occur, you know, this month? Does it occur tomorrow? Is it sometime in January or February? Who knows? I don't know. But you should be prepared for these outcomes. What's interesting is that
+
+## [15:07] Predicting future market peaks
+
+[15:09] You can also use this same analysis to sort of project out peaks. And we actually talked about this. If you were to go back and watch the videos on this from 2019 into early 2020, we talked about how every cycle we drop two and a half log lines from peak to peak, right? So if this one topped out at this upper red regression band here, you go down one, two, two and a half, it puts you right here. Two and a half log lines down was this peak. Then two and a half from there, half, one, two, puts you down at this one, right? This yellow line right here.
+
+[15:39] Two and a half log lines down. And so we speculated that the next peak could occur two and a half log lines down. But then when, you know, when April came of 2021, this was where all the risk level, the risk metric models that I have were screaming, you know, this was the highest risk band. So, you know, I sold back then, I actually sold most of my Bitcoin into that rally. Now, I accumulated more here. And I thought we would go up a little bit higher over here. Right, I did.
+
+[16:09] But we didn't. And, you know, a couple of months later, I was like, well, we gave it our best shot. But it's time for us to it's time for us to go into the typical bear market here and say, you know what? I mean, this is historically, you know, this is historically what happens. We talked about the 200 day SMA acting as as, you know, resistance, you know, into this rally over here and how we'd likely get rejected and go down. But what's interesting.
+
+[16:35] is that while we only dropped two log lines from here to here right two log lines it was two and a half if you look at the 69k peak the two and a half log line rule still occurred it just we actually went up to the two log lines down initially and then we topped out later two and a half which is interesting two and a half log lines down from there so half one two puts you
+
+[17:07] just puts you at this one, which is currently at around 42K. So that basically would say like if the peak were to occur tomorrow of the next cycle, then this rule, the two and a half log line rule would basically say, right, well, 42K is the level. But again, this is going to move higher as the years go on, right? So like if you were to project this out all the way out, say 2024, 2025, obviously those numbers are going to slightly go up.
+
+[17:36] right so like by um you know if you were to sort of zoom in here so that level right now while it's at like 42k um by you know by let's say february 2024 that level would be at 53k okay i i don't think honestly i don't think bitcoin is going to be at 53k by february 2024 but that's just where it would be the two and a half log line rule down
+
+[18:04] I mean, a lot of times it's worthwhile to sort of look at where it might go out into, say, 2025 or, you know, sometime around that level. And if it were 2025 and you were looking at this same line, it would correspond to, let's see, this would be November of 2025. So it would actually correspond to right around 100K. So, I mean, a lot of it, it depends on when it occurs. And we don't know when. No one knows exactly when it's going to occur.
+
+[18:35] You know, there has been some seasonality about Q4 of the post-halving year. So it could occur then. But last cycle, remember, we went up to this band in the early part of the post-halving year, right? So it's really hard to say. But anyway, this is your logarithmic regression analysis for Bitcoin. And remember, the pattern has always been. The low occurs.
+
+## [18:56] Conclusion and summary
+
+[19:06] The initial low from the bear market year occurs at the same level that the last bull market was built from, and the prior low of the last bull market in terms of the logarithmic regression low. Not necessarily the price low, the lowest level on the logarithmic regression. That's where that first initial low occurred in the bear market year. You can see it every single time. This low here, same thing, was built from this regression band.
+
+[19:38] This low here, that's where this one hit. I suspect that before we have enough juice to get a real bull market going, and not one of these fake ones, pathetic ones that everyone loses their mind over during the pre-halving year, but I think that we will visit this regression band. I think there's a good chance. And depending on when that occurs would dictate
+
+[20:13] whether it's a lower low, a double bottom, or a higher low. If you want to say a double bottom, then that would mean occurring no later than February of 2024. So if it occurs by February 2024, or if it doesn't occur until February 2024, then it could correspond to a double bottom. If it occurs before then, then it could correspond to a lower low. If it occurs after then,
+
+[20:43] then it could correspond to a higher low. It all depends on when it happens. And unfortunately, I cannot tell you that. I think the more important thing is to say, well, if and when it does happen, we should recognize the general trend. And historically, we get our first low that goes to one regression band. That was the same one from the last cycle. And then we normally get a secondary scare.
+
+[21:13] that goes to a lower regression band. Sometimes it's a double bottom. Sometimes it's a higher low. If it occurs soon, it could theoretically be a lower low. It all depends on when it occurs, okay, based on this model. Now, I could throw 10 other models at you that'll tell you something completely different. So when we talk about this stuff, this is not what Ben is saying or suggesting. This is what this model suggests. And remember,
+
+[21:42] All models are wrong. Some are useful, which is convenient that some of them are useful, but they're all wrong. So just remember that. All models are wrong. Some are useful. I can show you 10 other models that are going to tell you 10 different things. But this one, that is what it suggests, that the secondary scare takes us to a lower regression band than the one we initially visit after the bear market year. And right now, that would correspond to near the 2019 high.
+
+[22:12] If it occurs six months from now, it might correspond to a double bottom. If it occurs nine months from now, it would probably correspond to a higher low. It all depends on when it occurs. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up. And again, check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com. See you guys next time. Bye.

@@ -1,0 +1,68 @@
+---
+video_id: GPckzR8d3Gc
+title: "Applying the risk indicator to traditional markets"
+date: 2020-03-04
+url: https://www.youtube.com/watch?v=GPckzR8d3Gc
+duration_s: 657
+words: 1965
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] hey everyone thanks for jumping back into the cryptoverse today we're going to be actually looking at the s p 500 and looking at the risk metric that i made if you guys like this content please subscribe to the channel and turn your notifications on
+
+[00:12] and check out the telegram channel in the description below if you guys want to discuss this stuff further we have around closing in on 1900 members so one of the things if you follow the cryptocurrency markets and you follow my channel is that we've made this risk indicator for bitcoin to account for diminishing returns and lengthening cycles now i did say you know thanks for jumping into the cryptoverse but clearly this this video is actually going to be on traditional markets but we're going to actually do we will talk some about about cryptocurrency as well
+
+[00:41] So the idea behind the risk metric is to identify longer term macro level moves in the market to try to identify potentially good times to get in and out. Now, obviously, this is not financial advice. This is just my own metric that I created using machine learning and some optimization.
+
+[01:02] Take that for what it is. And let's go ahead and dive in. So this first chart shows the S&P 500 versus time. And it's color-coded with a risk dimension. And if it's blue, then that means that the risk is historically low. And if it's red, then it means it's high. So what we want to do is by using this risk metric that's been fit to data over the last 100 years, maybe we can identify shifts.
+
+[01:32] you know, macro level shifts in the market moving forward. So that's the idea. So you can see when it's when it's blue in this region, it's historically a good time to be buying. And when it's red, then in the short term, you have a lot of risk involved and it might be a good time to.
+
+[01:52] to to liquidate some of those assets now again this is not financial advice this is just based off historical data you can see a lot of times though when it flashes red we do see a short-term correction so um because it's
+
+[02:07] Well, let's go ahead and zoom in some. And some of you might be noticing that I don't actually have my webcam up. And the reason is because it broke and I'm tired of using the internal webcam on my laptop because I just feel like it looks terrible. So hopefully the new webcam will be delivered soon and I can start using that again. So this chart says the same thing as the last chart, but...
+
+[02:28] We're zoomed in and we're only looking at between 2000 and present day, just so you can get an idea. So you can see here, you know, we flashed blue and then it went up and then we flashed blue and then it went up. And recently, given given some of the scares related to coronavirus and I should say more specifically, you know.
+
+[02:49] worldwide government reactions to the coronavirus that might be slowing down manufacturing in the short term and whatnot. There has been a bit of a sell-off recently in terms of traditional markets like the S&P 500.
+
+[03:06] So let's dive in. And one of the issues here with the color is that it's hard to identify exactly what that numerical value is. So what we're going to do is we remove the color, we plot the S&P on the y-axis, the primary y-axis, and the risk on the secondary y-axis. So the light blue curve corresponds to the primary y-axis on the left, and the white curve corresponds to the risk axis, the secondary axis on the right.
+
+[03:33] So you can see that we oscillate between 0 and 1. And when we get into this region of around 0.9 or so, we only flash in that region for a very short period of time before we see a decent correction in the market. So the idea, if you follow along with the Bitcoin chart, is that timing the market in cryptocurrency is critical.
+
+[04:03] the change in the price can can go from you know it could be up you know thousands of percent in in a couple years and then it might see an 80 to 90 correction now clearly you don't want to be buying bitcoin when it's recently up 100x so that you can then watch it drop by 80 but in traditional markets you know the markets are not nearly as volatile and um it you know it makes there's a lot to be said in terms of
+
+[04:32] uh not timing the market and and really it's time in the market that's more important and i would agree with that i think time in the market is is a lot more is a lot more crucial than than really timing the market of course there are people that are you know they try to do swing trades um they day trade with various levels of success um so let's let's really let's unpack what this risk
+
+[04:55] metric is showing us because you can see that it's taking place over 100 years which is an order of magnitude more data than we have for bitcoin so the general idea is what if we what if we buy or what if you have say your buys set up at risk levels from zero to point eight so maybe
+
+[05:14] not necessarily dollar cost averaging. You can think of it as dollar cost averaging. You can think of it as whenever you have a lump sum of money that you don't want sitting in your bank account, accruing 0.0 something interest per year, then maybe you have it invested in traditional markets like the S&P 500. And if you're just always buying, then maybe this risk indicator would be a good thing because you can see when we pop above 0.8, we don't stay there very long.
+
+[05:41] And if you wanted to even be more conservative, you could cut this off at, say, 0.75, because you can see a lot of them, after getting them up 0.75 or so, they don't really stay above it that long. And in fact, it's been more than 90 years since the risk level was over 0.91. And of course, this risk level is somewhat arbitrary. But just considering that, then if we were to move forward and we were to see the risk get above 0.9, then...
+
+[06:10] historically that means we're about to see a short-term correction at least that's what the data suggests now obviously you don't have to sell you could always just be buying but there certainly is a lot of risk associated with buying when when the market is up
+
+[06:28] uh significantly uh like you see here and then there were these these pullbacks um at least short-term pullbacks and we were actually above 0.8 uh for an extended period of time uh before the before 2000 before dropping all the way down to the to the risk region of 0.2 to 0.3 um you can see you can i mean it makes it fairly oh sorry about that you can really see the um
+
+[06:54] the recession that we had in 2008, where it dropped all the way down to around 0.1. So I think this risk indicator can be really useful for my own purposes. And I will be providing updates when people want it in my Patreon channel. So if you want to check that out, it's just patreon.com slash into the cryptoverse. And you can also find a link to it in the description below. So we're trying to grow a
+
+[07:23] a community there that is really involved in cryptocurrency and and wanting to really understand the markets rather than just making daily price predictions finding out they're wrong and then just replacing them with a new one we look at mathematical patterns and try to use data science to to maximize
+
+[07:43] our our returns um and and you know we have a growing group uh we have a private telegram group that's um getting close to 100 people and uh i'm really happy to see it grow and there's a lot of great people in the group that have a lot of great ideas themselves um so uh with that said with with the with traditional markets like the s p the reason why we're covering them on this channel is because you know at some point
+
+[08:11] So we're expecting a bull run in crypto. At some point, over the next two or three years, we might have that bull run and we might see a bubble pop. And I think there's going to be room to make money on the way down.
+
+[08:23] But also, you might want to consider investing your gains from, say, cryptocurrency or whatever it might be, you know, taking that and then diversifying into traditional markets if you haven't already done that. And, you know, the group that we have is not just, you know, let's go all in on crypto. We want to have a more level-headed approach and be diversified so that if the crypto markets...
+
+[08:46] you know in the short term go down it's not like it represents even a close or you know even close to being um most of what we have so that's the idea um and and and it's why we're somewhat branching out on this channel um to gold and the s p maybe silver maybe a few other things just so that you know we're diversified and that when we do have times in the market in crypto where you know things are
+
+[09:14] are really pulling back then we have the tools to identify potentially good entry points into other markets so it's all about diversification
+
+[09:22] So this last chart is more or less just a fun chart. I just plot the risk versus the price. So you can see that and the time is just color coded. I should have formatted the color bar to show the date, but I forgot to do so. But it more or less just shows going from 1920 to 2020. And you can see that each band, you know, the price moves up. We see the risk drop, the price moves up.
+
+[09:48] and eventually you know you'll see these recessions where we significantly move back so you can see the color while it's while we've reached this yellowish region which is past the light blue we've moved backwards and that indicates a recession and you can also see the recession over here as well so i hope this has been useful to everyone if again if you want to follow along with this risk metric then you can do so um by signing up to the patreon account
+
+[10:16] patreon.com into the cryptoverse if you don't want to do that that's fine just subscribe to the youtube channel and we'll post periodic updates to this maybe every two or three months and at the very least check out the public telegram group in the description below and please subscribe because we're trying to grab the channel and trying to show that the cryptocurrency you know the people in the cryptocurrency market aren't just all delusional and you know thinking that bitcoin's going to a million dollars tomorrow
+
+[10:43] we actually do think about things a little bit more critically and that's the that's the purpose of this channel um so i hope you guys like this video and if you if you do again subscribe and i will see you guys next time bye

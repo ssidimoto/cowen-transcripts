@@ -1,0 +1,49 @@
+---
+video_id: ThiHLmohWRg
+title: "Bitcoin Metric Analyzer"
+date: 2025-07-10
+url: https://www.youtube.com/watch?v=ThiHLmohWRg
+duration_s: 327
+words: 1103
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to tool"
+  - "00:26 Analyzing moving averages"
+  - "02:29 Asset comparison features"
+  - "03:58 Advanced data and outlook"
+---
+
+## [00:00] Introduction to tool
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and we're going to be looking at this new metric analyzer that we've added to the itc website if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the sale on into the cryptoverse premium at into the cryptoverse.com i've seen a lot of tools like this for other other industries like other asset classes and so i thought hey maybe useful to do this for crypto so we basically have this tool
+
+## [00:26] Analyzing moving averages
+
+[00:28] that we can say, all right, I want to know what the price of Bitcoin did after certain events. In this case, we're just going to start with moving averages, but we can build it out from here, right? But in this case, we're going to start with moving averages. Let's say that I want to know what happened every time in history, the first time Bitcoin got a weekly close below the 50-week SMA. First time.
+
+[00:51] You can do that and see what the ROI was one day later, one week later, one month, three months, three months, six months, and then one year. And then it'll give you the average, the statistics, and the significance. And what's cool about this is that you could then say, all right, well, on average, right, on average, after Bitcoin got a weekly close below the 50-week estimate, on average, three months later,
+
+[01:21] the price was only up 3% to 4%, okay? On average. There's some times where it was down a lot, sometimes not as much, but on average, you know, the price isn't doing that great three months after a close below the 50-week SMA. What you could also do is you could say, all right, well, what about above? Like, what happens when it gets above it? And then you can see these examples where Bitcoin got a weekly close below the 50-week SMA.
+
+[01:49] after being below it and in that case you can see that so many times where that happens the the price of bitcoin is a lot higher um later on now are there times where it's not absolutely right absolutely but on average it shows you that bitcoin tends to go up a lot after after that signal and there are some false reads where it'll get a weekly close above it uh but then it won't confirm and so what i'd like to do is add some other things on here
+
+## [02:29] Asset comparison features
+
+[02:16] to to make a little bit more you know technical or a little bit more useful say all right well what about three weekly closes in a row above it after being below it then what are the statistics right so we can build this out but i thought this was kind of cool and you can compare it to other assets like in this case we're comparing it to ethereum you don't have to compare it to anything uh you could just look at it for bitcoin but if you wanted to compare it to something you could say all right well what did ethereum do after bitcoin closed a weekly a price above the 50 week estimate and you can see what ethereum did
+
+[02:46] one day later, one week later, etc. And of course, we have this tool for other assets as well, right? Like if you wanted to see like, what does Solana do, you know, whenever it's closed above, say it's 20 week SMA, you know, and on average, what are what are the price? What's the price? So I think this is kind of a neat tool to be able to look at.
+
+[03:05] And just kind of get an idea. And we're going to be adding to this. If you guys have any ideas that we can look at, maybe post them in the comments below so that we could code those up. Some ideas that we might be adding are like, you know, like, you know, the number of coins that are above their 50-week estimate. Like, you know, when was the last time the number, like, you know, 100% of the coins in the top 25 or something closed above their 20-week estimate. And then what was the overall return?
+
+[03:32] of total market cap after that, you know, three months later, one day later, etc. So, and here you can see like, you know, Bitcoin's returns on average when it got a close above the 20 week estimate, right above it. And on average, you can see that a month later, Bitcoin's up 3%. Three months later, it tends to be up about 40%. And then one year later, it tends to be up about 376% on average. And perhaps we should come up with a way to exclude earlier
+
+## [03:58] Advanced data and outlook
+
+[04:01] price action because like obviously in 2012 when when it went up 2300 or something like obviously we're not expecting that um but i mean you know by by excluding some of those data points it might it might make it so that you can get something a little bit more believable right a little bit more believable and maybe looking at sort of the three months time frame the one month time frame can give you an idea of of what in fact might be going on
+
+[04:26] um and then of course we could look at at longer term moving averages like a 200 week estimate and you know when bitcoin has closed below that what's the average return a year later you can see in 2015 the it was it was 155 up a year later again a little bit later on 164 up in 2020 almost a thousand percent up 2022 30 30 up
+
+[04:52] 2022 again 21 2023 160 a year later 2023 again 125 a year later we don't have it for earlier because it just takes a long time to have enough data to have a 200 week moving average right it's almost four years of data to just even have it so that's why it doesn't go back as far as you might otherwise like but definitely a tool i think that's going to be useful
+
+[05:16] and we'll talk more about it uh in the coming months again if you guys like the content make sure you subscribe to the channel give the video a thumbs up and if you want access to this check out itc premium at into the crypto various.com we'll see you guys next time bye

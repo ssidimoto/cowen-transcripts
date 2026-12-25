@@ -1,0 +1,78 @@
+---
+video_id: VN6asGwfMYk
+title: "COVID-19: Continued exponential growth and discussion on market effects"
+date: 2020-03-23
+url: https://www.youtube.com/watch?v=VN6asGwfMYk
+duration_s: 569
+words: 1677
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction"
+  - "01:20 COVID19 exponential growth"
+  - "03:43 Time it takes to double"
+  - "04:30 Market effects"
+  - "06:10 Traditional markets"
+  - "06:50 Job losses"
+  - "08:06 Outro"
+---
+
+## [00:00] Introduction
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptiverse.
+
+[00:03] Today we're going to be doing an update on coronavirus to see how it's continuing to spread. The reason why we're looking at this is because obviously it's affecting people worldwide. People are staying at home to work, including me, and it's clearly having an effect on traditional markets because the global economy is basically grinding to a halt. So we're going to look into the numbers, see what's going on, and see what we can take away from it. So in the last video, we looked at...
+
+[00:33] the total number of cases worldwide, so in China and then everywhere else. And in the last video, this is where we were. So we could see that it was really starting to pick up in the rest of the world, not including China, and that we were going into this phase of essentially parabolic growth. We were increasing exponentially. If you believe China's numbers, it looks like they're leveling out. And I know some people are skeptical about the data.
+
+[01:01] But there's a right to be skeptical. But there's also evidence showing that, like, you know, NO2 emissions are starting to really pick up back in China again. So even if whatever's going on there, it looks like there's at least, you know, some industries are returning back to work. Some people are going back. But if we were to do an update and look to see where we are today, you can see that...
+
+## [01:20] COVID19 exponential growth
+
+[01:25] you know cases worldwide have continued moving up exponentially and until we until we start to bend the curve a little bit we're gonna we're gonna really move up in the number of cases quite rapidly and in fact if we if we plot this on a logarithmic chart um or first i just want to remind you about you know exponential growth and then at some point
+
+[01:46] will turn into logistic growth. But if we put this on a logarithmic scale, so basically every major tick mark on the y-axis is 10x from each other, you can see that it's not going to take that long before we get to a million worldwide cases. Now this is cumulative cases, not active cases. So there are a lot of people that have already recovered from the virus, and they're still being included in this. So take that into consideration.
+
+[02:13] But if we were to look at what we had last time and say, okay, well, if we continued, did we continue on that trend? And sure enough, we more or less have. We've slightly come below it, but we also were below it over here and below it back here. But because it's been about a month since I've actually fit this data, so when I fit this, it was way over here.
+
+[02:38] um and and so despite the fact that we've been extrapolating from a a fit that i did about a month ago we've more or less fallen on that line but i think it's time to refit it and and get a better fit so if we do that you can see that the curve slightly shifts um and it really starts to line up with with this data over here and this is our regression model now if we if we extrapolate this out for the next month or two you can see that we're going to cross
+
+[03:05] And this was the case with the prior extrapolation. We're going to cross 1 million cumulative cases in about a week. And we'll cross 10 million in about three weeks or so. So obviously, it's possible that we bend the curve and we don't continue increasing at this rate. But we've been increasing at this rate for a very long time. So until things start to change, we...
+
+## [03:43] Time it takes to double
+
+[03:34] I feel like we might as well just assume that it's going to continue growing at the same rate it has been for the last month or two. So, you know, with that said, we can look at the time it takes to double. So early on, it only took about two days for the growth to double. And this is not China cases. This is just worldwide, not including China. We peaked up here at around eight days. So it would take eight days to double. So we want the days to double to increase.
+
+[04:03] so that the spread is brought down some. But for the most part, for the last two or three weeks, we've mostly been between four and five days to double. Now, if you take into account the number of cumulative cases so far, not including China, we're at around, you know, maybe around 250,000 or so, so somewhere on there. So if it takes five days to double,
+
+## [04:30] Market effects
+
+[04:33] then we'll be at 500,000 this week, and we'll be at a million, obviously, in about a week and a half or so. So, you know, people like to minimize the spread, but once we get to a million cases, and then potentially if the exponential growth continues to 10 million cases...
+
+[04:51] then, you know, even I think the naysayers will start to be like, okay, well now if we compare it to other, say, pandemics or epidemics, we can see that the numbers really are getting up there. Because the average person spreads it to around two to three people, which is a very high rate that the disease is spreading among people. So, you know, with this said...
+
+[05:17] we can see that markets, traditional markets, are continuing to go down. The Dow Jones Industrial Average and the S&P futures are already opening up at around negative 5%. They even hit their limit down, so they can, basically they don't let them go below 5%, but they can increase back up, but they can't go below 5%. It's kind of similar, so during normal trading,
+
+[05:41] There's a 15-minute pause once you're down 7%, and then another 15-minute pause when you're down 13%, and then if you hit 20% in one day, then trading just stops and basically everyone goes home. But of course now the trading floor has actually been, you can't even trade on the trading floor anymore because of the fear that it's going to also spread, help spread the disease, because people are basically shoulder-to-shoulder in there.
+
+## [06:10] Traditional markets
+
+[06:09] So, you know, that's interesting. I mean, people can still obviously trade online. It's not like the markets are closed, but that's still an interesting development. And, you know, I think it's important to also realize that if you are getting into traditional markets, you know, just be okay. There could be further downside. And no one will be able to tell you where the bottom is, but there very well could be further downside, considering that...
+
+## [06:50] Job losses
+
+[06:37] Exponential growth is still increasing or sorry, we're still moving up at the same rate. So we are continuing to see exponential growth of the spread of the disease. And, you know, I think there's going to be a lot more news to come out, you know, with the Olympics being postponed and, you know, countries shutting more and more countries shutting their borders. The job losses are probably going to be incredible. People are forecasting.
+
+[07:07] you know 20 to 30 percent unemployment i think just last week alone or maybe this week they're thinking that there's going to be over two million people in the united states that are going to be filing for unemployment um so while maximum panic does not equal um the bottom uh yeah you still you know you still have to consider that we there's still a really good chance that um there
+
+[07:32] there could be further downside from here. With that said, if you're a long-term macro level investor, then dollar cost averaging during a bear market, if you have that macro level view in mind, could be lucrative in the long run. But if you're going to buy in and then if it drops another 10%, if you're going to capitulate out, then you just need to consider that ahead of time. So figure out what your strategy is and then just stick to it. And if you need the money in six months, then it's probably not a good idea to invest.
+
+## [08:06] Outro
+
+[08:02] just because you want to keep the money in there for a long time, generally speaking. So with that said, tomorrow I'll try to post a video, or the next day, sometime soon, I'll try to post a video talking about an updated risk analysis on traditional markets so that you can see where we are, how it compares. We have data going back all the way to the Great Depression, so the risk analysis is optimized to account for all of that.
+
+[08:27] so even even with that we will be able to see how much further could we drop um and still be more or less on par with other say like say like the 0809 the the financial crisis the great depression um things like that so if you guys like the content uh please subscribe to the channel if you want to talk about this stuff and its effects on traditional markets and or cryptocurrency then check out the telegram channel right here you can also find a link to it in the description below
+
+[08:57] I hope this is useful for everyone to look at the mathematical side of the modeling and not just see the numbers going up, but try to get a better idea of where we might be headed. And you can quite clearly see the trend that we're on. So try to practice social distancing and just be considerate that even if you are a young adult, you might not get sick, but you could be spreading it to other people.
+
+[09:23] So I hope this video is informative. Again, subscribe to the channel and I will talk to you guys next time. Bye.

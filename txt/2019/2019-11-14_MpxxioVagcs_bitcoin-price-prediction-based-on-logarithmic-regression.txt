@@ -1,0 +1,94 @@
+---
+video_id: MpxxioVagcs
+title: "Bitcoin price prediction based on logarithmic regression"
+date: 2019-11-14
+url: https://www.youtube.com/watch?v=MpxxioVagcs
+duration_s: 859
+words: 2467
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Bitcoin market cycles"
+  - "02:35 Historical price trends"
+  - "05:22 Predicting the next peak"
+  - "07:55 Profit taking and targets"
+  - "10:25 Long-term strategy"
+---
+
+## [00:00] Bitcoin market cycles
+
+[00:00] Thanks for diving back into the Cryptoverse, guys. We are going to be going over Bitcoin today, and only Bitcoin. And we're not going to be looking at any types of moving averages or anything like that. We're not going to be looking at monthly prices. All we're concerned about is the long-term market cycle, and I've talked about this in several videos. And today I'm going to show you guys exactly what I mean. So, with Bitcoin, you know, it started...
+
+[00:23] I think it was created in 2008. But we have prices that go back pretty far. Here I have them going back to sometime in 2010. And what I've done is I essentially use this toolkit that's kind of like a machine learning toolkit, an optimized logarithmic regression to more or less encompass the entire price history here. And you can see that, you know, during...
+
+[00:48] um you know bear markets where you know at the lower end of this logarithmic regression and then when we're in a bull market we you know we tend to go up much higher now when i when i talk about the market cycle i mean many of you guys know this but just in case you don't it's more or less around the having so every approximate four years there's uh having in the bitcoin rewards and because of that um you know the selling pressure ultimately decreases because
+
+[01:18] you know, the miners are only selling, they're only accumulating half as many tokens. And you can see so far after each halving, so we had this halving in 2012, and then immediately after it, prices started soaring. And then in 2016, we had another halving, and then prices went parabolic there as well. But there's a lot of interesting things to take from this graph, and we're going to just, you know, we're going to jump right in and try to make sense of where Bitcoin might be headed.
+
+[01:46] in the next few years. And the way we're going to do that is just look at some of the trends that have already popped up in this market. So the first thing I have here, the purple on the top is the peak price during that cycle. And, you know, some of you will note that
+
+[02:07] you know, Bitcoin got a bit higher than this. And it's right. That's correct. But what I do is I just mainly look at, you know, the candles. I don't look at like wicks that go up at all. But so, you know, if you just follow along in terms of, you know, these are the Bitcoin prices at the peak and the bull run. And then these are the bottoms in the bear market. So as many of you guys know, Bitcoin bottomed, you know, at around 3,100 or so, not 3,225. But that was just a wick. It wasn't like, you know, the part of the candle.
+
+## [02:35] Historical price trends
+
+[02:37] Let's look to see what the trends are showing us. So back in 2011, the price peaked at $31.9. And then it then crashed down to $229. But during the next bull market, it went up 3,508% to $1,151. Now this $3,508 is actually measured from peak to peak. So even if you bought at this peak,
+
+[03:05] and you sold at this peak, you were still up over 3,500%, which is incredible. If you bought in the bear market at $2.29 and sold during this bear market, you were up 7,600%. It's amazing, because basically what that says is that if you bought in the bear market here and sold in the bear market here, you would have actually done...
+
+[03:31] a lot better than if you had bought at the peak here and sold at the next peak. Now imagine if you had bought in the bear market here and then sold at the peak, that would have been truly incredible. But anyways, you can see that this is a 3,500% increase from peak to peak, and then from this point down here to this point, it's 7,600% increase. Now, you can also note that from here to here,
+
+[03:57] we went from 11.51 up to 19.499, which was a 1,594% increase from peak to peak, which is still incredible to think that you're going up almost 1,600% on even buying at the peak over here. Now you would have had to wait like four years to see that 1,594% return, but still that's an incredible return. And if you bought in the bear market over here,
+
+[04:22] You would have bought it 177 at the bottom, and then you could have sold up here for 3,225 at the bottom, approximately, at a 2,656% increase. Now, where does this leave us? So, how can we use this to try to determine where we're going? So, one of the things you can note is that these peaks on this logarithmic regression are getting lower on...
+
+[04:47] Basically, each one is getting lower down on these lines. So you can see this first one here goes all the way up to this top line. And then the next peak, it drops down about three. About three lines here. Which is pretty significant, but it's still a huge increase. And then if you go from this peak to this peak, we're dropping down about two lines. Now...
+
+[05:11] You can also measure, instead of just saying lines, because, I mean, these lines are somewhat arbitrary, right? Because I just, you know, they're fit. They're optimized in the package that I was using. But the numerical value is just...
+
+## [05:22] Predicting the next peak
+
+[05:25] is just this i mean you can see that this was the percent increase from here to here and then the percent increase from here to here was about half as much so it wasn't nearly as high so if we actually look at the these ratios here so the ratio between this and this is 0.454 so 1494 divided by 3508
+
+[05:46] If we continue that same ratio, so if we basically halve again in terms of the percent increase from peak to peak, then that means if you had bought here and you sell at the peak of the next bull cycle, and if we have a 724% increase, which would be continuing this trend, then that would put the next peak potentially at 141,173.
+
+[06:11] Now, another thing that's interesting is that I've drawn it on the blue line, mainly because I think there's a good chance that that's where we're headed. So, you know, this one dropped down three lines, this one dropped down two, and it's basically just a way for you to visualize, you know, these changes in the percentages. And now, if this one drops down one, so if it just drops down to this blue line, but we extend this blue line out to the having, so...
+
+[06:41] we would expect to potentially go parabolic after the having will be down here that we won't be up here most likely um and if we just if we make it up to this line let's say it's it's the same as the last um the last two times so you know this one was the end of um or around 2013 this one or sorry this peak was the end of 2013 this peak was the end of 2017. so if the next peak occurs at the end of 2021
+
+[07:09] and it lands on that blue line, it'll be approximately $141,000. But this $141,000 is taken from just this ratio here, going up 724% from the peak of this bull run to potentially the peak of this next bull run. So it's not entirely set in stone there, obviously. If you just go to...
+
+[07:39] the plot and look at the data at the very end of 2021, I think it has the price at around $160,000, not $141,000. So it could potentially be around $150,000 potentially, but I anticipate a lot of people are going to start taking profits if it gets into six figures. So if we hit $100,000, I'm sure there's going to be a lot of profit taking at that point. It doesn't mean it can't go higher, but this, if we continue the same trend,
+
+## [07:55] Profit taking and targets
+
+[08:09] would put us at 141. Now, if we do manage to do this, if we do manage to go up, like, you know, over the course of the next couple years, you know, we're not going to go up in a straight line. And in fact, if you go all the way back, we more or less are on the yellow line down here when the halving occurs. So when the halving occurred in 2012, you can see we were on the yellow line. In 2016, when the halving occurred, we were basically on the yellow line.
+
+[08:39] In 2020, we're already on the yellow line now. So, I mean, we could just continue to ride up this yellow line, maybe get to around 12 or 13,000 by the halving, potentially, I don't know, I mean, plus or minus, you know, a few K, I imagine, but what's a few thousand among friends if we continue to ride this line up?
+
+[09:00] we might still be on this yellow line and then we might even drop down. But ultimately, I think we will likely see some type of parabolic run up. And if we do reach this 141,000 or thereabouts, you have to remember that it's not going to be sustained and that we will drop down.
+
+[09:21] The way I've calculated this number is the same way I calculated this one. So it's just taking the difference between these ratios, which is 0.348 from here to here. So if we do another 0.348 from here to here, that puts us at 924% from the depths of this bear market to potentially the depths of the next one. And that would put us at around 30 grand, which, you know...
+
+[09:46] I think would be somewhat realistic because, I mean, you know, the peak over here was 1151, which was still lower than the bottom of two bear markets later. So not the first bear market, but the next bear market. So that means that this, if this is the bear, if this is the ultimate, you know, capitulation area, it would still be.
+
+## [10:25] Long-term strategy
+
+[10:13] you know, higher than the peak of the previous two bull runs before, basically. So $19.49, up to around $30,000 from here to here. So I hope this sort of makes sense. This is kind of what I talk about. You know, I know not everyone has this experience with looking at Bitcoin and havings and all that sort of stuff, but there is some...
+
+[10:40] I would say there is some methods of madness here. It's not just we go up and we go down. I think it's somewhat built around these halvings. I mean, I think it's definitely built around the halvings. I think it's an incredible thing that was thought of to have the rewards. And then you can see that after each time the rewards are halved, that's when the price really starts to pick up. And that's why I always say, you know, during this time frame, so like...
+
+[11:07] after the capitulation, and then during this accumulation phase, and then during this accumulation phase, and then now during this accumulation phase, you know, it doesn't matter. I mean, it might go up, it might go down. Who cares? If it goes down to 5,000, if it goes up to 13,000, 14,000, it's not really that... For the people who are holding long-term, it shouldn't...
+
+[11:33] It shouldn't really stress you out. Now, if you're day trading or swing trading, I can imagine it might be more problematic to figure those things out. But if you're just looking at these longer term moves, investing, and this is not financial advice, but potentially investing when it hits this orange line down here.
+
+[11:52] would it be a great time and this roughly corresponds to the 200 week moving average because in this bear market and this bear market the bottom was a 200 week moving average so you know you can you can look at these logarithmic regression chart these these types of charts and try to get an idea of where where to get in I mean even even at the current prices you know in for
+
+[12:16] For the most history of Bitcoin, we've spent a lot of time above the yellow line. I mean, just look at the entirety of this bull run right here. And even during the bear market, we were above that yellow line for a lot of the bear market. Right now, we're on the yellow line. Is it possible we go down? It is. It's also possible we go up. But ultimately, I don't really think that we're going to see this.
+
+[12:41] you know true parabolic run up to potentially six figures until we get past next summer and i don't i'm not saying that's going that it's going to happen right after the having because if you look previously when the having occurred we actually saw a dip in the price and then it found support on this orange bottom line here which is then what ultimately led to it um continuing to go up parabolically so it's possible that we ride the yellow line to the having
+
+[13:10] um and then you know we might drop down to the orange line which by then would be around ten thousand dollars so it would still you know be around what we currently are um and then
+
+[13:23] Well, it would be less than 10,000 actually so well if we were to drop like you know right after the having it might be eight or nine thousand Which is what we're currently at and then if we if we hold that line For maybe several months, and then we might see something like what we've seen before Now clearly, you know the peak here, you know it could come earlier If I mean this is assuming it comes right, but if it could come earlier it could come later And you know
+
+[13:51] I think maybe the later it comes could also be good, too, because I just feel like it's really on these longer-term momentum shifts. If we have longer to really build here, and we can still, assuming we can still reach this blue line in the middle of here, then it would be higher up this curve, depending on how far out we go. But I think that's it for this video. I hope you guys like it. Please subscribe if you like this content, and I will see you next time.

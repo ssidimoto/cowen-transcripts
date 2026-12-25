@@ -1,0 +1,155 @@
+---
+video_id: NkXH4GtF5iE
+title: "Ethereum On-Chain Analysis: Supply Count Statistics"
+date: 2022-01-30
+url: https://www.youtube.com/watch?v=NkXH4GtF5iE
+duration_s: 1358
+words: 4147
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to on-chain"
+  - "01:59 Wallets holding < 0.001 ETH"
+  - "03:41 Wallets holding 0.001-0.01 ETH"
+  - "06:47 Wallets holding 0.01-0.1 ETH"
+  - "07:38 Wallets holding 0.1-1 ETH"
+  - "10:06 Wallets holding 1-10 ETH"
+  - "11:32 Wallets holding 10-100 ETH"
+  - "15:14 Wallets holding 100-1000 ETH"
+  - "16:30 Wallets holding 1k-10k ETH"
+  - "18:33 Large whales and conclusion"
+---
+
+## [00:00] Introduction to on-chain
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about ethereum and we're going to be diving back into on-chain analysis specifically in this video we're going to be looking at the amount of ether supply held by addresses with between certain amounts of ether in those wallets okay
+
+[00:26] So I will say that, as always, the typical disclaimer that on-chain data can be manipulated. And some things might seem more important than they are. Maybe there's some things that don't seem important, but they are. So we will talk about that here in a little bit. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel, which you can find a link to in the description below. Let's go ahead and jump in.
+
+[00:53] So to clarify, yet again, we are looking at the amount of Ether held in addresses between certain amounts of Ether. So this way we can break it up by certain types of investors and learn, you know, are smaller investors accumulating? Are larger investors accumulating? What does that look like? Note that sometimes you could have one category look like it's going down, but maybe it's going down because they're reaching the next.
+
+[01:23] uh you know that maybe they're they're accumulating so that so it looks like one category is going down but the one above it could be going up because uh people are growing their stacks but also that that would the reverse of that would also hold true
+
+[01:35] So we're just going to take this one step at a time. I don't assume that my interpretation of the data is always going to be correct. I'm still learning this stuff as I go because I really haven't done the on-chain stuff before, but I thought it would be useful to help us navigate the cryptoverse. And I was trying to think of something else in 2022 that we could really dive into.
+
+## [01:59] Wallets holding < 0.001 ETH
+
+[01:55] and an on-chain analysis seemed like the most fitting thing so the first thing we're going to look at is we're going to look at the and note that this over here we have the supply count on the secondary y-axis and the price is on the primary y-axis on a logarithmic scale so what is the total number of ether held by addresses that contain less than 0.001 eth or less than one one thousandth of an ether
+
+[02:23] And you can see that, I mean, the amount has been on a steady incline for quite a long period of time, in fact. And there hasn't really been a whole lot of interesting things that are going on here. You have to imagine that wallet sizes that are only holding less than one one thousandth of an Ether.
+
+[02:42] You know, it could be for various reasons. Maybe they have to put in some ether to send something else. Maybe they have a hard time getting it off the wallet because the gas fees are so high, you know, so it's not like you're going to withdraw. But no, you do see it just generally increase with time. And I actually would expect this one to continue increasing and not change substantially. But I guess some of the interesting things are the slope.
+
+[03:07] the angle of attack or the slope seems to to um be somewhat interesting you can see it sloped up a lot here going right before this started to rally uh it also sloped up here as well which was a significant move up and where it was previously but you can see that in total today the amount of the total amount of ether held by by wallets that hold less than 0.001 eth is only about 8.66
+
+## [03:41] Wallets holding 0.001-0.01 ETH
+
+[03:36] uh thousand ether okay now let's go to to the next level okay so this is between 0.001 to 0.01 eth in this instance the number of wallets has now reached about 92.81 thousand ether if you summed up all the addresses that held between 0.001 to 0.01 eth
+
+[04:02] Now, there is some interesting things going on here. Now, if you look back to 2017, 2018, you can see that it was more or less just a steady increase going into this, and it increased throughout the entire bear market, okay? So sometimes you'll see things go up. Just because something's going up doesn't mean the price can't go down.
+
+[04:21] okay so let's be clear about that um and one of the things i i sort of had poked fun out of the path to pass to to on-chain stuff was that you know it it always just seems to be this up only mentality that that because some metric is going up means the price is always going to go that's obviously not true you can see that sometimes on-chain data increases
+
+[04:42] or a metric increases, which seems like a bullish thing, but in fact, the price is going down at the time. What I find the most interesting is that you can see it actually had a pretty big dip here back right before the summer lull that we talked about, okay? And what's interesting is how, you know, how quickly we went up over here. And you can see that this started to curve off.
+
+[05:02] and then really started to decrease going down into this range. And I'll be completely honest with you. I personally was taking profits back over here, but I did not take any over here. So you can't win them all, that's for sure. This one seemed like a more obvious one for me specifically too, with it going up a lot in a relatively short period of time. Then we also thought that the summer wasn't going to be relatively eventful, so I think it made sense. This one over here.
+
+[05:32] um i i did not take advantage of um but anyways you can see that there was a pretty big dip here and then it started it's it's been going up ever ever since ever since about early august you can see that this metric has been moving up against again after after these smaller wallets it looks like there was some type of of distribution going on again note that my interpretation of this could also be incorrect for instance one of the reasons why you might see this metric go down
+
+[06:01] during this phase is perhaps the people who held ether in the amounts of 0.001 to 0.01 maybe this is going down because they were accumulating when it dropped and so then they're now part of the next bracket up rather than say they're selling off it could be it could just be that they were accumulating during that time and therefore went into the next bracket which is this one okay so there's certainly different ways you can interpret this data and and it's hard to know exactly
+
+[06:31] you know what's going on it's hard to know you know is it is it because they're they're selling or is it because they're accumulating and going into a different bracket there's definitely a lot to unpack um but you know this is just sort of an introductory um dive into into some of the stuff so let's look at at total number of eth held in wallets between 0.01 to 0.1 eth
+
+## [06:47] Wallets holding 0.01-0.1 ETH
+
+[06:53] This is somewhat interesting. I mean, you can see it was generally increasing throughout the entire bear market. But the angle of attack now, the slope, is so much higher than it was back over here. There was a sell there. Well, again, I say sell off, but it could just be because they were accumulating and then went into a different bracket. This came down here when we had this crash back in March of 2020. And then since then, it's been going up a lot.
+
+[07:19] It sort of slowed down over here by going into the summer lull. And then ever since then, it's more or less just been on a pretty steep incline. So the amount of ETH held in wallets that hold between 0.01 and 0.1 ETH is now totaling about over half a million, over half a million ETH. Continuing on, we're getting into some larger wallets now, looking at 0.1 to 1 ETH. Now, one of the reasons why I find this one interesting is because after the 2018 peak, this more or less just flatlined.
+
+## [07:38] Wallets holding 0.1-1 ETH
+
+[07:48] right like this just more or less flatlined completely uh despite the fact that prices were going down so you know despite the fact that the prices were dropping significantly by about an order of magnitude maybe more than an order of magnitude because we peaked it on 1400 back then and then it went back down to less than 100. despite the fact that it did that you can see that this if anything went sideways at best but really it looks like it was it was a very
+
+[08:13] subtle downtrend and it didn't really pick up again until you could really argue after after the the drop back in in March of 2020 and then ever since then it's been on a pretty steep incline ever since note that it did level off a little bit right here during the summer of 2021 um we also had a dip right here into this into September of of 2021 as well but remember September historically is not a great month for crypto but since then we've noticed it's been continuing to go up and again it's one of those things where
+
+[08:43] This phase, you can see that there was, you know, it's leveling off. We don't know necessarily if it's leveling off because they're accumulating more ETH in this brief bear market. And so they're going into a new category. Maybe they're then between 1 to 10 ETH. But I have to imagine part of it is because some people were taking profits, even if that's not fully representative of the entire.
+
+[09:03] change in the slope, whereas you don't see that over here in the current phase, right? It's still just continuing to go up. So there's three separate things you see, right? You see this phase over here in 2017, 2018, where it basically flatlined after the peak, you see the May 2021 peak where it did
+
+[09:22] go sideways for a little bit but not nearly as long as it did over here and then it started its incline again and then you see this local top where basically it's just been continuing to accelerate through so clearly there are a lot of people that still hold conviction in in ether and are still aggressively accumulating or at least there's more
+
+[09:42] addresses that now hold between 0.1 to 1 eth and you can see the total amount of eth held in wallet addresses in in addresses that i should say you know that you can have more than one address in in say a wallet but in addresses that hold between 0.1 to 1 eth it now totals around 1.76 million ether
+
+## [10:06] Wallets holding 1-10 ETH
+
+[10:05] Continuing on, we're looking at 1 to 10 ETH. So at the current price of ETH, you're talking about somewhere between, say, $2,500 to $25,000. So not an insignificant amount of money. Are there any useful trends there? Well, one of the things you'll note is that it did actually steadily increase going into the bear market. And so it is possible that part of the reason this flatlined is because there were people accumulating and then they made it from
+
+[10:34] you know this category to the next one and perhaps because it was a bear market there just weren't a lot of new interest from say new market participants so that's why a flat line so the people that were already in this range perhaps kept accumulating and and eventually made it to this range which you can see kept going up
+
+[10:53] And there just weren't really any new market participants to really start DCAing that were that interested. And probably that's one of the reasons why you could see it going down. But going and looking at, say, between 1 and 10 ETH.
+
+[11:05] You can see that even during the bear market, it increased. It did flatline when we reached that long, basically a year-long accumulation range. And then it's more or less just been steadily going up ever since. And it did flatline a little bit during the summer lull as well. But during this one, it sort of flatlined and now it's increasing again.
+
+## [11:32] Wallets holding 10-100 ETH
+
+[11:30] So it's an interesting range to look at. Let's go to 10 to 100 ETH and see what we're talking about here. Because now we're getting into some of the larger wallets. To hold 10 ETH, you're talking about at least $25,000, but up to 100 ETH, a quarter of a million dollars. So this is some serious money that we're talking about. So what's going on there? Well, in the bear market, you can see, I mean, it increased in the bull market. And then in the bear market, it increased, but not nearly as much.
+
+[11:59] And then there was this distribution phase. I would probably consider this a distribution phase. I mean, honestly, I was taking profits on my ether. I think the idea that you huddle forever is not the best advice. I do think taking profits is key.
+
+[12:16] No one's perfect in terms of taking profits on every major move because, again, I took profits in this first one. I did not in the second one. So some people ask me, oh, did you sell Ether over $4,000? And my answer is, well, yeah. But when I did it, it was actually back in May of 2021, not in November. So it is what it is.
+
+[12:44] when you see an asset for me when i see an asset go up you know from a hundred dollars to four thousand dollars it's hard to not take profits uh because you're talking about a 40x move right a 40x move
+
+[12:57] But then to go from $2,000 to $4,000, it's only a two-backs move. So I wasn't as inclined to take profits. So again, I'm not sharing this to just say, oh, look at me, I got it wrong. But just to say, well, look, I mean, I'm an investor in Ether. And I looked at this phase over here as a distribution phase.
+
+[13:17] But I didn't really look at this other one as one, even though in hindsight, it is at least a local top. I mean, it just is what it is. You can't, if it's dropping 50%, it's at least a local top, okay? So what you have seen, though, is I would argue this was a distribution phase going into the summer low. We had a feeling that was coming. And then ever since then, it's more or less just flatlined, right? I mean, this is mostly just flatlined here. And we haven't seen a surge yet.
+
+[13:47] I would be inclined to think that a future move by Ethereum to, say, $10,000 or $15,000 or something like that would likely need to be accompanied by some of these larger wallets starting to hold more Ether again. Because you can see the total amount of Ether held by wallets that hold between 10 and 100 ETH has basically been right around 6.5 million.
+
+[14:17] ever since March of 21. So it hasn't really changed a whole lot. I mean, you know, I mean, it would be nice to see that going up again. But one of the things I do think is worth mentioning is you also have to consider that as the price goes up, it will be harder and harder for people to obtain these larger amounts of Ether. So it'll just be fewer people that will be able to afford between 10 and 100 ETH when the price is, say, just ranging at around $2,500. Whereas in the bear market,
+
+[14:47] when the price was only a hundred bucks, it wasn't so hard to get 10 ETH. You're just talking about a thousand dollars, which I mean, I'm not trying to minimize that a thousand dollars. I mean, a thousand dollars is definitely a decent sum of money. But the point is that there's a lot more people over here that could have afforded to say, put a thousand dollars and get 10 ETH. But now to get 10 ETH, you'd have to put in $25,000. So it does make it a lot harder for the average retail investor.
+
+## [15:14] Wallets holding 100-1000 ETH
+
+[15:13] Continuing on, if you look at it between 100 to 1000 Ether, what do you notice? Well, you notice a fairly systematic uptrend in the bull market of 2016, 2017. And then you notice that it basically flatlined for the accumulation phase. And it sort of went up a little bit. And then you had this like monstrous distribution phase during this part over here. So the demand was just...
+
+[15:40] incredibly high because it was basically offsetting all this what i'm guessing is selling pressure that really started to take place when ethereum broke through about 500 you can see that the amount of eth held in wallets of this size really started to go down now you could always argue that maybe it went down because they were accumulating more and they got to over 1000 eth and therefore they went into the next category but i would argue that a lot of this was systematic selling um and and um that's why you see it
+
+[16:08] precipitously drop back down to the same levels that was at during the accumulation phase over here and we're basically at those same levels again and we it's the the supply held of ether held in wallets that range between 100 and 1000 eath has basically been sitting just shy of 10 million ever since ever since the summer of of 21. so continuing on we'll go look at 1 000 to 10 000 eath what do you notice big uptrend
+
+## [16:30] Wallets holding 1k-10k ETH
+
+[16:36] even after the peak of 2018, even after the peak. And it continued to go up until about August of 2018, which is fascinating to think about that there were definitely a lot of big players accumulating even during that time. I mean, from the peak, the amount of Ether held in wallets that held between 1,000 to 10,000 ETH was only around 17.88 million. But by August, it was sitting at about 20.
+
+[17:01] So an additional 3 million ETH or so accumulated in wallets that held between 1,000 to 10,000 ETH over the course of, say, the first half or so of the bear market. And then it started to go down. And so, I mean, either they split their ETH up into separate wallets, either they continued to accumulate ETH and then went into the next band.
+
+[17:26] Or perhaps some of them lost faith and decided to capitulate, right? There's a lot of different reasons, and you have to consider that we can't fully know all the reasons just by looking at it. My guess is it's a combination of all three.
+
+[17:40] But then what you see is you see a flat line. And then again, I think this is a distribution phase that took us into the peak right here. So I think this is more or less a distribution phase. And you can see that it really started to flatline after the peak. So people were selling into this, I think. And then it's more or less been flat. It actually did pop a little bit.
+
+[18:04] a few days ago from about 4.2 million up to about 4.61 million but now it's come back down to about 14.3 million so not a whole lot of change uh since april
+
+[18:15] since april of 2021 this hasn't really changed that much okay um so again it's going to be harder and harder for people to to to find themselves with you know with addresses that have between 1 000 to 10 000 each especially now that the price of ethereum the price of ether is is over 2500 continuing on we'll look at 10 000 100 000 it looks interesting you know it really does sort of look like the the price chart in a way um and if anything though
+
+## [18:33] Large whales and conclusion
+
+[18:45] It's maybe a lagging indicator, right? Like maybe it's a lagging indicator. Like if you look at the price peak, the price peak happened after the supply count of up between 10,000 to 100,000 E. The price bottom occurred before you could argue this bottoms. Additionally, over here, this peaked before the supply peaked and held them in these wallets. And then basically...
+
+[19:14] It's actually interesting because in September of 2021, you can see it popped and then it sold off. The amount of Ether held in these wallets reduced some since then. So it dropped from about 30 million or so down to about 28.46 million. And then most recently, it's actually entered a very brief uptrend. If we zoom in, you can see what I'm talking about.
+
+[19:37] So, wallets that held between 10,000 to 100,000 ETH were decreasing during this local distribution phase over here. And as of December 29th, it started going back up again. As of December 29th. That has not stopped the price of Ether from dropping since then. I'm just noting what's happened on this chart. And then if you look at 100,000 to a million ETH, you can basically just see it's been in full decline since...
+
+[20:07] the end of 2019, which I think makes sense. I mean, it's certainly going to be harder and harder for entities to hold between 100,000 to 1 million Ether with the price as high as it is. And then finally, looking at over 1 million ETH, it's actually going up, right? It's actually going up. Again, you're probably more or less talking about exchanges, those types of things. But actually, the total amount of supply held by addresses with at least 1 million Ethereum
+
+[20:34] With 1 million Ether, it's basically been increasing from about 7.53 million total Ether held in those wallets in late 2019 to today. It's about 26 million Ether total held in wallets, if you sum them up, that held at least 1 million Ether. So on a fairly steady incline there. Whereas during the bear market, this was more or less just flat.
+
+[21:00] hopefully this is interesting look i mean i know some of this stuff is dry i know that that presenting a lot of the on-chain stuff isn't exactly you know it's not exactly going to get the most views it's kind of boring right like who wants to sit here and take 20 minutes out of their day to just look at at stuff going on especially when it doesn't really seem to affect the price in the short term
+
+[21:19] But I also think there are at least a few people out there that find this stuff interesting. And, you know, with crypto, I mean, crypto has been on a downtrend now for about two and a half months, okay? And there's always so much we can say. I mean, like, it's just a downtrend until proven otherwise, right? Like, what else do you want me to say? So we're trying to mix it up a little bit, provide some on-chain analysis.
+
+[21:43] And, you know, see if there's anything interesting. So hopefully you guys found something interesting in it. I know the on-chain analysis definitely does get mixed reviews. And also I know my interpretation of on-chain analysis can also get mixed reviews. But I do think the criticism is justified. If you guys like the content, make sure you subscribe to the channel. Give the video a thumbs up. If you guys want access to all these charts, check out Into the Cryptoverse.
+
+[22:07] dot com you'll get access to this as well of a lot of other things we have the risk dashboard the telegram alerts channel telegram chat room the um the the weekly reports we do three premium videos each week you get access to all of these on chain charts and and a lot of roi charts as well and logarithmic regression charts you get access to a whole lot of stuff uh so so check it out if you're interested and you can find a link to that in the description below okay so thank you guys for tuning in make sure you subscribe click the bell icon to turn in notifications give the video a thumbs up and i'll see you next time
+
+[22:37] Bye.

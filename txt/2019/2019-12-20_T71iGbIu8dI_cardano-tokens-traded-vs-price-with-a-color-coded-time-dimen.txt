@@ -1,0 +1,63 @@
+---
+video_id: T71iGbIu8dI
+title: "Cardano: Tokens traded vs. price with a color-coded time dimension"
+date: 2019-12-20
+url: https://www.youtube.com/watch?v=T71iGbIu8dI
+duration_s: 510
+words: 1469
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to ADA analysis"
+  - "01:20 Analyzing trading volume"
+  - "03:24 Price breakouts and trends"
+  - "05:38 Future outlook and conclusion"
+---
+
+## [00:00] Introduction to ADA analysis
+
+[00:00] Hey everyone, thanks for jumping back into the Cryptoverse. Today we're going to be going over Cardano or its native token ADA. We're going to be showing the tokens traded per day plotted against the price with a color-coded time dimension. So what this means is every data point corresponds to a day in time. And my apologies for the color axis over here. I rendered the video and
+
+[00:29] I failed to notice how little information there was on this color bar, but anyways, it's also, it's late here, so I just want to go ahead and make the video. This corresponds to October 2018.
+
+[00:46] and this is February 2019, so you can imagine this would be 2017, and this is late 2019, more or less. So before we get started, remember to subscribe to the channel, turn your notifications on, and like the video if you guys like this content, and check out the Telegram and Discord channels in the links below if you want to dive in further.
+
+## [01:20] Analyzing trading volume
+
+[01:06] And if you want even more exclusive access to content and to ask me questions and have one-on-one conversations with me about maybe specific questions you have, then you can check out my Patreon, which is also in the description below. So let's go ahead and jump in. We're going to play this video, and we're just going to try to identify anything that we can as the video is playing. So remember, each data point corresponds to a day.
+
+[01:35] And, you know, when Cardano was first launched, you know, I mean, it was quite explosive because it launched in 2017, you know, during that mania phase, essentially. And so I don't really want to move the mouse because I don't want the bottom part to pop up again. But you can see that, you know, we started off with tokens traded of around 10 to the 8.
+
+[01:55] We went all the way up to 10 to the 9, and then it kind of, you know, fell back down because as the price of ADA went up, you know, it became harder and harder for people to really move a lot of tokens because, you know, they were much pricier. So, you know, they were worth a lot more. They started off at, you know, just fractions of pennies, basically, just pennies on the dollar.
+
+[02:20] um and then they they went all the way up to over a dollar so they came all the way out to over a dollar here um and then they they kind of made this you know pattern back where at each price point the tokens traded just kind of created these columns and then we just we kept going back we kept going back we kept going back um all the way down to you know three or four cents we built out several columns and then we saw a breakout um in price
+
+[02:47] which also corresponded to a breakout in the number of tokens traded. So we went from around 10 to the 9, all the way up to around 5, between, say, 2 times 10 to the 9, up to maybe, say, 6 or 7 times 10 to the 9. And then now we've come back. But it's interesting how a lot of these price points, we have columns of tokens traded. So they correspond to days where there's more volume on some days, there's less volume on others.
+
+## [03:24] Price breakouts and trends
+
+[03:13] but at single price points, the tokens traded can change significantly during that day. So the video ended, but you can see recently we've more or less landed in this zone here. We're building out these columns, but the point of the video is to help you appreciate time more and note that when we see these
+
+[03:39] you know, like these breakouts, like so, for instance, when we see this breakout here up to 10 cents from 3 or 4 cents, you know, it happened so quickly. You know, we were building out these columns, building out these columns, and then, you know, here we just, all of a sudden, we just shot up, and with it came a significant amount of volume, all the way up to, you know, looking at, say, 5 times 10 to the 9.
+
+[04:05] tokens traded, so that would be like 5 billion tokens traded in a day, which is pretty incredible. And then also, if we were to go all the way back, you can see we had this first column here, we had another column, and then we saw this huge breakout, all the way up to around just over 10 cents, and then we saw a breakout again. And these breakouts are occurring over really short time periods.
+
+[04:32] Now, I don't think we're going to see a breakout to a dollar anytime soon. I mean, I would be shocked if it even happened in 2020, because I'm pretty convinced that, you know, the next bull run for Bitcoin is going to be extended all the way out until seeing a peak, you know, maybe out in, say, 2022, maybe even 2023.
+
+[04:52] So, you know, that doesn't mean that Cardano or ADA can't get to 10 cents or anything like that. I mean, but, you know, I don't think we're going to see these huge breakouts in the short term. And you can see that when it did it, you know, it went up, the volume went up, and then, you know, we came back down. We kind of built out a little bit of support in this region, and then the volume went out again. And over time, that volume came back down.
+
+[05:20] And we, yeah, we ultimately just corrected all the way back. So we started at around 2 cents or so, and we've corrected all the way back to around 4 cents, I believe. We went up to 10 cents. Now we're back at around 3 cents. But, you know, I just like making these videos for new coins that I'm investigating because it...
+
+## [05:38] Future outlook and conclusion
+
+[05:44] It can sometimes be useful to identify any trends. And one of the key things to point out here is looking at how the number of tokens traded is going up. I mean, we started in 2017, we were at 10 to the 8th. We've also seen 10 to the 9th, which is a billion. And now we're really pushing higher than a billion on a daily basis. Now you could argue there's going to be some wash trading. I'm not going to argue that point.
+
+[06:13] I'm just going with what the data is showing me here. And, you know, if we were to follow any type of trend, any trend from coins in the past, you know, some various altcoins also had these columns that they built out. And after building out several of them at a given price point, then they would see those explosive growths, like something like that.
+
+[06:39] where it happens very quickly, and if you're one of those people that are trading in and out of ADA on a daily basis, you really could miss these moves. I think one of the things I remember reading a while ago was that the majority of the moves in not only the Aucoin space, but also Bitcoin, occur in just a few days of the year, a few weeks.
+
+[07:07] And the rest of the year, there's not a lot going on. And then, you know, those bull mania phases, those mania phases that we all hold onto, they're very short-lived, actually. But then we hold onto them for years in the hopes that another one returns. So, you know, anyways, you know, this video, I hope, is able to, you know, encourage some of you. I recently also put out a logarithmic.
+
+[07:35] price prediction, or not price prediction, but just an algorithmic price analysis chart for Cardano, even though there's really not a whole lot of data. I was happy to see that the Cardano followers came out and won the Twitter poll, so that I'm starting this video series, so we'll be following this coin as well as the other ones that I follow in the coming months. So again, if you guys like this content,
+
+[08:01] please subscribe to the channel. We'll be doing, you know, different videos. I'll probably put out a video on a different video of Cardano, you know, every two or three weeks or so on average, just so that I can maintain some level of analysis on it as we move through, you know, the following year. So again, if you guys like this content, please subscribe to the channel. Check out the Telegram group and the Patreon group if you are interested in that. Until next time, bye.

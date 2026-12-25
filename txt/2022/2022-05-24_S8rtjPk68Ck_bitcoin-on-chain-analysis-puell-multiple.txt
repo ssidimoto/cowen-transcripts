@@ -1,0 +1,55 @@
+---
+video_id: S8rtjPk68Ck
+title: "Bitcoin On-Chain Analysis: Puell Multiple"
+date: 2022-05-24
+url: https://www.youtube.com/watch?v=S8rtjPk68Ck
+duration_s: 314
+words: 895
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to Puell Multiple"
+  - "00:26 Defining the metric"
+  - "01:23 Historical context"
+  - "02:18 Current market trends"
+  - "03:24 Interpreting cycle indicators"
+  - "04:45 Closing remarks"
+---
+
+## [00:00] Introduction to Puell Multiple
+
+[00:00] hey everyone thanks for jumping back into the cryptoverse today we're going to talk about bitcoin we're going to be putting back on our on-chain analysis hat and specifically we're going to be looking at the pure multiple if you guys like the content make sure you subscribe to the channel give the video a thumbs up and check out the sale on into the cryptoverse premium which you can find a link to in the description below or go to into the cryptoverse
+
+## [00:26] Defining the metric
+
+[00:25] Let's go ahead and jump in. So occasionally we like to look at things from an on-chain perspective. Again, as always, on-chain analytics are dubious at best. Again, therefore, it fits in perfectly with the content of this channel. But if you're not familiar with the Peele multiple, it was actually developed by David Peele. And essentially what it does, it gives you a glimpse into Bitcoin's market cycles.
+
+[00:52] through the lens of mining profitability okay so we all know that bitcoin's proof of work and that and that you know we have we have miners that are helping to secure the network by solving complex mathematical problems and and so the the pure multiple is just calculated simply by dividing the value of daily issuance denominated in us dollars
+
+## [01:23] Historical context
+
+[01:16] And dividing that by the 360-day moving average of the daily issuance in US dollars. And you get something that looks like this. And this chart is an interesting chart, especially from a market cycle bottom perspective, is it not? What you'll notice is that historic bottoms for Bitcoin have occurred when we go below a pure multiple of 0.4.
+
+[01:45] right you can see that the one in 2018 occurred at 0.303 the one in 2015 if we sort of zoom in it occurred at around 0.312 and then the one in 2011 if we go to the to the bottom it actually was at 0.294 so approximately 0.3 okay below 0.3 but below 0.4 but but really it is closer to around 0.3
+
+## [02:18] Current market trends
+
+[02:12] And currently, the Peel multiple is at approximately 0.598, okay? Now, that's where we currently are. You can see it's been in a fairly systematic downtrend since February of 2021, right? Since February. So what that means is, you know, you don't necessarily have to see the price of Bitcoin go to...
+
+[02:37] a lower price necessarily for this to go in a downtrend. I mean, if that were true, then when we went to 69K, this would actually have gone, you know, would have gone higher, but it didn't. So again, it's been a long downtrend. And even if the price were to stay relatively flat for a while, you could easily understand that this indicator would in fact go down. If you don't believe me, just look at 2018. I mean, you know, we were basically sideways from June until November and the pure multiple was just decreasing that entire time.
+
+[03:03] okay now what's interesting though is where we currently are is lower than where we were back in back is basically where we were at the end of 2018 okay so we've made a lot of comparisons to where we are in the cycle is it like mid 2018 in terms of in terms of breaking the you know the higher lows which is what we finally did we put in a lower low or is it more like the end of 2018 where we went below the 100 week moving average and then immediately capitulated the 200 week
+
+## [03:24] Interpreting cycle indicators
+
+[03:30] This would have you believe we're further along than perhaps say like the middle of 2018 based on mining profitability. And again, you can see that if this were to drop to say around the 0.3 level, which again, there's no guarantees. I mean, all of this is just speculation, right? Objection, dubious speculation. It's just speculation. No one knows what's going to happen.
+
+[03:57] No one knows. But we can at least look at this and say, well, historic major bottoms for Bitcoin at least occurred at around 0.3%.
+
+[04:09] for the the peel multiple and currently it's sitting just below 0.6 but you can't imagine that if we get comfortable at this price for a few months like we did in 2018 i mean the peel multiple could just continue to drop because to some degree you know because we're including a moving average it is then by definition a lagging indicator right because it's a moving average we know that moving averages are in fact lagging indicators therefore it will likely um uh lag in terms of how quickly it'll go down but it actually does do a decent job of of our
+
+## [04:45] Closing remarks
+
+[04:38] you know, of identifying the cycle bottom, right? When the pure multiple goes to approximately 0.3, okay? So let me know what you guys think. Remember to subscribe to the channel. If you're not subscribed, give the video a thumbs up. We also do have IntoTheCryptoverse Premium. At IntoTheCryptoverse.com, you'll get access to all sorts of charts, on-chain charts, logarithmic regression charts, ROI.
+
+[05:00] um derivative chart social metric charts etc so lock in the lower right into the cryptoverse.com at the very least make sure you subscribe give the video a thumbs up and click the bell icon to turn on your notifications and i will see you guys next time bye

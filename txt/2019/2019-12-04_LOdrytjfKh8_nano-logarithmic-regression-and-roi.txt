@@ -1,0 +1,64 @@
+---
+video_id: LOdrytjfKh8
+title: "Nano: Logarithmic Regression and ROI"
+date: 2019-12-04
+url: https://www.youtube.com/watch?v=LOdrytjfKh8
+duration_s: 557
+words: 1631
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:57 Logarithmic Regression"
+  - "02:17 Price Prediction"
+---
+
+## [00:00] Intro
+
+[00:00] Hey guys, thanks for jumping back into the cryptoverse. Today we're going to go over Nano. If you guys like this content, please subscribe to the channel and turn your notifications on. I have recently started accepting tips for this stuff, so if you want to tip me, you can find that in the description below. Anyways, let's go ahead and jump in. We're going to be talking about a lot of different things related to Nano, but primarily this logarithmic regression curve. Now, if you've followed my stuff, I have...
+
+[00:28] made this for a few different coins. The one that I primarily use it for is Bitcoin and I think using it for many other coins is quite dubious just because there's not a whole lot of data to go on. But I did get a lot of requests that I make one for nano and just for fun, not to say it's meant to be predictive or anything like that, but let's just look at what the optimization package turned back for a logarithmic regression band for nano prices.
+
+## [00:57] Logarithmic Regression
+
+[00:57] If we jump in, you can see, you know, we start out down the bottom. We go all the way up to this upper band up here. And then as we come down, we bounce off of these different bands. And then we rode this orange band for a while down here. And this is where we came down to over here. And then...
+
+[01:19] you know ultimately we were not able to hold this if you guys remember in early 2019 we rode this orange band for many many months before jumping up to the yellow band holding it as resistance coming back down to the orange band and then ultimately falling below it now in order to stay on these bands the price has to keep increasing because otherwise it will ultimately fall below the band now currently we're at the purple band that doesn't mean that it won't fall below it it very well could
+
+[01:48] This is just where we currently are. So I want to kind of highlight some similarities with Bitcoin. So with Bitcoin, this is what the logarithmic regression bands look like. And, you know, you can see that each peak, we fall down several of these regression lines. So the first one, we fall down about three lines. The second one, we fall down another couple lines.
+
+## [02:17] Price Prediction
+
+[02:17] If we were to do the same thing with Nano, if, that's a big if, maybe we would fall down to this line over here during the next bull run. If the next bull run were to occur in, say, end of 2022, then, I mean, clearly that would put Nano at an astronomical number close to $1,000. Now, this is not to say...
+
+[02:41] This is not a price prediction. This is just looking at what Bitcoin did and then trying to understand where Nano might be headed if it were to continue to emulate Bitcoin as a groundbreaking technology that's going to revolutionize financial systems and whatnot.
+
+[03:03] You know, you can see that currently we're on this lower regression band. But, you know, Bitcoin has done similar stuff. You know, it sometimes falls down to bands lower than it had been before. Because, for instance, it had never touched this orange band in the first couple cycles, or in the first cycle. And then the second cycle, it came down to the orange band. And then in the third cycle, we came down to the orange band. But we never saw it in the first cycle. So it's possible that...
+
+[03:30] you know, we've fallen down to this band and we are going to ride this band for a while before, you know, taking off again. It's also possible we go below this band. Again, it's not meant to be predictive, it's just I got a lot of requests to make this for nano just to kind of give you more of a macro-level picture, so I'm going to do it.
+
+[03:48] um you could make these models for any a lot of different coins um a lot of the ones in the top 10 you could make these for there's plenty of coins out there that would not fit this model because all they've done is just decrease um you know pretty much daily for the last couple years whereas a lot of coins you know are trying to find support zones and you know ultimately are dependent on on bitcoin as to where they head in the short term so
+
+[04:16] One of the things that I did after I made this Bitcoin video is, and I said, okay, well, what if we just take non-bubble data? Okay, we just take non-bubble data, then we get this primary logarithmic regression line, and then let's just say we only dollar cost average in there. You can imagine, so here it is inset into this nano price data. We're super early with nano, guys. We don't know exactly.
+
+[04:41] where this band is, you can imagine that if the band were to, say, look something like that, then, you know, now could be a really good time to buy. Again, it's too early to say. That's why Nano I would consider to be one of my higher risk investments. But ultimately, you know, I really do.
+
+[05:04] I think it's worth investing in for myself, not that this is financial advice. I do think it's a, for me anyways, it's one of those risky long-term holds just because I really like the community, I really like the team behind the coin, and I really like the technology. I mean, being able to send, you know, Nano to someone around the world in, you know, a second is incredible, and I've done it before.
+
+[05:33] So if you guys haven't experienced that, just, you know, get, you could, you know, I'm sure you can just find some Nano. You can easily buy it. I'm not telling you to buy it, but if you do get some, just send it to an address and you can literally watch it come in in real time in about one or two seconds. It's really amazing.
+
+[05:52] um how quickly you can send it and best of all it is absolutely free to send it um it does not cost cost you anything you know fees even small fees add up over time um but with nano it's just completely free and it's instant um which you know ultimately the world is going to need something
+
+[06:11] that is free or close to it and instant if it's in terms of cryptocurrency and that's not to say that Nano is going to fill that niche but it's at least a candidate for it. So remember we might not hold the purple line. So far it seems like we've been holding it quite nicely for a while and if we were to continue holding it then that means that the price of Nano
+
+[06:40] would have to keep increasing in order to hold this lower band. Now I've shown this before and I just wanted to kind of give an update on it. So this is the ROI for Bitcoin and Nano normalized to days since inception. So you can see that Nano had a 1000x gain and this is basically as far back as I could get reliable data. So obviously there's going to be some error bars on these.
+
+[07:09] But you can see during that first run-up, Nano had an incredible run-up of around 1000x. And it did much better than Bitcoin in that first run-up based on the data that I have. And when it fell, it actually fell lower than Bitcoin. And basically everything it's done, it's been prolonged compared to Bitcoin. And it's possible that, you know, we are, we are, like, this run-up here for Bitcoin maybe corresponds to this run-up here for Nano.
+
+[07:37] And then Bitcoin came back down and held support at this region for a while before then going off again. So we came up, we came back down, holding support. Hopefully we're going to see something similar to what Bitcoin did. And you can imagine that if our ROI were to continue to say emulate Bitcoin or, you know, some order of it, then going up another 100x from here is within the realm of possibility.
+
+[08:06] if we continue that same level of growth. And that's not a definitive by any means at all. Anyways, I just wanted to cover Nano. I like the coin. Get involved with the community and see what it's all about if you're not familiar with it. And just test it out for yourself. Just see what it can do and see if you like it.
+
+[08:33] If you guys like this content, please subscribe to the channel. Again, if you want to tip me, you can. I'll put my address in the description below. If you're a college student, if you're a graduate student, don't feel like you need to. I would urge you not to. But anyways, that is mainly it for this video. Just again, here is that logarithmic regression band. I would like to know what you guys think in the comments below. Where do you think we're headed? Do you think we're going to follow another band? Do you think we're going to ride this lower band for another year?
+
+[09:02] Do you think we're going to pop back up to maybe the green band? Or where do you think we're headed? Again, this is a logarithmic scale, so 10 to the 0 is 1, 10 to the 1 is 10, 100, 1000. Guys, that's it for this video. Until next time, bye.

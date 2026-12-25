@@ -1,0 +1,129 @@
+---
+video_id: O2j6NKP_p2c
+title: "Bitcoin: Net Liquidity"
+date: 2024-02-08
+url: https://www.youtube.com/watch?v=O2j6NKP_p2c
+duration_s: 1300
+words: 3602
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to net liquidity"
+  - "00:57 Understanding the indicator"
+  - "03:12 Liquidity and asset valuation"
+  - "05:59 Market divergence"
+  - "07:32 Relative asset valuation"
+  - "10:01 Altcoins versus Bitcoin"
+  - "12:57 Interest rates and cycles"
+  - "17:19 Summary and outlook"
+---
+
+## [00:00] Introduction to net liquidity
+
+[00:00] Hey everyone, and thanks for jumping back into the cryptoverse. Today, we're going to talk about Bitcoin, but within the context of net liquidity. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out the sale on IntoTheCryptoverse Premium at IntoTheCryptoverse.com. Link is in the description below. Let's go ahead and jump in. So net liquidity is this idea that we've discussed before, not only within the context of Bitcoin,
+
+[00:30] but also within the context of the stock market. And really, I think that while it can be useful for looking at USD valuations of risk assets, I think net liquidity is more interesting when you look at relative valuations of certain risk assets against other risk assets. And I'll try to explain what I mean. But the first thing I want to do...
+
+## [00:57] Understanding the indicator
+
+[00:56] is we're just going to pull up the indicator, okay? So we have net liquidity right here. And if you're not familiar with what this is, I'm essentially adding up the balance sheet of several different central banks, including not only the Fed, you know, the United States, but also Canada, New Zealand, Japan, China, the UK, the ECB, Australia. So those are the ones that we have included.
+
+[01:26] and i'm also subtracting out the reverse repo and the tga from the from the united states so by doing all that we get a metric that looks like this okay now to show you a specific balance sheet if you were to go look at say the fed right if you were to go look at at this one you can see pretty clearly that the fed has been reducing the size of their balance sheet
+
+[01:50] really ever since 2022. There was this pop-up here in March of 2023. I'm sure you guys remember that, but it's mostly been moving down. So why then has net liquidity not been moving down in the same manner, right? You can see that net liquidity, while it has moved down, it hasn't really moved down as quickly as the balance sheet from the Federal Reserve. One of the reasons is because when you look at net liquidity,
+
+[02:17] at least in the united states you also have to consider the reverse repo facility and the treasury general account the tga and if you do that if you look at say the reverse repo what you'll notice is that it has been aggressively coming down but with reverse repo you almost have to think about it in reverse if this is going down then liquidity is being put back into the market so that that for that reason you're subtracting you take total assets from the fed and you subtract out the reverse repo
+
+[02:47] So as long as this keeps moving down, liquidity is being continuously pumped in. Now, you might have seen a lot of people are talking about, well, when is this going to run out? People are speculating all sorts of times. They used to say it was going to run in January. Obviously, we're past that, and it's still at half a trillion. So I don't know. I don't know exactly what the path for it is, but you can see this is one of the reasons that the net liquidity hasn't gone much further down.
+
+## [03:12] Liquidity and asset valuation
+
+[03:12] another reason is of course the treasury general account and i'll go ahead and and paste that in here as well and that looks like this right it's actually gone up recently so the point is if you take if you take the balance sheet of the fed and from here we subtract out the reverse repo so let me pull this up um that one and then we subtract out the tga
+
+[03:43] you get something that looks like this, right? Now, when you look at this, you can see that that actually looks a lot similar to this than if you only include the balance sheet of the Fed. But there are still some differences. For instance, this was a lower low compared to this, which was a higher low. So why is that? Well, remember, we're also looking at the balance sheet of a lot of central banks, not just the Federal Reserve.
+
+[04:14] canada so if i pull up that one you can see what it looks like sorry that's the wrong one um here's canada central the the balance sheet there you can see that it's been going down pretty steadily um and we also have many many others one of the ones that's actually been going up though is china go look at the the balance sheet of um in china you can see this has actually been going up quite aggressively but one issue is that this
+
+[04:40] is denominated in local currencies, right? So if you're going to add up the balance sheets of various central banks, then you have to convert it back to US dollars. And that's where the dollar comes into play, right? Like for the dollar, we have to understand, you know, what is the dollar doing? And since the dollar has come, it initially came down quite a lot.
+
+[05:06] But in recent weeks, it's starting to go back up. Now, if it goes up, that sucks liquidity out, okay? If you think about if a central bank has favorable conversion to U.S. dollars, then that means there's more purchasing power, okay? But if...
+
+[05:24] the dollar has gained strength against those local currencies, then that means there's less purchasing power from those balance sheets of the other central banks. So the dollar also plays a role. But at the end of the day, you get a chart that looks like this. You get a chart that looks like this. And for a long time during a business cycle, especially when the drop begins as net liquidity goes down, for a while, risk assets will track.
+
+## [05:59] Market divergence
+
+[05:52] net liquidity right we can overlay this and see it pretty clearly right for a while risk assets like bitcoin like the s p will track net liquidity but every single cycle eventually what we've seen is there there becomes a divergence between them right where one will you know the risk asset will diverge from net liquidity and this is a reason
+
+[06:19] why there's a lot of people that really dismiss the idea of net liquidity because of this divergence. I mean, of course, you could look at prior cycles and say, yeah, well, it does diverge at some point, but given enough time, the asset will tend to go back to that level. The problem is, is that can take years, right? And if you're counting on that,
+
+[06:41] as your investment thesis and that alone, then you could be, you know, just simply waiting around for years, waiting to see if something actually plays out or not. It could be better visualized with, say, like the S&P 500 last cycle, right? I mean, if you look at what the S&P, let me switch this over to not a monthly time frame. So there's a little bit more resolution in it. I mean, like last cycle, you can see that at some point the jaws of liquidity opened.
+
+[07:07] and eventually they snap shut, right? Again, the jaws of liquidity opened here, and then eventually they snap shut. So you might look at this and say, well, what use is it, right? What use is it if the risk asset in question can diverge from net liquidity? And I think there's actually a great answer to that question. And it all goes back to what happens in late business cycle types of environment. And what happens is
+
+## [07:32] Relative asset valuation
+
+[07:35] higher risk assets bleed to lower risk assets, right? We've seen that. Not only have we seen it with like altcoins bleeding back to Bitcoin, right? If you're like at total three divided by Bitcoin, not only do you see total three continues to bleed back to Bitcoin, but also things like the Russell are bleeding back to the NASDAQ, right? You can see this is the Russell going back down, you know, bleeding against the NASDAQ. And so there's this idea that, you know, rather than use net liquidity to understand
+
+[08:05] risk asset valuations on their USD pairs, you can use net liquidity to understand likely outcomes of higher risk assets to lower risk assets. For instance, taking a look at the Ether Bitcoin pair, right? The ETH Bitcoin pair. Now, I do consider Bitcoin to be a safer investment than Ethereum.
+
+[08:32] That doesn't mean that I'm not long-term optimistic about Ethereum's chances. But what I do mean is that the Ethereum valuation has been, and we've talked about it for years, and will likely continue to bleed back to Bitcoin until we go back to lucid monetary policy. And when you look at the chart in this manner, it actually seems to line up a bit more closely, right? And maybe switch over the ETH chart.
+
+[08:58] to a line scale and let me actually move this back so we can actually see you know really what's going on here um what you'll notice you see here how eth bitcoin kind of put in a slightly lower low same idea with net liquidity now remember and that liquidity has nothing to do with the eth valuation right it's concerned about the balance sheet of the the the central bank's balance sheet and also it does take into account the dollar but
+
+[09:27] You can see pretty clearly in a chart like this where net liquidity can be actually useful because it shows you that a higher risk asset in the crypto space, Ethereum, has been bleeding to a lower risk asset, Bitcoin, right? And it's basically mimicking the net liquidity model where you can see that as net liquidity goes down, so too does the ETH Bitcoin valuation.
+
+## [10:01] Altcoins versus Bitcoin
+
+[09:58] Ethereum is, by a long shot, not the riskiest asset in crypto. In fact, after Bitcoin, it's probably the safest one. After Bitcoin, Bitcoin being the safest. Then Ethereum. Then there's the altcoin market. Now, if you were to look at it through the lens of the altcoin market, let me pull it up over here. And again, if you look at total three, just the USD valuation, it tends to line up better.
+
+[10:29] with net liquidity but it's still not a perfect match but what i would say is go look at total three minus the stable you know minus usdt and then divide that by bitcoin and when you do something like that you get a chart that looks like this and here you can see how it lines up a lot more closely i mean it's not perfect i'm not trying to imply that it is but here you can really see how
+
+[10:52] altcoins are bleeding back to Bitcoin, right? This white line shows relative alt Bitcoin valuations. And you can see clearly how alt Bitcoin valuations are bleeding. And you can also see how net liquidity continues to go down. Now, all of this is important as an investor because if you are an investor and you like taking on risk, you always want to know where should you put your money.
+
+[11:21] to maximize your risk adjusted returns if you think about what's happened over the last couple of years the magnificent seven in the s p 500 is essentially the only reason why the s p is even at new all-time highs is because of these few stocks that have outperformed most of the rest of the market however there are many times in history where this is exactly the case where higher risk assets
+
+[11:44] or sorry, where only a few stocks in the S&P 500 outperform, and those are the ones that are responsible for taking the S&P higher. A lot of people might point to this to say, well, this is the only reason, but that's how it often happens. And that's one of the reasons why outperforming the S&P 500 is incredibly difficult, because unless you can pick the exact stocks that are going to give all the gains, there's a good chance that you end up picking some stocks that just keep on going down. And that's why most hedge funds...
+
+[12:12] do not even keep pace with the s&p 500 is because they're not better stock pickers than you know just buying the index i mean and this is not my just not my opinion i mean this has been proven time and time again we've seen reports you know at the end of fiscal years where it'll show you you know how many how many hedge funds have actually outperformed that the s&p that year and it's always really few right and they have a lot of smart people at these hedge funds and i'm sure trying to make all sorts of decisions and there are some that do occasionally outperform
+
+## [12:57] Interest rates and cycles
+
+[12:42] But even the ones that outperform for a while, they tend to not outperform for many, many years in a row. Again, every once in a while, you'll find one that does. But the problem is that most of them ultimately fail to even keep pace with the S&P 500. So my argument is that you can use this idea of net liquidity to better understand which types of assets are worth owning.
+
+[13:11] For the last couple of years, I've reiterated many times that my crypto portfolio is basically just Bitcoin. And I have been very critical of alt-Bitcoin pairs for a long time. I do want to remind people that there are always a few altcoins that outperform. And I congratulate anyone who's made a lot of money in the altcoin market, okay?
+
+[13:35] A lot of altcoins have moved up off of their lows. And I'm not trying to diminish the risk that someone took on and then the reward that they received. I saw the exact same thing last cycle. And last cycle, I was a lot heavier in the altcoin market than I am this cycle. But what happened last cycle is I just saw these altcoins bleed back to Bitcoin until the Fed started to cut rates. So you might wonder, well, when will...
+
+[14:04] altcoins finally stop this horrendous downtrend against bitcoin right when will it end and one way to view that is to simply look at at interest rates right i mean you could go look pretty clearly at interest rates and see right away that at least last cycle if you look at last cycle and we pull up say total three divided by bitcoin the altcoin market um against bitcoin
+
+[14:37] sorry actually let me pull it up i'm going to pull it up the other way i want to pull it up so that so here we have the altcoin market right against bitcoin and what i want to do is i want to overlay interest rates onto this chart so you can see pretty clearly here that once the fed started to cut rates right here altcoins were pretty close to bottoming out against bitcoin they still had a little bit to go but what's more interesting
+
+[15:16] is if you also overlay the balance sheet of the Federal Reserve, you can see that they started to increase the size of their balance sheet precisely at the time that all Bitcoin pairs finally bottomed out. Which again, corresponds, if we pull up that indicator again, net liquidity indicator, right here.
+
+[15:42] you can see that that loosely corresponds to near the lows in net liquidity. So when we think about net liquidity, are we using it to tell us USD valuations of risk assets? No. We've talked many times about this with net liquidity and how the jaws of liquidity will open at some point during the business cycle. So if you're only using liquidity to tell you where the market's going to go, you're probably going to be in for a bad time. But...
+
+[16:10] If you use net liquidity to give you an idea of where relative valuations of risk assets against other risk assets are going to go, I think that makes a lot more sense. And that way, if you're an investor, you can focus your money on the lower risk assets if you want some exposure to the upside, while also minimizing your downside risk, right? And so pretty clearly right here, this is where net liquidity bottomed.
+
+[16:38] in September of 2019. You can see that's where net liquidity bottomed last cycle. And that's precisely where alt Bitcoin pairs bottomed out themselves. Isn't that fascinating? And so when you look at a chart like this, it really does make a lot more sense. Here you can see how altcoins outperformed Bitcoin as net liquidity went through the roof. But then as net liquidity goes down, alt Bitcoin pairs.
+
+## [17:19] Summary and outlook
+
+[17:11] Go down. And a lot of people keep calling the top on Bitcoin dominance because of, you know, what they saw happen or sort of they're thinking that altcoins will perform better this time. But my point is, last cycle, we can, I mean, again, it's only one data point, but it's technically more than one data point if you think about it, because this same type of idea could be studied for various markets going back.
+
+[17:42] many, many centuries, right? The idea that in late business cycle environments, higher risk assets bleed to lower risk assets. And the reason for that is because the higher risk asset, we are pretty confident will survive, whether it's a no landing, whether it's a soft landing, or whether it's a hard landing, right? Whatever type of landing it is out of those three, you expect the lower risk asset to survive.
+
+[18:11] But what you don't, right, you would expect Meta or Alphabet or Apple or Microsoft, right? You would expect those to survive because you know they have a healthy balance sheet. So you're not really that concerned, okay? Now, could you say the same thing about a random company that only started up a couple years ago and has not had the time to build up a healthy balance sheet? Can you say the same thing about that company? And the problem is that we can't.
+
+[18:41] But as investors that are seeking out risk, if you want to put your money somewhere, if you're seeking out yield, if you want to find a home for it, what a lot of people do is they go to the lower risk asset during quantitative tightening and during a late business cycle environment. Because two reasons. First of all, investors want to take risks, right? And they want to enjoy the upside. Second of all, they want to minimize their downside risk if there is a hard landing.
+
+[19:08] right? Because if there's a hard landing, everything gets rinsed, but at least the lower risk stuff won't get rinsed as bad, and it'll probably be pretty quick to recover. So that's where we are, right? We continue to be in that type of environment where it's late business cycle. And what I mean by late business cycle is I just mean that in terms of interest rates, right? Like this yellow line in terms of interest rates, like mid-2019 was late business cycle because it was just before the Fed started to cut.
+
+[19:37] So that's what I mean by late business cycle, is we're sort of coming up on rate cuts at some point this year. We don't know exactly when that's going to be, and good chance right now that it's not even going to be in March. So if it's not going to be in March, then perhaps the next best time is May. And that would imply that Bitcoin dominance could continue to go up for a while. And when it comes to Bitcoin, we know...
+
+[20:05] that what it really likes to do what it really likes to do is it likes to to sort of break risk it likes to break all bitcoin pairs down during rallies right so if it goes up i mean i drew it out here right but if it goes up then it breaks all bitcoin pairs down or if it goes down then it breaks all bitcoin pairs down but for a long time it has just simply gone up during this late
+
+[20:32] business cycle environment. And a lot of these altcoins simply bleed back to Bitcoin. And my argument is that we will likely see that shift on the other side of monetary policy. When we get back to looser rates or looser monetary policy, lower rates, that trend will likely shift. But until that time, I think the status quo will remain unchanged. And so net liquidity, I think, is a great indicator.
+
+[21:02] to understand the current market cycle i think people may go astray when they use it to tell them where usd valuations are going to go when in reality it's much better tool for better understanding where the relative valuations of higher risk assets are going to go compared to lower risk assets and so that is what i want to talk about today with net liquidity hopefully you guys found that
+
+[21:27] useful again if you guys like the content make sure you subscribe give the video a thumbs up and again check out the sale on into the cryptoverse premium at into the cryptoverse.com i'll see you guys next time bye

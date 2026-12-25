@@ -1,0 +1,74 @@
+---
+video_id: uagqtPOcTGQ
+title: "Bitcoin: Primary logarithmic regression band"
+date: 2020-01-31
+url: https://www.youtube.com/watch?v=uagqtPOcTGQ
+duration_s: 621
+words: 1860
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:30 Update"
+  - "06:35 Extended logarithmic regression"
+  - "07:08 Absolute value"
+  - "08:32 Summary"
+---
+
+## [00:00] Intro
+
+[00:01] Hey everyone, thanks for coming back into the Cryptoverse. Today we're going to talk about Bitcoin, and we're just going to be updating a chart that I made a couple months ago that got a lot of attention. So if you guys like this content, please subscribe to the channel and turn your notifications on and like the video. And also feel free to check out the Telegram and Discord channel in the description below. I am starting to get a little sick here, so hopefully I can make it through the video. So I just wanted to remind everyone, I published this video here.
+
+[00:28] on November 24th, 2019, so a little over two months ago. And the idea was that we fit this logarithmic regression line and then gave ourselves a little bit of tolerance as a general guide to potentially buying Bitcoin. Noting that in the past, if you had bought in this ban, it historically would have worked out well for you if you had just held it.
+
+[00:53] for a few months. Obviously, buying up here and up here at the first market cycle peak, the second and the third, you'd have to wait a lot longer. So by identifying the times when the price comes into this band, it can help you in terms of your time value of the money you have invested in cryptocurrency. But again, this is not financial advice. This is just how I have looked at Bitcoin price data.
+
+## [01:30] Update
+
+[01:23] So let's update this because, you know, I create a lot of charts for Bitcoin especially, and I don't really do a great job of giving you guys updates. So I wanted to just kind of update where we are now in this logarithmic regression band. So remember, this is just the price of Bitcoin. I've also made this a dark background since I know a lot of people prefer that. So we have a dark background.
+
+[01:48] The price is this white line and note that price is on a logarithmic scale. Now, we've highlighted in the past that, you know, there's certain points that seem like they are, you know, following this primary logarithmic regression curve and that we have bubbles that pop up each time. Now, I've seen, you know, I've seen different people say there's no correlation here, but it's because they're, you know, they're trying to rationalize.
+
+[02:18] you know, irrational price behavior. But if you remove that noise, it actually does make a lot of sense. And, you know, we tried to fit this data as best we could. So you can see this logarithmic regression line that goes through the times when I, you know, I would say we're not in a bubble, even though that is somewhat arbitrary, I admit. And then we gave ourselves a tolerance level to say, okay.
+
+[02:42] Well, you know, we don't always, we're not always right on that line, but if we were just buying Bitcoin, if we're dollar cost averaging, just any time we're in this line, then it's probably good enough in terms of identifying good buying points for at least the current market cycle. Now, there's evidence that eventually we might drop below this line because in the first, you know, over here in the first cycle, we're kind of above it. In this one, we're kind of in the middle part of it.
+
+[03:10] And over here, we've dropped down to the middle. But again, if we were just to go sideways, even at $10,000, say for the next year, then we'd start to go to the bottom of it. So remember, because the primary logarithmic regression band is constantly increasing, the price could stay constant and still drop down on that band.
+
+[03:30] So, like I showed in the video, in the video we were around this point over here, we were coming down, and we came exactly down to this primary logarithmic regression ban. We've bounced off of it, but we are still currently in this phase where, I would say for me at least, I would keep dollar-cost averaging Bitcoin. That doesn't mean that the price can't come back down.
+
+[03:58] But I'm not operating this channel as a way or a guide for people to day trade. It's more for the longer term, the macro level investors that have day jobs, they have families. And we just want to identify good price points to get in to hold for, say, a couple years before we start exiting our position.
+
+[04:22] you know if as long as as long as we're in this band um i'm typically still dollar cost averaging now you know the risk level if you haven't seen the risk videos um check those out the risk level you know is is around um uh it's it's a little over 0.4 or so um so still if you're if you're moderately
+
+[04:43] If you're moderately buying Bitcoin as opposed to, say, more conservative or more aggressively, then this would still fall into your potential buys. So again, we have not come out into this phase where I would consider ourselves to be in any type of bubble.
+
+[04:59] You can see that we've doubled several times. Even in 2019, we saw ourselves come out of this regression band and bubble. And this is where you would want to at least start dollar cost averaging yourselves. That doesn't mean you need to sell everything. A lot of people have the idea that you dollar cost average your buys, but they forget that you can dollar cost average yourselves. And instead, what they do is they just pull the trigger on their entire portfolio and they just sell everything.
+
+[05:29] upset when the price goes up and then they you know they they fomo back in and then that's when they become the dumb money um and the smart money just takes advantage of the dumb money and and you rinse and repeat um so again uh you can see we are we're nearing the top of this band um we'll see if we if we poke above it you can see that in order to get above it you know the price needs to get above ten thousand dollars so we still have a ways to go
+
+[05:56] um but it's it's not you know it's not impossible for for bitcoin to get there rather quickly um just as the market has has shown us in the past so keep this in mind um for this macro level price view of bitcoin if you're like me and you're not a day trader and you don't even pretend to you know to to be those people that are supposedly claiming um you know tons of satoshis every single day because of their amazing trades
+
+## [06:35] Extended logarithmic regression
+
+[06:25] then I think this channel is really a good fit for you if you are more focused on macro level views. I do just want to show this for completeness, extending this logarithmic regression band out. And the reason I do is because people often will ask, hey, can you just extend it out? So I've done it in previous videos. If you want to see what it looks like, this is what it looks like. Again, I think it's a good indicator for our current market cycle.
+
+[06:55] But, you know, clearly as we get more data, we're going to want to refine the fit to continue to give us good predictions as we move forward. So keep that in mind. Now this is, again, it's the price minus the logarithmic regression line, that primary band, over the logarithmic regression line. Then it's the absolute value of it.
+
+## [07:08] Absolute value
+
+[07:20] So it kind of shows us how we are generally decreasing here. And so this would correspond to the first peak, the second peak, and the third peak. And this is a mini bubble in 2019. And you can see we're heading back up this percent difference in a sense. So consider that we're still pretty far down here compared to where we were in 2019. It doesn't mean we're going to come back up to where we were.
+
+[07:49] But if we do, then you should be ready for it in the case that it does happen. So again, I don't claim to know exactly what will happen, but we try to foster a community that when things do happen, we're prepared and we know what to do at that time. So if that appeals to you, then make sure you check out the Telegram and Discord channels in the descriptions below. The Telegram channel is a lot larger than the Discord just because I'm primarily on Telegram over Discord.
+
+[08:17] but um we have one of the community members named cb who's who's running the discord and i think he's doing a great job so if you guys want to check out the discord you know all the videos are in their own categories and we have chat groups for you know different coins um so check that out now just for again completeness we've also put i've put on time on a log scale as well just so you can kind of see this linear
+
+## [08:32] Summary
+
+[08:42] relationship on a log-log scale so you know we're continuing to move up this and you know as only time will tell what we end up doing but again we're gonna be ready for it and if you're if you're curious if you want more content I mean I'm at this point I'm publishing around one video a day sometimes it's two videos a day sometimes it's none but if you if that's enough for you then great
+
+[09:07] if you want a little bit more content if you want to say risk updates if you want updates like on on these charts then check out my patreon channel it's just patreon.com into the cryptoverse and i have different tiers and if you just want to sign up for the 30 tier a month it's just you get patron only updates a patron only chat room and you get um
+
+[09:29] a subscription to Bitcoin letters which is a quarterly report that will come out and it's already come out in January the first edition for free so go ahead and check that out I'll link it here at the end of the video at least at least the YouTube video referencing it and you guys can go check out the article so I hope that is informative for everyone I hope this is a good update and that people appreciate these updates let me know what you guys think about these black
+
+[09:55] backgrounds I think most people like them one of the primary concerns that we had was the the line width not being large enough to see especially on mobile devices so let me know if if these price if these lines are wide enough for you to see and if not I can I can try to make those wider so again please subscribe to the channel give it a thumbs up and I will talk to you guys next time bye

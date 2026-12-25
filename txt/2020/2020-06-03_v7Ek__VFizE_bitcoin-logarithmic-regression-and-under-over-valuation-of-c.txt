@@ -1,0 +1,129 @@
+---
+video_id: v7Ek__VFizE
+title: "Bitcoin logarithmic regression and under/over valuation of cryptocurrency marketcap"
+date: 2020-06-03
+url: https://www.youtube.com/watch?v=v7Ek__VFizE
+duration_s: 1168
+words: 3613
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and updates"
+  - "00:33 Bitcoin fair valuation"
+  - "02:18 Total market cap overview"
+  - "03:22 Accumulation strategy"
+  - "04:47 Market risk and outlook"
+  - "07:06 Premium service announcement"
+  - "08:51 Price analysis and support"
+  - "10:37 Bullish sentiment factors"
+  - "13:36 Moving average analysis"
+  - "17:13 Conclusion and outlook"
+---
+
+## [00:00] Introduction and updates
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and also just the the total cryptocurrency market cap we're just going to do an update i talked a little bit about it in the live stream yesterday but in case you missed that i want to go over it so please go ahead and subscribe to the channel please give the video a thumbs up and also check out the telegram channel which you can see up here in the upper right hand corner you can come chat about these charts talk about you know crypto in general
+
+## [00:33] Bitcoin fair valuation
+
+[00:28] And if you want to join the premium list, you can check out my website at intothecryptoverse.com. So, you know, we've talked about this chart before, and I just wanted to, you know, give some of my thoughts on it again, in case you've missed it or you just want an update. So again, the red line is our fair valuation trend line. And again, this is somewhat arbitrary based on how I defined it.
+
+[00:51] But again, it's just, you know, it's just our typical logarithmic equation, our regression equation, that's just 10 raised to the a times l to max minus b, where x is number of days, and a and b are just simply fitted coefficients to minimize the sum of the difference, of the logarithmic difference between the price and the regression line. And this red line is what you get when you do that. And the reason I'm using it is just because I feel like if you look over the macro scale, it tends to do a pretty good job.
+
+[01:20] of showing you know the bear markets when things are undervalued and and then the bull markets when when things are overvalued and you can see that you know it's well i guess i should say it's during the bear market where we go from that huge speculative bubble back to being undervalued during our you know i guess i should say accumulation phase rather than than bear market i mean you know this is the bear market it takes us from the speculative bubble to under under evaluation
+
+[01:47] Again, spike in a bubble to under-evaluation. Spike in a bubble to under-evaluation. So under-valuation, I should say, not under-evaluation. I posted this chart a few weeks ago, maybe a week ago or so, actually. And the under-evaluation was around negative 40%. And as of June 1st...
+
+## [02:18] Total market cap overview
+
+[02:09] And I think that's probably come down a little since then because we dropped down from $10,000 back down to $9,500 or so. But as of June 1st, which was yesterday, the coin market cap, the total cryptocurrency market cap was $284 billion, whereas our trend line says the fair valuation would be $415 billion.
+
+[02:34] Last time we talked about this, maybe a week or two ago, our undervaluation was negative 40%. Now it's at negative 32%. Maybe now it's back to, say, negative 35% or something. I'd have to check to see what the current fair evaluation is. But a lot of you have been able to notice during the last week the surge of a lot of coins. I mean, not only Bitcoin, but you've seen a lot of other coins make moves like Ethereum. Ethereum moved from like 200.
+
+[03:03] 230 240 even it even hit 250 at one point yesterday i think um a lot of other coins have been moving like cardano chain link and several others uh and and you know while these while these moves seem uh really good and and you know you're getting a nice roi
+
+## [03:22] Accumulation strategy
+
+[03:20] it still barely moves this thing. It really puts into perspective how incredible these moves are to our over-evaluation phases and how long they can last. So, you know, for the people that are getting excited over, say, these tiny little moves in here, which is basically nothing than just statistical noise, you know, ultimately what you're looking for is to see a move over the next several years, which will take us back into this region up over here.
+
+[03:48] where we're where we're going to be significantly overvalued and it's going to take us a while to get there but you know i think patience and then picking the projects that you really think are worthwhile to hold during this market cycle is important and not just picking random coins so again we'll continue to update this chart
+
+[04:08] um because i know people it seems like people do like it and it just shows our typical undervaluation and overvaluation of cryptocurrency including bitcoin and and all other cryptocurrencies and then i also wanted to show this equation these logarithmic equations to again show that despite the movement that bitcoin has seen in the last few months we are still within our regression band so if we say you know fit it to the non-bubble data
+
+[04:34] And then we have our uncertainty band to say, OK, well, this is where we're going to be purchasing Bitcoin. This is not financial advice, but just say, OK, historically speaking, when we're in this band, we're doing quite well if we're purchasing in the short term. Now, again, if you're if you're concerned about it going down to, say, five or six K and you can't stomach that, then this probably isn't the market for you.
+
+## [04:47] Market risk and outlook
+
+[04:56] but if you can if you can live with that if you can live with the fact that there's a good chance that you know there's always a chance that price might retrace retrace then you know just continue to accumulate i'm not saying it well i mean i i personally personally am leaning more bullish than bearish we'll see what happens but again it doesn't matter what i think i just stick to you know the the principles that i talk about on the channel the risk metric as well as just looking at other charts like you know like the one you see here
+
+[05:25] to identify where are we within the market cycle. I'm sure many people get tired of seeing the same type of charts over and over, and I see some of those comments. But then I think to myself, a lot of other YouTubers just pull up TradingView every single day and show the same price chart. So at least I'm trying to show you guys some custom stuff. And while it does seem like maybe I'm hammering this stuff into your head,
+
+[05:53] You know, at some point when we're, you know, when we're off over here and we're getting up to the, you know, near this upside, I guarantee there's going to be people that say, you know, I wish, I wish I had bought in this regression band. Like I wish I could have, I could have bought down here. And I'll just point you to the hundred videos that I made saying that, you know, this is our accumulation time. 2019, 2020, part of 2021. These are, these are the accumulation times.
+
+[06:21] These are likely the times when in 2023, a lot of people are going to look back and say, man, why couldn't I bought Bitcoin back then in 2019 and 2020? Why did I wait until 2022 or 2023 or 2024? Why did I wait? Why didn't I do it back then? So, you know, just stay informed. This is why I try to provide these basically daily updates on the price, because, you know, we saw a pretty interesting move yesterday where I've moved from.
+
+[06:49] uh 9 500 to 10 000 over 10 000 and straight back to 9 500 but this really isn't cause for concern because you know in the grand scheme the price didn't really move that much between between days if you don't look at the if you don't look at the wix um if you guys if you guys like this content by the way i just want to remind you you can always check out my website at intothecryptoverse.com and access the premium list with a weekly
+
+## [07:06] Premium service announcement
+
+[07:15] newsletter report with data science models with risk metrics a premium video to go with it as well as access to a google sheets dashboard with risk levels along with a ton of other stuff and actually i just made a new a new sheet on that dashboard that allows you to to look at the different risk tolerance uh you know the different types of risk tolerance that each person might have and then it goes through systematically
+
+[07:42] um different sell strategies for the next market cycle and then you can basically put in what you think the projection for bitcoin the projected price you think it's going to be and you can then also put in how much bitcoin you have it's all anonymous of course um and then uh you can you can then see based on whatever risk uh you know tolerance you follow whatever selling scheme you follow you can see what your projected return would be
+
+[08:11] um and i should tell you that you know i i've seen this before but i think it's useful to just lay it out on the page for everyone to see and the feedback i've gotten from that already is it's really great a lot of people are saying okay now that i see this you know i'm completely changing my strategy because it's different than what i thought it was going to be um so if you guys want check it out you can always sign up for a month and see how it goes and if you want to sign up for longer if you want to join the premium list for
+
+## [08:51] Price analysis and support
+
+[08:39] say 6 or 12 months, you can do that by paying with cryptocurrency and even getting a nice 5 or 10% discount. Even for paying with 12 months, I think you get slightly more than 10%. Let's go ahead and jump into the price because I know a lot of people, while they like the data science models and that type of stuff, it's also useful just looking to see where we are with the price. And as far as I'm concerned, nothing's really changed. I mean, we had a fairly significant move.
+
+[09:08] That, you know, happened in about five minutes. We went from like 9,500 to 10,200, 10,300 in a few minutes. But we ultimately retraced back to where we were before that happened. But on the weekly timeframe, you know, you can see this is nothing more than a wick. Our weekly candle here closed up. You know, we were saying, okay, maybe we're going to close down. Maybe we'll go up. It's not sure which way we're going to go. Clearly, I mean, this isn't.
+
+[09:38] it's not like i have a crystal ball or anything um and we went up and then you know we said okay this is bullish for sure i mean we're you know we're holding not only we're staying healthfully above the 20 week but we're also above the 50 week so again you know if you're looking for resistance or say support regions if you see us dropping i would say the 50 week is where you would want to look first it's around 8800 the 20 week is below that at around 82 to 8300.
+
+[10:06] So these are going to be key support regions. And remember, dropping below the 20-week is a pretty big milestone because when you drop below it, the rest of the market tends to bleed more. So just take this into consideration if you're trying to, say, limit your potential losses in a sense. Again, this is not financial advice. This is just what I've noticed in the markets for a long time. Going below the 20-week, or I should say printing a weekly candle closing below the 20-week.
+
+## [10:37] Bullish sentiment factors
+
+[10:35] usually is not a good sign in the short term. But with that said, you know, Bitcoin is still very bullish in terms of, I mean, just looking at its weekly candles, looking at the daily candles. We're still moving up, generally speaking. And I said over here, I said we're likely not going to spend too long in the $9,500 region. You know, we moved to over $10,000. We came back. But over the next couple weeks, I think we're likely going to see,
+
+[11:05] again either a definitive move to the upside um going into the summer and then maybe even getting back up to like 14k uh if we you know if we can repeat what we did last summer or you know we're gonna come back down um and and test the 50 maybe then come down and test the 20.
+
+[11:25] So I think we're going to go, you know, we're going to go one of these directions sooner rather than later. But the, you know, the important thing is, right, is just be prepared for whatever happens. If you see us start to move up really quickly and you see a lot of money pouring into the market over the summer, then you need to be able to react to that. If you see us go down, the question is, were you already overexposed now? You know, would it have benefited you to have some capital on the sidelines?
+
+[11:54] to take advantage of a move to the downside where you can where you can get into the market and it's it's amazing how quickly things can change in this market you know down here people were saying bitcoin's going to zero and now we're up here you know it's literally only like two months later and the entire sentiment has completely changed so don't let moves like this scare you
+
+[12:16] They're par for the course within cryptocurrency. You're going to see this happen all the time. If you're new to Bitcoin, if you're new to crypto, this is going to happen. You're going to see candles that are going to scare you. And this is why it's important to not be too exposed into the market. Because if you have more invested than you can afford to lose, or if it's a significant percentage of your net worth, then this can really cause you a lot of...
+
+[12:46] a lot of worry uh which is you know for me personally is why i don't i don't invest you know more than say 15 or so in crypto uh despite the fact that i i strongly believe that crypto will will see amazing returns over the next three years um you know if bitcoin i've said this before if bitcoin drops by 50 you don't want your net worth dropping by 50 so you know again stay focused on on the on the bigger picture don't get too consumed by
+
+[13:15] by you know one one single asset that you know is so volatile and we really don't know where it's going to go in the short term as many people did not think it was going to drop from 10 000 to 3 800 in in three weeks okay this was not on a lot of people's radar so remember this so just stay focused one of the things i thought was interesting is that it looks like you know basically because of some of our our recent price movements
+
+## [13:36] Moving average analysis
+
+[13:45] uh the last few months um it looks like the 50 weeks so if you look here at the 50-week moving average um let me just try to delete this line uh if you look here at the 50-week moving average it looks like it's starting to to change its its slope so um it was increasing and now it looks like it's
+
+[14:06] barely starting to decrease, which is likely, you know, I'm sure it was encouraged by this significant drop here, as well as, you know, over a year ago, we're no longer counting prices that were, you know, part of this significant move up. So, you know, as we as we continue on, we're including more of these prices. So I imagine this will likely continue to decrease in the short term.
+
+[14:34] And because of that, we'll likely see the 20 week cross the 50 week. And if you look back at the last market cycle, actually, you know, we saw the same cross, but we only saw once. I mean, we saw the, you know, we saw the 20, we saw the 20 week. So the 50 week is the yellow, the 20 week is the blue. We saw during the bear market, the 20 week go below the 50. And then when the 20 week went above the 50, it was then a bull market. And in this situation,
+
+[15:04] We saw a similar thing. We saw the 20 go below the 50. It reversed, and then it reversed again. And now we're maybe going to reverse to the upside again. So this is bullish because you're seeing a short-term moving average go above a longer-term moving average. So this is generally a good sign. But during an accumulation phase, if you see these oscillate a lot, if you see a lot of these crosses, it could just mean there's just a lot of volatility.
+
+[15:32] and that it's not necessarily going to continue going up in the short term. As you know, we've had many golden crosses and death crosses on the daily time frame during this market cycle. But during the last market cycle, if you look, it was after the 50-week went below the 20-week. This is when we never saw the 50-week again until...
+
+[15:58] after the peak of the speculative bubble. And that's where we came directly down to before bouncing back up and holding the 20-week moving average as resistance. So, you know, in terms of, say, our lengthening cycle theory, it makes sense that these things get, you know, elongated. We maybe see the same type of indicator pop up a few times. And this could be one of them. So the question, right, is are we going to see a similar thing? We know it didn't happen the first time because ultimately we would cross back over.
+
+[16:28] But is this the time where we're going to see the 20 week go above the 50? Because you can see the 20 weeks going up and the 50 starting to go down. And will this be the last time we are at the 50 week for this market cycle? And the 50 week being $8,800 or so. I clearly don't know the answer to that. I mean, even in the short term.
+
+[16:51] uh you know the price could drop down to the 20 week and you're still going to see you're still likely going to see these two cross um just because of of the fact that as we move forward in time the 50 week is going to start you know not including some of this data here and it's going to include more and more of the the drop rather than than the prior move up um so you have to take this into consideration and and maybe you know think that we will likely see a cross even if we drop even if we start dropping
+
+## [17:13] Conclusion and outlook
+
+[17:21] And to think that maybe this could be the start of a bull market. We don't know yet. Ultimately, we need to test the 20-week moving average, I would say, for weeks or months before we can start to definitively say, okay, some confidence is going to resume back to Bitcoin and the cryptocurrency market. And hopefully, what we see is...
+
+[17:47] is i imagine we'll just continue to move more or less sideways this year um and and some of you might say well uh earlier you said we're gonna you know we're we're not gonna stay at 9 500 very long and that's true i think we're still gonna move sideways because remember plus or minus a few k if you're saying plus or minus say four or five k i don't really think it's more than just um a lot of noise in the market
+
+[18:10] And ultimately speaking, this is just our accumulation phase that will inevitably lead us to another speculative bubble taking us out to 2023. So I know I've kind of rambled a little bit in this video. I just wanted to give an update because a lot of people saw that move today. And again, here you can see the Golden Cross that took place where the 50-day moved above the 200-day back in May.
+
+[18:38] Let's see, it was like May 19th or so. And we even said, you know, maybe we would expect to move to the downside based on prior golden crosses. And we did see that. But again, our typical, our macro view has continued moving up. So this is a good thing. Hopefully we continue to stay the course and we can hold the 20-week moving average. But if not, we'll kick the can down the road and it just gives us more time to accumulate. So just stay focused.
+
+[19:05] If you want a plan that I have developed, then check out the website intothecryptoverse.com and you can get access to all sorts of stuff. We have tons of reports, tons of premium videos you'll instantly get access to. So check that out and at least subscribe to the channel. Check out the Telegram channel. Give the video a thumbs up and I'll see you guys next time. Bye.

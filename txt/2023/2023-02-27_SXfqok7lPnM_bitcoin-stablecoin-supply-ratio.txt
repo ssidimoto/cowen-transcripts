@@ -1,0 +1,82 @@
+---
+video_id: SXfqok7lPnM
+title: "Bitcoin: Stablecoin Supply Ratio"
+date: 2023-02-27
+url: https://www.youtube.com/watch?v=SXfqok7lPnM
+duration_s: 757
+words: 2338
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to SSR"
+  - "00:34 Defining the SSR metric"
+  - "02:45 Bollinger band analysis"
+  - "06:21 Current market trend"
+  - "09:02 Buying power implications"
+---
+
+## [00:00] Introduction to SSR
+
+[00:00] hey everyone and thanks for jumping back into the cryptiverse today we're going to talk about bitcoin but more specifically we're going to talk about how the stable coin supply ratio can provide insights into the price of bitcoin
+
+[00:17] If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out Into the Cryptoverse Premium at intothecryptoverse.com. We, of course, do have several different tiers, including a free one. Make sure you check that out. Link is in the description below. Let's go ahead and jump in. So, the stablecoin supply ratio...
+
+## [00:34] Defining the SSR metric
+
+[00:38] is is something that i don't believe i've talked about here on the public channel but as you guys know the stable coin market is quite interesting and it's so it's so interesting of course that we look at the dominance of bitcoin including stable coins and excluding stable coins because it sort of tells us uh something different depending on exactly how we look at it so what i want to do in this video is of course we're first going to go over the definition of the stable coin supply ratio and then we're going to look at a couple um
+
+[01:06] you know, sort of derivatives from that metric that we can really start to explore. But if you're not familiar with it, the stablecoin supply ratio is equal to Bitcoin's market cap divided by the stablecoin market cap. And the reason we might be interested in something like this is because it can essentially give us an extent of the stablecoin buying power and estimate its potential to move the price of Bitcoin.
+
+[01:29] in various directions okay so right now you can see that the blue line here is the stable coin market cap it's actually been slowly uh turning down a little bit recently after after a pretty pretty nice and sustained move up for quite a long period of time if we hide that and then we just look at the stable coin supply ratio which again is just bitcoin's market cap divided by the stable coin market cap okay you can see
+
+[01:58] that it's generally been trending down right it's been trending down so bitcoin's market cap when you divide it by the stable coin market cap this over time has been trending down i might say well why has it been trending down right well if you think about it if the stable coin market is going up but bitcoin's market cap is not going up really enough to offset it then you would expect it to go down because you're dividing bitcoin's market cap
+
+[02:27] by a larger number, right? You're dividing it by generally a larger number. In the short term, it's been increasing. But again, over the macro scale, it's been decreasing. So again, you could argue that the stablecoin market has been increasing quite rapidly. And so over the long haul, we're seeing this metric go down. One of the things we can do, though, is we can look at the Bollinger Band. So this is the stablecoin supply ratio.
+
+## [02:45] Bollinger band analysis
+
+[02:51] But we're looking at the Bollinger Bands of this specific metric. And if you're not familiar with the Bollinger Bands, it's just a set of traditional trend lines that a lot of people use that are plotted two standard deviations away from the 200-day simple moving average. Okay, so in this case, we're showing you the Bollinger Bands of the stable coin supply ratio. So it's, of course, looking at the 200-day estimate of that. And one of the things you'll notice is that this orange line, so this orange line,
+
+[03:21] it pierces through occasionally to the downside and occasionally to the upside right we see this happen time and time again we saw it happen in december 2018 we saw it happen in june of 2019 we briefly saw it over here in october 2019 but it was very short lived we also saw it back over here in march of 2020 we know what happened after that uh we saw it occur back in early 2021 we we went under it in june of 2021 and and you can kind of see
+
+[03:51] where it goes below it and where it goes above it but what do you notice right what do you notice when it goes below it it usually means we're going to see some upside soon right so you can see when it goes below it generally means all right well yes price action it's pretty terrible right now but you'll tend to see it go back in the other direction right but in the same way
+
+[04:21] When it gets sort of, you know, too high over here, right? So when it goes above these bullish bands, which again are a set of trend lines, two standard deviations from the 200-day SMA, right? So it's showing you when we're hitting these extremes. When it goes above the upper one...
+
+[04:41] It doesn't mean that you're immediately going to see price action go down. Just like going below it doesn't mean you're immediately going to see price action go up. I mean, you can see we went below it over here in November, and we didn't really bottom until December. In the same way, we went above it over here in May, but the market did not really turn around until June. So there's about a month lag or so, a month or two lag. So again, just because you see it go below it, it doesn't mean you should say, all right, it's time to put on your rally cap.
+
+[05:09] Because it goes above it doesn't mean it's necessarily immediately time to sort of call for a dump. But what it shows you is that there are some subtle shifts in the trend. And, hey, it's likely going to be coming to an end soon is what it historically tells us. You know, and you can go forward right in March of 2020. It showed you here, you know, clear as day. We were below it again. And it generally was indicative of more upside coming.
+
+[05:35] um over here in january 2021 you can see we went above it and right when we went above it we actually had a pretty nice correction back down and yes we did have this distribution phase but arguably you know we still ultimately were sort of hugging the top part of this for a while and it was indicative of an eventual move coming back to the downside and then when it came back to the downside over here you know it was sort of like hey yeah price action is terrible once again but
+
+[06:03] usually we'll see it go back in the other direction eventually, right? And we see this play out time and time again. You know, when it goes below it, a trend shift for a while, right? Even over here in June, a trend shift for a while, where price action generally goes higher. But right now, we find ourselves above it. Now, again, what does that mean? Well, it doesn't necessarily mean that the trend shift has to occur immediately, but what it does show is that, you know, it is getting somewhat, you know, somewhat hot, and we're likely going to see this.
+
+## [06:21] Current market trend
+
+[06:33] likely reverse some reversion to the mean at some point in the not so distant future. Again, there can be a month or two delay, something like that. But historically, it does show that eventually we're not too far away from seeing some type of reversion back to the mean. So I thought this was an interesting indicator. And I know there's some people that are looking at the comparison between this 2019 move and
+
+[07:03] and the 2023 move, I do think it's probably worthwhile for people to also compare to 2015. I think we can get tunnel vision if you just look at 2019, because you just see this parabolic rally that went up 4x. If you look at 2015, you see something completely different. And they both again came a year after years where it was down only, right? 2014, 2018, of course, now 2022. And so you could argue that we're already in that sort of
+
+[07:31] you know higher extension level when you're talking about the stable coin supply ratio and getting above the bollinger pants right you can see it happened in 2019 and and we spent from about may 11th to june 19th so about five weeks above it here we got above it on january 20th and we just crossed back below it february 24th so again about five weeks although we did spend um a few days you know a few days below it
+
+[08:01] right from maybe almost a week or so so when you look at it like this i mean it does sort of show a slightly different story and i think it's somewhat compelling not to say you know not to say that uh you know that the bitcoin needs to reverse course and and go down a lot immediately but what it does indicate is that this trend is is ultimately fighting a losing battle here in the short term is what it has historically meant
+
+[08:30] right again i mean i i would be remiss if i didn't at least try to explain the the data as it you know as it as i have it in front of me i mean you could always point to prior times when it happened and yes sometimes the price went a little bit higher but eventually we entered back into that downtrend when it got into these levels right and that's really i think the point that that you should
+
+## [09:02] Buying power implications
+
+[08:56] that I'm trying to sort of communicate here is that, you know, you will typically see a sort of reverse course and go back the other way. Another way to look at this is to look at it as an oscillator, right? So the, you know, measuring it a little bit differently. And one of the ways when you look at it like this, it's also somewhat compelling. What do you notice? When it's all the way down here, it's a good thing, right? A lot of buying power. And we see this go up quite a bit, right? So when it's all the way down here, it doesn't mean the price is going to immediately go up.
+
+[09:25] But when you start seeing this trend higher, it typically means good things are coming, even if it's not obvious immediately. Right. So, I mean, yes, we went down in the price a little bit during, you know, for a few more weeks, but we still ultimately broke out to the upside. But then over here, once we got, you know, once we get pretty far spent to the upside, like we did back in June as well, or May and June, this shows you that.
+
+[09:54] Again, it's fighting a battle that is difficult to sustain for too many more weeks. So for instance, when it peaked over here, it peaked in late May. And Bitcoin continued its rally until late June. So it lasted about another month. But again, it does show that it was fighting a difficult battle to sustain for too much longer. You can see over here.
+
+[10:20] we we sort of hit at least a local top back in january late january and then we came back up to a very similar level in mid-february okay something to keep in mind now i don't know if it's going to go any higher but this at least does indicate to me that yes could the trend last a little bit longer maybe but history shows us that this will likely eventually
+
+[10:48] resolve back to the downside where you're going to see some type of reversion to the mean. And it's not that Bitcoin can never go up against the US dollar, right? It just shows you the stablecoin, you know, the stablecoin supply ratio. The purpose of it, again, is to show you the buying power. Okay, so an estimate in its potential to move the price of Bitcoin. So if it's already up here, it's not going to be as able to move it as if it were down here at lower levels.
+
+[11:18] okay so the higher it is right the higher this is the harder it is for the stable coin supply right to move the price of bitcoin the lower it is the the the easier time the zip coin supply has at moving the price of bitcoin so this is ultimately what i wanted to convey uh by this metric i'm not again i i want to be clear it's not meant to show you the immediate price action of bitcoin but it's it's meant to sort of show you
+
+[11:48] that when you get to low levels like you were back in june hey it means you know what you're likely going to start to see this the price go back in a positive direction for a while when it gets to high levels you get to that point where you think all right it's starting to fight a difficult battle here and as much as we would like for the price or as much as many people would like the price of bitcoin to just you know go up only for a while um this does generally dictate that
+
+[12:16] Yeah, it could have a few more weeks, a couple more months left in it, but it's likely not going to sustain it for too much longer before you see some type of reversion to the mean. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out Into the Cryptoverse Premium at intothecryptoverse.com. See you guys next time. Bye.

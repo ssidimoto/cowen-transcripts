@@ -1,0 +1,281 @@
+---
+video_id: HNuV6mayKmk
+title: "Bitcoin: The Bull's Dilemma"
+date: 2026-11-18
+url: https://www.youtube.com/watch?v=HNuV6mayKmk
+duration_s: 2880
+words: 7094
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 INTRO"
+  - "00:21 Conference access and livestream details"
+  - "02:33 Framing Bitcoin’s bull dilemma"
+  - "04:25 Stablecoin charts challenge the bullish case"
+  - "06:40 How USDT dominance affects Bitcoin ratios"
+  - "08:20 Stablecoin market cap breaks support"
+  - "10:03 Rate-hike and equity-market parallels"
+  - "12:32 Coinbase and MicroStrategy as Bitcoin proxies"
+  - "14:18 Dollar strength, commodities, and Bitcoin weakness"
+  - "15:24 DXY target and tightening liquidity"
+  - "18:00 Gold historically bottoms before Bitcoin"
+  - "20:03 The 2008 gold-versus-stocks comparison"
+  - "22:07 Midterm-year Bitcoin path and event risks"
+  - "23:16 IPO-cycle chart and analyst timing"
+  - "26:18 December government shutdown risk"
+  - "28:08 FOMC timing and shutdown decline averages"
+  - "30:05 On-chain metrics have not reset"
+  - "30:41 MVRV Z-score remains above zero"
+  - "31:28 Realized price and balance price levels"
+  - "32:38 Composite on-chain risk indicators"
+  - "34:47 Silver analog and Bitcoin downside scenarios"
+  - "36:27 Lower lows versus holding $60K"
+  - "37:03 OpenAI IPO and a potential fourth selloff"
+  - "39:03 Altcoin dilemma and Bitcoin-to-gold valuation"
+  - "40:43 Bitcoin-gold ratio points to potential lows"
+  - "42:00 Balance-price scenario below $40K"
+  - "45:11 Conference invitation and open-minded market views"
+  - "47:54 OUTRO"
+---
+
+## [00:00] INTRO
+
+[00:00] hey everyone and thanks for jumping back into the cryptiverse today we're going to talk about bitcoin the bull's dilemma if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the sale on itc premium at into the cryptiverse.com the itc conference is only two days away so i look forward to seeing every one of you guys there that is able to make it
+
+## [00:21] Conference access and livestream details
+
+[00:30] There have been a lot of people that have asked if you can view it online. So I did want to address that because I know a lot of you have those questions. We've got a lot of great speakers coming. Obviously, Michael Saylor will be there. We've got Grant Cardone, Jim Carson, Mark Yusko, Mike McGlone. We've got Alessio and James Check, Guy, Rob, Gareth. I mean, you guys see the list, right? David, Jason, Leah, Tom, F.A., Randy, Evan, Dana, Matt Crosby.
+
+[01:00] and mauricio so i think it's going to be a pretty good lineup and it'll be a mix of both people who are more bullish and people who are bearish and in this video i want to talk about the bull's dilemma but as far as the conference goes if you can't make it there will be a way for you to view it online okay so i actually just set this up on my youtube channel
+
+[01:29] I turned on memberships. So if you want, you can sign up for that. You could always just sign up, watch it, and then be done with it. If you don't want to do that, right, if you don't want to pay, which is fine. Like, I hear you. I hear you. We will make the videos public, I think, the week of December 7th, okay? So if you want to view it live, that's different. But if you don't care about that and you just want to be able to see the talks,
+
+[01:58] then you'll be able to do that in just a few weeks. So don't worry. It will all get out there. But I just want to let you guys know there will be a way to view it online. You won't completely just miss out if you can't be there. And I know some of you would like to be there, but you can't. You just can't make it there, right? And I understand that. I mean, I have five kids. There have been hundreds of conferences that I've wanted to go to. But I can't, you know, because...
+
+## [02:33] Framing Bitcoin’s bull dilemma
+
+[02:28] There's other more important responsibilities like family. So let's talk about the bulls dilemma. All right. And I'm going to go through this as systematically as I can. And I want you guys to see the market in the way that I see it. You don't have to agree with it. In fact, many of you won't. But I think at this point, we could at least all agree, whether you are a bull or a bear, you haven't really gotten what you want.
+
+[02:59] over the last eight months or so right like neither side has really gotten what they want obviously the bears want bitcoin below 60. the bulls want it below above 80. and the bears briefly got it below 60 in the summer and the bulls briefly got it above 80 in q3 neither side is really getting what they want okay so i want to talk about
+
+[03:28] If you like hearing me cough online, you're going to love hearing me cough at the conference, okay? So what I want to do is I want to show you guys a few charts that are close to being at the point where you could argue they've reset, but they're not quite there. And we also find ourselves in Q4 of a midterm year, which is a window of weakness for this theoretically to occur.
+
+[04:00] I can't promise. And there's some exceptions and I'll show that. But this is the window of weakness, right? This is where you would expect it to happen. And if it doesn't happen in the next seven weeks, then it's less likely to happen for a while, right? Seven or eight weeks. If it doesn't happen in that window, then I imagine a lot of bears will simply become bulls again. So here we go. We're going to start. Okay. Number one.
+
+## [04:25] Stablecoin charts challenge the bullish case
+
+[04:30] Look at the market in a different way than just the USD valuation. The USD valuation is misleading, right? It is. Because they're never going to stop printing money. And, you know, you should measure Bitcoin against other things. But one really interesting thing to measure it against is USDT dominant. USDT dominance. And they might be scratching your head. But I want you to look at this chart.
+
+[05:01] What you'll notice is that this chart has a habit of resetting to the lows, right? Has a habit of resetting to the lows. And you'll see that it reset to the lows from essentially the same level in November of 2018. The main difference is then is that the high is where we currently are now after the drop. But that's because we had a larger counter trend rally.
+
+[05:32] in q3 than we did back in 2018 and that's why i say that there's remnants of 2020 and also 2015 but in 2020 there was a rally above a prior high when you look at it divided by usdt dominance just like there was right here and you can see back then we still eventually made it down here and then look in 2022 we were actually at this level more or less in march and we still made it down there
+
+[06:03] right? We still made it down there. So I think part of the bull's dilemma is that if you want to be a bull, which I wouldn't mind flipping soon, right? I wouldn't mind flipping to the more bullish bias soon, especially in the pre-halving year. But if you want to be a bull, you look at this chart and you're like, well, is this time really different? Or is the drop to that level just hasn't happened yet?
+
+## [06:40] How USDT dominance affects Bitcoin ratios
+
+[06:35] Right. So I look at it. I'm like, what if it just hasn't happened yet? That's number one. Now, this chart is not the easiest to understand. One of the reasons is because USDT dominance changes. Right. Like you're dividing by something that changes. And if you look at USDT dominance, you'll see that it's been going up recently. Right. So we're dividing it by something that is changing.
+
+[07:04] And if USDT dominance goes up, right, if it goes up, then you're dividing, you're taking Bitcoin and dividing it by something that is going up, meaning the ratio would go down. So when you look at a chart like Bitcoin divided by USDT dominance, it might seem like it's a larger drop than it really is. Because from this level, if you just take this down, it looks like it's like an 80% drop.
+
+[07:31] But that's not true, right? Like it's not an 80% drop. Because you're dividing it, you'd be dividing it by something that is going up while Bitcoin is going down. So it's not as large of a drop as it may seem. Furthermore, what also affects this chart is the market count of USDT. That is also changing. So it's really complicated when you really get in the weeds of it. But this chart right here is another reason.
+
+[08:02] why this is a bull's dilemma this is another reason and the reason is if you look at usdt dominance and by the way some of you guys are going to be like well why don't you include other stable coins why don't we right why don't we just go ahead and do that okay let's look at stable coin dominance what do you notice or sorry this is stable coin market cap what do you notice there was a february low
+
+## [08:20] Stablecoin market cap breaks support
+
+[08:33] There was a July low. Guess what? We've completely taken that out in Q4. Completely. It's gone in the rearview mirror. And you guys know how I spent like all year for Bitcoin saying expect a February low, a summer low, and a Q4 low. Look at this chart. February low, summer low, Q4 low. But the dilemma here.
+
+[09:07] for the bulls is that the February low and the July low for Bitcoin were more or less the same thing right they were around 60k but now stablecoin dominance or sorry stablecoin market cap did not find support at 305 billion like it did back in July and and February it's now at 293 billion so liquidity
+
+[09:36] is leaving the space so it's hard for me to pretend like like i it can't go lower than it did in july when i see stablecoin market cap bleeding out okay so that kind of covers it from the stablecoin perspective you know how when you look at bitcoin usd divided by usdt dominance
+
+## [10:03] Rate-hike and equity-market parallels
+
+[10:11] This level that we just hit is similar to March of 2022. The other thing similar to March 2022 is the Bitcoin performance after the first rate hike in a rate hiking cycle. Now, I don't believe that this rate hiking cycle will be nearly as bad as the one we had in 2022, 2023, etc.
+
+[10:39] But if you simply look at what Bitcoin did after the rate hikes starting in March of 2022 compared to September of 2026, it's nearly a carbon copy. You can see there is an initial rally after the first rate hike. It gets everyone bulled up and excited. You have all the bulls dunking on the bears. They drag my name through the mud. You've seen it happen many, many times. And then we just go back down.
+
+[11:08] And if you look at this, I wonder if what's going to happen is this part of it, right? Like this part of it, the first 90 days or so after the first rate hike, but not necessarily this part way over here. Because I don't believe the rate hiking cycle will be as egregious. And also, if you look at 2018...
+
+[11:35] We had a lot of rate hikes priced in for 2019, and then all those got priced out following the correction in equities that we got. And what's interesting is if you look at the year-to-date ROI of the NASDAQ in 2026 and compare it to 2018, it's almost a carbon copy, right? Like it's topping, you had a correction in the beginning of the year, and now we're getting a correction at the end of the year. This is what we talked about the entire time.
+
+[12:05] What did we say? We always said the drop by Bitcoin at the end of the year is not always related to Bitcoin. Usually it happens on the back of a correction in equities, which is what you're seeing now, right? Like we've been getting a correction in equities. Look at the NASDAQ. It just put in a new low yesterday. The S&P just put in a new local low yesterday. So this is the bearish dilemma. Now, if you look at...
+
+## [12:32] Coinbase and MicroStrategy as Bitcoin proxies
+
+[12:36] proxies for Bitcoin, they're already breaking down below the summer low. Look at Coinbase, for example. If you look at Coinbase, you'll see there was a February low. There was a summer low. And you know how stablecoin market cap has already broken down? Coinbase also broke down this around the same time the stablecoin market cap did. It's just that Bitcoin
+
+[13:06] represents the best of the cryptoverse. So you would expect it to hold up a little bit longer, right? You would expect that. If you look at micro strategy, for example, I have seen this pattern a thousand times as an investor, a thousand times at least. And I've been pointing it out for a while now. When you have a massive blow off top like this, a lot of times after a big drop, you get two.
+
+[13:35] counter trend rallies and i think we've already had both of them so it normally goes like this right it drops you rally you drop lower high and then you sort of bleed out like that that is the way it normally works and then you base out down here and then hopefully start to go back up that is the pattern i have seen a thousand times so the bear's dilemma for bitcoin is that like a lot of the proxies are already breaking down now micro strategy is not at a new low
+
+## [14:18] Dollar strength, commodities, and Bitcoin weakness
+
+[14:08] But this is a pattern we have seen in so many other charts. OK, let's go through some of them. Number one, look at the NASDAQ. If the NASDAQ can go below the summer low, why can't Bitcoin? Right. It's a reasonable statement. If the NASDAQ can go below its summer low, why can't Bitcoin? Well, the answer is, is that it could. If you look at commodities.
+
+[14:42] metals. Commodities, oftentimes in midterm years, show Bitcoin what it's going to do. Okay. So take a look at gold. Gold is stuck in traffic on Struggle Street, right? It is bleeding out. And one of the reasons it's bleeding out is because expectations for rate hikes have continued to increase.
+
+## [15:24] DXY target and tightening liquidity
+
+[15:10] if you if you look at what the markets are expecting we're looking at a rate hike in december and then the market is pricing in two more rate hikes i don't know if we're going to get more rate hikes or not what i do know is that i told you guys this all year that the dixie was going to go back up the short-term target was 103 the long-term target was 105 106 i'm arguing now that when we get to around 105 106 on the dixie
+
+[15:38] I think that's going to be about peacockishness for a while. We're already almost at 104. And I made a video back over here saying that the market is wrong about the Dixie and when it was selling off. And I got destroyed on Twitter for saying that when it was back in 98. Look where it is now. When the Dixie goes up, guess what happens? Liquidity bleeds out of risk of just liquidity goes down globally.
+
+[16:10] When that happens historically in a midterm year, Bitcoin goes down. The Dixie is still likely going to trend up into the end of the year. And if you look at the return path in presidential cycles for the Dixie, the DXY, what you'll notice is that when comparing Trump's second term to his first term, the Dixie is following pretty closely.
+
+[16:41] right like it's basically doing the same thing it did back then it goes down during trump's first term it forms a low early in the second term or sorry in the first year forms a low early in the second year starts trending up maybe slows down a little bit in the uh in the pre-election year and then goes down later on so i think the dollar is going to remain bullish until about 105 to 106. that's what i think about 105 106.
+
+[17:10] which sounded crazy to call for that earlier in the year, back in January when it was trading 95. Doesn't really seem that crazy now. You know, I mean, we're not, I mean, if 105 is not that far away, and you can see that this trend line is not that far away. But if you look at commodities, what do you notice? Look at gold. You have a February low, or sorry, a March low, a Q1 low, a summer low,
+
+[17:42] and a Q4 low. Look at silver. Same thing, right? Same thing's happening. You have a Q1 low, a summer low, and a Q4 low. Now, what's interesting about that is if you look at gold, when does it normally bottom? Gold normally bottoms in midterm years before Bitcoin. Look at 2022, for example. Okay, look at 2022.
+
+## [18:00] Gold historically bottoms before Bitcoin
+
+[18:15] In 2022, gold bottomed the week of September 26. Bitcoin did not bottom until about a month and a half later. Right? Okay. Look at 2018. Gold in 2018 bottoms in August, about mid-August. Bitcoin didn't bottom until mid-December. Right? So what you notice is that Bitcoin tends to bottom.
+
+[18:47] after gold in midterm years but guess what gold keeps going lower so if you were to believe that history repeats itself then what it means is that bitcoin will bottom after gold does but gold hasn't even necessarily bottomed yet right like it just keeps going down because the fed has to raise rates why does the fed have to raise rates well tariffs
+
+[19:21] a war in the middle east inflationary pressures from ai you name it but they're gonna raise rates whether we like it or not so gold is dropping gold normally drops before bitcoin does it's more it's more sensitive to the rate hikes it prices it in sooner and then it recovers out of it quicker let me show you another example if i can make it through this
+
+## [20:03] The 2008 gold-versus-stocks comparison
+
+[19:54] Okay? I'm doing the best I can. I'm struggling. I'm sucking traffic on Struggle Street. Look at 2008. Look at 2008. When did gold bottom? We had a recession. When did gold bottom? It bottomed in October of 2008. When did the stock market bottom back then? Stock market didn't bottom in October of 2008. Stock market did not bottom until March of 2009. Five months later. So...
+
+[20:28] the point that i'm trying to make is that gold will likely bottom before bitcoin but gold keeps going lower so until gold finds a low i can't i i just don't feel like it makes sense to have a bullish bias on bitcoin i just i mean how will you guys see the same chart you're seeing the same thing i'm looking at but that's the point is that if gold is to bottom first
+
+[20:58] How can I with a clear conscience say that Bitcoin has already gone through whatever it needs to go through when normally it doesn't do it until after? And so when I look at a chart like this, I'm like, well, who's to say Bitcoin can't just go tag the trend line again? I mean, gold and silver are doing it. The NASDAQ already took it out. Look at Netflix. Look, I mean, you can see the pattern across a lot of different charts. Netflix, February low.
+
+[21:28] Some are low. Q4 low. The bull's dilemma is that you're seeing this pattern play out over other assets and commodities normally bottom before Bitcoin and they just keep going lower. You couple that with Bitcoin divided by USDT dominance and you can see the bull's dilemma, right? It's like...
+
+## [22:07] Midterm-year Bitcoin path and event risks
+
+[21:58] The bulls want the bull market without going to the place at which bull markets normally start from. Now, if you look at Bitcoin, what it does after the first rate hike in September of a midterm year, right? September of a midterm year. Guess what? On average, this is the path that Bitcoin takes. It doesn't do anything for about a month and a half. And then it drops into Q4.
+
+[22:32] it's almost a carbon copy, right? If this were to go down here to the average, and I'm not saying it needs to be what it did in 2018, right? Because 2018, you can see that we've already had a similar drop as the FTX. I'm saying, what if it's somewhere in between, right? Where it's a little more bearish than what happened with FTX in terms of the drop, but not necessarily as bad as 2018. Because in 2018, when we started dropping, we were...
+
+## [23:16] IPO-cycle chart and analyst timing
+
+[23:02] You know, Bitcoin, when the stock market started to drop, Bitcoin was already at 60K. This time, Bitcoin was at 80K when the stock market started to drop. So I'm thinking maybe we look at the average. Now, one of the charts has been going around recently that everyone's talking about. I hope you guys recognize that I was showing you guys this two and a half weeks ago when it wasn't cool to show it. OK, because what I find is that a lot of the people who are price cheerleaders.
+
+[23:30] will only so will only show these things after a large drop has occurred they will not show it to you before i showed you guys this chart on october 29th i believe and it was in the the memo you go to the website and you go to research and you go look at bitcoin and the cycle clock right if you scroll down in this report which was published in october
+
+[24:01] And you go all the way down. You'll see what I'm talking about. We published this chart right here. Bitcoin normalized ROI 30 days before and after an IPO. SpaceX in blue versus the Anthropic. And you can see we showed this before the drop occurred. Now, this chart is circulating everywhere. Right? It's circulating everywhere. We showed it ahead of time. I would encourage analysts.
+
+[24:34] Don't be afraid to show the stuff ahead of time. If you only ever show it as a bull case, then it's hard to sort of take it as seriously because it's like, well, if this was so obvious, why was it not pointed out three weeks ago? Why is it only pointed out after the drop occurs to confirm a bullish bias? Okay, so that is what I would say. These reports, by the way, are free.
+
+[25:03] I talked about this chart a thousand times on here, but if you want to get these memos, just sign up. Just put your email in, sign up, and we show this stuff usually well in advance from what other people are showing it. So I want to show you another one that I don't think people are looking at, okay? Because, and this is one that I could see making its rounds in a few weeks after it's played out. And I'm going to show you why this could work out perfectly.
+
+[25:35] We know that Bitcoin has sort of tracked what it did going into the SpaceX IPO. And if it does, it could bounce and then maybe come back down a little bit more. But there's something else coming up. See, this is the thing. When people are looking at this now, it's already happened, right? We have to think ahead. We can't look at this now. This has already played out. We have to look ahead. What's going to happen next month or what might happen next month? Guess what might happen next month? There's not a guarantee that it will.
+
+## [26:18] December government shutdown risk
+
+[26:06] But our favorite thing, the thing that we all roll our eyes at, and if you're not in the United States, you're probably looking at us like, why can't you guys get your act together? It is the fact that we have a potential government shutdown coming on December 12th. Coming on December 12th. By the way, the IPO, we suggested back then that the IPO...
+
+[26:36] if you look at this, would be on November 19th. That's when it's going to be, right? And we speculated just based on the chart that it looked like the IPO would be on the 19th of November because that's what it matched up to be. And that's when it's going to happen. Look at this. Don't keep looking at this chart. This is played out. The people talking about it now, they missed it three weeks ago when they should have been looking at it. Look what Bitcoin does going into government shutdowns.
+
+[27:09] this is currently now we're going to go through each one we're going to go through the last seven and then we're going to average them out they're not all bearish but let's just look at them here's 2013 you can see that it dropped to where it is now went up a little bit remained flat and then had a capitulation right after the shutdown see that right after the shutdown december 12th drop then up one thing that's interesting by the way what do you guys remember about
+
+[27:42] large drops for bitcoin what do you guys remember well look on the daily this is a little this is a really dubious like i if i'm being honest i don't even really know why i'm pointing this out it seems a little silly this is kind of you know you know not not like me as much but in 2022 ftx was collapsing around november 11th right so 11 11 in 2025
+
+## [28:08] FOMC timing and shutdown decline averages
+
+[28:16] Bitcoin had this massive drop on October 10th, 10-10, 12-12, right? 12-12 coming up. And it's right after the FOMC meeting, right? FOMC is December 9th. So if you look at December 9th, that is a Wednesday. And then the 12th is that weekend. So what if the Fed comes out on the 9th, peak hawkishness, despite a correction in equities.
+
+[28:47] and the market's just like nuke after if you look at it compared to that government shutdown it could line up now look at it in 20 there's a government shutdown here in january 2020 or sorry uh january 2018 you can see it it had a rally or so it dropped but then it had a rally and then it sort of sold off into the shutdown if you look at 20 february 2018 you can see it sold off into the shutdown if you look at december 2018 you can see sort of bounced around and then sold off into the shutdown
+
+[29:20] Here's 2025. That one's not as bearish. Here's early 2026. You can see it sort of sold off right after the shutdown. Here's earlier in 2026. Again, sort of sold off into the shutdown. Now, average, all of them, compared to the current one. You can see on average, Bitcoin drops through the shutdown, maybe even a little after. On average, about 20%. Starting 30 days before. We've already dropped 10, right?
+
+## [30:05] On-chain metrics have not reset
+
+[29:51] So another 10% drop from here, right? Another 10% from here would get you back down to the lows. Now, I think it could go lower than that, right? But it is something to keep in mind. Now, what else is the bulls dilemma? This is the, I'm going to talk about something that I really truly do not understand from other analysts that talk about on-chain stuff. I really don't understand it. I'm hoping at the conference, I will get a better understanding of like what I am missing. Because
+
+[30:22] To me, like, I feel like I'm looking at the chart in a reasonable way about some of the on-chain metrics. But I feel like I'm one of the only people looking at the on-chain stuff that views it in a bearish way. And I'm like, I want to know, what am I missing here? Right? I mean, is it just because of the ETFs? What is it? What's the reason? Because when I look at the on-chain metrics, like the MBRV Z score, I see a market.
+
+## [30:41] MVRV Z-score remains above zero
+
+[30:49] that normally bottoms after the MVRVZ score goes below zero. 2011, 2015, 2019, 2018, 2019, 2020, 2022. Do you see a market this time where it's gone below zero? No, right? Like it hasn't gone below zero. How can I look at this and say that it's been fully reset and that the bull market has arrived when it hasn't gone below zero, which is what it always does. Another chart.
+
+## [31:28] Realized price and balance price levels
+
+[31:23] Right? It's not just one. Look at the realized price of Bitcoin. Bitcoin historically goes below the realized price. In 2018, it didn't even happen until November. It also happened in 2020. It also happened in 2022. It also happened in 2014 and 2015. It hasn't happened yet. Realized price is at around $54k. Don't even get me started on the balance price.
+
+[31:59] We'll talk about the balance price if we go below the realized price, right? But if you look at the balance price, that's even lower, right? That's even lower. So I struggle to get on the on-chain bull bandwagon because I'm looking at these charts and I'm like, what am I missing? You know, like why are other on-chain analysts so bullish when you can see that
+
+## [32:38] Composite on-chain risk indicators
+
+[32:29] And historically, we go reset these on-chain indicators. And there's a lot more. So if you take all of the on-chain indicators that I've sort of compiled here, or at least some of them, the PL multiple, NVRV score, NVRVZ score, transaction fees, the terminal price, the market cap to thermocap ratio, the minor cap to thermocap ratio, you can even turn on the R HODL ratio, and you can also turn on the supply and profit and loss. What do you notice?
+
+[32:59] You notice that the on-chain risk tends to bottom below where we currently are. I normally turn off these two because they're not as useful, in my opinion, for measuring this stuff. And what you'll notice is that when you turn off those two, historically, this thing bottoms below where we currently are. On-chain risk is 0.188. Normally, it goes below that. Normally, it goes below 0.1. If you look at 2020, you can see that it...
+
+[33:31] It did go below 0.1 if we included the intraday wick all the way down to 3800. So even with an apathetic top, it still ended up happening. So this is the bull's dilemma. It's like the bulls want the bull market without starting from the place that bull markets normally start from. If these things were all reset, then I'd put my bull cap on, right?
+
+[34:09] At that point, I would say bring on the bull market, right? I'd make all the videos. Dreaming of spring, right? Like all that stuff. I'd make all of that stuff. But it's hard for me with a clear conscience to come out and do that when I don't actually feel like the on-chain metrics have been reset. And when I look at stablecoin market cap, see it breaking down, look at commodities, see those breaking down, knowing that they normally bottom before Bitcoin.
+
+## [34:47] Silver analog and Bitcoin downside scenarios
+
+[34:40] it's hard for me to then go be a price cheerleader. Right? Now, there's one chart I have to remind you guys of because there is a chance this plays out. I hope it doesn't. But it's a difficult market. It's the silver chart. I know you guys already know what I'm going to say. It's silver from 2011. Okay? Silver, back then, did something like this. It had a... Imagine this is the Bitcoin chart.
+
+[35:15] Imagine this is the February low. This is the summer low. And then imagine this is the Q4 low. Like imagine we're like right here, right? Where we're like, we're off of the first drop. It's sort of going to rally back up and then maybe drop again. If this is what Bitcoin does, you can see you had a first high and then you went above that high. And then it was a lower high. And then eventually it completely sold off. This is the chart, which keeps me up at night.
+
+[35:46] Right. Because if we can get a lower low now on Bitcoin, then I think it could help really align with the four year cycle. If we go through Q4 and we just hold at around 60K, we would still likely have a rally in early 2027. But my concern is that all the people that got trapped at the summer high or at the Q3 high are going to be selling pressure and we're just going to go down. However, if instead.
+
+## [36:27] Lower lows versus holding $60K
+
+[36:17] Bitcoin sells off to lower lows in Q4, then I think the bull market that could happen next year could go a lot further. I want people to keep this in mind. Because we are in a window of weakness for Bitcoin that is likely going to last for several more weeks. And yes, we could bounce back up. It's likely going to last for several more weeks, probably for most of the rest of the year. It could even go into January 2026, or sorry, January 2027.
+
+[36:46] just like it went into January 2015, right? So when you look at this, I wonder, I'm like, you know, what are the chances that it does something like this? That it finds support again at 60K, rallies back up, and then you guys know how everyone's talking about the Anthropic IPO now? Guess what's coming next year? The OpenAI IPO. So what happens if we go back up to 80K again, and then the OpenAI IPO comes, and then Bitcoin just sells off?
+
+## [37:03] OpenAI IPO and a potential fourth selloff
+
+[37:16] a fourth time to 60k that might sound crazy it's possible i don't want that to happen that'd be brutal i'm almost hoping that by showing you guys this maybe it doesn't happen right i'd prefer for it to just sort of sell off now over the next couple of weeks let's just get it over with and let's get back in the bull market but i also know there's gonna be a lot of people that are gonna be looking at this thinking hey you know what
+
+[37:47] I missed 60K twice. I don't want to miss it a third time. Just keep it in mind. Keep that in mind. Is there a scenario where Bitcoin does, you know, the unthinkable, where it holds 60, rallies back up, and then sells off when everyone least expects it? Because by that point, if you think about it, it would make sense because now you got all the four-year cycle believers buying, right? I mean, then everyone gets wrecked. I mean, that would be the way you wreck everyone.
+
+[38:18] I'm putting it on your radar, not as my base case, but as a case to consider. And if we do not go to a lower low before mid-January, right? If we do not go to a lower low, that could turn into my base case. But it's not my base case now. Because if that happens, guess what? We still would have not reset the on-chain indicators. They're still not reset. If we reset them now...
+
+## [39:03] Altcoin dilemma and Bitcoin-to-gold valuation
+
+[38:50] then I think that it would be really helpful for next year. But who knows? Who knows when commodities are going to bottom? Normally, it's after commodities bottom that Bitcoin bottoms. Okay, so hopefully that explains the bull's dilemma. It is not that dissimilar to the altcoiners dilemma last cycle. Do you guys remember what the altcoiners dilemma was? We talked about it for five years straight.
+
+[39:20] The altcoiners dilemma was that a lot of people wanted altseason to happen without actually going to the range lows. For years, we talked about this. They keep calling for altseason. They keep calling for it. But guess what? Altseason doesn't happen from an alt-Bitcoin ratio of 0.3 or 0.4. It happens all the way down here. That's where it happens from.
+
+[39:45] That was the altcoiners dilemma. People keep calling for altseason, but you haven't satisfied the conditions necessary for it. And by the way, my true belief with altcoins is not that they oscillate against Bitcoin. That is the hopium view. The realistic view is that altcoins bleed against Bitcoin. That is the realistic view. So the altcoiners dilemma is that they keep calling for altseason, but from a level...
+
+[40:19] that alt season doesn't historically start from. Now, if you want to include USDC, you can argue that we already did go to 0.25. But the point is, is that this is a downtrend channel. What if the next alt season starts from a level way lower than what currently people think? And we're also going to tighter monetary policy. The last chart I'll leave you with, the Bitcoin chart against gold. Told you guys for a while about this chart. And before we look at this chart,
+
+## [40:43] Bitcoin-gold ratio points to potential lows
+
+[40:53] Look at Bitcoin against silver. Notice where Bitcoin found a low against silver. When it swept the low. Has Bitcoin found a low against gold? I don't think so. Why? Hasn't swept the low. And it swept the high. If it can sweep the high, it can sweep the low. Now, this is where it gets interesting. Okay? We've talked about it. You've seen this before.
+
+[41:27] These are higher lows, but guess what? These things normally break down, right? The way these patterns work is you drop, you get your little flag up, and then you break down. Now, this chart, a lot of people are going to be looking at this chart in a few weeks, a few months. Why? Because the low that it should probably go to is around 10. It's around 10. Well, what does that mean? It means that...
+
+## [42:00] Balance-price scenario below $40K
+
+[42:00] What if Bitcoin bottoms at a ratio against gold of 10? Well, guess what? Bitcoin right now. Sorry, gold right now is at 3783. So a ratio of 10 puts it below 40,000. Below 40,000, which sounds really scary, right? Like it really does. But if you look at the balance price, the balance price.
+
+[42:31] Is at 37.67K. It's right around 38K. The Bitcoin valuation against gold. At a ratio of 10. With the current gold valuation of 37.85. Would put Bitcoin exactly at the realized price. Sorry. At the balanced price. You might say that sounds crazy. But guess what? In both 2018.
+
+[43:03] And 2019, Bitcoin found support at around $6,000, right? That's where it found support at, around $6,000. Guess what? Both times, the actual low ended up being between $3,000 and $4,000, which coincidentally is where the balance prices this time just add a zero, right? Instead of...
+
+[43:36] $6,000 and $3,000. It's right. Instead of $6,000 to the $3,000 to $4,000 range, it's $60,000 to the $30,000 to $40,000 range. If that were to happen and Bitcoin were to go below or at least around the balance price, every on-chain indicator is fully reset at that point, right? And then 2018 and 2020 played out for a third time. By the way, when you look at fake-outs,
+
+[44:04] If you look at 2015, after a fake out, you normally go put in a new low. Look at 2015, fake out above it. Look at 2020. It was a fake out. And then you go down. I'm not saying we got to go to 40K because guess what? What if gold bottoms first? This is where it's going to get tricky. If gold bottoms first and then goes back up to say 4,500, right?
+
+[44:38] then the ratio would be 45,000. And the trend is that we're kind of trending towards not going below the bounce price. So that's why it's going to be tricky. If gold bottoms first and starts to go up, then the Bitcoin gold ratio of around 10 is going to depend on where gold is. If gold goes back to, say, $6,000, then maybe the low is 60K. But that's not what we're seeing right now. That's not what we're seeing right now. Okay.
+
+## [45:11] Conference invitation and open-minded market views
+
+[45:10] so if you guys like this you want more of it check out itc premium into the cryptoverse.com more importantly we got the conference coming up i'm going to be talking about some of the stuff i don't talk about as much here so check it out links in the description below a lot of great speakers and if you do not have a way to get there and you want to view it online just become a member of the channel and we will live stream it to the members of the channel and if you don't want to do that we'll release it sooner to itc premium members right
+
+[45:39] But if you don't want to do any of that, then just wait until the week of December 7th, and then we'll try to upload it then. Okay, does that sound fair? I don't know. Some people are like, well, you know, why can't it just be free? Conferences are expensive, right? They are, right? I mean, they're really expensive. And I'm just trying to see if we can bring together a community of investors who really want to understand the markets, not just be price cheerleaders, not just be doomers, but who really...
+
+[46:11] want to understand the markets and aren't going to get booed off stage for expressing an opinion that is different than what consensus is. Think about it. Think about how many times I've been wrong. Think about how many times you've been wrong. If I've been wrong and you've been wrong, why should we tell someone else that their opinion doesn't make sense? Maybe if we had listened to their opinion, we would have gotten it right. Perhaps we were too stubborn in our views.
+
+[46:42] To see another side. So come with an open mind. Listen to the bear case. There's going to be a lot of bear cases. There's also going to be a lot of bull cases. Listen to them. And then hopefully you can leave. At least with an understanding. As to why everyone believes what they do. And then you can then come to your own conclusions. That is the goal. And I hope it is something that people look forward to.
+
+[47:12] every year. If we end up doing it every year or every other year, whatever we end up doing, hopefully it's something that people can look forward to and say, you know what? This is where I can go. And I know I'm not just going to be told the bull case constantly. And I'm not just going to be told the bear case. But I can go there and I can hear different views and I will be open-minded. Why? Because we all are wrong at some point. And if we're all wrong, then don't laugh at someone else because you don't like their opinion.
+
+[47:42] right because maybe maybe maybe just maybe their opinion is the one that is right and our opinion is the one that is wrong so think about that if you're at the conference or if you're watching it online thank you guys for being here subscribe give the video a thumbs up and i'll see you guys next time bye
+
+## [47:54] OUTRO

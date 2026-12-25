@@ -1,0 +1,222 @@
+---
+video_id: 6AwnlWBOTlQ
+title: "Bitcoin: The evidence for lengthening cycles"
+date: 2020-03-29
+url: https://www.youtube.com/watch?v=6AwnlWBOTlQ
+duration_s: 2336
+words: 7318
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "04:31 Bitcoin fair valuation"
+  - "14:29 Bitcoin logarithmic regression"
+  - "18:45 Bitcoin ROI"
+  - "21:27 Moving Average Derivatives"
+  - "23:44 Doubleing Bands"
+  - "31:07 Risk Metric"
+---
+
+## [00:00] Intro
+
+[00:01] Hey everyone, and thanks for jumping back into the cryptoverse. Today we're going to be talking about lengthening cycles and a lot of evidence to support it. So yesterday I put out a video that was a little bit provocative and saying that, you know, I don't believe the four-year cycle theory is true. And obviously I got a lot of flack for that. And some of it was reasonable because I more or less just pulled up TradingView and...
+
+[00:26] you know, I didn't go through all the charts that I've previously gone through in a lot of my videos. And sometimes one of my videos will garnish more views than other ones. And so we have a lot of new people coming to the channel and they don't know about all the other charts I've made before. So I'm making this video to go through, you know, most of the charts that I feel like support the evidence or provide the evidence that lengthening cycles
+
+[00:55] the name of the game and that the four-year cycle theory is likely not true you know I should not say it's definitively not true because I don't know and most everything I talk about here will be some level of extrapolation and if you're you know if you're familiar if you're in the sciences then obviously interpolation is generally okay extrapolation is very dubious so I did my PhD in engineering so I have a lot of experience with this stuff I'm not just some
+
+[01:24] high schooler off the street that is just throwing a few charts together. So please at least hear me out. If you watch the video, which is going to be a longer video than normal, if you watch the video and you think that I've missed a key fundamental point or something that you think that I should be considering that I'm not, then let me know in the comments below. If you guys at least appreciate a perspective that might be different from your own,
+
+[01:54] and challenge challenges one that is different from your own then if you can appreciate it then please subscribe to the channel follow along you know i will be happy if we get to the point in in a couple years and if if bitcoin hits this new paradigm shift i'll be happy i'll be the first to admit okay i was wrong um even if the peak occurs in say the first quarter of 2022 that's fine what's a few months among friends when we're talking about years okay so
+
+[02:23] Let's follow along I you know, I ultimately think that we're going to be peaked that the next peak of Bitcoin is several years out and I want to provide the evidence for it so Please subscribe to the channel check out this telegram channel if you would like to discuss further if you know Because it's kind of hard to do the to do all the YouTube comments and respond back and forth But if you want to talk with me and around 2300 other people that have joined this channel then check this out Let's go ahead and jump in so in this video. We're going to cover
+
+[02:52] the fair valuation of total cryptocurrency market capitalization and i'll explain that in a minute we're going to be looking at trends in the price action after the having followed by logarithmic regression fit to non-bubble data we'll talk about that we're going to look at the number of price changes at each paradigm shift the running return on investment moving average derivatives the doubling
+
+[03:18] time bands so the the time it takes to double and we're going to look at the development of those bands over time and also fundamental reasons uh and this includes obviously the coronavirus covid19 which has clearly sent shock waves through our financial system um i mean it's sent shock waves through through every you know through everyone's household through industries everywhere
+
+[03:43] we're gonna talk about that its effect on stocks and the fact that we've seen stocks go down 35% in a month and also we have we're gonna talk about a little bit about oil because you know when oil prices are crashing it's generally not a good sign and we're gonna talk about that so we're gonna go through all these reasons and and this will be one video that is going to cover everything so that in the future
+
+[04:06] When someone asks me you know what in the future when I post a video about about lengthening cycles versus four-year cycle and someone says oh well you did you consider this I can say okay here's the video you go watch that because as it stands when someone Challenges me I have to send them like a report and then four videos and who's got time for that So let's just make one video and and you can share this with your friends see what they think let's go ahead and jump in
+
+## [04:31] Bitcoin fair valuation
+
+[04:31] So the first thing we're going to talk about, and I'm not sure if I've really spoken much about this graph before, so if you haven't seen it before, then I want you to pay attention to what it's doing. So we're trying to get a fair valuation of Bitcoin, or sorry, the total cryptocurrency market cap, not Bitcoin. So before, you know, sometime over here, it's obviously only including the market cap of Bitcoin because other coins didn't exist.
+
+[04:58] But at some point, you know, it transitions to the total market cap and as other coins come on, it's including all new coins. So this is daily granulated data of the total cryptocurrency market cap since July 2010 to present day.
+
+[05:14] And what I've done is I've fit a curve to try to basically get the best valuation of Bitcoin. And the way that I did this was it was looking at more or less the error between the points and the trend line, the log of them, okay, looking at the relative error there, and then summing the error up and optimizing it in a solver to try to find the minimum. So this gives you the best fit.
+
+[05:44] and this is you know this can be updated constantly to to further tweak it as we go on in time and if you look at it you know you can see that the the the trend line the red line which is considered the the fair valuation trend is you know it's got a lot of a lot of data below it a lot of data above it um and you know you can see that through time it seems to be a reasonable fit to a fair valuation
+
+[06:11] And we've provided these green dashed lines, which are basically the low and the high, the min and the max. And the reason I use these is so we can better identify a bubble phase, a speculative bubble. And if we look at this, you can see that in the last market cycle, we got down to the bottom of this band. But we didn't really get down to it.
+
+[06:37] earlier this year. And the reason wasn't because the price didn't go low enough. I mean, obviously that was part of the reason, but it was just because it happened too soon. And so you can see that despite the fact that prices are higher now than what they were back in, you know, back a year and a half ago or so, we're now getting to the bottom of the band because overall the regression line is increasing monotonically.
+
+[07:06] So if we were to repeat the last cycle, then we would expect to be somewhere down in this region.
+
+[07:14] for an extended period of time we could be in this region for a couple years and and you know still get back to the to the previous all-time high bitcoin remember this is total market capitalization um just because in it's increasing in general so remember that and then we would want to ultimately see a move back to the top of this band here and then maybe a blow off top or speculative bubble several years from now okay
+
+[07:39] Now, why is this important? Well, if we look at the valuation versus the trend line, so 100% is the fair value, and we're basically saying if it's undervalued or overvalued. So if it's undervalued, it's below the red line. If it's overvalued, it's above the red line. So you can see it over here, and we have time, and we have the percentage of basically the valuation. And if we were to...
+
+[08:06] to look at where the speculative bubble top occurred we're going to draw an imaginary line that doesn't mean a thing okay does not mean a thing it can we can easily go above it we may never hit it again but if we just look at the trends we can see that each cycle the speculative bubble top is getting not only is it coming down but the time between each one is getting longer okay so if we were to project out a future cycle
+
+[08:35] based on what we've seen so far, we might expect to spend a while in the undervaluation phase of the fair value logarithmic regression line. We would expect to spend a decent amount of time below this line. And then at some point, we would want to go back above it, meaning we'd get above 100%, and then we would see a blow-off top that would ultimately culminate in greed and mania.
+
+[09:04] dumb money is going to pour into the market smart money is going to be exiting the market we're going to rinse and repeat and then if this if this does prove true then the next cycle is probably not going to happen for many years like we might be talking seven years or eight years or something um so consider this a potential opportunity not that this is financial advice but to to you know to continue to enter the market slowly because at some point in the next few years
+
+[09:32] I think the evidence strongly suggests we will see a blow off top. I just think it's going to happen later than what most people think. So if we were to compare this back over here, you can see that this peak here at 2,000% overvaluation corresponds here. The next one is around 1,600% overvaluation, which is this one over the fair valuation trend line. The next one is 1,000%. So we would expect this to continue coming down.
+
+[10:02] So this covers the total cryptocurrency market, like the fair valuation. Ultimately, I think Bitcoin is going to get to around six figures in the next cycle. I just think it's going to take longer to get there.
+
+[10:15] now let's look at the the days since the having so the number of days since each having and what story does it tell and this is these are all updated graphs so if you've seen these videos before where i cover this stuff note that everything in the video is updated except for maybe one chart at the very end i didn't update so
+
+[10:34] the first cycle so or say the first having if we look at the price of bitcoin the roi i should say since the first having so this is not since the bottom it's not since the market cycle bottom it's just since the having we have graphs on on roi from market cycle bottom but i thought it would be a little redundant to also put this that in the same video because it's basically the same thing and i just published a video on that about two or three days ago so go check that out
+
+[11:01] But this is the ROI from the halving. And you can see that, you know, from the first halving, we saw a blow-off top pretty early on, and then we had a second one. And basically, this line here corresponds to the price at which the previous all-time high was at. So it took us, you know, almost 100 days, maybe 80 or 90 days to get to the previous all-time high. But no, this is ROI.
+
+[11:27] but it corresponded to the previous all-time high. So it took about 80 to 90 days. The second cycle, you can see, looked like this. And this was starting from the halving in 2016, out until the blow-off top in 2017. So you can see here, this was our previous all-time high line. So the first time, it took around 80 to 90 days to get to it. The second time, it took around 250 days to get to it.
+
+[11:56] Okay. And that's why the third time around, I think it's going to take a significantly longer period of time to get back to $20,000. And I've been saying this in 2019. I've been saying it in 2020. I don't think we're going to get to 20,000 this year. If we do, I would love it. I'll be the first to say, you know, obviously the math on that was a little bit misleading, but using the data that I have, which is all I can really do.
+
+[12:25] is it you know it would suggest that getting to the next uh getting to our previous all-time high of twenty thousand dollars it might take you know over a year after the having you know it could it could take a year and a half you know it might not happen until the end of 2021 or maybe even 2022 for all we know um if it happens before that great i would love it if we could all cash in in 2021 and call it a day and and sell everything at the peak
+
+[12:52] wait out the bear market reinvest in 2022 and then wait for another bull run in 2020 2025 that would be great let's let's all hope for that together but let's be prepared for the fact that that might not happen um so if this is the case then the next the next um the next time that bitcoin would realistically reach twenty thousand dollars would not be for at least a year after the having um that's what i think this data suggests
+
+[13:18] Now, this is the same graph, but we're also adding on the...
+
+[13:25] bear market after the peak. So you can kind of see the difference here. You can note that one of the differences between the first cycle and the second from the havings is that here we were, you know, in the last time we were really starting to increase into the having, whereas this time it more so seems like we're decreasing into the having. And you could even draw, say, like a trend line from the bottom to the present day, bottom to the present day, and
+
+[13:55] uh and obviously we can do this because these this graph is going to be soon out soon to be outdated because it's just you know in may or so we're going to have the next having and we're going to start a new curve okay so i would expect not really a whole lot to change here
+
+[14:13] But you can also see that, again, this goes with the idea that not only are we going to see lengthening cycles, but we're going to see diminishing returns. You can see the returns, how they're diminishing each cycle. So I would expect the next cycle to not go nearly as high in terms of the ROI from the halving. Here is a logarithmic regression fit of non-bubbled data. So this is, if you want to create this yourself, it's very simple. Go download the price data of Bitcoin.
+
+## [14:29] Bitcoin logarithmic regression
+
+[14:41] create an equation that is y equals 10 raised to the to the a times ln of x minus b where x is time and a are fitted coefficients and just fit it to non-bubble data if you think that the data i chose is is not that great then you can choose different data and you can fit it and all i did was i added an uncertainty band here to say in general if you're investing when we're in this band
+
+[15:07] you're doing something right if you look at the macro picture. If you're investing outside this band, you're looking at it more for a huge speculative gamble that it's going to keep going up. And you can even see that in 2019, we went out of the band and...
+
+[15:24] We quickly came back in and now we're at the bottom of it, which is where we were for a long time in 2015 and 2016. Even though price was increasing, we can continue to increase the price and still remain in the lower half of the band. If we were to draw this out for a couple decades and just draw some trends here, drawing it from the bottom of that cycle to the peak, the bottom to the peak.
+
+[15:49] Bottom to the peak, you can see that we're getting lower and lower on the curves. If we were to project out a different one, I think it would look something like that. And then if we were to draw out a future cycle, a theoretical cycle, I think it would look something like this. And it would have Bitcoin going over $100,000, but not until 2023.
+
+[16:11] thereabouts, 2023 plus or minus six months, plus or minus a year, something like that. If we were to peak in 2021, then the price, if we were to continue this decreasing angle, basically, the price would probably end up peaking at like $30,000 or $40,000 if it were to happen in 2021. So if we were to see a mania-fueled bubble phase in 2021, I would be much more cautious about its
+
+[16:41] about its, you know, cap that it could hit because I feel like it would be too soon. What we really would want to do is to slowly, you know, more slowly build up and then only at the very end have a blow off top to, you know, maybe over $100,000 and then to come back down into the maybe $30,000 to $50,000 range somewhere in there. And then to continue our cycle, you know, just keep spinning our wheels for another six years or so and rinse and repeat.
+
+[17:10] And continue that. So here, this is not the graph that you really should take to the bank and say, okay, well, this is the reason. But I'd just like to put this on here. So this is the number of times that Bitcoin, the price of Bitcoin, has crossed various milestones. So essentially like new paradigm shifts, if you will. So the number of times it crossed 10 cents was three.
+
+[17:39] Okay, and this is daily granulated data. I'm sure if you were to look at minute data, it would have crossed it a thousand times or something. Sorry about that. There was some noise outside. But anyways, this should not be taken to the bank as something that is definitive. But if you just look at the number of times that Bitcoin has crossed a certain price, you could say these paradigm shifts in the market value of Bitcoin.
+
+[18:03] So we have $0.10, it crossed it three times. Granulated daily at $1, it crossed it four. At $10, four. At $100, it crossed it seven times. At $1,000, it crossed it eight times. And at $10,000, it's so far crossed it 12 times. So we would expect, if this trend continues, that if we were to ever get to $100,000, we would expect to cross that several times. And obviously, you could say, well...
+
+[18:26] Maybe there was one week where you just were right at the price and it kept going above and below it. I can't dispute that with you because you're right. That could happen. Maybe it just is a coincidence that it looks like this. But anyways, if we draw it out on log-log scale, you can see that it essentially is in this channel.
+
+## [18:45] Bitcoin ROI
+
+[18:45] Here we're going to look at the running return on investment. So the one year, the two year, the three year, and the four year ROI. So this is basically if you had bought Bitcoin, you know, here this, or if you had bought it a year ago, this is what your ROI would be at this point. And so on and so forth for each different time-denominated return on investment. And we're going to mainly look at the bottoms here to look at
+
+[19:12] you know lengthening cycles so we're looking at the bottoms not the tops we're looking at the bottom of the one year roi and you can see that in this one here from bottom to bottom it was basically two and a half years from the 2015 to 2019 it was four years if we were to draw it out further um it's really hard to because we only have two data points two and a half years and four years and you cannot really come up with a trend with only two data points uh you know do we add another year and a half do we
+
+[19:41] you know find the ratio is it growing exponentially maybe the next one's going to be seven years or something or eight years um we can't do anything uh but just say let's take a guess let's say five and a half years but let's be cautious and say you know five and a half plus or minus a year um and if if that is the case and that would put the next bottom of the one-year roi somewhere between say 2024 and 2026 somewhere around there
+
+[20:08] Now how are we going to get there though? So if this is our target
+
+[20:12] And first of all, it's kind of hard to see because we're plotting a lot of different curves, so let's just look at the one-year ROI. And note that we have this imaginary line that hits these peaks here. If we were to draw out a cycle projection for another market cycle, which I can guarantee you what I drew is wrong, but exactly how it plays out, I don't know, but I would expect it might come somewhere near this line at some point.
+
+[20:39] might be 2023 somewhere around there um and come down in 2024 and and some of you are going to say well that's where the having is and this has been my point all along that in i don't think necessarily that this cycle is going to have two havings but i can if this cycle doesn't i would be almost assured that the next cycle is going to have two havings in it because it's going to have the having in
+
+[21:03] 2024 which is hopefully going to help curb the the bear market so we we're going to see that reduced macro level volatility of bitcoin and then the next bull market or the next um having in 2028 will ultimately lead to another paradigm shift out in 2030 or thereabouts so this is what i think i think there's a lot of evidence to support that the lengthening cycle theory is correct
+
+## [21:27] Moving Average Derivatives
+
+[21:27] If you were to look at moving average derivatives and take the time derivative of a moving average and divide by price, you don't have to divide by price. I divided by price because when I made the original videos on this, I was comparing to other moving averages. So it was prudent to divide by price to actually get a better comparison. It doesn't change it qualitatively. It just changes the quantitative.
+
+[21:51] values basically so if you were to look at this you can see that in in this cycle here we spent around two and a half years where the 50 week moving average was increasing meaning it was above zero so it was if it's above zero that means the 50 week is going up and it did it for around two and a half years in the second cycle it was four years where it was increasing not well I shouldn't say exactly four years it was it was only increasing from
+
+[22:20] this point here. So anyways, you can say it was increasing, I guess, but it just wasn't above zero. So basically the slope was moving upwards because it was...
+
+[22:38] negative and it was becoming less and less negative and eventually it got it got to zero and then was and then became positive so where it started increasing even from a negative position it was two and a half years and then this one was four years so we would expect the next one to be longer and longer and the reason I made this graph is because
+
+[23:00] I think it's important to show that you might say, well, Ben, you're just looking at blow-off tops and these mania phases that happen really quickly. Well, no, this is looking at a 50-week moving average, which is taking in prices over the course of almost an entire year. So with that in mind, I think you should consider that this isn't just a coincidence. This is a longer-term macro trend. And for all we know, we might even drop below zero.
+
+[23:29] um in 2020 if prices remain suppressed and and the 50-week moving average turns over and starts decreasing um and you know that that's a possibility but we'll see what happens i i tend to think that these are going to be getting longer and longer so these are the doubling bands so if you look at the
+
+## [23:44] Doubleing Bands
+
+[23:48] uh the chart we have the bitcoin price a log scale the roi time a log scale and then time note the grid lines correspond to the primary y-axis not the secondary y-axis but it basically if you if you look at any individual price there's a yellow dot on that same you know line basically that corresponds to if you had bought at that price how long would it have take you taking you to double your money
+
+[24:12] and you can see that over here it's very steep because the roi time to see a 2x was very short it did not take that long um to do it and the cycles were very you know very short then they get longer and they get less steep and the reason they're getting less steep is because um the roi is diminishing so you can or the time we're seeing lengthening cycles so that's why it's becoming less steep
+
+[24:37] but also the ROI is also ultimately diminishing, and you can see that in terms of the bottom to the peak each cycle. I don't actually have it quantitatively shown on the graph, but the point is this cycle shows that each band that develops is flattening out and becoming more or less longer. So we would expect the next band to be even longer.
+
+[25:00] The reason is because if you had bought, let's just say an example, and you could take this with any band basically. If you had bought at the peak in 2011, it would have taken you maybe 600 or 700 days to see a 2x on your investment. If you had bought in 2013, it would have taken you over 1,000 days. If you had bought in 2017, we would expect that it might take 1,400 or 1,500 days potentially to see $40,000. So if that's the case, it also again suggests
+
+[25:29] lengthening cycles um now you know i i think i think we should and this basically the reason i had this was this was an old graph and then i was just adding on um the new part of the of the chart so one of the things i get a lot of comments about are people saying well you're not taking into account any fundamental factors and i do i make a lot of videos where i talk about it but i just don't mix and match every video because i know a lot of people the the attention span for people to watch a longer video isn't that great
+
+[25:57] So I usually try to keep my videos between 10 and 20 minutes. This one is obviously longer because I want everyone to be able to look to one video to garnish my opinion on why we're seeing lengthening cycles without having to cherry pick 10 different videos and three different reports. So everything is basically in this video or most everything. So one of the arguments is, well, Ben, what if it was a four-year cycle and now it's not going to be a four-year cycle because of the black swan event of coronavirus, COVID-19?
+
+[26:26] which is basically wrecking industries around the world. People are losing their jobs. I know people that are losing their jobs. I know people that have had to lay off other people because they don't have the money to pay them. A lot of companies only have one or two months of expenses on hand that they can continue operating before they just have to let people go. And there's going to be a lot of people that don't get their jobs back and it's going to take a long time.
+
+[26:50] to get back to the point of where we were, where we saw the unemployment rates at fairly low values. Just last week, the United States saw over 3 million unemployment claims. We would expect this to keep going up. So I cannot dispute the fact that it's possible we would have been on a four-year cycle had the Black Swan event not happened. But if anything, it just gives more credence to the fact that it is a lengthening cycle. So maybe if you don't believe the math,
+
+[27:19] Maybe now you say, well, okay, we might be going through a recession. Maybe this is going to cause it to be a lengthening cycle. I mean, that could be a consideration at a more fundamental level. And people do tend to liquidate high-risk assets during a recession. We've spoken about this for months in videos. If we experience a recession, a global recession, people tend to liquidate high-risk assets, including what I would think would be, you know, even cryptocurrency, I think.
+
+[27:46] um especially say like altcoins i mean you can make make a case for maybe bitcoin not as much but i mean in general people are going to liquidate high risk assets because they need to look they need to put food on the table they need to make sure their bills are paid and that's more important than speculating on a on a on an asset like bitcoin which might take years to see a return on in fact in the short term you could see another 50 loss so it's reasonable to think that because of that reason um
+
+[28:15] you know we're going to continue to see a a lengthening cycle because there just isn't going to be the confidence remember bitcoin was born out of the 2008 recession and until until now it has not experienced a a recession in in traditional markets and i ultimately think what i what i envision is the future
+
+[28:36] is i you know i see obviously it's going into a recession for some period of time i see bitcoin weathering that storm coming out on the other side a lot stronger which i think is also going to be a catalyst again among other things for another another bull run a few years out okay um maybe around 2023 sometime around that time frame i think that going through the storm now will only make the case for bitcoin even stronger
+
+[29:03] in the long run because then we can say look not only has bitcoin weathered the storm uh just in when when traditional markets are going up you know bitcoin was doing phenomenal but it's also done well or it maintained its value even when we were in a bear market in in the global economy so um so consider that i guess as a as a possibility um and and we've talked about why this is so bad and the exponential growth you know we fit this data to an exponential curve back in early march
+
+[29:33] And we said back then we would expect to see a million cases. I know this is everywhere else. This basically is not including China, so everywhere but China. We said we would expect to see a million cases sometime by the end of March, maybe plus or minus a couple of days. And we would see at the same growth rate, we would see 10 million cases by mid-April. Obviously, exponential growth does not last forever, because if it did, it would only take a few months before everyone in the world is infected.
+
+[30:01] at some point it will turn into logistic growth where we where we bend over um the curve bends over and it and it starts to slow down a lot so that's what we're trying to do that's where the you know the bend the curve comes from we want to get off this exponential growth and start to see it flatten out which some country some countries have been able to do there's still a lot of countries that have not even come close to getting to that point
+
+[30:23] so as long as this continues happening it's going to really strain the economy as businesses have to stay closed longer and longer people are going to be losing their jobs more and so it's going to take longer to rebuild the economy to regain confidence which could obviously affect the crypto markets if you were to you know to
+
+[30:42] to look at the the growth factor of coronavirus you know as long as we're above one we're going to continue seeing that exponential growth because the number of cases is just a multiple of the previous day um that's above one we want to get it down to one or below one so that we can start seeing a reduction in the number of cases and where we can bend the curve you can see we've mostly been between about 1.05 and 1.3
+
+## [31:07] Risk Metric
+
+[31:07] So I've also, you know, many of you know, I make a risk metric for different markets, including traditional markets, as well as Bitcoin and Ethereum and other cryptocurrencies. That's not the point of the video, so I'm not going to really talk about the color coding, but it goes back to the Great Depression for the S&P, and you can see all the way to present day. We have seen, you know, crashing stock prices. We've lost 35% in the last month.
+
+[31:34] And you can see how significant that is here. You can see how far we've fallen in such a short period of time. It's a very significant drop. Obviously, this is going to cause people to have second thoughts about investing in cryptocurrency. Now, you can make the case that cryptocurrency and traditional markets are correlated, potentially. I'm not saying they are, but you can make the case on the macro scale because
+
+[32:03] over the last 10 years they've both been increasing more or less okay i mean obviously bitcoin has had bear markets even the s p had you know a pullback in a couple years ago or so a year and a half ago but for the most part they've both been increasing but if you break it down and you look at bitcoin bear markets and you look to see what the s p that was doing and the correlation
+
+[32:25] the correlation coefficient they're not correlated in any way in fact each each each of the three bitcoin bear markets where we lost like 80 to 90 percent uh the correlation coefficient is very different from the next bear market to the next bear market some are inversely correlated some are correlated some have no correlation
+
+[32:42] so um with that said you know at least we can say that i don't you know when bitcoin is having a bear market that doesn't necessarily mean that traditional markets are doing poorly but we cannot definitively yet say well if there's a recession what is bitcoin going to do this will provide us the evidence we're going to figure out what bitcoin's doing we already saw a 50 drop so you could make the case well
+
+[33:03] that's probably caused by the black swan event of coronavirus i know there are some people out there saying it's not um it's you know we could obviously debate that for a long period of time um but that is essentially you know these these falling stock prices i think will not be necessarily good for be necessarily that great for bitcoin in the short term just because people are losing a lot of money they don't have as much money to play with in the markets especially really speculative markets like crypto um but in the long term
+
+[33:33] i think bitcoin's going to come out of the other side looking a lot stronger so um i also mentioned oil prices you know i think oil prices really do have a a good uh indication of how the economy is doing and they're not that great right now because saudi arabia and russia are basically having a supply issue with each other you know
+
+[33:52] Saudi Arabia at OPEC wanted the number of oil barrels produced or you know let out into the into the economy to be capped and Russia necessarily wasn't agreeing so then Saudi Arabia just said well you know what we're just going to flood the market because we can still see a profit even at a few dollars on the barrel whereas we know it's going to put a lot of other people out of business so essentially what they can do is
+
+[34:14] you know flood the market with crude oil get rid of a lot of competition regain market share and then start increasing prices again so we'll see how that turns out i don't really know how it's going to turn out obviously in the next few months but generally if oil prices are tanking it's not good for the rest of the economy because
+
+[34:33] a ton of people are going to be losing their jobs and you know that's just the nature of it you could also say that oil prices are probably going down too because there's just a lower demand for travel people aren't traveling because we're quarantined we're not allowed to leave we're not allowed to get on planes and go you know travel from country to country as much so take that into consideration so
+
+[34:56] I hope this video has been informative for everyone. I wanted to make one video that, you know, you could share with your friends on why, you know, the evidence for lengthening cycles. Let's all hope that we're on a four-year cycle. Let's all hope. Let's say, you know what, 2021, here we come. We're going to be cashing out in December at $100,000. Let's hope that's the case. But let's be prepared for the fact that it's likely not. Based on the evidence, based on the math that I've laid out here,
+
+[35:23] not only from market cycle tops but from bottoms as well also based on the black swan event that we're likely going into a recession let's say there's a good chance that this is going to be a lengthening cycle and we're not going to see a peak in 2021 um we're probably not going to see twenty thousand dollars in 2020 maybe we'll see it in 2021 if maybe late 2021 um but we're not going to be seeing it anytime soon
+
+[35:50] and i think the evidence supports that so if you guys want to let me know what you think um let me know in the comments below if you want to discuss the charts more in depth we do have a telegram group of around 2200 2300 people that you can find right here i'm fairly active in that so feel free to join you can follow me on twitter up here so this is the link these are all in the description below by the way there's a subreddit into the cryptoverse and i know these aren't the best times for you know people to be
+
+[36:18] uh spending um extra money but you know there's always the patreon channel into the crypto or patreon.com into the cryptoverse where you can get access to exclusive content and reports that i've made and and i even made a video recently specifically for report that's only for the patrons so if you want to support the channel check that out completely understand if this is not the right time
+
+[36:40] um but again if anything please subscribe to the youtube channel so you can at least follow along even if you disagree with the lengthening cycles i would like to know in the comments below why you disagree um specifically what did i lay out that you saw a huge flaw with um is are you gonna is the argument you know i'll give you a couple arguments that i would expect to see just so you know i'm not like completely um
+
+[37:07] just out of the loop on what you might be thinking. But if this is what you're thinking, I get it. So I'm just going to go back to the original. Let's go to this market cap thing here. So if you're, maybe what you'll say is, you know, this peak here and this was part of the same cycle. Maybe that's your argument.
+
+[37:27] And that's fine if that's your argument. I still think there's a lot of evidence that suggests that that's not the case, as I laid out in several charts, but you can make that argument. Some people might say, well, Bitcoin was created on January 3rd, 2009. So if you say, you know, okay, 2008 to 2012-ish, four years, or sorry, 2009, not sorry, 2009 to 2013, four years, 2013 to 2017, four years.
+
+[37:54] which basically makes the case that this was one cycle. And if you did say that, then the ROI on this to this would be 10 to the fourth. The ROI from here to here would be 10 squared. So I'll let you do the math on that, on what maybe the next one will be. But clearly that would be decreasing very significantly because we're seeing two orders of magnitude drop from the first to the second. So if those are your arguments, fine. Let me know in the description below if there's something I missed.
+
+[38:23] Let me know if you agree with some of the charts, if you think some of them make sense, if you think other ones are kind of dubious, I'd like to hear that. But subscribe to the channel so that whatever you think, you know, we can continue talking about this, having these discussions over the next few years. We'll see who's right. Let's hope the four-year cycle theory is right.
+
+[38:44] and that we can cash in sooner rather than later. All right, guys, I think that'll wrap it up for this video. I hope that you subscribe, and I will see you guys next time. Bye.

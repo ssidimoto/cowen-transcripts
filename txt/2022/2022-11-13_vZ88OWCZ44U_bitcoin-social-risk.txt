@@ -1,0 +1,135 @@
+---
+video_id: vZ88OWCZ44U
+title: "Bitcoin: Social Risk"
+date: 2022-11-13
+url: https://www.youtube.com/watch?v=vZ88OWCZ44U
+duration_s: 1180
+words: 3805
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction"
+  - "00:28 Social risk overview"
+  - "02:34 YouTube subscriber metrics"
+  - "04:28 YouTube view trends"
+  - "06:07 Twitter follower data"
+  - "07:28 Exchange follower metrics"
+  - "09:20 Layer one follower analysis"
+  - "10:47 Total social risk metric"
+  - "13:39 Analyzing risk data"
+  - "17:31 Conclusion on market apathy"
+---
+
+## [00:00] Introduction
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be discussing the social risk. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com. Of course, you will get access to the charts that you are about to see, as well as a lot more that you'll see presented on the YouTube channel quite frequently. Let's go ahead and jump in.
+
+## [00:28] Social risk overview
+
+[00:30] a few days ago i put out a video on bitcoin called the on-chain risk now it's funny because i thought that was actually a very compelling video that we we went through step by step and talked about why it seems like bitcoin would go lower than 17.5k based on the on-chain risk we talked about this you know just a few days in fact before we saw the lower low
+
+[00:56] But it's also funny because that video didn't really do that well. Not a lot of people even actually watched that video. I would encourage you to go back and watch that video if you missed it because it does give a fairly compelling, it provides a piece to the puzzle, if you will. But another piece to the puzzle is arguably the social risk. And the social risk, you could say, is you could sort of think of it like this.
+
+[01:24] Well, there's a lot of people flocking to the space. This is indicative of a bubble, okay? So the people that got in really early are likely going to be selling to the people that get in very late. That's just how it works, right? I don't control how it works. That's just how it is. That's just what it is. And we have to accept it. If you got in during the relatively boring times,
+
+[01:47] then when the market goes back into a bull run, assuming that it does, then the people that got in early when no one really wanted to get in, they're usually selling to all the tourists that come in and buy at the more elevated prices. If you think back to this year, I've just simply said, you know, cash is king this year. The altcoin market is going to take a really big hit. And one of the things that I've been tracking quite closely is, in fact, the social risk.
+
+[02:15] What I'm going to do is we're going to go through five social metrics. We're then going to combine those five social metrics into a single social risk metric. Okay, and this should allow us to gauge what is the current social risk. So the first thing we're going to look at here are new YouTube subscribers. And one of the things you may note is that like many metrics,
+
+## [02:34] YouTube subscriber metrics
+
+[02:42] the amount of new subscribers to popular cryptocurrency youtube channels the the bulk of these new subscribers occurred in early 2021 while there was sort of a secondary influx that occurred in later 2021 a majority of this occurred obviously in early
+
+[03:01] 2021 and then ever since then we've just been simply in a bear market this is showing the seven day simple moving average if we remove the moving average it would look something like this which is a little bit harder to sort of make out you can see if it's below zero of course some channels are are losing subscribers in fact which is actually quite common in a bear market as people really start to lose interest
+
+[03:26] and you can also look at this sort of in terms of the total meaning like total number of youtube subscribers over time and you can see we had this sort of parabolic phase for a while but then it's really started to level off we can look at it on a logarithmic scale it's not as useful but um you can see that that growth is really leveled off
+
+[03:46] over over the last uh over the last year or so right i mean in 2022 we're nowhere near the same growth that we saw in 2021 so again this is one metric this is one way to look at it we could also look at say like the 30-day moving average of new youtube subscribers even look at like the 90-day and again we are very clearly just in a crypto winter a bear market just is what it is right let's just call it what it is
+
+[04:12] and and accept it if you haven't already i mean it's probably at this point like there's nothing nothing's going to convince you i guess at this point if you're if you're uh still don't think it's a bear market but um that's where we stand with the number of youtube subscribers now
+
+## [04:28] YouTube view trends
+
+[04:28] YouTube views is something different, right? So like in this case, we're not measuring the number of new subscribers to popular crypto YouTube channels. We're just looking at the number of views. So perhaps, you know, channels could have a million subscribers, but maybe only 50,000 people are watching. Or maybe because there's something going on in the space, you have 200,000 people watching, right? It's a certain video.
+
+[04:52] um well my videos don't really get 200 000 views but some people's do right i mean some some some uh popular youtubers uh do get a lot more views and and actually you'll see that the number of views for a lot of these popular crypto youtube channels sort of hit their peak cumulatively back in may of 2021. and ever since then it's more or less just been in in a in a steady decline now we can look at at other things like this is a seven day estimate we could look at no moving average just to see what the data looks like
+
+[05:22] uh if you you know if you don't want to apply any say say moving average to it or you could even look at things like the 90 day and see that yeah like it looks like just simply a double peak right a double peak where we had one peak and then a second peak and then it's just been a bear market ever since now arguably it has leveled off a little bit recently which is you know maybe a good thing but with you know with the way the bear markets go
+
+[05:45] that the views just sort of continue to diminish over time. At first, people like to watch it because it's kind of like watching a slow motion train wreck, but eventually people tune out. Remember, markets bottom on apathy. That's where they bottom. Not when everyone's watching and everyone's asking, is the bottom in. They tend to bottom on apathy when no one really cares. The three other metrics that we're going to use here to go into the social risk are new Twitter followers.
+
+## [06:07] Twitter follower data
+
+[06:13] popular twitter accounts and you can see a fairly clear double peak in fact this metric is arguably one of the few that called the second top essentially you know almost to the day i mean this is a a moving average if we take the moving average out you can see it was a little bit sooner but a fairly interesting way to measure it now
+
+[06:38] to some degree this is biased because had the price of bitcoin continue to go up you could argue this would just continue to go up with it but when looking back at it you can see the fair clear you know double peak in the number of new twitter followers to popular twitter
+
+[06:52] accounts that focus on on bitcoin and cryptocurrency in general and ever since then it's been fairly fairly boring up until somewhat recently where where new twitter followers has actually gone up but i think a lot of that is just because of all the drama in the space right it's not it's not because you know new twitter followers aren't going to to popular twitter crypto accounts aren't going up because the price is going up just because again there's a ton of drama in the space and and with everything going on with with
+
+## [07:28] Exchange follower metrics
+
+[07:21] you know, these exchanges and whatnot, a lot of people are starting to tune back in again, but not necessarily for the right reasons. The other two that I want to show are Twitter followers to exchanges. So if you look at just simply followers to exchanges, I'm not promoting any specific exchange. In fact, I never promote exchanges. I don't recommend people keep their crypto on exchanges in the first place.
+
+[07:43] uh but there are it is an interesting metric to at least look at to gauge you know are retail investors coming into exchanges um and whatnot and what you may notice actually is when when you see a influx of new twitter followers to crypto exchanges typically the price does not do well shortly thereafter right i mean you can see going all the way back to 2018 we had an influx of followers to exchanges on twitter and price went down over here an influx into into
+
+[08:12] you know popular twitter accounts that were on for exchanges again price continued to go down you saw it in here in november of 2021 and we're also seeing it again today right so again this is not typically a good metric when you know when when wanting to
+
+[08:33] to accumulate crypto in sort of a discreet way. The way you do well in crypto is you buy it when no one is paying attention to it. Not when everyone is watching it and everyone feels the anxiety of the price going down. And I've been fairly clear about that all year that we're likely going to see new lows. And in fact, it took a long time to go below $17,500. But we in fact did make it, right? We eventually did make it there. And it arguably still continues to be the path of least resistance.
+
+[09:03] Again, I mean, we've talked about this all year. The Fed's tightening. I mean, it just is what it is, right? They're draining liquidity. This is not good for crypto. And this is why I'll continue to say that cash remains king, especially within reference to the cryptocurrency market. And it's remained king all year. And if you look at new Twitter followers to...
+
+## [09:20] Layer one follower analysis
+
+[09:25] sorry to to layer ones this is what it looks like so we're looking at a lot of the different layer one blockchains and following twitter followers to those accounts and you can see that you know normally when it spikes it's because a lot of people are coming in but it's not a good thing right it typically the price maybe the price is is sideways for a little bit but typically it breaks down you're seeing a lot of twitter followers to these layer ones coming in right now normally when it spikes again it's not the best sign
+
+[09:55] when you want to think about accumulating crypto as i said before it's simply when people don't care about it right when the destruction has taken place when the altcoin reckoning is over when when when no one's even talking about it anymore right when when there isn't a new company going under every other tuesday because they are you know because they were over leveraged with client funds like that you know typically it's just when when people no longer care about it
+
+[10:25] is is when you're when you should get interested and i mean i you know i said before as long as you're seeing my videos get like like 60 000 views and whatnot like i mean there's a good chance we still have several ways to go right uh that's just the truth it's just the truth it's just that markets tend to bottom on apathy and not when everyone is is tuning in to watch
+
+## [10:47] Total social risk metric
+
+[10:47] so then how do we make use of this right how do we make use of all this stuff and again remember if you want access to this stuff we do have the website intothecryptoverse.com we are running a sale right now so you can check it out we also have weekly videos every week we have a weekly newsletter we have trading view indicators we have a telegram alerts channel telegram chat room etc a ton of stuff you can always cancel if it's not your thing after after a month but how do we use this i mean it's one thing to look at this
+
+[11:13] and say well this makes sense but how do you how do you find something that is potentially more worthwhile well you combine all of them and you come up with a risk metric and again we did this with the on-chain risk that i posted a video on a few days ago that not a lot of people watch you can go watch that video if you like this one because instead of focusing on the social risk we focus on the on-chain risk and if you look at at the social risk if you if you if we look at all of them right so we have
+
+[11:44] The YouTube subs risk, the YouTube views risk, the Twitter analysts risk, the Twitter exchange risk, and Twitter layer one risk. This is what you get. Now, what is the risk? So what we're looking at is we're normalizing all these metrics to be between zero and one to try to get a gauge as to what is the risk of all this, you know, this influx of people to the space. If we say like at peak new or peak number of YouTube views over, say, like a seven-day SMA, like that's pretty high risk.
+
+[12:13] if no if we're not really getting any views anymore that's pretty low risk let's normalize it between zero one and then furthermore let's assume that there is a growing level of interest over time because from one bear market to another while there is apathy in both there should be a a larger group of people interested in crypto in safe in in subsequent bear markets just because there's been more adoption right so essentially the price of bitcoin goes up
+
+[12:41] A lot of people come in, they get excited about it because the price is going up and then the price goes down. Most people leave, but a few people stay. That's the first bear market. The second bear market, again, you have more people come in because the price is going up and then they get wrecked when the price goes down. But a few people stay to enjoy the next bull market, but most people leave. But then you still have more people than the bear market before and so on and so forth. So we assume that the social risk...
+
+[13:08] We assume that the base number of viewers and the base number of subscribers and all this sort of stuff, it should go up as a function of time. So that's one of the most common forms of criticism is that, well, because I talk about this on the premium side all the time, is one of those common forms of criticism is that, well, you know, this doesn't account for growing adoption. It does actually, right? It's actually baked into all these metrics. But again, this is somewhat messy. So what do you do? You combine them all into a single...
+
+## [13:39] Analyzing risk data
+
+[13:36] total social risk metric and see what you get and this is what it looks like right this is what it looks like and i've been following this for uh quite some time i think since late 2021 early 2022 and again it's one of the few metrics that actually went above 0.9 risk in november showing that like there was a ton of excitement in the space but
+
+[13:57] It wasn't being reflected on a lot of the other indicators, but socially it was. Everyone was watching, right? I mean, everyone was watching. Is Bitcoin going to get to these high prices by the end of the year like a lot of people are calling for? Social risk was high just like it was back in April and May. And what you'll notice is that ever since May of 2021, the social risk has been putting in lower highs, okay?
+
+[14:23] lower highs meaning yeah like people come to tune in every time something new happens but not as many people as last time not as many people as the last major event you know like think about everything that happened back in you know earlier this year with some of the some of the major platforms that went down right people came in to tune in and watch the price of bitcoin drop and then we dropped right but this time we come up and hard to say exactly where it's going to peak is it going to go all the way up to where the last time it peaked all the way up at 0.684
+
+[14:52] It's a tough say. Right now, the social risk is at 0.588. But it already seems like some people are starting to get apathetic about everything going on with the exchanges and whatnot. I don't know how high it's going to go. But look, so far, just been lower highs. But it's also been lower lows as well. So the argument, of course, is, well, what if it takes the social risk going all the way back down to, say, somewhere between 0 to 0.2? Let's say 0 to 0.2 is the range that we ultimately need to get to before the bear market is really reset.
+
+[15:21] And if you want to be conservative, say, is it between 0 to 0.1?
+
+[15:25] There's no reason we can't get there because, again, the metric does account for growing adoption. So we don't even have to go to the same levels of social interest back in 2019, 2018 and 2019. We could go to a nominally larger level of interest, but it's accounting for that and still go to the 0 to 0.1 risk ban. So what you might notice, though, is that normally when the social risk spikes, it's not a good thing, right? It normally means like...
+
+[15:54] bad things are going to happen to the price if history is any indication. Doesn't mean you can't go up in like a very short period, like over the next like 20 days, 30 days, something like that. But generally speaking, it's going to lead to lower prices when you're sort of in this structural bear market. Of course, this is another thing over here, like when it's spiking and putting in lower...
+
+[16:14] are higher highs and higher lows that's a different way to look at it but that's not what we're looking at right now right like we're not putting in higher lows and higher highs we're putting in lower highs and lower lows on the social risk and actually if you look back at what happened over in early 2022 or earlier in may you'll notice that the social risk spiked on bitcoin's first drop
+
+[16:41] And then it went sideways for a while. The price of Bitcoin went sideways. But while the price of Bitcoin went sideways, the social risk fell off a cliff because everyone became uninterested again. The price had fallen off a cliff. Everyone came to tune back in. And then it just went sideways for a month. And during that month, the social risk went down. And then during the next drop, the social risk did not spike because people had already given up in May.
+
+[17:09] The price bottomed in June, but according to the social risk, a lot of people had already given up in May. So by the time we saw that local bottom in June, the market was more apathetic than it was in May when we were really having that first major drop. That's something to consider with reference to what we're experiencing today. We saw a pretty major drop all the way from like 21K down to 15.5.
+
+## [17:31] Conclusion on market apathy
+
+[17:38] And the social risk is exploding. But what happens if the price of Bitcoin gets somewhat complacent? And maybe if it's going sideways right now, right? I mean, it's more or less moving sideways. What happens if we just get complacent for a while and people lose interest again? And then the price of Bitcoin goes down again. Then you get again, you're probably going to see more apathy. Remember, markets tend to bottom on apathy.
+
+[18:03] Not when everyone's watching it, right? So the price will actually likely bottom when no one really cares. Not when everyone's wondering, is it the bottom, right? Bottoms usually occur when no one's really asking. Not when everyone's asking, is it the bottom? Okay, like it almost can seem somewhat desperate, right? Like how many new people are coming into the space right now when they don't even know who to trust, right? They don't even know if they can come in and actually keep their crypto.
+
+[18:32] or what to do. I mean, it can be a somewhat complicated thing for someone who's new. Like if you're new, you probably just think like, oh, maybe I'll just go to some exchange and buy Bitcoin or something and just keep it there. But now they're looking at all these major exchanges and platforms go under. So there's no clear, they don't really have the confidence to say, even if they buy their crypto, that they'll even be able to keep it, you know? So that's not a good thing.
+
+[19:00] So I think the argument remains, right? Markets tend to bottom on apathy, not when everyone's tuning in. So the social risk has spiked back up. It's likely going to start to come back down eventually. And then if Bitcoin continues to push lower, you might see the apathy remain. And then you can start talking about a more significant bottom, I think. Again, this is what the social risk metric looks like. We follow this quite frequently. Let me know what you guys think about it in the comments below. And again, you can get access to it.
+
+[19:29] through the website at intothecryptoverse.com. We are running a sale that will run through the end of November. Thank you guys for tuning in. Make sure you subscribe. If you're not subscribed, give the video a thumbs up. I'll see you guys next time. Bye.

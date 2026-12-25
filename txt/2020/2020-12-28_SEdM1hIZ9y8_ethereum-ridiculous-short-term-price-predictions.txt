@@ -1,0 +1,98 @@
+---
+video_id: SEdM1hIZ9y8
+title: "Ethereum: Ridiculous short-term price predictions"
+date: 2020-12-28
+url: https://www.youtube.com/watch?v=SEdM1hIZ9y8
+duration_s: 1177
+words: 3145
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about ethereum and we're going to be doing nothing but speculating wildly on short-term price movements so if you guys like the content please subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below so we're just going to be going through uh some pretty rudimentary um
+
+[00:27] scenarios, analysis, whatever you want to call it, and just kind of seeing where could the price eventually take us, depending on a few different indicators. So let's go ahead and jump in. Maybe don't try this at home. So we have the indicator. We're going to do the same thing we did with Bitcoin. So we're going to be looking at the log of the price divided by the 20-week moving average. So we call it the Bitcoin bull market support. It tends to work out pretty well for Ethereum, too.
+
+[00:57] it tends to hold as support in a bull market. Not always. It's not as predictable as it has for Bitcoin. But generally speaking, especially in recent times, it tends to hold as support in a bull market. To give you some reference, the 20-week moving average right now is $471.77, according to this exchange.
+
+[01:22] What we're going to do is we're going to do the same thing we did with Bitcoin. Now, we know that Ethereum was also fairly overextended back in May of 2019, and it was also fairly overextended back in August of 2020. And what we're going to do is we're going to just draw a line across at how far overextended it was. And what you notice is that in terms of overextension from the 20-week moving average, Ethereum reached the same level of overextension in May of 2019.
+
+[01:52] and in August of 2020. Now, what we need to do here is figure out, we remember that this metric here, this white line, it's the log, so the natural log, oops, so it's the natural log of the price, so we'll say X, divided by the 20 week, okay? So we'll just call this 20 WK, okay? So if
+
+[02:21] we get up to the same level of overextension and of course we could just measure the percent move but that's not fun um so if we get to the same level of overextension right and we want to say keep the same trend on the weekly time frame then it would imply going back up to this level of overextension 0.58 and again this is on the weekly time frame of course we could just measure the percent moves uh but let's just do it this way so we'll go to wolfram alpha
+
+[02:51] And we'll take the log of the price, a theoretical future price, divided by the 20-week moving average. Now what was the 20-week moving average? That is, again, as I mentioned, 471.71. So divided by 471.71. So for us to get back up to that point, if it happened, say, tomorrow or this coming week, while the 20-week moving average is at this level, because this is weekly closes,
+
+[03:19] then it would imply us getting up to a valuation of 0.57 so if we were to go to 0.57 on this on this evaluation and then solve for x it would imply an 834 dollar ether so for ether to get as extended from its 20-week moving average if it happened this week
+
+[03:41] it would correspond to an 834 ether and that would be the same level of overextension that it hit in may of 2019 and in august of 2020 okay um but again you know these during these times in in may of 2019 the price the price of bitcoin at that time was only eight thousand dollars and the other time in
+
+[04:09] august of 2020 the price of bitcoin was around 11 000 the game has changed right we're looking now at around a 27 000 bitcoin if this can hold and move sideways for a bid then ethereum would like to break out again the most obvious question that people ask is well if bitcoin were to crash wouldn't that draw drag ether down with it and of course you know
+
+[04:36] Ether would probably have a knee-jerk reaction in that scenario. The downside to that type of thinking is people were asking the same question a couple months ago when Bitcoin was pushing higher week over week and saying, you know, does it make sense to buy Ether at $400 and at $500 if Bitcoin is going to crash? And if they did not buy Ether at that time, and now they're looking at it in Ether 700. So even if Bitcoin were to crash,
+
+[05:06] and correct back down to, say, the 20-week moving average, Ether could crash as well. It could have a pretty nasty correction itself, but the correction that it could have could be higher than the prior price that people didn't want to pay for it a month or two ago because they were afraid Bitcoin was going to crash. So the same question could be posed today. If Bitcoin were to crash today, then yes, Ethereum would likely lose USD valuation. However...
+
+[05:33] If Bitcoin doesn't crash for another couple months, or unless I even say crash, let's just say maybe like a modest 30% correction or something. If it's still fairly far off, then by the time it does do that, Ether could be over $1,000. So again, we don't know when the crash is going to come. And even if it does crash, you have to recognize that it's relative to the price at that level.
+
+[05:57] If Bitcoin were to crash 30% from here, it would be a lot different than if it crashes from 30% from, say, 33K or something. And the same thing with Ethereum. A $700 Ethereum is getting pretty high up there, of course. But at the same time, we recognize that if Bitcoin doesn't crash, and whenever the correction does come, $700 Ether could still be quite attractive.
+
+[06:22] So the point, again, is just to recognize we don't know, right? We don't know what Bitcoin is going to do. And the same people that could have asked the same question two months ago are now looking at it and probably like, you know, well, here we are. And it still hasn't gone down yet. So again, this is why I just say stick to the risk levels. Leave the predictions or the people that think they know exactly what's going to happen in the short term. Leave them to that.
+
+[06:52] and just stick to something a little bit more concrete with that said let's jump back into some short-term dubious price predictions so the first one was looking at that line right and realizing that in order for us to get back up to the same level over extension we did here it would imply if it were to happen this week over an 800 ether now if we were to get to the same level of over extension as we were in january
+
+[07:20] you can see the valuation there would be 1.04 over the 20-week, the log of the price divided by the 20-week. So to get to that level of overextension, it would actually imply a $1,334 Ether. So essentially what that means is if we were to revisit the same level of overextension that we had in January of 2018, and it were to come up like this or do something like that, then it would imply
+
+[07:49] At the current 20-week moving average, it would imply a $1,334 Ether. But let's dig into this a little bit more because if you look at the 20-week moving average, so right now it's around $471, but last week it was around $459. The week before that it was around $448. So we know right now it's going up by about $10 per week.
+
+[08:16] if the price continues to stay elevated maybe around 10 to 15 per week so let's just say 12 per week so if ethereum were to have say a three month rally okay let's say it had a three month rally i mean we're not saying that it will have that let's just suppose that it does if ethereum were to have a three month rally and the price
+
+[08:40] more or less, you know, stayed on this general uptrend, then we might expect the 20-week moving average of Ether to go up by about $12 a week. Let's say it did that for 12 weeks, and that would imply the 20-week moving average going up by $144. So 471, right, so we'll just say 471 plus 144, that gives you 615. So if by the time we reach this level of overextension from the 20-week moving average,
+
+[09:08] on par with what we hit in 2018, then we would need to change the 20-week moving average from 471 to 615. So by the time we reach that level of overextension from the 20-week moving average, if we get to the same level of overvaluation in 12 weeks that we were in January of 2018, then it would imply a $1,739 Ether. You see how dangerous this game can be, right? Because
+
+[09:37] You know, when you look at these levels of overvaluation in the past, it's hard to know what the 20-week would be at the time because it's all in reference to the 20-week. To take it even a step further, if we were to get to the same level of overvaluation that we were in June of 2017 from the 20-week moving average, that would imply the value being about 1.47. And if we assume that it took us three months to get there instead of 1.04, we were to use 1.47.
+
+[10:05] then it would imply a $2,600 Ether. And, you know, a lot of this just sounds absurd, right? It sounds completely absurd. How could anything like this possibly remotely have a chance of happening? But it's happened before. It's happened with Bitcoin many times before. It's happened with Ether many times before. It's happened with Chainlink before as well.
+
+[10:29] There's a lot of cryptocurrencies that have experienced these types of gains. And from the current price, a $2,600 Ether is less than a 4X. And I think that 4X, while it is a fairly lofty goal, of course, it's always on the cards. Bitcoin from the bottom has gone up 7X.
+
+[10:53] From $4,000 earlier this year, it's up 7x at 28k when it hit a few days ago, or yesterday. From the bottom of $3,100, it's up more like 9x, closer to 9, 9.5x. So the idea that it can't do a 4x from here might also be selling it short.
+
+[11:17] so again we're not saying these prices are going to happen anytime soon we're just speculating on if ether were to be as overvalued as it has been in the past from the 20-week moving average and the stars align and bitcoin stays bullish where would it put it so that's where in fact it would put it if it were to get to that level and we can go one more time if we if we were to go off back to the the highest level of overvaluation from the 20-week in terms of weekly closes it would be 1.57
+
+[11:46] So that would actually put it at closer to a $3,000 Ether. Now, that's just to give you an idea of how far overvalued it would be in that scenario. We do expect diminishing returns. We do expect lower macro level volatility. So I don't think that this is an option in the short term, and I don't think that is an option in the short term.
+
+[12:10] Of course, getting to the same level of overvaluation from the 20 week that we had in May of 2019 and in August of 2020, that's always on the cards, always on the cards. And maybe if we're lucky, even up to this level. But again, this has a way of showing you these bubbles that form. But there's also nothing wrong with a slower, more gradual move up, right? A slower, more gradual move up like we've seen since March.
+
+[12:38] If we do go into this type of mode, we'll be ready for it. And obviously that would affect where the 20-week moving average is. But just recognize that we would expect lower volatility. And we expect it probably to, whatever returns we do see, to take longer than they took during the last market cycle.
+
+[13:03] And we've already seen that, right? We've already seen lower volatility this cycle because Ethereum is not increasing nearly as quickly as it was during the last market cycle. So the next thing we want to look at is let's look at Ether Bitcoin valuation and look at the same thing. The log of the price divided by the 20-week SMA. Now, the interesting thing here is that the Ethereum Bitcoin valuation is actually in a bear market. So if we define...
+
+[13:33] being above it as a bull and below it as a bear we are actually in fact in a bear market but if we were to come out of it and reach the same level of overvaluation that we reached in august it would put us at around a valuation here of let's say 0.03 or 0.35 so we first need to go up and change this to 0.35
+
+[13:56] And then we need to go figure out, well, what was the 20-week moving average of the Ether Bitcoin valuation? So that's what we're going to look at next. And you can see it's 0.03134. So we'll replace this with 0.03134. Solve for the price to get that same low overvaluation. And it would put us at an Ether Bitcoin valuation of 0.044736. So in this situation, let me...
+
+[14:25] Let me go over here, 0.044. So we'll say 0.044. And if, you know, if we were to say, let's say 0.044, and if we were to say, it depends on, of course, what the price of Bitcoin is, because it's the Ether Bitcoin valuation, and we know that the Bitcoin valuation varies. But if the Bitcoin valuation stayed constant at around 27,000, and we reached that same level of overvaluation that we did earlier this year,
+
+[14:54] it would imply $1,188 Bitcoin. And that's this level of overvaluation. If we reach the level of overvaluation that we saw in January of 2018, then it would imply a 0.5367. So we'll replace this with 0.5367. However, we do know, again, that the 20-week moving average of this would change.
+
+[15:23] And let's go see how quickly it's changing. So the 20-week moving average right now is going down, in fact. So it's going to be hard to really know what that is because it's, you know, the trend isn't so clear. It's been, it was moving up for a while now it's moving down. But if we say go back a week from December 28th, that was 0.0314 or so. Let's go back two weeks ago, 0.032 last week.
+
+[15:52] 0.0316. So it's really hard to, I think it's really hard to know exactly, but it is coming down. So if we were to say to change this to say one, let's say it took a couple more weeks or something. Maybe I didn't do that correctly completely, but we'll see what that would be. It would imply a valuation of 0.053, which would make us even go up even higher. So 0.053.
+
+[16:22] times 27 000 that would imply about where ethereum had its prior all-time high so there's nothing in this video except very dubious extrapolation and it should be taken with a grain of salt all we want to know is based on prior weekly closes and the 20-week moving average of the ether usd and the ether bitcoin valuation where could it theoretically go
+
+[16:47] just looking at prior overvaluation levels, okay? And I know a lot of people will throw out pie-in-the-sky price targets that they just kind of pulled out from somewhere, but we like to at least be a little bit more pragmatic, even though it can somewhat seem like fairly lofty goals, right? They can seem like fairly lofty goals, but all we're doing is looking at historical data and seeing, okay, it did this before, it did this five months ago, it did this 12 months ago.
+
+[17:16] If it does it again, where would it put us? So that's the main point of this. Now, another way to look at this is to remove this, go to the regression ban. If we look at overvaluation from the regression ban, in June of 2019, we reached 200% overvaluation. Right now, we're at 296. To reach 200% overvaluation,
+
+[17:48] it would imply around a 900 bitcoin just just in terms of overvaluation from the fair value logarithmic regression fit to ethereum quote-unquote non-bubble data to give you an idea of how far overextended we were in january of 2018 from the fair value according to this we were 4 000 overvalued for us to get 4 000 overvalued from the current price
+
+[18:19] from the current fair value anyways, it would imply over a $10,000 Ether. But again, this is a monotonically increasing function. We expect diminishing returns. I don't think this is on the cards. Not any time in the foreseeable future. So hopefully this has been enjoyable to some people. Again, take it with a grain of salt because they're fairly dubious extrapolations. But from my own experience,
+
+[18:48] You know, who doesn't like to sometimes figure out what is theoretically possible? And I think the best way to figure out what's theoretically possible is to see what has already happened.
+
+[18:58] and and so that's all this video is so if you guys like the content please subscribe to the channel give the video a thumbs up also check out the telegram channel which you can find a link to in the description below we also do have the premium list you can check that out we have a holiday sale going on sign up before the prices go up and and i don't exactly have a date yet it's been going on longer than i initially anticipated make sure you guys sign up soon and um you get access to the risk dashboard the alerts channel the trading view indicators
+
+[19:27] the weekly reports, weekly videos, and a few other things. So make sure you guys check it out. Let's get to 80,000 subscribers. Thank you guys for tuning in, and I'll see you next time. Bye.

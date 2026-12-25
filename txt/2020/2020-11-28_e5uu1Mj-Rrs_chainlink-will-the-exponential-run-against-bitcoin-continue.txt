@@ -1,0 +1,96 @@
+---
+video_id: e5uu1Mj-Rrs
+title: "Chainlink: Will the exponential run against Bitcoin continue?"
+date: 2020-11-28
+url: https://www.youtube.com/watch?v=e5uu1Mj-Rrs
+duration_s: 836
+words: 2571
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to Link"
+  - "00:18 Link to Bitcoin valuation"
+  - "02:36 Historical bubble analysis"
+  - "04:29 Risk metric dashboard"
+  - "07:00 USD valuation and DCA"
+  - "09:35 Macro perspective"
+  - "12:31 Conclusion and Ethereum"
+---
+
+## [00:00] Introduction to Link
+
+[00:00] Hey everyone, and thanks for jumping back into the crypto verse today We're gonna talk about chain link and primarily its evaluation against Bitcoin So if you guys like the content, please subscribe to the channel Give the video a thumbs up and also check out the telegram channel, which you can find a link to in the description below Let's go ahead and jump in so
+
+## [00:18] Link to Bitcoin valuation
+
+[00:20] We've been following Link for a while. We've been looking at this Link Bitcoin valuation. This is in Satoshi, so it says Link Bitcoin, but it's multiplied by 100 million because there's 100 million sats in it in one Bitcoin. So this shows the valuation against Bitcoin versus days since inception. So you can see that Link's been around for approximately 1,100 days, and it has been moving up quite substantially against Bitcoin. And it might appear...
+
+[00:48] on the, just looking at it on a linear scale, that this has been the most major move and that it dwarfs everything else that has come before it. That's actually not true because as we know, linear scales have a way to hide what's really going on. But one of the things we do want to talk about is the fact that we were doing an updated video. We've shown this many times in the past, but I like to give you guys updates. Link, as I've said before,
+
+[01:15] Typically on the channel, we talk about link in terms of, you know, you can you can swing trade it back and forth to Bitcoin. So instead of thinking of it in terms of increasing your Bitcoin, you can think about it in terms of how do you increase the amount of link you have. And I would argue that it tends to go through pretty predictable bubbles against Bitcoin, historically speaking. And one of the things we did was we fit the link Bitcoin data to just what we picked out the.
+
+[01:42] uh non-bubble data and fit that and got this exponential fit now again we know that link will not go up exponentially against bitcoin forever all good things must come to an end at some point but we sure as hell are going to follow this move until it stops giving back to us we said this last year got a lot of people skeptical that it was useful however you can see that we did come back down to this band and then straight back up
+
+[02:11] okay and then and then back down and we're back at the same spot we've been in several times now if we if we add a tolerance band we we get more of a window rather than just like a moment a brief moment in time where it's theoretically on the quote-unquote fair value of link against bitcoin so if we put on let's say a tolerance band we get this but as you guys know it's better to look at things on a logarithmic scale that way you can see the magnitude of prior bubbles
+
+## [02:36] Historical bubble analysis
+
+[02:40] and you can see that this one is more or less just par for the course right it's not it doesn't stand out necessarily in any particular way it's more or less the same type of bubbles that we've seen before it does tower over some of the short-term bubbles however it is pretty much on on par with the two major bubbles that we've seen for link against bitcoin one being all the way back in 2017 2018 and then the other one um being
+
+[03:08] you know a couple years ago or so so here we are back on our fair value exponential fit of link against bitcoin and now the question obviously becomes well are we going to go back into another bubble against bitcoin and i think there's a good chance we do but we also must we we must look at what's happened in the past we don't necessarily just come in and immediately pop back out right i mean sometimes we we go sideways for a while and by sideways i mean sort of going up
+
+[03:37] I mean, you can see, generally speaking, when we're down in this band, a lot of times we're just, yeah, we can go down, sometimes we've gone below it, but generally we're increasing, right? Here, we're generally increasing as we traverse this band each time. And so now we're here. If we do just slowly increase for a while before going back into a bubble, that's fine, but we need to recognize that these short-term bubbles do exist, they have existed, and if we see one form again,
+
+[04:07] Hopefully people can use that to their advantage with the knowledge that these short term bubbles do exist. But over the macro scale, link tends to be gaining on Bitcoin. And if you if you look at a log log scale, this is my favorite, because now you're looking at valuation on a logarithmic scale, and you're looking at time on a logarithmic scale. And you can see we're basically just quickly climbing this ladder. So
+
+## [04:29] Risk metric dashboard
+
+[04:30] the other thing we like to talk about is again the risk metric of link against bitcoin and and just systematically look at where it is in relation to where it has been and for the last two years or so it hasn't really dipped much below its current level you can see that the last time it went into the blue region was back in the summer of 2018 that was a long time ago these
+
+[04:55] recent short-term bubbles so one two three four five six ish seven ish let's just call this one seven um you could even say that this one's an eighth one like it came up and then back down before going back up so let's just say it's eight of them
+
+[05:11] Most of them came back to the greenish region, so around a risk level of 0.5 to 0.6 or so. Now this risk metric just goes from 0 to 1. When it's closer to 0 or blue, it means historically a good time to buy. When it's closer to red, it means historically a good time to sell, which is close to 1. So you can see...
+
+[05:30] the reaccumulation phase typically comes around this time. And we're right back in in that region. And if you take the risk metric out of it and plot it on a secondary on the secondary y axis, you can see that over the last two years, this has been our local bottom, right? This has historically been approximately where the local bottom is, we do need to recognize again,
+
+[05:54] there's no free lunch there's no guarantee that we're going to come back up at this point for instance back in the summer of 2018 we dipped below briefly if that were to happen i would i would simply consider it a a greater opportunity than you know the one we're potentially seeing play out now um but we'll just have to wait and see what happens recognizing that this historically is the you know the
+
+[06:19] nearing the bottom of the reaccumulation zone so we'll see what happens um and by the way before we i'm going to pull up trading view and we're going to talk for a bit as well before i do that i will remind you that if you want access to the risk metric the quantitative version risk dashboard premium alerts premium videos um the telegram alerts channel the telegram chat room and some of the trading view indicators then
+
+[06:45] make sure you check out my website intothecryptoverse.com but if you want access to the black friday deal then make sure you check out the description below that'll run for about one more week so get in before it goes away and you can lock in the lower rate perpetually as long as you don't cancel now that we've kind of gone through what you know where link is in terms of the risk metric in terms of the exponential fit of the link bitcoin valuation let's just quickly take a look at where we are with respect to usd
+
+## [07:00] USD valuation and DCA
+
+[07:12] So with respect to USD, we are currently at around $12.45. So we're still doing pretty well, though we have come back down from a brief spike up to around $16, $16.50 a few days ago. But be that as it may, we're still in general, right? Generally speaking, we're moving up, right? Generally speaking, we are moving up. And one common thing I see people say is,
+
+[07:41] You know, people can easily get bearish on Link because they have the mentality of, well, what has it done for me recently? And I like to remind them what it has done over the last three years. And again, most assets have not climbed that significantly against Bitcoin over the last three years. Because if you take a measured move from, say, the bottom and go up to where we currently are, we're up over 5,000%. At the peak.
+
+[08:07] At the peak against Bitcoin, we were up over 10,000%. So we have these bubbles and we just need to get used to them. And you can DCA out of them like I do when we're up here. You can DCA out of them or you just take the other approach and you just ride the roller coaster. You just ride it and then one day you'll think about maybe taking profits. But for now, you're just riding the roller coaster and you're just seeing where it takes you.
+
+[08:37] Now, the reason why, I mean, so again, if you look at the measured move below the 20 week, we have been at these levels before, right? We've been at like 30% below it, 40% below it, 25% below it, you know, 20% here. And right now, the 20 week, we are approximately 26% below. And this is the 20 week moving average of the link Bitcoin ratio. So we have seen this before.
+
+[09:04] in the past we have turned around right it's it's it feels like the bad news bears for a long time and then eventually we turn around and then once we turn around everyone gears back up people start you know people start saying you know who bought the dip that kind of thing so we'll see what happens but in my opinion and remember this is not financial advice but in my opinion i do think that this is a pretty decent reaccumulation zone of link
+
+## [09:35] Macro perspective
+
+[09:32] against bitcoin we're not talking about usd because if i were accumulating link with with usd there's something else i like to see happen which did happen um two times in the last two or three months and we've we've covered that on the premium list but um again as i said before link is is too risky not to hold in my opinion now if you look at the the bitcoin valuation over the macro scale you know if you think about it link is gained
+
+[10:00] like three or two orders of magnitude i guess from where it currently is five thousand percent so not so not really um a full two orders of magnitude anymore but you know if you if you think about it in terms of um uh where actually i know it has it has gained because we're what was it i'm trying to remember what the it was so it was from all the way down here so to go to 900 so 900 would be one order of magnitude um
+
+[10:29] And then from there, you can see we are, so yeah, as we said, we're about 5,000% up. So not quite two orders of magnitude anymore because the valuation down here was 0, 0, 0, 0, 1, 3, 3, 5. So to get to one order of magnitude up, that's where we would need to be approximately. And then to get to another one,
+
+[10:56] we would need to be all the way up at 131,000 sats or so. So somewhere up in this region. But clearly we have retraced a bit. But at some point we were over two orders of magnitude. So I say two orders of magnitude, but we are not actually two orders of magnitude up against Bitcoin right now. We were this past summer. Now, if you look at the Bitcoin valuation over the last three years, one thing that you have to keep in mind is that three years ago,
+
+[11:25] the price of Bitcoin was around this level that it is today. But the valuation of Link three years ago, as we know, was significantly lower. I mean, not even, sorry about that, not even close to being the same as to what it is today. So this doesn't even go back that far because of the graph I'm looking at. But we know that Link has traveled a long way over the last three years. Now, if you look at the Bitcoin valuation,
+
+[11:54] Bitcoin has rallied significantly. It's kind of taking a little bit of a hesitation right here. If that hesitation continues, then I do think there's a good chance that Link will gain on Bitcoin because people might start thinking, okay, the Bitcoin move is over, at least in the short term. It's in a bullish territory, significantly above the 20-week, right? And if it's in bullish water, significantly above the 20-week,
+
+## [12:31] Conclusion and Ethereum
+
+[12:22] and and chilling out at say 17k then there's a good chance we might see the continuation of a link bitcoin um systematic rally so we're going to keep an eye on that and remember we we did make a video talking about link against ethereum as well most coins do not have this track record against ethereum and this is one of the reasons why we hold chain link is because it has such a great track record against ethereum unlike most altcoins so again we'll see we'll see if if this can turn around
+
+[12:52] we know that it's it's turned around against usd already right so it's turned around against usd um against bitcoin if you take a look at where where it currently is we speculated that it might be in the process of turning around and therefore at some point we might also see a turnaround against big or against ethereum and get back above the link ethereum 20-week moving average which by the way it has spent a significant amount of its time above
+
+[13:21] So let me know what you guys think of the content. Remember to subscribe to the channel if you guys like the content. Give the video a thumbs up. Also, check out the Telegram channel in the description below. And remember, we do have the Black Friday sale for those people who want access to the exclusive content. And you can find a link to that in the description below. That'll wrap it up for the video. I hope you guys enjoy it. Enjoy it. I hope you guys enjoy the...
+
+[13:43] periodic updates on on link and where we are within the grand scheme of the bitcoin market cycle and within potentially these sub cycles of link against bitcoin make sure you subscribe turn on notifications and i'll see you guys next time bye

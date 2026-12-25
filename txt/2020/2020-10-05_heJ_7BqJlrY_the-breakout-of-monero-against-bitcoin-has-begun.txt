@@ -1,0 +1,89 @@
+---
+video_id: heJ_7BqJlrY
+title: "The breakout of Monero against Bitcoin has begun!"
+date: 2020-10-05
+url: https://www.youtube.com/watch?v=heJ_7BqJlrY
+duration_s: 802
+words: 2326
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:30 Recap"
+  - "02:40 Monero vs Bitcoin"
+  - "07:20 MoneroUSDT"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone and thanks for jumping back into the Cryptoverse. Today we're going to talk about Monero and we're going to be looking at the continued move that it's in that we've been anticipating for a few months now. So if you guys like the content, please subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel which you can find a link to in the description below. So, you know, Monero is one of those coins that we've talked about before. It tends to move when other coins are not moving quite as much, right?
+
+## [00:30] Recap
+
+[00:29] if you go back and look and right we're just kind of recapping a little bit from the last from the from the prior videos you go back and look at the last market cycle monero had a decent move later in 2016 so starting june 2016 it moved up against bitcoin um 1483 okay when bitcoin was holding the 20-week moving average or when it when it moved above the 20-week moving average it was in october of 2015
+
+[00:59] Initially, the dominance of Monero fell, and it fell by approximately 30% against Bitcoin. So the price fell 30% with respect to Bitcoin. Ultimately, it moved back up 171% from breaking the 20-week moving average when Bitcoin broke it. But still, this major move was a delayed move, right? It happened later in the cycle. So remember these dates. We have October of 2015. We had it go down.
+
+[01:28] we also saw it go down in april 2016 and then it started going up in june of 2016. if you switch over to ethereum and and look back at these same time frames in october of 2015 was right here and it actually spiked it went down and then it spiked 1800 but this move ended in march and then it slowly bled until the beginning of the following year which as we know is when bitcoin got to its prior all-time high so when when monero
+
+[01:57] was pumping by 1,483% against Bitcoin. Bitcoin was above the 20-week moving average. It had already held it as support, and it did not happen until June of 2016. Okay, and now let's go look at Bitcoin. So June of 2016, Bitcoin was right around...
+
+[02:19] so so right around here bitcoin had had just gotten to the end of holding the 20-week moving average for you know an extended period of time right i mean it was it had held the 20-week moving average for several weeks and then it moved up a little bit during this time is when monero started pumping very significantly against bitcoin okay
+
+## [02:40] Monero vs Bitcoin
+
+[02:39] We identified this as our potential reaccumulation range for Monero, talking about the similarities that it had had that we saw with Cardano during this accumulation phase. And we said, you know what? It looks like Monero is primed to move out of this reaccumulation zone. At the time, we said potential reaccumulation zone. Obviously, we did not have a crystal ball, but we were anticipating, and the anticipation remains the same, that as long as Bitcoin stays above the 20-week moving average,
+
+[03:09] Monero was going to continue this run. And now you can really see it is starting to go somewhat parabolic here against Bitcoin. And if you take a measured move from the bottom, it's up 68% or so against Bitcoin since late April. So relatively short period of time, it's up 60% against Bitcoin. This is exactly what we had anticipated.
+
+[03:34] now we're getting to the point right where we want to start i'm not saying you necessarily need to do it right away but it's it's going to get to that point if you haven't already where you might want to consider taking taking some profits and you don't have to you might argue that it's still rather early of course i go based off the risk levels which is part of the premium list but again
+
+[03:53] you know if you see something go parabolic like this then at some point you might want to you might want to consider that one of the things we spoke about in in a video a long time ago was modern portfolio theory if you follow the channel you know we've talked some about modern portfolio theory the idea is you just plot out the expected return versus volatility of a set of coins in this case we did bitcoin ethereum monero and litecoin it's color coded by the sharp ratio which is your risk adjusted returns so
+
+[04:23] This area over here is the efficient frontier. So for a given risk level or volatility, this risk is different from the risk that I was talking about earlier. This is volatility. For a given volatility level, say 80%, there exists a portfolio combination that maximizes your risk adjusted returns, which has to exist on the efficient frontier. When I did it with...
+
+[04:49] I don't even remember how many simulations this was, probably like 1,000 or 10,000. It turned out that the portfolio that maximized your risk-adjusted returns based on historical volatility...
+
+[05:00] And historical return since 2015 was 51% Bitcoin, 34% Ethereum, and 14% Monero and a very small amount of Litecoin. When you increase the amount of simulations or Monte Carlo runs that you have, you can see it changes slightly 46% Bitcoin, 36% Ethereum, 18% Monero, and 0.2% Litecoin.
+
+[05:22] increasing it to, I think, 100,000 simulations. It yields 49% Bitcoin, 34% Ethereum, 17% Monero, 0.04% Litecoin. But then you get to the point where, do you really want to continue to run hundreds of thousands of simulations to identify which one identically maximizes your risk-adjusted returns? Or you can just solve it with...
+
+[05:46] some quadratic programming. So that's what I did. I calculated out the efficient frontier, which is this area right here. This down here would be the inefficient frontier, if you want to call it that. And it turns out that in order to maximize your risk adjusted returns based on historical volatility and historical
+
+[06:03] return since 2015 it turns out that the portfolio that gives you the best sharp ratio is 48 bitcoin 35 ethereum and 17 monero and unfortunately for proponents of litecoin it is zero percent it does not mean that litecoin won't go up it just means that there's an opportunity cost to holding it and holding it does not justify the the opportunity cost that you have to pay by not having it in either bitcoin ethereum or monero so when we go back
+
+[06:32] You know, when you look back at where Monero is now, we've seen it make a pretty substantial move. And when you look at coins like Litecoin, they don't tend to make incredible moves until very key times, like when Bitcoin gets to its prior all-time high. It doesn't really seem to do a whole lot in the meantime, except for, say, Litecoin, a move back up, a short-term move back up in anticipation of the Litecoin halving.
+
+[06:55] But even with that, I still contend that Monero is a better hold than Litecoin. And I think that the risk, I mean, it's not financial advice. I just think that, well, that's the great thing about it. It doesn't matter what I think. The data suggests that it makes more sense to hold Monero than it does to hold Litecoin. And I think that our observation of this potential reaccumulation phase down here
+
+## [07:20] MoneroUSDT
+
+[07:23] has has actually played out quite nicely so far um i don't anticipate the same type of move like we saw over here this one was 1483 roi
+
+[07:34] against Bitcoin in a relatively short period of time. If we were to see that happen again, which I definitively do not think we would, but if we were to see it go up, say, 1400%, we would be looking at a ratio of close to 0.1, okay? So that would mean, you know, if Bitcoin's at 10K, that means a $1,000 Monero, and I just simply do not think that is going to happen.
+
+[08:00] um anytime soon if i pull up the the monero usd chart let's let's go ahead and pull that up um you know you can see that we we're actually getting close to the prior local top that we had back over here in in july of 2019
+
+[08:20] I actually do think there is a good chance we break this local top. I think the main thing that would stop us would be if Bitcoin falls below the 20-week moving average. Now, one of the things we've talked about on the channel, right, is that most altcoins will continue to lose value against Bitcoin every time Bitcoin retests the 20-week moving average, right? This is one of the things we've contended for a very long period of time. This orange line,
+
+[08:49] is the is the 20-week moving average but on the daily time frame and every test of this generally sends all coins lower than they were the prior time that it tested it our contention with monero for the last few months has been different it's that the data suggests that this coin will in fact move upwards
+
+[09:07] in lieu despite if if bitcoin tests the 20 week maybe it moves down on the short term like a day or two but the general trend should should be up and i think that is exactly what we've seen we've watched monero slowly gain more and more momentum um and it has it has really started moving back up i mean remember monero did get hammered hammered pretty hard um if you if you look to see the the the peak that it had against bitcoin in august
+
+[09:35] of 2017 even at the current prices it's still down 71 at the lowest it went down approximately 84 against bitcoin 85 so it still got hammered pretty hard um and and i do think i mean you know there's a lot of people out there that would argue that monero is what bitcoin was meant to be right in terms of its privacy features and its fungibility of of the token so um obviously there's there are certain things related to privacy coins that might have
+
+[10:05] might have some logistical things that they need to overcome in terms of intervention by governments and saying, you know what, you can't have this on your exchange or anything. But I still contend that Monero will likely do quite well this market cycle if the cryptocurrency market class, the asset class as a whole does well. And the important part of that is to consider that
+
+[10:33] it's easy to pick 20 coins and and say oh i think this one i think this one will do well right because if the whole if bitcoin does well and then the whole market does well then you could essentially throw a dart at a dartboard and likely hit one that's going to do well what's what's key is identifying you know when these in my opinion right it's identifying when these moves are going to occur um and this is why you know moving out
+
+[11:00] or moving into monero during the accumulation range rather than moving into it way back here and then just waiting forever for it to fall and then eventually come back up you know they're in in traditional markets they say timing the market is not nearly as important as time in the market
+
+[11:17] With cryptocurrency, I do think that timing the market is very important. You do not want to be buying an asset and then watch it go down 90% against Bitcoin over the next two years. This is just something you simply do not want to do. And there's what's known as the time value of money. And so the idea behind the channel is to ride these moves by different coins.
+
+[11:40] at different times and then to systematically dynamically dca out of them back into lower risk coins it turns out um that there is a coin between bitcoin and ethereum that it would make more sense to dca2 from monero if you want to lower your overall risk right we talk about that on the premium list a lot i will remind you that if you want access to the premium list check it out at intothecryptoverse.com you get access to a weekly premium report a weekly premium video
+
+[12:08] a risk dashboard which is what i use to trade a telegram alerts channel where i post my candid thoughts on not only the crypto markets but on other markets as well primarily crypto and then also private telegram chat room so check it out you can pay with crypto uh and for for a discount
+
+[12:26] and actually pay for a lifetime membership if you want to pay with crypto so let me know what you guys think in the in the last premium video we actually did talk about monero uh the monero breakout against against bitcoin so i i would say this is is business as usual you know this is something that that we identified and said it seems like it's it's in a pretty good accumulation zone let's just wait for it to slowly and methodically move and break out against bitcoin so that we can leverage this
+
+[12:56] in order to continue our strategy of continued rebalance of our portfolio within cryptocurrency and go about it a more systematic way. So if you guys like the content, please subscribe to the channel, give the video a thumbs up. Also, do check out the Telegram channel, which you can find a link to in the description below. And then finally, check out the premium list if you want access to exclusive content. That'll wrap it up for this video. I'll see you guys next time. Bye.

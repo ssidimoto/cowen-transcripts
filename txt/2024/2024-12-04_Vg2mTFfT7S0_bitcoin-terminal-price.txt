@@ -1,0 +1,79 @@
+---
+video_id: Vg2mTFfT7S0
+title: "Bitcoin: Terminal Price"
+date: 2024-12-04
+url: https://www.youtube.com/watch?v=Vg2mTFfT7S0
+duration_s: 647
+words: 1829
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to terminal price"
+  - "01:15 Defining transferred price"
+  - "03:24 Historical terminal price peaks"
+  - "04:24 Diminishing market volatility"
+  - "05:51 Current metrics and outlook"
+  - "08:01 Applying model insights"
+---
+
+## [00:00] Introduction to terminal price
+
+[00:00] Hey everyone, thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be discussing the terminal price. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out the sale on IntoTheCryptoverse Premium at IntoTheCryptoverse.com. Let's go ahead and jump in. So, before we talk too much about the indicator and defining what it means,
+
+[00:27] As always, we have to give credit where credit is due. It's an important thing to do when you're talking about an indicator, especially one that is not yours. This indicator was created by Checkmatey and David Puhl in November of 2021, it appears. So what I'd like to do is...
+
+[00:48] before we really get into this we got to define everything so really this indicator is a couple of different ones right it's the terminal price and the balance price now the terminal price has been useful for helping to identify tops the balance price has been useful for helping to identify bottoms right bitcoin normally bottoms out around the balance price and it normally tops out around the terminal price so the terminal price is
+
+## [01:15] Defining transferred price
+
+[01:15] kind of difficult to understand if you haven't looked at some of these terms before but we're going to try to define it and we're going to go one step at a time so we first must understand a concept called transferred price now the transferred price and these these we're sort of going to have definitions nested within definitions but the transferred price is just simply equal to the cumulative value days destroyed divided by the market age time supply now
+
+[01:45] Value days destroyed is defined as price times coin days destroyed. Clear as mud, right? But we can actually go define coin days destroyed, right? So coin days destroyed is another indicator. And one of the things interesting about coin days destroyed is that you will see major spikes around pretty volatile moments in the cryptoverse, right? You get major spikes at tops and at bottoms.
+
+[02:12] We also got a major spike at the mid-cycle top last cycle. We got a major spike at the mid-cycle top this cycle. So coin days destroyed in and of itself is an interesting indicator, but it's defined as the sum of all native units transferred that day multiplied by the amount of money or the amount of days since those native units were last transferred. So for instance, if you have five Bitcoin in a wallet for 20 days,
+
+[02:40] then 100 coin days are created. So when those coins are spent, then you have 100 coin days destroyed. So remember, transferred price is equal to value days destroyed, which is price time coin days destroyed, divided by the market age time supply. The market age is just defined as the amount of days since the first price data point.
+
+[03:08] And the transferred price can be seen as a life-to-date moving average of spending behavior. Now, that is defining something that isn't even the thing we're trying to define. It's just making up the thing we're trying to define. The terminal price, which is what we're interested in in this video, is equal to 21 times the transferred price. Okay, so that is how the terminal price is created.
+
+## [03:24] Historical terminal price peaks
+
+[03:36] And you can see if you sort of zoom in at prior tops, the actual top for Bitcoin occurs around where the terminal price is. OK, now in the first cycle, you can see it got above it a couple of times before the actual top was in. And in 2013, it actually got above it a couple of times before the actual top was in. You look at 2017, once it was above it, the top was in. And if you look at 2021.
+
+[04:03] it did get up get above it a couple of times before the top was in but the actual top occurred much lower than the terminal price you know much lower than it was and i think that second top really threw a lot of people off guard now one of the things that i've mentioned and you can kind of see it in this indicator as well is diminished volatility we've done a lot of videos recently where we've seen this very concept right
+
+## [04:24] Diminishing market volatility
+
+[04:32] One of those is if you go look at the pie cycle top. We did a video on this where it seems like every time these moving averages cross, they cross a little bit less spectacularly, right? I mean, you know, they used to cross a lot last cycle. They barely cross. So if you divide the moving averages, you'll notice that in order for it to cross one, it would have to go back to where it was last cycle.
+
+[04:58] but every cycle has seen lower and lower peaks so you might get a situation where everyone's waiting for it to signal by going back up to one but it never actually signals because you can see the lower highs in this metric right something to keep in mind now if you look at
+
+[05:19] the stock to flow it was a similar thing right we did a whole video on this as well where if you look at the stock to flow what you'll notice is the orange line the price was you know first got closer and closer to it and then now it's getting further and further away from it so if you take the deflection you can also again see the lower high structure so what i'm suggesting
+
+## [05:51] Current metrics and outlook
+
+[05:42] is the extent at which it's going above the terminal price seems to be diminishing from one cycle to another. And so if you take the price of Bitcoin divided by that metric, you get something that looks like this. And what's really interesting is initially we saw it going about the same amount, right? You know, for the first few cycles.
+
+[06:12] at least you know if you measure it from here to here to here but if you ignore that first data point then we've basically had lower highs as measured when you're looking at the the price of bitcoin divided by that metric so for instance if we were to go over here and just simply draw a trend line through these peaks you can see there is a chance that it doesn't actually make it up to one which is where the terminal price would be hit so
+
+[06:41] I just want people to have that in mind. It doesn't mean that it can't make it up there, right? It doesn't mean that it can't. It very well could get back up to that level if it were to follow, say, the trend from the first couple of cycles where it just kind of goes right back up to where it was. So do keep that in mind. It doesn't necessarily have to follow the diminished peak outcome. But I just want people to be aware that the diminished peak outcome
+
+[07:08] is an outcome that should at least be on your radar right and if it were to continue like this perhaps it would get up to about 0.9 which is really interesting because if you do the pie cycle top diminished peaks it also shows about 0.9 rather than rather than one so that's just something to keep in mind right now the terminal price according and again this is not my metric um it was created by you know you can see the creators here chuck matey and david pule
+
+[07:36] Right now, the terminal price is at $188K. So just keep those numbers in mind. If at some point in the next few months or year, you're seeing the price of Bitcoin get close to that value, then just keep in mind that historically, there's not much more higher to go in the cycle. The other thing to remember as well is that...
+
+## [08:01] Applying model insights
+
+[08:05] All models are wrong. Some are useful. And a lot of times, you know, when I create my own models, I sort of try to assume, okay, it's probably going to be wrong. Why is it wrong? And a lot of people give a lot of models, you know, a bad rap because they miss something, right? But rather than look and call it a failure or a success just simply based on if it crosses a certain threshold, I would encourage you to dig deeper.
+
+[08:34] into the metrics right you know look at it in a different way and that's when you can sort of see these trends emerge that otherwise you might not have noticed right taking the deflection from the price
+
+[08:47] and the metric that you're looking at. The same thing goes again with what we were talking about a few days ago, the pie cycle top and dividing those moving averages and then just seeing those diminished peaks. We've seen it actually many, many times and across a lot of indicators throughout the years, right? If you go look at, say, the extension, the natural log of the price over the 20-week moving average, we've seen something very similar where the extension from the 20-week moving average from one cycle to another
+
+[09:16] tends to diminish that doesn't mean that the price of bitcoin can't go higher that cycle just because it hits that top right if you look at it here you can see that it it tagged this trend line back in in march but obviously the price of bitcoin is higher now this was one of the reasons why i said back over here that the market needed to cool off for a little while because the extension beyond the 20-week moving average
+
+[09:42] suggested it was time for a cooldown. So just keep in mind, and even last cycle, right? Last cycle, you can see that it had a couple of tags on the trend line. In 2013, it had a couple of tags on the trend line. So just remember that there's a lot of times, even with models that you don't necessarily like, you can still find value in them if you're willing to look. So in the terminal price case,
+
+[10:09] I think, yeah, like look at this terminal price and see if it gives some validity, but also look at the trend of it. You know, in 2013, it crossed it pretty aggressively. 2017, not as much. 2021, barely crossed. You know, what happens if this time everyone's waiting for it to cross and then it just barely misses it, you know? So just something to keep in mind, we're going to keep this video relatively short.
+
+[10:38] If you guys like the content, make sure you subscribe. Give it a real thumbs up. And again, check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com. I'll see you guys next time. Bye.

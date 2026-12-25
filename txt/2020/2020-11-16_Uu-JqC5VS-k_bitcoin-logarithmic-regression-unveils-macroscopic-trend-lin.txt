@@ -1,0 +1,110 @@
+---
+video_id: Uu-JqC5VS-k
+title: "Bitcoin: Logarithmic regression unveils macroscopic trend line of peaks"
+date: 2020-11-16
+url: https://www.youtube.com/watch?v=Uu-JqC5VS-k
+duration_s: 966
+words: 3092
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Bitcoin fair value overview"
+  - "01:07 Logarithmic regression model"
+  - "03:36 Percentage deviation analysis"
+  - "05:53 Market cycle projections"
+  - "07:46 Peak price estimations"
+  - "09:45 Post-bubble behavior"
+  - "11:53 Final thoughts and outlook"
+---
+
+## [00:00] Bitcoin fair value overview
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today we're going to talk about Bitcoin and we're going to investigate the fair value of Bitcoin and how overvalued we may get at the peak of the next market cycle. If you guys like this content, please subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel, which you can find a link to in the description below. Let's go ahead and jump in. So if you guys watched the last two or three videos that I did on Bitcoin,
+
+[00:27] They were on logarithmic regression analysis and this one will be two but we're looking at something slightly different and the reason we're doing this is
+
+[00:36] I've talked about this on the channel a few times, but in the last few videos, I talked about the fair value of Bitcoin. And I don't think a lot of people were confused by that. I got a lot of messages asking me what I was talking about when I was referring to the fair value on the other regression lines. And it's a fair question because I simply did not say how I derived this fair value in the last few videos, though I have talked about it in the past. So in this video, we're just going to talk about...
+
+## [01:07] Logarithmic regression model
+
+[01:02] the fair value and look at some projections from there. So the first chart we have here is the price of Bitcoin versus time. But you should note that this is a logarithmic scale. A common comment I see is the chart, the price chart looks weird. Well, you have to recognize this is a logarithmic scale. So this is 10,000. This is 100,000. Each major tick is 10x. So $10, $100, $1,000. So minor ticks.
+
+[01:30] This would be a major tick, 10,000. The next one up is 20,000, then 30, then 40, 50, 60, 70, 80, 90, and then 100. So each major tick is 10x apart.
+
+[01:41] So what we can do is we can say, you know what, there's a lot of bubbles that occur with Bitcoin. So let's isolate what we might consider to be quote unquote, non bubble data. And it is somewhat complicated how I arrived at what I considered to be non bubble data. But I've highlighted for your convenience, what I did end up deciding was non bubble data for the purposes of this logarithmic regression fit. So you can see those highlighted in red. The last time I did this fit.
+
+[02:10] was in early 2019 so the the fit was fit to data only through you could say the very end of of the bear market and i think this is useful stopping there and using that to project forward to until we get to the next bear market okay so it only fit data up until this point but as you'll see it's done a pretty good job of of continuing to to stay reliable
+
+[02:34] If we overlay the fit, the regression fit to this data, this is what you get. You might also notice that I overlay these white vertical lines. These are the halvings. So these are the Bitcoin halvings. We've had three of them so far, one in 2012, one in 2016, and one in 2020.
+
+[02:51] now let's add a tolerance window and also extend it out a few years so this is the is the chart you might often see me using on trading view this is of course is not trading view but on trading view you'll often see this regression band that i that i use a lot this is where it's coming from so it's just this is the the primary fit and then we've added just a tolerance window to to that fit and you can see we've
+
+[03:16] poked our head above this accumulation window. If we use the red band to be our theoretical reaccumulation zone over the macro scale, you can see that we have recently just barely exited the fair value regression band. Now, one of the things we can do is take the look at the percent difference between the price
+
+## [03:36] Percentage deviation analysis
+
+[03:42] and the fair value and this is what you get so we're just taking the price minus the log line over the log line and then this is a percent you can see it goes a little bit up to ten thousand percent and all the way down to ten to the minus two so ten to the zero would be one percent this would be 0.1 percent 0.00 or 0.01 percent one thing that you should also note is that this is the absolute value
+
+[04:07] Okay, so whether it's undervalued, whether we're below it or above it by 10%, it will still show up as 10% here. To try to get an idea of what's going on, you can look at these three major peaks and know that they correspond to these three major peaks. This slight sub-peak before the major one was this one right here. And the way that we get this, again, is just by taking the price.
+
+[04:33] minus the log line, dividing it by the log line. So to some degree, this is kind of like a hidden trend that doesn't necessarily pop up at you if you were just looking at the price of Bitcoin on TradingView. But if you really dig in and look at some other types of analysis, you'll see some macro trend lines that are somewhat hidden in the price of Bitcoin. So from here, we can say, you know,
+
+[04:56] if it's within 10 of the regression line it tends to be historically speaking a really good buying opportunity and that is that goes for whether it's undervalued by 10 or even overvalued by 10 buying bitcoin when it's within 10 of the fair value
+
+[05:15] uh has historically been a a great opportunity and we we've talked about this time and time again we talked about it over here um and when we had this major dip in in 2020 in march this was yet another incredible buying opportunity for bitcoin and you might say well hindsight's 2020 this isn't hindsight i mean we talked about this even at the time um so the other thing we note is this macro trend line that that pops out and and
+
+## [05:53] Market cycle projections
+
+[05:43] over the macro scale you can see that we are decreasing remember this is a logarithmic scale okay this is a logarithmic scale it's important to remember so this is our general trend and our you know what i would project out would be a continued move up into into somewhere in this region over here of course it could come earlier i've said before many times that i could see the p coming the end of 2022 it doesn't have to be 2023 it could theoretically be in 2022.
+
+[06:13] if i'm wrong it could be earlier than that right there's always a chance that i'm wrong there's no guarantee that i'm right so just keep this in mind but the nice thing is wherever we do peak if it happens in say 2021 2022 2023 or 2024 wherever it does happen this would be an interesting chart to to keep an eye on because once we get up into this band here it might be an indication that the top
+
+[06:37] is is n or that we're getting close to being n because you can see we actually have respected this this trend line fairly well over the last decade so if we get up into this regime again it might be time to say you know what it's been a fun ride but at some point it might be good to take profits um it's not financial advice if we extend this out this is you know this could theoretically happen it could also do something like this where it comes back down you might say well does this mean that bitcoin has to crash not necessarily remember
+
+[07:06] The regression band, as you can see here, is a monotonically increasing function. So even if the price of Bitcoin were just to go sideways, eventually we would become undervalued again because we're comparing the price to a monotonically increasing function. And so that's just something that you need to consider. It doesn't mean it has to crash. Of course, Bitcoin will have many corrections along the way, but most likely...
+
+## [07:46] Peak price estimations
+
+[07:35] But it does not have to crash to get back to being undervalued. It could just go sideways and get back to being undervalued because we're always comparing it to a monotonically increasing function. Now, if we continue, we can say, well, where does this put us? Let's suppose we come up to this region in a few years and draw a horizontal line and say, you know what, it looks like we might be 250% overvalued at that point. If it happens earlier,
+
+[08:04] will be even more overvalued as compared to the regression line if we come up into the span. But let's just suppose that it happens in, say, 2023 and that we are 250% overvalued. Well, what the hell does that mean? Well, let's go out to, say, 2023. What would be the fair value at the time? Looks like the fair value for Bitcoin in 2023 will be approximately $40,000, okay? So if it's approximately $40,000 is the fair value,
+
+[08:33] and it's overvalued by 250%, then this suggests that the peak for Bitcoin could be approximately $140,000. We'll quickly do that math if you are not sure how we got there. So if it's $40,000, the fair value is $40,000, then a 100% overvaluation would put it at $80,000 or 2x.
+
+[08:57] A 200% overvaluation would put it at $120,000. So 250% would put it at $140,000. So if the fair value is $40,000 in 2023 and we're overvalued by 250%,
+
+[09:13] then our peak could be at approximately $140,000. Of course, give or take a few K, what's a few K among friends? The next point to consider is what would happen after that? Well, if our halving is earlier, say early 2024, you can note that the halving is getting earlier and earlier each four years. So in 2012, that was at the end of 2012. 2016, it was in July. 2020, it was in May.
+
+## [09:45] Post-bubble behavior
+
+[09:38] in 2024 it could be in march it could be you know it could it'll be earlier in the year most likely so one thing to consider in terms of a theoretical bear market after the next blow off top is that this is the fair value this is what i mentioned in the other bitcoin videos regression using the fair value at the having people got confused or like what does that mean you can see that at the havings the price of bitcoin was at its fair value and so if if history repeats
+
+[10:08] and we're at our fair value at the next halving in 2024, then maybe Bitcoin retraces back down to around $40,000 to $50,000, wherever the fair value is at exactly that time, and continues on its merry way. Okay, again, we could peak sooner than 2023. We could peak in 2022. We could also peak later than 2023. We could peak in 2024. However,
+
+[10:35] just recognize that wherever we do peak it will be useful to to use this type of analysis to figure out how we're overvalued so if we if we peak sooner we'll be overvalued more but remember the fair value will be lower so the peak depending on how overvalued we are and what the fair value is could be lower even though it might be overvalued by a higher amount so then if we if we just make a few more
+
+[11:00] random lines on the chart, you can see this is our general trend, where over the macro scale, it does appear that the cycles are taking longer. And a lot of people like to say, well, how come I don't talk about more news, more events? Again, you know, yeah, I understand institutional investors. I'm just not buying into the hype that institutional investors are going to all rush into the market in 2021. And at the end of 2021, it's going to come all crashing down again. I think it's going to be a slower process.
+
+[11:29] more money is going to come in over several years. I mean, to some degree, this is a good thing, right? I mean, it's a slower, more methodical move up if that happens. Again, if it does peak in 2021, the key indicator, again, would be to say, you know what? If we get back up into this band, it might be time to say, okay, maybe it's peaking earlier than we thought or later than we thought. So again,
+
+## [11:53] Final thoughts and outlook
+
+[11:54] i talk about lengthening cycles i think lengthening cycles are true even in the midst of a pump i get a lot more comments saying that no we're going to 100k next year let's be a little bit more pragmatic we'll be ready for it if it happens next year if it happens next year and we go up into this ban still going to make a lot of money um but if it happens later then we're going to be ready for it and we're not going to necessarily say you know what just because it didn't peak at the end of 2021 doesn't mean the party's over because the data never suggested
+
+[12:21] realistically speaking, that it was going to peak then anyways. And so if you want to throw institutional investors at me and say, well, that's going to speed it up, I don't think so. I think that that money, we needed that money all along to make the next push. And we're just on course, the same course that we've always been on. And remember, we can always have bubbles. Short-term bubbles are always a thing.
+
+[12:47] I made a video a few days ago talking about a short-term, a bubble for Bitcoin in terms of this most recent bubble and people saying, oh, this isn't a bubble. Remember, it's a short-term bubble. We had plenty of those last market cycle where we had 20 to 40% correction. So we have little bubbles, they pop, and then they're all within the course of a major bubble. And you can see we had a significant bubble in 2019 that took us to 14K. We were overvalued by quite a lot.
+
+[13:11] back then like a several hundred percent overvalued compared to the fair value because at the time the fair value was only a few thousand dollars um so remember short-term bubbles can exist we could go to 20k in the short term do i think a sustainable 20k would be held in the short term no i don't but it doesn't mean we can't go there i would not have i certainly would would not have thought we would have gone to 14k in 2019 certainly would not have thought that but bubbles are possible bubbles happen it's bitcoin you know they happen
+
+[13:39] And if it's not what you're thinking, if it's not what you thought was going to happen, then build a bridge and get over it, right? Because that's just what happens with Bitcoin. It goes through bubbles whenever it feels like it, and you can't really control that. So the last thing I just want to show is this general trend here, right? You can see our slopes. And of course, it depends on the aspect ratio, but as measured from bottom to top, you can see that we are flattening out a bit. And so I would expect the next one to look something like that.
+
+[14:08] okay so i hope this video has been informative we've done a lot of logarithmic regression videos of bitcoin recently and i'm hoping that by by doing several in a row everyone's kind of on board with where the analysis is coming from so you guys better understand it remember if you guys like the content subscribe to the channel so you can follow along we do frequent updates of this the next uh i don't know if it'll be the next video but at least i do the next video or one of the ones in the near future i'm going to be looking at this but for ethereum
+
+[14:35] Okay, so you don't want to miss that. Make sure you subscribe to the channel, give the video a thumbs up. We'll talk about why we think that Ethereum is one market cycle behind Bitcoin in terms of its volatility. We'll compare it to some of these charts by Bitcoin. So if you guys like the content, please subscribe to the channel, give the video a thumbs up. Also, check out the Telegram channel in the description below. Finally, if you want access to the premium list, you can go to intothecryptoverse.com. You'll get access to weekly premium reports, weekly premium videos.
+
+[15:05] a private telegram alerts channel where i post a ton of charts like every single day for the most part i don't think i've missed it yet um also a private telegram chat room that i moderate as well as a risk dashboard which is what i use to trade and also you'll get access to a lot of these trading view indicators so
+
+[15:23] if you're if you're wanting the trading view indicators know that they are included not all of them i'm adding them right now a lot of them are included in the in the premium list and you can pay with crypto for 12 months and get a 15 discount and again there's also lifetime memberships um i don't advertise them as much but there are uh there are lifetime memberships and if you want access to that you can always just go to the um the contact page the contact us page down here
+
+[15:48] and inquire about that if you're wanting a lifetime membership. So that'll wrap it up for the video. Remember to subscribe to the channel if you guys like the content. We're going to be here every step of the way. I think this is going to be a fun journey over the next few years. So subscribe, give the video a thumbs up, turn on notifications, and I'll see you next time. Bye.

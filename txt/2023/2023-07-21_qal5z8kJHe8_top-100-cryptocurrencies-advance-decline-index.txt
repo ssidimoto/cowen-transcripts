@@ -1,0 +1,71 @@
+---
+video_id: qal5z8kJHe8
+title: "Top 100 Cryptocurrencies: Advance Decline Index"
+date: 2023-07-21
+url: https://www.youtube.com/watch?v=qal5z8kJHe8
+duration_s: 593
+words: 1834
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:22 What is Advance Decline"
+  - "02:00 Advance Decline Index"
+  - "06:11 Top 10"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about the top 100 cryptocurrencies and their advanced decline index if you guys like the content make sure you subscribe to the channel give the video thumbs up and also check out the sale on into the cryptoverse premium at into the cryptoverse.com let's go ahead and jump in so in the past we have talked about how bitcoin tends to outperform
+
+[00:28] a lot of the cryptocurrency asset class not only in the bear market year but also in the pre-halving year as well and we can see periods where bitcoin in pre-halving years has done relatively okay but we also know that during that time the altcoin market many of them went on to put in new lows at least that's what we saw that last cycle and we've already seen some altcoins put in new lows this cycle as well
+
+[00:50] Now, there's an interesting way to visualize this trend. So if you're unfamiliar with the advanced decline ratios, that's actually something that people use quite frequently to look at, say, the breadth in the stock market. And I thought, well, why don't we take a similar type of thing and apply it to the cryptocurrency asset class? So in this video, we're going to be looking at the advanced decline index for the top 100.
+
+## [01:22] What is Advance Decline
+
+[01:19] cryptocurrencies okay now i i want to make sure we go through the description of this so that everyone fully understands what it is we're actually looking at so an asset is said to have advanced over a certain period of time whether you want to look at it on a daily time frame or a weekly time frame or a monthly time frame if the closing price is higher than the opening price for that period so if say the asset opens at a dollar and then closes at two dollars then you would say that that asset has actually advanced
+
+## [02:00] Advance Decline Index
+
+[01:49] If it opens at a dollar and closes at 50 cents, then you say that asset has declined. Okay, so that's the general idea behind advance and decline. Now, the advance decline index is calculated as looking at the total number of daily advances. Again, we're only looking at the top 100 cryptocurrencies minus the daily declines plus the prior index value.
+
+[02:15] okay and the the so the advanced decline index can basically just be seen as the running sum of the difference between daily advances and daily declines so in general if you see this trending up right and you can you can look at it over here but if you see this trending up it means there is more advancing cryptocurrencies than declining cryptocurrencies in terms of price if you see it trending down then there are more
+
+[02:42] declining cryptocurrencies than advancing cryptocurrencies so when you think about you know the fundamentals of a bull market that actually have the breadth that you that you would like to see what you would want to see is you'd want to see this metric trending up okay now a great example of this is if you look back over here in January of 2020 what you'll see is that it actually bottomed out just a few months before the halving
+
+[03:11] the advanced decline index now we did see cryptocurrency capitulate here in march of 2020 but in terms of the advanced decline index this was ultimately just a higher low and what ultimately happened is we then just put in a series of higher lows and higher highs from january of 2020 until november of 2021
+
+[03:36] now ever since november of 2021 at least up until december of 2022 we were putting in lower highs and lower lows now technically speaking we could argue that these are even still lower highs from these peaks back over here
+
+[03:54] What's interesting is you actually can see a similar type of trend last cycle as well, where we saw this decline from the peak for a while, find some type of low, and it found this low in December of 2018. This low over here was found in, you know, December of 2022. So just four years later, we then saw it trend higher and not put in a new low on the advanced decline index until September.
+
+[04:23] of that year now the reason why september is interesting of the pre-halving year of 2019 is that's actually when we saw a lot of altcoins finally bottom out on their bitcoin pairs that's when eth bottomed out against bitcoin last cycle that's also when cardano bottomed out against bitcoin last cycle there's actually a lot of cryptocurrencies that bottomed out against bitcoin
+
+[04:44] in september of the pre-halving year now many of them continued to slowly go lower on their usd pairs until the early part of the halving year but a lot of them actually had bottomed out against bitcoin by about the third quarter of the pre-halving year so you can see that a new downtrend in the advanced decline index started in the summer of 2019. so you know bitcoin did fade here in the second half of the pre-halving year last cycle
+
+[05:14] But we also saw a lot of cryptocurrencies go down a lot more because of that decline, I think, in the Bitcoin price. Remember, Bitcoin controls the rest of the market, whether you like it or not. I mean, it's one of those things where you don't necessarily have to like it, but you should at least respect it. I mean, I think a lot of people would say, well, if Bitcoin were to drop 10% tomorrow, most altcoins would drop with it, right? There might be a few that don't, but most altcoins would drop with it.
+
+[05:42] if bitcoin would were to start a longer downtrend like it did coming out of the summer of 2019 and you can see here i mean this time it actually sort of hit at least hit this high uh back in february and then ever since then it's just been a series of of lower highs if it follows what happened last cycle then it would mean breaking this prior low
+
+[06:04] sometime in in the third quarter of this year sometime in September that would still be another two months from now you can also look at this for just say the top 25.
+
+## [06:11] Top 10
+
+[06:15] cryptocurrencies as well you can also look at it for the top 10. when you look at it for only a smaller number of cryptocurrencies i don't really think it gives you as good of a signal just because there's not nearly as many to compare to but i mean if you were to just look at say the top 10 this is what it looks like just so you can see it last cycle from january 2018 you can see we're essentially just putting in lower highs a bit of a pump here
+
+[06:38] in in the summer of 2019 but it faded the second half of the year and ultimately bottomed out in the early phase of the halving year or the late phase of the pre-halving year and then over here again it's just been a series of lower highs as well at least so far i mean yes technically since december we've also seen higher lows
+
+[06:57] But you could also argue something similar happened over here in the last cycle, right? We had a brief period, about half a year, where the advanced decline index for the top 10 was putting in higher lows and higher highs, but it ultimately did not take out any of these prior highs.
+
+[07:13] And I guess that's ultimately the question is, you know, is this going to just continue to trend down for a while like it did last cycle? So hopefully this is interesting. I mean, you could also apply moving average to some of this stuff just to get an idea if you wanted to smooth it out. But I think this is an interesting way to view the market because I think a lot of us, you know, we understand that there are a lot of cryptocurrencies that have gone to put in new lows, but we always just sort of compare them to
+
+[07:41] you know what have they done recently right that's why a lot of times people get excited when an altcoin gets a bounce off of its recent low is because they only really care about what it's done since last week they don't necessarily care about what it what it's done over the last six months they just want to know what it did last week so these metrics uh i think have a way of of keeping us a bit more honest in terms of what has been the overall trend for the asset class i mean you know so far
+
+[08:09] it has played out in a similar manner to what we saw last cycle. And in fact, this low here that occurred in December 2018 is also kind of right where we were in November of 2022. We actually did go just a bit lower in December as some of the altcoins continue to go down. But there are a lot of similarities for sure between looking at last cycle and this cycle and the advanced decline index. Again, this is something that you'll find used
+
+[08:38] in equity markets, right? People will look at this to get an idea. Is the broader index going up or is it just a few different stocks? You've probably heard a lot of people talk about that in the most recent rally by the S&P. It has been lifted higher by a few individual stocks. The broader S&P hasn't done nearly as well as just say like the top, you know, some of the top ones. Okay, like we know NVIDIA has done really well. We know Meta has done really well, Google and a few others.
+
+[09:07] and Microsoft, right? And a lot of them are responsible for a majority of the gains that the S&P has seen. Now, oftentimes, you know, you will see some of the smaller caps catch up, at least in equities. But in cryptocurrency, I mean, you know, even in 2019, I remember we watched the, you know, watching the stock market go up and put in new highs and crypto rolled over, you know, halfway through the year, even though the S&P kept going up.
+
+[09:32] just an interesting way to visualize the market this is the advanced decline index for the top 100 cryptocurrencies if you guys like the content make sure you subscribe to the channel give the video a thumbs up and again check out the sale on into the cryptoverse premium at into the cryptoverse.com you can get access to this chart as well as many others i'll see you guys next time bye

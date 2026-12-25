@@ -1,0 +1,136 @@
+---
+video_id: 0GXrlqcX9Gg
+title: "Bitcoin: The golden cross within the macro-level perspective"
+date: 2020-02-18
+url: https://www.youtube.com/watch?v=0GXrlqcX9Gg
+duration_s: 1275
+words: 3688
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Analyzing market cycles"
+  - "03:49 20-week average analysis"
+  - "05:57 Long-term trends and halving"
+  - "08:44 Psychology of market cycles"
+  - "11:03 Accumulation strategy"
+  - "12:26 Broader market indicators"
+  - "14:22 Report overview and future"
+---
+
+## [00:00] Analyzing market cycles
+
+[00:01] Hey everyone, thanks for jumping back into the Cryptoverse. Today we're going to be looking at macro level movements in Bitcoin and looking at the Golden Cross that is about to happen and also just get a feel for the bigger picture for those people who are continuing to dollar cost average their way into Bitcoin and might be getting a little fearful over this move. So let's back up. Again, I want to show, you know, historically...
+
+[00:29] around the time we have golden crosses it's not that unheard of to have to have you know these pullbacks and you can see around this other golden cross over here we had a had a 10 pullback and then currently around the current golden cross we're already at around an eight to nine percent pullback I should also mention that if you guys want to follow along in the community that
+
+[00:54] uh follows me on youtube uh then check out the telegram channel in the description below um we have around 1700 people and there's a lot of good discussions in there so so feel free to join that and please subscribe to the channel too um so anyways uh you know you can see that these pullbacks aren't necessarily you know that that novel and and even even if we go back to say 2015
+
+[01:19] you know again we can see similar type moves at this golden cross which corresponded to this accumulation phase sorry about that let me scroll down here so we had this golden cross here we did see a pullback and it was because we were still accumulating we did not really proceed to to continue to go to lower lows it was just kicking the can down a road down the road in a sense
+
+[01:47] um so here you can see if we take a measured move here we came down around 15 we had another golden cross here um and not too long later we had a had a fairly um strong correction so if we even if we just take it from say like the candle um down here it's it's around a 25 loss so
+
+[02:08] these things aren't necessarily novel and if we if we go all the way up to the top it was around a 37 loss um i don't think that bitcoin has ever seen a a 50 loss once it's actually in the bull market so once the 20-week moving average is held as support um i don't think we have ever experienced a 50 loss i mean i could be wrong about that but just if we were to take a few measured moves
+
+[02:35] um back in in the last bull market let me move myself over here so i can auto this um so if we look here this last bull market you can see that we had um so we're gauging the 20 week as the start of the bull market so holding that 20 week moving average is our bull market so here you can see from from this peak down to the bottom we dropped 21 percent um from this peak to the bottom 28 percent
+
+[03:05] Let's say this peak down basically to the 20-week moving average another 24% here 26% again here we were 36% Around 36% and then once we peaked We actually broke that 20-week moving average and you can see that
+
+[03:29] it actually corresponded to a 50 drop and the minute we had that 50 drop and came down to the 20-week moving average ultimately we transitioned into um the bear market so essentially you could you could say okay once the 20-week moving average is broken it's probably safe to say that the that the party's over um so here
+
+## [03:49] 20-week average analysis
+
+[03:52] You know, we were essentially in this phase of, okay, we're above the 20-week. There was a lot of bullish sentiment in the market. But, like last time, we didn't hold the 20-week the first time we tested it. Like in 2015, we didn't hold it. You can see we tried to hold it, and then we dropped below. And then we were off to the races. So, you know, if you look at this move...
+
+[04:16] You know, I've said we're not in a bull market because we weren't able to hold the 20-week, and I think historically the 20-week is a good indicator. If we were just to take a move from the top of this candle down to, let's say, down here, we're already looking at a 41% loss. But if you take it from the peak of this wick, sorry about that. So if you take it from the peak of this wick up here,
+
+[04:44] It is actually over a 50% loss and of course we also did not hold the 20-week moving average So we're starting to move above it and you can see that we have had a small correction here And I mean it could become a larger correction
+
+[05:00] but it might not i mean you know we might just continue trending upward and again i would remind people that this is not this channel is not meant for day trading it is meant just for for longer term analysis for people who are say dollar cost averaging their way into the market um you know you know various metrics that you can use to try to identify um
+
+[05:22] you know good potentially good entry points uh considering historical data so we look at things from a data science perspective um we don't just you know draw lines in the chart like saying oh look we must be going up um we don't do that here uh so let's um let's move on so we've talked about the 20 week let's you know here um we are about to have this this golden cross so
+
+## [05:57] Long-term trends and halving
+
+[05:49] and and also i should you know i should mention too that it's it's notable that we are about to enter um the happening as well so if you if you look at this from a macro level perspective so if we zoom way out um if we if we zoom like very far out let me delete all these so that you can actually see what's going on here it kind of it really puts things into perspective so the yellow lines are the havings
+
+[06:16] And let's also remove the price because essentially the price is just noise and it's irrational noise. What we care about is this longer term trend. So you can see that before the havings, we've had a peak followed by a bear market. And then moving into the having, we've started our uptrend. We've had a peak.
+
+[06:42] and then followed by a bear market and then about you know moving into the having we had this uptrend this is the 20-week moving average by the way this is not the price so if you're thinking like oh this doesn't make complete sense because i've seen this before this is not the price it's just the 20-week moving average which is a pretty good indication of what the price is doing if the 20-week moving average is going up um monotonically
+
+[07:06] then the price is also generally going up, and you kind of filter out all those 10% losses, 40% gains, all that becomes just noise. So you can see again, after the halving, we had a peak, bear market, we started moving up, and the 20-week.
+
+[07:25] has recently it started to to shift into moving up again so essentially if we were to take the time derivative of this moving average it would show a um a change in slope from negative to positive so historically um now obviously we can't say for sure but historically this this moving average tends to to start really increasing going into the having and we recently just barely started um uh increasing over here so
+
+[07:54] I would like you guys to consider this. If you're on TradingView or another platform, it's helpful sometimes, no matter what asset you're looking at, to just remove the price and just look at the averages. It tells a different story, and it's helpful for identifying longer-term momentum shifts and decent times to enter the market. For instance, if you look at the 20-week moving average,
+
+[08:19] You know, you can definitely see these valleys that form after these peaks in the market cycle. And, you know, you could say that hindsight's 20-20, but we, you know, we were also talking in terms of the risk indicator. All right, guys, the risk is 0.2 or 0.3. And historically at the peak, it's 0.9 or 1. You know, this is, historically speaking, this would be a great buy-in opportunity. So let's look at another moving average. Let's look at the 50 week. Kind of tells a similar story.
+
+## [08:44] Psychology of market cycles
+
+[08:49] um you can see that we have a kind of have a peak and then we we have a bear market and notice that it is a little bit lagging here it is the 50 week um and then we we increase move moving into the having okay bull market bear market increase going into the having bull market bear market increase going into the having and remember if the 50-week moving average is monotonically increasing then the price is generally increasing
+
+[09:15] you might be pulling your hair out over these short-term moves where you think, oh no, the price decreased 10% or the price decreased even 30%. And people get fearful. But imagine if you were the person who bought Bitcoin back in, say, August of 2010 or at any point over here.
+
+[09:39] if you were the one worried and pulling your hair out over these over these moves which i should say that i mean some of these moves here are are a lot more significant i mean you can't even hardly see the current move that we're in compared to some of these other um corrections even when we were in a bull market um and i think the saying goes and i do think this is true i think it's easier to hold
+
+[10:00] during a um during a bear market than it is to hold during a bull market because during a bull market people will they'll see these gains they'll see these gains they'll keep going and then they see like a 30 correction and then they just sell everything
+
+[10:17] you know close the book and and then a couple days later they see the price started going up again they they jump back into the market because they they don't want to miss out on on these potential gains and then the price corrects and then the cycle just repeats and then the original smart money became the dumb money and the dumb money is well i mean it's it's the reason why other people get rich um in in short so you know considering considering these moves where we where we have these shorter term moves
+
+[10:46] imagine if instead of worrying about these these short-term moves in the market all you looked at was the moving average or even the 20 week and you just said you know what i'm i'm in this for the long haul um and you know i wanna i wanna uh focus on accumulating my position during 2019 and 2020 you know we published videos in 2019 and we said
+
+## [11:03] Accumulation strategy
+
+[11:14] We think 2019 and 2020 are going to be the years to accumulate Bitcoin. And I think so far, I think, you know, for most people accumulating, if you're dollar-cost averaging your buys, and if you're doing it dynamically with respect to, say, some, like the risk metric that I publish or some other metric that you follow on your own, then you would be doing quite well at this point. So again, I think 2019, 2020.
+
+[11:40] the years to accumulate bitcoin and when you look back if you can if you can you know in your mind look forward to the end of 2020 you know pretend like we're in december you want to be able to look back and say okay i accumulated this bitcoin and i got it for the best price as possible i'm going to go back and look okay i saw that i bought it at this price in february maybe i bought at a lower price in march maybe a higher price in april but ultimately i was able to you know
+
+[12:08] accumulate as much bitcoin as i can and i feel good about myself going into 2021 and 2022 you know that's my goal this is not financial advice but this that's my goal and i think a lot of people tend to share that goal but they get stuck checking checking the price of bitcoin every every five minutes um so again if we if we actually plot the 100 week moving average on here
+
+## [12:26] Broader market indicators
+
+[12:30] um you know it tells again no surprise a similar story so we're increasing um going into the having we have a bull market followed by a bear market and then we start increasing again kind of going into the having maybe right after the having um we have a bull market and then a bear market and the bear markets are kind of hard to see because remember it's a hundred week moving average um so it's kind of over it's over two years and generally speaking over two years
+
+[12:57] the price of bitcoin doesn't just go down um it might go down but then it usually it usually cracks back upwards um so again you can see that we are you know it's possible that we're going to do the same thing where we we go into the having and then we just um continue a another leg up on our on our logarithmic um on our logarithmic curve um and potentially you know moving up
+
+[13:22] I don't know exactly, but I mean, I've published enough stuff on this for you guys to know where I stand. But again, this is to show the macro level picture of all of this so that you aren't stuck in the weeds. So again, here's the price.
+
+[13:42] it's pretty noisy and just think about think about probably all the sleepless nights you've had over you know the last maybe four or five years worrying about these moves um and you know ultimately what we care about is is this move up here and and maybe some other moves if we can if we can um if the risk indicator tells us to say okay so
+
+[14:03] and or maybe is a good time to sell depending on on what your what your risk tolerance is and then if it does drop to the 20-week moving average then i think you know for me anyways that'll probably trigger a buy once we can confirm the 20-week moving average is our support for the bull market um if you guys like this content again please subscribe to the channel i do have a patreon account we publish stuff
+
+## [14:22] Report overview and future
+
+[14:29] like you know we'll publish charts like this pretty regularly um i know i've made youtube videos on a lot of these charts but to give you an idea um this is you know this is just a simple log log curve um here is a time derivative of of the moving average so this is actually a time derivative of the the 50-week moving average um and you can see that you know each bull market
+
+[14:55] it does decrease or each each market cycle it does decrease um but after after it moves back above zero which means it's it's going from decreasing to increasing it stays that way until the next bear market um here's our market cycle roi here's our our primary logarithmic regression band which historically shows
+
+[15:15] When is a good time to buy Bitcoin? And this is that risk indicator I was talking about. So you'll find all of this. You'll find updates on these things and more on the Patreon website. So if you guys want to check it out, it's just patreon.com slash into the cryptoverse.
+
+[15:33] We do have a patron-only chat room with about 60, 70 members, something like that. And we do provide all these updates for people. And it's only $30 a month, and you'll get all sorts of macro-level updates on Bitcoin and Ethereum and a few other coins. We've covered Litecoin, XRP. We do sometimes look at Chainlink.
+
+[15:54] as well as a few others. Nano is one. So check it out if you guys want. And then again, if you're interested in Ethereum, I am publishing Ethereum letters in a few days from now, which will be similar to Bitcoin letters, which if you haven't seen Bitcoin letters before, if you want to see it, just go to intothecryptoverse.com and go to reports.
+
+[16:22] And once you go to reports, you just click on Bitcoin. We have reports for some other coins as well. First edition, because there's only one we publish this in January. And then here you can see it's actually a 21-page report on Bitcoin with all sorts of charts. We look at the ROI. Here's the one-year, two-year, three-year, and four-year ROI. You can even see that the...
+
+[16:48] that the four-year roi has never has hard it's you know you'd be hard pressed to find a time where your your four-year roi isn't at least 10x which is amazing to think about i mean there are times where it would have only been maybe like 5x or so but you're running four-year roi historically is um around uh you know at a low it would be 5 to 10x which is quite impressive um we you know we publish these other roi charts we looked at
+
+[17:17] time-denominated ROIs. We looked at, you know, market cycle bottom to the peak. We talked about all this in the report. We talked about the possibility of a four-year cycle. We talked about the risk indicator and various ways you can manage your risk by buying and selling, sometimes selling the same amount at each risk level, sometimes selling dynamically, where maybe you sell 10% at one risk level and 20% at another.
+
+[17:43] We looked at logarithmic regression, looking at these log lines and dropping down on the log lines. We've looked at fitting it to non-bubble data. You can see that here. And then this is just a metric that takes the relative error between the price and this primary logarithmic regression band. We looked at volatility and moving average derivatives, comparisons with the S&P 500.
+
+[18:10] um we do have a website called into the crypto charts which has around three or four charts that are live updated but we're still working on getting that up um and we talked about the total cryptocurrency market cap and of course we talked about some of the twitter polls so if you guys want to check that out you can find that at into the cryptoverse.com bitcoin letters it's free um we're gonna have ethereum letters launching in a few days it's not going to be quite as long as bitcoin letters um maybe it'll be
+
+[18:35] 14 pages 15 pages something like that but it is going to be quite extensive so if you guys do find that valuable then just check out the 50 a month tier and you will get a subscription to ethereum letters which will be released in a few days a subscription to otcoin letters which will be released in sometime in march
+
+[18:56] And of course, you'll get everything in the previous tier. So all these different updates, access to the private Telegram channel, and of course, subscription to future editions of Bitcoin Letters. So I just wanted to put that plug in because I am trying to grow this. I'm trying to really get people on board with this macro level movement in the market and to get people thinking about long-term moves.
+
+[19:21] and how you can manage your portfolio in a way that doesn't have you pulling your hair out every 10 minutes. So please check it out if you get a chance, and I will talk to you next time. Again, do subscribe to the channel, if anything, because I do post almost daily videos that you guys can follow along on. And we will be looking at some new coins.
+
+[19:44] coming up here soon. I did carry out a poll where I looked at what coins people are interested in on my channel. Some of the big ones that I'm not currently covering, I will start covering. XTZ is one. I'll probably cover BNB. I will probably cover a few others.
+
+[20:14] ultimately i'll probably cover um basic attention token just because i do sometimes use that browser and it's it is a good way to tip people that i like that i like watching um so brave if you haven't checked it out you know go check that one out um and then uh yeah there are a few others we'll get to them but these will be published in altcoin letters so we'll have an extensive analysis of most of the coins in the top 10 as well as some sprinkled throughout maybe the top
+
+[20:43] uh 25 maybe a couple in the top 40 or so but they're all going to be within like say the top 50 i think i'm not going to go below that because i i think it's it's pointless to to continue going too much further down uh for the most part and then um and then we will be talking about uh micro caps and in later videos as well um right now i'm just trying to um
+
+[21:08] grow things, grow the audience, and see what people want. So that'll wrap it up for this video. I will talk to you guys next time. Bye.

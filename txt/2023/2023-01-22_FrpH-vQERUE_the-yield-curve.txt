@@ -1,0 +1,138 @@
+---
+video_id: FrpH-vQERUE
+title: "The Yield Curve"
+date: 2023-01-22
+url: https://www.youtube.com/watch?v=FrpH-vQERUE
+duration_s: 1522
+words: 4698
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction"
+  - "01:35 Short end of the curve"
+  - "05:15 When is a recession coming"
+  - "10:45 Effect of Federal Funds Rate"
+  - "14:38 Recession"
+---
+
+## [00:00] Introduction
+
+[00:00] Hey everyone, and thanks for jumping back into the Macroverse. Today, we're going to talk about the Treasury yield curve and how it can be useful in understanding the health of the U.S. economy. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out Into the Cryptoverse Premium at intothecryptoverse.com. We do have several different tiers available. Make sure you check that out, including a free one.
+
+[00:24] Let's go ahead and jump in. So the last time that we talked about the Treasury yield curve, or at least I should say the last time we did a full dedicated video on it was, I believe, about three months ago. Now, we have spoken about it since then, of course. We talk about it somewhat frequently in the context of other macro indicators that we're looking at, and so we will frequently bring it up. But the last time we did, I believe, a full dedicated video on it was about three months ago. And you can see here, right, it was sometime in mid-October.
+
+[00:53] So the reason why I want to provide an update is because it's already starting to look quite a bit different today than it did back then. So today, you'll notice that the short end of the curve has risen a lot relative to the long end of the curve. So back in October, the one month was well below.
+
+[01:15] you know, the three year and the five year and seven, you know, and so on and so forth. And so was, so too was, you know, the three month and the two month, et cetera. Only a few of these ones, say like the six month and the one year were more elevated than some of the longer term ones. So today though, you see it is a bit different. What do you notice about it today? The short end of the curve is actually much higher than the long end of the curve, right? So the short end of the curve,
+
+## [01:35] Short end of the curve
+
+[01:44] is much more dependent on you know what the federal reserve is doing here in the short term right so you know if if the fed funds rate is around four and a half percent then you're going to see the short end of the curve somewhere around that level because you know like the it's not that hard to imagine what their policy is going to be a few months from now whereas five years from now or 10 years from now
+
+[02:07] is obviously a different story, right? There's going to be a lot more complexity related to that. Now, what you'll notice is that, again, the short end of the curve is almost fully inverted now, right? I mean, you're looking at an almost fully inverted yield curve. And all you'd really need to see is for the short end over here, the one month, the two month, and the three month to rise above the six month. You're essentially looking at a fully inverted yield curve.
+
+[02:33] fairly fully inverted curve with the exception of maybe the 20 and 30 year here at the very end but the reason why this is important is if you think about this from a fundamental perspective right if you're putting your money in a bank and say like a um you know like a cd or something you're locking it up for a while you would expect in general right if the economy is is healthy you would expect to get a higher yield for holding it in that account for longer periods of time right at least when you apy right when you annualize it
+
+[03:02] So you would expect that if you're going to put your money in a bank and you're going to leave it there for three years, it would make sense that you would get more annualized than you would if you were only doing it for three months, right? It makes sense. You're essentially taking on more risk by locking it up for a longer period of time because you're missing out on potential other opportunities that the market might offer. But when you see an inverted yield curve like this,
+
+[03:29] it historically has a has been a fairly good predictor of or at least saying you know what the economy is is somewhat sick and it's going to take a while for you know for it to get better so what i want to do here to begin with is i'm going to play the the um the evolution of the yield curve starting from the 1990s okay so we're just going to hit play
+
+[03:53] And what you'll see is, you know, here, this is what it normally looks like, right? You would normally expect to see like this. Now we're coming up on the 2001 recession. So look what happened, right? It inverted. Now we're coming up on the 2007 recession, right? The financial crisis, right? The inversion, and then you come out of it. And then this is what it looked like during basically a decade of economic expansion, fairly normal yield curve. Coming up on the 2020 recession, very brief. You can see it fully inverted, or it briefly inverted. And then now this is where we are again. So scroll it back through time, right? If you look just before,
+
+[04:22] the financial crisis, you'll see that it was inverted. You look back to the, or sorry, this is the dot-com crash, right? You look back to the financial crisis, you'll see the inversion of the yield curve, right? Same thing, right, with what happened in 2020, at least to some extent. I mean, that was sort of a crazy time because everything happened so quickly, right? And so it took a lot, it took, was it, and everything was sort of adjusting quite quickly because policy was kind of all over the place and what was a lot of uncertainty at the time.
+
+[04:55] But look at it where it is today, right? So what does this mean? You know, and one of the things that we've talked about before is that the inversion of the yield curve does not mean you're in a recession, right? It does not mean that. And historically has not meant that, right? You take a look at treasury yield spreads. When the yield curve inverts, right? Or at least if you say, look at the spread on the 10 year and three month, when it inverts,
+
+## [05:15] When is a recession coming
+
+[05:25] Are you in a recession typically? No, you're not, right? Plenty of times where when it inverts, we don't find ourselves in a recession. So the inversion of the yield curve in and of itself is not a predictor of a recession, or it's not a predictor that we're in a recession. It's a predictor that by the time it all resolves itself, we'll likely find ourselves in one, right?
+
+[05:52] But here's the problem. Here's the thing that I think a lot of people need to remember about this is that it can take a long time, right? It can take a long time to actually see it fully play out. And, you know, if you looked at the spread on the two-year and the 10-year, the average lag, I think, on it from a sustained inversion, let's say for three months or so, is like almost eight, it's like 17 months, I think, right? Or something like that. Around a year and a half.
+
+[06:21] the average time now you could find periods that are less than that right and you can find periods that are longer than that but on average it takes about 17 months or so from the sustained inversion of the yield curve and let's call sustained inversion about three months being inverted from that point before you actually find yourself in a recession so that means that if the united states experiences a recession
+
+[06:52] It might not be until another half year or another year, potentially, right? Now, I mean, of course, it could come at any time. But that's the thing that you have to remember. And that's one of the reasons why.
+
+[07:06] The yield curve is an important tool, I think, to sort of show you where the healthy of the economy is. But it's not necessarily the most helpful tool in telling you exactly when the recession is going to come. It tells you that one is likely coming at some point in the nebulous future. But again, a lot can happen in markets between now and then, right? And this is something we talked about for a while is how the lag time on some of these indicators can be a year.
+
+[07:35] a year and a half sometimes even longer okay i mean there's been periods where it can take you know over two years before you actually get something like that so that is is something that you have to keep in mind now when you look at the three month in the 10 year this is a question i've been getting quite frequently so i wanted to address it a lot of people have looked at this and said well this seems somewhat crazy the treasury yield spread here is deeper inverted than it
+
+[08:03] You know, I mean, at least that it has been at least the data we have on the website. I mean, going all the way back to the 1980s, it's more inverted than any time in the last 40 years. Okay, so what does that mean? Well, in sort of what I've looked at, there really is not a correlation between the depth of the inversion and how bad the recession will be.
+
+[08:29] So, and that might come as a surprise to some people, right? You might look at this and say, well, the deeper the inversion, the worse it has to be. That's not actually true, okay? If you look back throughout all of history, there's not really a clear correlation that I could find between the inversion, the depth which it inverts versus the severity of the recession, okay? So again, this might come as a surprise, but...
+
+[08:54] If you're looking at this and you see it and, you know, you see it all the way down here, you know, at negative 1.24% versus where it was back, say, before the financial crisis, you might look at that and say, wow, it's like twice as bad. It does not mean the same thing. Like, it does not mean it's going to have to be twice as bad, right? It simply does not mean that looking back throughout time. So I would say, again, when it resolves to the upside.
+
+[09:24] Whenever that occurs, whether it's next quarter, two quarters from now, the end of the year, next year, it typically means you get a recession, but it does not mean you're in one typically during at least the initial phase of the inversion. Going into the inversion of the yield curve, you really don't find yourself in a recession. In fact, if you look closely, what you'll notice is that typically,
+
+[09:53] when it inverts the market can still go higher and put in new highs this is not that uncommon for the market to do i mean look what happened over here when it inverted you know back in july of 06 it did not stop the market from rallying for another year or more before it finally came out of it and we experienced the recession now what is interesting about this time
+
+[10:21] versus the other times, right? And at the risk of saying something is different, right, and the sort of the cliche that that has become, one thing that I do think is at least worthwhile to point out is the interest rate hikes and the speed of them, okay? So if you were to go take a look at the effective federal funds rate, what you'll notice, and if you really hone in here to
+
+## [10:45] Effect of Federal Funds Rate
+
+[10:50] you know, the last like 30 years or so, normally the Fed is raising interest rates when the market is pretty strong and moving along pretty well, not really during periods of high inflation, right? This was not during a period of high inflation, and the 90s was not really during a period of high inflation. Again, the interest rate, the effective federal funds rate was going up over here.
+
+[11:15] in you know 2000 in like 99 in 2000 the market was still pressing the new highs and then once the market rolled over that was when the fed cut okay raising interest rates quickly over here in you know 2004 2005 2006 and then a pause throughout 2000 through a lot of 2007 and then the minute the market you know the minute the economy showed weakness the fed caved and then they they quickly cut
+
+[11:44] Right. So what's going on this time? And then maybe one more comparison is, you know, going into what happened. And, you know, we had we saw rising interest rates in 2016, 2017, 2018, 2019. Again, during a period when the economy was pretty strong, market was going higher and then they quickly cut. Right. Very, very quickly as as the economy started to show signs of weakness. So then what's going on today? Right. I mean, like, you know, it looks.
+
+[12:14] very dissimilar from at least the last few, right? This time, the Fed is raising rates and the market is going down, right? So, I mean, it is very different from what we saw during the previous rate hikes because, you know, at least during the last three rate hiking cycles by the Federal Reserve, the market was trending higher, not lower.
+
+[12:41] Again, why are they doing this? Well, again, we know why. It's because inflation is high. So they feel compelled to be hawkish, even despite the fact that the economy is saying, hey, things kind of are not so great. Why are you doing this? Well, the Fed is saying, well, we have to. Inflation is high. It's part of our mandate. So this is an important nuance, I think, of this cycle is the Fed. And this kind of goes back to 2022 when you essentially had.
+
+[13:08] effectively everyone collectively saying that the fed will never go above three and a half percent or they'll never go about a couple percent or people saying they'll never raise by more than 25 basis points and the reason they said that is is i mean it's not that it's not that absurd i i think for them to have said it it's just that everything that they've probably known for the last 10 or 20 years has been that right it's always been
+
+[13:38] Well, the Fed's only going to raise by very small amounts. And the minute everything starts to look bad, they're going to cut. Why did a lot of people think that last year? Because that's what they always did, right? That's what the Fed always did. But again, in order to understand what the Fed does, you have to look at similar periods, right? And to find a similar period as to what we're going through today...
+
+[13:59] at least you'd have to go back to the 1970s, right? Fine period of high inflation or the early 1980s. You'd at least have to look back then where the Fed was much more aggressive with interest rate hikes than they ever were in the last 20 to 30 years. So it's a mistake to look back at the last few business cycles and say, well, because the Fed did this during those times, it means they're going to do it this time. You have to look for similar conditions, right? And similar conditions involve looking at things like,
+
+## [14:38] Recession
+
+[14:29] periods of high inflation, okay? So then going back to the yield curve, right? So going back to the yield curve, it's almost fully inverted. Once it un-inverts, that's when the recession typically comes, right? Look at the treasury yield spreads again on the three-month and the 10-year. It's when it un-inverts that it occurs. It's nowhere close to un-inverting right now, right? So again,
+
+[15:01] Historically, what this indicator shows is that it's not a predictor that we're in a recession during the inversion part. It's not. It's a predictor that one will likely occur at some point before this cycle is all done with and we start a new one. Before we get into another phase of true economic expansion, you will probably need to see the resolution of this.
+
+[15:30] And when you get that resolution, I mean, what it has historically meant is a recession. It can be a very short one. It can be shallow. It can be deep, a long recession. It all depends on how much damage the Federal Reserve does to the economy, not only via higher interest rates, but also through quantitative tightening, like rolling off assets from the balance sheet and draining liquidity from the system.
+
+[15:58] right so you first start off with essentially a liquidity crisis i mean it's basically what it is right i mean it's what we had in 2022 where they're just draining liquidity so you have like a liquidity crisis where it's like well hey where's all the liquidity why is the liquidity going away well cat you know money's not as cheap as it once was because interest rates are higher right and you know i mean they also the fed also seems pretty determined to make the unemployment rate go up so i mean that's just going to
+
+[16:28] create a lot of hardships for people. And if that's the case, it's usually not that kind to equities as we've seen in the past. So I would keep a close eye on the yield curve. And again, just to remind you, the depth of the inversion is not necessarily indicative of how severe the recession has to be. It's not. And again, the two-year and the 10-year is actually not as inverted.
+
+[16:57] compared to where it was actually in the 1980s. And you can see it had pretty deep inversions back over here. If you look at the three month and the 10 year, going back to at least what I have data for here on the website, you can see that it's more inverted than it has been at least since 1982. Why is it more inverted this time? Because this rate hiking cycle by the Fed is essentially like nothing we've ever seen. I mean, the pace at which they've gone is...
+
+[17:26] not something that is very common. And so, I mean, that's one of the reasons I think you see it like this. And what's also interesting is how a lot of market participants throughout 2022 just simply did not believe the Fed that they were going to actually raise rates this much. And arguably, I do think that investors are more aligned with what the Fed's actually going to do. But there are a lot of investors that are pricing in.
+
+[17:52] um cuts by the federal reserve this year and while it could happen i i think the earliest it could happen would be the end of this year and and there's actually a high chance that they don't cut until next year i mean they've been fairly clear about that and i know a lot of people say well why should you trust what they say i mean if you trusted what they said last year in 2022 you would have just been risk off
+
+[18:14] Right. And cash is king and all this sort of stuff. Right. Because, hey, if they're going to keep raising by 75 basis points and get us to a pretty high terminal rate, that's just the harsh reality of a hawkish Federal Reserve. So, again, fighting the Fed last year, it did not work. Right. It did not work at all. And so we have to we have to keep that in mind. So, again, you know, just to sort of finalize here, looking at the Treasury yield curve.
+
+[18:40] It's almost fully inverted. And I just want to, again, draw your attention to what it looked like the last time we did a dedicated video on it. You can see where it was and how quickly, just over the span of the last three months, how quickly the short end of the curve is now all the way up here with respect to the long end of the curve. And so at some point, this will resolve. But I want to remind people, it can take...
+
+[19:07] another three months, it could take six months, it could take a year. So again, you need to be, you know, you need to remember that as an investor, that just because it looks like something's going to happen does not mean it has to happen tomorrow. And as we've seen, as we have seen, the US economy has not wanted to go down without a fight. I mean, look at the unemployment rate. It still is at a secular low at three and a half percent. That's the lowest it's been.
+
+[19:37] this business cycle and you can see that's where it was in july of 22 and also in september of 22 the u.s economy is clearly not going down without a fight but the federal reserve also seems determined to make this eventually go higher above the you know well above the or at least somewhat above the four four percent level so it's something we need to continue to watch if they are successful in raising the unemployment rate you can see that does tend to correspond to recessions and and once you see a
+
+[20:05] You know, once you see that happen, what really will be interesting is the response by the Federal Reserve. So here's the thing that you have to think about as an investor. You know, you have two different things that the Fed's dealing with, right? You have period of high inflation, which is coming down quickly, which is a good thing. But you also have, you know, the unemployment rate, which hasn't really budged. So here's the potential issue. What does the Fed do if the unemployment rate starts going up?
+
+[20:33] and inflation is still at four or five percent right what do they do i think the market would expect them to go back to qe right and and it's almost like the market is thinking that they'll just start cutting rates immediately whenever that happens i also think there's some evidence if you if you listen to what powell says that they're really not going to go back to that until
+
+[20:56] after they really see a sustained path back to 2%. I don't even think getting inflation back down to 4% or 5%. Well, I mean, if it's core, it could be less. But if it's at 3% or 4%, they still might want to see it go lower before they're willing to actually change their policy in any substantial manner. So again, that's something to think about. The most ideal scenario, of course, would just be that, at least for the US economy, the most ideal scenario.
+
+[21:25] would be that the Federal Reserve is able to accomplish their mission of reducing inflation back down to their 2% target without affecting the unemployment rate in a material way. We are starting to see, and we have been seeing for quite some time now, the tech sector. We've seen pretty substantial layoffs, right? We've seen 6,000 people laid off.
+
+[21:46] company a and then 12 000 at company b again in the grand scheme of things it's still a relatively small amount of people within the context of the entire united states workforce but tech tech is going to get hit first right i mean this is one of the first things going to get hit why because growth like like the tech industry so like growth companies the way they grow so quickly is because they have access to cheap capital right and so by taking on that debt
+
+[22:14] they can, you know, they can really start to try to grow quickly. When interest rates go up, the cash isn't as cheap. So they're not going to take on as much debt, they're not going to grow as quickly. And so because of that, what's one of the ways that you reduce your costs as a tech company? What's one of the I mean, what's one of the quickest ways is just to lay people off because you're instantly not having to spend that money on those employees anymore. I mean, I get it's a it's a brutal cycle. But that's what happens. And so the argument, of course, is that
+
+[22:41] If the Fed continues to do what they're doing, which it seems like it's likely what they're going to do, eventually this effect will filter through to other sectors. And then when it does, the unemployment rate will go up and then it will help reduce wage inflation, which is what the Fed is keeping an eye on. And that will help CPI get back down to 2%, hopefully in a sustained way. And once that occurs, we can ideally go back into a period of economic expansion.
+
+[23:10] right that's the idea do we get a recession between now and then that's up for you to decide right there's certainly there's a lot of charts that suggest it's going to happen with that said there are a few charts a few macro charts that still look pretty strong again the unemployment rate is one of them there's still still a few charts that say you know what we haven't really seen the the the the u.s economy scream that there's a lot of weakness here
+
+[23:36] And so, of course, there is still some hope that the United States will avoid a recession. But that's what we're currently looking at. Hopefully, talking about the yield curve, you know, at least every three months or so, a video on it is helpful to people. I do understand that this content is not as exciting as some of the content I could make. But I would be remiss if we didn't spend time talking about this. Because, see, here's the thing, right?
+
+[24:05] A lot of people would like for this thing to just get resolved and for us to not go into a recession. And while that is always a possibility, right? Certainly anything's a possibility. The problem is that it is really ignoring history, right? It really would be ignoring history to say that it won't happen. And so I do think we need to be aware of that. And the reason we all need to be aware of as investors is because, you know, typically equities bottom during the recession.
+
+[24:34] Right. I mean, that's where we've historically seen the S&P 500 bottom. Right. It doesn't bottom before it. It bottoms during the recession. Right. Historically or after. Right. I mean, I think if you look at like the last 10 recessions we looked at, all of them bottomed during the recession, except for this one over here in 2000, which bottomed after it. So that's what history tells us. That's why we follow it.
+
+[24:55] Could take six months, 12 months to play out. Who really knows? But we will follow it every few months and probably maybe just provide an update on the yield curve once a quarter, like a dedicated video on the yield curve once a quarter will help keep us aware of what's actually going on here and what is it telling us about the health of the U.S. economy. If you guys like the content, make sure you subscribe, give the video a thumbs up. And again, we do have Into the Cryptoverse Premium at IntoTheCryptoverse.com. See you guys next time. Bye.

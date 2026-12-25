@@ -1,0 +1,110 @@
+---
+video_id: 3SYgjiiDq9E
+title: "Spearman Correlation Coefficient Matrix"
+date: 2023-02-12
+url: https://www.youtube.com/watch?v=3SYgjiiDq9E
+duration_s: 986
+words: 2813
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to correlations"
+  - "00:30 Spearman vs Pearson"
+  - "02:50 Crypto asset correlations"
+  - "05:06 Diversifying across assets"
+  - "07:40 Metals and the dollar impact"
+  - "09:00 Analyzing market cycles"
+  - "12:36 Commodities, CPI, and wrap-up"
+---
+
+## [00:00] Introduction to correlations
+
+[00:00] Hey everyone, and thanks for jumping back into the cryptoverse. Today, we're going to talk about the Spearman correlation coefficient matrix and how you can use this to come up with a diversified portfolio. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out Into the Cryptoverse Premium at intothecryptoverse.com. We do have several different tiers, including a free one. Links in the description below. Of course, you'll find...
+
+## [00:30] Spearman vs Pearson
+
+[00:27] charts like the one we'll talk about in this video. Now, the Spearman correlation coefficient should not be confused with the Pearson correlation coefficient matrix, which is also a video we've previously made. So if you were to look through the history of this channel, we've actually made a video on the Pearson correlation coefficient matrix before. But the difference, the main difference is the Pearson correlation coefficient is more so used to assess a linear
+
+[00:53] correlation between two sets of data whereas the Spearman correlation coefficient better assesses how they are in terms of being described or if they can be described or how well they can be described via a monotonic function. So there are of course those are the main differences between a Pearson correlation coefficient and the Spearman. So in this video we're going to be talking specifically about the Spearman correlation coefficient and we're looking at least initially
+
+[01:19] um over a 365 day time period and what this chart shows we have total market cap in the first column and then the first row and then bitcoin and then ethereum and then apple amazon netflix alphabet meta dxy you know the us dollar currency index gold silver platinum palladium nickel and copper so you sort of have a nice basket of different assets that we can easily compare to
+
+[01:46] And the reason we do this is because, you know, as an investor, and this is not financial advice, of course, but as an investor, you don't really want to put all your eggs in one basket, because you're always going to have to face the idiosyncratic risk of every individual asset class. So for instance, if you were to have 90% of your net worth in a single asset or asset class,
+
+[02:11] what happens if that asset class sees a major drawdown right it's it's not very ideal for your total net worth to experience a drawdown commensurate with the drawdown that you might have seen in an individual asset class like especially with crypto you know we know we've talked about how crypto can drop a lot especially the altcoin market can drop a lot in bear markets and there are plenty of altcoins no shortage of them in fact that have already dropped 90 percent
+
+## [02:50] Crypto asset correlations
+
+[02:38] over the last 14 or 15 months so you need to understand that you know some level of diversification can help protect you as an investor now one thing to look at here when you sort of just isolate some of the cryptocurrencies right you have total market cap bitcoin and ethereum but notice that and of course the diagonal is just going to be one all the way across because you're just comparing one asset to itself right so total market cap compared to total market cap
+
+[03:08] Of course, the correlation is going to be one. Bitcoin compared to Bitcoin, one. Ethereum compared to Ethereum, one. And that's why you'll see the diagonal is just one. It's just because you're just comparing that asset to itself. But what you'll notice is that the total market cap is highly correlated to Bitcoin. It makes sense because Bitcoin, of course, is a large component of the total market cap. But additionally...
+
+[03:31] bitcoin is fairly highly correlated to ethereum the spearman correlation coefficient over the course of a 365 day time window is actually coming in at around 0.91 okay so this is this is a fairly high a fairly high correlation coefficient i mean it's not perfect monotonic relationship but it is still relatively high and so what this essentially shows of course is that you know by
+
+[03:58] being quote unquote diversified into bitcoin and ethereum you're still experiencing very similar types of drawdowns very similar types of moves to the upside and you know bitcoin from the all-time high has dropped around 77 at this point whereas ethereum i think has dropped a little bit more it dropped over 80 i believe back in june of 2022.
+
+[04:24] But at the end of the day, despite the fact that they've had various drawdowns, the movements in terms of positive movement, negative movement, they haven't really been that dissimilar. And so diversifying your portfolio by just only having a basket of cryptocurrencies isn't really a strong level of diversification. Now, it might be diversifying within crypto, but it's not really a strong measure of having a diversified portfolio because the crypto market is...
+
+[04:52] a largely highly correlated with itself i mean if any individual asset like an altcoin is likely going to be fairly highly correlated to a lot of other altcoins this is not always the case but it's generally generally what you'll see but what you'll also notice is that when you go out of the cryptocurrency asset class and you compare say the correlation coefficient between say bitcoin and apple it drops down to around 0.64
+
+## [05:06] Diversifying across assets
+
+[05:17] And if you compare it between, say, Bitcoin and Amazon, it's 0.77. Bitcoin and Netflix, 0.19. Bitcoin and Alphabet, 0.85. And then Bitcoin and Meta, 0.92. So the correlation with Meta is actually quite high. But what you'll see, and maybe that's because of their jump into the cryptoverse, so to speak, or maybe into the metaverse, you know, not too long ago.
+
+[05:43] By having exposure to crypto and equities, it will show you various types of drawdown. You're not as likely going to see that same type of drawdown. Or if one asset class is moving down, it doesn't necessarily mean the other asset class is moving down. Think back to October when...
+
+[06:07] In October, the S&P 500 was, in fact, putting in a new low. So if we take a look at the S&P back in October, the S&P was putting in a new low. But Bitcoin was not, not in October. It actually avoided a new low in October. But then Bitcoin put in a new low in November.
+
+[06:30] Why? Well, there's this idiosyncratic risk of the crypto asset class when we, you know, when the Federal Reserve raised interest rates a lot, and you ended up seeing the fallout of FTX. Now, the fallout of FTX is not going to affect other companies. You know, it's not going to affect Apple in the same way it's going to affect Bitcoin or Ethereum or the altcoin market. So again,
+
+[06:50] a diversification outside is useful so that you're not exposing yourself to all the same risk right it's it's a good way to sort of spread out your risk amongst various asset classes now of course in 2022 for the most part most risk most most risk assets just simply went down right i mean it's not like um it's not like you would have avoided a ton of losses had you just
+
+[07:14] put all your money in risk assets. This is what we said in 2022, right? Like cash is king. I mean, it's not, you know, there's really nowhere great to hide. And cash was a very valuable place to be. And again, I still think cash is a good place to sort of hedge your bets. But it shows you, again, that the idiosyncratic risk, you can sort of minimize that for any individual asset by being diversified across.
+
+## [07:40] Metals and the dollar impact
+
+[07:38] other assets um and then if you look at say like the correlation between bitcoin and some of the precious metals you'll see it's actually a bit lower right 0.67 with gold 0.45 with silver 0.14 with platinum 0.60 with palladium 0.36 with nickel and 0.69 with copper so again it shows there is some correlation
+
+[07:58] there right some positive correlation but it's not as highly correlated um and and you know things like platinum is not really correlated much at all it's more or less right around zero what you'll really notice though is what is red right it's the dollar and and when the dollar as we know over the last year right when the dollar is going up risk assets are generally going down and when
+
+[08:22] The dollar is going down. Risk assets are generally going up. Now, precious metals aren't really considered risk assets, but they did go down last year. And one of the things we said many, many times, especially with gold and silver, is that as long as the dollar continues to rally, you're likely going to see gold and silver within sort of a holding pattern. But at some point when the dollar sees a massive move to the downside, you actually might see the things like commodities like gold and silver actually put in.
+
+## [09:00] Analyzing market cycles
+
+[08:48] some better returns. But this is one way to look at the market and to sort of assess, you know, where is the market and how some level of diversification can actually be quite good. And now I don't really talk much about equities on at least the public channel. I do talk a bit more about it on the premium side. You know, meta is one of these, and maybe meta would actually be worthwhile to maybe take a look at right now just because it has actually been somewhat highly correlated.
+
+[09:18] to to the crypto market and um at least on the public side i was i was very sorry on the on the premium side i was actually very vocal about meta being a very good buy below a hundred dollars and um but now sort of seen a a 2x move here and i'm not yet sure i you know i'm started falling into the camp that that this rally is getting somewhat spent i'm not saying it can't go higher but in general
+
+[09:47] I believe Meta is already talking about, you know, further cuts and whatnot coming up to their workforce. I'm not really sure if that rumor has been substantiated or not. But I still, while I actually am bullish on Meta long term, I do imagine that we're going to see some fade of this rally in the coming months. And it's sort of like a long drawn out.
+
+[10:16] maybe call it like a reaccumulation phase before going into another bull market is my general assessment. And you can see this pattern is sort of, it's popping up on Meta. And one of the reasons I thought Meta was at least somewhat worthwhile down there was, you know, it was a very similar move, right? Like a 77% move to the downside. Netflix, same thing, right? I mean, it was basically the same.
+
+[10:44] Same playbook, right? I mean, you have like a 77% move to the downside. Everyone hates it. And where did it rally back up to, right? I mean, you know, essentially the same place that Meta is, just sort of backtesting this trend line that it once held as support. So when you look at these correlation...
+
+[11:04] with the spearman correlation coefficient matrix is not to just say that you should go yolo in to you know to lose their projects i mean like some of these are could very well be coming up on some major resistance levels that that could take quite some time to actually break through in a sustained way but it does show you that over the long haul having a diversified portfolio can actually be quite quite useful right and and you know coincidentally
+
+[11:30] in the same way that Netflix saw a sizable rally at a 77% drawdown to the downside. Meta saw a sizable rally after a 77% drawdown to the downside. Bitcoin also saw, and at least so far, has seen a nice rally after a 77% move to the downside.
+
+[11:55] all of these don't necessarily mean anything as we've as we've said before i mean you know markets can can drop 77 and and
+
+[12:05] and still not necessarily be done i mean you can see the nasdaq back in in 2001 dropped 77 had a nice rally and then ultimately resolved to the downside but the point is is you know i do think 2023 is going to present several opportunities for accumulation it already has it probably will continue to present opportunities for accumulation for a lot of different assets throughout a majority of this year and um
+
+## [12:36] Commodities, CPI, and wrap-up
+
+[12:28] And, you know, figuring out how to be diversified by looking at correlations between various assets, I think is useful. And you can also look at this over various timeframes as well. Like if you wanted to look at it over a shorter timeframe, like say like a 60-day timeframe, you can see it's actually quite a bit different. Like the correlation between Bitcoin and a lot of the precious metals, at least, you know, silver, platinum, palladium, and nickel has actually been negative recently, whereas with gold and copper.
+
+[12:57] It's actually been positive. We actually talked about copper not too long ago. And one of the reasons we spoke about copper is actually because it tends to lead CPI. If you actually take a look at copper, just sort of like as an anecdote here, it's been rallying for a little bit.
+
+[13:19] You know, I mean, since November, copper has started to rally some. And the reason why that's notable is if you take the look at CPI, you'll see that it's actually been a fairly close relationship, right? Like when copper is moving up, you'll see inflation moving higher. When copper is moving down, inflation is going down. It tends to lead it.
+
+[13:43] you know copper sort of made this move first and then and then in an inflation year over year followed same thing um same thing uh over here right like copper started to come down and then inflation started to come down here copper started to go up and then inflation started to go up and now inflation copper started to come down in february and then inflation started to come down but now copper is starting to go back up some and so it's starting to
+
+[14:09] raise the question, well, is inflation going to come down as quickly as a lot of people are hoping it is? Or are we starting to see the, you know, sort of like the reacceleration in some sectors, like in some commodities that might make inflation stickier than what people are ideally hoping for? But again, I mean, you know, these sorts of things can show you how, you know, being diversified amongst various asset classes can sort of help.
+
+[14:38] mitigate some of the downside in your overall portfolio, right? I mean, like if some catastrophic thing happened in crypto, it's not necessarily going to affect, you know, maybe your allocation in Apple or your allocation in silver. Or if something drastic happened that affected the precious metal market, it's not necessarily going to affect your allocation in Bitcoin or your allocation in Ethereum or Netflix or Apple or Alphabet. So again, diversification, I think, is good.
+
+[15:07] It's not always the most flashy thing to talk about, but it is, I think, a worthwhile thing to consider for serious investors looking to sort of minimize some of the risk and try to grow their portfolio in maybe a more sound way over a relatively long period of time. And the other thing I wanted to take a look at is if you actually look at how the Spearman correlation coefficient
+
+[15:36] has has evolved this is a 60 day time frame as a function of time it's actually been getting higher and higher when looking at the correlation between bitcoin and ethereum if you look at this on say like a 365 day time frame you'll see that you know it came down here in february 2017 and pretty big move back over here in february of 2022 but for the most part they've been very very correlated and and that hasn't really changed
+
+[16:03] okay so again i think we'll wrap it up there remember to subscribe to the channel if you're not we also again do have into the cryptoverse premium we have tons of charts on here not only for crypto but also for equities and and for the macro verse as well make sure you check it out several several different tiers available of course you can cancel at any time um we'll wrap it up there we'll see you guys next time bye

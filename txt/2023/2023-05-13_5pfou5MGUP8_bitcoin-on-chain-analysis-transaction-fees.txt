@@ -1,0 +1,60 @@
+---
+video_id: 5pfou5MGUP8
+title: "Bitcoin On-Chain Analysis: Transaction Fees"
+date: 2023-05-13
+url: https://www.youtube.com/watch?v=5pfou5MGUP8
+duration_s: 560
+words: 1615
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:37 Transaction Fees"
+  - "04:27 Summer Lull"
+---
+
+## [00:00] Intro
+
+[00:00] Hey, everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be putting back on our on-chain analysis hat, and we're going to be discussing transaction fees. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out Into the Cryptoverse Premium at intothecryptoverse.com. Let's go ahead and jump in. So we've talked some about transaction fees, and if you follow me on Twitter,
+
+## [00:37] Transaction Fees
+
+[00:29] then you will have seen me posting this chart over the last couple of weeks or so. And the reason is because we saw a spike in transaction fees, the total transaction fees, that actually went higher than the peak in 2021. If you were to look at the mean, you can see that it didn't really quite reach there. And if you look at the median, you can see that it didn't really quite reach there.
+
+[01:00] the total transaction fees again went higher a few days ago than they went back in april of 2021 now i'm going to zoom in sort of just this range here and what you'll notice is that historically when the transaction fees goes up right this quickly it is often a a signal
+
+[01:27] that the market is extremely heated right you can see that it really goes up into a parabolic rally you can see that it happened in 2017 we can see that it also happened in in 2021 as well right just a series of really higher lows and higher highs into a parabolic rally that ultimately saw transaction fees peak at a at a fairly high level and
+
+[01:53] if you think back to those times there there certainly are a lot of narratives that sort of get spun up around those times right like and again i mean like who can blame them but it's sort of like you know it's not ready like bitcoin's not ready for the main stage um yeah or at least it's not always necessarily going to be perceived as a great means to transact especially in in say third world countries where you know you will see some some elements of adoption when it costs you
+
+[02:21] you know 20 bucks or something to sort of send a transaction and a lot of times when that happens then the hype you know the hype wears off and it's like all right well yes it's a great technology but they still need to get some stuff figured out now obviously you know this the spike in transaction fees in this instance was caused by a very different thing than the last two times the last two times you can see that we had parabolic rallies that led in to these high transaction fees
+
+[02:51] This time, that was not the case. You may say, well, Bitcoin did go up. Yeah, but this spike occurred after the peak, at least this local high, right? This spike does not look the same as these other ones. And of course, it's caused by these ordinals, these BRC20 tokens that have been recently created.
+
+[03:19] And I do struggle to fully know what I think about all that. But I will say that one positive thing that has come out of all this is I think it's forcing some more centralized entities and centralized exchanges to adopt Lightning, which should help clear up the mempool. But I also want to zoom in here. You can see that transaction fees have actually been coming down very quickly.
+
+[03:49] Almost as fast as they went up, they're coming right back down. And while we did hit a peak not too long ago at 17.42 million, it's all the way back down to around 5.22 million. So this is a pretty big drop in the transaction fees. You can see that previous times when it hit pretty high levels, like over here, it also hit around 17 million.
+
+## [04:27] Summer Lull
+
+[04:14] And then, you know, within a few days, really, it was down to around five or six million. And then it just sort of slowly bled as we got into the summer months, right? And I talked not too long ago, right? We talked, what, a few days ago about the idea, or maybe a few weeks ago, about the idea of a summer lull. It doesn't have to happen. And, of course, you could still have a spike up in the price and it still precede the summer.
+
+[04:44] But oftentimes, there is waning interest, not only in crypto, but in equities as well, as you get into the summer. It's just like, you know, people, rather than stare at a screen all day and look at trading and whatnot, I know it's crazy, right? But they go outside and they touch the grass and they do that sort of stuff. And so there is this idea of interest in crypto can really wane during those summer months.
+
+[05:14] And so I wouldn't necessarily be surprised to just sort of see this play out in a very similar manner, right, where it just sort of slowly goes back down as people just stop caring. We saw a very similar thing in 2019 as well. You know, we did see a spike in transaction fees, obviously not nearly as high as what we saw this time. And you can see that it really topped out in June.
+
+[05:41] you know it topped out about six weeks later in the year than than where we are right now but once it topped out you can see that it it really just sort of slowly came back down and then came back down to relatively low levels at around 100k 100k or so and it stayed there until you know the second quarter of 2020 um before it before it really started to go back up again
+
+[06:09] And so I think we're likely going to see something very similar where as we get into the second half of the year, I think you'll likely see interest sort of fall off. And then we get to the halving year and then everything will change. And there'll be a renewed interest, I think. I think people will start to be a little bit more upbeat again. But we've talked about how the pre-halving years is essentially, you know, half up, half down, get both.
+
+[06:38] bulls and bears sufficiently wrecked and then we go into the halving year and everyone's kind of on the same page um but you know i look at this and i just think well i mean you know all this sort of hype has come into into some of these like you know these meme coins and whatnot and normally normally bitcoin has a way of sort of punishing uh this sort of stuff when it when it when it happens same thing happened in 2019 as well
+
+[07:02] so i i would be cautious but again like the transaction fees historically has been a pretty good indicator of a of a local high for bitcoin and i mean maybe you can make the same case this time but not really not not in the exact same way i mean it's not it's i suppose it's not the exact same signal that you would have had before and because of of you know the
+
+[07:29] you know sort of some new stuff going on on with bitcoin so just an interesting chart i i thought i would share it with you if you don't follow me on twitter um perhaps you you missed this and you you didn't see what i was uh sort of referencing but you can see that is it is actually falling back down fairly quickly i would sort of suspect you're gonna see it chop around for a little bit um i might bounce back up but as we get into the summer months i think you'll slowly see it go back down
+
+[07:57] And it probably won't really start to go back up again in a sustained way until, you know, until next year. Okay. I'm not trying to sort of diminish the idea that you could see immediate new interest, right? I mean, like there is this idea of, you know, you can see spikes back up to the upside, right? Like that could happen. I mean, it sort of spiked over here in May and then spiked again in June.
+
+[08:23] I don't really know, of course, what's going to happen in the next month or so. But again, as we get into the second half of the year, I would suspect that it will likely sort of trail off here again and then see some type of renewed interest in the halving year. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up. And again, check out Into the Cryptoverse Premium at intothecryptoverse.com. You can get access to charts such as this. We also do have a free tier. So if you don't want to sign up,
+
+[08:53] for for the premium stuff there's also a free tier as well you get access to a chart um and a weekly newsletter so make sure you guys check that out also next week i won't be posting as many videos i will be at bitcoin miami so if you see you know me stop posting videos for a week or something it's just because i'm in i'm in um miami anyways thank you guys for tuning in make sure you subscribe i'll see you guys next time bye

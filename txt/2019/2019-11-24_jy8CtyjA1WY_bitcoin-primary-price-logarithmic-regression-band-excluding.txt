@@ -1,0 +1,150 @@
+---
+video_id: jy8CtyjA1WY
+title: "Bitcoin: Primary price logarithmic regression band, excluding bubble phases"
+date: 2019-11-24
+url: https://www.youtube.com/watch?v=jy8CtyjA1WY
+duration_s: 1346
+words: 3821
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Fitting a Bitcoin model"
+  - "01:30 Regression curve analysis"
+  - "03:09 Investment strategy"
+  - "04:41 Market cycles and mania"
+  - "06:27 Future price projections"
+  - "08:10 Cycle duration arguments"
+  - "09:56 Modeling price deviations"
+  - "11:52 Long term targets"
+  - "14:10 Profiting from bubbles"
+  - "17:13 Current market outlook"
+  - "18:54 Final investment summary"
+---
+
+## [00:00] Fitting a Bitcoin model
+
+[00:00] Hey guys, thanks for jumping back into the Cryptoverse. Today we're going to be going over Bitcoin and fitting a logarithmic regression curve to this data, but only one curve instead of having a band structure. If you guys like this content, please subscribe, turn your notifications on, and like the video. But one of the interesting things about the Bitcoin prices are that it's pretty easy to distinguish when the bubbles occur. And you can see it pretty clearly if you just more or less highlight the phases where we're not in a bubble.
+
+[00:29] So these red data points here more or less correspond to times when we're just increasing, basically using a logarithmic regression fitted equation. And then when we have these bubble phases, that is the purpose of having those secondary and tertiary.
+
+[00:52] logarithmic regression bands. So what if we were just to take these red data points and fit the data? That would more or less give us potentially, not that this is financial advice, but it would more or less give us really good times to be getting into Bitcoin. Because you can see that around these times, that's when we're not in the bubble phase and when we're above
+
+## [01:30] Regression curve analysis
+
+[01:20] these data points, that's when we're, you know, going off into these mania phases that ultimately just correct right back down into this logarithmic regression curve. So let's just go ahead and add in a curve. So this is a single fitted equation. The R squared, if you're into statistics, if you're like a STEM major or anything, the R squared on that fit is like around 0.9923. So that's a pretty good fit.
+
+[01:45] You remember this is a logarithmic scale here on the y-axis, so it doesn't really fit the data superbly over here, but it's a pretty good fit over here, and it's still not terrible on this side. These dashed lines that go vertically down the page are the havings. So these were the very specific havings, and then this is the projected having that's supposed to occur in about five or six months.
+
+[02:11] If we just take the red data and fit it to an equation using the same types of fits I did before, this is the equation that we get. Now, looking at this line, it's hard to know exactly. In this case over here, we really never got to that line. We were slightly above it. And this one over here, we were above it and below it. So we just kind of oscillated around that line. And here you can see we're also above it and below it. And historically,
+
+[02:40] These times are the times you really want to get in around when it's around this line. But since we are humans, we don't exactly know what the price is going to do. What if we just give ourselves some tolerance on this line and basically just put plus or minus whatever percent and figure out if we're ever in that band, then that is when maybe is a good time to get into the market.
+
+## [03:09] Investment strategy
+
+[03:09] So for instance here you can see that we would have come into that band on this capitulation candle over here and then we would have re-entered it and continued to have stayed in it basically until the end of 2012, which ultimately would have been right before this crazy mania phase that we saw in 2013.
+
+[03:31] and then you know so so basically you know if you if you were a disciplined investor and you only ever invested when the market was down here i mean you would be doing quite well that's not to say that it would have been bad to have invested here or even here but i feel like those points are more speculation um and this is more of an uh of a long-term investment so some of you
+
+[03:53] Guys are probably laughing at that statement to say that this is more an investment. But I think if you really believe in Bitcoin and where it's headed, I think you understand what I mean. Investing down in these pits of the bear markets, that's when you really can get the most bang for your buck. And investing up here, it's kind of like you're kind of late to the party. It doesn't mean you can't see another 2, 3x or even more.
+
+[04:20] But you're definitely not coming close to the gains that the people saw that got in around this primary logarithmic regression band that I've highlighted in green. So here you can see throughout mid-2015 to mid-2017 even, we were in this band. And it would have been a great time to get in. And the time to potentially let your investments just run would have been when we exited the band.
+
+## [04:41] Market cycles and mania
+
+[04:48] and went on this huge mania phase here. And I actually have a graph coming up that'll show a really nice trend with these peaks. So you can see that in late 2018, early 2019, we were actually right on this primary logarithmic regression line right here. And we recently went above it. The nice thing is we've actually...
+
+[05:12] entered again into it which we have we have done before using this this type of equation because you can see over here we entered it and then we exit it and then came back into it down to that center line and then we rode you know we we rode in that band for a little while for another maybe half year or a little bit more before going into the bubble phase here you can see we rode that line for quite a long period of time i mean we're talking mid 2015 to mid
+
+[05:40] early, say early 2017. So here it was very short-lived. Here we were on, I mean here it was, you know, it was almost unnoticeable. It was a very, very quick or short amount of time where we were on this band. Here it was a little bit longer. Here it even got longer.
+
+[05:57] obviously you know where this is going potentially this is going to be even longer riding this band but that's not necessarily a bad thing because if we do ride the band like we have in the past we're still increasing our price potentially it might oscillate around you know plus or minus a few k but as i mentioned before you know it's bitcoin what's a few k among friends let's just stay disciplined we're not looking for these oscillations here we're looking for the next you know the next
+
+## [06:27] Future price projections
+
+[06:23] time we peak out of this bubble, peak into a bubble phase. And we can keep an eye on this graph because when we go above these regression lines, then it becomes more of a speculation as to exactly how high that bubble goes. Right now, I'm pretty confident in the future of Bitcoin to consider this more just a longer term investment, not really much of a speculation. But of course, at the end of the day, cryptocurrency is very speculative in nature.
+
+[06:53] So if we were to continue to ride this out, I just drew something random on the graph that, you know, something like this could occur, not saying that I will. But if we were to continue to, you know, maybe repeat these patterns, but with a longer cycle, you know, it's possible that we just ride into the having.
+
+[07:13] you know at a price maybe say six or seven thousand dollars um and you know we just continue on this regression line and if we do stay on this regression line then it would take until around 2021 before we would say have a a stable ten thousand dollar bitcoin where it's not jumping up
+
+[07:33] you know, crazy, you know, two, $3,000 gains in a day, 30% losses in a day, but potentially having a more healthy $10,000 Bitcoin. You can see that it might take until 2021 to get there. So 2020 could be a boring year. Not saying that it will be, but it could be a boring year. Now, if we were to eventually pop above this bubble, maybe we'll do something like we did last time. We'll come up and then we'll come down and test that.
+
+## [08:10] Cycle duration arguments
+
+[08:03] that you know this little upper upper kind of uncertainty window and then run up now you can see that each the percent difference between the peak and the upper log or the let's just go with the primary logarithmic band it decreases every time so it's important to note that the percent gains with respect to this logarithmic regression band
+
+[08:25] are decreasing. And remember, this fit has an R-squared of 0.9923. A perfect fit would correspond to 1. So it's a pretty good fit to all this data. I mean, you can see it goes right through all this data here, right through all this data here, right through this data down here, and it's just slightly below this data right here. So potentially, this could put us at, you know, peaking in, say,
+
+[08:49] sometime 2022, 2023, if this were to continue to extend this cycle. Obviously, there's the four-year market cycle argument, which would then put us going up a little bit sooner, maybe peaking up here and then going down. It's really hard to know. There's evidence for both cases. I'd like to hear your thoughts in the comments below about that.
+
+[09:16] But there are definitely arguments for both cases about is it a four-year cycle or is it longer. I think the correct answer is we're not really sure yet. I don't think there's enough evidence one way or another. So if you're very pro four-year cycle or pro maybe six or seven-year cycle for this cycle, it's important to be able to pivot in case...
+
+[09:38] something changes and it appears that the other one is occurring. So don't set yourself in stone and say, this is what it is because of X, Y, and Z. Don't say, I know it's a four-year cycle because this was a four-year cycle and Bitcoin was too immature down here. It's possible that that's the case. It's possible that we're going to go up, but it's not 100% sure. I mean, even after the last halving, you can see that we actually dipped right away before retaining this logarithmic regression increase.
+
+## [09:56] Modeling price deviations
+
+[10:07] um going off into this mania phase now i want to show something with the percent difference between price and the logarithmic regression curve so here if you were to take the percent difference between this and this and then here and here and here and here
+
+[10:25] and you were to just plot those, you can see that it's actually a pretty straightforward trend. So I should say this is the absolute value of it, not just the percentage increase, because if it were just the percentage increase, sometimes it would be negative. And this is a logarithmic scale, so we just want to keep things positive. Everything's an absolute value. You can see that...
+
+[10:47] the percent gain with respect to that logarithmic scale is, or that logarithmic curve, logarithmic regression curve is decreasing. So you can see here it was around, let's say 1,000, so around 4,000%. Here it was around, say, 2,000%. Here it was around 1,000% increase from this regression line. So this was about a 4,000% change over, you know, where this logarithmic regression curve had put it.
+
+[11:17] This was about a 2,000% increase, and this was about a 1,000% increase. So naturally, we would assume that we're going to get lower. It's not going to stay at quite those same levels. So if we were to just say this is 4,000, 2,000, 1,000, well, it's pretty apparent that it's halving each time. So it's halving with each halving, in a sense.
+
+## [11:52] Long term targets
+
+[11:46] That would put us potentially at a 500% increase with respect to the logarithmic regression line the next time it occurs. Now, when would that be? So if we were to say 100, so 2, 3, 4, 5. So if we were to ride this line out all the way over here, you know, it might, I can't even tell if I, we can just go here. So 1, 2, 3, 4, 5. So it could potentially be sometime in late 2021 if it were.
+
+[12:12] 500% increase. Now note, it's not a perfect line. This one goes above it, this one slightly above it. But you can imagine that it will continue to decrease the overall percentage difference between this regression line and where we currently are. Because eventually, Bitcoin can't go up logarithmically like this forever because it just can't. It's not going to go to, say, $10 billion in the next century.
+
+[12:42] At least I hope I can't imagine. So just keep that in mind. I still think even with a 500% increase with respect to the logarithmic regression, that could be an insane, incredible profit. So if we were to look at this logarithmic regression in, say, 2022, then let's just say,
+
+[13:11] the year 2022 so this would be corresponding to basically a 20 000 bitcoin with respect to this primary logarithmic regression line so you can imagine that if we were 500 off of that logarithmic regression line um you know we're basically looking at a six a six figure bitcoin so i think that's completely within the realms of possibility even though i know a lot of people um
+
+[13:36] kind of chuckle at such a a prediction but if you if you just look at what's happened in the past and if we were to extrapolate it is dubious to extrapolate but if we were it's not out of the realms of possibility that something like that could happen that we would see a 500 increase over this primary logarithmic regression band and be at around a 100 000 bitcoin um sometime between the you know maybe sometime between late 2021 and
+
+## [14:10] Profiting from bubbles
+
+[14:04] mid-2023, so maybe like an 18-month window potentially as to when that would occur. Now the nice thing is if we continue to look at this chart here, then in a bubble phase, I know, you know, one of the things you notice if you go through these cycles is that when you're going up and you even mention the fact that it might go down, people just start saying, FUD, it's, you know, don't listen to this guy. But yeah, you need to stay level-headed. You need to figure out what you're going to do now because
+
+[14:34] If we, you know, if we do come back up to this line and reach, you know, something astronomical like a $80,000 Bitcoin or $120,000 Bitcoin, you need to start taking profits because more than likely it's not going to hold because you can see each time we reach this line, it does not hold. It's only for a matter of days that we're there. So if you blink, you can miss it, but you need to spend years, in a sense, mentally preparing for what is going to likely occur.
+
+[15:04] um so if we were if we were in just for fun if i were just to kind of draw what that potentially could look like it could look like us coming all the way down again which would basically put us in line with um the current regression price and then maybe just doing what we've done in the past before seeing explosive growth and you know where this
+
+[15:27] happens is somewhat arbitrary it could occur here it could occur further down but i feel like sometime in 2022 2023 potentially late 2021 i know it's a long period of time but it's it's it all depends on if it's a four-year cycle or if it's going to extend from the previous cycles and i think the nice thing is after this next cycle is over
+
+[15:48] If it is, say, a six- or seven-year cycle, then it gives us a ton of information going forward because then we can say, okay, the cycles are getting longer. It's not just a four-year cycle. Or if we see another mania phase in December 2021, January 2022, then we can pretty much conclusively say that it is a four-year cycle because we had a...
+
+[16:09] bull market mania phase in late 2023, and then in late 2017, or not 2023, in late 2013, late 2017, and then late 2021, potentially, if it were a four-year cycle. And then this would just be some outlier with the fact that that was when Bitcoin really first became known.
+
+[16:31] It was even before the first halving. So let's just consider that that is a possibility. So I think that basically covers what I want to cover in this video. I know a lot of people have asked to draw some more logarithmic regression lines to show a potential lower band, and I'll do that in another video. But for me, it's possible that we...
+
+## [17:13] Current market outlook
+
+[17:01] we come back to this primary regression line here. So if we were to look, where is that currently? So let's just say it's 2020. Let's say it's January 2020, because we'll be there in about a month or so. If we were just to go up, and we were to start here, so this would be 1,000. So 2, 3, 4, 5. So that would basically put us at a $5,000 Bitcoin. So we're not too far away from that already. And, you know...
+
+[17:29] A $5,000 Bitcoin would actually correspond to the 200-week moving average. It's not out of the realm of possibility that we get there. So keep this in mind. This could be where we're going. Clearly we could be wrong, I could be wrong, and maybe we'll just pop up and go to $100,000 tomorrow. Do I think that's going to happen? Not a chance.
+
+[17:53] I think these tools, while I try to say they're not predictive by any means, I think they can help people establish good entry and exit points in this market. Because if you don't look at data like this, you can easily get lost in these mania phases. And you can just basically hold throughout the entire phase of this cycle and then be left with...
+
+[18:21] you know, a lot of crypto that used to be worth a lot and now it's not worth a lot. So be smart with your money. I think it's a good, you know, it's good to invest when the market is down. And historically, it has been good to invest when we are in this logarithmic regression band. Anything between the green.
+
+## [18:54] Final investment summary
+
+[18:41] you could increase your tolerance if you wanted you know you could increase it a few more percentage points and be investing anytime it's you know encompassing any of this up here um but this is just what what i'm looking at um so i will be you know personally i will be dollar cost averaging now into bitcoin um primarily for the next few months because i think it is a good time to get in i did i bought you know i was buying it down here but i haven't really bought bitcoin in a few months um
+
+[19:08] just because I didn't want to buy $14,000 Bitcoin because it just seemed really premature that we would be at that level. But now that we're coming back down into this band, I think it's a good time to potentially start dollar cost averaging. You could buy it at $7,000, $6,000, $5,000. It might go lower, potentially. If we were to look at this lower band here, say January 2020, then that would put us at a...
+
+[19:32] One, two, three, four. So $4,000 Bitcoin if we were to stay above that lower band. So I feel like, you know, as long as, for me, as long as we're in this band, like I'll probably be dollar cost averaging Bitcoin. If we exit the band, then likely for me, I'll be looking at Bitcoin holding the 20-week moving average, which is what we need to hold, which would occur likely before we leave the band here. The 20-week moving average was held.
+
+[20:02] when Bitcoin came up to this little peak and then came down. So the 20-week moving average was held as support throughout that entire cycle. But I'll be dollar-cost averaging Bitcoin most likely as long as we're in this band. And then once Bitcoin hits, say, its previous, once it holds a 20-week moving average and then hits its previous all-time high, then it might be time to start, you know, reallocating and doing stuff of that nature.
+
+[20:32] I hope that is informative for you guys. Again, these are not necessarily meant to be predictive. But I do think this trend here is pretty nice. And note that this lower...
+
+[20:43] line here. I just drew it that pretty much corresponded to where I saw a lot of the bottoms more or less occurring. I mean, this is a, you know, a 10% difference. And then it just quickly goes down to 1% or say, you know, a tenth of a percent. I'm not really that concerned. That just means it's getting almost on top of that regression line. So I think...
+
+[21:05] You know, currently we're headed down. That means we're getting closer to the regression line because the error between the regression line and the price is getting lower. So if we continue down to, say, 10% or so, then, you know, that's going to put us at a $5,000, $6,000 Bitcoin or, say, $5,500 Bitcoin. If we continue down, obviously there's no guarantees that we're going to continue down. I hope you guys can use this to help guide your own.
+
+[21:34] buy-in points and not just take my word for any of the stuff, but just look at it yourself and determine what's best for you and start coming up with a plan now for how you're going to handle something that might happen that could look like this. How would you handle it? Start thinking about it now and let me know what you guys think in the comments. If you guys have any suggestions, feel free to join my Telegram channel or my Twitter. You can find those in the comments as well.
+
+[22:03] and I also have a subreddit that I'll post this stuff to, but feel free to join Twitter, Telegram, Reddit, whatever, and let me know what your thoughts are, and I'll try to look into each and every one of your guys' ideas as long as I find some merit to them. All right, guys, that's it for this video. Remember to subscribe to the channel. Until next time, bye.

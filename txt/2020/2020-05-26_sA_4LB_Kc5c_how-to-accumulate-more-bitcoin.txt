@@ -1,0 +1,163 @@
+---
+video_id: sA_4LB_Kc5c
+title: "How to accumulate more Bitcoin"
+date: 2020-05-26
+url: https://www.youtube.com/watch?v=sA_4LB_Kc5c
+duration_s: 1625
+words: 5119
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to Bitcoin Risk"
+  - "01:04 Understanding the risk metric"
+  - "02:55 Dynamic vs static DCA"
+  - "06:33 Annual breakdown 2011-2012"
+  - "08:28 Market cycles 2013-2015"
+  - "11:11 Premium channel and 2016 data"
+  - "13:36 Performance 2017-2018"
+  - "17:04 2019 to present"
+  - "20:07 Strategy summary and analysis"
+  - "23:57 Final conclusions"
+---
+
+## [00:00] Introduction to Bitcoin Risk
+
+[00:01] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin we're going to be looking at the risk metric of bitcoin which takes into account diminishing returns and lengthening cycles and we're going to to back test this in a sense we're going to look to see how much bitcoin you could have accumulated had you accumulated dynamically so dynamically dollar cost averaging or had you just done it statically so ultimately putting in the same amount of money over the course of several years
+
+[00:30] But just by timing it based on the risk metric, we'll see how you would have performed. So if you guys like the content, please subscribe to the channel. Turn your notifications on so you can get notified of future videos. And also check out the Telegram channel, which you can find a link to in the description below. You can see we have just over 3,400 members. Finally, if you like the content a lot and you want to see more of it, we do have a premium list. You can find access to this at IntoTheCryptoverse.
+
+## [01:04] Understanding the risk metric
+
+[00:57] dot com where you'll get a premium report every single week as well as a premium video and a few other things so if you're unfamiliar with the risk metric i made it for bitcoin it essentially takes into account diminishing returns and lengthening cycles to try to help people identify better when you know when the risk on purchasing bitcoin is lower and when it is higher so by doing this in a manner that associates
+
+[01:24] time with diminishing returns it will hopefully better allow us to identify the next speculative bubble top you can see currently where the risk level is it's you know in this light blue region personally i buy up to a risk region of 0.5 but we have all sorts of different tiers in terms of like what tier or what risk tier that you would want to buy to based on your own risk risk tolerance so
+
+[01:51] this is this is essentially what it is this is the price of bitcoin on the y-axis the risk metric is just color coded in um and it goes from zero to one so if it's zero it's historically a really good time to buy and if it's one it's historically a really good time to sell this way when when you see these capitulations happen like happened in earlier march you say oh we hardly ever spend time in this dark blue region where the risk is this low this is the time to purchase bitcoin based on historical patterns okay
+
+[02:20] If you take the risk metric out of it, out of the color, and then just add it on the secondary y-axis, this is what it looks like. So you can look at it numerically and get a feel for where the bear market's bottom and where the speculative bubbles peak. This is the whole idea. So for me, I personally stopped buying Bitcoin at a risk level of approximately 0.5 and would start selling above this region.
+
+## [02:55] Dynamic vs static DCA
+
+[02:50] um 0.6 or so so the question right is well how do you dynamically dca and we've said you know you can do this by say figuring out what your base x is and if the if x is the amount of money you're putting in say every seven days then you need to accommodate for the fact that if the risk drops which at some point it will you could then put in more to help lower your weighted risk profile because you want to get your risk down
+
+[03:19] and when the price is dropping and the risk is dropping you can accumulate a lot more bitcoin in the short term compared to what you could have accumulated otherwise so the question here and we're going to go through this systematically year by year starting in 2011. so in 2011 it starts in like later in the year just because that's when i have price data uh startings i think it's um sometime in the in the third quarter uh but then every subsequent year after this that i'll show you is starting
+
+[03:47] on the first day of the year so january 1st of every single year and we're going to go through how much bitcoin would you have accumulated
+
+[03:56] had you dynamically dollar cost averaged or had you statically dollar cost averaged and statically just means you're just putting in the same amount every given interval so first we're going to look at static dca not using the risk metric so this is basically like you don't care what the price of bitcoin is you're just putting it in you're putting in 100 bucks a week 200 bucks a week whatever it might be and then the rad is dynamically dca using the risk metric so this means you don't put money in
+
+[04:24] when the risk is above 0.5 so ultimately you're you're putting in the same amount of money over time so i made sure that it's you're putting in the same amount let's see how much more bitcoin you would have accumulated first i just want to overlay the risk metric so you can see um the the dynamic dca is going sideways during this time because as i said when the risk is above 0.5 no money is going in
+
+[04:51] So this is the total amount of Bitcoin you would have accumulated since 2011. If your X value, so I should say this, if X is 100, so your baseline is 100, meaning that if the risk gets between 0 and 0.1, then you'd be putting in 500 that week. So you have to figure out what your X can be such that you're able to do something like that. Had you done this, you would have accumulated...
+
+[05:16] if you had done it dynamically you would have accumulated 5003 bitcoin over the course of the last uh nine ten years or so had you done it statically you would have accumulated 2817 bitcoin this is a difference of 2186 bitcoin and at today's prices which i know nine thousand dollars per bitcoin is slightly higher than what the price currently is at the time of this video
+
+[05:40] the difference in what you would have made would have been 19 million 674 thousand dollars using dynamic dca now a lot of times i'll say you know what's a few k among friends and whatnot but i mean among friends 2186 bitcoin is a lot among friends i think i think we can agree to that um let's let's continue marching uh through this because i i want to cover a lot of stuff so
+
+[06:05] In this one, some people might say, well, Ben, this isn't fair. You're comparing a strategy that's only buying when the risk is low to a strategy that's putting in the same amount, but also when the risk is higher. So what happens if the person doing it statically is only putting in money when the risk is below 0.5, but because they're doing it only below 0.5, they can afford to put in more. So ultimately, you're still putting in the same amount over time.
+
+## [06:33] Annual breakdown 2011-2012
+
+[06:33] um so this is this is not using the risk metric and then now the yellow is also going flat when it's above 0.5 but because we're not putting in money then it allows us to put more money in when the risk is lower so ultimately we're putting in the same amount of money over time in this case it's almost a hundred thousand dollars had your x value uh for the dynamic dca if it had been a hundred dollars per week so then it could have gone up to but no more than 500 per week
+
+[07:01] In this case, you would have accumulated 1,626 more Bitcoin, so $14,633,000 more in value at today's prices, despite the fact that you would have put in the same amount of money, around $95,000, $96,000. Now we're going to start going through each year. So this year is 2012. So you can see in the same manner, we're putting in the same amount of money over time because this goes to the same value.
+
+[07:30] But you can see that when the risk goes down, the dynamic DCA approach, we're putting in more money. So here you can see we've put in $30,000, whereas with static DCA at this point, we would only put in, say, like $22,000 or $23,000. Because of that, the amount of Bitcoin being accumulated goes up. So had you started in 2012, you'd be sitting at almost 120 Bitcoin versus 100 Bitcoin.
+
+[07:57] had you done it diners had you done it statically and a lot of people here are wondering well you know if i started buying bitcoin in 2011 2012 i sure you know i would not be watching this video of course i'd be um you know sitting on my private island somewhere and enjoying myself um so let's actually get into more realistic uh time frame so a lot of people got into the market in 2013. um this is when you know bitcoin had its had a speculative bubble top and where it was really starting to get
+
+## [08:28] Market cycles 2013-2015
+
+[08:26] more well known was in 2013. So the same approach, dynamic DCA using the risk metric and then static DCA using the risk metric where our X value is $100. So we're keeping all about the same and this is investing every seven days. So you're still putting in the same amount of money. You can see here it would have corresponded to around $70,000 over the last eight years. And surprisingly in this situation,
+
+[08:56] um you would you know you would your current number of bitcoin would still be about the same had you done either approach and it's interesting and i think it's it's not hard to understand why it's because if you were putting in money
+
+[09:12] in in 2013 this was when bitcoin was going parabolic and it never returned to those low values that it was before it went parabolic um so you know the low the the the low in the next bear market was higher than the accumulation phase of the cycle before it so for a few years you know you would have had more bitcoin had you just done it statically but you can see
+
+[09:38] that once we got into a bear market the dynamic dca approach allowed you to accumulate bitcoin faster and in fact if you look here i mean there's almost um the person who is statically dcaing in late 2013 would have had almost 25 more bitcoin um but even if they hadn't sold and they just held and they continue using this approach
+
+[10:00] then eventually the dynamic dca approach would have allowed you to accumulate more bitcoin so it's going through those market cycles um and going through those really low risk region regimes that allow you to get that extra bitcoin and now they're they're fairly close together just because it's hard to accumulate a lot of bitcoin at a hundred dollars a week because of the price of bitcoin i mean i probably should put this on a logarithmic scale so you can see um
+
+[10:25] But ultimately, you're talking about just a few Bitcoin difference between the two approaches. But again, this could change. If we see prices continue to drop in the short term, then obviously the dynamic TCA approach will kick in. People will be putting in more who are following this approach. Let's look at 2014. So 2014 is a good instance where had you done it during, say, a bear market or accumulation phase,
+
+[10:53] the dynamic DCA would have worked out because you can see over the course of several years through this accumulation period, you were putting in more. And then later on, you were putting in less. And had you done this, you would be sitting on 120 Bitcoin today versus 100 Bitcoin had you done it statically. 2015 is a similar story. You'd be putting in more early on because the risk levels were low. You can see the risk levels were between like 0.1, 0.2, 0.3.
+
+## [11:11] Premium channel and 2016 data
+
+[11:21] accumulating more bitcoin and then if you look at the chart again here you can see uh statically dynamic or statically dca and you would have been at a little over 70 maybe 74 bitcoin at current at the present day had you done it dynamically you'd be sitting at around 90 bitcoin present day so this is a good approach in my opinion if you're going to follow it for years if you're just going to follow it for a few weeks and then fomo into the market then you know this clearly this approach isn't isn't for you
+
+[11:50] Now, we're going to get into the two cases, two cases where you would have actually been better off, even present day, statically DCAing. But before I show you this, I just want to remind you that if you guys like the content, we're going to be looking at other types of this metric based on like frequency of DCAing, like every week, every two weeks, every 30 days, what tends to work out. But if you want to look at that,
+
+[12:19] then I would encourage you to check out the premium list at intothecryptoverse.com. You'll get a weekly report as well as a weekly premium video and access to a dashboard that has the live risk levels so that you can use that appropriately depending on your window of investment, your time intervals.
+
+[12:38] if you want to join and you want a discount you can pay with cryptocurrency for six or 12 months and if you do that you'll get either a five or ten percent discount if you if you pay for 12 months i think it's a little bit more than a ten percent discount um so i'd love to have you join the premium list um so i'll see you guys there but let's get back to to what we were talking about so here we're looking at the two years um since the history of bitcoin where
+
+[13:05] At present day, you would have been better off statically DCA. One of them is if you had started in 2016. The other one is if you had started in 2017. Why is this? Well, it's the same reason as 2013, okay? If you start investing in a bull market, it's better to just get your money in because if prices are going up more or less monotonically and you're waiting for the risk level to go down and it never does, then you would have been better off just putting the money in, even in, say, like a lump sum type of investment
+
+## [13:36] Performance 2017-2018
+
+[13:35] dca regularly obviously if if the static dca approach is better than the dynamic dca approach then what would have even been better than the static dca approach would have just been a lump sum most likely because you would have just been putting the money into the market and then bitcoin would have gone parabolic okay so if bitcoin's going parabolic then obviously in the short term dynamic dca this is a shortcoming of it but if i'll remind you if you go back to 2013 originally doing it
+
+[14:05] um statically would have been better but it only took you know it only took a few more years before the dynamic approach took over so here's 2016 you can see that you were only really getting into more money doing it dynamically until 2019 because the risk levels were just so much higher and therefore
+
+[14:26] you would have accumulated just a few more Bitcoin. So instead of having 25 Bitcoin statically, had you done it dynamically, you'd be sitting at around 23 Bitcoin or so, 22 to 23 Bitcoin. And again, this makes sense because if you're doing it during a bull market and the risk levels are just going up and up and up, then it's better to just get your money into the market. And then again, in 2017, you see the same thing.
+
+[14:50] instead of you know dynamically dcaing would have been worth around six bitcoin present day doing it statically around uh six point a little over six and a half bitcoin a present day so not a huge difference um and you know if if the lengthening cycle theory is true which i promote on the channel then we're likely just in an accumulation year throughout 2020 it's still possible that the dynamic dca approach um you know ultimately ultimately takes over and
+
+[15:19] um and outpaces the static but we're not sure yet i mean you can see had you been um doing it in in 2018 you would have you know you would have had basically double the amount of bitcoin uh had you been doing it statically but dynamic dca definitely closed this gap throughout the bear market of 2018 and and is is not too far away from it um as we as we see it sit in in 2020. um so this is essentially getting
+
+[15:48] investing in a bull market and it's hard to know you're in a bull market um until it's been you know until it's been a little while and you can look back and say oh yeah we were in a bull market um we know right now at present day bitcoin is above the 20 week and we've also had a golden cross so we know there's a chance that the bull market could be getting started and it could be a multi-year bull market um on the other hand there's a chance that we break the 20-week moving average
+
+[16:13] altcoins bleed with respect to fiat and bitcoin bitcoin goes down too but not quite as bad as other coins and we kick the can down the road and maybe start our bull market next year or six months from now we don't know but the goal of the dynamic dca approach is to do it systematically over a long period of time so that so that you can so that you can take advantage of the times when the risk drops
+
+[16:37] In 2018, how you started this approach in 2018, you can see you would have put in around $27,000 at present day using both approaches. And you would have owned more using the dynamic DCA approach, obviously, because the risk levels were fairly low in 2018. And you would have been putting more in when the risks dropped down to like 0.1 to 0.2 area. So you can see the difference in Bitcoin there. In 2019, again, the same thing.
+
+## [17:04] 2019 to present
+
+[17:05] it by investing dynamically you know you would have you would have been really picking up a lot of bitcoin early on and then ultimately would have leveled off and then by today you would have accumulated over two bitcoin dynamically and statically you would have had less than two bitcoin finally even in 2020 had you just started this approach and by the way i published this approach in 2019 but for those who have been wondering a lot of people have been saying well you know
+
+[17:33] is it better how do i know it's better well even if you inserted it just a few months ago which was several months after i published the risk metric um you would actually own more bitcoin today doing it dynamically even though you would have put in the same amount of money you could you know you would have put in maybe around thirty six hundred dollars or so over the course of this over the course of the last five or six months or or since the beginning um the last five months since the beginning of 2020.
+
+[17:59] you would have accumulated around 0.48 Bitcoin as opposed to 0.46. And you can see that as we march through time, the amount of Bitcoin that your money can buy you is getting lower and lower and lower. And this may be discouraging for a lot of people to see that back in 2013, you could have been getting dozens of Bitcoin a month. But another key thing to consider is if this trend continues for another market cycle, then these values will be the amount of...
+
+[18:26] bitcoin that people are going to be wishing they could have accumulated and say 2025 when maybe the price of bitcoin is is 40 or 50 000 after a blow-off speculative bubble top and say 2023 plus or minus six or eight months um so again it's all about perspective it's all about percent change a lot of people who bought in 2011 2013 are you know probably sold their bitcoin along the way it's not like most people are just holding their bitcoin forever
+
+[18:53] um so remember hindsight's 20 20 but the best thing you can do is to get a plan now and stick to it and it's fine if the static dca approach is what you want to do um and especially you could you could still do a static dca using a risk metric so that you just don't put in more money when the risk is going through the roof and the price of bitcoin is going through the roof um you could still follow that approach if you're if you're worried about getting your money into the market
+
+[19:21] or if you if you just want to do the dynamic dca and allow yourself to have capital on the sidelines in the event that the risk drops then this could be the approach for you and the idea is you know there's a risk to holding bitcoin there's a risk to not holding bitcoin there's a risk to not having capital on the sidelines that you could quickly get into the market if the price of bitcoin drops in the short term because we know
+
+[19:45] the price that bitcoin will crash again it's what happens between crashes that's important um we're going to see 30 drops we're going to see 40 drops we're going to we might even see another 80 drop over the course of a few weeks after a speculative bubble we know these things are likely going to happen in the future it's can you capitalize on it in the in the in the meantime now in the same way that you're dynamically you're statically dynamic statically or dynamically
+
+## [20:07] Strategy summary and analysis
+
+[20:15] averaging in you would also average out of the market as well so you take profits on the way up in in the sense that you you admit to yourself that i don't know where the speculative bubble top is but i'm going to ensure that i'm going to have a better life tomorrow because i invested for years and years and years the prices are three or four x higher than what they are now so i'm going to start taking profits on a on a schedule based on say the risk metric or whatever metric you want to use so that i know
+
+[20:43] that even if there is a 70 retracement i was taking profits so this is the point um if we if we summarize uh this video in a sense i just want to show you the you know the different years so static dca versus dynamic dca you can see the differences in how much you would have accumulated again 2016 and 2017 being the only two years where static dca would have been better so far we know that i mean if
+
+[21:10] if we're in another accumulation phase for another you know 18 months and the price of bitcoin goes back down to say five fifty five hundred dollars and stays there for six months then dynamic dca will likely be outpacing static dca for those people who had it sitting on the sidelines so you have to you know in terms of the fomo into the market you have to think a little bit more rationally you don't try to remove the emotion from it just
+
+[21:35] Figure out what your risk tolerance is. Can you risk having the money sitting on the sideline? If you can't, if you just want to get into the market, that's fine. There's nothing wrong with that. There's several people. There's tons of people that do that. In fact, more people do that probably than do the dynamic DCA approach. But the point is if you can do the dynamic DCA approach during an accumulation phase slash bear market, then every year.
+
+[22:00] it would have worked out except for 2016 and 2017 when we had the bull market and in 2013 you can see that even had you done it then dynamic dca would have went out in the long term you would have had one more bitcoin um today i mean what's one one bitcoin among friends but you would have had one you would have had one more bitcoin today had you done it dynamically even though you would have even even though you would have been accumulating dozens of more bitcoin back then doing static dca the dynamic way would have worked out in the long term
+
+[22:30] If you look at the difference in the number of Bitcoin you would have accumulated using these two approaches. So if it's positive means dynamic DCA, you would have had that much more Bitcoin. So starting in 2011, 1626 and 726, 1, 18, 16, negative three, negative 0.84, 0.46, 0.3, 0.027. These numbers are going down just because the valuation of Bitcoin is going higher. So it's harder to accumulate as much Bitcoin as well as the fact that, you know, you would have.
+
+[22:57] been accumulating for longer had you started earlier on. So if you're looking at a long-term perspective, you know, there's only two years where this would have worked out, and this is just the short term. There's a good chance that these numbers will become positive as we continue on through the market cycle. So the evidence to me, and this is why I talk about Dynamic DCA all the time, the evidence to me seems to suggest that Dynamic DCA is the better approach. It allows you to accumulate more Bitcoin,
+
+[23:27] if you can stick to it systematically over a long period of time if you can't do that and if you put money into the market and then the price of bitcoin goes up in the short term and then you you get you get frustrated then you throw that money in and then the price drops and then you don't have the money sitting on the sidelines to buy the bitcoin at the lower price then if that's you then maybe you should do it statically or do lump sum again this is not financial advice this is looking at the markets from a mathematical
+
+## [23:57] Final conclusions
+
+[23:55] data science perspective, and just letting the numbers do the talking. The valuation, by the way, of this Bitcoin at $9,000 per Bitcoin, the difference in what you would have had doing it dynamically versus statically in 2011 is $14 million. 2012, $6.5 million. 2013, $9,000. 2014. And this is at present value. Present value. This is the total number you would have accumulated by today.
+
+[24:22] 2014, 162,000. 2015, 144,000. 2016, looks like I placed the comma in the wrong spot, but negative 27,000. 2017, negative 7.5,000. 2018, positive 4,000. 2019, 2,700. 2020, 243. But, I mean, 243, what's 243 among friends, right? So, I hope you guys enjoyed the content.
+
+[24:49] Please check out or please subscribe to the channel if you guys like the content. Check out the premium list at intothecryptoverse.com. If you like this approach to cryptocurrency, you want to follow the risk metric live. We have a dashboard on Google Sheets that you can access and you can use that to weight your buys and sells every single week if you want. You also get premium videos. You get premium report every single week using and we have it in those reports.
+
+[25:17] each week we have a special topic so for instance this last week we looked at statistically speaking what is the best hour to buy bitcoin where would you not want to be buying bitcoin on average like have you ever bought bitcoin and then it seems like over the next five hours the price just usually goes down well we look we look at that we look at the last several years and try to identify the time of day that ends up usually being better in the short term
+
+[25:44] And then we also look, we've also had a report on the best day in general, the best day of the week to buy Bitcoin, as well as Ethereum. We've looked at a lot of other things. We're going to continue going through these special topics as we continue marching on through the market cycle. If you want to be here for the journey and you want to just slowly learn a lot about the cryptocurrency markets, learn what's going on behind the scenes in terms of the data.
+
+[26:08] what the data is saying and even suggest something that you would like to see you can you can make a feature request or you can put a proposal in and then if there's enough people that want to see that then i'll do it i'll i'll make that the weekly report so if that interests you can check out my website intothecryptoverse.com if you want a discount you can pay with cryptocurrency i would love to have you there again subscribe to the channel if if you just want to be updated on future videos and if you want to come talk about these charts
+
+[26:35] check out my telegram channel we have 3 400 people it's obviously free to join uh into it's into cryptoverse um so check that out and i'll i'll see you there i i'm i'm in i'm fairly active in the group uh so if you have any questions you can always ask them there and there's uh 3 400 of your closest cryptocurrency friends that will that will be there to help you so that'll wrap it up for this video i hope you guys enjoyed it please subscribe turn your notifications on give the video a thumbs up and i'll see you next time bye

@@ -1,0 +1,140 @@
+---
+video_id: x8YfYkZwRbs
+title: "Whale Watching"
+date: 2023-03-16
+url: https://www.youtube.com/watch?v=x8YfYkZwRbs
+duration_s: 1348
+words: 4032
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to whale watching"
+  - "02:06 Exchange wallet analysis"
+  - "04:31 Whale wallet investigation"
+  - "08:17 Conviction in whale behavior"
+  - "11:51 Diverse whale strategies"
+  - "17:25 Supply statistics overview"
+  - "21:48 Concluding thoughts"
+---
+
+## [00:00] Introduction to whale watching
+
+[00:00] Hey everyone, and thanks for dropping back into the Cryptoverse. Today, we're going to talk about Bitcoin and we're going to do some whale watching. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out Into the Cryptoverse Premium at intothecryptoverse.com. We are running a sale right now. Links in the description below or the pinned comment. Make sure you check it out and you can lock in that rate.
+
+[00:24] let's go ahead and jump in so the whale watching series is something that we do every few months or so and i think it's useful in terms of getting an idea of at least what some of the larger wallets are doing now the reason we don't provide more frequent updates on this is because as always the on-chain data is is dubious at best
+
+[00:44] in the sense that just because you see Bitcoin enter into a specific address or leave a specific address, it doesn't mean that that person or entity is buying or selling Bitcoin. They could just simply be moving Bitcoin around. And just because you see an address send Bitcoin to an exchange, it also doesn't necessarily mean that they've sold it at that exchange. So you do have to consider that there's only so much we can learn.
+
+[01:11] be that as it may i do think it's at least sometimes uh interesting to to take a look at some of the larger wallets and to see what are they doing in the same way that people who don't have thousands of bitcoin might disagree on on exactly where things are headed the the larger wallets that are controlling tens of thousands of bitcoin can often disagree as well and sometimes you'll see
+
+[01:35] large outflows and sometimes you'll see large inflows depending on on which address it is now we're going to go through through this systematically i thought rather than rather than pick ones that only tell a specific narrative i thought i'd pick a handful of both so we can look at some addresses that seem to be accumulating bitcoin we can look at some addresses that seem to be offloading some of their positions and and then we'll tie it up at the end by looking at some some of the supply count statistics on on the website okay where we can actually group
+
+## [02:06] Exchange wallet analysis
+
+[02:03] uh some of the you know some of these some of these things so the first thing you'll notice in fact is that the top three wallets on here are actually held by exchanges you'll see that number one here is the binance cold wallet that has 248 597 bitcoin so nearly a quarter of million bitcoin in the wallet in this binance cold wallet
+
+[02:26] Binance has another cold wallet right here, number three, that holds 127,351 Bitcoin. There's also another one down here. It looks like a Binance Reserve that has 68,200 Bitcoin. So some of these wallets are just a reflection of the exchange. And the exchange, of course, taking control of the Bitcoin that they hold and putting it into some of these wallets for theoretical.
+
+[02:55] uh keeping over the long haul and then you'll see that number two here is the bitfinex cold wallet that currently holds 168 010 bitcoin one thing i i want to remind everyone of and you know we could probably say this more frequently is not your keys not your crypto and if if this last year has taught you anything it's that
+
+[03:19] the the crypto that you hold on exchanges does not necessarily belong to you and you've seen just how quickly some of these you know some of these platforms have gone down now i will be clear i don't i don't wish for any of these businesses to fall you know a lot of the companies that fell in 2022 it's not like i was hoping for them to fall it's just that you have to understand that during a rate hiking cycle and and during a period of
+
+[03:48] you know tighter monetary policy some businesses will fall because they simply are incapable of of managing their risk in the way that they should have and they probably took on more risk than they should have and so it's hard to know uh but with that side i mean you know there are there are a couple exchanges up here you have the binance cold wallet you have the bitfinex cold wallet and and
+
+[04:07] they make up the top three addresses. And so there's not going to be much we can really understand by spending too much time looking at these things. I mean, you can see that this Binance cold wallet had about 2,000 Bitcoin going out on January 7th, another 2,000 Bitcoin going out here on November 28th, and so on and so forth.
+
+## [04:31] Whale wallet investigation
+
+[04:27] It's not that interesting to me to spend too much time looking at the exchange wallets. What's more interesting is to look at the ones that are not necessarily known. And here is one. It's the address that starts with 1LQ. So if we go take a look at that one, you can see. And this is one that it looks like some Bitcoin has been leaving recently. You can see all this is just dust, basically. It's just really tiny amounts of Bitcoin. But the last time they had outflows.
+
+[04:54] was on february 10th and it looks like they had three different outflows of 1666 bitcoin each that might sound like a lot and frankly it is each of these you know each of these transfers represented about 35 million dollars worth of bitcoin so quite a lot you know quite a lot of bitcoin 35 million dollars worth be that you know
+
+[05:19] While that might be the case, the wallet as a whole still holds 119,000 Bitcoin. So you have to imagine that even these larger wallets, while sometimes it might seem like a lot if they're sending out 2,000 and 3,000 Bitcoin, that might seem like a lot. But in the reality, they're still holding quite a lot of Bitcoin and more Bitcoin than I think.
+
+[05:44] I can even imagine holding 119,000 Bitcoin. If you scroll further back, you can see there was a period where it was just sort of a slow accumulation of Bitcoin, right? Like in 2022, 300 Bitcoin there, 118 here, 220, 105, 548. And so...
+
+[06:05] you know i don't know if you want to think about that as sort of like a a whale dc into into the market uh you can see some general accumulation down here at 20 and 21k and then when it got up to 22k you can see they sent a thousand bitcoin out and then at 19k uh they brought another 1200 bitcoin in so you know i don't really know how you want to interpret that if you look at their the rightmost tab it shows sort of the profit and this of course is just based on on the price of bitcoin
+
+[06:35] when they came across or when these transactions were actually carried out, doesn't necessarily mean that's a reflection of their profit, right? Because again, bringing Bitcoin into this address and leaving it doesn't necessarily constitute a buy or sell. They could just be sending it to another wallet. But with that said, you can see that once upon a time, they were carrying quite a bit in terms of profit to the tune of a couple hundred million dollars. I mean, you can see they started accumulating.
+
+[07:04] quite a bit ago especially over here in in 2022 in july 2500 bitcoin was picked up at around 22k and then another 5 000 here and 5 000 there so they accumulated it fairly quickly and then ever since then they haven't really been accumulating nearly as much in fact the last big inflow to this wallet was 500 bitcoin back in november at 16k so you could argue
+
+[07:30] that this whale accumulated down here at 16K to 18K, right? So 16K all the way down here to 18K. And they loaded back up on Bitcoin to the tune of a few thousand. And then ever since then, they've been offloading it, especially as we've gotten into the latter part of last year and then the new year as well. But again, I mean, nothing has really happened in this wallet since February.
+
+[08:00] Okay, and the last time really anything happened was at a price of $21,569, which is, you know, a lot lower than where we currently are, because right now we're at almost $25,000. So that's at least that wallet, and this would be the fourth wallet on here. Now, the next one that we can look at is, I have it up here, BC1. So I believe, no, it's not this one. It is, let me...
+
+## [08:17] Conviction in whale behavior
+
+[08:27] Let me find it. I went ahead and looked through a lot of these because some of them don't really have anything interesting going on. So it's this one. It's number 10. And just so you're aware that I'm not just skipping over some randomly. If you were to go click on this number five, you can see that there's just not a whole lot going on. I mean, there was some accumulation back in early 2022 when the price was $38,000 or so.
+
+[08:50] but nothing has really happened since then. And so some of these addresses are just not that interesting to follow up on because nothing has really happened. But if you were to go look at this, if we go take a look at the BC1QD, so it's this whale number 10 here. This is what it looks like. And this one is a little bit different than the last one. So this one you can see that...
+
+[09:16] not a whole i mean they started accumulating it looks like back in late 2021 and uh you know at near 60 000 that's when a lot of inflows were coming into this address and it continued um
+
+[09:29] but there was a 10 000 bitcoin outflow here in july 15th of 2022 there was also another inflow november 1st and then december 30th so the last inflow on this one was december 30th of 2022 at 16 558 dollars and it's been relatively quiet ever since so again this is one of the and this wallet by the way holds 59 000 over 59 000 bitcoin so it holds a lot of bitcoin
+
+[09:59] The last one was an inflow, but it was several months ago, and it's been relatively quiet since then. Again, not a whole lot going on in that at this time. The next one that I want to take a look at is this one here. So whale number 13. So if we go take a look at whale number 13, this is another one that...
+
+[10:19] It looks like its first inflow was in the summer of 2022 to the tune of about 32,000 Bitcoin. It's interesting because I'm just rounding 32,000 Bitcoin, but it was really 32,542 Bitcoin. But just that number, right? 542 Bitcoin would already be a lot. But it just gives you a sense of the scale that some of these...
+
+[10:39] some of these wallets are really working with 32 over 32 000 bitcoin of an inflow when the price was around 21 000 so of course this this um that one would currently be in profit even though we know we did go lower in november it's it's currently in profit right now because we went back up and then another inflow of about 8 000 bitcoin over here november 16th what's interesting is you know you know how
+
+[11:05] a lot of people will often send like a test transaction i have to imagine that for this whale it's a it's sort of a test transaction of sending one bitcoin first and then sending another 7999 right after it so to the total of of 8 000 bitcoin that occurred on november 16th at about 16 549 another inflow on december 31st at around 16 592 and then one final inflow
+
+[11:34] on january 13th to the tune of 5 000 bitcoin at 19 163 dollars and ever since then there's been no activity from this address i mean there's some dust transactions uh but but no real activity ever since january 13th so some of these tend to have more conviction than others right like so this address is you know it accumulated back in in the summer and then during the during the crash that ftx had
+
+## [11:51] Diverse whale strategies
+
+[12:02] it didn't really scare it away and in fact it just used that opportunity to to have more bitcoin come in and then now they've just been sort of sitting on their hands for the last couple of months and this is one of the things i've said before and i will continue to reiterate you know we talk about all sorts of ideas on the channel as to where bitcoin's going to go and where's the altcoin market going to go and at the end of the day at least when it comes to bitcoin i'm a bit more conservative on on all coins because you know you really never know what those things but at least with regards to bitcoin
+
+[12:32] A DCA strategy is going to be the best thing for most people. I mean, if you look at these whale addresses that sometimes are buying it at the highs and selling at the lows, if people with a lot more money can have difficulty with this, I think the whole idea is that you just need to come up with a strategy, stick with it, and then tune out the noise. Tune out the noise. And I think that's probably the best way to go. And you can see here, again,
+
+[13:01] That's basically what these people did, you know. And in June, when they picked it up at around $21K, they probably felt pretty good for a while. And then when the floor fell out during the FTX collapse, did they panic sell their Bitcoin? No. They picked on more. So that's something to consider, right? Like a way to navigate the market rather than sell on capitulations and buy.
+
+[13:29] on on crazy moves to the upside imagine doing the reverse and and that's something that um i think is something we can continue to think about the next one i think we should look at is this one um so we just looked at this one so the bc1q so let me see qjas so let me just oh yeah so it's this one right here so then now we're going to look at i believe whale number 19.
+
+[13:56] So we'll go take a look at that one. And then this one is another one that started accumulating in September of 2022, which is just before the FTX collapse, about a month and a half before. And it looks like they had accumulated, you know, 26,000 Bitcoin right there, a little bit more right here. So close to 30,000 Bitcoin.
+
+[14:16] before the FTX collapse. And then after the FTX collapse, it looks like they added another 3,500, 3,600 Bitcoin at 16.6K. But one thing this also shows you is that just because a whale is aggressively adding to their position to the tune of 30,000 Bitcoin, like this person did back in September, doesn't mean that you can't have something like FTX happen.
+
+[14:40] and the price go lower so you do have to be careful right i mean just because one wallet is accumulating a lot of bitcoin doesn't necessarily mean that there's not another wallet offloading a very similar amount of bitcoin okay so in the same way that there's smaller fish in the ocean uh there's also larger fish in the ocean and some accumulate and and some are offloading their position and to give you an idea of that if you go take a look at this address
+
+[15:05] This address is kind of interesting because it looks like they've had a regular 100 Bitcoin entering in at least for the last early part of March at $22K, $21K, $20K, and $19K. And then now that we're up to the $22K to $24K range, you can see they're offloading some, right? $900 Bitcoin on March 12th, another $1,900 Bitcoin on March 13th, another $1,600 Bitcoin on March 15th.
+
+[15:34] the offloading of this bitcoin up here there was 83 in right here but the offloading of um you know 4 000 bitcoin or so up here occurred at higher prices than a lot of this inflow down down over here okay so i mean some of these whales i imagine are again playing these whale games where they you know they try to buy low sell high
+
+[15:58] I know, a crazy, a very crazy concept. And then the last one that I want to look at before we sort of transition here, there's one, so it's 3QRX. So let me just go search for that one, 3QRX. And it's, okay, so here's one. This is whale number 64. If you go take a look at whale number 64, you can see that they had an inflow of about 15,000 Bitcoin on October 5th at 20K.
+
+[16:28] And then they bought a little bit more. I shouldn't say bought. We don't know if it was bought. But then another inflow of around 600 Bitcoin on November 11th. And then another 161 Bitcoin on January or December 1st.
+
+[16:41] around 17k but then on march 15th so yesterday there was an outflow of 2500 bitcoin at a price of around 24 729 which is essentially the price that we are at right now so again you know the point is that of all this is to say like we can go and find whales that are doing various things right some of them have bitcoin coming in some of them have bitcoin going out
+
+[17:09] Just because you see 2,500 coming in on one address doesn't mean you don't have a similar amount going out on another. And so there's going to be differences in what each whale is doing based on likely their conviction on where the market is ultimately headed. So the other thing that I wanted to do...
+
+## [17:25] Supply statistics overview
+
+[17:27] is to sort of take a quick look at the supply count statistics these videos when i do videos on supply count statistics are not necessarily the most popular so i'm just going to go put it at the end of this video in case anyone is interested if you look if you break this down so we're going to look at the the number of the so the total amount of supply held by addresses with with certain amounts of bitcoin okay so if you were to look at the total supply
+
+[17:54] held by addresses with, say, between 0.1 to 1 Bitcoin, it's been going up, okay? If you look at between 1 to 10 Bitcoin, it's been going up, right? And actually, this FTX collapse, it went up quite a lot. The 10 to 100 Bitcoin is steadily going up, very, very slightly right now, not a whole lot. If you get further up into, you know, potential whale territory,
+
+[18:21] i mean this is a hundred to a thousand i don't really know where you want to distinguish it from it's more or less flat like it has it has increased a little bit but it's more or less flat right now not a huge a huge change a thousand to ten thousand bitcoin is certainly well territory this one's kind of interesting because you can see that it's actually going down um just something to think about normally when when it's going down like this
+
+[18:51] it's going down like into a mania phase right like so the whales will offload some of their bitcoin into the mania phase is the idea right you can see that occurred over here at the tail end of 2013. you can see that um over here as well in 2017 it was going down into that mania phase and then it just went sideways during the bear market and then up a lot at this collapse and then
+
+[19:17] up into this bull market but then down into the mania phase as the whales offloaded their Bitcoin um and then ever since then it's actually just been trending down so it hasn't really leveled off just yet once it does level off it that would probably be a more positive sign um
+
+[19:34] But it hasn't leveled off just yet. And you could also look at this another way. I mean, one reason that the supply might be going down held by addresses with between 1 to 10K is they could simply be spreading their Bitcoin around at various wallets, various addresses. Maybe they don't want to have all the Bitcoin in one single address. And so they spread it around. And that could be a reason why it's falling. But then another reason it could be falling is just because liquidity is being cut off.
+
+[19:57] And not necessarily just from the cryptoverse, but in general with tighter monetary policy, it's going to make it harder and harder for new entities to just swoop in and buy up tons of Bitcoin if cash really isn't as cheap as it used to be. And that's another way to, of course, consider it. And if you continue on, it gets a little bit less interesting. So here's between 10,000 and 100,000 Bitcoin. This one has actually been going up recently, but you can also see that it was...
+
+[20:26] This one's not as informative because, I mean, here you can see that it was going up throughout the last half of the bear market and then the early stages of the bull market, and then it started to go down. But then it also went down like crazy during this capitulation back in December of 2018, which is kind of interesting. So it's just more or less just been on a steady uptrend since the peak.
+
+[20:47] Right. Steady uptrends since the peak. And note that when you're getting into addresses this size, it could also be, you know, these exchange addresses that are that are holding Bitcoin rather than, you know, individual entities. And here it is for between one hundred thousand to a million Bitcoin. I mean, it's kind of all over the place. Right. Hard to hard to really make heads or tails, I think, of what's going on here.
+
+[21:12] But in general, when it's going up, like when it's at high levels, the price tends to be lower. It's like here and then here and then theoretically here. So normally when it comes up to these levels, it's more indicative of a recovery year, where the price of Bitcoin just sort of chops around for a while, just like it did in 2015.
+
+## [21:48] Concluding thoughts
+
+[21:40] And like it did in 2019 and likely what it's just going to simply do in 2023. So hopefully this is useful to you guys. Just an update on the whale watching series. Someone had requested it earlier during the NFA live stream over on Rob's channel on Digital Asset News. And I said, all right, well, the next video will be on whale watching since it has been a while since we discussed it.
+
+[22:04] and um and there you have it so we will try to do another update on this probably in a few months see what the whales are doing are they uh are they optimistic are they pessimistic or where do they um where do they stand thank you guys for tuning in make sure you subscribe give the video a thumbs up remember we do have the sale on into the cryptoverse premium at into the cryptoverse.com link to that is in the description below i'll see you guys next time bye

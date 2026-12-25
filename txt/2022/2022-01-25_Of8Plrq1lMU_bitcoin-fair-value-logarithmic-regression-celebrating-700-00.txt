@@ -1,0 +1,110 @@
+---
+video_id: Of8Plrq1lMU
+title: "Bitcoin Fair Value Logarithmic Regression (Celebrating 700,000 Subscribers!)"
+date: 2022-01-25
+url: https://www.youtube.com/watch?v=Of8Plrq1lMU
+duration_s: 987
+words: 2913
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:55 Thank You"
+  - "02:30 Bitcoin Fair Value"
+  - "04:40 Bitcoin Fair Value Extension"
+  - "07:35 Bitcoin to 100k"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoiverse.
+
+[00:04] Today, we're going to talk about Bitcoin, and we're going to further unpack the idea of a fair value for Bitcoin using logarithmic regression fit to all data. We did talk about this yesterday, but I only briefly spoke about it. I want to use this metric to fully understand what's going on, to explain more so why we always said 100k would not be achieved in 2021, but that it still could easily happen later this year.
+
+[00:33] or in 2023, basically without having to wait until the next halving. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel, which you can find a link to in the description below. Also, I would like to thank everyone for subscribing here and getting this channel to 700.
+
+## [00:55] Thank You
+
+[00:55] thousand subscribers. It is pretty crazy to think about how far this channel has come in a relatively short period of time. But thank you so much for subscribing. I like to use this opportunity to just show off the trends and the views and kind of seeing where we are. Obviously, a lot more interest has come in recently since the price of Bitcoin has become a bit more volatile.
+
+[01:20] Obviously, you guys are watching a bit more of this channel when Bitcoin has been at a downtrend than you have basically since May. And then furthermore, I would also like to say that you can see, because you should always hold me accountable here, that the fair value of my AdSense revenue is still holding resistance at zero dollars and zero cents. Or if you want to be optimistic about it, we could say it's holding support.
+
+[01:47] zero dollars and zero cents so do remind i will remind you that we do not we do not run adsense on this channel we do not have affiliate links i have no paid promotions here i understand that not everyone agrees with the type of analysis that i do but again you know i'm i'm putting all this information out for for free it's just for fun and and this youtube channel you can see is is not being monetized
+
+[02:15] Okay, we are not monetizing this YouTube channel. And it's basically just to show Bitcoin from a data-centric point of view and leave it at that. It does not need to be any more complicated than that. Okay, so with that said, I want to go back and talk about the fair value of Bitcoin and why calling something the fair value could be misinterpreted.
+
+## [02:30] Bitcoin Fair Value
+
+[02:43] Now in markets, when you think about the fair value, it's basically just whatever someone's willing to pay for it. So for instance, back in April when Bitcoin was trading for $64K, you could argue that was the fair value of Bitcoin at the time. So the definition of the fair value is not meaning to replace the definition of what a willing investor is okay paying for an asset at the time.
+
+[03:07] It's more so to help people take a step back and recognize that Bitcoin goes through phases of undervaluation and overvaluation, and it does it repeatedly. And it's easy for us to lose sight of what the fair value is in terms of...
+
+[03:25] this logarithmic regression curve, because when we're above it, everyone just wants to think that we're going to keep on going forever without any consequential pullbacks. Even in the middle of 2013, we had a major pullback to the bottom of the fair value logarithmic regression curve before going on another run. And in 2017, when we went to 20K, you can see that, I mean, a lot of people back then thought we were just going to keep on going. But Bitcoin has a way of
+
+[03:51] humbling us and reminding us that it will not go up forever. There will be nasty corrections along the way, and you do need to be prepared for it. Now, one of the reasons, if you guys remember, since 2019, I have said, I don't think Bitcoin is going to go to 100K in 2021. It just always seemed highly unlikely. And this is what we said for the entirety of the year. Even when Bitcoin was trading for 64K, I said that it's very unlikely going to go to 100,000.
+
+[04:19] in 2021, which furthermore made it even more ridiculous for the $300,000 predictions in 2021. But one of the reasons why you can sort of intuitively see why a $300,000 Bitcoin in 2021 or even a $100,000 Bitcoin in 2021 was unlikely. If you take the extension from the fair value, you'll note that during the first mania phase that we had, the extension from the fair value was approximately 1000%.
+
+## [04:40] Bitcoin Fair Value Extension
+
+[04:49] In 2013, we had two major extensions from the fair value. The first one going up a more modest 300%, and then the second one going up closer to, if I actually take it from the fair value here, the center of the line, the center of the regression band, about 700 or 800%. Furthermore, if you go to 2017, you can see that the extension from the fair value was approximately 400%.
+
+[05:19] Okay, now a 400% extension from the fair value is a 5x. And you can see the fair value in 2017 was approximately $4,000 by the end of the year. And so for us to have a 400% extension from the fair value, that represents a $20,000 Bitcoin, which is what we saw. So far in 2021, we saw at the local top of 64k, all we saw was about 150% extension from the fair value.
+
+[05:48] Okay, about 150%. And one of the reasons I said back then that a 100k Bitcoin is unlikely in 2021 is because you would be looking at an extension of approximately 300, over 300%, which isn't that far off from what we already saw back in 2017. And if history is any indication, you would expect it to diminish by more than just a 100% move or an extra 100%. Now, with that said,
+
+[06:17] One of the things that people are naturally wondering about is, you know, where do I stand on Bitcoin going to 100K since we haven't gone there yet? I've said all along, right? My thoughts on 100 to 200K Bitcoin have not changed. Since 2019, I've said, look, the earliest I think Bitcoin will get to 100K is late 2022. It could also be in 2023. But the key thing...
+
+[06:45] is that it should happen before the next happen. That's what I think. Again, could it be proven wrong? Could easily be proven wrong, right? I've been wrong about plenty of things. I saw the, you know, to just be clear, I'm not just saying that. I mean, I saw this dip coming. I mean, we said that this summer lull is coming. We're going to have a three to six month drop in the market. I saw I was very...
+
+[07:08] very much thinking we were going to see a September drop because September is usually a really bad month for Bitcoin. So he said that ahead of time. This one, I was not expecting. Okay, I'll be completely honest. I was not expecting it. It is certainly possible for me to miss things. And I don't want to give the impression that I'm always right because I clearly know that I'm not. Okay, I clearly know that I'm not. But with that said, where is the fair value today?
+
+## [07:35] Bitcoin to 100k
+
+[07:35] So I want to unpack this. The fair value right now, according to this fit, is approximately $33,000. And the more in time that we go, the easier it should be for Bitcoin to attain a $100,000 valuation. If we were to just sort of extend this logarithmic regression curve out,
+
+[07:57] let's say until the end of 2023, the fair value by the end of 2023 is going to be over $50,000. So in order for Bitcoin to get to 100K, all it has to do is go 2X the fair value, which doesn't really seem like that tall of an order to do sometime by late 2022, where the fair value would be closer to $44,000, or sometime in 2023, where we're talking about a fair value of potentially over $50,000. So with that in mind,
+
+[08:27] I'll remind you again why a move to 300k or even a 100k Bitcoin last year was always highly unlikely. It's just in order to have seen something like that, you would have needed to see an extension from the fair value to get to a 300k Bitcoin last year of about a thousand percent. But my friends, we haven't seen a thousand percent extension from the fair value.
+
+[08:49] since since 2011 and we would expect that these these major these major moves here to ultimately diminish in how spectacular they are do note okay this is something i think a lot of people miss i'm not saying that bitcoin has to go below the fair value now the fair value band ranges now from 27k up to 40k okay so the best case scenario is we bounce out of the fair value band somewhere
+
+[09:18] And then we go put in a new all-time high. That would be the best case scenario. But as I always say, you need to plan for all scenarios. Look, no one here knows what's going to happen in the short term. No one knows what's going to happen in the long term either. No one.
+
+[09:35] knows what is going to happen. And I will remind you that all of the bears that are now calling for a 10K Bitcoin, they were also calling for it back in May, and then they were all proven wrong. And of course, again, if you remain perma bear, then eventually you will be right. And there's, I mean, of course, you're going to take the clout for that. But think about the fact that you can scream it's going to go to 10K forever, and then you're going to cash in that credit the minute it drops.
+
+[10:05] Bears will have their day in the sun. They always do. And as I say, I am sometimes bearish on Bitcoin myself. Back in April, I was bearish. I was very bearish back in April. And it was not a fun place to be in because basically, you go from the guy that was very bullish over here and everyone loved to hear all the bullish news to being over here and warning people that we were too far extended.
+
+[10:30] and that we would not go to, you know, to several hundred thousand dollars in 2021, you sort of become the bad guy because you no longer see the vision of sort of a model that would support Bitcoin just going to 300K, something like this, when there's nothing out of any of the prior data to suggest that that would have happened. OK, so with all that in mind.
+
+[10:55] I would like to deal a little bit of hopium before a lot of people have already deterministically...
+
+[11:03] resigned themselves to bitcoin going back down here for a year i would like to point out at least uh that in 20 in 2013 bitcoin did have a full retracement to the bottom of the fair value logarithmic regression trend line and for us to get to the bottom of it it would be going back to 27 000 so the fair value is 33k the bottom of the of the regression band which is again it's more or less just arbitrary but the bottom of it
+
+[11:28] is about 27k and note that we did have a full retracement in 2013 to the bottom of the regression band before it before ultimately trending higher so with that in mind what i think people should do
+
+[11:41] is is to not act deterministically about anything but if anything you're going to act deterministic on it should be that bitcoin trends up with time i'm not going to sugarcoat it and tell you that bitcoin has to go up right now because it doesn't it could easily go down further and and spend some time there before going higher we we have to admit that we understand that but if you're here for the long haul then
+
+[12:07] The best case scenario is bouncing out of the regression band, the fair value regression band, and putting in new highs sometime in late 2022, or sorry, going to a peak in late 2022 or in 2023. This would be the best case scenario. And this is the scenario that we've outlined since 2019 on this channel.
+
+[12:26] The worst case scenario would actually be the best buying opportunity. So if you think about it a different way, the worst case scenario would lead you to the best opportunity you would ever get on Bitcoin. And that would be going back below the fair value, the logarithmic regression band fair value curve. If we come back down here, I understand that a lot of people would be very upset.
+
+[12:50] But you need to plan for all possible scenarios. And what I'm hoping for is I'm hoping that we hold the line over here and we ultimately can bounce out of this mess and go put in new highs. That's what I'm hoping for. But with that said, I'm also planning.
+
+[13:09] for the worst. And what that means is having buys set up at lower prices in the event that Bitcoin drops below the fair value logarithmic regression curve. Okay, so I do want to be clear that there's a difference between what one can hope happens and also planning for all possible scenarios. We can all make predictions on what's going to happen. But again, as I've said before,
+
+[13:32] no one knows what's going to happen so so when you see someone super convinced about they're telling you exactly what's going to happen just remember they don't know no one knows i've been in this market long enough to know that really no one knows what's going to happen furthermore one of the interesting things is that um you know to just sprinkle a little bit more hopium
+
+[13:52] on is to is to remind people that you know it basically took bitcoin until this drop here for people to admit that we were in some type of a bear market and for me i would argue that we are in in a bear market right now but that i don't think that bear market is going to last for another year okay so
+
+[14:12] i mean it could anything's possible but i don't think the bear market would last for another year i think it's more than likely that whatever whatever the bottom is i i think we'll find sooner rather than later probably within the first half of this year if we haven't already found it um but that if we if we if we do come back down um
+
+[14:31] or sorry, because everyone now seems to be in agreement that it is, you know, that the market is bearish. Normally, it takes until the very end of the downtrend for people to actually start admitting that the market is bearish. So seeing a lot of people admit that today is at least somewhat encouraging because it took until this final drop over here in 2018 for people to actually admit that the market was actually bearish. I think a lot of people, even when it was at 6K,
+
+[15:00] I'm not going to, I mean, even myself, right? To be completely honest, even myself, we were all hoping it would do something like this, you know, and come up and put in new highs sooner rather than later. But in fact, we had to dump below the fair value line, spend a little bit of time there, come back up to the top of it, spend a little bit more time again down here, and then we were off to the races. So best case scenario, we bounce out of here and we put in new all-time highs. Worst case scenario, we come back down here and we probably wouldn't spend very long there.
+
+[15:29] And then we hopefully can get back off to the races. If that happens, while it would be the worst case scenario in terms of your probably immediate portfolio valuation, it would be the best buying opportunity on Bitcoin that I think.
+
+[15:41] you're ever going to get if you guys like the content make sure you subscribe to the channel give the video a thumbs up we also do have the premium list at into the cryptoverse.com and thank you for for helping this channel get to 700 000 subscribers it certainly is encouraging to see that there are 700 000 people that find this this information useful remember with crypto be patient just plan for the worst at all times and be happy
+
+[16:08] when you are pleasantly surprised. What I have found is that if you plan for the worst, the worst does sometimes happen. But more often, I'm actually pleasantly surprised because more often, Bitcoin trends up with time. Thank you guys for tuning in. Subscribe and I'll see you next time. Bye.

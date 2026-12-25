@@ -1,0 +1,143 @@
+---
+video_id: UokvHHmx_Po
+title: "Bitcoin: Risk Analysis and Predictions"
+date: 2020-07-01
+url: https://www.youtube.com/watch?v=UokvHHmx_Po
+duration_s: 1287
+words: 4519
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 <Untitled Chapter 1>"
+  - "00:31 BTC price chart color coded"
+  - "03:14 BTC price chart against risk metrics"
+  - "04:25 Sell region vs buy region"
+  - "09:44 Static Dollar Cost Average"
+  - "11:17 Dynamic Dollar Cost Average"
+  - "16:45 \"\"No-buy/sell\"\" grey region"
+  - "18:03 Conservative approach"
+  - "18:55 Short term capital gains tax"
+  - "20:05 Premium list"
+---
+
+## [00:00] <Untitled Chapter 1>
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and we're going to be looking at risk management using the risk metric so if you guys like the content please go ahead and subscribe to the channel give the video a thumbs up and also let me know what you guys think about the video in the comment section below
+
+[00:16] we also have a telegram channel that you can check out if you want to discuss these charts as well as my my website if you want to join the premium list so let's go ahead and jump in so if you follow the channel you know that we we've been talking about this risk metric for you know quite a while now and i just wanted to give everyone an update for those who are unfamiliar with the risk metric we're what we're doing here is we're just plotting the price of bitcoin versus time
+
+## [00:31] BTC price chart color coded
+
+[00:40] okay note that the y-axis here is a logarithmic scale so each move up from major tick to major tick is 10x okay it's also color coded by the risk level and the risk level goes from zero to one if it's dark blue it means the risk level is historically low if it's dark red then it means it's historically high now the equation for this is is not based anything other than just you know price time volatility
+
+[01:08] I don't actually publish the equation. It's something that I just keep to myself. But if you want to follow along, you can certainly continue to watch these videos to see where the risk level is. So one of the things you notice is that during the accumulation phases before a speculative bubble top, we always get into this darker blue region at some point. You can see back in 2010, we were in this region early on, and then we came up to our speculative bubble peak.
+
+[01:35] which correspond to a risk level of above 0.8 or so. We came back down into our new accumulation region. We came up into our new speculative bubble peak, and this was the cycle where we actually had two peaks, and it actually predicted both. I mean, or I shouldn't say predicted both, but once we were in that speculative bubble regime, it was signaling that, okay, the risk now is extremely high.
+
+[01:58] um you know it might be worth considering to to you know dca on yourselves now again this is not financial advice this is just a metric that i made and i use um going into the next cycle we saw another i know another an accumulation phase here before ultimately going parabolic and it took a longer period of time as we as we talk about significantly on the channel and the idea of linking cycles we had our last peak in 2017
+
+[02:24] where it also flashed in the 0.9 to 1 risk regime. It has since come down, and then it finally dropped down into that lower blue region, the ultimate bi-region. And we even revisited this over here, you know, a little bit later. Now, this only shows the drop down to, you know, around, so this is 1,000, 2, 3, 4. So if you were to go over 2, 3, 4, I mean, this doesn't even show the absolute bottom.
+
+[02:51] because it's daily data, not minute data. So the absolute bottom would have been a little bit lower down here when we went to $3,800. But still, I mean, you can see that it does a decent job of trying to identify, okay, these are the times where it's historically better to sell, and these are the times where it's historically better to buy. Now, continuing on in this fashion, we've removed the color from the price so that you can just quantify it on the secondary.
+
+## [03:14] BTC price chart against risk metrics
+
+[03:20] a y-axis so you can see the risk goes from zero to one and this orange line here is the risk so you can see you know it how it like what it does at each peak and the nice thing about it okay is it's not a lagging indicator the way i have it it actually tells you you know it it sort of front runs it in a sense it tells you right when the peak is occurring um so that you know okay historically speaking we only spend you know only a short period of time above a risk level of 0.8 and 0.9
+
+[03:50] if you're if you're continuing to hold thinking that we're just going to go to a million dollars you might want to you might want to question your resolve on that because that's certainly not what the data suggests um so i want you to take that into consideration this this risk metric does take into account the fact that we are experiencing lengthening cycles okay and it takes into account diminishing macro level volatility so it assumes that
+
+[04:14] the the volatility over the macro scale which we've proven time and time again on the channel is reducing okay so those are the two things you know you need to you need to understand um about this model so if we were to just look at the time spent this way you know below say a risk of 0.2 you can see that it's actually not that often when we're below this level
+
+## [04:25] Sell region vs buy region
+
+[04:34] In the recent drop, we dropped down to a little bit above 0.2, but had I put on here the price at $3,800 and the corresponding risk level, for those who have followed in the past, you'll know that the risk level at 3,800 was 0.12. So it was actually right down here, similar to where the risk level was here. Now the risk level changes dynamically through time, not historically, like these values aren't set to change, but in the future, you know, the risk level right now is 0.4 or around 0.395.
+
+[05:04] in a year the risk could still be 0.395 but the price of bitcoin could be you know 13 000 so the risk level it takes into account more about a slowly maturing asset it's okay the risk level is still relatively low but if you go into a speculative bubble parabolically then the risk level is going to shoot up now in the same manner if you look to see the times that we were above 0.8
+
+[05:27] it's also relatively short-lived i mean it hasn't happened very often when we are above 0.8 you can see we only spent a few days in that risk regime okay so this is this is the the key indicator that we're hoping to use for this next cycle to say okay you know what despite the fact that my
+
+[05:45] my um my greed is getting the better of me and i and i see bitcoin at like you know a hundred thousand dollars the year's like 2023 or something i'm not just going to assume that it has to go to 500 000 i'm going to say you know wait a second i've lived through this before i don't you know i don't want what happened last time or what happened the time before to happen to me again therefore i'm actually going to take profits this time to give me and my family a better life this is the idea you know i i can honestly tell you i've never regretted
+
+[06:14] dca-ing my cells okay i've never regretted it but what i have regretted is not selling so when i first got into the market a long time ago you know you kind of experience it you know you kind of experience your first bubble and then you recognize you know you recognize what's what um
+
+[06:28] And you learn from your mistakes and you either learn from your mistakes and become the smart money or you just continue to be the dumb money every single cycle. You buy, you know, you buy the peak in 2013 and then you FOMO in back over here and then you think it's going to go up and up and up and then it doesn't. And then once again, you're proven to be the dumb money. The idea is when the market is boring like it is right now, despite the fact that we could go up and down several K, you know, I mean, what's a few K among friends, guys? We're talking about a theoretical move of Bitcoin.
+
+[06:57] So, you know, to six figures, hopefully in a few years. So a few K now, while I understand it can indicate, you know, it can drastically change your ROI at the end of the day, you have to forgive yourself for not knowing what the price of Bitcoin is going to do in the short term. After all, I think the short term behavior is largely irrational. And it's more of like random walk, like brownie motion type thing, rather than like that's something you can realistically predict. So it's better to have a plan than not to have a plan. If you look, if you draw.
+
+[07:27] know these patterns from bottom to top of the risk metric you can see that each each concave down pattern you know you can see it's being stretched and stretched so this first one was here i mean obviously on this one we only have the the second half of it because bitcoin didn't exist all the way back then and we don't have reliable price data for it anyways um and then you can see here you know the
+
+[07:49] This was our first concave or concave up pattern. Our second one, I mean, I guess we also have concave down patterns. It depends on if you're looking from bottom to peak or peak to bottom. But these concave up patterns, you can see that this one is number one. This one is getting stretched as number two. And I'm projecting that this one will continue to get stretched as number three and that we'll see a peak sometime out in 2023, plus or minus six or eight months. I don't contend to know when the peak will happen, but I do think that there's a likely chance that we'll see a peak sometime out in that timeframe.
+
+[08:18] I don't think the chances we see a peak in 2021 are so low. I don't even think it's worth even talking about much more. So the idea is, well, if we can use this metric to account for diminishing returns in LinkedIn cycles, then despite the fact that from bottom to peak will be less of a return on your investment from the last cycle, the idea is the risk metric accounts for that. So you don't have to. This is the whole idea.
+
+[08:46] now if we are able to get up to a risk level of 0.9 to 1 you have to recognize that it's likely going to be short-lived at the same time what happens if we don't make it to a risk level of say 0.95 do you want to not sell at this point on the hopes that we make it up to here this is not a good strategy in my in my eyes you know this is not financial advice but what you should do is have a plan on how you're going to buy and how you're going to sell so
+
+[09:11] I just drew a random line to kind of give you an idea of what could happen over the next several years in terms of the risk metric, which would continue this pattern that you see right here on this chart. Now, how do you use this to your advantage? Do you only sell when the risk gets to 0.9? Do you sell at other timeframes? Well, I'll tell you what I do. I buy when the risk is between 0 and 0.5, and I sell when the risk is between 0.5 and 1.
+
+## [09:44] Static Dollar Cost Average
+
+[09:38] okay now you might be wondering well how do i buy how do i sell well there's a lot of different ways you can do it if you follow the channel for a while you'll know you know the two main strategies that most people follow or the main strategy that most people follow is um uh just statically dcaing your way into the market and then
+
+[09:55] potentially statically dcaing your way out so this means you know you you you just continue to buy you know maybe you're putting in say 500 a month or you're putting in two thousand dollars a month whatever it may be and you're just doing that every month or every week and you're just continuing to stay on that track you don't care what the price of bitcoin does and this is a fine strategy there's nothing wrong with that in the same manner you could sell 20 at each risk level and you may say well ben why would i want to sell at 0.5 or 0.6 when
+
+[10:25] theoretically it's going to go to 0.9 well first of all remember no one knows what's going to happen okay no one knows what is going to happen if you went into the last mini bubble that we had in 2019 with that idea you would not have taken profits between 0.5 and you know over 0.6 whereas hindsight you know you probably wish that you would have because you can see that we came back down there is a chance a non-negligible chance that we come back up into this level and then come back down
+
+[10:53] okay so this is this is ultimately the idea we don't know what's going to happen therefore we take profits when we can because it ensures that you're continuing to you know to make money on your investments you can reallocate that money somewhere else you could put it into ethereum you could put it into a different asset class the idea is that you're you're continuing to make money and you're not just um putting your money in and never taking never seeing an actual return on that on that investment what i do however is i dynamically dca so what i do
+
+## [11:17] Dynamic Dollar Cost Average
+
+[11:22] if you're not familiar with the strategy is when we're in this risk level up here i buy x so imagine x let's just say i'm doing just as an example let's say i'm doing a thousand bucks a month okay let's say this is what i do then when the risk is between 0.4 and 0.5 i don't actually do a thousand i don't actually do a thousand bucks a month what i do is i i take an x value so i figure out what x is going to be so let's say that my x is
+
+[11:50] it's 500 because because i i normally would want to do a thousand dollars a month but i want to leave myself room to put in more money some months when the risk is lower so i say okay you know what my x is 500 so if the risk is between 0.4 and 0.5 i'm going to put in 500 that month if the risk is between 0.3 and 0.4 i'm going to put in 2x or a thousand dollars that month if it's between 0.3 and 0.2 and 0.3 3x i'd be putting in fifteen hundred dollars that month
+
+[12:20] The amount of time we spend at these levels down here is few and far between. And this is the reason you always should have, at least for me, I always have capital on the sideline so that I can take advantage of a move to the downside. Because when we go down to these levels, we don't spend very long there. This is when all the dumb money is capitulating, but the smart money is not. This is when the smart money recognizes an opportunity when they see one and they take advantage of it. And this is why I say,
+
+[12:46] You know, I don't know if we're going to return to this risk level during this market cycle or not, but you must always be ready for it. As they say, you know, that quote, you know, you don't seek out the 200 week moving average, but you must always be ready for it. Now, if we were to continue this, then to give you an example, let's say you've accumulated all your Bitcoin and now the risk level enters 0.5 and you're wondering, well, how should I sell?
+
+[13:12] well instead of doing 20 at each level what i do is i dynamically dca my cells and i do it based on this linear a linear model so just y plus 2y plus 3y plus 4y plus 5y equals the total number of bitcoin i have so if i have say um you know if i solve for this equation then y equals the total number of bitcoin divided by 15. so if you had 10 bitcoin let's say by the time the risk gets above 0.5 let's say you have 10 bitcoin
+
+[13:40] well what you would do is you would figure out what your why is it turns out to be 0.67 Bitcoin and then when the risk gets to this level you sell 0.6 when the risk gets to 0.6 to 0.7 you sell 1.33 Bitcoin when it gets to 0.7 to 0.8 you sell two when it gets to 0.8 to 0.9 you sell point two or you sell 2.67 and when it gets to 0.9 to one you sell 3.33 Bitcoin that way you're continuing to sell more as the price and risk increase but it gives you the opportunity
+
+[14:09] that if you sell let's say you sell two bitcoin between the 0.5 to 0.7 risk level and then it comes back down well then you took profits and you could reinvest and then the next time you calculate your total number of bitcoin when you enter the 0.5 risk regime again maybe you have 16 bitcoin and then you just continue to repeat the cycle you know there's a lot of people that watch this channel that are only interested in cryptocurrency but i can assure you um please give me a little bit of um
+
+[14:36] you know give me give me some wiggle room here there are other asset classes besides crypto i'll say that one more time there are other asset classes besides cryptocurrency so the idea is that you're putting money into crypto when it makes sense to put money into crypto you're not putting money into crypto when bitcoin's up 15x in in six months okay this is this is ridiculous in terms of risk management this is just awful maybe you get lucky and the price goes up in the short term
+
+[15:03] But it's nothing more than gambling. What I would say now is putting money into the market during an accumulation phase is more of an investment. Yes, it's a highly speculative investment, but it's more of an investment. If you're putting in money in the end of 2017 or the end of 2013, this is pure gambling. And I'm sure many of you watching the channel lost a lot of money during this time. So if you apply something that's like quantitative finance backed by data science, you use this model to identify what you're doing in crypto.
+
+[15:32] it reduces the stress okay completely reduces the stress you just follow where the math takes you and you remove the emotions because how often have emotions served you well in this space i'm guessing very few times have emotions worked out to your benefit so this is the point you just you you go based on on on a model it could be my model
+
+[15:53] could be the risk metric, or it could be something that you make. You can make it based on whatever you want. The point is, if you're managing a portfolio of cryptocurrency, whether you're using my model or someone else's, it's important that you have a plan because you need to come up with a plan now when the market isn't moving so that later when it is moving, you can stay the level-headed investor. You're not the person that's FOMOing into the market when it's already at 10x. You're not the person capitulating when it's already down 80%.
+
+[16:22] need to come up with a you know you need to you figure out what your resolve is and just stick to it and the rest is noise like literally the rest is noise so the the outlook for the channel is is looking out to say 2023 plus or minus six to eight months in terms of hopefully seeing a new speculative bubble top this is at least the hope anyways
+
+## [16:45] ""No-buy/sell"" grey region
+
+[16:42] um i do have a lot of other videos that do talk about that now some of you are are don't like this approach you know some of you say you know what i maybe i don't want to buy bitcoin above 0.5 risk but that doesn't mean i want to sell and there are things there are rational things to take into consideration
+
+[16:59] What if you don't want to pay short-term capital gains taxes? So let's say the risk gets to 0.5 and you just bought last week. You don't want to sell some of your Bitcoin because maybe you have to pay short-term capital gains and you have no interest in doing that. Well, what you can do is you can create like a gray region in a sense. And basically during this region, you just don't buy or sell. So you say, you know what? The risk level of Bitcoin, it's a little bit too high for my taste. You know, back when it was say like...
+
+[17:27] you know, 14K back in 2019. Instead, I'm going to put money into Ethereum, or I'm going to put money into a mutual fund, or I'm maybe going to put money into real estate, or precious metals, or commodities, whatever it may be, bonds. You just look at the risk, you say, yeah, it's a little bit too high for my taste. With that in mind, I'm not going to put Bitcoin into the market this month. So you could do that. And you could come up with, say, this is my gray region where I'm not going to be purchasing Bitcoin. And if we get up to this level,
+
+## [18:03] Conservative approach
+
+[17:57] then I'll sell. So this is the idea. Now you can see this is a gray region here. Another option is if you're more conservative, you don't even like to buy up at these levels. All you ever do is you just put the bulk of your money in when the risk is between zero to 0.3. So basically at the bottoms of our bear markets, and then you just ride the wave.
+
+[18:18] this is all you do and then you don't sell you don't really care what bitcoin does in here it's it's just noise it's not the it's not the dumb money capitulating at the bottom it's not the smart money selling at the top it's just noise so what you do is you just you buy in this region and then you sell when it gets to this region so
+
+[18:36] Again, this is ultimately the projection I see. I see it ultimately getting back up to a risk level of hopefully above 0.8 sometime maybe in 2023 or so. But remember, I don't know exactly where it's going to go. So this is why to just have a plan and stick to it. This, now that I have you thinking about taxes, maybe you're thinking, well, you know what? What if I want to avoid short-term capital gains taxes? Well, first of all,
+
+## [18:55] Short term capital gains tax
+
+[19:01] do you believe in linkedin cycles if you think that bitcoin is going to peak at the end of 2021 which i don't think there's a snowball's chance of happening then you know can like buying bitcoin now um you know you're still not going to have to pay short-term capital gains if you sell at the end of 2021 but if you're buying and say
+
+[19:20] the fourth quarter of 2020 or that let's say you're buying in like the second quarter of 2021 and then you're selling two months later then you are going to have to pay short-term capital gains now if you're doing that and the price of bitcoin goes up 10x and that's obviously a good problem to have paying short-term capital gains on something where your opposite significant amount is a good problem to have but let's say you prescribed a linkedin cycle theory well if you do then you know you might want to consider that putting money in after say 2021 or maybe early 2022
+
+[19:49] um would make sense in the idea that okay well if we're going to see a peak in in a couple in the year or two after that but i don't want to continue putting money in in the short term so that i can only pay long-term capital gains and obviously this depends on what country you're living in so i'm not going to dwell on it too much longer i hope this has been informative if you want you can check out my premium content and you can check out a dashboard that has the live risk level for bitcoin for ethereum for cardano and for litecoin
+
+## [20:05] Premium list
+
+[20:18] on my on you can you can find that on my premium list so go to intothecryptoverse.com you can sign up monthly you can sign up for six or twelve months with crypto and get a discount and if you do you'll get access to a dashboard that has the the live risk levels of these coins and you'll get access to a weekly premium video and a weekly premium report and i can assure you i'm not just fluffing these reports up with emotions and stuff like that
+
+[20:44] Every single week, we have a different topic that's normally requested by the people in that group. And then I cover that topic. This last week, we went over modern portfolio theory and applying it to Bitcoin, Ethereum, and a few other coins and identifying based on historical returns, what is the best portfolio that maximizes your Sharpe ratio, which is your expected returns over your volatility or risk.
+
+[21:10] So I hope to see you guys there. If you sign up, you'll get an email, so I'll see you in your inbox. Other than that, please subscribe to the channel, turn your notifications on, give the video a thumbs up, let me know about what you think about the video in the comment section below, and I'll see you guys next time. Bye.

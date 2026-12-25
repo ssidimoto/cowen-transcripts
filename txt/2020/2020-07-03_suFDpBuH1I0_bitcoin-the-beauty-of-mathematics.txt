@@ -1,0 +1,134 @@
+---
+video_id: suFDpBuH1I0
+title: "Bitcoin: The beauty of mathematics"
+date: 2020-07-03
+url: https://www.youtube.com/watch?v=suFDpBuH1I0
+duration_s: 1148
+words: 3612
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 <Untitled Chapter 1>"
+  - "00:17 The hidden mathematics around us"
+  - "01:34 Crypto Marketcap & Trendline chart"
+  - "03:57 Time taken to reach previous ATH"
+  - "05:18 BTC price prediction"
+  - "05:50 Youtube Influencers"
+  - "10:19 Fair valuation vs Trendline chart"
+  - "12:25 Over-valuation projection"
+  - "17:03 Marketcap prediction"
+---
+
+## [00:00] <Untitled Chapter 1>
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to be talking about bitcoin and cryptocurrency and the beauty of mathematics behind it so if you guys like the content please go ahead and subscribe to the channel give the video a thumbs up and also check out the telegram channel in the description below so what we're going to talk about is the logarithmic regression
+
+## [00:17] The hidden mathematics around us
+
+[00:21] of bitcoin and the rest of the cryptocurrency market cap and we're going to be looking at the mathematics that's kind of hidden there and i've talked about it some on the channel before but i want to unwrap this for you guys even further now you can find you can find mathematics in in nature all the time i mean you just look around you there's there's math everywhere it's just it seems to be part of nature if you look around you know you'll find fibonacci spirals and pine cones and plants
+
+[00:48] You'll find hexagons in beehives. In addition, you'll find fractals in ferns, just like you'll find fractals, you know, in your brain and the neurons in your brain. And then you'll find concentric circles in trees. You know, these are things that you see around you. And there's math everywhere involved in this.
+
+[01:08] You know, I started off in my career really being fascinated by space, and I still am. And there's even fractals there. I mean, there's a Fibonacci spiral that makes up our Milky Way galaxy. You know, planets, they don't orbit in exactly concentric circles. Obviously, the orbits are elliptical. But these things are just fascinating that math tends to show up in places where you would least expect them.
+
+## [01:34] Crypto Marketcap & Trendline chart
+
+[01:34] So in the cryptocurrency regression line, this is our fair valuation fit to the cryptocurrency market cap. And I've updated it to be July 2nd, so it's updated through today. The current market cap of all cryptocurrencies is around $261 billion. Our fair value trend line says that our fair value is at $442 billion.
+
+[02:00] According to this, we're undervalued right now by 41%. Is this something that's new? No, it's not. We've been in this situation before. We were in it during the first cycle. We were in it during the second cycle, years of undervaluation. And now we're in it in our third cycle. Now, if you draw a line from the peak to the fair valuation line, so just draw that line from the peak to the fair valuation, you draw it for the first cycle.
+
+[02:30] and the second and a projected one for the third you can see the time to get to our fair valuation is getting longer and this is where you know this is the the the you know this is where a lot of the lengthening cycle theory comes into play now if you draw from peak to peak and peak to peak and peak to peak again you get the idea you can see that we are seeing diminishing returns over time
+
+[02:54] I've made them solid lines so that you could more easily distinguish between them. Now, what we're going to do is we're going to extend these. But before I do, if you take a look at where the prior all-time high meets the fair valuation line, you can see that every single time, the price has been under it. So here, the price was under it, and we did not pass the fair valuation until about three months later or so.
+
+[03:24] During the second cycle, we kind of came up to it, but ultimately the can was kicked down the road and it took another, you know, after getting from the prior all-time high to get to the fair valuation to then when we finally passed it, you know, took maybe, you know, more than half a year or so. And then again, where we currently are, if you take a line out from the last market cycle peak,
+
+## [03:57] Time taken to reach previous ATH
+
+[03:49] and draw it all the way out to our fair evaluation you can see that we would get there sometime in the middle of 2021 so if you extend these out to just say well this is where we actually cross the price i'm just i'm extending these yellow lines out to show where we where the price crossed our previous all-time high you can see a nice pattern emerging you know the cycles are getting longer we don't exactly know the relationship yet
+
+[04:17] um mainly because we've only we only really have two previous cycles to look at but we can see that a relationship is forming and after this next cycle we'll have a better idea of what that relationship is if we were to continue on in this pattern i've i've loosely drawn out you know what might happen the price maybe or the the total cryptocurrency market cap could potentially cross uh you know this prior all-time high um of one trillion or around one trillion you know thereabouts
+
+[04:47] i would say sometime first quarter of 2022 this may be the last quarter of 2022 so sometime in that time frame of 2022 is when i when i could see us potentially crossing through it and if not by 2022 then i think by 2023 for sure and this is again why you know looking at a cycle peak in 2021 really doesn't make a whole lot of sense because it does not the data does not suggest that at all
+
+## [05:18] BTC price prediction
+
+[05:14] And even if you look at market cycle bottoms, that's the case. So if you draw some type of projection, which we're going to get into the math a little bit more in a minute, you know, this is more or less what I would expect. And obviously we could come back up into a more speculative bubble in the short term and come back down just like we did in 2019. We could also come back down to our lower kind of our bottom of our fair value or undervaluation and test that for a while. We don't know.
+
+## [05:50] Youtube Influencers
+
+[05:42] but ultimately speaking you know this is our is our long accumulation phase 2019 2020 and part of 2021. now before we continue and and talk more about about the math in a minute i want to i want to give a shout out so if you i don't know if you guys follow um uh steve from crypto crew university but he gave me a shout out the other day he said you know he was listing
+
+[06:07] uh three crypto youtubers that he wanted to kind of give a shout out to that that he enjoys watching um and i really appreciated that and so you guys know a little bit of history of this channel one of the reasons i started this channel i would say actually one of the main reasons i started this channel was because i used to watch steve back when i was in graduate school and you know that kind of seeing kind of how he you know
+
+[06:30] made him you know he built everything from the ground up he was you know he the success came you know from nothing and he built it up this encouraged me to start my own channel so I actually haven't told anyone that yet uh the only person I have told is is Steve I sent him an email uh just to kind of thank him and let him know that you know this was um
+
+[06:50] He really was influential in me starting my channel because I saw what I could make it into. And also looking at how you can grow a channel in the right way.
+
+[07:04] And one of the things he talked about is mentioning three people that are, you know, really that you find influential that have, you know, positively impacted you. You like their YouTube channel. So I'm going to do that. I'm going to continue the spread of the positivity that he started. And so the first person, obviously, you know, I'm not going to take the cheap way out and mention him, but obviously he would be there.
+
+[07:30] uh i would say another guy uh is are the it's actually two people it's it's the brothers uh who run the altcoin daily channel you know they they gave me a shout out uh you know a few months ago and um in that video i mean it really helped grow my channel because you know they just they decided to to let other people know what i was doing so that meant a lot um so definitely you know definitely check out um steve at crypto crew university check out um altcoin daily
+
+[07:59] I'll link all these in the description below, by the way. And then another guy that was, you know, he probably isn't as aware of how helpful he was, but Crypto Crow. He reached out to me when I had maybe...
+
+[08:13] i don't know like one or two thousand subscribers i really didn't have many subscribers um any and i think he could tell that like i was probably going to have a lot of the same issues that he probably had when he first started his channel so he just kind of you know he invited me into you know onto a telegram chat and we just kind of discussed uh what was going on and he gave me a lot of helpful pointers so i would say you know i would say definitely um
+
+[08:38] uh steve from crypto crew university altcoin daily they really do a good job i think of covering the news which i really don't do um crypto crow you know he really did help me out and i think a lot of people think that we're kind of all against each other and we're all out to get each other but that's really not the case i mean we all want you know we all want each other to succeed um
+
+[08:59] And then the last person, actually, it's not actually a crypto channel. And the reason I'm going to mention this guy is because I'm going to kind of use Steve as my third mention. But the fourth mention is a guy who, you know, he really started following me early on. And he's...
+
+[09:16] He's been really helpful in terms of growing my channel and just thinking about brainstorming different ideas. His name's Alex. He just started a YouTube channel maybe like two or three days ago. I think he has four subscribers. But this guy, he knows his stuff. If you want advice, if you're looking to, say, start your own entrepreneurial journey,
+
+[09:44] He's got a lot of experience in Silicon Valley and startups there. So check him out. I'll link all these guys in the description below so you guys can see it. And yeah, go check them out. Subscribe to their channels and see what kind of content they have to offer. They've all been influential in my life. I would now try to spread it to them. I would encourage them to mention three people that have helped them.
+
+## [10:19] Fair valuation vs Trendline chart
+
+[10:13] and they find you know they found a lot of value in so let's continue on in in the video so this is our is our fair valuation versus our trend line and you might not you might not know what this is but if you just take the percent difference between the price and the regression line this is what you get i've decided by the way that i'm going to do an update on this chart every month so
+
+[10:36] the beginning of the month i'm going to do an update on this chart um that way you guys can expect when it's coming you know if if if you're you don't really want to see the update because not a whole lot's changed and you can skip the video but just know that my plan is to is to roughly do a video on this every month just so we can see where we are just so we can see where we how we're undervalued if we're overvalued are we getting into our speculative bubble phase we're going to be here for the journey
+
+[11:02] So this, again, just shows the percent difference between the price and the valuation line. Note that 100% just corresponds to a fair value. And the reason I did this was so that we could show the negative percent differences, but on a logarithmic scale. So you can see like 40% would mean we're 60% undervalued, if that makes sense.
+
+[11:26] And we've noted that this is our pretty typical, this is the time to get in phase. I mean, this is not financial advice, but just historically speaking, when we're negative 60% undervalued or when we're 40% from our regression line, historically, this is an amazing time to get into the market. Now, if you draw a trend line from peak to peak,
+
+[11:52] um it just happens to correspond to the next peak too and i really you know i'm not a huge fan of drawing trend lines especially on on on some of the lower time frames but i really do find it interesting when we literally just have three peaks and if you just take the percent difference between those lines according to the fair value regression equation i mean they line up very well
+
+## [12:25] Over-valuation projection
+
+[12:12] Um, so I think that's really interesting and also seeing how the bottoms tend to line up fairly well as well, except for in 2013, we were around 40% undervalued rather than making it all the way down to 60% undervalued. Um, and, and so what I want to do here is I want to, you know, this is the projection. Okay. You know, this is our ultimate projection. We don't in the, in the near term, uh, whether, you know, through, throughout the rest of the year, throughout.
+
+[12:38] probably a lot of 2021 we don't really expect there to be a huge move but i would anticipate bitcoin getting to its previous all-time high and sustaining it um within maybe you know 16 to 17 months or so and we've talked about that in other videos on the the primary regression band of bitcoin so i won't cover it here you i'm sure most of you know what i'm talking about
+
+[12:59] And if we were to project this out, obviously there's a decent level of uncertainty there. And that's why I typically say, you know, I think that the most probable time to see another all-time high and paradigm shift in the price of Bitcoin before it comes crashing down would be like...
+
+[13:15] 2023 maybe the second or third i would say like august of 2023 or summer or fourth quarter of 2023 sometime in that frame time frame um but i you know i don't i mean these peaks can can be subject to a lot of different things i i this is why i put a couple tolerances on there just saying okay well maybe it happens the end of 2022 i i really doubt it would happen that early and maybe it even happens in 2024.
+
+[13:38] And again, I know this rubs people the wrong way because we're really flirting with the next having, but the argument for this is that, you know, the theory I would put forth is that, or I guess my hypothesis, I would say, would be that...
+
+[13:53] We know that the macro volatility of Bitcoin is reducing. Annualized volatility is reducing. We know the market's becoming more efficient. If you look at the autocorrelation, so the price of Bitcoin compared to a lagging version of itself, it's becoming less and less like autocorrelated, which means the market is becoming more efficient.
+
+[14:11] We know that the market is becoming more efficient. We know that volatility is reducing. We expect lengthening cycles. We expect diminishing returns. That doesn't mean you can't still make a ton of money. It just means that you need to manage your expectations so that when the peak does come, you're not stuck thinking that Bitcoin is going to go up another 5x when really the data suggested all along that it wasn't. And so if we continue this, if we look over again at this chart, you know, and we overlay it.
+
+[14:39] you get an idea of of how these things are going to overlap so you know we kind of stay undervalued for a while again you know it's possible we see a smaller speculative bubble in the short term never discount that i mean there's always a chance we go to 20k this year and then come straight back down to 10k um and these when these things happen i mean you can take advantage of these moves uh these are really important i think to take advantage of if you can
+
+[15:02] um and if you if you just kind of draw the you know the frequencies here or the it looks like a frequency i mean i'm just drawing from bottom to top you can see that our you know the the frequency here is is certainly expanding and um uh you know we're coming closer into you know we're we're coming closer we're honing in on on just getting closer to our fair evaluation line um which i think eventually we will hone in on and we're gonna you know we won't see these
+
+[15:28] 500% moves and, you know, over the course of a few months, like this will become something of times past. I still think we have, you know, at least a couple more market cycles to go before things really start to level out a bit more. But remember, the market is becoming more efficient, and we recognize this. And it doesn't mean that you need to be sad about it. Knowledge is really useful in markets. It just means that you use that knowledge to your advantage. Now, I think this is really interesting.
+
+[15:57] um because if you if you go back and look at the regression line i've loosely drawn it to be around 10 trillion um and i've often said you know i it could be 8 trillion it could be 12 trillion what's a couple trillion among friends i mean it's not a huge it's not going to be a huge difference at the end of the day um of course granted another 2 trillion in market cap can make another you know
+
+[16:22] 20 000 people millionaires or something but at the end of the day what's a future among friends this is our in our general uh thinking here is that we don't exactly know where it's going to occur but we expect it to be somewhere in this region um and if this does occur you know where am i getting this well if you look if you just plot out these you know peak to peak to peak and if the next peak is say in this in this area over here
+
+## [17:03] Marketcap prediction
+
+[16:49] you can see that it would probably occur around 500 to 600 percent which means that bitcoin and the rest of the cryptocurrency market would be overvalued by around 500 percent in that year from the regression line so that means if the fair valuation of the entire cryptocurrency market cap if you draw it out to say 2023 you can see the fair valuation note this is a logarithmic scale would be somewhere between one and two trillion okay
+
+[17:18] So where does a 500% overvaluation put us? Well, it puts us right around 10 trillion. And I think, you know, the beauty of seeing the mathematics just kind of line up like this so methodically and to say, you know what, we recognize that we all wanted Bitcoin to go to 100k in 2021, but it's not going to happen. I'm bringing this message to you so that you can use it to inform your own decisions.
+
+[17:46] obviously there's a small chance, but I highly doubt something like that would happen. And at the end of the day, when you're comparing, say, this regression line here, or this trend line here, and noting that the next peak would correspond to around a 500% overvaluation, and then look at your regression line,
+
+[18:08] the fair value regression line and see that in 2023 a 500 fair value overvaluation from that primary regression line would put us right back over that dash green line even though we know that macro level volatility is decreasing so we know that we're going to get closer and closer to the green line every market cycle so this one will probably only slightly go above it um and i think that's you know you can you can project this out project that out by noting
+
+[18:37] that we'll probably you know we're probably there's a good chance we're going to be capped at around four to five hundred percent overvaluation in the year maybe 2023 or 2024 and i think you know i think there's some beauty in the mathematics behind that thank you guys for tuning in check out the telegram channel if you if you want to discuss the charts we also have the premium list here at intothecryptoverse.com if you want access to exclusive content um but that'll wrap it up for this video go ahead and subscribe to the channel and i'll see you guys next time
+
+[19:06] Bye.

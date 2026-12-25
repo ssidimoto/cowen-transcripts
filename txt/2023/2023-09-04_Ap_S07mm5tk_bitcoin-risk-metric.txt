@@ -1,0 +1,150 @@
+---
+video_id: Ap_S07mm5tk
+title: "Bitcoin Risk Metric"
+date: 2023-09-04
+url: https://www.youtube.com/watch?v=Ap_S07mm5tk
+duration_s: 1606
+words: 4919
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:00 The Metric"
+  - "04:40 DCA Strategy"
+  - "11:20 Bitcoin Risk"
+  - "13:40 Bitcoin Risk Chart"
+  - "19:00 Social Risk Chart"
+  - "22:50 Summary"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone thanks for jumping back into the cryptiverse today we're going to talk about bitcoin and we're going to talk about the total summary risk which is based on price metrics on chain metrics and social metrics if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the sale on into the cryptiverse premium at intothecryptoverse.com where you can of course find access
+
+[00:24] to the risk metrics that we're going to talk about in this video now the risk metrics for various cryptocurrencies is something we talk about somewhat frequently on this channel but i like to go through it every few months uh specifically the one for bitcoin based on all these different metrics just because i think it's quite useful to understand sort of the overall risk in the market you can see that we have a summary risk a price risk on chain risk and social risk and now the summary risk is just the average of these three
+
+## [01:00] The Metric
+
+[00:52] If we were to go ahead and pull up the summary risk, this is what it looks like. And basically, you should know that it just goes from 0 to 1 as we've normalized this metric. You can see that the constituents of this metric include the Bitcoin risk metric, which is another Bitcoin price-specific risk metric that depends nothing on the social risk or the on-chain risk.
+
+[01:16] We have the total market cap risk, logarithmic regression risk, market cap regression risk of the entire asset class, a corridor that I created, the fear and greed index, the MBRVZ score, the pure multiple, the MBRV score, the minor cap to thermal cap ratio, transaction fees, market cap to thermal cap ratio, terminal price, and then YouTube subs, YouTube views, Twitter analysts, Twitter exchanges, and Twitter layer ones.
+
+[01:40] Okay. So there's like exchanges on Twitter and layer ones on Twitter and then followers to those accounts. And when you account for all of that and you normalize all prior activity between zero and one and account for diminishing returns when you need to, some metrics don't really need to account for diminishing returns because they just nicely oscillate between zero and one while others sort of go to a higher base from one cycle to another. But once you do that, you get a metric that looks like this. Okay. And it's quite fascinating because
+
+[02:10] We tend to go from low risk to high risk and back again. And we just go through periods of euphoria and this time is different to fear and feeling like crypto is dead. And this is a common occurrence. And I will note, and we said this before, that the pre-halving year is notorious for something called time-based.
+
+[02:39] capitulation okay now in the last cycle we put in a higher low bitcoin put in a higher low last cycle the cycle before that it was a double bottom okay but in both cases the main aspect that really that really you know was really hard for people was the time base capitulation it's when everyone's watching the charts and the price goes up
+
+[03:03] And everyone YOLOs back in because of all the ETF news. And then it just goes back down the next day. And you rinse and repeat this brutal cycle for the entirety of the year. And by the end of it, most people are demoralized. But both bulls and bears are demoralized. And it's not just one side, right? Now, right now, I know a lot of people are more so...
+
+[03:29] A lot of people who are bullish are probably getting a little bit uncomfortable with the price action to the downside, just like a lot of the bears were uncomfortable with the price action to the upside. But as I've said all year, pre-halving years are notorious for getting the bears and the bulls both sufficiently wrecked. If you wipe both sides out in the pre-halving year, then by the time you get to the halving year, there's a lot less of this
+
+[03:58] you know egregious leverage speculation right a lot of that stuff just gets flushed out a lot of scams get flushed out and it's sort of like we can start anew in the in the halving year that's not to say there can't be downside volatility in the halving year we know what happened in march of 2020 but it is to say that
+
+[04:18] the bear market year and the pre-halving year function to remove the excess from the space. And it's not only important to get price-based capitulation, but you also want to get time-based capitulation. And what's interesting is when you look at this metric, and we look at every individual risk metric, you'll see that the price risk
+
+## [04:40] DCA Strategy
+
+[04:48] fairly low levels, fairly low levels, right? In late 2022 and early 2023. And, you know, it was several months ago at the, you know, I think the first few days of January, I made a video on this risk metric, right? And in that video, I think Bitcoin was at 17K. I said, look, guys, over the long haul, the best strategy in my own experience is a DCA strategy, right? That's the best strategy.
+
+[05:16] according to the risk levels. So the idea is that, you know, whatever risk metric you want to use, you DCA Bitcoin whenever it's below a certain risk. You stop DCAing it whenever it's, say, you know, within a gray region above the risk level that you're comfortable with, but below where you might want to start selling. And then above a certain risk level, the idea is you DCA out. Now, again, this is not financial advice. There is no right answer to this, right? There really, there just isn't.
+
+[05:45] There's some people that are going to be more comfortable DCAing up to 0.8 risk because they'll just say, well, to hell with it. They just want to DCA basically every single paycheck and they only want to sell if we ever go up to like 0.9 risk. And maybe they only get the opportunity to sell some every three or four years. But that's what they do, okay? There's other people that say, well, you know what? They only want to buy up to 0.2 risk, right? There's nothing wrong with that.
+
+[06:13] So there's this tendency for a lot of people to sort of dunk on other people if they're not buying or if they're not selling. But again, crypto is a personal journey. What's right for you is probably not right for someone else. What's right for someone in their early 20s who's perhaps looking to go into wealth creation mode is probably very different from someone who is in, say, wealth preservation mode.
+
+[06:35] OK, so someone that just wants to preserve their gains from a prior cycle, they're probably going to be more conservative than someone who is just getting into crypto and then wants to create that wealth. OK, so we must understand that there is a difference between what is right for you and what is right for someone else watching this video and what is right for me. Right. So for everyone.
+
+[07:00] What I would encourage them to do if they're looking to navigate crypto is figure out something. It doesn't have to be this risk metric. You can come up with anything, right? There's tons of metrics out there that you can look at. But come up with something, right? And use that and say, you know what? No matter what, no matter what, no matter what the news headlines are, no matter what I hear about SWOT ETFs or what I hear about, you know, recession, whatever I hear about X, Y, or Z, the idea is you don't care about any of that stuff. All you care about is
+
+[07:29] What is the risk level? That's what you care about. Because at the end of the day, in my opinion, that's mostly what matters. That's basically the only thing that matters is what is the risk level. A lot of times people will say, well, you know, you thought Bitcoin was going to go down or you thought Bitcoin was going to go up and it did the opposite. Just because I have an opinion about where it might go in the short term doesn't necessarily mean I'm not DC-ing or it doesn't mean I am DC-ing, right? It just...
+
+[07:57] I'm allowed to have an outlook on the market, but that doesn't necessarily mean I'm basing my entire strategy on that single outlook. So we need to understand that there's sort of a difference between what someone might suggest is a likely outcome versus how they're preparing for that outcome. It is often foolish to think that any of us know exactly what the market's going to do.
+
+[08:22] Okay, so just because you think you know doesn't mean that you're going to be right, and oftentimes hedging for being wrong about something is a worthwhile exercise. So in this case, you can see that the price risk and the on-chain risk went pretty low. They did not go as low as they did in last cycle or really the cycle before that, or the cycle before that, but they got pretty close. But what's interesting is that the social risk...
+
+[08:51] which we really only have data for going back to 2016. But the social risk did not get that low back in December of 2020. There were still a lot of people around. And that is what had really convinced me that the altcoin market, investing in the altcoin market, was still premature. Because there was still just so many people that were in the process of capitulating. The reason I thought that is because the social risk was just continuing to put in mostly lower highs.
+
+[09:20] and lower lows. And as long as you can see people leaving the space, right, as long as you can see that in front of you, then it likely means that the altcoin market will continue to get hit hard and the altcoin reckoning will continue. That is what it generally means. So when you look at this chart and you look at the social risk, you can see that it just keeps putting in lower highs and lower lows. And if you're out there buying altcoins and you have to constantly ask yourself, who's the marginal buyer?
+
+[09:48] If every single week there's fewer people that are even tuning into the cryptoverse, that doesn't mean that it will go down forever. Liquidity will eventually return to the cryptoverse, in my opinion, right? I know a lot of people just sort of assume, you know, assume all sorts of things about me, right? But I'm not a Bitcoin maxi. And I actually do strongly believe in the future of the cryptoverse, despite what you might think. My videos.
+
+[10:18] Despite their bearish undertones, especially with regards to the altcoin market, I still do see a bright future for crypto. But I just think that we have to go through this hard phase first simply because of the macro conditions that we are dealing with. Even without the macro conditions, we also saw crypto go down in the second half of 2019 as well. And it was very demoralizing, okay?
+
+[10:46] We saw many altcoins put in new lows. It was a slow systematic bleed. It felt like crypto was just dead in the water, right? And then the halving year came. We went back to QE and everything changed. I put forth the idea that eventually the social risk will bottom out. And eventually we will turn this ship back around. But it has not happened yet. When you combine the social risk with the price risk and the on-chain risk,
+
+## [11:20] Bitcoin Risk
+
+[11:15] This is what it currently looks like. So the total summary risk is 0.161. The lowest that this risk metric has gone was back over here in December at 0.117. Now, the interesting thing is that if Bitcoin were to double bottom at 15K, this would go down to the 0 to 0.1 risk span. The reason it wouldn't have last time it did that was because the social risk was too high.
+
+[11:44] But now the social risk is low. So if the price were to drop and the price and the on-chain risk were to go down, which they would if the price were to drop, then this time the total summary risk would actually go to the lower risk band. You could have a lower low as well with Bitcoin. That is a possibility. You could also have a higher low that would still put you in the lowest risk band.
+
+[12:08] So we should be prepared for all outcomes. I will probably do a video at some point in the next few weeks trying to provide evidence for each of those outcomes and letting you figure out what you think is the most likely. But that is where we currently stand. The total risk is 0.161. And this is the lowest the risk has been since January. It's not the lowest the price has been because this is based on the social risk as well. And the social risk really gives you more insight, I think, into the altcoin market than it does anything else. But the issue is that...
+
+[12:37] The Bitcoin price also depends on the altcoin market because oftentimes liquidity from the altcoin market will make its way over to Bitcoin during the pre-halving year. So if people are leaving and they're no longer buying altcoins, and there's probably also fewer people converting those altcoins to Bitcoin. And so that is another reason. So I think when you look at this, it's not that hard to imagine that perhaps sometime late this year, early next year, we might find ourselves in that zero to 0.1 risk ban, which is where we tend to find ourselves.
+
+[13:07] Every few years. And again, I mean, it could occur at Bitcoin prices of 13K, 14K, 15. I would even think that even 17 or 18K, you would see it, you know, somewhere near these lows. So it all depends on just how aggressive the Fed's going to be and how far they're willing to raise interest rates before they finally feel the pressure to pivot back to QE. And I think that's ultimately what we're facing right now.
+
+## [13:40] Bitcoin Risk Chart
+
+[13:34] Another more maybe aesthetically pleasing way to look at this is to color code the price. When you do that, you get a chart that looks like this. So this chart shows you the price of Bitcoin color coded by the total indicator risk. And what's interesting is you can also sort of just look at the lower wristbands and you can look at the higher wristbands and see that if you were to just follow something like this, it would probably work out over the long haul.
+
+[14:02] more than buying based on spot ETF news, right? That's the general idea. And if you were to only look at, say, the lowest wristband, that's what it looks like, okay? There's no guarantee that we go to the lowest wristband each cycle. And remember, the only cycle...
+
+[14:21] that that really included the social risk was the last one and this one so these these cycles over here didn't even didn't even include the social risk but admittedly the social risk by them was probably basically nothing because no one really cared about crypto um but regardless you can see that this is what the 0.1 wristband looks like for bitcoin right we hit it here in a lot 2011 we hit it in in 2015 we hit it in 2018 and 2019 why not hit it in 2023
+
+[14:49] You know, we hit it in 2019. We hit it in 2015. Those are both pre-halving years as well. We're in a pre-halving year today. In fact, 2011 was a pre-halving year. It is a fact to say that in every pre-halving year, total indicator risk went to the 0 to 0.1 risk band. I will say that again. In every pre-halving year in 2011, in 2015, in 2019.
+
+[15:22] Total indicator risk for Bitcoin, which includes price metrics and on-chain metrics and now social metrics, went to the 0 to 0.1 risk span every pre-having year. Sometimes it occurred early in the pre-having year. Sometimes we saw it even still occurring later in the pre-having year. Like you can see in 2015, we hit it in September. In 2011, we were hitting it in November and December and October. So it varies. But in every pre-having year,
+
+[15:53] The total indicator risk has gone to the 0 to 0.1 risk band. And we're currently at 0.161 risk right now. It would not take much more of a drop by Bitcoin to get you to the 0 to 0.1 risk band. And I would say that is a likely outcome that we will see this year. Now, if you highlight from 0 to 0.2 risk, you can see that we've already been hitting those risk bands. Okay, so it could be that someone said, hey, I want to use this risk metric to DC a Bitcoin up to 0.2 risk.
+
+[16:22] or something and you can see that had you followed that strategy you would have you would have started dcaing bitcoin you know at around 17 and a half k and and then you would have stopped dcaing it you know in april once we had these moves up to 30 above 30k right you would have stopped and you would have only we only just recently entered this wristband again okay if you dca this this risk metric or if you dca bitcoin below 0.3 risk you can see what it would look like below 0.4
+
+[16:51] Let me hide the peaks here. This would be below 0.4. That's what it would look like. So you would essentially be fine with all the volatility that comes in here. But then whenever we get one of these parabolic moves, you say, all right, guys, this is too rich for my blood. I'm getting out. Not even necessarily to say that you have to sell. It could just be, you know what? You've put enough money into Bitcoin.
+
+[17:14] And maybe it's time to go do something else with it, right? Maybe instead of throwing it into the cryptoverse black box, where oftentimes money goes and never comes out of because, you know, again, people get greedy, you could use it for something else, right? So there is this idea as well. And, you know, this is what it would look like to DCA up to 0.5 risk. So when you DCA up to 0.5 risk, you do at least, you know, you stop before sort of the mania phases.
+
+[17:41] And DCAing up to 0.5 risk, anytime we go above that, it should be quite apparent that that is, in fact, a mania phase. It is apparent that in pre-halving years, we do not tend to go above 0.5 risk in any sustained way in pre-halving years. So there's a lot of people that, you know, after the bull market year, and once we get into the bear market year, they'll start DCAing below certain risk levels, call it 0.5.
+
+[18:04] And they'll just DCA for the entirety of the pre-halving year. And they'll tune out the noise, right? They'll say, you know what? No one cares about what Ben has to say. Even if he's right about both Bulls and Bears getting wrecked, who cares, right? Who cares? They'll just wait. They'll DCA, they'll wait. And eventually, it'll probably pay out. It'll probably work out, right? But again, you have to be patient. I mean, this stuff doesn't pan out overnight.
+
+[18:29] So I think it's quite interesting to look at it, especially if you look at it like this. It's kind of a really interesting chart to look at, kind of see where the overall risk metric is. And to say that, you know what, again, every pre-halving year, total summary risk for Bitcoin went to the 0 to 0.1 risk band. Right now we're at 0.161. This is where we are. Just a few weeks ago, it was over 0.3 risk back in May. And now it just keeps on dropping.
+
+## [19:00] Social Risk Chart
+
+[18:59] What I thought was really interesting recently was the social risk, because I think there is some evidence to suggest that we are now entering into the depression phase. The reason why I say that is because a lot of times when we saw these big drops earlier, we would get big spikes in the social risk, right? Like this big drop right here, the social risk went up, right? This drop right here, the social risk went up. This drop here, social risk went up. We just got a pretty sizable drop.
+
+[19:28] But now the social risk isn't going up. It's just going down. That's curious, isn't it? That shows you that we are making progress in the cycle. We are making progress. The social risk is now going down, even when Bitcoin price is going down or up. People don't care anymore. Look what happened last cycle when we got to these levels, right?
+
+[19:57] The social risk kept putting in lower highs and lower lows. And then here, Bitcoin started to go down. But social risk went down with it. Previously, there were times where social risk was going up when Bitcoin price was going down. But in this case, social risk went down when Bitcoin went down. Why do we care about that? The reason? Markets tend to bottom on apathy.
+
+[20:27] not when people are tuning in to watch the train wreck, okay? So that means that we are in what I think is the secondary scare. I don't think the secondary scare is over. I think it could take several, at least several weeks to play out, more likely several months. But that at the end of this secondary scare, which likely ends either in a recession or a recession scare, that is where we actually
+
+[20:57] begin a real bull market that should have, you know, some stronger legs to it. Remember, the pre-halving year bull markets tend to be relatively lackluster. Like, it's not to say they don't accomplish anything. It's just they leave a lot to be desired, especially in the altcoin market. And a lot of people just end up losing money because they end up trying to trade both sides and they, you know, they just keep getting wrecked. So the markets tend to bottom on apathy.
+
+[21:23] If you were to look at a 30-day moving average of the total indicator risk, you can see that the lowest it went last cycle was about 0.06. It's currently here at 0.129. So, you know, as we get later on to this year, you're probably going to see this come down to that 0 to 0.1 wristband, which is really the cream of the crop, right, for Bitcoin, if you can see yourself there. The hard part...
+
+[21:48] uh oftentimes is just um especially when it comes to all coins just being patient because it's so difficult for you know for people to sort of sit around this is the socialist by the way it's so difficult for people to just sort of sit around and just wait for all this excess to be dropped out like for the people that don't really care uh
+
+[22:09] Or maybe that's not even a fair assessment. Maybe they do care, but they don't have the luxury to continue speculating dubiously on risky assets like cryptocurrencies, and they need to do other things with their money. As long as we're in this phase, the altcoin reckoning continues. But once we've started to put in some higher lows on the social risk, and we start to see it turn back around, I think then you can start to understand who the marginal buyer might be once QE returns.
+
+## [22:50] Summary
+
+[22:36] right just who's the marginal buyer wait if you think about it like who's coming into crypto at the current time to buy your altcoins when you can tell that youtube views are going down you can tell that all this stuff's going down again this stuff is likely going to turn around eventually it's just a matter of time so to just sort of summarize the total indicator that so the total summary risk for bitcoin is currently at 0.161 and this is based on you know a lot of different indicators
+
+[23:03] We got a lot of price metric indicators, on-chain metric indicators. The cool thing about this is if you think that one of these is useless, well, you can turn it off. You can say, well, I don't really care about the on-chain risk. The great thing is you can turn it off and it will adjust the risk metric for you. And it'll show you where it is if you turn it off. If you turn off, say, the price risk, it'll show you where it is, right? The on-chain risk...
+
+[23:31] is you know has actually been relatively relatively high recently and you know just to sort of go show you where it currently is one of the re or one of some of the reasons why it's high right you can see that it's at 0.231 one of the reasons it was so high is because of things like you know the the pure multiple risk has gone up a lot uh transaction fees risk went up a lot but it is starting to finally come back down so some of these things went up quite a lot like transaction fees risk went all the way up to the 0.9 wristband
+
+[23:59] near the highs and and a lot of times when this one goes up to the to that level it tends to mark the highs this time hasn't been any different so far so just something to think about i think that you know using risk metrics to navigate crypto is probably a better way to go about it it's not financial advice none of these risk metrics are perfect they're not going to tell you you know they're not going to identify the the peak identically they're not um in 2021
+
+[24:28] you know, you can see that this initial pump, so this is where I sold most of my Bitcoin, right? And this is what I published in ITC Premium that I'd sold most of it in this first peak. I then accumulated some more down in the summer lull because I thought it was going to go down. The secondary peak on this did not go up as high. And it took me a couple months to really come to terms with that, admittedly, right? We do not, you know, I'm not under the illusion that I get everything right. But
+
+[24:58] At the end of the day, you know, the idea in pre-having years and even having years is when you DCA Bitcoin at some of these lower risk levels, that's not to promise that the higher risk levels will ever return. But it's to say that, you know what, if it does return, you'll be there to sort of take advantage of it, right? So I sort of sense that that time is coming relatively soon, especially as we get into the back half of 2023. Just to note.
+
+[25:27] I started my YouTube channel in the second half of 2019 because I identified what I thought was the secondary scare coming, right? So, like, I thought we were going into a secondary scare. I thought that it would set up a lot of great opportunities on altcoins. And I thought that then Bitcoin would rally, right, after the happening. That's what I thought. I sense the same thing is likely going to happen again. I think we are going into that we are in the secondary scare right now.
+
+[25:57] I think it's going to last a few more months, probably, at least a few more weeks, probably a few more months. If it's only a few weeks, it probably just means there's some type of massive capitulation in stocks or something, right? If there's a massive capitulation in the stock market in September or October or something, then it could be over sooner. But if it's just sort of a slow grind where maybe stocks even go up and they rally until a recession gets here, then it could still be a slow grind here in the cryptover. So if you've made it this far, I would encourage you to just stay tuned.
+
+[26:23] uh you know let's see what happens here with bitcoin over the next few months and i imagine we'll find ourselves in some of these lower wristbands if you guys like the content make sure you subscribe to the channel give the video a thumbs up and again check out the sale on into the cryptoverse premium at intothecryptoverse.com links in the description below of course you can find access to the charts like the one that you see here we'll wrap it up there thank you guys for tuning in and i'll see you next time bye

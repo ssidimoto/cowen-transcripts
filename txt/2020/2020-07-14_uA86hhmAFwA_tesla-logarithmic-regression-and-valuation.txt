@@ -1,0 +1,123 @@
+---
+video_id: uA86hhmAFwA
+title: "Tesla: Logarithmic regression and valuation"
+date: 2020-07-14
+url: https://www.youtube.com/watch?v=uA86hhmAFwA
+duration_s: 1106
+words: 3404
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Tesla regression analysis"
+  - "01:34 Valuation and price history"
+  - "06:06 Taking profits and risk"
+  - "09:27 Market behavior comparison"
+  - "12:36 Speculative bubble assessment"
+  - "16:24 Conclusion and channel perks"
+---
+
+## [00:00] Tesla regression analysis
+
+[00:00] hey everyone and thanks for jumping back into the tesla verse today we're going to be talking about tesla primarily because it's continuing to see a spectacular move so if you guys like the content please go ahead and subscribe to the channel give the video a thumbs up and also check out the premium list and the telegram channel in the description below if you want access to more discussion or exclusive content um so let's go ahead and jump in so we made a video the other day
+
+[00:25] And it was showing this regression analysis of Tesla. We first showed this same regression analysis months ago. The last time before we made a video over here, the actual valuation of Tesla was in this region. So I did not just make this.
+
+[00:42] this regression here. But the yellow line is quote unquote, the fair value of Tesla according to this logarithmic regression analysis. The green area, this green region down here is historically our support zone. So you know, the time when historically speaking, it's a really good time to be buying Tesla. And then the red line, the red band is historically speaking, the local top to the Tesla price.
+
+[01:09] Now, the nice thing about this regression is that it does monotonically go up. So even if this red band here, maybe the local top was at 188 back in 2013, it can reach that same level in subsequent local tops, and the price is actually continuing to go up.
+
+## [01:34] Valuation and price history
+
+[01:30] we talked about this you know at length in a video a few days ago but one of the things i wanted to talk about in this video that i did not talk about in that video is the undervaluation versus overvaluation so you can generally see you know the the price of tesla the regression line is cutting through that price so we can see the regions where tesla is either undervalued like in this region here
+
+[01:54] We're overvalued, like in this region here. Again, it undervalued over here, and then now we're in that overvalued phase. So if we put this other one on, this here, the yellow line, shows the, you know, it's basically the price against the regression line. So what is that difference? You can see, if we were to draw a line from, you know, basically, let's say we draw it from the bottom there, and we just draw it all the way across.
+
+[02:23] this is what it is and then if we take it from the other bottom and draw it across it shows that our you know our regression line or the price with respect to the regression line tends to come down to around 40 um around 40 to 50 percent uh below the regression line what does this mean well if it's 40 percent
+
+[02:44] And the fair value is the white line, which is 100% or just one, you know, it's just the fair value. Then 0.4 would mean it's undervalued by 60% because it's, you know, it's 0.6 away from one. And likewise, in the same manner, you know, if it's 50% below, then that means it's 50% undervalued. If it's above it by 2.34, that means it's over that price.
+
+[03:13] the price is over the regression line by 2.34x so this is the way to understand um what i'm showing here so again the white line is the is the fair valuation and um this the the band down here corresponds to the price coming into this region where that green band is which is around 50 to 60 percent undervalued the price is undervalued with respect to the regression line in the same manner
+
+[03:40] If we draw it at our local tops, so we'll draw one to correspond to these, you know, these sister peaks in a sense, as you can see this peak right here and this other one right here. And then we can also draw another one. Let me scroll this down a little bit. We can draw another one at the other peak that you see a little bit later on, and we'll draw that one across. So here we are.
+
+[04:07] um no we're looking at a monthly time scale right now um but you can see that when when the price got approximately you know 2.32 x above the regression line it did retrace it came back up to the top part of the regression line which was around 2.5 x okay
+
+[04:28] and then the next time it came back up to the at the very end it was again similar to the first time where it was around um 2.32 2.33 somewhere in that in that area now the interesting thing or nice thing is that despite the fact that the overvaluation was the same as it was here and here
+
+[04:47] The price in 2014 was about $100 higher than it was a year before, even though the overvaluation was the same. The reason is because it's with respect to a monotonically increasing function. Therefore, if the overvaluation is the same a year later, then the price is going to be higher. And you can see the price in September of 2013 was around $197 or so at the top or around $193.
+
+[05:13] And then in 2014, at the top, it was around 282. So there was a significant difference there, despite the fact that it was overvalued by the same amount. And then at the peak, where we came to the top, and it was around 2.5x overvalued, you can see the price was around 253. And this corresponded to these three peaks you see here before ultimately it started to fall. Now, the interesting thing, as we mentioned in the previous video, is despite the fact that the, you know,
+
+[05:40] the overvaluation is falling it's basically falling because the price is i mean it's kind of going down a little bit but for the most part it's just moving sideways but since it's moving sideways and the regression line is monotonically increasing then we're going to eventually get back to our fair value line and eventually get back to our undervaluation uh bottom if it continues to go you know in that same direction and doesn't start increasing again with respect to the regression line
+
+## [06:06] Taking profits and risk
+
+[06:09] So, you know, and we made this video a while back. I didn't just make this video a couple days ago. We made videos on Tesla a few months ago as well showing this exact regression. I had not put it in TradingView for my own analysis, but it was something I was showing using my own tools to create the charts. So I want to know what you guys think. You know, what do you guys think about the regression analysis? One of the things I should note is that it does not mean we cannot go above the regression line up here. It does not mean we cannot go above this red band. It certainly does not mean that...
+
+[06:39] especially with the current economy you know you always have to say hedge your bets in a sense this is not financial advice um but with the fed printing uh you know constantly with with you know the entire market you know being uh kind of artificially propped up uh you know there's really no telling how high tesla could go but with that said with that said i've personally started to to dca some cells
+
+[07:06] in this region and the reason is because you know i actually i mean i'll be honest i i did not own a lot of tesla back over here um back in 2013 but i have been accumulating it for years now and and looking at the price go up 10x over such a short period of time um you know it's really hard not to take profits you know it's it's not to say that in 10 years tesla won't be higher but in terms of you know okay
+
+[07:33] we made a good investment you know it was a calculated risk and and it paid off and we're now up 10x in about a year and you know it's it's just hard not to take profits and i haven't sold all of my tesla position but i have started selling um decent portions of it primarily just because i'm happy with the investment that i made and despite the fact that i don't know if this is going to be the top or not
+
+[07:58] i'm happy with taking profits at that regime just because my goal is not necessarily to try to time the top because i think it's a fruitless exercise or a pointless exercise that you really can never get perfect anyways um my point is or my focus is is to make money right and and we're up 10x i mean just let that sink in like i mean tesla is up 10x in in in a year or so
+
+[08:25] If we were to take a measured move, again, we did this in the last video, you know, from this bottom here to the top.
+
+[08:32] it was around an 866% increase or so. I probably didn't draw it exact. And if you draw a similar one over here to the top of the wick, we're already around that region, around 800, close to 900%. And if we just draw it to say the body of the candle, you can see we're currently at 754% or so. I'm not drawing it exact by any means. But this type of a move over approximately one year,
+
+[09:01] It doesn't happen that often. And just personally, for my own investments, my risk tolerance, when it's getting up into this regime where it's, you know, at the top of the regression band and the risk level is higher than it ever has been, we're coming back into the highest point. It's been overvalued with respect to the regression line, historically speaking. For me personally, it's just a good time to start selling. With that said, if you're staying in the market,
+
+## [09:27] Market behavior comparison
+
+[09:30] market, you're not selling, I salute you and I wish you the best of luck. And I hope Tesla continues climbing to 2,000 to 3,000 and beyond. I do still have a small portion of it left, so I'll be right there with you, but certainly not as much as I've had up until I made the video a couple days ago where I said, all right, guys, it's getting dicey. We're getting into this red area where historically this is the time.
+
+[09:58] um where tesla does seem to kind of uh form its top or so so um one of the one of the other things i wanted to point out was if you draw a trend angle so if you draw say a trend angle from say you know let's take it from the top down to the bottom there it's negative 40 okay if you take it from the very top to the bottom if you take it from say you know not this short-term rise um but at this point
+
+[10:27] to the bottom it's around negative 29 so 40 29 and then if you also take it from say this top to the bottom down here what do you see it's around 38 percent
+
+[10:38] Okay, so similar to, you know, this point here. And then if you take it from, let's say take it from this region because we're not taking it from this bottom point. We're taking it from right before it dipped. So let's just take it from this region here. And we take it to the bottom. You can see it's around 21%. So these moves are fairly similar. I mean, they're not identical by any means. They're fairly similar. In the same manner, taking a trend angle from the bottom.
+
+[11:06] To the top, it's 74 degrees there. The first peak is 80 degrees. So we'll first draw 80 degrees. The second peak is at an angle. We already know it's, I mean, it overlaps. So we already know it was 70 degrees. If you take the bottom here and draw it to the top.
+
+[11:22] we're looking at around 72 degrees so these moves are very similar to one another um you know there's not a huge difference between them they say that you know history does not repeat itself but it does often rhyme uh so just take this into consideration i know a lot of people are skeptical of this type of analysis uh but it's just personally what i like to use and i should remind people that are taking this analysis to heart i will also caution you as well to say you know
+
+[11:48] All models are wrong, but some are useful. So we know this. There's no model that is really a perfect representation of what's going on in the real world. But some of those models are useful enough that they can provide you valuable information, enough value that it's worth looking at them in the first place. And for me, looking at this model is at least worth looking at it in the first place because historically...
+
+[12:15] It does seem to do a good job at showing where the bottom is. And while we don't know if the local top is going to be in this region, it does kind of clarify what I already think and that it's overvalued, that Tesla is overvalued significantly right now. And you can kind of see that same sentiment and type of price movement also occurred back in 2013.
+
+## [12:36] Speculative bubble assessment
+
+[12:37] one of the things that you know one of the things you see discussed with tesla right now a lot if you go to any forum is are we in a speculative bubble um one of the reasons why i do think we are in a speculative bubble that tesla is in a speculative bubble is just because well i mean first of all i i feel like this is what the math shows um second of all if you dare suggest that it's you know that this is not the new norm and suggest that maybe
+
+[13:04] you know, maybe we're going to retreat soon and this is not sustainable. In the long term, you just get, you know, you get scolded. You say, no, there's no way, you know, stocks like Tesla, stocks like Amazon, these are basically taking over, you know, taking over the markets and they're basically paving the new way for, you know, this is what, you know, these companies today are going to look like. They're just going to continue going up, getting market share.
+
+[13:29] Well, again, every speculative bubble, people always think this. With cryptocurrency, we talk about Bitcoin. Every speculative bubble that Bitcoin is in, it's always a new paradigm shift. It's always the same thing. There's never anything new about it. People always feel the same way. If you try to warn them that we're getting a little bit out of hand here, you're just written off as fear and certainty and doubt, and you're just not on board with the mission that everyone else is on.
+
+[13:58] but at the same time hindsight you know you look back at say the end of 2017 for bitcoin and you recognize oh yeah i mean every signal was there that we were in expecting the bubble even a similar fit like i did to tesla i did for the the market cap of crypto and it yielded the same thing
+
+[14:16] um so my point is is um at the end of the day no one can tell you exactly where the tesla top is going to be no one can tell you if it's going to happen at the top of my regression line which is
+
+[14:29] close to 1900 i think it's just shy of 1900 if you zoom in um i mean there's no secrets here if you zoom in uh it just it just curves off to the side just because it hasn't accounted for that day yet but if you zoom in you can see that the the peak here came to around you know around eighteen hundred dollars
+
+[14:47] And the peak of the regression line would be currently at around 1900 or so. So once this daily data comes in, it'll be around 1900. So this is where it shows that this peak happening, it'd be kind of interesting if this wick was the peak and it went right up to kind of the top of that band. That would be very impressive. I'm certainly not counting on that yet, though. We'll see what happens over the coming weeks to see if Tesla can break through.
+
+[15:16] And again, if Tesla does break through and continues going on up, then we'll still talk about Tesla. We'll still look to see, okay, how far is it overvalued? Are we getting to say the 2.5 overvaluation region or are we getting even higher? One of the things I wanted to alert you to is I'm going to pull up a four hour chart, which I hardly ever do on this channel. But if I do pull it up, you can see that the overvaluation
+
+[15:43] actually reached around 2.6 uh or somewhere in that region let me zoom in here so i can get a more accurate so it reached around 2.6 okay on the four hour time frame now if we zoom all the way back to the last time that tesla was in that region um
+
+[16:03] you know we also reached approximately at that level so you can see the last time we were at around 2.64 on the four hour chart and the other ones were peaking at around 2.4 somewhere in that region okay so you know know that we are in that overvaluation territory that has historically been our resistance with respect to the fair valuation line um so let me know what you guys think about it uh remember to subscribe to the channel
+
+## [16:24] Conclusion and channel perks
+
+[16:30] If you guys like the content, I would really appreciate it if you do. Also, I would encourage you to check out the Telegram channel in the description below. We do have, you know, you can go talk, you can go talk about Tesla, you can go talk about cryptocurrency, you really can go talk about stocks, whatever you really want to talk about. But I do think it's worth checking out if you're interested in quantitative finance.
+
+[16:54] looking at some of these charts that I don't really feel like you're going to find a lot of other places and just kind of keeping tabs on things. If you want access to exclusive content, I do have a premium list. You can find it at intothecryptoverse.com.
+
+[17:08] Despite the fact that it's called Into the Cryptoverse, we do cover other things. We have a risk metric for the S&P 500. We have a risk metric for cryptocurrencies. You'll get access to a Google Sheets dashboard, which has this regression of Tesla. It has the regression analysis of Tesla on it. So I think that would be useful if you're wanting to stay up to date with it instead of waiting for say my next video on it.
+
+[17:29] definitely check out the premium list. And also you get access to a weekly report and a weekly premium video. In which case this last week, I went over modern portfolio theory and looking at the Sharpe ratio and the Sortino ratio of weighting various cryptocurrencies in your portfolio. So let me know what you guys think about this content in the comment section below.
+
+[17:51] Please subscribe and turn your notifications on. Click the bell icon if you want to get notified when we have future videos on whatever I'm making videos on that day. But certainly we're going to follow Tesla and see if this overvaluation phase that has historically been our limit, are we going to get held there again?
+
+[18:12] Or is Tesla going to pave the way to just break out and do something that it has never done before? So we'll follow the model. We'll see what happens. Remember to subscribe to the channel, and I'll see you guys next time. Bye.

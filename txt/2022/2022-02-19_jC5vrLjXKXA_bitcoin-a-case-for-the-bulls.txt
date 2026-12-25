@@ -1,0 +1,150 @@
+---
+video_id: jC5vrLjXKXA
+title: "Bitcoin: A Case For The Bulls"
+date: 2022-02-19
+url: https://www.youtube.com/watch?v=jC5vrLjXKXA
+duration_s: 1328
+words: 4246
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 The bullish case"
+  - "02:15 Market capitalization view"
+  - "04:11 Cycle ROI and length"
+  - "05:56 Risk metric analysis"
+  - "08:25 Emulating the 2013 cycle"
+  - "10:38 Time in risk bands"
+  - "12:07 Fair value support"
+  - "14:06 Short-term hurdles"
+  - "16:03 Conclusion and summary"
+---
+
+## [00:00] The bullish case
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, a case for the bulls. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on the premium list, which you can find a link to in the description below, or go to intothecryptoverse.com.
+
+[00:19] So anytime I make a video where I talk about a case for the bulls or a case for the bears, I then tend to make the reverse video and talk about the other side. The reason is because I don't want to let my own personal bias cloud the type of analysis that I show you. My bias is for the entire market to trend higher, but at the same time, I don't want my bias to cloud...
+
+[00:47] cloud the view that i show everyone which is why i put out a video earlier calling it you know a case for the bears and we looked at the reasons why the market looks bearish um now i i want to go through a scenario or all the metrics that we can look at to talk about why the market
+
+[01:06] looks bullish as well because again there's a case either way and there's not necessarily a right or wrong answer there's not necessarily a predetermined path that we have to take there's there are just simply probabilities and a lot of outcomes aren't necessarily known yet because we're still waiting to see how some of these macroeconomic conditions ultimately play out so what i want to do is we're going to systematically go through the case for the bulls
+
+[01:35] And this obviously gives a little bit more optimistic view on the market rather than the case for the bears that we showed a few hours ago. So let's go through each one. All right. So what we're going to do is we're going to go over to the website that I have. And we're going to go through a lot of different charts. All right. So this is probably going to be a longer video, but.
+
+[01:57] If you want a tour here of a lot of the charts we have on here and to make your own conclusions based on what you see, then I think that would be the best scenario. So I'm presenting the case for the bears in the last video, the case for the bulls in this video. You figure out where you think it's going and act accordingly. So the first thing we can look at is the total crypto market capitalization, not just Bitcoin, but the entire asset class.
+
+## [02:15] Market capitalization view
+
+[02:26] it still could support another leg for the cycle.
+
+[02:30] Now, this is based on logarithmic regression that is fit to all data. And the red line is, I'm basically minimizing the logarithmic difference between the fair value and the market capitalization. And I minimize the summation of the logarithmic difference, I should say. And that's how I get the red line. And then the green lines are basically just...
+
+[02:57] translations of the red one to find the bear market bottoms and the market cycle tops. So this is the chart that comes from that analysis. And as you can see, we're around the fair value. Okay, I mean, 44% overvalued when compared to the fair value line, which means we have some legal room there. But more or less, we're not in the undervaluation territory.
+
+[03:23] We're not down here. So you could easily argue that we are not yet predestined to go down there in the short term. It could happen, but we're not down there right now. And it seems like this cycle still has more than it could theoretically give. Okay, so this is one chart.
+
+[03:40] Another chart is to look at the percent difference between the market cap and the fair value logarithmic regression trend line, which, as I've said before, is a monotonically increasing function. And you get something that looks like this. And if you think about drawing an imaginary line through these data points, it also seems like this cycle could theoretically have more to give. I've always said, you know, there's no reason why it can't extend further out.
+
+## [04:11] Cycle ROI and length
+
+[04:05] This is the first reason why I think that you could argue that the market is still somewhat bullish. Another reason is to look at the this. Well, first of all, let's go through the market cycle ROI.
+
+[04:19] So this is something I've obviously talked about a lot, the idea of diminishing returns and lengthening cycles. You could have one without the other, right? You could have lengthening cycles without diminishing returns. You could have diminishing returns without lengthening cycles. You could have both. You could have neither. If we don't put in a higher price, especially before the next halving and we end up going into a long bear market, then clearly we would have had a similar type cycle and diminishing returns.
+
+[04:47] if on the other hand we do put in a new all-time high then we'll have a length in cycle but we might not have diminishing returns we'd have to wait to see how high it goes but from this perspective if you just look at the market cycle roi
+
+[04:59] you would say, all right, well, the cycle tends to lengthen and returns tend to diminish. And if you look at it on a linear scale, it seems like if you always waited the same amount of time for the prior cycle to assume that the next cycle would peak, you would have missed it by about one to one and a half years, that final blow off top mania mode. So this one happened after a couple hundred days. This one happened after, you know, 700 something days. This one was after over a thousand days, almost 1100 days. So perhaps this cycle peak could be somewhere between say 1400 to 1600 days.
+
+[05:29] And it just completely takes a lot of people by surprise. So this, I think, would be one argument, another argument for the bulls, right? If the cycle lengthens, then there's no reason why we would have expected it to go parabolic at the end of 2021. And it didn't. I mean, it just went to the same price it had gone to back in April of 2021. So this is another reason that I think you could argue that the bulls have a case to be made.
+
+## [05:56] Risk metric analysis
+
+[05:55] Now, another thing that I want to talk about, and I don't talk about this a ton on the public channel, but I think it's useful to occasionally talk about it. And I really want to hone in on this one for a few minutes. So we have the color coded risk chart. Okay. And it takes a few minutes to really understand this one and to dissect it. But essentially, the idea is that we go from zero to one, the risk.
+
+[06:21] goes from basically low risk to high risk, from zero to one or from blue to red. And what you'll notice, there are now five times where Bitcoin has gone to the dark red area, meaning, you know, 0.8, 0.91 risk, the above 0.8 risk, okay? Five times. Now, let's exclude the most recent one. And let's look at the prior four. Out of those four times,
+
+[06:50] Three of them went back to the lowest risk bands. Three of them. One of them did not. And that was the middle peak in 2013. It went back down to the light blue area. All right, so keep that in mind. That's where we are now. So I'll probably make another standalone video just on this in a few days. But I just want to talk about this for a couple minutes here. Now, what we're going to do is we're going to take the risk.
+
+[07:18] the color out of it and plot risk on the secondary y-axis, you get something that looks like this, right? Now, what's interesting about this one is if you zoom in here, you can see that the intermediate peak of 2013 came down to 0.3 risk at its local bottom. By the way, this was like an 80 or 90% drop. It was just, it was pretty crazy. But you can see that it went down to 0.3 risk.
+
+[07:47] If we come over here and look at where we have come so far, we went down to 0.3 risk, okay? So the same area on the daily timeframe at 35K. We know we went to lower than 35K, but this is just a concern with daily closes. So both of these pullbacks from 2013 and in this one, they both went to the 0.3 risk level, and then they both got a bounce, okay? So...
+
+## [08:25] Emulating the 2013 cycle
+
+[08:16] One of the things I mentioned before that if this cycle is going to mimic 2013, which we don't know yet, but it would be a very stretched out version of 2013. This was the whole idea. So it already has come down to the 0.3 risk level once, but then let's hone in on what happened back in 2013. It then sort of popped up to 0.376 risk.
+
+[08:37] And then more or less went sideways for a couple months and then went all the way up to 0.399 risk before falling back down to 0.311 risk and then going parabolic. So let's keep that in mind. So it went up to around 0.376 risk and then just went sideways for a couple months. So what has it done this time so far? So this time it's gone up to 0.378 risk as of February 9th. And it's sort of been going sideways. All right.
+
+[09:06] So there do remain some similarities. Now, what would that mean if it were going to continue to emulate 2013 in a stretched out manner? Well, it would mean basically the market would get relatively boring for a while. And we probably would just be between, say, like 35K to 45K for a few months. We then might rally up to the 0.4 risk level, back down to 0.311 or something, or close to 0.3.
+
+[09:35] and then go parabolic. That would be if it's just a stretched out version of this one. So far, the similarities still remain. So I think you could make the case that it is going to, it could potentially still emulate it. But I just wanted to bring this to your attention that there still do remain similarities between the 2013 move and the current move. So when you go back to the color-coded risk, we can see that there are four times where we went to the dark red.
+
+[09:58] Three of those times we ended up going to the lowest wristband before going back to the dark red. But one of those times we only went down to the 0.3 to 0.4 wristband before going back up to another parabolic top. So this is where we are today. We're in the light blue. The only question is, are we here or are we here? Do we have to go one more leg down to complete?
+
+## [10:38] Time in risk bands
+
+[10:26] you know to complete the cycle do we have to have another 50 drop to complete it and then go into a long accumulation phase or do we hold the line at you know 30k or above and then continue on all right so the bullish case would be that it's just a stretched out version here of the 2013 cycle and that we went back down to the 0.3 risk level just like we did back then and now we're just spending some time consolidating above it
+
+[10:50] So we're going to continue on. If you look at time in the wristbands, okay, so if we go back to this and we just break this up in time in the wristbands, what you'll notice is that if you go to all of the data, or let's go to the current cycle, first of all, if you go to the last cycle, we spent a majority of the time in the 0.3 to 0.4 wristband.
+
+[11:09] Okay, majority of the time in 0.3 to 0.4. But so far this cycle, we haven't spent a majority of the time in the 0.3 to 0.4 wristband, which is what we're currently in. So it's possible that we just have to spend a few more months into this wristband to build out a strong base before we can really push higher and emulate something like we did back in the prior cycle, where we had the peak in terms of where we spent the most amount of days in a certain wristband. It was the 0.3 to 0.4 wristband. So far this cycle, it has been the 0.4 to 0.5 wristband.
+
+[11:38] Okay, so continuing on. If we go look at the corridor, this is one that, you know, it has held up pretty well. And so far, what we've noticed is that it found a decent bottom here in the summer and also potentially here in January. And it hasn't broken yet. So I think we have to at least contend that it could continue to hold and that this could, in fact, be a local bottom.
+
+## [12:07] Fair value support
+
+[12:07] I also want to talk about the logarithmic fair value. Okay, so I think that one is an important one to look at as well, assuming I can find it. So we have this one right here. Now here the argument is, as long as Bitcoin stays above the bottom of the fair value band, then the cycle can continue, like in 2013.
+
+[12:30] It came down to the bottom of it, but we ultimately held and we continued along the way. And we ended up putting in a new peak. Here, we did not in 2011. We also did not hold it in 2018. The question, are we going to hold it in 2022? And arguably, since we haven't let go of it yet, that's a point for the bulls, right? I mean, we still are...
+
+[12:54] are above the lower bounds the lower bound is now at around 27 to 28k so arguably as long as we're above the 27 to 28k level then we are still theoretically fine right we don't necessarily have to go down to these undervaluation levels for a while we could hold the line here and then ultimately continue higher so that that would be the argument for the bulls okay some other things that we can look at
+
+[13:20] are the, you know, something like the fear and greed index, but looking at the raw values and taking some type of moving average and seeing like, look, I mean, we have these sort of bottoming process on the fear and greed. When you look at just the raw values, if you don't have, say, a moving average, it's all over the place. But if you look at, say, a moving average, it maybe can help drown out the noise. And the argument is, what if we're just sort of rounding out this bottom here, and then we're going to go back up? Okay, so...
+
+[13:49] There's definitely a lot of points to be made here in favor of the bulls, but I don't want to say that. You know, I didn't want to come out and make a video just saying, hey, look at all this bullish stuff, because there is also bearish things going on, right? There are bearish aspects to the market, which we covered in the last video. Another, you know, some of the bearish things we talked about could also easily dissipate, right? I mean, they could easily dissipate. One of the things is geopolitical issues going on in the world, right? Russia and Ukraine.
+
+## [14:06] Short-term hurdles
+
+[14:17] Maybe that gets resolved and then people go back to being risk on. Maybe the dollar, maybe the US dollar currency index over here, what if it rolls back over and goes below the bull market support ban? Then it's risk on again, right? It's risk on. So there's a lot of things here in the short term that we just simply don't know because we need to wait to see what happens. And furthermore, will Bitcoin get rejected off of the bull market support ban?
+
+[14:46] Okay, so this is a key thing. Okay, will it get rejected? And it's too early to say yet, okay? It could. It could easily get rejected here. And in the short term, it looks like it has. But you never really know. I mean, we still have some time here to see if we can ultimately break out above it, whether we can get back to it this week.
+
+[15:04] is anyone's guess, potentially in following weeks. But what we don't want to see is we don't want to just see it come back down this way. Because if it does that, you know, if we're dropping back down, then there's a good chance we're going to put in a lower low. All right. So another thing to consider is what if the NASDAQ and the S&P, what if they do put in a higher low, right? I mean, it certainly looks like we could easily put in a lower low.
+
+[15:31] especially coming off a day where the NASDAQ dropped 3%. But what happens if we're able to put in a higher low and we start trending back up and do something like this? A lot of these things we just simply do not have the answer to. And it's impossible for me to know the answer to them anyways. I just want to provide unbiased view of the market. And while I personally lean macro bullish, I also in the short term do see some
+
+## [16:03] Conclusion and summary
+
+[16:00] bearish things popping up so to summarize some of the things we've talked about so far
+
+[16:07] The reasons why I think bears still have or bulls still have a chance and bears could be sent back into hibernation is looking at things like the total crypto market cap trend line and seeing that it seems like we could support another leg to the cycle. Looking at the extension from the fair value and seeing that if you were to draw an imaginary trend line through here, it seems like we could support another leg. If you look at the ROI from the market cycle bottom, we've seen that historically the cycle is lengthened.
+
+[16:32] If you look at something like the historical risk levels, we saw an instance like this in 2013 where we came back down to the 0.3 to 0.4 risk level and we spent about half a year in that range. We are doing something like similar to that right now. The only thing that remains to be seen is can we hold this range or do we end up dropping well below it? And then furthermore, we have bounced off the lower bound of the corridor twice now and Bitcoin still remains above the fair value logarithmic regression trend line.
+
+[17:00] I think these are all points for the bulls. And then one more thing here with regards to the regression, you know, you could argue that since we didn't go to the top of this band, then there's no reason we have to go to the bottom of this one. So perhaps we do come back down, but maybe we just hold it at 30K and then trend higher, right? These are all possibilities that could make sense.
+
+[17:23] Furthermore, if you just go to sort of the Bitcoin chart and you ignore all these moving averages and all that sort of stuff, you could just say that Bitcoin has just been range bound for a year now and that it's just been a lot of time between 30 and 60K. And this is just sort of noise.
+
+[17:45] right in the grand scheme of things. It's just it's just noise. And ultimately, it doesn't really matter what happens here until we either break down or break up. And we don't know, right? We just simply don't know which way it's going to ultimately go. Obviously, people are placing their bets on which way it's going to ultimately go. But we just simply cannot know ahead of time what it's actually going to do. So
+
+[18:07] you know there certainly are a lot of things we can look at in this market to try to understand you know how what is the best way to navigate this asset class hopefully i've done a decent job of showing you guys in the last video what the downside risk is based on what we've seen in prior cycles but i also wanted to paint the full picture and to show you know why i still have bitcoin why i still own bitcoin and why i still buy it
+
+[18:32] OK, I mean, I'm not selling my Bitcoin. I'm still buying it. And the reason is because even if it does go down, I have the conviction that it would ultimately go back up. But also because there are still plenty of indicators that suggest that Bitcoin could still remain bullish if it can get past some of these hurdles here in the short term. And those main hurdles, I think, are just macroeconomic conditions and the Fed fighting inflation and tapering and rolling over the balance sheet. And then also some of the geopolitical concerns that we are currently facing.
+
+[19:01] And then also, you know, there's going to be some types of regulation coming for crypto. What if it's a good regulation? You know, what if it's good regulation and everyone's expecting awful regulations? Like, you know, maybe everyone's expecting it to be really bad, but then if it comes out and it's really good and allows a lot of institutions to come pouring into the market, then that could be a game changer. Other things that we really didn't have last cycle as much as, you know, this cycle we have...
+
+[19:28] Tesla that bought $1.5 billion worth of Bitcoin and MicroStrategy. And we also have El Salvador constantly buying the debt. So there do continue to remain bullish signs. And there also continue to remain...
+
+[19:42] bearish signs. The truth is no one really knows what's going to happen. Hopefully you can use the analysis that I've shown to come up to your own conclusions rather than relying on someone else to tell you what's going to happen. Because at the end of the day, remember, no one knows. It's all just, you know, these are all just models that we try to figure out, you know, to try to give us an edge. But at the end of the day, these are really difficult things to navigate.
+
+[20:07] And then finally, I guess we will see if Bitcoin can hang above the 100-week SMA. Okay. I mean, you know, historically, if we go below the 50-week, we go to the 200-week. But here we are. We're still above the 100-week SMA. It's currently at around 32.7K. And so we'll see if we can bounce off that. And then another idea for the bulls would be the regression bands. In the same way that we sort of got rejected off the bottom of the upper regression band, if we do come back down to 30K,
+
+[20:35] then maybe we would hold it at support the top of the lower regression band and then trend back up. So I don't know. We'll have to wait and see. And then we'll take it one step at a time. So look, tons of data that we can look at. I mean, we could go through a lot more charts, but you get the idea, right? There's a case for the bulls. There's a case for the bears. Figure out where you stand and then plan accordingly. And all you can really do is...
+
+[21:02] place your bets based on the probability of you think certain things happening and be prepared for either scenario, okay? I mean, I think if you just go big on one scenario, that can come back to bite you. Like if you think that it has to go back to 20K and it doesn't, then you can miss the run to 100K. Or if you think that it has to go to 100K without going back down first, then you might put all your chips in the basket.
+
+[21:24] before you know before you really want to especially if it goes back down further and then you might want to buy more so you need to plan for both scenarios and and
+
+[21:34] uh hopefully hopefully you can navigate the cryptoverse in in a better manner than um you might otherwise would have so there you have it the case for the bulls if you missed the case for the bears go back and watch the prior video and we will continue to see how this market unfolds thank you guys for tuning in check out the premium list at intothecryptoverse.com where you get access to all these charts that we just showed and a lot more including social metrics charts derivative charts on chain charts
+
+[22:02] all these roi charts etc etc etc so check it out subscribe i'll see you guys next time bye

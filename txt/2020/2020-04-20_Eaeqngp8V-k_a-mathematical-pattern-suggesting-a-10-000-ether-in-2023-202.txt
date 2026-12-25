@@ -1,0 +1,98 @@
+---
+video_id: Eaeqngp8V-k
+title: "A mathematical pattern suggesting a $10,000 Ether in 2023/2024"
+date: 2020-04-20
+url: https://www.youtube.com/watch?v=Eaeqngp8V-k
+duration_s: 1007
+words: 2953
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "03:00 Uncertainty"
+  - "11:29 Overvalued"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone and thanks for jumping back into the Cryptoverse. Today we are going to be talking about Ethereum. We're going to be looking at the primary logarithmic regression ban to try to identify the next speculative bubble. So if you guys like this content, then please subscribe to the channel. Click the bell icon to turn your notifications on and like the video. And if you want to discuss these charts, then check out the Telegram channel here in the bottom right hand corner of your screen, which you can also find a link to in the description below. So the first thing I wanted to do was just...
+
+[00:29] provide the last chart of the video first so you get an idea of where we're going. And now I'm going to walk you through how I get there so that you can appreciate, you know, the methods that I took to come to my conclusions. So, you know, a lot of people will make price predictions all the time and they will just...
+
+[00:49] Typically, it's based off an emotion or a feeling or what they want. On this channel, I try to at least provide some type of evidence for it rather than just throwing out numbers. So I hope you can appreciate that. At the end of the day, this is not financial advice. This is pure speculation. No one knows what is going to happen. But with those disclaimers, I think it's at least worthwhile to look at the math and see what it suggests where we could be heading.
+
+[01:18] Let's jump in. So here's the price of Ether. This is the price since it launched, and the y-axis is a logarithmic scale. So note the distance between each major tick is 10x. So just let that sink in if that concept is new to you. Now, a lot of people will talk about logarithmic regression, and they'll measure things by where they were at their all-time high. But what I've done here is I've identified what I would consider to be
+
+[01:47] and non-bubble data so it's hard to you know it's hard to really fit data in speculative bubbles um just because the nature of what's going on there you know it can you know whether whether ethereum whether ether had gone to say five hundred dollars or even if it had gone up to three thousand dollars
+
+[02:07] predicting the exact top is fairly hard to do, and then using that metric to identify how far down you are from your all-time high is somewhat irrational because you're using an irrational metric when dumb money was pouring into the market to identify the health of the asset later on. So what I've done here is I've only included non-bubble data, which is somewhat discretionary, of course, to then fit a logarithmic regression line to the data.
+
+[02:37] And if you're curious what this looks like, it's just 10 raised to, and then everything in parentheses, a times the ln of x minus b, where x is the number of days. So it's pretty straightforward. And then this is what you get when you fit that. And I optimized it to try to reduce the amount of error between these points and the line. Now the issue is that there's a lot of uncertainty in here.
+
+## [03:00] Uncertainty
+
+[03:07] provide some level of uncertainty in terms of what is a fair valuation price of ether and this obviously will expand years and years and years and and the band the width of the band is somewhat arbitrary you know you can make it as as wide as you want but the point is to try to identify these these speculative bubble phases so so this one over here that occurred when bitcoin went above the 20 week back in 2016 the 20-week moving average
+
+[03:35] And then this one, which occurred when Bitcoin reached its previous all-time high. And then the final one when Bitcoin reached, like, you know, nearing the end of its full run before ultimately coming back down into the band. Now, how can we use this? How can we leverage this information to try to identify where the next peak might be? Now, before I go any further, I want to reiterate that on this YouTube channel, we talk...
+
+[04:02] extensively about lengthening cycles and i have a whole video on it it's a 40 minute video i published a couple weeks ago on the evidence for lengthening cycles so i'm not going to cover all of that here but just know that going forward throughout the video the reason why i'm calling for a peak you know sometime potentially in 2023
+
+[04:22] is because of the evidence for lengthening cycles that i've laid out in the past so that is the reason because many of you are going to wonder why i'm not saying the peak is happening in say 2021 i think that cryptocurrency you know bitcoin ether i don't think it's a four-year cycle i think the data proves that and because of that because i feel like there's enough evidence to support
+
+[04:45] that it's not a four-year cycle, and that all the evidence more so points to lengthening cycles, we're going to use this idea of lengthening cycles to identify how high the next bubble might go. So first, let's look at the percent difference between the price and the logarithmic regression line. This primary band that you see going through the middle here, we want to look at the percent difference.
+
+[05:10] This is what it looks like. And notice this is the absolute value, because if it goes below the line, it would be a negative number, but we're just plotting the absolute value, and we're using a logarithmic scale, which is important. Now, the issue with Ether is that it's only really been through one market cycle. It's not like Bitcoin, where we were able to look at several market cycles to try to identify the next speculative bubble peak.
+
+[05:34] With Bitcoin, this is what this regression band looks like if you haven't seen the prior video. So I published a video yesterday on the same thing for Bitcoin, so go watch that if you're interested in it. Now, you can see that for Bitcoin, this is our non-bubble data, this is our primary logarithmic regression band. If we do the same thing, if we take the difference between the price and the log line,
+
+[05:57] this is what we get we get a you know this imaginary line clearly we could easily break it but at least let's look at this trend you know it goes from being overvalued by um several thousand percent so two thousand three four five around five thousand percent then the next one is around three thousand percent the next one is around one thousand percent and we we kept you know we kept saying okay well if we're getting lengthening cycles then if we extend this out further
+
+[06:25] then maybe in 2023 or 2024 um maybe even the end of 2022 but i'm thinking maybe the middle of 2023 is most likely we would expect to be off that primary regression band by about two to three hundred percent if you look at where that would be then that would have that in 2023 the primary band is at around 40 000 which would be say our fair valuation so if we're about two to three hundred percent above that then that puts us at around a six figure bitcoin so
+
+[06:55] let's look at where ether would line up on this so i just superimposed the graph of ether in time so the x-axis looks kind of weird basically because i just merged the two graphs together but just know that they do basically line up and you can see that in the last market cycle ether the evaluation of it with respect to the trend line the primary regression band the percent difference went significantly higher than it did for bitcoin
+
+[07:22] But if you shift this to the prior market cycle of Bitcoin, you see that it lines up almost perfectly. So if you shift the 2017-2018 peak of Ether back to 2013, where Bitcoin had a peak, you can see that they were both overvalued with respect to that primary logarithmic regression band by about the same percentage, namely somewhere around 2,000 to 3,000%, somewhere around that region.
+
+[07:52] We can say, we can then maybe extrapolate this, which obviously is somewhat dubious. I'm in the sciences myself. My PhD was in engineering, so I know extrapolating is not something that you can do lightly, and this is why it becomes hugely speculative as to where I'm going with this, because there is a ton of unknown.
+
+[08:15] There's a ton of unknown data that we don't even know, and this just takes into account price. It does not take into account other fundamental effects or anything like that. And because of that, obviously take it for what it's worth. But I hope that this video at least provides people with what I consider to be a somewhat grounded prediction that isn't just someone's emotions throwing out a number just so they can get some upvotes. So here...
+
+[08:43] we can see that if you compare it to bitcoin in bitcoin's prior market cycle before the 2017 bubble you can see that it's fairly similar now with bitcoin it then quickly went to another all-time high four years after this one but i think we are in a lengthening cycle and i think bitcoin does drive the cryptocurrency asset class
+
+[09:06] and for that reason i don't think that ether would peak in 2021 now i've also been a big proponent of the 20-week moving average now if bitcoin gets above the 20-week moving average and holds it as support for an extended period of time then we could see you know a substantial move in the price of ether because we saw it in 2016 when bitcoin got above the 20-week could it be a coincidence maybe it is but at least you know you know that that piece of information now so that if it
+
+[09:34] If it does give Ether the momentum it needs to really get a rally going, then it might be the 20-week, because historically that is what helped Ether really head off to the races. So let's go back to Ether. Here you can see our percent difference between the price and the primary regression line. Now, if this is our target, why is this our target? Well, if you go back to the prior graph,
+
+[10:03] you can see that with Bitcoin, the next peak was 1,000% overvalued from the regression line. So if we go to Ether and draw out where 1,000% overvaluation would be, it would be in this region in 2023, which is where I'm putting it because I think that it's a lengthening cycle.
+
+[10:26] and i think that there's a good chance that ethereum that ether will mimic what bitcoin does even we've seen it throughout the bear market throughout the bull markets the volatility the annualized volatility is greater than bitcoins that that's to the upside and to the downside um so let's expect this to continue it might not continue but let's suppose that it does so if it does then it would put our our overvaluation with respect to the trend line at a thousand percent
+
+[10:55] and if we take into account the information from lengthening cycles it would put it in 2023 so plus or minus some tolerance obviously so then if we draw a line from the peak here we can start to develop the same you know imaginary upper bound that bitcoin has
+
+[11:14] And if we continue this, maybe, and this is completely randomly drawn, I did not spend any time drawing this line, I'm just drawing, you know, what theoretically could happen, that we get to an overvaluation of a thousand percent sometime in 2023. Now, what does this mean? What are we overvaluing? What is the price that is being overvalued by a thousand percent? Well, then we need to go back to the regression line. So here, if you look in 2023, you can see that the fair value of Ether,
+
+## [11:29] Overvalued
+
+[11:43] in 2023 according to this regression band which is fit to non-bubble data throughout the last market cycle the fair valuation would be around a thousand dollars okay so if the fair valuation is around a thousand dollars and we're saying that the trend continues to emulate what it has done with bitcoin and it's a thousand percent overvalued at that time we see a speculative bubble
+
+[12:10] then it might go just higher than $10,000. So you could see something around that region. Now, does this mean it has to go to $10,000? No. We might see the volatility reduce even more. We might not follow Bitcoin exactly. I mean, we won't follow it exactly.
+
+[12:30] it's not hard to imagine that it's it's it could be correct within some tolerance so even if it were to go to say five thousand dollars or even fifteen thousand dollars what's a few thousand among friends we're just looking at a macro level picture you know i don't have a i don't have a crystal ball or anything like that i'm just using the math that i have
+
+[12:49] to try to identify trends and, you know, patterns over the macro scale to try to provide information to you guys rather than just putting out a prediction that's meaningless to get people's hopes up. So I do, I mean, while this is an optimistic prediction, I think it is based on something that we can actually look back at and see historical or at least data from a different cryptocurrency, Bitcoin, and see what it did.
+
+[13:17] So if this were to happen, then if the price, if the fair valuation of Ether were $1,000 in 2023, but we saw another speculative bubble, then it might take us, say, 10 to 11x above $1,000. And it might take us, say, you know, it'd be like $11,000 plus or minus a few thousand dollars. Okay, so that I feel like is what the data suggests. I think this is, you know, theoretically could get us to a $10,000 Ether.
+
+[13:46] Now, a lot of you are going to think that sounds absolutely insane, and how could that possibly be? Take into account that this is also assuming that Bitcoin is at $100,000 itself. So if Bitcoin is at $100,000 based on the regression ban we showed earlier, so you can imagine if Bitcoin is... Let me get back to Bitcoin. I think I passed it, actually. So if Bitcoin here is...
+
+[14:14] if it's at a hundred thousand dollars out in 2023 let's say it has a speculative bubble up to a hundred thousand then if you know ethereum ether getting to ten thousand the ratio is 0.1 which the ratio has been 0.15 i believe in the past so it wouldn't be that you know insane for for that to be the valuation of ether especially if the valuation of bitcoin is 100k so just take that into consideration
+
+[14:40] And then finally, I just wanted to put on the last graph so you can kind of see what I'm thinking. I'm thinking, you know, this continues to stay in the regression band for the next, you know, couple years. But even though it's staying in the band, the band is increasing. So I would expect the price to increase as well. Obviously, you could see short-term volatility to the downside, to the upside. Daily price moves are irrelevant.
+
+[15:06] A lot of times, monthly price moves are irrelevant. But at least if you look at the macro scale, you can appreciate the longer-term trend of the asset. And obviously, if we were to go up to around a $10,000 Ether, I would expect us to then retrace, not back to that regression band, which may be around, say, $2,000 to $3,000 at the time. So this would be out in, say, 2024 or something like that.
+
+[15:34] So, if you guys like the channel, again, please subscribe. Turn your notifications on and like the video. Leave a comment below to let me know what you think about it. If you think, you know, if you think what I'm covering has provided some level of data that you haven't seen before, rather than just giving out a random prediction. If you think I'm leaving something out, I mean, obviously you could point to a number of fundamental aspects, and that's fine. If you want to discuss these charts.
+
+[16:02] then check out this Telegram channel, which you can find in the description below. And if you want to support the channel and get premium content, I do publish a weekly newsletter where I go through different ideas and I publish the risk metric for Bitcoin, Ether, and Litecoin, amongst some other stuff, even looking at traditional markets. So if you guys like that, then check out the Patreon channel in the description below. So I hope you guys enjoyed the content. A lot of people were asking for this, so I just wanted to borrow.
+
+[16:29] provide an update, provide the data to show why I think 10,000 Ether is on the cards in the next bull run, and we'll follow along. I mean, the video is public, so we'll follow along the next few years and see what happens. So I hope you guys subscribe, and I will see you guys next time. Bye.

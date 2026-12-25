@@ -1,0 +1,75 @@
+---
+video_id: jJtgpT9WChs
+title: "Bitcoin: Long-term momentum shifts and short-term support"
+date: 2020-11-29
+url: https://www.youtube.com/watch?v=jJtgpT9WChs
+duration_s: 649
+words: 2047
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:40 Moving averages"
+  - "05:50 Shortterm support"
+  - "07:20 Bull market support"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone and thanks for jumping back into the cryptovers today we're going to talk about bitcoin and we're going to be looking at the current state of the market and look at some longer term momentum shift indicators as well as some shorter term things to help give us an idea of where we currently are so if you guys like the content please subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below
+
+[00:24] So the main thing we want to do here is look fundamentally at where we are in terms of the grand scheme of a market cycle. And one of the things that we can do to look at this are to look at some of the longer term moving averages and see how they are playing out in relation to each other. So one of the things we can actually do is look at the 100 week and 200 week moving averages. Now, unfortunately, when you look at this chart, it only goes back a few years. You can see the current price of Bitcoin is
+
+## [00:40] Moving averages
+
+[00:53] 18,200 at the time of this video. We're going to switch it over to the BLX, which only shows the closing price yesterday, so 17.7. So that's the discrepancy between why it's lower than the current price. It's just because it shows the closing price from the last day. So if on this chart we put on our 100-week and 200-week moving averages, this is what you get. So the 200-week is the purple one, the 100-week is the blue one. And one of the things we've noted is that
+
+[01:21] During the last market cycle, the 100 week basically came up to and hugged the 200 week before going back up. So you could argue that the price moved up and it essentially enabled these two moving averages not to cross. Okay, whereas so far in this market cycle, we've seen a similar type thing where the 100 week is coming towards the 200 week and they start to get close to one another.
+
+[01:47] however so far they have not converged and in fact in the short term it appears that they're starting to diverge again now it's kind of hard to tell exactly what's going on in the relationship between these two moving averages so what we want to do is we want to put on um basically the division of these two moving averages so this into this script here is simply the 100 week moving average divided by the 200 week moving average of the price of bitcoin
+
+[02:16] Okay, so that's all we're looking at. We're looking at the 100-week moving average divided by the 200-week. And you can see a pretty nice wave here, essentially, oscillating. So what we want to do is we're just going to take a line and we're going to try to see, okay, is this our general, you know, outline of the market, right? Is this basically what we're going to be oscillating between?
+
+[02:41] As we go through each market cycle. So this is what we're currently doing. You can see that we We started up here. We came all the way down back up Slightly higher slightly lower than the past time and then this one was slightly higher so note that if you were to draw a line at this top all the way over and This top all the way over
+
+[03:06] then we're not quite reaching each extreme during the next peak and the next valley. If we take a measured move from this top, which was the prior global top, and go down, you can see it's approximately 5% or 6% away. And if we go to this point and go up, you can see it's about 10% away. Or if we measure it down, about 8% or so.
+
+[03:35] One of the interesting things is, and we would expect this because we know, we recognize that macro level volatility of Bitcoin is in fact decreasing. With that in mind, we probably would expect these moving averages to not get so far apart from each other as we continue on throughout each market cycle in reference to prior market cycles. So one thing we may expect to see, and remember moving averages are lagging indicators. So the peak.
+
+[04:03] The peak, well, I mean, the peak of the moving average obviously is not the same time as the peak of, say, the price. The peak of the division is also not the same time as the price. And in fact, the peak of this division around here was right before this major crash. So if you look at this peak here.
+
+[04:26] From that point, the price of Bitcoin dropped 75%. And then if you look at the peak here, it was right before the price of Bitcoin dropped around 53% or so. And then the bottom was here. And it was basically before the price appreciated 3,000%. And the bottom, we just put the bottom in. That would correspond to this point.
+
+[04:52] We obviously recognize diminishing returns, but if we were to go up, say, you know, if we were to go up, say, 3,000%, which I don't think we would, that would be what we did from last cycle at this point, it would put the price of Bitcoin around $350,000. However, we, you know, I think we're a little bit more pragmatic recognizing we're going to get diminishing returns. We would probably, you know, expect something, you know, maybe somewhere in this ballpark between $1,000 and $200,000.
+
+[05:21] we would also expect this moving average to continue you know to do something like this right where it continues to maybe oscillate between between this window and maybe the next time we get back up to the top of the range we can we can speculate on whether that means there's going to be another impending dump so hopefully this analysis on the the macro view
+
+## [05:50] Shortterm support
+
+[05:43] of bitcoin is useful now we also want to look at at the short term and and and when i say short term i still mean somewhat relatively long term but shorter than what we're currently looking at so we're going to hide the 200 week and the 300 week and now all we're going to do is we're going to put on the price minus the 20 week over the 20 week to see where we are now we made a video about a week ago or so telling people to be cautious
+
+[06:08] mainly just because of how inflated and extended the price of Bitcoin had gotten. We did drop back down shortly thereafter. And now we've trended back up not quite as high as we reached before. We reached around 19.5. We're currently at 18.2. But some nice things about drops like that are that it does allow the 20-week moving average to slowly catch up. And if we were to draw a line at where the current 20-week moving average peaked,
+
+[06:38] And this is the price minus the 20 week over the 20 week. You can see it had a short term peak right here, which also corresponded to some short term peaks of the 20 week moving average in the last market cycle. And you can see, in fact, that in the short term, we have come back down a little bit. So instead of being 54 percent over the 20 week moving average.
+
+[07:02] we dropped back down to about 44% over the 20-week moving average. So the nice thing is the price came back down a little bit. It allowed us to not be so overextended, but it also allowed the 20-week moving average to continue to play catch up. And the reason we want the 20-week moving average to catch up is because we know that in a bull market, the 20-week moving average is our bull market support line. And that when you hold it, sentiment can change on a dime, right? We hold it here, we go up.
+
+## [07:20] Bull market support
+
+[07:31] we hold it here we go up hold it here go up hold it here back up here back up here back up don't hold it bad knees bears the grizzly bears are coming out not friendly neighborhood bears that you might see in these regions but the grizzly bears and the polar bears are coming out not the koala bears or the panda bears so if we go back over
+
+[07:52] and look right we had a we held the 20-week moving average and then we we started to trend back up so with us trending back up we also want to recognize just always keep an eye on the 20-week moving average we'll probably do a new video soon talking about where it is as we as we come into the new week so right now the 20-week moving average is around 12 300 12 400 obviously it depends on exactly what exchange you use
+
+[08:16] but we're dealing with approximately 12,400. We also know that the 20-week moving average is increasing by about $400 per week right now, just based on going back 20 weeks and investigating where we were 20 weeks ago.
+
+[08:30] Um, if you, if you go back 20 weeks ago, you can see we're replacing $18,000 or replacing a $9,000 with $18,000. You divide that by 20 because it's weighted in one 20th. That'll give you about $400 increase. So we would expect the 20 week moving average to go up of at least about another $400 as we get in the, the weekly close here in, in a few hours. So with that in mind, the, the 20 week moving average will be inching.
+
+[08:57] ever so closer to 13 000 i don't think we're going to quite get to 13 000 obviously with a 20 week moving average but this week should get us a lot closer to it and then next week we'll probably go into a 13 000 bull market support for
+
+[09:12] Bitcoin. That's where we want the bulls to come out and hold the line in the event of a dump. We don't know when the dump will happen. By the time a true dump does happen, the price could be 14 or the 20 week could be at $14,000 or $15,000. But for now, the 20 week moving average is at 12,300 12,400. So that's what we want to keep an eye on. And obviously just keep an eye on it because ultimately we will revisit it at some point.
+
+[09:38] And when we do, there's no need to get super panicky, right? We just want to make sure we hold the line. And if we don't, we're essentially kicking the can down the road. So hopefully you guys enjoyed the content. Remember to subscribe if you guys like the content. We also have exclusive material for those who want to join the premium list. We have a Black Friday sale going on for approximately one more week. So I know Black Friday is over, but we will extend it for at least one more week. So make sure you check it out if you want to get access to weekly reports, weekly videos.
+
+[10:06] premium telegram alerts channel the telegram chat room the risk dashboard which is what i use to trade some of the trading view indicators we're gonna i'm gonna be adding more here in a bit but we have several trading view indicators and then also the dynamic dca dashboard so if you guys are interested in the premium list that's how i monetize the channel no in um no in video promotions no paid sponsorships or anything like that no adsense no affiliate links if you guys like the content you can you can
+
+[10:35] join it, and get access to more content. And at the very least, make sure you subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel in the description below. Check out the Black Friday link to the premium list in the description below, and I'll see you guys next time. Bye.

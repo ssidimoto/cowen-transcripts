@@ -1,0 +1,103 @@
+---
+video_id: lmFNgybYMSg
+title: "Chainlink: A class of its own"
+date: 2020-07-07
+url: https://www.youtube.com/watch?v=lmFNgybYMSg
+duration_s: 864
+words: 2798
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introducing link risk chart"
+  - "03:04 Using risk metrics for trading"
+  - "06:18 Link vs bitcoin performance"
+  - "08:05 Regression analysis and ROI"
+  - "09:51 Historical context and outlook"
+  - "12:05 Final thoughts on link trends"
+---
+
+## [00:00] Introducing link risk chart
+
+[00:00] Hey everyone and thanks for jumping back into the cryptovers. Today we're going to talk about Chainlink. So if you guys like the content, please go ahead and subscribe to the channel, give the video a thumbs up. And also if you want to talk about these charts, then check out my Telegram channel here, which you can also find a link to in the description below. So the first thing we're presenting is a new graph that you guys have not seen before. I recently made it and it is the Chainlink risk chart.
+
+[00:27] Now, if you're not familiar with this, I've made one for Bitcoin and for a few other coins, where essentially, if it's blue, it means the risk level is low. If it's red, it means the risk level is high. The one for Bitcoin, it takes into account diminishing returns, lengthening cycles, this obviously reduced macro level volatility. So it's hard to make it for other coins like Link.
+
+[00:55] just because it hasn't really been around that long. But that doesn't mean we can't try and try to come up with something that we can use until maybe down the road where we can redo it with more data. So at the present time, this is what we have. This is the price of link on the primary y-axis. No, this is a logarithmic scale. So this is 10 cents, this is a dollar, and this is $10. And then our risk is just going from zero to one, color-coded from blue to red.
+
+[01:25] So it helps you maybe move in and out of the market by looking at the risk level. Now, some of you may be wondering, well, why our current price is higher than where we were over here, yet the risk level is higher here. So the way the risk metric works, I mean, the equation I have is not exactly published, but the way it works is it takes into account how quickly it gets to those points. Like in the same manner over here.
+
+[01:51] um similar to this point but on this on the move we've currently been in it's been more of a slow and methodical increase rather than you know a parabolic move even though it maybe can sometimes feel parabolic um it's still uh you know this is still somewhat insignificant compared to what happened back in in 2019. so uh some of the caveats to the risk metric for link would be that if we were to experience um you know a bull market and in terms of the whole cryptocurrency market
+
+[02:20] then the risk level here could just be blown out of the water in terms of what you might see later on. But for now, this is what we have to work with because this is normalized from zero to one. So it's assuming that this parabolic move here is essentially Link's cap, which I'm really hesitant to say that would be the case. And in fact, I think there's a decent chance it's not the case. But until Link has gone through a full market cycle, this is all the data we have to work with.
+
+[02:50] very end of 2017 and this bear market and then the 2019 move and then the path sideways has been on for the last year or so and then starting to move back up.
+
+## [03:04] Using risk metrics for trading
+
+[03:00] So this is what we have. It helps you to DCA in and out of the market by looking at the risk level. Now, if you're curious about that, here I've taken the color code out of it. So you can just see the risk is on the secondary y-axis over here, and it's the red curve that you see. And then the white is just the price of Chainlink. So you can see here that the risk has been going up. We actually got down to a value of around...
+
+[03:25] a little over 0.3 not too long ago and it's recently been moving back up and the current value is actually around 0.55 so if you follow if you follow the risk metric on on the other coins uh the risk on link is is actually 0.55 just so you guys are aware
+
+[03:43] Now, the idea behind this risk metric that I use for other coins is, you know, you buy it at certain levels and you sell it at others. You could do this method where you're buying it between 0 and 0.5 and selling between 0.5 and 1. Obviously, this doesn't mean you sell everything at each level, but it could be a more systematic way to go about your position. I mean, this is not financial advice.
+
+[04:04] this is just strictly what i use to manage my own crypto investments just so i stick to the math rather than my emotions you could also you know choose to maybe buy it to a higher risk level or just not buy in this risk level and only sell up here if you're wanting to hold longer avoid short-term capital gains you could just you know you could hold until it gets to say a risk level of 0.7 so back in this region or in this region and then sell incrementally on the way up you could just
+
+[04:35] uh go the yolo approach which i certainly don't recommend um but i mean you know if you're if you're not really interested in selling then you do at least need to be aware that uh you know if if link were to go up significantly you know from where it even is currently if we were to see a an amazing bull market
+
+[04:53] over the next say three years then of course if there's a subsequent bear market which there likely would be link would be subject to that so you just have to take this into consideration in the same manner that you know the price dropped from here um down to here or you know in 2017 where a drop from over a dollar down to you know
+
+[05:11] 10 cents or so uh you know these things can happen in the cryptocurrency market what's interesting with link though is it does tend to kind of sometimes just do its own thing um and and we've talked about this a lot of different times and we'll and we'll get that it we'll get more into that later in the video
+
+[05:28] so let's say this would be the approach you took let's say you bought in these risk levels you decided not to do anything in this band here and then you started selling up here so the idea is if you were to do it dynamically you would be buying more down here and even you know less less less and less so in this risk level here you're not buying as much and these green this band corresponds to the risk level you know the red line coming into this region so that way you can reduce your overall
+
+[05:54] uh your weighted risk and you can also get your average buy-in lower by by waiting your buys higher when the risk is lower so this is a general idea um if you want to see the live risk levels i do have them on you know
+
+## [06:18] Link vs bitcoin performance
+
+[06:09] it's it's the premium list so you'd have to subscribe to that but you can find it at intothecryptoverse.com it is a monthly subscription if you are interested in that check it out otherwise i will post videos on chain link on my channel from time to time and give you guys updates um so here is is the the chart i really like showing it's just the price of link versus time color coded by whether bitcoin is above the 20-week moving average or below
+
+[06:35] clearly you can see that when bitcoin is above this is when link tends to go parabolic and even we said it we caught it over here we said link is likely to to really start you know continue to move up i mean it was already moving up but we were saying that okay bitcoin is about the 20 week this is when link really does tend to shine and it shows that it's shining once again and the reason why i say say it's you know somewhat in a class of its own
+
+[06:58] is because a lot of coins tend to bleed when bitcoin is below the 20-week moving average with respect to bitcoin but chainlink doesn't really do that it kind of holds its fair valuation or increases a little bit with respect to bitcoin certainly when bitcoin is above the 20-week link has always been gaining on bitcoin when bitcoin's below the 20-week i mean as we've mentioned it went down and then up and then up and then down but actually it does tend to increase in value with respect to bitcoin
+
+[07:26] essentially at all times um it just tends to make more parabolic moves with respect to bitcoin when bitcoin is above the 20 week so i think this is fairly interesting this is the trend line we've drawn before you can see we've we kind of held it as support a few times and now we've recently popped back above it don't forget that there also could be you know some resistance i'm not a huge fan of imaginary lines but
+
+[07:47] i just want to show you guys this one um so remember during a bull market if bitcoin's going to 100k then it could be harder for link to continue say this uptrend um that it's been in with respect to bitcoin if bitcoin is also going up say 10x or something so just keep this in mind
+
+## [08:05] Regression analysis and ROI
+
+[08:05] This was to give you an update on our regression analysis of link, the yellow line being our fair evaluation, which is fit to the equation 10 raised to the power A times ln to maximize B, where A and B are fitted coefficients, and X is time. And note that it is just fit to minimize the logarithmic difference between the price and the regression line.
+
+[08:28] So this is how it's made. And then this would be just kind of our upper speculative bubble region, which corresponds to currently at around $8 at present day. But note that the upper part of this band would reach around $100 by 2023. Not to say it can't go a lot higher. That's just what this fit for now suggests. And then our lower bound over here is still pretty low. It's just around a dollar currently.
+
+[08:56] If we overlay the Bitcoin being above the 20 week and below the 20 week, you can see this is what we get. It tells a similar story. And I know it's interesting because, you know, seeing moves like this where it goes 15% up in one day, you know, this is fairly significant. But for Link, it's kind of just business as usual.
+
+[09:18] And this is one of the reasons why I really like Chainlink is that it just continues to impress in terms of your ROI. And speaking of ROI, this is the 30-day ROI versus time. So you can see it fairly frequently flirts with that 2x level or 1.5 and up level. So within a month, there's a lot of times where you'd be seeing 1.5x plus or minus.
+
+## [09:51] Historical context and outlook
+
+[09:46] 0.5 or something so it's it's fairly fairly attractive from that standpoint if you look at the 90-day roi as well you can see that the 90-day roi has seen you know a 5x a 6x in 2019 currently it's sitting around the 2x it's already even seen a 2x twice this year in terms of its 90-day roi so this is also really impressive from link if you show you know how link has performed since inception
+
+[10:15] You know, it tells a fairly poetic story in the sense that it really does look fairly similar to Ethereum, you know, increasing at a fairly consistent pace. The thing is, is Ethereum was born into a bull market, whereas Link was born into a bear market. So despite the fact that, you know...
+
+[10:34] Link hasn't had the best, say, environment to see a price move, it has still been continuing to more or less go up. And this is what is really impressing me, and it's one of the reasons why I would be very eager to see how Link performs when it is a full-fledged bull market, if and when we get there. And so this is certainly what I would be looking out for, because you can see that this type of move here, where Link was starting to go parabolic,
+
+[11:01] it looks really similar to ethereum's parabolic move but it was cut short right because you know bitcoin is is not really in in that full-fledged bull market yet speaking of bitcoin if you put bitcoin on the chart it just kind of shows you a reference i mean the the euphoria that you feel holding link where you can see it's already up over 20x from the bottom
+
+[11:25] While this is impressive, I mean, look at how Bitcoin performs. So you can see kind of what has been obtained by Bitcoin. I'm not saying that Link will reach that level, but it just kind of puts some perspective into how quickly Bitcoin moved. If you put this on a log-log scale, so you're looking at the ROI on a log scale and the day since inception on a log scale.
+
+## [12:05] Final thoughts on link trends
+
+[11:50] it does look really interesting and you can see that that link is really starting to move up um and isn't i mean it's you know it's it's fairly far away from ethereum's roi from inception but again ethereum is a lot older than link and it has lived through a bull market um so obviously we'll continue to follow link i hope you guys enjoyed the content before we go i want to remind you that one of the ways that you can you know you can try to try to guess what what link is or where it might be headed is follow what bitcoin is doing and remember
+
+[12:20] We have talked about the 20-week moving average with Bitcoin and knowing that this is our support in a bull market.
+
+[12:27] and when we break it this is when altcoins tend to perform not so well so that doesn't mean that link would necessarily dump i mean if bitcoin were to go below the 20 week then certainly link would likely lose some value um but over the long term uh i am still fairly bullish on link and continuing to see it gain value against bitcoin and against fiat so be on the lookout for the 20-week moving average for bitcoin currently the 20-week is
+
+[12:53] it's i think it's around 8 300 or so um so be on the lookout for for that uh that is something that we will uh obviously be following on the channel so look out for 8 300 for for for the 20-week moving average um in terms of where link may headed may be headed if you see that bitcoin is continuing to stay above the 20-week moving average then again i i think business as usual with link you know i i would i would just continue to expect
+
+[13:21] that um we're going to see it continue to rise in value against fiat and against bitcoin so again this is not financial advice this is just my own perception of the market using more of a data science quantitative finance approach let me know what you guys think about it in the comment section below if you guys like the content please subscribe to the channel give the video a thumbs up maybe share it with a few people so they can see the cryptocurrency analysis from a different perspective than you'll find on most you know other other um
+
+[13:50] outlets and please if you if you do want to you know to to get access to exclusive content then you can check out my premium list at intothecryptoverse.com where you will get the live risk level of link and then if you want you can also just check out the public telegram chat room if you want to discuss the stuff we could always use more link marines in there we do have currently around 3 800 people in there and it is growing fairly rapidly so
+
+[14:19] Thank you guys for tuning in. I hope you guys enjoyed the content. I'll see you guys next time. Bye.

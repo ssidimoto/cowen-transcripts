@@ -1,0 +1,144 @@
+---
+video_id: HoYvwlEuhkM
+title: "Bitcoin: Bull, Bear, and Accumulation Years"
+date: 2020-10-15
+url: https://www.youtube.com/watch?v=HoYvwlEuhkM
+duration_s: 1333
+words: 4180
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Bitcoin annual ROI analysis"
+  - "01:09 Logarithmic scale analysis"
+  - "03:46 Yearly ROI classifications"
+  - "05:07 Data trends and conclusions"
+  - "08:23 The 2020 outlook"
+  - "10:45 Market cycle segmentation"
+  - "12:52 Future projections"
+---
+
+## [00:00] Bitcoin annual ROI analysis
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and we're going to be measuring the roi from the beginning of each year through that year so year to date basically for this year and then looking at that same metric every year going back to 2011 we obviously don't include 2010 because i only have price data reliable price data starting pretty late in 2010 so we're starting with 2011 and going through 2020
+
+[00:28] it is somewhat arbitrary i would agree to use to use the first of the first of the year as your reference point for any given year but this is what is used by a lot of people obviously the year-to-date metric which you'll see on a lot of different assets so we're going to use it in this video of course we also look at the running roi and many other things on this channel
+
+[00:48] uh but this is just one video to help help us you know put the puzzle pieces together so if you guys like the content please go ahead and subscribe to the channel give the video a thumbs up we try to do things a little bit differently around here look more at custom charts data science quantitative finance modern portfolio theory but of course we also do pull up trading view um from time to time so in this in this video we have the yearly roi
+
+## [01:09] Logarithmic scale analysis
+
+[01:14] on a logarithmic scale. So if you're not familiar with this, 10 to the zero is just one. So if the ROI of any given year is less than one, it means you basically experienced a loss on that investment. It might not be a realized loss, but at least on paper, you were down for the year.
+
+[01:34] Now, if it's up here at 10 to the one, this means a 10x. So if it's above this line, it means you saw a 10x had you purchased on the first of that year and then sold at the end of that year. And then 10 to the two would be 100, so 100x. And then 10 to the minus one would be 0.1, meaning there's not a year where from the beginning of the year to the end of the year, it ended it at this level. But of course, we do know that from certain reference points,
+
+[02:01] There have been 80 to 90% drops in the price of Bitcoin within a certain period of time. But again, this video is just focused on as measured from the first day of the year. So January 1st, and then what the ROI was for that year going forward. So it looks kind of messy when you plot out all the years, but we can actually show it in a little bit.
+
+[02:27] better way better way so one of the things we can do is we can look at the yearly roi for for years where the roi was greater than 10 okay and this means from the beginning as measured from the beginning to the end of the year so you can see these there were three years where this occurred 2011 2013 and 2017 so in 2011
+
+[02:50] It actually went up to over 100x at one point, but it still managed to finish the year at over a 10x ROI on your investment. In 2013, it also went up almost to 100x, but ultimately it finished off the year at a modest 50 or 60x or so.
+
+[03:11] And then the last one is in 2017, where it more or less systematically increased throughout the entire year to finish off somewhere between 10 to 20x. And we know this is the case because, I mean, this one is a market cycle or a bull market that many of you guys experienced because it was only a few years ago. So we see that there's three key years where the ROI as measured from January 1st yielded over 10x.
+
+## [03:46] Yearly ROI classifications
+
+[03:40] as measured on december 31st at the end of that year now we can we can highlight that and look at it like this we can also show that there were two years that saw an roi in which you would have lost money so out of all 10 years that we have so 2011 to 2020 out of all 10 years there were only two years where had you bought bitcoin on january 1st you would have experienced or have seen a loss
+
+[04:10] by the end of the year okay only two years many of you guys know what years those were 2014 and 2018 okay and you can see they both of them at some point were slightly above break even but they ultimately just trended down for the duration of the entire year so it is somewhat arbitrary to measure it from the starting point of that year but it is interesting to see that both of these basically just trended down for the duration of that year
+
+[04:37] Now, this one obviously is the regime where the ROI is less than one. So clearly, ideally speaking, of course, hindsight's 20-20, but ideally speaking, you would not be investing in Bitcoin in years where it's just trending down, of course. But how can we know that ahead of time? Well, of course, if you follow this channel, we try to do the best we can to identify.
+
+## [05:07] Data trends and conclusions
+
+[04:58] um years you know try to best identify the different types of years that can that can occur so if we put these together so now all we're showing are the the the years where we had a bull market so and by bull market i mean i should be clear
+
+[05:17] it needs to have had an ROI of 10 or more, okay? And of course, an ROI of two or three in a given year would be considered a bull market. But for the purposes of this video, we're just breaking it up into losses, and then years that experienced at least a 10X ROI. And then you can see that this covers half of the year. So 2011, 2013, 2014, 2017, and 2018 are either described as seeing more than a 10X,
+
+[05:47] or a loss okay so then if we look at if we highlight these we can see okay well there's this big regime in here where none of these years go so let's plot those well when we do that you can see that it corresponds to the other five years and and 2020 is not completely in the record books yet but it looks like it will fall within this category there's five years 2012 2015 2016 2019 and 2020 one of the things you notice though is that
+
+[06:15] Despite the fact that we're leaving the entire regime from an ROI of 1 to 10 as this category, it turns out that all of these other years that were not a 10x ROI or not a loss actually had an ROI between 1.3 and 2.6. So despite the fact that there could have been ROIs as measured from January 1st of any given year,
+
+[06:43] from three four five six seven eight and nine x not a single year has yielded an roi of that amount um since inception of bitcoin in fact everything you know we know that three of the years 2011 2013 and 2017 were above 10. 2014 and 2018 were below one so bad years and then the other five years are what i would consider to be accumulation
+
+[07:10] accumulation territory okay and and you might say well an roi of 2.6 is a lot and i agree it is a lot but still when bitcoin is slowly trending upwards you can argue that it still is somewhat of an accumulation year right you can say well you know it was still before the final year where it really took off it was still say within our logarithmic regression band that we like to talk about on the channel therefore during that year it was actually a decent time to be accumulating bitcoin
+
+[07:39] Okay, and these were all years that were between 1.3 and 2.6. And we know that accumulating Bitcoin in 2014 and 2018, for the most part, was not a good idea. Of course, you could argue, well, if you started accumulating it at the very end of those years, you could have actually seen a pretty decent ROI in the short term. But all we're looking at right now is trying to identify the years as what they are, right? So we have three years that are over 10x. We have...
+
+[08:04] two years that saw a loss and the other five years were between an roi of 1.3 and 2.6 and this is a great reason why bitcoin as you can see has been such a great investment out of the last 10 years there's only two years where you would have experienced the loss at the end of the year had you bought at the beginning so we are here within 2020 you might wonder well how are we here it feels like it's been a really great year for bitcoin but
+
+## [08:23] The 2020 outlook
+
+[08:32] Short-term memory loss, if you guys remember, the price of Bitcoin on January 1st wasn't too different from where it is today. I think it was between $7,000 and $8,000 or so. So yes, we went down to $3,800, but as measured from the beginning of the year...
+
+[08:48] we're not that much higher, okay? Obviously, we're not even 2X higher because a 2X would obviously mean we would need to be somewhere between 14 and 15K or so. We're not even there. Might even be a little bit higher than 15, depending on where it was in the 7,000s. But the point is that this year, as I've said many, many times, and I've said on my channel many times, 2019, 2020,
+
+[09:12] and I even think so, 2021 will be the accumulation years of this market cycle. Okay, so we are currently here. I would anticipate there's a good chance that we will in the year with an ROI as measured from January 1st between 1.3 and 2.6 as we've seen all these others. Of course, it might not. It could come back down or it could go above it, but there's a pretty good chance. It seems like there's a pretty decent chance that it's going to do so. And to give you an idea why,
+
+[09:40] if we in the year between 9353 and 18707 that was measured where i got the reference point for my data um then we would in the year between 1.3 and 2.6 so i think there's a pretty good chance that the price of bitcoin finishes the year between these two values and if i had to guess i would say it'd be closer to you know this value than this value but i might i could be wrong i mean it could be we could finish the year maybe somewhere in between
+
+[10:07] um i i think there's a better chance that we finish it closer to around you know maybe 10 000 to 12 000 maybe 13 000 or so somewhere in that ballpark i don't really anticipate the price of bitcoin getting close to 20 000 by the end of this year okay i don't anticipate it getting close to 20 000 by the end of this year now if we if we look at everything we can see that again there's a huge gap here right if we if we narrow if we narrow these down to just
+
+## [10:45] Market cycle segmentation
+
+[10:36] this area we can see there's a huge gap between an roi of approximately three all the way up to a little over 10x okay now one of the things we can do to look at this in a fairly different way is to is to plot out the years so we have all the years over here we we right next to it if it's a bull a bear or an accumulation phase okay so and again i'm i'm calling a bull market in this context is anything that experienced a 10x roi
+
+[11:04] from from the from january 1st of that year okay um and in this context we see that we okay we had a bull here
+
+[11:12] a bull here and then a bull here so oh looks like it linked into good bet okay if we're just if we're just measuring it from from a year to date perspective i get that this is somewhat arbitrary but this is just one more tool we can use in our toolbox it's not meant to be all-encompassing i'm sure some of you might say well you should measure you know the running ri well we did that too right it's all over the channel but this one is just focused on on year-to-date stuff so we have
+
+[11:37] Bull here, 2011, bull 2013, bull 2017. So we can kind of see it's elongating a little bit between these cycles that we see at 10x. If we look at bears, we can see we've only had two. And that is indicated by years where the ROI went down from where it started from. So 2014 and 2018. Then if we look at accumulation phases, we can see, okay, well...
+
+[12:03] And by the way, an accumulation phase is measured in this instance as an ROI that's between 1 and 10. It turns out that all of them actually happen to be 1.3 and 2.6, but the way that I initially was measuring it was just between 1 and 10. And obviously, if it had been a 9x ROI, you might say, well, that's clearly a bull market. And if we had a 9x ROI, maybe I would have...
+
+[12:27] broken it up in a slightly different way. But because it happened to come out like this in such a nice methodical way where everything that was down here was pretty tightly packed, and then you had bear markets and then bull market, amazing bull market years, it seemed prudent to just group them like this. So we see bull, accumulation, bull, bear. Accumulation, accumulation, bull, bear. Accumulation, accumulation.
+
+## [12:52] Future projections
+
+[12:51] Okay, so I would argue that there's a good chance in the same manner that we're going to actually have another accumulation year. So my anticipation is that 2021 will also be an accumulation year and will continue to lengthen what we're calling this accumulation phase. And what does that mean? Does it mean that the price of Bitcoin will stay constant at like $10,000? It does not necessarily mean that. If you remember...
+
+[13:17] All it means is that we will have an ROI between less than 10 and more than 1. And I would contend that it probably would fall somewhere again between 1.3 and 2.6, probably at least between, say, 1 and 3. Now...
+
+[13:35] if it were up at the upper range of that right so if we if we take a look at some of the upper ones we can see that it could it could yield at 2x roi so imagine for for just for ease of understanding let's suppose that the price of bitcoin ended the year at exactly ten thousand dollars well
+
+[13:54] even if it saw 2x and went to twenty thousand dollars by the end of 2021 it would still be considered to be within this accumulation zone so between an roi of 1.3 and 2.6 it would still be within that in that regime and and this is what i think i think that i think that 2021
+
+[14:12] will still be as we look back on it from say 2023 from the perspective of say 2023 or 2024 when we look back we'll say yeah it looks like 2021 was also just another accumulation year okay this is what i think all right now a lot of you uh understandably
+
+[14:31] might say, well, I think that the next year will be a 10x ROI. Maybe you think that you believe in some of the other models that show Bitcoin going to an insane amount in 2021. And you guys know that I've been very critical of those models. Perhaps I should try to tone down the criticism a little bit, but it's really hard not to because I think that it's completely, those models are just completely flawed. But be that as it may, if you were to see
+
+[14:59] a 10x roi this coming year so in 2021 then we would you know if the price of bitcoin were worth ten thousand dollars and we saw 10x that would put us up in this regime and then 2021 could be labeled as a bull market but i'm but i'm saying i think there's a much better chance much higher probability that 2021 will be remembered as just another accumulation year as we continue to methodically work our way back up to the prior all-time high this is what i think
+
+[15:28] obviously i could be wrong now another thing is it could there's a there's a chance um that we could see an roi less than one well what does that mean well if if the price of bitcoin were ten thousand dollars on january 1st and it just ended the year into 2021 it's a 9 500 then we would be in this regime another way that we could theoretically get here is well what happens if the price of bitcoin
+
+[15:51] explodes now and goes up to say $18,000. And then we end 2021 at like, say $14,000 or $16,000. Well, then it would also it would also be down here. So my contention is that the probability that the ROI is less than three
+
+[16:09] is so much greater than the probability that it's greater than three. So I really don't think it's going to be anywhere up in this regime in 2021. I think that we do have at least another accumulation year to go. With that said, there's a good chance that this market cycle starts to fill in some of these ROIs in this regime. So between three and five.
+
+[16:30] So what this could mean is, well, if 2021 is met with another accumulation year, and let's suppose we get to around $20,000 by the end of the year, I think that it's probably more likely to get to at least a sustainable 20K by the beginning of 2022. But it doesn't mean we can't reach 20K by sometime in 2021 and in the year of 20K. So if that's the case, if we end the year at 20K and we see a 2X ROI, well, then what is that? Where does that leave us for 2022 and 2023, 2024?
+
+[17:00] well if if what i think right i mean i think that 2023 will be the
+
+[17:05] the major market but remember i do think cycles are lengthening so it could be that there's not a single year of this market cycle that gives us a 10x roi now as measured from the bottom or maybe as measured from just say ten thousand dollars yeah of course we could get to a 10x roi but as measured from any january 1st of any year to the end of that year there's a good chance that we actually don't see an roi of 10x because if we slowly move to 20k
+
+[17:32] over the next year and let's say we start 2022 at 20k well a 10x would put it at 200 000 and i really don't think that bitcoin will make it to 200 000 this the or this market cycle i think it'll be closer to a hundred thousand dollars than two hundred thousand dollars and this is
+
+[17:48] just from what we've looked at in terms of diminishing returns and also lengthening cycles and also recognizing that it's going to take a lot more volume to continue to push it up this curve it's a lot easier for a coin to go from a market cap of say 1 million to 10 million than it is to go from 100 billion to a trillion okay so there's a huge difference there so with that in mind there's you know if if 2021 is an accumulation phase
+
+[18:12] 2022 could also theoretically be an accumulation phase as measured in this manner right because if if 2022 if we see the price of bitcoin go from like twenty thousand dollars to fifty thousand dollars then we're still only looking at a two and a half x which would still fall within this within this band okay
+
+[18:34] So it all depends on exactly where the price is on each January 1st as measured in this manner. But you get the idea that actually to realize a 10x ROI from January 1st of any given year will be a lot harder to do this market cycle than it was in the past. And I would anticipate at the very least 2021 being another accumulation year where we're still within this regime over here. And even with that said, 2022 could also be within this regime.
+
+[19:03] okay there's less likely i mean it could easily pop out at you know a 3x roi or higher especially i mean if you if you imagine if we in 2021 let's suppose we in 2021 at 14 000 and then we we end 2022 at 42 000 okay then that's a 3x roi and then it puts us above that 2.6 upper limit that we've seen that is actually capped by the 2022 market so
+
+[19:28] Of course, it always depends on exactly what the price is any given year. I mean, one obvious another example would be, well, what if the price crashes in the next quarter and we go back to the 200-week moving average? Let's say we go back to around $7,000 at the time. And then if we go back to $7,000, then there's a much higher probability that next year...
+
+[19:49] we'll see a higher ROI closer to that 2.6 to try to get us back closer to that $20,000. So I understand that there's a lot of arbitrary metrics involved in this type of video where I'm measuring it from year to date for any given year. But again, it's just one more thing we can add to our toolbox to try to identify, okay, where are we within this cycle? And it looks like, to me, it looks like the accumulation phases will likely get longer.
+
+[20:19] um and and as you can see the roi will likely decrease i mean the the 2013 bull from you know had a higher ending roi but the 2011 one had one that was in the middle that reached 100x or more okay so so now what we want to do is just you know go through the cycle recognize that in this cycle whether it be 2022 2023 2024 i tend to think 2023 but um obviously it could be off a little bit
+
+[20:46] We'll probably fill it in some here too. Okay, we'll probably have at least one year.
+
+[20:52] where the pride where the roi of bitcoin will be between three and ten okay at least one year is what i would guess but of course depending on exactly how the how the the bubble plays out it really is anyone's guess at that point as to where it would end up exactly so let me know what you guys think do you guys like the content if you do please subscribe to the channel we also have the telegram channel which you can find a link to in the description below
+
+[21:17] as well as the premium list at intothecryptoverse.com. If you want access to the premium list, you can check it out at my website. You can find it in the link below. You get access to a weekly premium video, a weekly premium report, a private Telegram chat room, a private Telegram alert group, which is where I put my candid thoughts on the market, a risk dashboard, which is what I use to trade, and a dynamic DCA strategy dashboard, which is what you can use to better understand selling strategies throughout this market cycle.
+
+[21:45] so if you guys like it check it out into the cryptoverse.com please subscribe to the channel at the very least give the video a thumbs up leave a comment down below what you think about the video you can complain about how how arbitrary it is and and um i can't really respond in a in a meaningful way to that because you would be right it is arbitrary but again this is just one more video that we have on the channel so i think that'll wrap it up for the video let me know what you guys think subscribe i'll see you next time bye

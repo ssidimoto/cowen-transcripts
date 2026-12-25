@@ -1,0 +1,114 @@
+---
+video_id: Va5bbxZrqHs
+title: "Ethereum Logarithmic Regression: One market cycle behind Bitcoin?"
+date: 2020-11-17
+url: https://www.youtube.com/watch?v=Va5bbxZrqHs
+duration_s: 1051
+words: 3217
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and shout-out"
+  - "01:05 ETH logarithmic regression"
+  - "02:24 Non-bubble data analysis"
+  - "04:14 ETH and BTC comparison"
+  - "06:11 Market cycle similarities"
+  - "08:59 Future price projections"
+  - "13:10 Summary and premium service"
+---
+
+## [00:00] Introduction and shout-out
+
+[00:00] Hey everyone, and thanks for jumping back into the cryptoverse. Today we're going to talk about Ethereum using logarithmic regression and try to show why we think Ethereum is one market cycle behind Bitcoin. So if you guys like the content, please subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel, which you can find a link to in the description below.
+
+[00:22] Now, before we jump in, actually, I want to do a very quick shout out. I don't do this that often. But this time, I think it merits it. So there's a guy named Crypto Love. He has 101,000 subscribers. And his last two videos, in fact, he's been talking a lot about my own charts, giving his own thoughts about them. So if you guys are interested in a slightly different perspective,
+
+[00:47] where they also talk about my charts, where they present their own opinions, etc., you could check this guy out. He's given me a couple big shout-outs recently, so I want to return the favor. So check him out, CryptoLove. He actually has more than twice the amount of subscribers I do. Let's go ahead and jump in. Let's go ahead and jump in with that said. So what we want to do in this video is systematically go through
+
+## [01:05] ETH logarithmic regression
+
+[01:12] why I said Ethereum is theoretically one market cycle behind Bitcoin. Okay, we said it. It's easy to say things. Let's actually try to show the evidence for this. Okay, so that's what we're going to do. So this first chart shows the price of Ethereum on a logarithmic scale versus time. Again, if you're unfamiliar with logarithmic scales, try to become familiar with them because in the crypto world, these are probably more common than linear scales when looking at the macro view.
+
+[01:42] And you can see that, I mean, Ethereum has gone from $1 to over $1,000 back down to lower than $100. So generally, the idea that Ethereum can't do something like go to $10,000 is somewhat absurd that it can't do something like that, that it's theoretically impossible, considering that it's already gone up three orders of magnitude. It went from $1 to $10 to $100 to $1,000. Now, of course, going from...
+
+## [02:24] Non-bubble data analysis
+
+[02:10] a hundred to a thousand is a lot harder or a lot easier than going from a thousand to ten thousand because as we push up that market cap it's going to take a lot more volume i do think the volume is coming okay so in this video we're gonna we're gonna really dive into this so the first thing we need to do is do the same exact thing we did with bitcoin so if you remember with bitcoin we talked about non-bubble data this is what we have here if you haven't seen the video on bitcoin i would encourage you to go do so
+
+[02:37] Look at the last few videos that I did on Bitcoin. We talked primarily about logarithmic regression. This one we're segwaying into Ethereum.
+
+[02:46] Now that we've identified what we consider to be quote-unquote non-bubble data, let's do a logarithmic regression fit to it. Now, the first thing I should say with Bitcoin, the confidence in our regression fit is a lot higher than this one. We just simply don't have a lot of data on Ethereum to be as confident in this fit as we might with Bitcoin. For instance, do we include this data?
+
+[03:11] in in 2017 during this dip or do we exclude it if we excluded it the regression would be a little bit flatter so you know again it's not entirely clear with ethereum as it is with bitcoin bitcoin has 10 years of history ethereum only has about five um and so with that said let's just be a little bit um pragmatic in terms of how much confidence you put into something like this i'm not saying it can't be useful but we have to recognize some of the limitations that it has let's
+
+[03:39] Add in our tolerance ban. We like to do that to remind us that, you know what, this is the fair value, but we understand that when we're in this ban, you know, typically speaking, it is a great accumulation period. Simply put, in late 2015, it was a great accumulation period. In late 2016 and early 2017, it was a great accumulation period. In 2019, in 2020,
+
+## [04:14] ETH and BTC comparison
+
+[04:05] It's been a great accumulation period. And we have popped out of it a few times. But for the most part, we have not gone on to form these major peaks that we want to see. Now, this is where it starts to get interesting. Because if we do the same procedure that we did with Bitcoin, we're taking the price minus the log line divided by the log line. So we're looking at the percent difference. If we do that, we get this trend. Now, with Bitcoin, if you remember, this is what it looked like. And we identified...
+
+[04:34] all right if it's within 10 of the log line whether it's under or overvalued it typically is a good buy because it doesn't take very long for it to move back up to much higher levels this was the peak in 2019 you can see we did not make it all the way up to the top of the of this band here but we actually came up pretty high because the fair value of bitcoin at the time was was still pretty low and it was only a few thousand dollars and then we were able to rally up to fourteen thousand dollars now
+
+[05:03] the the thing we want to really look at is are these three peaks okay and if we look at the percent overvaluation of these three peaks for bitcoin we can see that the first one was about five thousand percent overvalued from the regression band our fair value the second one was three thousand the third one was one thousand percent overvalued okay so three numbers five thousand three thousand and one thousand now let's look at ethereum
+
+[05:30] Well, it looks approximately, and again, there's a lot of hand-waving going on in this, but it looks like approximately $3,000. You can see this is $1,000 here, $2,000, $3,000. So it goes slightly higher than $3,000, somewhere between $3,000 and $4,000. So if you look at the INSAT Bitcoin chart, remember this was $5,000, this was $3,000.
+
+[05:54] This is 1,000. So 5,000, 3,000, 1,000. What's interesting is we also can say, you know what? We kind of had a peak with Ethereum and then a second peak at 3,000 with Bitcoin. Kind of a similar thing here. We had a peak and then a second peak. So look at the similarities between this move. We have that first peak, second peak. Ethereum, or sorry, Bitcoin. First peak, second peak.
+
+## [06:11] Market cycle similarities
+
+[06:18] This one came to an overvaluation of 3000%. This one came to an overvaluation of 3000%. The next market cycle was the cycle that Bitcoin peaked at in 2017. And that took it to a 1000% overvaluation. Well, we haven't gotten there yet with Ethereum. This was a 3000% overvaluation. It never experienced the 5000% overvaluation, frankly, because it just won't likely. I mean, Bitcoin had the first mover advantage, the gains that you could have seen in Bitcoin.
+
+[06:46] in 2011 are just astronomical. And so we started with Ethereum, this peak here, a 3000% overvaluation. The next one, if we continued the same trend that Bitcoin was on, would be 1000. Now, why do we look at this inset, right? Why not just overlay it, right? So what I've done here is I've compressed it so that the width is a year for both of them.
+
+[07:12] okay so for instance like if i'm the exact years don't overlap we know that ethereum was not around in 2013 but if i just can um contract the the ethereum chart to make it so that between this distance is one year and i overlay this move here look at how similar ethereum ethereum's recent peak at 1400 look how it compared to bitcoin's peak in 2013. first peak
+
+[07:41] second peak overvalued at approximately three thousand percent okay and you can see in in a very similar manner bitcoin came down ethereum came down now they're tracking sideways you know approximately ten percent twenty percent under slash overvalued what's a few percentage points among friends but you can see it's on a fairly similar trajectory so far
+
+[08:05] All right, we'll see how it continues to play out. If, in fact, you prescribe to the four-year cycle, which, again, I don't think will happen, but at the end of the day, whatever does happen, we'll be ready for anything, right? We're not going to watch 2021 come and go. If Ethereum goes up to 10K, we're not going to say, oh, you know what? It went to 10K, but we think the peak's in 2023. No, we're going to realize with the writing on the wall and say, you know what? It came early.
+
+[08:34] Came earlier than we thought. However, if it comes, if it doesn't come in 2021, it doesn't mean the game's over. It just means that, you know, the data was suggesting it would take longer. And in fact, it does seem like it's going to do that. So we'll see which way it goes, right? I mean, yeah, you guys know I'm a big proponent of lengthening cycle theory. But at the end of the day, we're going to make money if it's a four-year cycle or if it's a lengthening cycle. Again, this is not financial advice. Now, you can see they both peaked at 3,000% here.
+
+## [08:59] Future price projections
+
+[09:03] this next one for bitcoin was 1000 but so what right i mean who cares what does a thousand percent overvaluation mean for bitcoin and how do we propagate it to ethereum well if we look and let's suppose that we're overvalued by a thousand percent in 2023 and let's say approximately mid 2023 what does that mean well if we look at the fair value of ethereum in 2023 it should be
+
+[09:28] approximately $900. So if it's approximately $900 in 2023, the fair value, and if Ethereum is overvalued by 1,000%, when the fair value is $900, it does not put the peak at 9,000. It's a pet peeve of mine. A lot of people think 1,000% is 10x. It's not. It's 11x. Think about it. If 100% is 2x and 200% is 3x,
+
+[09:58] then a thousand percent would have to be 11x. So 900% move is 10x. So if you have an asset that is 900%, you're already at 10x. A thousand percent is 11x. So just keep that in mind. So if Ethereum is overvalued by 1,000%, when the fair value of Ethereum is $900, this would theoretically put the next peak of Ethereum
+
+[10:21] at 9900 dollars so maybe something like that and then we would probably come slowly slowly come back down um maybe to a couple you know two three thousand dollars right what's a few k among friends um we'll see what happens of course now we don't know if this is going to happen i don't know if we're going to come back into the regression band or not maybe we go up and form a peak and then come back into it that's exactly what we did last market cycle you can see in 2016.
+
+[10:48] ethereum left the regression band and then it moved sideways until it got close to the regression band capitulated into it and then went on to form much higher highs so here we're still flirting with the upper part of the regression man you can see we have just left it but we have not seen any significant breakout like the one in 2016 or the one we saw in 2017 and we're getting close to 2021 so
+
+[11:13] But again, we could argue that Ethereum might not see a similar type move like it did last market cycle because with Bitcoin, remember Bitcoin had a double peak in 2013, but in 2017 it didn't. It was completely different. It was a much smoother market cycle in 2017, or sorry, 2016, 2017. That run was a lot smoother, not quite monotonically increasing. Of course, we had pullbacks, but it wasn't like a major peak, come back down.
+
+[11:42] And then another major peak or anything like that. And you can see that one here in 20, sorry, not in, this peak right here isn't what I actually mean. This one was a much smaller peak. This is the peak you see in 2017 where we went up to several hundred dollars. We came back down and then we went up to over $1,000. We went up to like $1,400. So this one's not the peak I mean, it's this one. And you can see we had this first peak here and then second peak. And that's what we were showing earlier.
+
+[12:08] So we came back down just like Bitcoin did. So if we continue what Bitcoin did, then we would expect to slowly go up over the next several years rather than, say, spike to several thousand dollars and then come back down and spike back up to $10,000 or anything like that. Now, will we make it to $10,000?
+
+[12:28] I don't know, right? There's a great chance that we don't make it to $10,000. I mean, if this is any indication, then $9,900 could theoretically be the next week. But again, this is not financial bias. This is a pie in the sky price prediction. And I want people to take it with a grain of salt. It does not have really much merit at all because it all depends on this regression fit to quote unquote non-bubble data of the price of Ethereum. But I do think it is somewhat remarkable.
+
+## [13:10] Summary and premium service
+
+[12:58] how similarly it lends up to Bitcoin's overvaluation from the 2013 peak and to see that first peak, second peak, and so on and so forth. So to me, this is pretty interesting. We'll see how things play out, right? We'll see if this continues on and Ethereum goes on to essentially repeat what Bitcoin did. And this is why I said in the last video,
+
+[13:23] that Ethereum is theoretically one market cycle behind Bitcoin in terms of its volatility. I'm not just saying it because it's fun to say and it gets clicks or anything like that. I'm saying it because that's what the data says, right? This was a very data-driven approach to fitting what I consider non-bubble data.
+
+[13:44] um and then when you when you look at the percent difference between the price and the regression line the regression band this is what you get and you overlay the ethereum to the bitcoin one you see okay we had a double peak here they both went to three thousand percent overvaluation the next peak for bitcoin went to one thousand percent overvaluation if ethereum goes to one thousand percent overvaluation in say 2023 which is when when i think the next theoretically the next peak would be um then
+
+[14:13] in 2023, right, where would that, remember, where would that put it? And as you guys know, if the fair value is $900, and it's overvalued by 1000%, then it would theoretically put it at near 10k. Now I can say this right now that by the time Ethereum is anywhere close to this value,
+
+[14:32] I most likely will be completely out of the market. Maybe not completely, or maybe I'll save one Ether to sell it at 10K in case it makes it there, but I'm not going to be sticking around and getting too greedy. Of course, it depends on how quickly we get there, but if history is an indication and it's just an amazing, spectacular bubble that takes us up to close to 10K, if we get to 10K,
+
+[14:59] You know, there's just no reason, in my opinion, to get too greedy. And if I do sell, you know, if I'm selling Ether at several thousand dollars a pop, and I'm completely out of the market by the time Ether gets to, say, $9,900 or $9,000, and if it does push to $11,000 or $12,000, right, so be it, right? It's just, it's not a problem. We recognize we can't time the tops. We can't time the bottoms. Rather be pragmatic, make some money.
+
+[15:27] have money to continue to invest rather than watch it go up and riding that wave back down. Because if you've lived through any of the prior market cycles, you know how it's not fun at all to watch your portfolio go up and then watch it come crashing all the way back down. You don't want to see that happen. And so I find it's better to take profits in a bubble and secure those profits rather than watch it go all the way up and come all the way back down. So if you guys like the content, please subscribe to the channel.
+
+[15:55] give the video a thumbs up and also check out the telegram channel in the description below the last thing i want to say is you can also check out the premium list at intothecryptoverse.com you get access to weekly reports weekly videos that you won't see on the public channel and i put a lot of effort into these videos if you can believe it i think they're more
+
+[16:16] um they're even better than the ones i put on the public channel one of the common questions i get is well why would i you know what's the point of premium list if you're putting all this content out on on the public channel well first of all i'm putting more out on on the private channel uh second of all as as this market cycle goes on
+
+[16:33] I will be putting less out on the public channel. I won't be doing as frequent of updates as we get further on into the market cycle. You also get access to the risk dashboard, which is what I used to trade between assets. Also the Telegram alerts channel where I post my basically daily updates on the market. The Telegram chat room. Also some of the trading view indicators. If you guys like the trading view indicators, you'll see including actually the Ethereum regression band is one of them. You'll also get access to this.
+
+[17:02] in in trading view so you can you can track it track it even when i'm not doing a youtube video so you get access to a whole lot of stuff remember you can sign up with crypto for 12 months and get a 15 discount that'll wrap it up for the video remember to subscribe i'm getting close to 50 000 subscribers uh so so let's try to help me get there soon so we can celebrate that and make sure you give the video a thumbs up i'll see you guys next time i hope you guys enjoyed the video bye

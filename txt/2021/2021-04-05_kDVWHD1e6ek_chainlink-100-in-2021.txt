@@ -1,0 +1,153 @@
+---
+video_id: kDVWHD1e6ek
+title: "Chainlink: $100 in 2021?"
+date: 2021-04-05
+url: https://www.youtube.com/watch?v=kDVWHD1e6ek
+duration_s: 1258
+words: 4326
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to Link"
+  - "00:23 Link Bitcoin risk analysis"
+  - "02:21 Understanding risk bands"
+  - "04:08 Link USD risk valuation"
+  - "06:13 Market sentiment and cycles"
+  - "10:00 Logarithmic regression analysis"
+  - "12:14 Price targets and outlook"
+  - "13:52 ROI against Ethereum"
+  - "16:11 Technical support levels"
+  - "18:13 Future outlook and conclusion"
+---
+
+## [00:00] Introduction to Link
+
+[00:00] Hey, everyone, and thanks for jumping back into the cryptoverse. Today, we're going to talk about Chainlink. We're going to be looking at its valuation against the US dollar, Bitcoin and Ethereum, seeing how far it has come.
+
+[00:11] since 2018 where do we currently stand if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below let's go ahead and jump in so to give a general update on the link bitcoin risk metric this is where we are we have been in this area before
+
+## [00:23] Link Bitcoin risk analysis
+
+[00:32] A lot of times when the link Bitcoin valuation gets this low, it does not stay that low very long. And I should say, I'm not talking about the actual link Bitcoin valuation. I'm talking about the link Bitcoin risk metric, which is attached, obviously, to the link Bitcoin valuation. So what do you notice when you look at this chart? We've had these periods of amazing growth of a link Bitcoin valuation followed by pullbacks. And we just systematically go through this for the last several years.
+
+[00:59] And one of the things we said was we do not know what will happen when Bitcoin goes into a bull market. Given Bitcoin volatility, we know that Link does not typically like a lot of high Bitcoin volatility and that it would likely be put on the back burner for a while. And now we look back at it and we say, OK, well, this was a major bubble. The valuation went to around 170,000 Satoshis. I told you guys back then on the public YouTube channel, in fact, that things were getting way overheated. And you can see.
+
+[01:27] how overheated they were in with respect to other prior moves and the idea of thinking that you know what this time is not going to be any different
+
+[01:36] Since then, we have fallen to levels that we have not seen since July of 2018. Except for, you know, when we just saw it earlier this year. But this whole, this area that we're in, that we've been in, we have not been in this area for a long time. Now, if you're unfamiliar with this chart, it's just a link Bitcoin valuation on a logarithmic scale, color-coded by the risk metric, which ranges from 0 to 1. And it goes from blue to red. And so blue is historically low risk, red is historically high. You can see that right now it's historically...
+
+[02:06] low. And one of the reasons again is because link does not tend to do so well when Bitcoin volatility is very high. Therefore, the link Bitcoin valuation has been bleeding over the last several months, mainly since last summer, since we had that manic move last summer. Now, if we take the color out of it and just put it on the put the risk on the secondary y axis with the link Bitcoin risk metric, you can see that we tend to peak right around this area.
+
+## [02:21] Understanding risk bands
+
+[02:30] between the 0.9 to one risk band. However, there are some mini bubbles that don't take us up quite as high. Some of them peak at around 0.8 risk, maybe some between the 0.7 to 0.8 risk band. But the major bubbles that occur, we've had three of them with respect to Bitcoin, and all of them peaked in the 0.9 to one risk band. And so you could generally look at this and say, well, anything below 0.5 is not nearly as risky, right? A general amazing accumulation time. If you're just
+
+[02:59] imagining the Bitcoin valuation disregarding the USD valuation. And then the point nine to one wristband up here is a time when things are very overheated. And you can see that the time between visits to the point nine to one wristband is a significant amount of time. I mean, this was January of 2018 to July of 2019. This was July of 2019 to around August or so of 2020. And so the the period between
+
+[03:25] moves into this band can be over a year, okay? And again, there's a high probability that it will take at least another year from when we hit it last, last July or August or so. There's a good probability that it will take at least until this summer, late this summer, to potentially make it back up to that wristband. We do not go immediately up. The prior moves...
+
+[03:48] I mean, yes, they can they can go up relatively quickly, but a lot of times, you know, they can still take several months and it can often be a lot of consolidation before doing it. So even if we were to go straight up now, there's a good chance that it would still take a few months to actually make it back to the point nine to one wristband. Of course, we'll be ready for whatever comes our way.
+
+## [04:08] Link USD risk valuation
+
+[04:08] Now, I also like to take into account the LinkUSD risk valuation. And notice that we sort of follow the same thing. This is the LinkUSD price.
+
+[04:18] um and on a logarithmic scale color coded by the risk metric the same idea we take the color code out of it you can see we generally peak up in this area between 0.8 to one risk everything else in between is more or less these little bunny hills that form the link usd risk right now is is actually relatively elevated i mean it's above the 0.5 level significantly right it's actually slightly above 0.6 and so you know it's not necessarily
+
+[04:45] in say the best accumulation region we were actually in a much better accumulation region not too long ago in fact even earlier this year the very beginning of january the risk on link usd was actually below 0.5
+
+[04:58] And, you know, I said back then, you know, for the people that have been following this channel for a while, they'll remember this range right here because it was very painful for a lot of people. The valuation of link was just generally going up slightly. And then we had a fairly substantial pullback down to around $8. I said, this is a huge opportunity. If you're just looking at the risk levels, we dipped below 0.5 risk, which in my opinion, represented a huge opportunity.
+
+[05:23] to come back into the market, which is what I did heavily here and over here during some of these dips based on the risk metric going 2.5 or below. And you see how quickly times can change. Now, what happens though, and we've seen this play out several times, is that a lot of people get frustrated with Link because it won't go up 2x in over a few months, right? And the problem is that the people that have been around Link for the longest,
+
+[05:51] are fairly happy with the gains right i mean we're sitting pretty we've watched it go up year over year basically for several years in a row it goes to these boom and bust phases but the the the down phases really aren't that bad it's more so just the price calming down for a while and not going nearly as manic as it as it can during during these crazy phases of the cycle but what you look at now
+
+## [06:13] Market sentiment and cycles
+
+[06:13] And I think this would be a good discussion for people that are new to the market now, and maybe they bought Link at the actually current all-time high, closer to $40. What I've said before, I will say again. I think Link will bail you out.
+
+[06:29] Now, what I mean by that is back during last summer, a lot of people bought Link at $20 at this point right here. And then they subsequently regretted it fairly quickly. And on this channel, we were saying, you know what, if you look at the Link Bitcoin risk, it's fairly heated right now. The people buying at this level, it's not necessarily the smartest decision. And then when you looked at the Link USD risk, we also could see it was also fairly elevated. And so what I said was that, you know, yes, you bought at $20 or some people bought at $20.
+
+[06:58] and they're they're pretty they're feeling pretty discouraged down here when it was ranging between like say eight to twelve dollars but i said i do think that link will bail you out and and that time is on your side and then just to learn from your mistakes and and now we're sort of in that same region again it's not as bad because you know the prices hasn't hasn't gone down like 60 or 70 percent since since that point
+
+[07:22] But the problem is that the people that buy at the all time high are generally the loudest and can contribute to some negative sentiment for Link because they came in at the worst time. And I see all these ridiculous posts where people say, you know, Link is the worst performing coin in their portfolio. Well, you know, when you buy a coin that's up.
+
+[07:39] several hundred times over a few years and it doesn't go up the minute you buy it, there's a good chance that these people are going to be upset because they're used to seeing or they look at the chart, they see what it did over the last few years and then get frustrated when it doesn't immediately do that. And so what happened back over here in 2020, a lot of people bought it $20 and then ended up capitulating later to then just a few months later, watch it go all the way up to close to $40, almost twice what they probably bought it for.
+
+[08:07] And so we sort of just keep repeating this cycle where people buy at the top and then they regret it for a while. And then the people that hold on are, you know, they tend to be bailed out after a certain period of time. Some people capitulate only to buy back the new all-time high several months later. So when you look at these charts, you have to remember that anything is possible in the short term.
+
+[08:30] Right. There can always be pullbacks. Even if Bitcoin capitulates, there's a decent chance that Link would have a pullback as well. But if Bitcoin volatility were calmed down after that, then Link could go on a nice move. So the point here is to say there's always the downside risk there, but that the people that have actually been sticking with Link for years are the winners, not the people that keep trying to.
+
+[08:53] trying to FOMO in whenever it starts to move, okay? It's the people that stick with it. This is not a day trading channel. It's more so meant for longer term investments, timing momentum shifts in the market, waiting for key opportunities like this to move into the market. And then you just sort of wait for the pump to happen. We've already seen a 4X basically, by the way, this year. I mean, even as measured from 2021, we know the valuation of link was all the way down here.
+
+[09:19] What was it? I think back in December, it went all the way down to, I think we had a nice pullback to around the $10 mark or so. But since then, we know we've gone up almost to $40. So we've seen basically a 3 to 4x move this year alone. And so I do think that Link is still continuing to stand the test of time. It's just that a lot of people...
+
+## [10:00] Logarithmic regression analysis
+
+[09:45] get used to the gains and then they fumo in at the top and then they get discouraged when it doesn't immediately continue going up but again the people that went out with link the most are the people that are just they've been holding for a long time not the people that are constantly day trading it in my opinion now if you look at the link valuation against usd color-coded based off whether bitcoin is above or below its 20-week moving average you can see that it's basically business as usual and it's hard to look at this chart and be sad i mean all you see generally speaking since january of
+
+[10:15] 2019 or even December of 2018 is that the link valuation has just been generally going up I mean, we had a major move here to $4 and then a pullback to less than $2 and then a move back up to $20 and then a pullback to $8 and now we've had to move up to $37 or so and then we've had a nice little pullback, but we're still continuing this general uptrend
+
+[10:36] And we also note that whenever Bitcoin is above the 20-week moving average, Link tends to go parabolic. And this is the first time since Link's been around that Bitcoin has stayed above the 20-week moving average for nearly this long. And despite the fact that it may seem like Link doesn't do anything sometimes, you can still see it's generally trending up. And this is why I keep saying that I do think Link will shine. I don't think it's going to shine while Bitcoin volatility remains high. But sometime later this year, maybe this summer, could be another time for Link to shine. The last bubble happened in the summer. The bubble before that was in the summer.
+
+[11:06] The bubble before that was in is in January of 2018. So if history is any indication that as long as Bitcoin stays above the 20-week moving average, Link will continue to do well. Even if Bitcoin does not stay above the 20-week moving average, a lot of times you don't see the same type of capitulation with Link as you do a lot of other coins. Of course, it's going to pull back some.
+
+[11:24] But you might not see that 80% capitulation that some altcoins show. If you look at the link Bitcoin valuation, which we should do to be fair to its valuation against Bitcoin, yes, it has pulled back over the last several months. However, it still is in a general uptrend over a long period of time. It could be that we are starting a new trend. Now, I did say I do not think this exponential growth will continue. You might say, well, this doesn't look exponential to me. It's a logarithmic scale. So a straight line like this on a logarithmic scale.
+
+[11:52] uh is is essentially exponential growth so this was an exponential growth of the link bitcoin valuation it has pulled back while bitcoin volatility has been high we said we do not know what will happen when bitcoin's in a bull market clearly link is having some trouble keeping up with bitcoin but as long as as long as bitcoin remains above the 20 week the valuation against usd is still doing relatively well okay so
+
+## [12:14] Price targets and outlook
+
+[12:14] If we look at our logarithmic regression, this is a logarithmic regression of the link prices. You know, it's somewhat hand wavy, I will give you that. But you have the general green band, which is the undervaluation region, meaning, man, if it ever goes there, it represents a key opportunity. You have the yellow band, which is what I would consider to be the fair value. And I don't really know how long we can spend away from the fair value. I mean, and know that this is going to, we can refit this every phase of the cycle. And then we have our upper red regression band that we've refit.
+
+[12:43] over the last couple months and it encompasses this first peak if we were to go back into it to the top it could correspond to you know i mean maybe we can reach a three-figure link at some point this year but again to some degree the stars will have to align for that
+
+[12:57] I think to some degree as well, we'll need to see diminished Bitcoin volatility. If Bitcoins continue to go into price discovery mode week after week after week, then it is going to make it more challenging for Link to put in these amazing, amazing returns. Now, that doesn't mean that Link can't go to three figures. I just think the more likely way that it goes to three figures is once Bitcoin volatility has decisively calmed down and not just for a couple of days. Yes, we can see Link go to $35 or $40, maybe even $50. But in order to see Link truly shine,
+
+[13:26] we need to see in my opinion we likely need to see bitcoin volatility decisively diminished where there's no temptation of it immediately going back into price discovery mode in say the next couple days okay so link is looking good across many metrics the main the main one that it looks somewhat bearish against right now is against bitcoin and the reason again for that is because of the high level of bitcoin volatility if you look at the link roi as measured against ethereum and bitcoin
+
+## [13:52] ROI against Ethereum
+
+[13:56] if you normalize it.
+
+[13:57] what you do notice is that it is doing fairly well and it's in fact past where ethereum would be at the same period of time although it does not include the fact that ethereum launched and then immediately saw a retracement so if we measured ethereum from this bottom then ethereum would probably be much higher but again i'm not going to cherry pick the data we're just normalizing it as launched from inception so as at the same period it is now ahead of ethereum uh fairly significantly despite the fact that a lot of it's a lot of it's um
+
+[14:26] that it was around was actually during a bear market. So while
+
+[14:29] Ethereum was moving down during the bear market, right? While Ethereum was moving down during this phase, 2018, and then going sideways in 2019, LINK was actually just trending up generally during that time. And I even made a video back then saying LINK, the light in the bear market because it was the one putting in among the best gains. Here it is if you look at it on a log-log scale, which is an interesting perspective.
+
+[14:58] If you look at the 30-day ROI of link, it tends to flirt with a 2x every few months, right? I mean, here's a 2x. Here's another one. You know, you just keep going back and you'll see that the 30-day ROI of link can often hit that 2x mark.
+
+[15:13] If you look at the 90-day ROI, we've seen 4 to 5x several times. Here we even saw as high as 6 to 7x. And you can see it is generally trending up now because Link has been doing fairly well over the last three months. And then the 365-day ROI of Link is actually just chilling above 10x. So again, this shows again that the people that sit on Link for longer periods of time historically, these are the people that are rewarded because your one-year ROI on Link
+
+[15:40] is is was here it was well above 10x approaching 15 to 20x yes it pulled down all the way to just over a slight increase on your return over a year but it's gone quickly you know it's gone straight back up so the people that have been holding length the longest tend to be doing the best and this is why i keep saying you know yes people are going to chase those local tops but it's the people that just sort of stick with it and continue continue the discipline continue sticking with it for the long haul so far these are the people that keep winning out time and time again
+
+## [16:11] Technical support levels
+
+[16:10] So with that said, I want to quickly go back over to TradingView and look at the charts. The LinkUSD bull market support band now ranges from $22.87 up to $23.79. So we're well above that.
+
+[16:24] This is the same area we basically wrote as support from September all the way until January, September 2020 through January. People were very disenfranchised with Link during this period because it wasn't doing a whole lot. But it was also just coming off a major move where it had moved from all the way down from just over a dollar to about $20.
+
+[16:45] in a relatively short period of time just maybe like several months or so and then it came back consolidated around the 20-week moving average or the 21-week ema had another fairly impressive move all the way down from a low of eight dollars up to around 37 we've been coming back down and moving sideways and the bull market support band is slowly catching up uh the current valuation being over 31 so we're still a ways from it
+
+[17:09] But this has provided support so far during the bull market. So we moved above it in April. And since then, we have not really had any weekly closes below our bull market support band. Again, the bull market support band back in September was less than $10. By February, the bull market support band was around $17 or so. Now it's around $23. And we're just slowly and steadily moving up. If you look at the link Bitcoin valuation, this is one of the things I mentioned to everyone that it does really look like.
+
+[17:38] of those textbook bubble things where you have that takeoff, the first sell off, media attention, enthusiasm, greed, delusion, new paradigm, denial, return to normal, fear, capitulation, despair, the return to me. You see that same thing, right? This is the mean. This is that amazing bubble and then back down and then back to we're basically regressing towards the mean. And this is what I said several months ago was that I do not think we're necessarily going to go back up into a major bubble immediately, but it could just be that the link Bitcoin valuation is generally reversing back to.
+
+[18:08] its mean rather than going back into a major manic bubble.
+
+## [18:13] Future outlook and conclusion
+
+[18:13] We just spoke about the bull market support band with respect to the USD valuation of Link. Here it is with respect to Bitcoin. So with respect to Bitcoin, as measured using the bull market support band, Link actually is in a bear market with respect to its Bitcoin valuation. And it has been since we broke it over here back in October. You could argue the beginning of it was in August. And it went up to the bull market support band, got handily rejected by it back in January. And we have been coming back down. But the nice thing is that the return to the mean.
+
+[18:42] is starting to converge with our bull market support band so maybe over the next few months we'll really get back on course and then try to try to maybe put in either a summer bubble or it could be later than that but again that will depend on bitcoin volatility if you look at the link ethereum valuation it's also somewhat bearish in the sense that it has been losing a significant amount of value since august of 2020.
+
+[19:04] But when you zoom out, you can see that, you know, since June of 2018, it's still been doing relatively well. And I do expect this one to get back on course at some point. But you guys know me. I'm a big Ethereum bull as well. The main holdings that I have, again, are Bitcoin, Ethereum, LINK, ADA, and DOT. And so I have these for very different reasons. And I do think LINK will stand the test of time. And it will have another nice move against Ethereum at some point. But right now, Ethereum is shining because this is the phase of a cycle when Ethereum tends to...
+
+[19:34] to shine when Bitcoin's doing fairly well, and then sort of is consolidating a little bit above the 20-day SMA, but prior to price discovery mode.
+
+[19:44] You know, if you look at the link Bitcoin valuation on a logarithmic scale, I'm going to go back and put on our link Bitcoin exponential fit bands. You can see that we have gone off course from what we were able to realize for years and years and years. I do not know if we will make it back to this band. For us to get back to the bottom of the green band, we would need to go to about 105,000 Satoshis. And it's only going to get further and further away. So we'd be looking at approximately a 2x in the link valuation.
+
+[20:13] against Bitcoin just to get to the bottom of the band. It could be that this is a move into a different trend, but we will provide updates on it just because it was our support for such a long period of time.
+
+[20:28] If you guys like the content, make sure you subscribe to the channel. Let's go for 300,000 subscribers. Give the video a thumbs up. Remember, we have the premium list at intothecryptoverse.com. You'll get access to the weekly reports and videos, the Telegram alerts channel, the trading view indicators, the Telegram chat room, the risk dashboard, the Into the Cryptoverse app, and more. We have more coming in this quarter. So make sure you guys check it out, intothecryptoverse.com. Definitely subscribe to the channel. Click the bell icon to turn on your notifications. Thank you guys for tuning in, and I will see you next time. Bye.

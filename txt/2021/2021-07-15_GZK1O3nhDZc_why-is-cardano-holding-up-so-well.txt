@@ -1,0 +1,80 @@
+---
+video_id: GZK1O3nhDZc
+title: "Why Is Cardano Holding Up So Well?"
+date: 2021-07-15
+url: https://www.youtube.com/watch?v=GZK1O3nhDZc
+duration_s: 917
+words: 2834
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] Hey everyone and thanks for jumping back into the Cryptoverse. Today we're going to talk about Cardano and its native token ADA. Why is it performing so well? If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel, which you can find a link to in the description below. Remember to go earn interest or rewards on your ADA by staking with the ITC2 stake pool. You can find instructions on how to do so
+
+[00:29] at staking.intothecryptoverse.com slash Cardano. Now, one of the questions I get quite frequently over the years is, you know, which coins should we be looking at? Which ones will stand in the test of time? Which ones will? Back in 2019, when we really first started talking about Cardano on the channel, which is also the same year that I launched the channel, I, you know, I said that ADA is my primary hedge against Ethereum.
+
+[00:57] And not that I think ADA is going to overtake Ethereum, but that I sort of, you know, I foresaw some of the same issues occurring with the high gas fees and whatnot that we saw in 2017. And I knew that people would be looking for, you know, for other solutions. With that said, I'll be honest with you, I don't see it overtaking Ethereum, but I do see it carving out its own niche in the space and I don't see it going anywhere.
+
+[01:24] one of the interesting things is despite how bearish the whole market has been it is holding up relatively well i mean if you ignored this last little pump that it had which most altcoins didn't even get at that stage like most coins by the middle of may were already done pumping long before if you were to ignore that pump ada's basically just been going sideways so
+
+[01:52] this move here sort of made it so when when the dump did come we just basically dumped back down to the levels we were at before rather than coming here and then dumping you know dumping like this like a lot of other altcoins have done but it still begs the question given the current market conditions why has it not dropped more there's plenty of other altcoins that have dropped more i think one of the main things in my opinion
+
+[02:20] is and again this is something that we can't necessarily prove is the reason but i'm just kind of being candid in some of my thoughts here you know i've explored running validators on a lot of networks and i think cardano is the easiest okay i think it's the easiest for you know for validators for sure and i also think it's relatively easy for for delegators as well you just set it and forget it and one of the things i wasn't sure about
+
+[02:50] with with running you know with running a validator and whatnot is well what's going to happen you know are people are people going to you know to be offloading all of their ada whenever bitcoin gets bearish bitcoin's down 50 percent and when you look at the active stake right when you look at the active stake in in the itc pool you can see that it's just been going up you know six million these are these are each epoch every five days or so
+
+[03:17] 6 million 8 14 19 21 21 23 25 29 32 36 million 38 41 42 44 45 45 45 so it is calming down a little bit but the price of bitcoin has been bearish for for two months now and despite that despite that people most people are continuing to stay
+
+[03:42] I should say that one of the reasons it has probably slowed down a little bit is because we launched ITC2 as well, because there is a saturation point at 64 million ADA. And in the future, the saturation point will be 32 million ADA. So in preparation for that, we launched a second one. And you can see that that one's been going up, okay? 1 million, 1.8, 2.3 million, 3.67, 4.4, 4.89, 6.58. The current live stakes, 7.19 million.
+
+[04:12] So when you think about it, if people are not unstaking their ADA and instead are just continuing to either hold it or add to their stack, then it's going to reduce the sell pressure. Now, the staking and unstaking is obviously not going to be enough.
+
+[04:35] to say mitigate the effects of of bitcoin you know when it dropped from say 64k down to 29k it's not going to mitigate the effects of that right we can see that ada has in fact dropped and if bitcoin were to go to 20k we know that there's a decent probability that eight is going to be going below a dollar twenty again but when you think about it the fact that it's still trading at a dollar twenty which is essentially
+
+[04:59] about as good as it got for a long time earlier this year, except for a few weeks where we went above it, it's actually quite remarkable. I mean, it really is quite remarkable when you think about it. And the more I personally think about the validators and the networks and whatnot, Cardano, they are really good marketers, right? I think they're really good marketers because they have these validators and if you have a validator,
+
+[05:29] then you obviously want to get people to delegate to the stake pools that you're running. But, and I think, you know, I think Cardano obviously knew this and they spent a ton of time thinking about, okay, well, what's the best way to, what's the best way to roll this out? What's the best way to keep people interested? And I mean, I think it works, right? I mean, you basically, you earn interest, you get paid every five days.
+
+[05:53] it's passive income you don't have to restake it every few weeks you don't have to ever think about restaking it really you just you stake it and you forget about it and the general idea is if you think that aid is going to trend up over the next several years which is what i think will happen then it doesn't necessarily what matter what happens in the short term because i'm not
+
+[06:15] the ada that i'm accumulating like i'm not i'm not the ada that's accumulated from the interest like i'm not looking to sell it because what i'm what i'm using it for is okay eight is worth a dollar today or a dollar 20 whatever i was 20 cents among friends right eight is worth a dollar today but the the interest that i'm earning you know i i want to see the valuation of that go up over over time
+
+[06:40] and if ada goes below a dollar it's fine because i don't really plan on selling it then anyways like i i plan on selling it much further out in the cycle uh not not in july of 2021. so from a fundamental perspective you know when you're talking about validators and and growing the network that way it really does make a whole lot of sense and i think that the fact that we're really not seeing a ton of people on stake
+
+[07:08] i mean we're still you know the itc pool is still chilling at around 45 million or so since you're not seeing as many people on stake and you you basically assume that a lot of other pools are operating similarly it kind of makes sense you know people like it people like earning interest they like earning rewards and
+
+[07:30] If you can set it and forget it and just say, you know what, like, I'll just write out, I'll write out whatever intermediate bear market we're in. We'll let it run until, you know, a few years from now. We'll check the prices. Well, you know, we'll take inventory then. I think it makes a whole lot of sense. So, you know, you essentially have a project that has made it so that, you know, that people can earn interest relatively seamlessly. It's relatively easy to set up a validator.
+
+[07:58] I know that there's a lot of small stake pool operators out there and they do struggle sometimes to meet the thresholds to where they can earn rewards. So there's a lot of them that are mission focused. So I'd encourage you to check those guys out too. But the requirements for some other networks are far, far more. Some networks, you have to have tens of millions of dollars of that token.
+
+[08:26] to have a chance at earning rewards. Some networks have it so that there's a hard cap right now on the limit of validators that's already been reached long ago. And so there's really no way to get in because it makes it so that the people that started them as early as they could, they basically have taken those slots. And for any new people, it's so difficult to actually start a validator.
+
+[08:55] you know i mean that's very centralized that it's so hard on some networks to sort of validate i've had questions before well why don't you run validators on on projects you know more than just um uh cardano and avalanche well it's like i i want to but a lot of the projects don't necessarily make it that easy and there's a lot of trade-offs between one project and another some are more centralized some are less centralized some
+
+[09:23] scale easier some don't scale as easy but they're all trade-offs and i think what cardon is doing you know they they wanted to make sure they got things right so rather than rather than rush things out and obviously because of the because of the path they've taken they obviously got a lot of they get a lot of criticism for you know for historically missing deadlines and whatnot uh but at the same time you know they're they're doing it i think
+
+[09:50] in a good way rather than some chains i see i'm not mentioning any names but you know some i feel like a lot of chains they they see a bull market coming they they rush out to get out whatever they need to they you know they they basically copy some bulk part of ethereum's code modify it a little bit market it as like the best thing since live spread and and then you know a year later they realize oh there's actually a lot of problems with this that we actually got to figure out um
+
+[10:20] And so then it becomes this thing of, well, Ada doesn't have smart contracts yet. These other projects do. Yeah, that might be the case. And I would agree with you. Like, it'd be really nice if Ada did have smart contracts. I mean, I think they're coming soon enough. At the same time, there are projects that they might have other things that Ada doesn't currently have. But there's a lot of other things are going to have to get worked out. OK, a lot of other things, whether, you know, whether it's the, you know, the network.
+
+[10:49] um or the you know sorry not the network whether it's uh you know the issues with the validators getting people to run their own validators by the way you know if you can get a system where tons of people are just encouraged to run their own validator then these people are constantly trying to get people to you know to stake to their validator and it's just like it's like free marketing right it's like free marketing
+
+[11:11] but for networks that limit the number of validators and are very centralized you don't really get that intrinsic free marketing because you just don't have people that can run validators and if you don't get that intrinsic marketing then you're missing out on so many different communities that would have had someone running a validator and saying hey like you know come stake here or whatnot which would probably reduce the selling pressure i think ada's done a remarkable job of figuring out how to you know how to get this thing running
+
+[11:40] and i understand the smart contracts aren't here yet i get it but again you're not when you buy ada you're not buying what it is today you're buying what you think it will become now i do i will i'm not i'm not going to just sit here and say that it is you know the best thing ever again i own more ethereum than ada and i think there are going to be some things that ada has to figure out over the next several years in order to efficiently scale so those things i believe are coming up on the horizon
+
+[12:09] But I do see it carving out a niche in the space. And I think that the manner in which Ada is holding up now during bearish times is testament to the fact that Ada is...
+
+[12:27] is the way they've set it up is actually performing quite well. And I say that as someone who's, you know, as someone who's running my own stake pool. Right. I'm running my own stake pool. And I'm I mean, if I saw these numbers just dropping like a rock and going, you know, cutting in half and be like, all right, you know, people are selling their ADA because Bitcoin's bearish. But instead.
+
+[12:49] I mean, it just keeps going up more or less. And I mean, yeah, it's sort of slowed down recently. But again, one of the reasons for that is because we launched the ITC2 stake pool. And you can see that the total number of ADA staked with ITC and ITC2 is a very modest and humble 51 million ADA. So there's 51 million ADA in the stake pools earning interest, okay? And these people, I'm guessing, are just saying, hey, you know what? We're just going to let it sit there. We're not going to...
+
+[13:18] We're not going to, you know, capitulate on every sudden drop because we believe on where things are headed. And given where we think Cardano should be headed over the next couple of years, I think it makes sense, right? I mean, a lot of people don't want to sell it before everything comes out and we actually get to see, you know, what happens. Obviously, there's going to be some uncertainty there because once smart contracts are out, then you actually get to see, okay, who's building on it, right? Who's actually building on it?
+
+[13:44] and if people aren't building on it then that could lead to some fud or if people actually are building on it then that would be kind of like when i told you so a moment uh that a lot of people would say we'll see you know you you claim we weren't going to have anyone building on it and here they are they're they're building on it so we have a ways to go there's obviously going to be things some that ada has to work out but during this bearish time of the market cycle i think it's great i think it's really impressive how strongly ada is holding up in the current market conditions and i just wanted to give you guys my perspective
+
+[14:13] on on some of the insights that i had uh as running a validator for itc if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below remember to check out the itc2 stake pool if you want to earn interest on your ada we will keep an eye on ada as we continue to churn more or less sideways we are below the 20 week right now
+
+[14:38] holding up relatively well against Ethereum still. I mean, sideways movement during bearish times against Ethereum is actually pretty good. And the ADA Bitcoin valuation has been coming down. I think that's pretty normal. Honestly, I think that's pretty normal. I would be surprised if it didn't come down more, to be completely honest. Given where Bitcoin is, if Bitcoin keeps chopping sideways well below the 20-week, I'd be surprised if it doesn't come back down more. But I'm pretty happy with how ADA has been performing over the last several weeks in the current market conditions.
+
+[15:08] make sure you guys subscribe click the bell icon to turn our notifications check out the premium list at intothecryptoverse.com if you want to know how many these markets and i'll see you next time bye

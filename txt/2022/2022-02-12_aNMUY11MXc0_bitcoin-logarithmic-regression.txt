@@ -1,0 +1,153 @@
+---
+video_id: aNMUY11MXc0
+title: "Bitcoin Logarithmic Regression"
+date: 2022-02-12
+url: https://www.youtube.com/watch?v=aNMUY11MXc0
+duration_s: 1443
+words: 4544
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction"
+  - "00:17 Modeling Bitcoin price"
+  - "02:51 Regression bands explained"
+  - "04:47 Fair value over time"
+  - "07:18 Extension from fair value"
+  - "09:40 Connecting market peaks"
+  - "12:52 Navigating the volatility"
+  - "15:29 Market psychology and strategy"
+  - "18:05 Future price projections"
+  - "22:56 Final thoughts and strategy"
+---
+
+## [00:00] Introduction
+
+[00:00] Hey, everyone, and thanks for jumping back into the Cryptiverse. Today, we're going to talk about Bitcoin using logarithmic regression. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel, which you can find a link to in the description below. Let's go ahead and jump in. So logarithmic regression is the best way, in my opinion,
+
+## [00:17] Modeling Bitcoin price
+
+[00:24] to model the price of bitcoin now i know other there are definitely other models out there that are more optimistic than logarithmic regression but one of the reasons why i like logarithmic regression is because it basically assumes that you will see diminishing returns and that the more impressive returns would have happened earlier on and then as time goes on the returns are diminished as a function of time
+
+[00:52] OK, now the logarithmic regression bands sort of exist outside of market cycle theory. Right. And I've mentioned before, I don't trade market cycle theory. I just trade the risk levels, which is something we've spoken about before on this channel. Right. What is the risk of Bitcoin? But one of the interesting things is when you think about the logarithmic regression channel, what we've seen with these two is that they've actually held up relatively well. OK.
+
+[01:20] We presented these on the channel years ago. You know, I think we first presented them sometime over here on this channel. And since then, the price of Bitcoin went down into the regression band. We stayed at the quote unquote fair value fit to non bubble data, which is the sort of the undervaluation region. We stayed there for quite a long period of time. We then just rocketed it up.
+
+[01:46] We rocketed all the way up to the very bottom part of the upper logarithmic regression band. And we held resistance here. Following that, we came back down. And what's interesting is we sort of came into no man's land here. If we zoom in here, we came down into no man's land where we're not at the top, but we're also not at the bottom either.
+
+[02:12] And so I think that the best way to think about it is sort of no man's land. It's not obvious in the medium term whether, you know, whether we should be heading up or down. You know, I certainly didn't know. I mean, even back over here, we talked about the implications if, you know, what happened if Bitcoin goes back down to, say, $20,000 or something. There's always a possibility, even if it doesn't, even if it didn't play out.
+
+## [02:51] Regression bands explained
+
+[02:42] bitcoin and and managing a long-term investment i think that the logarithmic regression channel is is the best way to view this okay so generally what you assume what i assume is when we hit the top of it it's time to take some profits okay and and you know back in early 2021 i did certainly take some profits and i i said we're probably going to go down for three to six months back then unfortunately i didn't take any um back over here
+
+[03:10] okay i should be completely honest right i didn't um but what it goes to show is that in general in general over the macro scale the the fair value fit to non-bubble data will increase more or less monotonically so for instance what do i mean by that well how long would it take for the current price of bitcoin to be equal
+
+[03:34] to the fair value line fit to non-bubble data. Okay, now to distinguish, there's two logarithmic regression fits that we talk about the fair value. One of them is fit to all data, and then one of them is fit to non-bubble data. And the one that's fit to all data says that the fair value of Bitcoin is around $33,000. The one that's fit to quote unquote non-bubble data says that the fair value is around $20,000. So there's a difference. One sort of ignores...
+
+[04:00] bubble phases, and then one doesn't. One just sort of says, all right, they're all the same. It doesn't really matter. We're not going to, you know, subjectively identify what's bubble data and what's non-bubble data. But one of the interesting things is that we more or less are bound between these logarithmic regression bands. And interestingly enough, you know, back in early 2021, this was a difficult phase because, you know, the risk levels were high on Bitcoin. We were in the upper logarithmic regression channel.
+
+[04:30] everything was screaming that we were too far extended. But it did not stop a lot of people from thinking that we were just going to blast off to several hundred thousand dollars in the short term, right? It did not stop people from thinking that. And we ultimately got rejected back down. Now, the amount of time it would take for the fair value to equal to the price of Bitcoin today, all you have to do is sort of go over on this line and then figure out when would the...
+
+## [04:47] Fair value over time
+
+[04:59] the you know sort of the non-bubble fit equal to the current price and you can see that it would basically take until the summer of 2023 that would be for the fair value be equal to be equal to basically the price of bitcoin today but
+
+[05:14] One of the interesting things is it's a very difficult thing to navigate because, for instance, if you assume that every time you go up to the top of the red band that you have to go to the green band before putting in a new all-time high, then you would have been completely wrong because then Bitcoin went to $69,000 after going to $64K. So to operate deterministically like that is not necessarily the best way to operate. With that said, I want to show a couple of different metrics. So one of them is the price divided by...
+
+[05:44] the bubble data. So basically, if you're just looking all the way up here, divided by the red line, one of the things you'll note is that to get to the top of it, the last two got us there, right? We went all the way to the top. The most recent one did not, or sorry, the one in 2011 did not. And then the most recent one only got us to about 0.7, meaning, you know, the price divided by the top of the upper logarithmic regression band only was about 0.7.
+
+[06:11] So we didn't actually make it there, unlike 2017, at least so far, unlike 2017 and unlike 2013. 2011 made it to about a little bit higher, maybe 0.75 before coming back down. Now, from this perspective...
+
+[06:26] it stands to reason that, you know, there could be another push coming that'll take us to the upper logarithmic regression band. So this is one view of this regression channel. The other view is to take the price divided by the non-bubble data, and you get something that looks like this. And one of the things you'll notice is this is, again, this is the price divided by the fair value. What do you notice? The extension from the fair value diminishes with time.
+
+[06:54] OK, it diminishes with time. We noticed this back in 2019. We talked about it in 2020. We showed this chart back in early 2021 when we were getting pretty far extended here. And the point is to say, look, the extension from the fair value tends to diminish with time. OK, and this is better viewed on a logarithmic scale. And you can, I think, see it a little bit better. And what you notice is that.
+
+## [07:18] Extension from fair value
+
+[07:21] You know, the extension from the fair value back in 2011 reached, you know, somewhere all the way up here close to, I mean, really close to 60. This one back in 2013 reached, what, around 20, 24, 25 or so. So we went from like, you know, 55 or something down to 25. This one took us all the way down to about...
+
+[07:46] you know, maybe just over 10 or so. And then so far, what we've seen this time is right around four and a half, right around four and a half or so, okay, in terms of the extension from the fair value. Now, one of the reasons why I think this chart is interesting is because, and I think this is what people sort of fail to understand sometimes, and I think a lot of the reason for that is me just not doing a great job of communicating it, is that
+
+[08:11] Remember, the fair value is in fact a monotonically increasing function, right? So it does monotonically increase. Therefore, even though the extension from the fair value decreases, because the fair value is going up, even if it decreases each time we have a pump and Bitcoin goes into a parabolic phase, even though it decreases each time, we're still going to higher prices because the fair value has increased significantly. The best way to illustrate this...
+
+[08:40] is the fact that the price divided by the fair value reached a higher extension back in April of 2021 than it did in November, despite the fact that in November we went to a higher price. Okay, so I'll say that again. Despite the fact that Bitcoin went to a higher price in November of 2021, the extension from the fair value...
+
+[09:06] was not as significant as it was when Bitcoin went to 64K about half a year before. The reason for that is because when Bitcoin went to 64K, the fair value was only around 13K. When we went to 69K, the fair value was closer to around 18K or so. So again, since the fair value has gone up based on non-bubble data,
+
+## [09:40] Connecting market peaks
+
+[09:33] then it made it so that the extension from the fair value was actually less, even though we went to $69,000. I think that's worth pointing out. So the point is to say that if you assume that just because this sort of hit this imaginary trend line up here, which we'll talk about in a little bit, if you assume that just because it hit an imaginary trend line, it can't put in a new all-time high, then this clearly is proof that that is not necessarily the case. For instance, if Bitcoin had another pump and say went up to this level,
+
+[10:01] it could still theoretically put in a new all-time high, even if the extension from the fair value isn't as impressive as it was at 69K or at 64K. One of the ways that we can view this, and I was sort of playing around with this sort of imaginary line, is, okay, well, how do you look at this stuff? Okay, this is on a log scale. If you connect peaks one to peak two, you get something that looks like this, right? So if you connect the first peak to the second peak,
+
+[10:27] and then try to figure out well how well would it have done at predicting a theoretical third peak it would have done okay right it would have done okay you can see we wouldn't we would have in fact overshot it a little bit if you were to connect the first peak to the third peak like this you can see that it also
+
+[10:45] would have done okay, at least in identifying 64K. And again, when we went to 64K, it was fairly obvious that the market was too far extended. You know, this was when Bitcoin was up like 20X in only a year. And a lot of the longer term hodlers were in fact taking profits, which is interesting because the move to 69K, a lot of long term holders were not taking profits. My thinking on that is, you know, the reason is because if you are a long term holder,
+
+[11:15] if you weren't going to take profits on the move to 64k then there's probably a good chance you weren't going to take profits on the move to 69k so the people that that wanted to take profits probably did so already during the first run up and then the people that wanted to take profits the second time were more more than likely a lot of shorter term traders not long-term traders because it would have been hard to have more bitcoin that you've been holding for a long period of time if you sold it all back in early 2021 so i think that makes sense and that's why we see you know that's why we see a lot of
+
+[11:44] longer-term holders sort of taking over now because they've been accumulating Bitcoin for the last six months or so, and they did not sell. A lot of them, anyways, did not sell at 69K, namely because the ones that were going to sell would have already sold back at 64K, and perhaps they were reaccumulating, and then now they're just blindly reaccumulating until there's another parabolic rally. When you look at this chart, you can say, well, what if you connect the first peak here to the third one? How well would it have done at predicting the 64K local top?
+
+[12:13] uh pretty good actually and this is yet another reason why why back in in april
+
+[12:19] um you know the market the market seemed a bit extended now one of the things that i want to mention here so if you connect peaks one to peak two you get something that looks like this and and so you can you can see that it's not really a perfect fit or anything like it doesn't doesn't really give a great fit as to the third one but it gives you somewhat approximate and then the fourth one we've been above it twice now right we came above it here and then we came above it again we most recently got another push back up to the upside but i think the the thing to think about here
+
+## [12:52] Navigating the volatility
+
+[12:48] is is to not act deterministically on anything okay there's a lot of people here that are acting deterministically and and they're saying things like bitcoin has to do this or it has to do that like it either has to go to 100k next month or it has to go to 20k next month look no one really knows right no one really knows
+
+[13:07] And again, if you had used a metric like this to say that 64K was going to be the absolute top for the next four years, then 69K came not that far off later. So you have to be careful. I mean, you certainly have to be careful. But what I will say is this, in the future, if you see the extension from the fair value come back up to the trend line, then it might be worth...
+
+[13:36] you know, taking some profits off the table. I mean, I can't tell you what to do, of course, but if you see the valuation of Bitcoin double or, you know, go up two and a half X or something in the short term, and we're back up at this regression ban for the third time, then it might be time to consider what the risk is. I mean, I'm not offering financial advice. I just want people to recognize that the extension from the fair value should decrease every time we have a move.
+
+[14:05] that takes us above it. Now, here's the catch to all that. There's a catch to it. The problem with this is that eventually, this is trending towards one, okay? Meaning the price would just be equivalent to the quote-unquote fair value fit to non-bubble data, which is probably not what's going to realistically happen. Like eventually, we will likely break out of this downtrend channel, okay? Eventually. It's just hard to know when that's going to be. But furthermore,
+
+[14:35] One of the reasons why this will become somewhat irrelevant at some point is because this needs to be refit every few years to really hone in on what the fair value of Bitcoin is fit to, quote unquote, again, non-bubble data. And this is something that you have to refit it every time we go back into that band. All right. So, you know, I think the point here is to say, you know, going back to the chart over here is when you look at this.
+
+[15:02] and and you you know you try to figure out okay well what's going to happen are we going to go back to the bottom are we going to go to the top look no one knows right i have no idea i don't know if we're going to go to the top in the short term i don't know if we're going to go to the bottom in the short term we all have our theories on what's going to happen but at the end of the day no one really knows and to a large extent it's outside of our control by to a large extent i mean it's completely outside of our control as to to what's going to happen to to the price of bitcoin but
+
+## [15:29] Market psychology and strategy
+
+[15:29] I will say this, you know, in the same manner that we came up here to the top of the regression band, right, we sort of got rejected off the top of it. You might also wonder if we won't actually go back down to these levels because greed works both ways. Okay, so, you know, over here, a lot of people took profits as we entered into the upper logarithmic regression band and a lot of indicators were screaming that we were ahead of schedule. And some people were
+
+[15:59] not greedy, right? And they went ahead and took profits rather than waiting for 100K, like everyone was preaching back then, or a lot of people were preaching back then. Some people just took profits. In the same manner, there could be people that are always waiting for these values down here, but perhaps we bounce off of it sooner than that. And then you could argue that people are being greedy in terms of trying to wait for much lower prices that might not manifest themselves at all.
+
+[16:25] Especially as more and more people sort of become in tune with the general direction that Bitcoin is in fact heading. So what I would say is do not navigate the cryptoverse in a very deterministic manner. Because if you assume that anytime we hit the top, we always have to go to the bottom, well, you would have been mistaken back in the summer of 2021. But in the same manner...
+
+[16:49] If you assume that we can never go back down to the bottom of the regression channel, right? If you never assume we can go back down here, then you might not be setting yourself up to take advantage of a future dip to those levels whenever it does occur, right? Whether it occurs in the next few months or whether it occurs three years from now, you always want to make sure that you can take advantage of something like that. So I would say do not operate deterministically. Do not operate deterministically.
+
+[17:18] but have a plan no matter what happens. We could come back down and then bounce right off of it and go back to the top. This is a possibility, in fact. And I will point out, too, that to go from here to here, it only took about three years, in fact. You're talking about from December 2017 until February of 2021. That was three years, not four, to get back up to the top of the regression band.
+
+[17:46] So far, it has been about one year since we've been there. OK, it's been about one year. So, you know, I look at this and I say, well, I'm not going to operate deterministically. I'm going to assume that anything in this band, anything in these bands are completely fair game, whether it means we go to the top, whether it means we go to the bottom. OK, on the way that I would navigate that is if we go to the bottom, then I would continue to load up on Bitcoin.
+
+## [18:05] Future price projections
+
+[18:12] for as long as I can until it leaves that regression channel, right? Or if it goes to the top, then I would probably be looking to take profits DCA out, okay? So the best way to navigate crypto is to have a plan, to not operate deterministically, to not say that something has to happen, but to plan for all scenarios. And this is what we will try to continue to do. Remember, do not operate deterministically about anything.
+
+[18:41] But if anything, you're going to operate deterministically on, in my opinion, it should be that Bitcoin trends up with time, which is what we've seen over the last decade. OK, so again, in the short term, hard to really say what's going to happen. I would expect the price of Bitcoin to generally stay in this channel. If you're curious what it looks like as time goes on, the upper band on the upper logarithmic regression channel.
+
+[19:06] by 2025, we'll be at $250,000 to $375,000. So $250,000 to $375,000. By the summer of 2024, it'll range from around $190,000 to $284,000. In summer of 2023, it'll range from around $146,000 to $217,000. In the summer of 2022, the upper band will range from around $100,000 up to $150,000. So the point is,
+
+[19:36] is we don't know when we're going to go back up to the regression band, right? We don't know. We can't know. But whenever it does happen, it likely means that we then have to go back down for a while, which is one of the reasons why we said back in April that we are too far extended. We need to go back down for a while. And then we dropped about 55%.
+
+[19:55] Then we had this move back up to 69K, which was a very interesting move. We held the line at the 20-week moving average, and then we bounced up to 69K, and then we've come right back down. Now we're back at around $42,000. So we're sort of back in no man's land here. And again, if you're wondering how does Ben navigate this, like how does Ben think about this? What I think in general is that if we come back up, then I would try to DCA out of the market.
+
+[20:22] If we come back down, then I would DCA heavier into the market, okay? This is all I would do, okay? This is how I see the market. We are still in no man's land right now, okay? We could go either way. There's no clear direction. If we were up at the top, I would say it's a lot more likely we go to the bottom. If we were at the bottom, I would say it's a lot more likely we go to the top. We're still in the middle, okay? And the last time we were in the middle, we trended back up to the top. We didn't make it to the top.
+
+[20:50] But we trended that direction for a while. Now we've been trending down for a while, but we haven't actually made it to the bottom of this regression channel. So it's really hard to say what will happen in the short term. What we can say is that Bitcoin generally trends up with time, that you need to have a plan and generally assume. I know there's some models out there that don't account for diminishing returns and think that we're going to see like a million dollar Bitcoin by 2024, 2025.
+
+[21:18] I would say it's very unlikely. I would say it's a lot more likely that, you know, as you can see, this upper regression channel is more or less, I think, going to govern what the, you know, the theoretical price of Bitcoin could be as the years pass, okay? So, for instance, by the end of 2023, let's say, let's go, let's take it one year at a time. By the end of 2022, by the end of this year, it says the highest price could be $168K, the highest price.
+
+[21:47] By the end of this year, it says the lowest price could be 20K. So from 20K to 168K. By the end of 2023, it says that the highest price, according to this, would be around 240K. The lowest price could be around 31K. By the end of 2023, somewhere between 31K and 240K. It all depends on kind of the market cycle theory stuff. By the end of 2024,
+
+[22:15] it says that the highest price could be around 300K, 330K, and the lowest price would be around 47K. So what it says is that by the end of 2024, the lowest price that this would yield would be higher than the current price now. So what this means is that investing in crypto, you have to be of the macro mindset, right? You have to view this on the order of years, okay?
+
+[22:43] I know late 2022, thinking about late 2023, all these things, they seem like they're so far off, but it does actually go pretty quickly when you look back on things. But I would say outside of market cycle theory, because people keep asking me about market cycle theory and stuff, and you guys obviously know my opinion, but outside of market cycle theory,
+
+## [22:56] Final thoughts and strategy
+
+[23:05] what we need to think about is how do you navigate it no matter what happens? Like putting everything aside, how do you navigate it no matter what happens? And I think the correct answer is to not operate deterministically about anything, but just assume that Bitcoin trends up a time, but it does so on its own schedule. Okay, so sometimes it'll go to the top of the band. Sometimes it'll go to the bottom of the band. We don't know exactly when those phases will occur, but whenever we go to the top,
+
+[23:31] it typically means that taking profits is the best way to go. And whenever we go to the bottom, loading up tends to be the best way to go. Again, right now, we are still very much in no man's land as we are not, we're not on the bottom regression band. We're also not in the top. So try to come up with a plan, stick to it for the long haul. And
+
+[23:49] And we'll continue to follow us every step of the way. Thank you guys for tuning in. If you guys want access to all this stuff, check out intothecryptoverse.com. Also, make sure you subscribe to the channel. Give the video a thumbs up. If you haven't, click the bell icon to turn on notifications. And I will see you next time. Bye.

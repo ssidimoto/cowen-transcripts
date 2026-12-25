@@ -1,0 +1,136 @@
+---
+video_id: tD3MeWKiTDU
+title: "Bitcoin: Wake Me Up When September Ends"
+date: 2024-09-02
+url: https://www.youtube.com/watch?v=tD3MeWKiTDU
+duration_s: 1405
+words: 3828
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 September seasonality"
+  - "02:34 August and September trends"
+  - "04:42 Silver linings and cycles"
+  - "06:43 Ethereum and correlations"
+  - "08:20 The 2019 pivot comparison"
+  - "10:26 Yield curve and market risks"
+  - "12:13 Fed rate cut implications"
+  - "16:01 Seasonality versus policy"
+  - "20:13 Outlook for Bitcoin pairs"
+---
+
+## [00:00] September seasonality
+
+[00:00] hey everyone and thanks for being back into the cryptiverse today we're going to talk about bitcoin wake me up when september ends if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the sale on into the cryptiverse premium at into the cryptiverse.com that sale is about to end let's go ahead and jump in so i was curious how many times i've made this video and it turns out this will be the fourth year in a row
+
+[00:28] that we've made this video at the very beginning of September. And the general idea is that September oftentimes, but not always, okay, offers unfavorable seasonality. Now, as we learned last year, seasonality is not everything. And I said that in the video, right, that just because September is usually red does not mean
+
+[00:58] That it is always red. And last year, we actually had a green September. You can see September of 2023, the market went up about 4%. Now, what's interesting back then was that usually, usually September is red. And I actually, we can actually look at this table right here. And so basically, I started noticing a pattern for Bitcoin.
+
+[01:27] And essentially what it was, was that we just had red September after red September after red September, 2017, 2018, 2019, 2020. So then in 2021, I made the wake me up when September ends video, basically saying, all right, guys, we're probably going to get a drop in September. And then the following year, I made one and Bitcoin dropped again. And then the following year, I made one and Bitcoin went up 4%.
+
+[01:56] And so this goes to show that just because Bitcoin typically goes down in September does not mean that it always does. And there's actually evidence to support both views. We'll talk a little bit about a little bit about that. But it's kind of similar to like February, right? February tends to be green. In fact, there have been only three Februaries that have been red for Bitcoin. 2020, 2014, and 2012.
+
+## [02:34] August and September trends
+
+[02:25] Every other February for Bitcoin has, in fact, been green. But that doesn't mean that every February will be green. Same thing goes with September. Really, what it is, is its unfavorable seasonality around the August to September time frame. And if you take the average return of Bitcoin in August.
+
+[02:47] It's negative 1.9%. Now, it's not statistically significant, right? You can't go into August thinking that the return is going to be negative 1.9% because one standard deviation plus or minus 23.2%. And part of the reason for that is because, well, back in 2011, Bitcoin dropped about 39.6% in August. And then you can see there have been some pretty good months.
+
+[03:14] You know, some pretty good times in the past where August actually saw Bitcoin go up. But on average, right, on average, Bitcoin, the only two months of the year on average where Bitcoin goes down is August and September. And that's actually going back to 2010. If you take, say, only back to 2015 or something, you ignore this like, you know, bad, bad August in 2011. You'll see that.
+
+[03:42] The only the only two times, right, are what January and September. But in this case, September is the one that kind of sticks around right as the as the red one. Right. If you take it from 2013, it's September and June. If you take it from 2019, it's June, August and September. Take it from 2021. Right. You can see it.
+
+[04:12] september and quite a bit others because of course we had a pretty big pretty bad bear market in 2022 uh and then a lot of you know a lot of these months in 2024 haven't been that great either so what you'll notice though no matter how you look at your averages no matter what years you ignore september tends to not be that great but there are some silver linings for instance if you were to look at when bitcoin has been green in september
+
+## [04:42] Silver linings and cycles
+
+[04:42] There's been four times. One of those was last year. The other two times were 2016, which was a Bitcoin halving year, just like this halving year, and 2012, which was also a Bitcoin halving year. And while 2012 isn't really that similar to what we're seeing today, if you were to look at 2016, Bitcoin also dropped about 8% in August, just like Bitcoin dropped 8% this August. And a lot of people have made that comparison.
+
+[05:12] to 2016 though i have found that a lot of people that made the comparison to 2016 were more so doing it back in march and and we're using it to say you know this is why bitcoin was going to go to all-time highs in the summer and now they're using it to say the same thing but you have to be careful right i mean it is possible that bitcoin follows that path right where it where it actually ends up being green in september just like 2016.
+
+[05:39] and just like 2012 one of the interesting things that we've talked about as well is ethereum and some confluence there because if you look at ethereum in 2016 it's actually mimicking 2024 quite closely or 2024 is mimicking 2016. what i mean by that is that in 2016 eth usd was green january february and march just like it was green january february march of 2024 and then april was rad april was rad
+
+[06:10] May was green. May was green. And then June, July, and August were red, right? June, July, and August were red. Then September for Ethereum actually ended up being green. So maybe you'll see the same thing happen again. That doesn't necessarily mean anything. There's still a chance that it goes down October through December. But that's at least something that would help support.
+
+## [06:43] Ethereum and correlations
+
+[06:41] a potential green september right if if ethereum can can is if ethereum's green in september and it follows that 2016 sort of pattern then it would raise the likelihood that bitcoin is green in september right there's not many months not saying there's none but usually if bitcoin is green ethereum is green and if bitcoin is red ethereum is red and and one of the ways that we can actually visualize that um
+
+[07:09] is to actually go look at the correlation coefficient matrix. If we just pull it up for crypto, stocks, and metals, you'll actually see that Bitcoin right here is pretty well correlated to Ethereum. It's got a correlation coefficient right now, 0.69 over the last 60 days. But if you look at over the last, say, 365 days, Bitcoin's correlation to Ethereum is 0.96. So generally speaking, if Ethereum goes up, right, if Ethereum goes up in September,
+
+[07:39] of 2024 then there's a decent chance that bitcoin would be green in september of 2024 so there's some evidence right i mean again it's seasonality it doesn't always have to be bad as we saw last year right as we saw last year it doesn't always have to be bad but just because we can look at this and say well it was green in 2016
+
+## [08:20] The 2019 pivot comparison
+
+[08:08] And everyone's been making this comparison to 2024 to 2016. Could it be green here? The other thing that we've talked about a lot is comparing this cycle to 2019. Because in 2019, the Fed cut rates, right? So if you were to overlay US interest rates onto the chart, you'll know that 2019 was in fact a pivot year. And in 2019, Bitcoin, if you look at Bitcoin in 2019,
+
+[08:38] It was actually red in September. But to go against what I just told you, right? To go against what I just told you, while Bitcoin was red in September of 2019, ETH was actually green. And it was actually in September of 2019 that ETH...
+
+[08:57] bitcoin bottomed and it's where bitcoin dominance topped now bitcoin dominance topped after all bitcoin pairs broke down and after rate cuts and after quantitative tightening ended that hasn't actually happened yet right we still have not had rate cuts although we're likely going to get one in a couple in a few weeks but we also haven't seen the fed pivot from quantitative tightening to quantitative easing you'll note right here
+
+[09:25] in in you know late 2019 that is is right where bitcoin dominance topped in september of 2019 i'm looking at on a monthly but if you if you go to the weekly and you overlay it right at the at the low you'll see the right there that's actually where bitcoin dominance topped out in 2019 i'm not actually showing bitcoin dominance but if you've watched this channel at all you'll know that september 2019 is where bitcoin dominance topped out after the qt
+
+[09:48] bull market that Bitcoin had back then. And then we went into the sort of the rate cuts and the other side of rate cuts, right? But and they started cutting in July. So we saw Bitcoin dominance top in September, about a month and a half or so about a little over a month after the Fed started to cut. So Bitcoin was green in 2016 of September 2016, but it was actually rad in 2019. So then I was thinking myself,
+
+## [10:26] Yield curve and market risks
+
+[10:18] Is there anything else that we should think about? The things that I would mention briefly as things that should be on your radar for September, the two-year and the 10-year yields are almost uninverted. If you look at the two-year, it's 3.921. The 10-year is 3.907. They're actually really close.
+
+[10:48] to uninverting. And there is a non negligible chance that in September, the yield curve, right, the two year and the 10 year, which is probably one of the two most popular treasury spreads to look at, there's a non negligible chance it'll actually uninvert. Okay. I mean, you can see that some of this stuff is just rounding it to zero already. So there is a chance, right, there's a chance that you will see the 10 year and the two year uninvert.
+
+[11:18] in september which could certainly change things the other thing i want to mention for september are all bitcoin pairs right because if you look at all bitcoin pairs last cycle right if you just look at them last cycle and you see kind of where they broke down they broke down going they broke the first monthly close below support was one month before the first rate cut
+
+[11:50] It was one month before the first rate cut. It was in June. That was one month before the first rate cut. And then July, all Bitcoin pairs continued to go down. And they extended it even into August. And you can see that we're starting to have monthly closes below support over here. And coincidentally, the Fed's likely going to cut rates. So then, rather than just look at September of 2019, should we look at...
+
+## [12:13] Fed rate cut implications
+
+[12:19] the the month the fed cut rates in 2019 what did bitcoin do the month the fed cut rates in 2019 right and bitcoin in the month of fed cut rates was july of 2019 so let's go see what happened in july you look at what happened in july actually i need to go to monthly candles actually let's first look at the weekly since we're here you look at july you can see that bitcoin first sold off
+
+[12:49] and then and then at the very end of the month it got a bounce right so it mostly went nowhere but i think it was slightly red if you look at the whole month if you look at the whole month uh of july in 2019 it was slightly red negative six percent or so which negative six percent would actually be about the average because if you look at the average september return since 2010
+
+[13:11] It's negative 5.9%, right? Negative 6%. Now it's plus or minus 12.3%, but it's still around negative 6%, which is actually what Bitcoin did in the month that the Fed cut rates in 2019. It went down from the monthly open to the monthly close about 6%. So if it were, if we saw Bitcoin drop 6% this month, where would it be, right? It would take it to around 55K.
+
+[13:40] right i mean we've been there the last couple of months okay they take it around 55k if you look at the month where all bitcoin pairs you know continued their breakdown in 2019 which was july the fed the month fed cut rates you know while it was a negative month it wasn't catastrophic right it was negative six percent um and then september was negative thirteen and a half percent
+
+[14:07] it's different, right? It's different. These sort of bear markets right here, the 2018 bear market and the 2022 bear market look a lot different than these sort of, you know, late business cycle after all the rate hikes are behind us and everyone's waiting on QE, right? This looks a lot different than this, right? Just like this looks a lot different than that. And I think the reasoning is because essentially what happens,
+
+[14:36] is you get your bear market and then you get your bear market and then you sort of get an impulsive move up in preparation for you know the having and and qe eventually coming back but then at some point the market's kind of like all right you know where when are you going to pivot because the unemployment rates are not looking so great and when's the qe actually going to come back so then you know bitcoin does what it can do and then it just sort of slowly bleeds
+
+[15:01] waiting on those rate cuts to actually arrive. And if they don't arrive quickly enough, then you can get hard landings, just like we got in 2020. Now, you could argue that was obviously induced by a pandemic. But there also are hard landings in the past that were induced by other things, right? And we are looking, as I mentioned, we are very close to an uninverted yield curve. Now, the three month is obviously nowhere close to inverting the 10 year, right? In fact, if you look at the treasury spread on that 135 basis points.
+
+[15:30] Right. I mean, it's nowhere close in terms of like how far it is to the zero line. Now I can change quickly. I don't mean to say that it can't. I mean, if you look at prior uninversion, sometimes it doesn't look like they're that far. And then all of a sudden they're uninverted. It depends on what happened. Look at what happened to the dot com era. Right. And it was all the way down here and negative, you know, almost negative hundred basis points. And then in December and then by the next month, it hit uninverted. So it can move quickly. Right. It can move quickly depending on what actually happens.
+
+## [16:01] Seasonality versus policy
+
+[16:00] But I just want to put this video out because I put it out every year and it feels like I can't I can't not do it. You know, I can't not put it out. I don't want to give people the wrong impression because, you know, seasonality is one of those things that I would only put. I actually I mean, I do think it's a thing. Right. I mean, I do. I know a lot of people would debate that. And honestly, I think I could also take the other side of the debate, actually, as well, like and make valid points. Right. I mean, I could make valid points, I think, on the other side of the debate.
+
+[16:30] And, you know, that's okay. But I do think there's something to be said for seasonality, just because August, September tend to be not the greatest months for Bitcoin. And we kind of see that happen time and time again. Occasionally, there's a green month, but it's usually red. And then oftentimes, right, you'll see February, you know, genuine February tend to be better for Bitcoin. If it's not, you know, as long as it's not like, you know, one of your main bear market years.
+
+[17:00] But yeah, I think there's something to be said for seasonality, but it's not everything, right? It's like a, it's some confluence if you're looking for it, but it's not everything. And I can find evidence to support both views, right? I mean, I could go over to, you know, to Bitcoin and in three of the, you know, I mean, looking at three of the last halving years, like 2012, September was green. 2016, September was green. 2019.
+
+[17:35] When the Fed cut rates, September was rad. And in the month of Fed cut rates, Bitcoin was rad. 2020, sorry, 2020, September was rad. So two out of the last three, right? Two of the last three Septembers in halving years were actually green. But this is kind of going back to that old same debate, right? The same debate that, you know, we've had over and over and over again.
+
+[18:09] And it's essentially what matters more, the halving or monetary policy. I actually think it's a combination, right? You know, you might think, oh, he only cares about monetary policy. I think it's a combination. I think the halving does play a role. I think monetary policy plays a role. And I think it's because you're getting those two things together. That's why this whole move here, you know, it has elements of what you would expect after the halving, but it also has elements of what you saw last cycle after the 2019 sort of mid-cycle top after interest rates reached their peak.
+
+[18:39] it's really hard to say and i i know when i put these videos out people are gonna be like well you know you didn't really say what it's gonna do well i'll let you on a little secret i don't know what it's gonna do i don't know we're talking about the risks right we're talking about you know what could it do based on what it has done and um if ethereum follows its 2016 pattern it could be green in september uh but as 2019 showed us
+
+[19:05] Bitcoin was red in September and Ethereum was green. So while oftentimes if one's green, the other is green, 2019 says that's not always the case. Counterpoint, though, 2019, when ETH was green in September, it was also when the Fed, it was after the Fed cut by about 50 basis points. It was after the pivot from quantitative tightening to quantitative easing. Now, what's interesting is we could get that pivot. I mean, there's a chance that the Fed, you know, pivots really strong.
+
+[19:33] in you know in a few weeks maybe they cut 50 basis points and and maybe they they stop the balance sheet reduction probably isn't my going to be my base case but there's always a chance and so it could play out in the same way that it played out in 2019 in terms of like bitcoin dominance and an eth bitcoin um but yeah we'll see what happens my guess my guess is that whether it's green or red it won't you know it probably won't be um
+
+## [20:13] Outlook for Bitcoin pairs
+
+[20:04] My guess is it's going to keep people guessing, right? It's not going to be one of those months where it's going to be obvious, right? And I think the reason is because, you know, as much as I've thought that the degens would have thrown in the towel by this point, they're still trying to hold on here. And I mean, it seems like when you look at all Bitcoin pairs, it seems like they're starting to lose their grip a little bit. Because now, you know, you had a monthly close by all Bitcoin pairs.
+
+[20:33] in in july at 0.39 and then we just saw them close at 0.38 so it's kind of like they're slowly fading and i'm guessing you're just going to get a month soon where there's a big move to the downside but it's so hard to know what month that's actually going to be it could be september and remember in july 2019 when the fed cut rates all bitcoin pairs dropped
+
+[20:57] It's crazy when you look at it because they opened the month at 0.38, which is exactly where all Bitcoin pairs opened this month. Isn't it interesting? July 2019, all Bitcoin pairs 0.38. September 2024, all Bitcoin pairs 0.38. In July of 2019, all Bitcoin pairs dropped to 0.29. They're low. They closed to 0.34. But it just goes to show, right? It just goes to show how similar.
+
+[21:31] things actually are when you when you have patience to watch the whole cycle play out. So if you're asking me what I think is going to happen, I mean, I feel like I have to defer to all Bitcoin pairs and say, look, I think that no matter what direction Bitcoin goes, whether it's up or down, my guess is that all keep bleeding back to Bitcoin. There's always a chance that they, you know, they get a last minute.
+
+[22:01] move kind of like ethereum did in 2016 in september of 2016 right but even if that happens my guess is that this is still waiting for it on the other side a q4 bleed so those are my views right now um we'll see what happens right we'll see what happens i mean in terms of the uh the bullmark sport band you know bitcoin is still stuck in traffic on struggle street again getting another weekly close below it so
+
+[22:33] it's another rejection and at the end of the day a rejection is a rejection right these are these still just continue to be lower highs so that changes we'll talk about it but hasn't changed yet still seems very reminiscent of 2019. so we'll see um where bitcoin goes in the month of september and it's interesting because like you know we'll talk a lot about bitcoin but
+
+[23:01] i don't really think that's the story this month as much as you know this video is about waking up when that when september ends i think the real story is what do all bitcoin pairs do this month you know do they break down just like they broke down in in 2019 we'll see if you guys like the content make sure you subscribe to the channel give the video thumbs up and again check out the sale on into the cryptoverse premium at into the cryptoverse.com i'll see you guys next time bye

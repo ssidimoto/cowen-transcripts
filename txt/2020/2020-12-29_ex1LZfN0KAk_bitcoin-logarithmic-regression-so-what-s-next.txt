@@ -1,0 +1,82 @@
+---
+video_id: ex1LZfN0KAk
+title: "Bitcoin Logarithmic Regression: So what's next?"
+date: 2020-12-29
+url: https://www.youtube.com/watch?v=ex1LZfN0KAk
+duration_s: 937
+words: 2830
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] Hey everyone, and thanks for jumping back into the cryptoverse. Today we're going to talk about Bitcoin, and we're just going to be looking at our fair value logarithmic progression fit. If you guys like the content, please subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel, which you can find a link to in the description below. Let's go ahead and jump in. So this is our historical price of Bitcoin going back for about a decade.
+
+[00:29] We have price data here going back all the way to 2010. And I know there's a lot of new people watching the channel just because of the price of Bitcoin going up to 27K with a WIC up to 28K. And also, you know, just knowing that there's going to be a lot of people new into the space.
+
+[00:48] when you have this type of price movement. So what I want to do is I've talked about the fair value regression equation a lot, and when I do get a lot of new people, people start asking me, well, where does this come from? So essentially where it comes from is identifying what I would have considered to be non-bubble data up until the end of the last bear market. I typically find that if you fit the equation,
+
+[01:15] through the end of the last bear market it does a pretty good job of showing the accumulation phase for that the subsequent accumulation phase right so if you fit it to the end of the bear market it does a pretty good job of fitting the accumulation phase and so far that has worked out really well you see we fit this to the end of this bear market and we have not touched it since okay so this equation has not been changed
+
+[01:41] in a long time and in fact it barely includes any data from 2019 and no data for 2020 and yet despite that it has still done a great job of showing our general uptrend okay and you can see that we sometimes we go below the fair value line like we did here and sometimes in this region this accumulation phase just like we did back over here in march
+
+[02:08] and a few times in this region we can go below it we like to put on a tolerance band and say this is our general reaccumulation zone so if we're in this band represent it or um not represent it recognize it for the opportunity that it is because as we said a year ago when we were down in this level down in this region you know people are going to look back in the future and wish they had bought bitcoin in this region but
+
+[02:37] if you guys were watching this channel or if you weren't watching the channel and you were accumulating crypto back then you know that you know you were taking on a risk over here but you also recognize the potential of where bitcoin was headed and despite the fact that everyone was telling you you know it's it's dead or it's going to zero we recognize that it's essentially just on the same path it's always been on now i will contend that it is very hard to predict when we will come out of this accumulation ban
+
+[03:05] During the last market cycle, we didn't come out of it at all until the final speculative bubble. This market cycle has been significantly different, significantly different. And in fact, to some degree, more so resembles this market cycle way over here. And we talked about this in some prior videos. We'll do a video on the total cryptocurrency market cap here in a few days, and we'll show it in more detail. But generally speaking, we have a peak down into the regression band.
+
+[03:34] a peak down into the regression band we came back out of the peak or we came back out of the accumulation zone back out and then back in right back out of the accumulation zone and then back in we then had another run higher out of the accumulation zone than the prior one just like we're having now what happened after that though it went back in however there was a correction right we can see there was a correction
+
+[04:00] But it wasn't as nasty of a correction. In fact, it corrected. And then it mostly just moved sideways for maybe half a year to get back into the accumulation zone. So supposing we had a correction and maybe we just moved sideways for a year. This is always a possibility. I don't want everyone to necessarily get ahead of ourselves here. There's always a possibility.
+
+[04:24] that this does not continue up in the short term and that we cool off for a while before simply continuing our run and if that is the case and if you're new to crypto and if you're you're if you're fomoing into the market right now and if you do see a bad say short-term roi and we come back down to this level
+
+[04:43] One of the worst things, this is not financial advice, but in my opinion, one of the worst things you can do is capitulate your position when we're in this accumulation band, if you're a macro trader. If you're a day trader, you probably shouldn't be watching this channel in the first place. But if you're more of a momentum swing trader, you're looking at major macro moves in the market, this is our period of accumulation. These are...
+
+[05:08] fomo runs right fomo runs we don't know how high they're going to take us there's a possibility that this is the fomo run that takes us to the next peak right there's a possibility that's the case but there's also a possibility that we see something like this where we have a major run from the fair value right fair value all the way up fair value all the way up and then here we ended up going sideways back into the regression equation
+
+[05:34] And if we were to do something like that, imagine it does correct at some point. I mean, it could climb higher, of course. Maybe we'll see a $31,000, $32,000 Bitcoin. But whenever it does correct, maybe it doesn't correct back down to, say, like, $10,000, $12,000. Maybe it corrects back down to $20,000 or $18,000 or something. And then we have a pretty quiet period for a little while. So that's generally the idea.
+
+[06:03] So what if 2021 isn't what people think it's going to be? It's just something to consider, right? It's something to consider. And we're going into this, we're going into this, you know, as being as rational as possible, right? Essentially, at this point, everyone in the crypto space thinks that 2021 will be a $300,000 Bitcoin, right? Most everyone thinks that.
+
+[06:33] i'm just here to say if it happens great like you know let's get let's all get rich together if it happens then great um if it doesn't happen is it the end of the cycle is it the end of the rodeo no if that happens if we if we don't have an amazing 2021 i think we're just the party's just getting started and and maybe we just need to regroup for a while so if in fact we do see say a a bitcoin correction in january or february
+
+[07:04] And we come back down and it cools off for a little bit. And we're not trending to $300,000, which is what, of course, a lot of people are predicting next year. Recognize that just because that doesn't happen does not mean that Bitcoin's not on course. Right now, we're ahead of schedule. And if the bubble takes us all the way up, so be it, right? If this is what takes us all the way up, so be it. If it doesn't, it's fine too. In fact, in my opinion, it's more likely...
+
+[07:32] to take a lot longer to get up to to the next paradigm shift so we'll see what happens anyways let's extend this out we will need to refit this every market cycle after every bear market it's important to refit it that doesn't mean it's not useful it just means that it's useful for the market cycle that we're in which i think is useful okay if you look at the fair value at approximately the next halving the fair value of bitcoin around that time should be around 40 to 50 000
+
+[08:01] Okay, if the fair value is around 40 to 50,000, then maybe it implies we have, you know, a move above 100k before 2024, maybe 2023, maybe earlier. And then we have a correction, but the correction is more mild than ones we've seen in the past. Okay, this is my contention. And my thought is that this halving will in fact help curb the effects of the next bear market. We also do know that macro level volatility is decreasing as well.
+
+[08:31] And if you look, if you just kind of squint your eyes, this peak was closer to this halving than this peak. So if we continue just shifting further and further away, we would expect the following peak to be further and further away as well. Obviously, so far, that is not the case. And we have been moving up a lot quicker than we did in the last market cycle. So we'll try to keep an open mind, say, okay, well, we know this could be the blow off top coming in 2021.
+
+[09:01] Or maybe we will cool down for a while and then continue to move up later. And you know, one thing to consider is if it does continue, say, this first cycle over here, note that during that cycle, we had a double peak, okay? So maybe we get a double peak this market cycle as well. Maybe we get a triple peak or something where we have every year, we double up or something, right? 2019 was 14K.
+
+[09:31] 2020 28k maybe 2021 56k 2022 100 and 112k maybe something like that happens again we don't know all we do know is that bitcoin bubbles do exist and they do eventually come back down to earth um but they are sure as hell
+
+[09:52] They're a lot of fun to ride as long as we can ride them. Now, one of the things we can do is we can take the price minus the log line, divide it by the log line, link out in terms of a percentage, absolute value, recognize there's a peak, a macro level downtrend for the peaks. This is a general reaccumulation phase. Let's say within 10%, maybe 20% or higher, you could say, but this is just showing plus or minus 10% off the fair value line. You note that there are three major peaks here.
+
+[10:21] OK, three major peaks. Right now, we're still not as highly overvalued or as overextended as we were in 2019 from the fair value. You might be like, well, what the hell does that mean? Right. I mean, we're at 26K, 27K. What's this guy smoking to say that we're not as overvalued as we were back then? Well, remember.
+
+[10:39] back here the fair value was only was between three to four grand so for us to be at 14 grand at the time was so much further extended than we are now right now the fair value of bitcoin according to this fit is 10 958 we're not saying the price is ever going to go back down to 10 958 we're just saying that like that is the fair value according to this fit
+
+[11:00] In a few years, according to this fit, the fair value will be around $40,000 to $50,000, which could imply a bear market correction back to $40,000 to $50,000 whenever we have a blow-off peak over six figures. So if we were to get to this point, a 200% overvaluation as we were in 2019, it would imply a $32,000 Bitcoin, almost a $33,000 Bitcoin, approximately, which is not too far away from where we currently are.
+
+[11:26] We also know that because the regression band monotonically increases, then the longer it takes us to move up before correction, the higher the overvaluation price would imply. So if it takes us another week to get to, or if it takes us another two months to get to 200% overvaluation, then by that time, it could be, say, a $34,000 Bitcoin would represent 200% overvaluation from the current Bitcoin fair value.
+
+[11:51] So what if we were to continue this amazing trend and then just go straight up to the top? Well, if we were to continue on this trend, then we would actually hit the top in Q1 of 2021. Forget about Q4, which is what a lot of people are thinking as well. If this trend were to continue, which I don't think it will, but again, at some point...
+
+[12:15] We have to admit that at the end of the day, no one really knows what's going to happen. And while I think that the cycle will lengthen, and I think that we'll see diminishing returns, we'll stick to the risk levels. We'll just see where it takes us and assess it accordingly. So I present my theories. We see which ones pan out. So if we were to go straight up to the top of this...
+
+[12:41] macro downtrend line then it would represent a 500 overvaluation note that this was like five like six thousand percent overvaluation this was three thousand percent this was one thousand percent so divided by two divided by two maybe another divided by two or so that would be a 500 overvaluation if the fair value is just let's just keep it at nine at ten thousand nine fifty eight five hundred percent overvaluation from here would put it at sixty five thousand four seventy eight
+
+[13:10] maybe around 70K if it were to happen in Q1 of 2021. Do I think that's going to happen? Almost certainly not. We'll keep an open mind. What if it does this, right? What if we dip back down and come back to the fair value? Now, this does not necessarily mean the price has to crash. Maybe the price just goes sideways or slowly bleeds for a while. Remember, it's in reference to this function, which always increases. It's always going up. So if the price were to go sideways,
+
+[13:39] then the percent overvaluation from the fair value would start to go back down. Similar to this correction in 2012, where we move sideways back into the regression band. So if we were to do something like this and come back down, you might be like, well, hold up a second. You know, if we're coming up to this macro trend here, downtrend, and that's where we peak, wouldn't it be better to peak here at 500% overvaluation rather than 250% overvaluation? Well, remember,
+
+[14:08] it would be it would be the overvaluation as compared to the fair value at the time and the fair value in say 2023 is probably going to be closer to forty thousand dollars so if we're 250 overvalued from forty thousand dollars in 2023 then it could imply 140 000 bitcoin so i just want to give everyone the perspective that just because the percent overvaluation might fall
+
+[14:32] The fair value is increasing and it's always in reference to what the fair value is. We can spend years above the accumulation ban, right? We did it last cycle. We did it the cycle before that. We can spend a long time above it. We left it in 2019. We ultimately came back down. We've left it in 2020. We'll see what happens in 2021. Okay, we'll see what happens.
+
+[14:56] Hopefully you guys enjoyed the content. If you did, subscribe to the channel. Let's get to 80,000 subscribers. We try to look at crypto in a slightly different way on the channel. Focus mostly on math. Put out some theories. We'll see which ones stand the test of time. We'll see which ones don't.
+
+[15:11] And we'll take it from there. So subscribe, give the video a thumbs up. We also have the premium list holiday sale. Make sure you sign up before the prices go up. You get access to the weekly reports, the weekly videos, the Telegram alerts channel, the Telegram chat room, the risk dashboard, the trading view indicators. We're gonna be having more things coming in 2021 as well. Make sure you guys sign up. You can check out the link to that in the description below. Subscribe, give the video a thumbs up. I'll see you next time. Bye.

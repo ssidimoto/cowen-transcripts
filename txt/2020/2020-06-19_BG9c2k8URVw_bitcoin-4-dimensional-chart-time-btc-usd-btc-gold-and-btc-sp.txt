@@ -1,0 +1,66 @@
+---
+video_id: BG9c2k8URVw
+title: "Bitcoin 4 Dimensional Chart (Time, BTC/USD, BTC/Gold, and BTC/SPX)"
+date: 2020-06-19
+url: https://www.youtube.com/watch?v=BG9c2k8URVw
+duration_s: 524
+words: 1700
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to 4D plotting"
+  - "01:26 Log scale data optimization"
+  - "03:38 3D visualization analysis"
+  - "05:57 Bitcoin vs traditional assets"
+  - "07:13 Future channel content"
+---
+
+## [00:00] Introduction to 4D plotting
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today we're going to talk about Bitcoin, and we're just going to look at a plot. It's going to be ultimately a 4D plot. The reason it's going to be four dimensions is because we're looking at the price of Bitcoin versus time, as well as against the S&P 500, so the ratio of Bitcoin and the S&P 500, and also finally the ratio between Bitcoin and gold that'll be color-coded. So if you guys like this content, we like to mix things up here, do things a little bit differently.
+
+[00:30] please go ahead and subscribe to the channel, turn those notifications on, check out the Telegram channel, and also check out the premium list if you feel inclined to do so. So let's go ahead and jump in. So I'm just going to systematically go through this, so I think some people might find it interesting. So first, and by the way, at the end of the video, I will actually pull up the 3D chart and then rotate it around and explain things a little bit more clear. So the first thing we have here is time.
+
+[01:00] And then we have the price of Bitcoin on this axis here. And then on the Z axis, so this is, you can think of this as like the X axis, this is the Y axis, and then this is the Z axis. So, you know, you can think of this as, you know, that you see the normal Bitcoin chart, and then also it's moving up this way because it's gaining value against the S&P 500 as well. Now, if we were to add on gold, so now we have it color coded.
+
+## [01:26] Log scale data optimization
+
+[01:30] by Bitcoin's ratio with respect to gold. And some of you probably wondering why I'm showing this. I was working on something else, and then I kind of got bored and thought this chart would be an interesting thing to just visualize, and I figured some people might find it interesting. So anyways, now we have time, the price of Bitcoin, the Z-axis is Bitcoin divided by the S&P 500, so that ratio, and then it's color-coded by Bitcoin divided by gold. Now,
+
+[01:59] obviously one of the issues right is the price of bitcoin is on a linear scale so let's go ahead and fix that and make it a log scale because we know that it's hard you know it doesn't really mean a whole lot if if it's not on a log scale because what happens later on just dwarfs what happens earlier so you can't even you can't even see these smaller price movements early on that well but by making it into a log scale you can
+
+[02:22] Also, why would we leave out a log scale on the color dimension? So let's change this to a color, the color dimension to a log scale. The reason we're going to do this is because you can see that for the first five years, it's just dark blue. And that's because what happened later on just dwarfed what happened during the first five or six years. So let's make color.
+
+[02:47] a log scale so now you have color on a log scale so you can see it changing um you know the ratio is changing all the way down from like 10 to minus 2 and lower all the way up to 10 to the 1 and higher so this is going from a bitcoin gold ratio of less than 1 100 to over 10x okay so this is a huge jump and then finally let's go ahead and do the same thing with the the ratio here the bitcoin divided by the s p 500
+
+[03:15] Okay, so now this is on a log scale. So now what we have is we have time, we have the price of Bitcoin, we have the price of Bitcoin versus the S&P 500, and then we have Bitcoin divided by gold. So the price of Bitcoin divided by the price of gold. Now, some of you are probably having a hard time understanding what's going on here. So because of that, let's have a little bit more fun and pull up a view that we can actually rotate things around in.
+
+## [03:38] 3D visualization analysis
+
+[03:44] so we're going to do is we're going to um we're going to go to our our 3d rotate and here i'm going to move this around so you can kind of make sense of it so if you rotate it in a certain way you can see okay this just looks like the price of bitcoin we've recognized this chart obviously and then you can also easily see the bitcoin gold ratio so here it's it's color coded by its gold ratio which is also increasing
+
+[04:13] You know, very quickly. It's increasing by orders of magnitude over time. And we've shown this in another video where we looked at the price of Bitcoin versus gold and versus the S&P 500. And we see that it doesn't matter what you value it against. Some people have asked me, well, why don't you plot the value of Bitcoin against gold? The reason I don't typically do it is because qualitatively it gives you the same result as if you just plot it against fiat. The only thing that changed is the absolute value of the ratio.
+
+[04:41] um but ultimately speaking the trend would look the same so you guys recognize this one this is just you know plotting plotting it in a way that you recognize that chart so here let's rotate it around so this is time now on this axis you can see this is the price of bitcoin so if you if you come up and zoom in it like this you can see okay well we first you know the price of bitcoin went up to you know maybe 30 retrace back down then it had this double peak window here
+
+[05:11] um and then it it ultimately retreats back down again and this p corresponds to around a thousand dollars and then this next time it came up corresponded to twenty thousand dollars uh and then now we're kind of in our our accumulation phase again just like we were here just like we were here and now we're in it again um another reason why it's interesting to pull these charts up sometimes is because you know it's not always fun to just stare at the price of bitcoin on trading view
+
+[05:37] constantly it's kind of it's kind of good to get more of a macro level view to try to take your head off of what's going on in the short term okay so you get you get this um you know this region here which is just the price of bitcoin on a logarithmic scale and then up as we move up we're looking at time um which you can see here okay so then now if you look at it like this what do you see well this is price of bitcoin moving up
+
+## [05:57] Bitcoin vs traditional assets
+
+[06:08] But what's interesting is this is its valuation with respect to the S&P 500, which is also moving up orders of magnitude. And I think it's just interesting to, I know it's kind of trippy to look at this kind of stuff, but I think it's just interesting. It helps show yet again how Bitcoin has just completely outperformed every other asset class for the last decade. And then finally, you can look at
+
+[06:38] you can look at it just you know the the color-coded scheme and you can still see it going up orders of magnitude i mean it's funny when you talk about say like digital gold versus physical gold and again that it maybe isn't the fairest comparison maybe i should just pull up what gold was doing in the first 10 years but i can assure you that gold did not go up you know five orders of magnitude in the first five years or in the first 10 years of its existence um but you can see here how clearly
+
+[07:03] bitcoin has just dominated uh the gold ratio for the last decade just you know continuously moving up orders of magnitude as we move forward through time so um
+
+## [07:13] Future channel content
+
+[07:15] i know this video uh maybe doesn't necessarily give you anything that you can you know take to the bank or anything i mean this isn't financial advice obviously but it's not like you know it's not like oh i need to go make a certain trade or anything um but i just thought it was interesting to to kind of visualize the price of bitcoin in a few different ways and i was working on on some other stuff for the channel and i just got bored and decided to do this so
+
+[07:39] um some people have asked you know okay what's the future direction of the channel one of the things we're going to be looking at um going forward will be you know different sectors of crypto so it could be you know maybe we make a video looking at say like decentralized finance or maybe we make a video looking at you know peer-to-peer currencies um that sort of stuff
+
+[07:59] So keep an eye out for that. Go ahead and subscribe to the channel if you want to make sure you don't miss those videos because we're going to look at a lot of quantitative analysis with regards to those videos. So I think it'll be really interesting. I'm sorry I'm not your typical hype moon boy type thing, but I do hope I can at least appeal to, say, more serious.
+
+[08:22] uh you know more serious investors in bitcoin by showing stuff in a way that you won't find other places and the numerically um uh says a lot so i hope you guys enjoyed the video uh remember to check out the premium list if you want access to more exclusive content that i put on there and i will see you guys next time bye

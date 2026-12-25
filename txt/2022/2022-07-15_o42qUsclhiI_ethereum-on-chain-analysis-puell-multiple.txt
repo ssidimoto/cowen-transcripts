@@ -1,0 +1,57 @@
+---
+video_id: o42qUsclhiI
+title: "Ethereum On-Chain Analysis: Puell Multiple"
+date: 2022-07-15
+url: https://www.youtube.com/watch?v=o42qUsclhiI
+duration_s: 353
+words: 1065
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and Channel Info"
+  - "00:17 Understanding Puell Multiple"
+  - "01:02 Bitcoin Puell Multiple Trends"
+  - "02:22 Ethereum Market Cycle Analysis"
+  - "04:02 Opportunities in Bear Markets"
+  - "05:33 Conclusion and Premium Services"
+---
+
+## [00:00] Introduction and Channel Info
+
+[00:00] Hey, everyone, and thanks for jumping back into the cryptoverse. Today, we're going to talk about Ethereum, the pure multiple. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel, which you can find a link to in the description below. Now, occasionally, we do like to, in fact, put on our on-chain analysis hat. We must always remind ourselves that on-chain analysis is somewhat dubious at best.
+
+## [00:17] Understanding Puell Multiple
+
+[00:29] as i've said before therefore it fits in perfectly with the content of this channel but one of the reasons is because you know on-chain data could in fact be somewhat manipulated fairly easily so with that in mind i wanted to talk about the pure multiple now a lot of times when we think about on-chain analysis a lot of people are actually looking at at bitcoin right because i mean that's the you know that's typically the most popular one to look at with regards to on-chain analysis in general
+
+## [01:02] Bitcoin Puell Multiple Trends
+
+[00:56] We can also look at very similar things for Ethereum. And the Puhl multiple is an interesting indicator developed by David Puhl. And it basically is a way to investigate minor profitability. So you can see that it's calculated by dividing the value of daily issuance in USD, so denominated in USD, by the 365-day moving average of daily issuance in USD. And therefore...
+
+[01:22] When you do that, right, when you do that, you get a very simplistic chart. Now, probably one way to really gauge where Ethereum is and what we might expect is to simply look at what it looks like for Bitcoin. Okay, so again, Bitcoin is a spot where we can start. And if you look at where Bitcoin is on its PL multiple, you can kind of see that it bounces around this level all the way down here. It tends to bottom out at around 0.3.
+
+[01:46] You can kind of see right here at 0.3 in 2011. It bottomed around 0.3. It also bottomed at around 0.312 in January of 2015. In 2018, it looks like it hit a bottom of around 0.304 or so.
+
+[02:04] And then so far, the lowest it's gotten this time is 0.347. But the point is, is you can kind of see that every bear market, the pure multiple for Bitcoin ends up coming back down to this level eventually. You go look at it for Ethereum, and it shows you where we potentially are in the context of this overall bear market.
+
+## [02:22] Ethereum Market Cycle Analysis
+
+[02:28] with respect to where we've been in the past with prior bear markets. So again, there's no guarantees that we ever have to go as high as we've been before. There's no guarantees we have to go as low as we've been before. Again, you can see that Ethereum did not even go as high as it did last market cycle with the pure multiple. But it does give you a gauge as to what would be, if we were to make it to that level, what would have been the market cycle bottom for the last market cycle for ETH. Now, the bottom for ETH on the pure multiple last cycle was approximately
+
+[02:57] 0.154. Currently, the pure multiple is actually sitting at around 0.406. And the lowest it has gone so far is around 0.296. And it's currently sitting at around 0.406. So 0.406 currently.
+
+[03:19] But the lowest it went was around 0.296. Again, compared that to where it bottomed last time, it was actually quite a bit lower. So it sort of does beg the question, will there ultimately be another leg down for Ethereum? I do think that if Bitcoin gets too comfortable in a range, you could see something like that play out. That's actually what happened a few weeks ago where we saw Ethereum kind of go down.
+
+[03:44] But anyways, if you look to see where we are right now, with where we were last cycle when it was around this range, it sort of corresponded to this range, you know, the September and October and November range, when we were just sort of going sideways at this area. You could also look at the actual pure multiple miner revenue as well. I mean, that actually shows up right here. It's fairly similar, but...
+
+## [04:02] Opportunities in Bear Markets
+
+[04:10] I mean, of course, it tells a really familiar or similar story. But regardless, one of the interesting things about looking at this on-chain data is, I believe, is it really helps you to understand when a market has potentially fully unwinded. When has it been fully unwound? What would it take to get there? And if we do get there, the opportunity that is presented.
+
+[04:35] You know, and that's one of the things I keep talking about is, yeah, I know like bear markets suck. No one really wants to live through them. But the great thing about them is that for the people that actually stick through it, it generally leads to amazing opportunities on the assets that you love. You just have to wait a while to get those nice evaluations. And certainly you can see that the pure multiple for ETH has actually been in a downtrend really since May of 2011, which is just more evidence, I suppose.
+
+[05:03] To suggest that in a lot of senses, the cycle peaks were actually earlier on in the year. And that this is not really as technical of a top as this first one. So I look at this and say, well, if Ethereum does come back down to these lower levels, like it did back in the end of 2018, if it does something like that, the end of 2022, then you're almost simply, you could be easily looking at just another great opportunity.
+
+## [05:33] Conclusion and Premium Services
+
+[05:31] um that might just repeat itself once again anyways if you guys like the content make sure you subscribe to the channel give the video a thumbs up we also do have into the cryptoverse premium at intothecryptoverse.com where you can access this chart there's a lot of other charts so we got all sorts of on-chain charts you can access not only for bitcoin but also for ethereum and some other assets as well thank you guys for tuning in subscribe and i'll see you next time bye

@@ -1,0 +1,85 @@
+---
+video_id: 4FAjX_iRFGg
+title: "Chainlink: Taking advantage of the bubbles"
+date: 2020-09-12
+url: https://www.youtube.com/watch?v=4FAjX_iRFGg
+duration_s: 665
+words: 2113
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "02:56 Chainlink vs Bitcoin"
+  - "04:44 Key idea"
+  - "05:47 General idea"
+  - "07:34 Risk metric"
+  - "09:04 Bitcoin risk"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the crypto verse today We're gonna talk about chain link and watching its current move So if you guys like the content, please go ahead and subscribe to the channel Give the video a thumbs up and also please check out the telegram channel Which you can find a link to in the description below. So let's go ahead and jump in so
+
+[00:17] you guys know i'm a big link bull it's one of those ones that i i say is absolutely uh it's too risky not to hold right it's too risky not to hold the last time i made a video on link it was when it was around ten dollars i think uh the video was on a a projected path to a 100 link during this market cycle and and in this video we're just going to look to see you know
+
+[00:42] what's happened since then is this projection still at all reasonable and just kind of what's what's going on with link right so this is the this is the purpose of video now this move we completely called right i mean we said that any time that bitcoin is above its 20-week moving average link tends to pump right and this is exactly what we saw and it looks very similar to these last two moves
+
+[01:08] where Bitcoin was above the 20-week for an extended period of time. You can see the first move in 2017, where it went from around less than 20 cents to over a dollar. Here, it also went up significantly. And then most recently, we had, I mean, it went up here as well pretty significantly, but then Bitcoin went below the 20-week, and therefore, link dropped significantly. Here, Bitcoin got above the 20-week again.
+
+[01:31] And we went parabolic. And we said, you know, we said the first target is the lower portion of this logarithmic regression overvaluation region. We came up to it. You guys remember, we caught it. It came back down. And then we said Bitcoin has never been, or Chainlink has not experienced a full bull market, right?
+
+[01:50] So, you know, over here, it was basically experiencing the tail end of the amazing bull market of 2016 and 2017. But we've never seen it, you know, since then, right? And arguably, we could be in the beginning phases of a bull market again. And just like back in 2017, we came up into this region, which we said was a very distinct possibility, right? Because Bitcoin is very bullish, crypto is generally bullish.
+
+[02:15] And Link is basically doing the same thing it's always done, right? It's not even news anymore, right, to see Link go up. It's just kind of business as usual, right? You kind of expect it to move up. But with that said, there still are ways that you can accumulate more Link, in my opinion, right? I mean, this is something that I've done for a long time, and it has worked out really well. So we're going to get to that a little bit later in the video.
+
+[02:45] To show you exactly what I do to to accumulate more link and I do it in a way that I don't I don't have to keep putting USD
+
+## [02:56] Chainlink vs Bitcoin
+
+[02:53] into the market so we'll show that in a little bit so the next thing i want to show is just we're looking at the price of link i've removed the regression band gave you a little bit more resolution here so you can see those significant pumps of link when bitcoin is above its 20 week when it's below the 20 week link doesn't really tend to do a whole lot right it mainly just moves sideways from from broke from breaking
+
+[03:16] from when bitcoin breaks down to when it goes up or when it or vice versa right if you compare these different points it's mostly moving sideways and it's when bitcoin's above its 20 week which is when link tends to pump
+
+[03:29] Now, the interesting thing, right, is that Bitcoin has never been above its 20-week moving average for more than a few months since Link has been around. We know that it was above its 20-week moving average for a couple years back in the last market cycle, but since Link has been around, it has not. So, you know, that's just one thing to keep in mind. We're not super confident, right, on where exactly Link can go because it hasn't even experienced a full market cycle.
+
+[03:55] Now, if we show the same thing, but this time we're showing the link Bitcoin valuation. So Bitcoin above it, it's red, Bitcoin below it, it's yellow. It generally just moves up, right? We see that when it's above the 20 week, it tends to have a pretty immediate pump. But even when it's below it, you know, it tends to do fairly well still. Okay, so link has more or less been gaining, gaining valuation against Bitcoin.
+
+[04:20] since it's been around right since it's been around and as we've said many many times through many videos this is a trend that i want to be a part of right so because it's a trend i want to be a part of this is why i say it's it's too risky not to hold link in your portfolio at least some of it for the duration of the bull run just because we don't know what it's capable of doing now this is the general
+
+## [04:44] Key idea
+
+[04:45] uptrend that it's been in the the key idea in terms of you know projecting out a potential 100 link is is assuming that bitcoin makes it to its prior all-time high to a sustainable 20k within about 16 months or so 14 to 16 months and if it does that and link stays on this trajectory right it's going to yield a you know a potential hundred dollar link right i mean it's going to
+
+[05:12] This is what it would likely yield if it can maintain this momentum. So, you know, these moves, these parabolic moves against Bitcoin, it's just business as usual, right? We've seen them. They're a dime a dozen.
+
+[05:26] So nothing has really changed in terms of where Link is. If you just compare the price of Link now to just a few months ago, most people would have been ecstatic to think about a Link that's even over $10. I mean, we even hit $20 not too long ago. So this is what I want to talk about in terms of what I use to try to help identify these bubbles when they form.
+
+## [05:47] General idea
+
+[05:54] you know dynamically dca some profits on the way up during these bubbles and then to start dc-ing back into the market so the general idea here is that this is the price of link on a logarithmic scale so each major tick is 10x so this is 10 cents a dollar ten dollars twenty dollars thirty dollars these are minor ticks versus time with a color-coded risk dimension okay so the risk goes from zero to one when it's blue
+
+[06:22] ish it means it's historically a great time to buy when it's orangish to reddish it's historically a great time to sell again i'm a link bull by by all means of the imagination but i also recognize that i i'm so bullish on link that i want to accumulate more of it and the way that i think that's best for me to do that is to is to take profits anytime it goes to these parabolic moves because if you do
+
+[06:50] it essentially it usually leaves you with an opportunity to dca back in at lower prices right and and if you follow the premium list by the way this is where all this is available to you live the risk numbers anyway the risk the actual risk number um at into the cryptoverse.com we'll talk about a little bit about that later but you can see yet again we saw a similar move just like this one
+
+[07:13] just like this one over here and then we saw a similar move again and for those who were following the premium list we were we were dynamically dcaing ourselves all the way up either going into usd bitcoin or ethereum depending on what you're you know what you're what you wanted to do but certainly what i was doing was going into bitcoin and and the reason for that i'll show in a minute the general idea behind behind this right
+
+## [07:34] Risk metric
+
+[07:37] is buying LINK when the risk level is, say, below 0.5, and then dynamically selling it when it's above 0.5. And this is the LINK USD risk metric, okay? So aggressively buying it in this region, right? And more aggressively buying it every risk span that it falls down, and then starting to dynamically DCA some profits as it goes up. Note, the risk is this orange line, which corresponds to the secondary y-axis, okay? So this is the general idea.
+
+[08:05] You don't have to sell it at 0.5, you know, exactly at 0.5. In fact, with Link, it's one of those ones that I try to start selling at the middle of the wristbands, mainly because I, you know, I'm super bullish on Link and I really think that it's worth holding on a bit longer rather than trying to sell it right at a, you know, right at the 0.5 wristband for the first band. So I did it at 0.55, 0.65, 0.75, and so on and so forth.
+
+[08:32] The general idea, right, is to dynamically DCA your cells on the way up, right, as we said. So Y, 2Y, 3Y, 4Y, and 5Y. You basically figure out what your Y is. We have a lot of videos that show how to do this. And so if you sell, say, $100 worth of link here, or...
+
+[08:50] sorry, not $100 worth, let's say you sell 100 link, then here you would sell 200, 300, 400, and 500. So again, not financial advice, this is just what I do. If you're a little bit more bullish, maybe you buy up to a higher risk level, and then you start selling higher. Now, the main thing that I want to show though, the last thing, is the link Bitcoin risk, right? So
+
+## [09:04] Bitcoin risk
+
+[09:10] the re this is used to help identify you know what you what i sell link to is it usd is it bitcoin is it ether and the link bitcoin risk level showed that we were at a historically very high risk against bitcoin in fact it was the highest it had ever been um or at least tied with it and so this is why i said on the premium list at into the cryptoverse.com i'm dc-ing out to bitcoin and it seems like that was a really good choice
+
+[09:38] And at least in the short term, because you can see every time we get into this region, we end up coming back down. So yet again, this has happened. So the general idea against Bitcoin, right, linked Bitcoin, is potentially buying up to the 0.6 risk level, maybe even a little bit higher, and then dynamically DCing cells back to Bitcoin within these risk bands. And you can see, generally speaking, between, say, 0.5 or 0.55 up to 0.65. I drew it from 0.5. But between this...
+
+[10:06] between these levels, it seems like a good turnaround point for link, right? Where the yellow line comes back down several times. And then up here, it tends to be a good time to sell if you haven't. And if you want to be a little bit more conservative, at least to move to Bitcoin, to move some of your link to Bitcoin when it gets to these risk levels, because it generally doesn't stay that way for very long. So let me know what you guys think. Make sure you check out the website, intothecryptoverse.com.
+
+[10:36] If you want access to the premium content and the live risk levels, you can, in addition to the risk dashboard, you get access to a weekly video, a weekly report, a strategy dashboard, a private Telegram alerts channel, and a private Telegram chat room. So the prices are going up September 28th. If you want to get grandfathered in, make sure you sign up before that. I hope you guys enjoyed it. Make sure you subscribe to the channel. Check out the Telegram channel, and I'll see you guys next time. Bye.

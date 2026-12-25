@@ -1,0 +1,82 @@
+---
+video_id: vK1eodG06XE
+title: "Ethereum Logarithmic Regression"
+date: 2022-03-23
+url: https://www.youtube.com/watch?v=vK1eodG06XE
+duration_s: 632
+words: 1928
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and updates"
+  - "01:03 Modeling Ethereum price"
+  - "03:10 Accumulation phase analysis"
+  - "05:06 Long-term price targets"
+  - "07:45 Fractal and risk assessment"
+---
+
+## [00:00] Introduction and updates
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse.
+
+[00:04] Today, we're going to talk about Ethereum using logarithmic regression. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out the sale on the premium list at intothecryptoverse.com. We're also going to launch another set of NFTs tomorrow. So if you want to check that out, make sure you follow along on the channel and we'll announce it on Twitter and on YouTube. Let's go ahead and jump in. So logarithmic regression, as I've said before.
+
+[00:31] in my opinion, is probably the best way to model the valuation of a lot of cryptocurrencies, and especially the blue chips. And as you guys know, I would very much strongly consider Bitcoin and Ethereum to be the blue chips, not just Bitcoin. I think that to say that the asset class is only large enough for Bitcoin is too short-sighted.
+
+## [01:03] Modeling Ethereum price
+
+[00:55] And not the best way to approach this. And so Ethereum, I do think, holds blue chip status with Bitcoin. Now, I like talking about logarithmic regression because it does a good job of modeling more or less the intrinsic behavior of price action for projects like Ethereum. And the reason is because logarithmic regression shows where...
+
+[01:21] earlier in a project's life it can move up a lot quicker but that as time goes on that growth does tend to slow down now one of the things that we've we've spoken about are these logarithmic regression rainbows where you not only have say a single set of regression lines for instance if we were to go over here to the ethereum chart on on trading view and and look at look at this
+
+[01:47] What I'm referring to is, you know, there's the Ethereum logarithmic regression fit to quote unquote non-bubble data. That gives you the opportunity to have like an accumulation of phase of a lifetime whenever it occurs, right? We have no idea when they will occur. It's just that when they do occur, it typically leads to an accumulation phase of a lifetime. The same thing could be said, by the way, for Bitcoin, right?
+
+[02:13] Whenever we're in the lower regression band, it yields the accumulation phase of a lifetime. You go over and look at this thing for Ethereum, and we can spend significant amounts of time where we are outside of this regression band. And so what we can do is we can basically just translate these logarithmic regression lines. And when we do that, we get something that looks like this. We get this rainbow. And it's the same thing that I'm showing here in this chart.
+
+[02:41] Now, what's interesting about this chart, and I was actually looking at this recently, and we've spoken about it before as well, the price of Ethereum has basically been in the same regression band basically for the last 13 months. It's kind of crazy to think about. Now, back when we first entered into this regression band, we sort of speculated that we would likely see some type of a local top at $3,000 to $4,000.
+
+## [03:10] Accumulation phase analysis
+
+[03:11] followed by a year-long reaccumulation phase. Okay, a year long. Now, what's interesting is we've already surpassed a year. So you could argue that if anything, it was an underestimate. But one of the interesting things about this chart is that if you zoom in on it, if you basically just said, and you just sort of had a stance on Ethereum that you were going to accumulate it, anyone who's been accumulating Ether, whenever it comes down to the...
+
+[03:40] low to this regression band right here that historically has been a very good time okay and the reason i'm saying this is because we're actually close to the bottom again and we've recently bounced off of it some and we've had wicks below it but we are back towards the bottom of that regression band and for us to get back to the top which by the way we've we've moved above the top a couple of times as you can see for us to get back up to it the valuation of eth would actually have to go to five thousand dollars so
+
+[04:09] let's follow along and see if ethereum has the ability to get back up to these levels this is something we've mentioned a few times and that ethereum seems like it's in some type of long reaccumulation window
+
+[04:21] i you know i i don't want to be deterministic about anything while i i would like to think that the price of ethereum is going to trend higher and and ultimately move up you do know that the downside risk does remain and we've covered the downside risk extensively you know i i think we've done a good job of talking about that on the channel but i always want people to sort of remain remain cognizant of the fact that the downside risk remains and then
+
+[04:45] Looking at these regression bands, one of the things I've mentioned before is that historically, I think one thing that people tend to do is they look at prior runs and assume that Ethereum is going to make it to the higher regression bands. I don't think Ethereum is ever going to make it to this regression band, which already ranges from 17K to 28K. Now, a natural question that follows that statement.
+
+## [05:06] Long-term price targets
+
+[05:08] Is well Ben are you saying that a theorem is never gonna hit is it really never gonna hit $17,000?
+
+[05:15] I do think Ethereum will eventually hit $17,000. But the problem is that it's probably never going to reach this regression band. Because by the time Ethereum gets to $17,000, however long that takes, this regression band will probably be at much higher valuations. So when looking at logarithmic regression rainbows for something like Ethereum, you have to remember that we're likely not going to make it to the prior...
+
+[05:44] regression band that we made it to once upon a time. So I would say this one's off the table. You might even claim that this one's off the table. And I kind of think it is, to be completely honest. I think that we can certainly go into the purple one. And this is actually what I said way back when, if you guys followed the channel back in 2019 and 2020, what I said for this cycle is that the purple one is attainable. Even going to the top of the purple band, it should be attainable for Ethereum.
+
+[06:12] I mean, it doesn't really seem like that big of a deal today, but when we were trading for a couple hundred dollars, the idea that Ethereum could go to, you know, $3,000 to $6,000 was a little bit absurd, to be completely honest. But here we are. And if you're curious where the purple band ranges from now...
+
+[06:32] It is currently ranging from around $4,900 up to around $9,100. So, you know, if we see a price of Ether flirting with $10,000, you know, within the next 12 to 18 months, then we're probably getting a little too heated, okay? Now, again, the upper regression band will continue to increase.
+
+[06:54] If we sort of just draw it out like this, and let's say, as you guys know, I've said many, many times in the past, I think that we should still see prices generally appreciating through 2023 before we have some type of longer move to the downside. But this one is, I mean, even if you take this out to, say, August of 2023, you're still probably only looking at a...
+
+[07:19] upper limit here of of say somewhere between 15 to 20 000 so i i do think that ethereum has the ability to get into the purple regression band which it's already been in a number of times but this is something we said back in 2019 as well
+
+## [07:45] Fractal and risk assessment
+
+[07:35] I do think it's somewhat unlikely that we would make it to these regression bands up here. And if we do come into this one, it would probably be only just barely like we did over here. I also wanted to provide an update on the fractal that we followed. I've seen some questions about that. So we'll go ahead and provide an update, even though I wanted this video to mainly be about the regression stuff. One of the things we followed with this fractal are just the similarities.
+
+[08:02] And there's various phases where it looks better than others. But one of the things that you can note is this fractal that we've sort of been following for quite some time. And that's having this...
+
+[08:14] move to the upside followed by a secondary move to the upside and then a third move to the upside followed by a slow depreciation in the price of ethereum and then potentially followed by by liftoff as we head into um april and and may so we'll see if this actually plays out i i know this is something we've spoken about many times in the past so let's see if it plays out and and we'll continue to follow along
+
+[08:42] If and when it does, if it were to play out, I would not imagine that it would actually keep pace with this fractal because, again, the market capitalization was a lot lower. But, you know, even if you even if you sort of temper this one and say spread it out and say it does something like this, you could still be looking at higher prices.
+
+[09:02] in you know over the next say 12 to 18 months and if you get if you overlay the regression rainbow onto that and sort of speculate where that would put things you could like sort of extend this thing out and and say all right well maybe it could look something like that where it pops its head above the purple regression band or something before then ultimately coming down i should say that if something like this were to play out where where ethereum is able to you know get a a nice sustained move higher
+
+[09:29] where it really moves past $10,000 over, say, the next 12 to 18 months or something. I would say that at that point, we probably would be looking at some type of a longer move to the downside, even though it's really not fun to admit that kind of stuff. But if something like this plays out...
+
+[09:48] i would i would have to think that you know we would probably then see some type of longer move back down and then uh and then a longer consolidation phase followed by probably an eventual move back up to the upside i just want people to maintain some perspective on this market recognize that the risks are there i mean there certainly are no guarantees that we move higher we could certainly fall back into into this regression band that we've been in once upon a time but
+
+[10:11] I mean, so far, Ethereum has been doing a really good job of holding this lower regression band. And the price has more or less just been slowly increasing in terms of the bottoms. So we'll see if we can continue to hold it. Thank you guys for tuning in. Make sure you subscribe to the channel. We also have the sale on the premium list at intothecryptoverse.com. I'll see you next time. Bye.

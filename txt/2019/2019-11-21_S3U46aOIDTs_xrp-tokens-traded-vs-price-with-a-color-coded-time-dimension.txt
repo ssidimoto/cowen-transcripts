@@ -1,0 +1,92 @@
+---
+video_id: S3U46aOIDTs
+title: "XRP: Tokens traded vs. price with a color-coded time dimension (Finding patterns)"
+date: 2019-11-21
+url: https://www.youtube.com/watch?v=S3U46aOIDTs
+duration_s: 850
+words: 2302
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to XRP data"
+  - "00:32 Volume and price patterns"
+  - "04:26 Current market analysis"
+  - "07:01 Market drivers and support"
+  - "09:32 Trading strategy and outlook"
+---
+
+## [00:00] Introduction to XRP data
+
+[00:00] Hey guys, thanks for jumping back into the Cryptoverse. Today we're going to be talking about XRP. If you guys like this content, please subscribe down below and like the video. Be sure to leave any comments if you guys want to see different types of graphs. I do actually read those comments, all of them, and try to take them into account. Today we're going to be looking at the total number of XRP traded versus price with a color-coded time dimension. I'm going to go ahead and start playing it because it does take about five minutes to play.
+
+## [00:32] Volume and price patterns
+
+[00:24] XRP has been around for quite a long time, and so there's a lot of data points to go through here. So what we're showing again is XRP traded versus price. I used to show volume versus price, but since they're super highly correlated, it does make sense to go ahead and just show the total number of XRP tokens traded versus price.
+
+[00:49] And you can see that the color, the coloring on these occurs just as the date. So, for instance, the dark blue is around 2014. The lighter blue, a little bit lighter blue is around 2015. Very light cyan blue is around 2016. The green and the yellow is 2017. Orange-ish to the light red is 2018. And then as we get into 2019, it becomes the dark red.
+
+[01:17] You know, one of the things that I like about these graphs is I like to make them, play them, and then try to spot any patterns that might occur before we see any breakouts. And, you know, it can be hard when you're stuck on the day-to-day stuff to see these patterns, but one of the things we're looking at are these columns that are essentially built. So we have, at a given price,
+
+[01:42] We slowly build out several different columns where we see the number of XRP traded increasing, but at a constant price. So we're basically establishing a strong region of support in a given channel. And you can see we're doing it again. We're basically making these columns here. And we do it time and time again. And at some point, we finally see a breakout.
+
+[02:09] And those breakouts then occur very quickly, and they essentially, they kind of curve upwards before trying to find a new level of support. So here you can see that column being built out really nicely, that light blue. It's basically just being, they're all basically just being...
+
+[02:26] built over top of one another and it shows that you know we're just creating again we're creating a huge level of support in this region where the volume of tokens traded is it you know it's it's not really affecting the price and then at some point you can see that after establishing support for a given period of time we will we'll start to
+
+[02:52] quickly move into a new region. And once we move into that region, we don't really look back. We don't come back to where we previously were. We might see a correction, but the correction is within the next little area. So you can see these columns here that are kind of established. And then once we've established these over and over and over again, we've then seen this big move up.
+
+[03:21] to a new region on the diagram. And you can see then we start building out an accumulation region. And we start to build these columns again.
+
+[03:32] And you can see that between 10 to the minus 2 to 10 to the minus 1, so 10 to the minus 2 is around a penny, and then 10 to the minus 1 is 10 cents. There's really not a whole lot going on there. We move past that region. We jump from one region to the next. And here, again, you can see those columns being built out. You can see these columns that are coming out from traded tokens to versus price. And then after we've done that for a number of months, each of these data points represents one day.
+
+[04:01] So after we've done that for a number of months, then we see another breakout similar to the one we saw over here. And instead of going from 10 to the minus 2 to 10 to the minus 1, or a little above it, we're going from around 10 to the minus 1 up to 10 to the 0. So I think it's kind of interesting to see these trends and to note that currently...
+
+## [04:26] Current market analysis
+
+[04:27] We are not exactly seeing these long columns that have historically developed before a very significant move up. Each time XRP has seen one of these moves up, we've seen a pretty obvious column develop on the XRP traded versus price curve. And right now, we're basically just all over the place.
+
+[04:56] And trying to find some support. And I did mention that once we break out to a new area, we don't really return. And it's mostly true. I mean, you can see this last area, if this were a heat map, it would be centered around this region over here. And this one would actually be centered over here. So while there might be some overlap, it's not going all the way back. We haven't gone all the way back down to having a...
+
+[05:25] an average value of say, you know, 15 to 17 or 20 cents. We're still above that accumulation region. Another thing is, you know, each time we, you know, each time we move up this curve, you know, versus price, we are increasing the number of XRP traded. So, you know, over here, we're all the way down to 10 to the 6, which is 1 million tokens. And we increased this all the way to a billion before we really saw
+
+[05:54] a large breakout. And if we were to rewind this, you can see that here, when we saw this breakout, again it happened very quickly. We established this new region over here, and you can see those distinct columns forming. And once we did that, we increased our tokens traded all the way up to around 10 to the 10 at the peak, built out a new region over here, and we've been trying to find support.
+
+[06:23] ever since and until we really start to build out these columns that we've seen in the past so this you can see over here look at all these columns that are being really established on this graph again here you can see those columns coming in this column and this column and you know even more so this column
+
+[06:47] We're not really seeing that at the present time. And, you know, I think it's pretty obvious why. I mean, the market is not in a, you know, it's not on a full, it's not full on bull mode right now. Bitcoin is, you know, Bitcoin drives the market. And until, you know, until Bitcoin can get above the 20-week moving average and hold it as support.
+
+## [07:01] Market drivers and support
+
+[07:12] It is needed to do that in the past to historically stay in a bull run. Until I can do that, we're not really in a bull market. And historically, XRP, in terms of its Bitcoin ratio, needs to get closer to, well, historically, a strong buy region is around...
+
+[07:35] 10 to the minus 5 or so. I'll make another video and show you guys. If you haven't seen, I made a ripples in time report at intothecryptoverse.com, so you can check that out. Remember to subscribe to the content if you guys like this. I'm trying to build the channel right now. I'd like to show you guys different graphs. The main purpose of the channel isn't just to show you...
+
+[08:00] stuff you've seen on the other 100,000 crypto YouTubers out there, we're primarily trying to go over new material and look at things in a different way than has historically been looked at. And as I've mentioned before, that doesn't mean we won't ever look at typical price charts, but we're going to try to focus on these other ways of looking at things. So I'd like to know what you guys think. I mean, clearly, seeing a column on this graph isn't necessarily
+
+[08:30] a fundamental reason to see the price go up, potentially. I mean, you know, it is what it is. It's just we look at it and we try to see what patterns are occurring which are going to cause, which, you know, come right before a large price move. And it seems like we see these columns form where the price is essentially constant and the number of XRP tokens traded is varying quite a bit.
+
+[08:59] So we can, you know, I think it's a good case to say that if we continue to update these graphs in the future, maybe we can start to predict when a future breakout would occur if instead of seeing points just, you know, conglomerating everywhere with no clear trends, if we start to see these columns forming, well then maybe that means, all right guys, it's time to start.
+
+## [09:32] Trading strategy and outlook
+
+[09:26] you know, getting into maybe potentially increasing your position in XRP. Now, in the last market cycle, XRP had two primary times where it saw huge increases in value, which correspond to this move and then the other move. And that was when Bitcoin reached its previous all-time high and at the end of Bitcoin's bull run. So those are the two primary times. So if you think about it,
+
+[09:53] XRP, the price could essentially stay the same. And if Bitcoin were to go to 20,000, then we would get into that super strong buy region that we've been in before, where it really makes sense to potentially look into buying. And I would like to actually just quickly show you guys this graph. So if you just go to intothecryptoverse.com.
+
+[10:19] And we look at this chart. I made this chart quite a while ago, actually, so it's not up to date. The report I made is several months old. But we did make this report on XRP. And if we were to maximize this and scroll down to that chart I'm speaking about, which is just XRP Bitcoin, which I suppose I could pull up on TradingView.
+
+[10:49] But you can see that any time the price of XRP with respect to Bitcoin reached 10 to the minus 4 or around this area, it was a great time to start selling. At least to start selling portions and to lock in those profits. And any time we reach 10 to the minus 5,
+
+[11:09] It was a, historically, it was a great time to start buying. Now, this isn't always the case. We don't always make it down that far. You can see here, right before, you know, 2018, we didn't make it to 10 to the minus 5. And in fact, we saw another spike up to the same point that we saw at the beginning of the year when Bitcoin reached its previous all-time high.
+
+[11:34] So these ripples, as I like to call them, occur quickly. And I think it's fairly safe to say that until Bitcoin really gets moving again, we're not going to be seeing a huge breakout. So this right here is not up to date. So this was made in July 7th, so several months ago at this point.
+
+[11:59] But this is another graph. I would look to see if we're approaching 10 to the minus 5. You can look at this on things like TradingView or wherever. I mean, you don't have to go to TradingView. You can just look at the price of XRP. But if we were to reach that point, I think that would be a very strong buy signal if you want to go based off historical patterns. You can see we've never gone...
+
+[12:22] past this point down here, which is, let's see, so 1, 2, 3, 4, so around 4 times 10 to the minus 6. That has held strong support two times in the past. And if it were to happen again, then I imagine if we got down to that region, we might also see another order of magnitude at least, potentially, run up in the price with respect to Bitcoin.
+
+[12:49] So what are we going to be looking for? We're first going to look to see if Bitcoin can at some point get above the 20-week moving average, which may be several months away. It might be half a year away. It might be a year away. It's impossible to really know exactly when that's going to occur. But once it does get above it, then we can really start to look.
+
+[13:10] potential moves with XRP to the upside. Until then, you know, we might see small moves up, small moves down. There's nothing wrong with that. But in terms of seeing, you know, real powerful moves, like, you know, historical moves like this one, this one, and this one, you know, in order to see that Bitcoin has to become, the market has to
+
+[13:38] to be in a healthier state. So remember, if you guys liked the video, please subscribe. Turn your notifications on so you don't miss a video. And if you guys have any ideas for other videos, be sure to let me know. If you would like to see any specific videos for certain coins, you can let me know, and I will read those. And if I think they're worthwhile ideas, I will make a video for them. All right, guys, that's it for this time. I will talk to you guys next time.

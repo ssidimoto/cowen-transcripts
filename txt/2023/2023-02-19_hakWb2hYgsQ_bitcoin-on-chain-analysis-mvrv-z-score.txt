@@ -1,0 +1,74 @@
+---
+video_id: hakWb2hYgsQ
+title: "Bitcoin On-Chain Analysis: MVRV Z-Score"
+date: 2023-02-19
+url: https://www.youtube.com/watch?v=hakWb2hYgsQ
+duration_s: 546
+words: 1669
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to MVRV Z-score"
+  - "00:25 Historical analysis"
+  - "02:01 Recent market bottoms"
+  - "03:33 Cycle consolidation phases"
+  - "05:31 Outlook for the current year"
+---
+
+## [00:00] Introduction to MVRV Z-score
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse
+
+[00:03] Today, we're going to talk about Bitcoin, and we're going to be putting back on our on-chain analysis hat and discuss the market value to realized value Z-score, or MVRVZ-score. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out IntoTheCryptoverse Premium at intothecryptoverse.com. Let's go ahead and jump in. If you're not familiar with the MVRVZ-score, it's just equal to the market cap minus the realized cap.
+
+## [00:25] Historical analysis
+
+[00:33] over they're divided by the standard deviation of the market cap and one of the reasons i like this indicator is because it's somewhat aesthetically pleasing to look at as it tends to describe the bitcoin cycles fairly well and and we go from periods of high mbrbz scores during mania phases to low mbrbz scores during recovery years
+
+[00:56] accumulation phases, et cetera. And you'll see that general ebb and flow from overvaluation to under to over. Here is sort of briefly almost coming back to the undervaluation area, but we actually just went straight back up. This was the double peak cycle of 2013, then back to undervaluation for the better part of a year, and then overvaluation again, and so on and so forth. And one of the things you'll notice is that we tend to visit these lower levels.
+
+[01:25] um as sporadic sporadic time frames you know i mean this one here was back in november 2011 and then this next one was in january 2015 so maybe about three years just over three years but then the time frame from from sort of this area over here to the next one was closer to to four years and then from here to where we are you know where we have been is about
+
+[01:47] four years as well right if you take it from say like the end of 2018 early 2019 to the end of 2022 early 2023 you can see that it matches up um in a in a somewhat similar manner and this sort of reminds me of of you know when we looked at the mvrbz the mvrbz score in the past back in june it didn't really seem
+
+## [02:01] Recent market bottoms
+
+[02:08] like you know a low enough value to to sort of really put a lot of merit into calling 17.5 as the bottom because you know it really didn't go nearly as low as it normally does um at least what you might expect and and even in november i mean we we talked about getting a crash in november and we in fact got one
+
+[02:30] The NBRVZ score did go just a bit lower. So if we actually measure this out and take a close look at where it went in June, it's around negative 0.251. And then over here in November, it went down to about negative 0.36. Now compare that to 2018, it was all the way down at around negative 0.492, I believe was the lowest point, negative 0.492.
+
+[02:58] And then I think the one before that was even lower, negative 0.598. So essentially it was negative 59, then negative 49. And then this one's not negative 39. It was a little bit different. It was negative 0.36. So relatively deep value. And, you know, I mean, you can see kind of where it is. The point is really when you look at this.
+
+[03:23] is we tend to go to sort of below the zero level for an extended period of time and then we we break back above it at some point and eventually we go into another parabolic rally but if we really break this down what we'll see in the first cycle we went below the zero line popped back above it
+
+## [03:33] Cycle consolidation phases
+
+[03:41] and then actually came below it again for quite a long period of time as we just sort of consolidated before a true parabolic rally. In 2015, we actually did something a little bit different. We came well below the zero line, went up to just around zero, popped our head above zero, back below, and then back down again. And this was sort of like a...
+
+[04:05] a double bottom now it doesn't look like a double bottom on this chart because this is only showing daily closes not not the actual wicks that occurred on the wicks it was more or less a double bottom but you can see the the mvib z score and where it was it was still well below zero so you had 2015 which was more or less just a consolidation year right a recovery year after after sort of coming out of a year-long bear market 2019
+
+[04:31] arguably would have been or could have been the same but instead we you know we sort of came below the zero line for a while then had a massive rally where bitcoin essentially went up 4x from the lows followed by about another what nine month bear market before a true parabolic rally into new all-time highs so this was was actually quite a bit different than what we saw in in 2015 but
+
+[04:56] During March 2020, we actually did come back below the zero line again. And so where are we today? Well, you can see back in June, we came below the zero line, popped our head above, came below it again for a little while, went slightly above in November. And then we had the FTX crash and not very similar.
+
+[05:15] play but i mean it was essentially a very similar move like we saw at the end of 2018 right i mean it wasn't as a severe of a drop as we saw at the end of 2018 but it did start in november and and we did see a another capitulation so now the mbrb score is coming in at around 0.3
+
+## [05:31] Outlook for the current year
+
+[05:35] oh it's at 0.340 so right now the mvrbz score is at around 0.340 so in the context of where the mvrbz score is likely going to go in a future parabolic rally it's still at relatively low levels but in the context of of sort of the cyclical behavior of bitcoin i think we're most likely you know if we were to say what what does this year compare the most to
+
+[05:59] To me, it's not the halving years of 2012, 2016, or 2020. It's not the bear market years of 2014, 2018, and 2022. It's more so akin to what we saw in 2015, which is over here, and 2019, which is over here. Where essentially, and I've said this many times before, you spend about half the year getting the bears wrecked and half the year getting the bulls wrecked. Now, in 2019, it was...
+
+[06:29] wreck the bears for half a year, then wreck the bulls for half a year. In 2015, it was wreck the bears for three months, then wreck the bulls for three months, then wreck the bears for three months, then wreck the bulls for three months, right? So the whole point when you look at things like the MVRBZ score, they help you identify.
+
+[06:49] sort of these recovery years these consolidation years in bitcoin where unfortunately you're likely not going to see rallies to new highs but it doesn't mean that you're not going to be presented with many opportunities to sort of you know increase your position in bitcoin if you want to um i'm sure some traders swing trade the sort of ranges because in consolidation years you take a look at like 2015 you know we essentially just moved from um
+
+[07:15] You know, a couple hundred dollars up to, you know, maybe $400 or something like that. I don't remember exactly what it was, but something like that. And then back again. So I know some shorter term traders might take advantage of those ranges. Of course, in 2019, I don't think anyone is really expecting a rally to 14K, followed by another nine month bear market or so after that, before getting into a true parabolic rally into the next cycle. But I would argue that what you're most likely going to see this year.
+
+[07:44] is, again, a recovery year where you spend about half the time moving higher, half the time moving lower. You can break that up in different months. So like, you know, 2018, 2014, 2022, we had like eight or nine red months. But in the recovery years, it split more or less half and half. And I think you're likely going to see the MVP score do something like that, where it, you know, it comes back above the zero line like it is right now.
+
+[08:09] eventually probably dips back below it again and we just spend some time consolidating and then once we get into 2024 and and the next having ideally um you know a rally uh a more of a sustained rally where we can see the mvire z score go to sort of much higher level so that's how i'm playing this year is just more or less as a a recovery year and that's what more you know that's what i would argue that the mvire z score is is sort of
+
+[08:35] saying it's likely going to be as well, especially when you look at it in the context of sort of coming out of these bear markets, right? So like coming out of this bear market, you then just sort of recover for a while before going up. Coming out of this bear market, you sort of just recover for a while before really going up. And then again, right? You come down and you recover for a while before generally turning higher. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up. And again, check out Into the Cryptoverse Premium at intothecryptoverse.com. See you guys next time.
+
+[09:05] Bye.

@@ -1,0 +1,85 @@
+---
+video_id: 5MGTaVI26yQ
+title: "Ethereum risk against Bitcoin: Timing the momentum shifts"
+date: 2020-11-23
+url: https://www.youtube.com/watch?v=5MGTaVI26yQ
+duration_s: 650
+words: 2168
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:22 ETHBTC Risk Metric"
+  - "03:05 Dynamic Dollar Cost Average"
+  - "05:00 Timing the momentum shifts"
+  - "07:05 Join the Premium List"
+  - "08:50 Ethereum vs Bitcoin"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone and thanks for jumping back into the cryptovers today we're going to talk about the ether bitcoin valuation so if you guys like the content please subscribe to the channel give the video a thumbs up and also check out the telegram channel in the description below so what we're looking at here is the ether bitcoin valuation on a logarithmic scale versus time color coded by the risk metric and this risk metric is what we use to help identify momentum shifts in the market
+
+## [00:22] ETHBTC Risk Metric
+
+[00:28] of ethereum to bitcoin and bitcoin back to ethereum now this is not the only tool we use if you guys follow the channel there's a lot of other tools uh one of them being just looking at historical moves of ether against bitcoin other other ones looking at is how how inflated is bitcoin at the time is the risk level on bitcoin itself very high so we have a lot of different tools but i want to present one tool in this video and this is the ether bitcoin valuation as and color coded by the risk metric which goes from zero to one
+
+[00:56] So historically when it's down here, you know, between say 0 up to 0.2, this is historically a great time to buy. And as you get closer to 0.5, it becomes, it's still a good theoretical time to buy, but it's not as clear as it is when it's down here. In the same manner, when it's above 0.5,
+
+[01:17] you could say that it's a theoretical time to move from ether back to bitcoin um but then again it's still not very clear because there's still a a long way to theoretically go now if you look at the history of ether versus bitcoin the risk metric has it going all the way up to the peak here in early 2016 and here in the summer of 2017. you might look at this and say well hold on a second why is the one in 2018 not going up to one because we know that that's when ether peaked at 1400 or so
+
+[01:47] remember this is not the ether usd valuation it's ether bitcoin and bitcoin had gone parabolic itself recently therefore the risk of ether against bitcoin was not as high because bitcoin had also gone parabolic during times like this in early 2016 and the summer of 2017 bitcoin wasn't really going parabolic itself at that point
+
+[02:10] So because of that, the risk of Ether against Bitcoin at that time was higher. For instance, if you, say, had converted your Ether out to Bitcoin at this point and then bought it back later, you would have ended up with a lot more Ether. The same thing would have gone...
+
+[02:26] um looking at this because it allows you to get out of ether at the local top to ride bitcoin's parabolic move get back into ether at the local bottom or thereabouts and then ride it back up now the issue of course is well this one did not go all the way up to the peak so how do you handle that we're going to talk about that in a second but you can see that it goes from zero to one and and typically we want to split this up into something that we can easily digest so we can look at the
+
+## [03:05] Dynamic Dollar Cost Average
+
+[02:53] prior the ether bitcoin valuation and then this time we're going to put the risk on the secondary y-axis so you can see these two moves went to the 0.9 to one risk band this one only went just over 0.6 so what we could do is say well let's break this up and and look at some of these risk bands we might first say let's just suppose that it's a buy if it's below 0.5 and it's a sell if it's above 0.5 but
+
+[03:18] How do you time this? Do you sell everything at this point? Do you go all in at this point? The general idea here is you can do something that I like to do called dynamic dollar cost average, where you're selling more as it goes up the risk levels. So for instance, suppose you had 15 Ether, you could split it into 15ths.
+
+[03:39] let's say here you're selling one ether here you might sell two three four and five so it adds up to 15 ether but it saves converting the most of it at the higher risk bands in case you get there while also allowing you to take profits if it if it actually doesn't peak nearly that high now it's not always the best idea to have the buy bands um you know coincide exactly with the sell band because if it gets to that point you might be flip-flopping every other day
+
+[04:07] I've often said you can use a gray region if you don't want to be as hands-on with the market. You could consider maybe between 0.4 and 0.6 to be more of a gray region, and you could treat this indicator in terms of this as if it gets either down to this region or up to this region, then it's a clear signal.
+
+[04:29] And if it doesn't, it doesn't mean that this is not a signal to move back in. It just means you need to use other methods. And we've done that, right? We looked at a lot of stuff with Ether Bitcoin over the last few weeks. And we're calling, you know, saying that we think there's a momentum shift coming for Ether Bitcoin, even though the risk is not necessarily getting back down to 0.4 because we might just be in a bull market for Ether against Bitcoin. And the risk might just continue to go up for a little while.
+
+## [05:00] Timing the momentum shifts
+
+[04:58] So we can split it up like this, and if you notice, there were two points where it went up to this level, one being early 2018, one being this past summer. And by doing it like this, it gives you the opportunity to look at it and say, okay.
+
+[05:14] we've reached that 0.6 risk level, you might consider taking some profits. Now, I would not consider going all out of Ether at this point because you might be leaving a lot on the table, especially if the risk were to go all the way back up to the 0.9 to 1 risk ban. Therefore, what you could do is sell one-tenth.
+
+[05:33] of the ether split it up into tents so one two let's say you had 10 ether you could sell one here two here three here four here sell it back to bitcoin that way you're more or less timing that momentum shift in the market so for instance if ether bitcoin were to rally to the 0.6 risk level you might consider
+
+[05:51] um selling not that this is financial advice but one option that i like to do is would be to sell say one tenth of your ether and it could go back to bitcoin if you want that continued exposure to the market it's not always black and as black and white as that because it might also depend on what the risk level of bitcoin is with respect to usd for instance imagine one day the ether bitcoin risk is at 0.99
+
+[06:17] if if bitcoin risk is at 0.99 itself that doesn't mean you necessarily want to convert back to bitcoin because that implies if the bitcoin risk against usd is also high it implies there might be a impending crash and if that's the case
+
+[06:32] it would make more sense to flock to stable coins or fiat. So it's not always black and white, but it's just one more tool that we can use to identify these momentum shifts in the market. You can also see there have been these two peaks that took us all the way to the top. So by just following a dynamic DCA approach, it allows you to sell some at lower risk levels while we're still somewhat playing in the sandbox, taking some profits in case it comes back down.
+
+## [07:05] Join the Premium List
+
+[06:57] but also leaving most on the table so that if it does continue to go up, you're going to reap the benefits of that. So I hope that makes sense. Now, one of the things I will say is that if you're curious about this, we do publish videos on the public YouTube channel that you guys are watching now on the risk metric for Bitcoin, Ethereum, and a few other coins every couple months or so. We'll probably do a Bitcoin one soon.
+
+[07:22] If you guys want access to this live and want to know kind of how I'm using it day by day, sometimes hour by hour, just to look at updates, then remember to check out the premium list. We are having a Black Friday sale. It will go on for about a week and a half longer. So check it out. You can get grandfathered in at the discounted price perpetually unless you cancel. But in a week and a half, the price will be going back up to the normal price. You can find a link to the Black Friday list or the Black Friday sale.
+
+[07:50] in the description below so i would encourage you to sign up you get access to the weekly reports the weekly videos that i do just for the premium list this most recent video was almost an hour long and it was a recap of all the materials on the premium list so this would be a good time to to get in and watch that video you also get access to the alerts channel on telegram the private telegram chat room the risk dashboard which has these metrics quantitatively in it and provide actionable insight and also access to a dynamic dca selling
+
+[08:20] dashboard as well as some trading indicators that i've made so you get access to a whole lot of stuff i would encourage you guys to check it out if you're interested in that and if you one one thing that um you know we've talked about doing a lot recently is also splitting you know that not everyone wants to sell everything the minute you get to 0.6 risk or you know or if it's in usd so you could split these bands up even further if you want to really squeeze out every ounce of profit if you want to push your risk a little bit higher
+
+## [08:50] Ethereum vs Bitcoin
+
+[08:49] this is also a fun chart it just shows the ether bitcoin valuation versus the risk and you can kind of see these um these this pattern right of coming down going back up coming back down going back up back down now i think we're going to be coming back up and you can see that as we continue marching through time the ether bitcoin risk
+
+[09:09] over the macro scale seems to be trending up but of course the risk level readjust every cycle that's the nice thing about them the risk levels for a given price are dynamic they don't just stay constant at that price forever because that implies you can never you can never really move up this is the ether bitcoin chart this was another one we've been talking a lot about on the channel identifying this
+
+[09:30] hopeful momentum shift. It's not clear yet, right? It's too, I would say it's too early to call a true momentum shift. But if it does rally, then that could get us to that 0.6 risk ban that we talked about. And one thing that I showed
+
+[09:48] Earlier I should some people earlier was the idea of rotating this chart and looking at it like this and it helps better identify this Fundamental momentum shift of the ether Bitcoin valuation, right? I just took this chart and I rotated it so coming down Complete like basically a right angle here going on a on a completely new direction You can kind of see coming up and back down and then up down up down up
+
+[10:15] down hopefully this is back up to the top of the band over the next few months we do know that ether tends to perform bitcoin in the coming months historically speaking so um i hope you guys enjoyed the show remember if you guys like the content subscribe to the channel let's try to go for 60 000 subscribers we have a little ways to go to get there but the channel has been exploding recently in terms of subscriber count so let's try to get to 60 000
+
+[10:40] Give the video a thumbs up. Remember to check out the Black Friday sell in the description below if you guys want access to the risk metric. And I will see you guys next time. Bye.

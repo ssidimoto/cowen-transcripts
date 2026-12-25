@@ -1,0 +1,68 @@
+---
+video_id: Vp7Z32qMbDA
+title: "Bitcoin On-Chain Risk"
+date: 2024-11-25
+url: https://www.youtube.com/watch?v=Vp7Z32qMbDA
+duration_s: 552
+words: 1530
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Bitcoin on-chain risk overview"
+  - "01:29 Analyzing current risk levels"
+  - "02:49 Individual risk components"
+  - "05:04 Bitcoin transaction fee trends"
+  - "07:01 Investment strategy and summary"
+---
+
+## [00:00] Bitcoin on-chain risk overview
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be discussing the on-chain risk. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on IntoTheCryptoverse Premium at IntoTheCryptoverse.com. There's several different ways where we try to decipher what is the current risk.
+
+[00:27] in the cryptoverse and the three main ways that i normally talk about there is the price risk there is the on-chain risk and there is the social risk and all three of them give you a slightly different perspective of the cryptoverse we previously talked about the social risk just a few days ago and i thought why not
+
+[00:52] talk a little bit about the on-chain risk now if you look at the components of the on-chain risk you can see which ones are currently lower and which ones are currently higher for instance the pure multiple risk is kind of in between 0.588 it's not super extreme in either direction and transaction fees are actually kind of low right now the transaction fee risk is actually relatively low but some of them
+
+## [01:29] Analyzing current risk levels
+
+[01:20] are a little bit more elevated right like the market value to realize value risk is is a little bit more elevated so let's go take a look so what we're gonna do is we're gonna expand the on-chain risk and note it goes between zero to one zero is low risk one is high risk and you can see that in late 2022 it went to pretty low risk and back then
+
+[01:48] That was when it was a pretty good idea to DCA into Bitcoin, especially if you didn't have any, right? Now, on ICC Premium, I did mention I was buying Bitcoin back then in late 2022 with US dollars because a lot of these risk metrics were relatively low. Ever since then, the on-chain risk has been putting in higher lows. There's a low...
+
+[02:13] in august 2023 and then another low here in september of 2024 so the on-chain risk continues to slowly go up there was also and we talked about this previously back in june of 2019 when gold broke out um and usdt dominance hit its trend line that marked a sort of a mid-cycle top for bitcoin just like it did here in march of 2024 so a lot of similarities
+
+## [02:49] Individual risk components
+
+[02:41] to a lot of this stuff so i would keep this chart in mind um when navigating the cryptoverse now if we break these down into each individual component there is the mvrv z score risk which is you know around 0.6 or so it's not too heated but it's also not that low either there is the pure multiple risk also at 0.6 the mvrv risk which is kind of high you know
+
+[03:11] This is one, it's already at 0.8. And normally, market cycle tops occur, you know, in the 0.9 to 1 risk level for this. So that one's one that is worthwhile to kind of keep an eye on because it is getting a little heated, you know, just kind of like I did over here in March 2024. It got heated. The minor cap to thermo cap risk is starting to get elevated again.
+
+[03:39] The market cap to thermo cap risk, a little over 0.6 or so. Terminal price risk, 0.6, 0.7. And there's a couple others that I'm not actually using in the calculation. You can see the R HODL ratio risk is currently going up pretty quickly. It's actually reaching the levels.
+
+[04:00] uh that sort of reached last cycle but because this risk didn't give as good of a signal last cycle it's not included in the on-chain risk calculation um and there's also the supply and profit risk which is pretty high right now right but the reason why this one isn't really used is because you know
+
+[04:23] A lot of times it'll just say it's at one risk when everyone's in profit. But there's a lot of times when that's just simply the case. So those two are turned off. So if you show all of them, it looks like this. But then if you average them out, it looks like that. If you turn on the R huddle risk and add it in, it looks like that.
+
+## [05:04] Bitcoin transaction fee trends
+
+[04:49] If you turn it off, it goes back to that. If you add in the supply and profit and loss, it goes up a little bit. If you add them both in, that's what it looks like. So transaction fees, if you turn those off, it goes up a little. Transaction fees are a little interesting to me right now because I don't look at them that much because I don't frankly really care that much about them. But if you look at transaction fees, there's been several spikes in a lot of these prior runs.
+
+[05:22] There was one in May of 2023, and then there was one here in December of 2023. But you can also see it was trending up during that time. And there was also a spike here in April of 2024. I guess what's kind of, and let's switch to a log scale. I guess it's just a little interesting because, you know, last year around this time, when the price of Bitcoin broke out.
+
+[05:52] transaction fees started going up. And this time they haven't really I mean, I don't know if they're waiting if they will start to go up. But it's a little interesting to me that they're not really following along in the same way as they did last year. But I guess one counterpoint is that
+
+[06:17] even even when it did have these spikes there were some some pullbacks here especially going into the current time right sort of late november so i guess the question is you know in december will it spike again oh it's only a week away so perhaps worth watching transaction fees it's just kind of interesting that it's you know normally they just sort of slowly especially throughout the cycle they generally trend higher and we're not really seeing that um
+
+[06:46] They've been turning lower. I guess one counterpoint is sort of the ordinal stuff, right? The ordinal stuff maybe arguably threw the stuff out of whack and perhaps makes it not as useful as a metric anymore. But anyways, that's your on-chain risk.
+
+## [07:01] Investment strategy and summary
+
+[07:03] One of the things you could do is, you know, I often say, you know, just pick a risk metric and stick with that. If you pick this one, then, you know, you could simply buy Bitcoin whenever it goes below 0.2 risk and then just forget about it for a few years until it goes maybe back about 0.8 or something. Just one idea. At the end of the day, no one knows where the market's going to go. And the great thing about risk metrics is that you don't have to know where the market's going to go.
+
+[07:31] You just have to be able to react based on where the market does go. So when it goes to low risk levels, that means buying. When it goes to high risk levels, it means selling and not overcomplicating it. It's easy to overcomplicate things. There's always something in the news to worry about. And even on this channel, I mean, I talk about things that are worthwhile of our attention. But as I always say,
+
+[07:56] It's all just dubious speculation. All I do is I DCA at low enough risk levels and I DCA out at high enough risk levels. And I don't think the market needs to be any more complicated than that. The way to be successful in the market is to have a plan and stick to it no matter what, not to let intraday market movements tell you what to do. Because if you do that, then you'll probably get chewed up and eaten alive by the market. And then you'll wonder.
+
+[08:25] you know what happened like where did you go wrong whereas if you just had a strategy and you stuck to it you'd probably be doing much better off i think a lot of times people will come up with a strategy during times like this when the market is is starting to heat up and and they say they'll stick to it but then the next time the market sells off they decide not to stick to it you know and i think that's the hard part is within crypto when you identify a strategy
+
+[08:51] You have to stick to it long term, I think, in order to be successful. If you just decide to let the emotions rule, that's where you can have some hiccups. But anyways, guys, that'll wrap it up for the video. Thank you guys for tuning in. Make sure you subscribe. Give the video a thumbs up. And again, check out the sale on IntoTheCryptoversePremium at IntoTheCryptoverse.com. You can get access to this chart. See you guys next time. Bye.

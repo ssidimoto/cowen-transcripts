@@ -1,0 +1,127 @@
+---
+video_id: Pmd1Pz0Obv0
+title: "Bitcoin: A different way of looking at price data"
+date: 2020-01-11
+url: https://www.youtube.com/watch?v=Pmd1Pz0Obv0
+duration_s: 1208
+words: 3647
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Bitcoin price action"
+  - "01:20 Bull and bear market signals"
+  - "04:25 Averaging Bitcoin's price"
+  - "06:46 Accumulation phase outlook"
+  - "09:30 Cycle length debate"
+  - "14:06 Risk management and conclusion"
+---
+
+## [00:00] Bitcoin price action
+
+[00:00] Hey guys, thanks for jumping back into the crypto verse today We're going to be going over Bitcoin if you guys like this content make sure to subscribe to the channel We try to look at things in a different way than you'll find on most of their channels We you know, we look at things in a macro level view typically And we also
+
+[00:17] look at different ideas rather than just pulling out the same trend lines over and over again on a day-to-day basis um so here we're going to be looking at at the price of bitcoin on a on a logarithmic scale and we're going to be plotting it versus time and if you guys like if you guys like these charts make sure to join the telegram channel we have a little over 1300 members we have a lot of great discussions in there so so feel free to check that out if you if you want to dive in further
+
+[00:42] But what we have here is we have the price of Bitcoin on a log scale versus time. And one of the things I would note is that what has happened in this last market cycle has not really happened before. You can note that here we had our capitulation and then an accumulation phase, and then a run-up of 4x, basically. And then now we've retraced back down. And in prior cycles,
+
+## [01:20] Bull and bear market signals
+
+[01:08] once the bull market got in full swing, we really never saw a 50% correction. We saw maybe 30%, or maybe a little bit higher, but we really never saw 50% corrections. Now, one of the ways that I look at bull market and bear market, and just try to elucidate my sentiment on the matter, is that when we are below the 20-week moving average, it's more indicative of a bear market, and when more above it,
+
+[01:36] it's more indicative of a bull market. Right here, where we jumped out, that was actually corresponding to going above the 20-week moving average. And over here, we're actually holding it as resistance as I speak. So the consideration here is, what is the market doing? And why does this look so different than what we saw last time? Last time, when we had our capitulation candle, Bitcoin...
+
+[02:05] you know it would it accumulated for quite a while before going on up and you can see that it really it wasn't monotonically increasing on the way up but um it's not like we saw these huge 50 corrections like we like we have now um so if you can imagine if bitcoin were to have done something similar last time it would have um accumulated and then it would have you know it would have gone up way up here and then it would then it would have come back down so what has happened over here so basically
+
+[02:34] you know it seems like we got you know after this last 2017 bull market you know people were a little bit eager to jump in once prices started really moving um i think a lot of people got burned because you know this was somewhat premature now what if we were to just try to consider the price
+
+[02:53] In a slightly dubious way, I'm going to admit it's not, you know, nothing is a perfect science here. We're just trying to understand things on these longer term trends. What if we were to just draw this line across the page and note that this area and this area look fairly similar. They're not exactly the same, but if you were to integrate this area under this reference line, so if you were to just get the area under the curve and then the area above the curve here,
+
+[03:22] they're actually more or less the same. Now you can actually see this better on a linear scale. So while, you know, we only went down 3,000 here, so from this center line, we went up around 8,000 over here. However, we did not spend nearly as much time in this region. So what I've done basically is I've supposed that, you know,
+
+[03:45] I've often said that, you know, short-term price moves are irrational and you can't really make heads or tails of them. Looking at the macro level picture, you know, each of these run-ups and corrections, all of them, you know, ultimately each one of them is, you can't really predict that well. They're somewhat irrational based on whatever's going on during the time.
+
+[04:09] what we can look at is more of these macro level trends over the long term. So what if we were to take, you know, more or less, not quite, but more or less, well, actually, yeah, more or less the last year of price data and manipulate it in a sense to look at a better average of the price. So what I've done is if you look here, you can see, you know, if we were to take this price here and then add it to this price here and then divide by two,
+
+## [04:25] Averaging Bitcoin's price
+
+[04:38] What if we treated that as our new price, okay? Well, what's the point of that? Well, what if we kept doing it? What if we, you know, we say that this move here was somewhat irrational and this move over here is somewhat irrational. Now, I mean, you know, there are going to be some reasons you could say. I mean, we tested the 200-week moving average here.
+
+[04:56] just like we tested it here. But this drop was actually quite significant, going from like $6,000 down to $3,000 and staying between $3,000 and $4,000 for quite a while. Now, what if we just kept doing it and we then added this price to this one, divided by two, this one to this one, divided by two, and then eventually, you know, we get to some point and we have to start, you know,
+
+[05:22] going you know backwards and dividing dividing the price by two because we all we don't ultimately want to keep um uh moving out forever and and adding on prices and then dividing by two because then eventually you know you're you're taking a price above the center line let's say over here and and and you have no more reference points to um uh to compare it to so at some point you know we we just we back trace and and look at the other half of of the curve so essentially
+
+[05:50] you know take this one add it to this one divide by two add it to this one divide by two you're you're somewhere over here you're you're taking this price adding it to this one dividing by two and so on and so forth and so here's a different way to look at it on a linear scale i don't typically show linear scales but if you want to visualize it here it is and then if we do that this new price is the red line so this is what
+
+[06:15] maybe the price is more representative of, as opposed to looking at this huge downtrend where we had this accumulation phase down here, and then this irrational bull market in the middle of a time that should otherwise be accumulation. Now let me take off the other one and show you just that curve. So that's what it would have looked like had our price been averaged out a bit. And basically this is just taking out those
+
+## [06:46] Accumulation phase outlook
+
+[06:43] irrational short-term price moves now the reason why i like to show this or think about it in this way and this is not a a you know uh obviously it's not based on some real science that we can then you know bet everything on i mean this is not financial advice it's just to to look at how much longer we might be spending you know during this accumulation phase and this accumulation phase
+
+[07:10] is more or less this phase between say um you know three thousand up to around ten thousand or so um and considering that bitcoin you know we're hoping that it goes up to around six figures if you're getting in between three to ten thousand then it seems like a fairly decent price to get in at now of course buying at three thousand is much better because if you buy you know let's say you buy three bitcoin um let's say you have nine thousand dollars and you're able to get three bitcoin for nine thousand dollars then if
+
+[07:38] Bitcoin were to go to 100,000, then, you know, you'd be at 300k, whereas if you buy it at 10k, you only get, or 9k, you only get one Bitcoin. So it can make a really large difference in the long term. But that's why you just dollar cost average, and you don't worry about what the price is doing exactly. So, you know, what this kind of shows is a different way to look at it, and showing how this...
+
+[08:04] is, you know, being, it's, you know, we're basically in this accumulation phase for a longer time than we would have been over here. And ultimately what I think is, I think we're, you know, I don't think we're going to be shooting up to six figures in 2020. I don't think we're going to be getting to six figures in 2021 either.
+
+[08:26] But you can imagine that the price, what I think, it would more or less follow this trend here where we maybe continue to stay in this region and we just slowly build our way up out into, say, sometime in 2022 or 2023. I don't think that we're going to just pop right back up.
+
+[08:47] um to 100k in less than two years um and and i think i think that's already evident because at this point during the last market cycle so the 20-week moving average has has historically been what you consider or what i consider to be the bull market and we're below it right now um and in the last market cycle you know the 20-week moving average is is is already would have already been held as support because we would
+
+[09:16] If you rewind the clock back four years and look at 2016, we were above the 20-week moving average, okay? Here we're below it. And I think that does make a big difference. I mean, just for market sentiment, being below the 20-week does make a difference. And even if we were to hop above it tomorrow, we would then have to confirm that we're going to hold as support for weeks to months before anyone could claim that the bull market has...
+
+## [09:30] Cycle length debate
+
+[09:42] has arrived um because we we definitely popped above the 20 week over here but then when we when we came down and held it as support we didn't really hold it we came down to it we held it for a few days and then we fell below it
+
+[09:56] And we fell below it. It was around 10,000 at the time. Now the 20-week moving average is around, it's a little over 8,000. So just keep these in mind when you're talking about or looking at macro level trends. So one of the things I've gotten a lot of comments on are this idea between, say, the four-year cycle and the lengthening cycle.
+
+[10:18] i am of the opinion that we are on a lengthening cycle and it is not just measured as some people have suggested it is not just measured from peak to peak if you are also to look at say the bottom from here um after this run up
+
+[10:32] To this bottom it was actually about a year shorter than from this bottom to the bottom over here And I know some people might arbitrarily take some point over here and say that's the bottom But I mean to me it's it's a little bit dubious that you're just taking some random point over here when really Bitcoin I mean, you know the price existed Bitcoin was at least being traded various places since You know before we actually have reliable price data
+
+[11:01] And I think just taking some random point like over here and saying that that is the trough or the valley of that market cycle and then measuring it to that one, while I'm not going to say it can't be in hindsight what actually happened, I think it's just somewhat, it's a little bit dubious to say that we are on a four-year cycle. Because if you look at this price or at this valley here and go to here,
+
+[11:29] it's it's not four years okay i mean you can look at it i mean here we're almost in 2012 so let's just say shortly before 2012 so then if we were to go out four years we would expect the next valley to be shortly before 2016. so we would have expected it to be way over here but in fact the the the capitulation candle was over here um not over here and in fact this was after a long accumulation period and going into the bull market um so
+
+[11:57] keep that in mind um i mean this accumulation phase lasted for the better part of a year um so i guess theoretically it depends on when exactly you consider to be the the point you want to draw it to but if you're from a mathematical sense if you're just drawing it from the low to the low this is about a year shorter than from this low to then the low we saw over here now remember this um this price date is different so let me go here so this low here to here
+
+[12:26] is different. You can see we're almost in 2012, whereas this one is, you know, in 2015, sometime early 2015, and not at the end of 2015.
+
+[12:43] So, you know, I think there is a distinction there. And then I and then so if you were to basically go from here to here, it's more or less three years from from this point to this point. And then this point to this point is four years. So, you know, I'm still not entirely sure why there are a lot of people that are so hard pressed that to say it's a four year cycle, it has to be a four year cycle because the valley to the valley shows that it's a four year cycle. Well, I would argue that.
+
+[13:10] that's not necessarily true. I mean, if you want to take some random point over here and say that that's the valley of the cycle and then draw it to this point, you can do that. But mathematically speaking, I don't think there's any evidence that would point to say that this is the valley or this is the valley of this cycle. It just doesn't make a whole lot of sense to me. And in fact, you know...
+
+[13:31] There's a lot of other evidence as well that I put out there. I mean, I published a 21-page report that looked at 10 different things probably, looking at how things are lengthening, the time to see these diminishing returns, the time to get those diminishing returns are increasing as well. We looked at the time to double your investment, triple your investment, or all the way up to 100x. We looked at trends in that. We've looked at just market cycle trends.
+
+## [14:06] Risk management and conclusion
+
+[13:59] you know, using the entire cryptocurrency market cap. We looked at logarithmic regression, obviously noting some of the limitations there. And, you know, one of the things that I would like to point out is that any rational person, I feel like, would be hard-pressed to completely discount any theory. You know, I see people out there that will say that four-year cycles can't exist or lengthening cycles are a myth.
+
+[14:28] based on, you know, one piece of evidence that they want to harp on. I think it would be prudent for anyone to consider the fact that no one actually knows what is going to happen. I mean, I think that the lengthening cycle has more evidence for it, which would put us seeing a new peak out in 2022 or 2023. But at the same time, I don't discount the fact that it could happen in 2021. And if it does happen in 2021,
+
+[14:58] just be prepared for it. It's that simple. I mean, just don't get too committed to one thing over another and just implement some form of risk management and you more or less can't go wrong. I mean, the only way that you would really go wrong is if the entire cryptocurrency asset class just tanks and, you know, you have these positions in various coins that then go to zero. I mean, obviously, don't invest more than you can afford to lose to your own research and this is not financial advice. I mean, obviously,
+
+[15:27] That is the case for any video. But I just wanted to really clarify that if you're someone that takes the position that price has to get to a certain level...
+
+[15:41] or the next valley has to be at a certain time, then you're essentially limiting yourself. You're constraining yourself, and you're applying this bias in your mind to what future price action could be that could ultimately affect your ability to make rational choices. Because you might think, well, if we're on the four-year cycle, then that means the next bear market has to occur.
+
+[16:07] in you know the next bottom of the bear market would have to occur in say late 2022 or something which that could be the case it might not be the case don't get too attached to any one theory that's the entire point of this channel is to we look at the evidence we try to make
+
+[16:23] you know rational conclusions but we don't marry any specific theory we you know we try to keep everything in perspective and that's why i try to make videos fairly regularly so that we can continue to um look at more and more evidence we look at other coins you know this is not strictly a bitcoin channel while i do post primarily bitcoin stuff we also like to look at other coins because i think the market is larger than just bitcoin
+
+[16:52] I think there's room for other coins other than Bitcoin. So keep all of this in mind. We're not attached to any specific theory. We just look at the evidence. And if things go in a different direction, then we'll just pivot our strategy. It's that simple. Nothing more, nothing less. So again, I'll leave you with this figure here. Consider this just a longer accumulation phase.
+
+[17:21] treat 2020 like an accumulation year. That's what I'm doing. You can treat it however you want, but if, you know, just as I mentioned at the beginning of 2019 to a lot of people in various chats, I mean, 2019 was likely to be a good accumulation year, and I also think 2020 is going to be a good accumulation year. So, you know, if you understand the risks, you understand what's involved.
+
+[17:48] and you understand how to manage your portfolio, then I would say keep accumulating and keep your eye on the time frames between 2021, 2022, and 2023. Because while I don't think six figures is going to happen in 2021, it doesn't mean that Bitcoin can't get to 20,000 or 30,000 in 2021. I think 2021 is likely going to be a good year.
+
+[18:16] But for now, let's just, you know, we have our plan. Let's stay the course. Just, you know, keep accumulating. If you see the value in that.
+
+[18:29] If you want to keep accumulating, do so. When the risk level gets to a point where we might want to consider dollar cost averaging ourselves, then we're going to do that too. And just subscribe to the channel if you guys want to follow along. If you want to dive in deeper and have more access to stuff, I also have a Patreon channel that you can check out. That's in the description below. It's just patreon.com slash into the cryptoverse. So I post more regular updates there if you can believe it.
+
+[18:56] But I think that will wrap up this video. Sorry for the rant there, but I just really wanted to clarify my position on things. And I would love, you know, I would love for us to more or less not become, you know, this type of thing where you have these sex of people that are determined one way or another what's going to happen. I mean, we're all in this for the same reasons more or less. We all...
+
+[19:21] You know, we want to see a good return on our investment. We're also more likely here. We're also, many of us are probably here because we do see the future value of blockchain technology and want to see it have an effect in our world and see the world a better place, you know, 10 years from now than it is today. As they say, don't trust, verify. Verifying is an important thing to do and blockchain allows us to do that.
+
+[19:50] So with that said, again, I appreciate everyone's support. Feel free to comment below, but if you really want me to have more of a response to you and if you want to engage with me more, remember to check out Telegram or Discord. All right, guys, that's it for this video. Bye.

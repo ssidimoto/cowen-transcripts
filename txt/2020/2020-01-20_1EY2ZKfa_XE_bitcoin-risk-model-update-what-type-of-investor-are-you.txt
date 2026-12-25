@@ -1,0 +1,124 @@
+---
+video_id: 1EY2ZKfa_XE
+title: "Bitcoin: Risk model update (What type of investor are you?)"
+date: 2020-01-20
+url: https://www.youtube.com/watch?v=1EY2ZKfa_XE
+duration_s: 1167
+words: 3459
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "03:02 Aggressive and Static"
+  - "06:48 Moderate and Static"
+  - "07:45 Conservative and Static"
+  - "10:15 Momentum Driven"
+  - "11:41 Types of Investors"
+  - "14:25 Risk Indicator"
+---
+
+## [00:00] Intro
+
+[00:00] Hey guys, thanks for jumping back into the Cryptoverse. Today we are going to be going over Bitcoin. If you guys like this content, please subscribe to the channel and turn your notifications on. And also check out the Telegram and Discord channel in the description below. So we're going to be looking at a risk update for Bitcoin. So we did cover this many weeks ago. So we're just going to do an update here. So essentially, you know, what this channel is about is long-term positioning in cryptocurrency.
+
+[00:28] And this video is on Bitcoin. So what we have here is the price of Bitcoin on a log scale. We have time. And then we have a color-coded risk dimension. So if the risk is zero, then it's historically the best time to get into the market. And if the risk is close to one, so dark red, then it's...
+
+[00:53] really high risk and you probably want to consider getting out. So just consider that. I mean, this isn't financial advice, obviously, but this is just what I use. So with that said, let us try to get a grasp on what has happened. So you can see during each bear market, there is this region where we hit this dark blue phase. We hit it here.
+
+[01:20] here and here. And historically, these have been the best times to get into the market. I mean, even if you had bought over here, you could have seen a 4x up at this point up here. So it is kind of hard, admittedly, to exactly tell what numerical values are represented by this risk indicator. So I've also, obviously, I showed this in a previous video, but I created
+
+[01:48] this other figure basically where it also just shows the price here and then the risk is the orange line. And the risk is on the secondary y-axis. So the price corresponds to this over here and the risk corresponds to over here. So currently the risk has, it came all the way down to maybe 0.33 or 0.34.
+
+[02:18] And then it has popped back up. And I think currently it's sitting around 0.42. So why is this important? So the reason that this is important, in general, the risk is so that it can help people identify when they may want to enter or exit the market. And we have created, we've shown several different ways that you could approach this, whether you want to be more aggressive or more conservative.
+
+[02:46] And so we are going to go through some of those in this video just to give you an idea of what investors I've seen out there. And I bet you the ones that I go through are basically going to cover more or less most of what you've seen as well. So first, we have the aggressive and static dollar cost average investor. So this essentially is someone who's basically buying the same amount.
+
+## [03:02] Aggressive and Static
+
+[03:15] however frequently they buy it so maybe they buy it every month maybe they buy it every week but whenever they do it they always put in the same amount and they don't really care what the price of bitcoin is um they're very patient um but they're also aggressive with their investment so you know and by aggressive i mean you know they're buying even when bitcoin is already up um you know a considerable amount in in the short term
+
+[03:39] Um, and there's not, you know, there's not necessarily anything, anything wrong with that. Um, but you know, it is, it is just something to consider. So basically they're, they're buying when the risk, um, potentially is even as high as 0.7, which would correspond to a price over here of, um, uh, you know, I mean, we're, we're, this was, this was that final run up to 20 K. So clearly this is not quite 20 K. I mean, this is around a thousand here. So this is going to be several thousand.
+
+[04:08] But still, I mean, you know, they are risky and they will continue to the dollar cost average, but at some point they take profits. And it might be anywhere between, say, a risk of 0.7 to 1. Not that they were looking at this risk indicator, but by other metrics in the market. Now, of course, maybe they sold. Maybe they just bought in here and then stopped selling and then started selling up here or did something like this. And we do have videos on different sell strategies. That's not the...
+
+[04:37] the main focus of this video but you know essentially it's this the aggressive and static dollar cost average investor is more or less someone that's just putting in you know they're putting in money uh whatever frequency they they want and they're more or less just putting in the same amount um and they don't really care about uh you know moves up in the market or moves down all they care about um is uh you know these long term
+
+[05:05] And at this point, hopefully they're getting out of the market after dollar-cost averaging in for a very long period of time. Now, one of the things that I do want to reiterate, and I think some people have gotten confused by, is remember that this is the price and this is the risk. So the blue line corresponds to this axis over here. And I'll move this down here so you can see the price. So the blue line corresponds to this axis over here.
+
+[05:32] And the orange line corresponds to this risk indicator over here. So you can see that, you know, during each of these, or during many of these cycles, we essentially hit risks above 0.9. Even in this run up here, it went above 0.9, it went above 0.9 here, and it went above 0.9 over here. So...
+
+[05:58] Just keep that in mind because if we were to ever get to that risk level again, then you might want to consider what are you doing with your portfolio. And some of you might say, well, how do you know this risk indicator is going to work?
+
+[06:12] uh as we continue on and i did i did try to optimize this to account for you know the maturity maturity in the market and obviously accounting for the fact that we're seeing diminishing returns from market cycle bottom so can keep that in mind and i also made an entire video where i fed it in dummy price data a reasonable price data set i think and it responded how i would want it to respond so under and also to how i have you know the same amount each month i mean i put 500
+
+## [06:48] Moderate and Static
+
+[06:40] it can be whatever i mean it could be 100 it could be 10 000 but it's you know the person's basically putting in the same amount at whatever frequency they're doing which is why i just say x now there's also you know a moderate and static dollar cost dollar cost average investor and more or less the same thing um but they're not they're not putting it in when you know once the price gets above say a risk of 0.5 and
+
+[07:05] They obviously didn't measure it exactly by this risk indicator, but it could just be something as simple as once the risk is really getting about 0.5, say in this case over here, the price actually was up many times from its bottom. So it's people that are accumulating essentially when we're in the bear market and they don't accumulate once we more or less get out of it.
+
+## [07:45] Conservative and Static
+
+[07:32] and that you know that could correspond to just maybe a few a few months into the bull market and they just hold on and maybe they start selling over here um in increments or maybe they just hold it longer and try to sell it as late as they can and then finally we have a a conservative and static dollar cost average investor there's there's more that i'm going to go through but this is the the last one for for this type so this is uh you know the people that are essentially buying once bitcoin is right near the 200 week moving average
+
+[08:01] And they basically are just, you know, they're waiting, they're patient, they buy it only at this price, only when, you know, there's the most fear in the market, and then they just put their money in at this price, and then they hold on for dear life and hope that the price goes back up, which historically it has. And maybe they sell in increments all the way up, or maybe they just, you know, sell it at whatever, maybe they wait for a risk of 0.7 or all the way up to 0.9, and then they sell.
+
+[08:30] Now, this is for people who dollar-cost average the same amount each month, but we've also talked about dynamically dollar-cost averaging, and that is where you would put in different amounts depending on what the risk is. So I would consider this to be an aggressive and dynamic dollar-cost average investor. These people are people that are going to be buying Bitcoin after it's already up several times in a short period of time.
+
+[08:58] And considering the history, they still would be doing quite well. And basically they're just taking a much higher risk over here because imagine if you did that in 2019, you were still buying all the way up, up to this risk level over here and prices when we were basically at 14,000 instead of maybe selling a portion and then reinvesting what you made down below.
+
+[09:25] or once the risk came back down um so obviously there's there's certainly trade-offs for for different strategies whether you want to be more aggressive um or more conservative and you can see that i've basically denominated like x and 2x so maybe you put in 200 here 400 600 800 so the further down the risk goes the more money you put in at whatever frequency you're you're doing it at or potentially maybe you just only execute one buy in this region or and then one buy in this region
+
+[09:54] You know, you could do something like that. And if you wanted to, you know, here's obviously just a moderate case and then the more conservative case, which is the people, you know, buying obviously again at near the 200 week moving average and dollar cost averaging the most once we, you know, for the weekly candle on the 200 week moving average. Now, we've also talked about these gray regions, which is, you know, there are times when.
+
+## [10:15] Momentum Driven
+
+[10:22] you can you you know you you might buy and you might sell so i would call this the the momentum driven you know dollar cost average investor um so so basically what it means is when the trend when the macro trend is moving up you're buying and when the macro trend is moving down you're selling so again over here you would have been buying all the way up and then once they came back down you would have been selling all the way down um and you know this
+
+[10:51] Whether exactly where these buy regions are and the sell regions depends up to you. It depends on what your risk tolerance is. I mean, you could expand this, obviously, to look like this or even like this, where you're only buying, again, down here near the 200-week moving average, and you're only selling during that mania phase at the very end of a bull run.
+
+[11:18] or you know at the at the i mean for instance this was not really the end of this bull run but it would have given you the chance to take profits um and and potentially reinvest later
+
+## [11:41] Types of Investors
+
+[11:28] so just keep this in mind i mean there's there's many different ways you can you can manage your portfolio um and i think that a lot of people will manage them in in foolish ways um and we'll look at some of those so here's here's the you know the i only sell the top investor so essentially they're they're more or less buying constantly and then they claim that whenever they get to the top is when they sell um and many of you probably know people like this that you know
+
+[11:57] thought bitcoin was going up to a million and then they never sold anything and it came all the way back down so this is a very risky individual who is basically buying at any price except they're they're claiming that they're going to sell the top um and then we have the hodler for life i'm sure many people know these these kind of investors basically they just always buy bitcoin um and they never sell it
+
+[12:21] uh and then they can do that if if they you know if they're in it for the long haul but it doesn't really seem like the the smartest move considering that you know when when you're up 100x and you're not going to take profits um you know i guess it's you guess that's your choice but it just doesn't seem like the smartest uh the smartest move um and then here's the i love this one the i support blockchain but not bitcoin investor i mean many of us know these people um so they're essentially this means they're just always selling bitcoin and
+
+[12:50] they're never buying it but maybe they get it for for whatever reason through um you know by by doing something or it's a gift and they just always sell it and then you know reinvest that in some other cryptocurrency so this is the person that's always selling bitcoin and always saying that um it's going to zero and that all the other coins have better technology and whatever they want to say um but i think bitcoin is here to stay i don't really think it's going anywhere um so you know i don't i also don't really understand the strategy either
+
+[13:19] And then we also have the emotional investor. So many of us have probably known people that have done this or have been those people ourselves where you buy and you sell just based on how you feel that day and what your sentiment of the market or the sentiment in the market. So if you're scared, then you're probably selling. If it's moving up, you're probably buying. But it just depends on how you feel that day. And it probably hasn't worked out that well.
+
+[13:47] And here's, I love this from the dumb investor. So the person that just enters the market once it hits the news and they're the ones selling it once it is down 80 to 90% only to come back in and buy it once it's back on the news. So this is one of the, these are the people that help the people that buy down here make so much money because they're the dumb money. You know, they're coming in at the worst time.
+
+## [14:25] Risk Indicator
+
+[14:14] um and they're they're getting out at the worst time and they just rinse and repeat um and obviously some people are the dumb money once they learn their lesson and then they become the smart money so i do want to just touch back on this risk indicator i wanted to get through the video before i talked about it further um but you know the nice thing about this indicator is that you can see it spike right before you know right as that price is peaking so it's it's good because it's not a lagging indicator we want it to be
+
+[14:44] instantaneous so that if we see that level get to 0.8 or 0.9 or 0.95 that's when we are liquidating most of what we have or at least that's what I'm doing now
+
+[14:56] Some of you are probably wondering what this risk indicator is. I have not published it yet, but I do provide updates for it on my Patreon channel. So if you want to join the Patreon channel, you can. You can see it here. So if you just sign up for the $30 a month tier, you will get patron-only updates, which include risk updates. And I do it basically every...
+
+[15:21] every two or three days or if someone requests that i'll do it sooner um but just to give you an idea of of where the risk is now i should mention this is not for day traders um i'm probably going to work on something for a shorter term risk indicator but this is this indicator is for longer term moves in the market so it's for people who probably have you know they have nine to five jobs they have families they don't have time to
+
+[15:50] understand or even care about what the markets are doing on a day-to-day basis, but they want to know in the general, in the grand scheme of things over many years, when is likely a good time to dollar cost average in and when is likely a good time to dollar cost average out. So if that's you,
+
+[16:09] If you really want to know these risk levels on a weekly basis or every two or three days so that if we get to, say, a risk of 0.6 or 0.7 and you want to take profits, then just subscribe to the Patreon channel. It's only $30 a month. You'll also get invited to a Patreon-only chat room, and you'll get a subscription to Bitcoin Letters, which I did publish the first one for free, and it comes out every quarter.
+
+[16:38] So the first one was 21 pages. So check that out if you haven't yet. So I hope that kind of gives people an idea about managing risk in your portfolio, especially within Bitcoin. I think it's important and I think it's...
+
+[16:54] an overlooked part of the market where people are part of, you know, just part of the investing strategy in cryptocurrency, you know, just holding your portfolio forever. While it might sound cool and you can make a meme out of it.
+
+[17:10] I doubt the rest of your family cares about something like that, especially when you watch something go up and come back down. So if you want to kind of be ahead of the game and you want to have a better idea of when you should be buying and you should be selling based on historical...
+
+[17:27] by based on historical data, then check out my Patreon. And if you don't want to pay in US dollars, just contact me and we can set something up where you pay in cryptocurrency or whatever. So we'll figure that out. Again, if you guys like this content, please subscribe to the channel and turn your notifications on. I would appreciate it if you liked the video as well.
+
+[17:48] And if you want to discuss these charts, go to my Telegram channel or my Discord channel. I think that will basically wrap it up for this video. And again, if you do go to the Patreon, it's just patreon.com slash into the cryptoverse. So in a previous video, I asked people what mix they thought my dog was. And I got a lot of really good answers. And a lot of people did get the correct answer.
+
+[18:16] And I will show you her first just in case you want to quickly guess before I say what she is. But some of the funny answers were part bat and part rat. I thought those were pretty funny. So I'm curious if you guys do think she looks like a bat. Because actually I have thought that before. So this is her. And this is a stuffed animal bat. So this belongs to my son.
+
+[18:46] And I can kind of see the resemblance. But anyways, if you want to guess, you can pause the video and guess. But she is a mix between a chihuahua and miniature pincher. So if we want to continue the saga here, let's try to guess what her name is. And I'll give you a hint. It is a...
+
+[19:09] It's a name after a town slash city, whatever you want to call it, in Africa. So I'm curious if anyone can figure it out. But I think that will wrap it up for this video, and I will see you guys next time. Bye.

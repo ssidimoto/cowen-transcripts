@@ -1,0 +1,292 @@
+---
+video_id: vA7L7pIQo0I
+title: "Bitcoin and Stock Outlook: A Discussion With Mark Yusko"
+date: 2022-11-15
+url: https://www.youtube.com/watch?v=vA7L7pIQo0I
+duration_s: 3177
+words: 8918
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Collaboration Series Continues"
+  - "00:09 Mark Yusco Intro"
+  - "01:17 Seasons of Crypto"
+  - "04:42 Market Participants"
+  - "10:46 Weather The Storm"
+  - "15:38 Recession"
+  - "20:11 1 BTC = 1 BTC"
+  - "22:44 Golden Rule"
+  - "25:49 Digital Truth"
+  - "31:51 Bottoming Process"
+  - "34:26 100K Bitcoin"
+  - "36:00 Regulation Disruption"
+  - "39:58 Bitcoin and Real Projects"
+  - "44:00 Collaboration vs Competition"
+  - "45:14 The Stock Market"
+  - "51:20 Closing Thoughts"
+  - "52:16 Outro"
+---
+
+## [00:00] Collaboration Series Continues
+
+## [00:09] Mark Yusco Intro
+
+[00:00] Hey, everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to continue our collaboration series. We have a special guest with us today, Mark Yusko, founder and CEO of Morgan Creek Capital. Links to all of his information down in the description below and the pinned comments to make sure you guys follow him. He always provides a very balanced perspective, not only on the crypto market, but also equities as well. Mark, it's a pleasure to have you here.
+
+[00:27] No, great to be here and great to be chatting with a fellow North Carolinian and Chapel Hillian, Hillite. I'm not sure what we call ourselves in Chapel Hill. You know, the whole Morgan Creek name comes from ties to Morgan Creek. I used to live on, I mean, to Chapel Hill. I used to live on Morgan Creek, right down the street from where James Taylor grew up when his dad was dean of the medical school.
+
+[00:55] Good to be with you here in Chapel Hill on this freezing cold morning in the South. Yeah, it's gotten really cold recently, hasn't it? I've followed you for a while and I think you always provide a lot of great perspectives in the space and you're very active on Twitter and you've done a lot of really good interviews this year. So I wanted to follow up and have people hear what your perspective on the market is.
+
+## [01:17] Seasons of Crypto
+
+[01:22] To start off with, you know, we mostly talk about crypto on this channel. We do talk about other things like macroeconomics and some other stuff. But I think the general question is, you know, crypto is now plunged to a new low, right? Bitcoin's putting in a new low. Not all of them have. I mean, Ethereum is still holding up at this point. But do you think this most recent falling out with, you know, what happened with FTX, what happened with Alameda and this sort of contagion going around the cryptoverse?
+
+[01:51] Do you think it's going to sort of take a while for that contagion to be truly felt? And will that continue to put downward pressure on crypto? What are your general thoughts here on crypto, let's say, over the next few months? Yeah, look, I think the way I describe this is, again, you've lived here in North Carolina, you've been in Chapel Hill before. Every so often, maybe once a decade or so,
+
+[02:21] we get a late spring or an early spring kind of late winter storm. So everyone thinks winter's over and, you know, it's March-ish or even sometimes April. And we get this big nor'easter that just sits off the coast and just dumps snow, picking up all the moisture from the ocean. And we kind of had that. The nor'easter was, you know, Hurricane Sam, you know, Sam Beckenfried, SBF for all who follow.
+
+[02:50] Turns out, really, really, really bad guy. And lots of bad stuff are likely to come out of this as the details become public. But that storm was really unexpected. I said that kind of June 15th of this year was the end of crypto winter. So we have this seasonal period in crypto. Follows a four-year cycle. Why four-year cycle? Because that's the halving cycle.
+
+[03:20] In terms of Bitcoin block rewards, why does that induce a cycle? Well, think of it this way. If you're a miner, right? A miner is someone who takes computers, dedicates them to the network, and then is paid by the algorithm to secure the blockchain. And you have pretty much fixed costs. Your electricity costs are fixed. Your land and rent are fixed.
+
+[03:50] providing that service gets cut in half, if the block rewards get halved, it's likely that the price of the asset will adjust to make you whole. And that has been what's happened historically. So there's been this built in kind of number go up element to Bitcoin. Now, that's fine. And that makes sense. But the problem is the difference between price and value.
+
+[04:19] So the value of the Bitcoin network can actually be calculated pretty accurately using Metcalfe's law, looking at the number of users and the participants in the network, looking at transaction sizes and volumes. And so we can actually come up with a pretty good method of calculating fair value. The problem is the price of any asset.
+
+## [04:42] Market Participants
+
+[04:45] doesn't necessarily reflect fair value all the time. So what happens in, let's call it, you know, crypto spring is, you know, price is roughly around fair value. There's a little bit of volatility and the investors are there, right? Investors buy assets when they're below fair value, right? That's what they do. And they're one of four market participants.
+
+[05:13] So second market participant are traders. Traders don't really care about value. They just want movement, right? They want to buy stuff that's moving up. They want to sell stuff short that's going down. And they're trying to scalp little bits and pieces. And that's perfectly fine. It's a really hard game. Most people are really bad at it. But knock yourself out if you want to try that. Then there are speculators. Now, speculators are interesting. People think of speculators as people who are betting.
+
+[05:40] on the markets. No, that's the fourth category, gamblers, which we'll get to in a minute. What a speculator is, is the opposite of a hedger. A hedger, a miner, produces Bitcoin. They need to sell that production to convert to fiat to pay their electricity bills and their rent. So they will sell, sometimes in the futures market, the forward production. And a speculator
+
+[06:09] has to take the other side of that trade, right? For every trade, there has to be a buyer and a seller. So if a seller is selling in the futures market, a speculator has to come in and buy. Now they are speculating that the price will go up or else why would they buy? So that's a good use case for speculators versus hedgers. The problem is gamblers. So what happens in CryptoSpring?
+
+[06:34] is the investors start to accumulate, the traders get involved as the price starts to move. Maybe there's some hedging and speculating going on. But as the price rises, it then starts to rise above fair value. Well, why? Well, as people invest and it works out, they become bolder and they invest more. And then if it keeps working out, they get bolder and then they borrow money.
+
+[07:03] Right. They take margin loan and they borrow. So here's what what becomes the problem as that price starts to move away from fair value. So let's go back to 2017. So in 2017, the Metcalfe's law fair value in November of that year was about ten thousand dollars. And we went from kind of four or five thousand dollars all the way up.
+
+[07:25] to ten thousand dollars hit ten thousand dollars i think november 8th of 17 or whatever and then everybody went home for thanksgiving and orange pilled all their friends and relatives and the price started flying and over the next six seven weeks until december 18th the price got to twenty thousand dollars why because the gambler showed up gamblers are people who have no idea what they're doing they just see number moving i'm gonna buy i'm gonna speculate i'm gonna i am going to uh lever up
+
+[07:55] And the problem is, in crypto, you can use a lot of leverage. There were people offering 20, 50, in some cases, 100 times leverage. Absolute insanity. I mean, Bitcoin is an 80 vol asset. Volatility of 80. You should never lever that. Maybe you could get away with a turn if you were really good at risk management. But 100x? Stupid. Silly. 50x. Stupid. But they do it. So the price got all the way to 20,000.
+
+[08:25] Well, then what happens? OK, now suddenly there's this massive gap between value and price and the investors flip and go to the short side and say, you know what? This doesn't make any sense to me. I'm going to go short. Well, here's the problem. Futures markets were created December 18th, 2017. And so now all the big professional traders out there could go short this thing.
+
+[08:55] And they pushed the price down and it collapsed all the way back down to 10,000, back to fair value. And it kind of stuck around there till summer. And then it fell to 6,000. And November 18, four years ago from where we are today, we had this really crazy cliff. I don't remember, we went from 6,000 down to 3,000, almost instantaneously. That was the minor capitulation. The miners were getting pressed because, again, they had borrowed money. And at the end of the day, it's always leverage.
+
+[09:26] Right. Leverage can never make a good and bad investment good, but it can and often does make a good investment bad because you're forced to sell at the wrong time. So price collapses. That's crypto winner. So crypto winner is when the price is collapsing because the leverage is unwinding. So what does that all have to do with your question? So we were in crypto summer last year. Right. Awesome. Everything was awesome.
+
+[09:55] Prices were going to the moon, hit $70,000 in November of last year. And what happened? Okay. The fair value was around $30,000. Price got to almost $70,000. So the price is way above fair value. So what happens? They don't approve the Bitcoin spot ETF, which would have increased demand for Bitcoin. They did approve a futures-based ETF, which did what? Increased the demand for paper.
+
+[10:25] Bitcoin, not real Bitcoin, futures. Well, who has to take the other side of that long speculative bet on futures? People who can go short. So now all the big people who see this overvaluation can short the heck out of Bitcoin and stocks and other things too. But so people were highly levered, super highly levered. And Michael Burry talks about this, super highly levered and wipe out.
+
+## [10:46] Weather The Storm
+
+[10:53] Right. We go from 70,000. We start plunging, start plunging. And we get to this this spring around early June. I was down in Austin, Texas at a consensus event and I tweeted out, look, no one wants to hear this. But the longer we stay at 30,000 and we'd fallen from 70,000 down to 30. And we are doing this thing called it's called a descending triangle pattern where you keep hitting the floor.
+
+[11:22] And you bounce, but each bounce is lower and lower. So you make this triangle, literally. And I said, look, these triangles always resolve. Either you break out and go back up or you break down and you fall, in most cases, around 50%. So I said, no, again, no one wants to hear we're going to 15,000, but that could happen. Six days later, we had the June 15th. So I guess that was June 9th, June 15th plunge where we hit, you know, 17.5.
+
+[11:52] We didn't settle that low, but I was close enough to 15. I'm like, okay, that's the end of crypto winter. What I missed was fraud, right? Sam Bankman-Fried and all his compatriots in Carolina, they committed massive fraud. I mean, unparalleled fraud in our industry. And it's going to come out how bad it was and how they were cooking the books and how there was no books to cook because they didn't have any money. And it was all just a Ponzi built on this FTT token.
+
+[12:22] Make a long story short, that's the Nor'easter. So while I believe we're in crypto spring, and that spring is where it's just volatile, kind of up and down, up and down until crypto summer comes again in advance of the next halving in early 2024. So kind of middle of next year, we should start to enter summer again and get back to positive. This Nor'easter just dumped a bunch of snow and there was too much leverage again.
+
+[12:53] I didn't see it. Right. And now, look, we never invested in FTX. We never did anything with Alameda. In hindsight, had I ever met Caroline, I would have run away like super fast. I mean, the fact that that person was in charge of a multibillion dollar enterprise boggles the mind. If you've seen any of the videos or posts of her. So I believe that this squall, this storm.
+
+[13:23] I think is the last cathartic unwinding of the excess leverage, right? Three arrows capital was bad. And there are a bunch of individuals who are over levered. I could be wrong, but I think this is it. I don't think there's any other deep pockets of leverage, particularly fraudulent leverage that are out there. So the fact that we've been pretty resilient here and we've bounced off the bottom, I think we're back to spring.
+
+[13:54] The storm has passed. There'll be a little bit more fallout as other people realize. And maybe in some of the illiquid tokens that FTX was part of, like Oxy and Liquid and things like that, those are probably all zeros. But Bitcoin in particular, I think, looks really good going forward. And people will start to realize that probably today we're below fair value.
+
+[14:23] Fair value is probably somewhere in the high teens to low 20s, depending on which Metcalfe's law model you look at. And again, that's a super long answer to your question. No, I mean, I appreciate the context that you provided. General question. So and I've heard you talk about this before. I mean, I don't really want to get into the stock discussion just yet, but generally speaking.
+
+[14:48] And I'll go back to something you said back in the summer. It was back in August. You're on a channel. And this was during the rally of the stock market, where the stocks were going up in August. And you came out and said, look,
+
+[15:04] It's a bear market rally. And once we get into the fall and people really kind of get back to their, you know, to their trading desk and whatnot, and they see just how bad things are, you're likely going to see this stuff start to unwind again. And I mean, that's what happened, right? We got into August and then I think mid-August, we saw the stock market start to come back down. Since then, I think we put in two new lows, right? Like 3,600 and 3,500. Now, my question is,
+
+## [15:38] Recession
+
+[15:32] And perhaps I'll phrase this in a way because I want to stay on crypto for now. Is a recession priced into the crypto market? Because there is the argument, of course, that crypto winter is over and that this is sort of like the final storm, right, before we get back into crypto spring. Is there a risk at all, especially with the inversion of the two-year and the 10-year yield?
+
+[15:58] even the three month is getting even deeper in its inversion of the 10 year yield. Those are pretty good predictors of recessions. It seems like the Federal Reserve is trying to, I mean, they want to get inflation back down. So they're going through this phase of QT and raising their interest rates. And we know that it can take a while for that stuff to sort of affect the markets, right? These rising interest rates affect market.
+
+[16:26] Now, if the Federal Reserve gets what they want, which is sort of to bring inflation back down, which it seems like maybe we're heading in the right direction, I would say there's a risk of the unemployment rate starting to shoot up and we go into a full-blown recession where the Federal Reserve can't print money in the same way that they have in the past because inflation's high and they have to continue to remember that. Could that affect?
+
+[16:53] the crypto market. So specifically, how could that affect the crypto market? No, really, really important question. So let's break it into kind of three pieces. So there's the piece about recession. So we're probably in a recession. It's a shallow recession, similar to 2001. You know, people forget, you know, 2001, we had the tech crash. And 2001 was when the bear, the
+
+[17:19] bodies started to surface of the bad stuff. You know, 2000 really wasn't that bad a year. It was the market peak. Market was only down 8% that year. 2001 is when the things like Enron and WorldCom started to come to light. And, you know, Amazon plunged 90 plus percent. And the first quarter, GDP was negative. Second quarter was positive. Third quarter was negative. Then we had 9-11 that exacerbated the problems. And the whole year, we still grew 1%, but that was a recession.
+
+[17:48] But it was shallow. And then 2022, I mean, 2002 was really the bad year. That was the down 20-something percent year because that was Enron, WorldCom, and all these bad companies that were doing bad things were basically flushed out. And so I can make the same argument today. And we had two negative quarters. And this year is going to be very low.
+
+[18:10] gdp growth likely a recession now whether they deem it a recession or not that's up to the nber and they keep clinging to this fact that that employment's still high i'm like well it's just because you count wrong you take out all the people that are over 65 and say they're not working if you've been to walmart you've seen that they're still working and
+
+[18:30] you make up this thing called the birth-death ratio that just literally makes up jobs out of thin air based on some old formula that they've been using for 30 plus years. Stupid. You know, today's technology, we know exactly how many people are working. We know who pays taxes, payroll taxes. We don't need the birth-death ratio anymore. So recession, different question. Interest rates, look, they raised interest rates to the point of breaking a bunch of stuff. We have the worst.
+
+[18:58] Bond market performance in the history of the bond market. Saying something, 140 plus years. Worst bond market. The worst performance of the 60-40 stocks and bonds. Second only to 1931, which was the last time we turned a garden variety recession into a depression by over-tightening and passing tariff laws. So, sounds familiar. That's the second piece of it. Then the third piece of it is crypto. Well, here's the thing. Crypto isn't correlated.
+
+[19:28] to any of that other stuff it's 0.0 correlated to bonds and 0.15 correlated to stocks now people say oh no no from from november to june it was highly correlated i'm like yes in liquidations when everybody's being forced to sell assets irregardless of price to pay margin calls right your peloton stock goes that you bought on margin goes down 95 percent
+
+[19:54] You can't sell Peloton to pay it back. You have to sell crypto or gold or bonds. And so in liquidation markets, correlations go to one. Fine. But the long-term correlation of Bitcoin to the stock market is 0.15. Why? Because Bitcoin isn't dependent on the things that stocks and bonds are dependent on, economic growth, interest rates, corporate profits, right?
+
+## [20:11] 1 BTC = 1 BTC
+
+[20:22] Bitcoin price is dependent on millennial adoption, right? Millennials have a larger percentage of their assets in digital assets versus traditional assets. It's dependent on the technology itself, the innovation of the technology. It's dependent on regulation. And there's regulation coming down the pipe. So the return drivers have nothing to do with traditional economic drivers of stocks and bonds. That's why it's uncorrelated. And people say, oh.
+
+[20:50] But it's dependent on the Fed printing money. No, no. One Bitcoin equals one Bitcoin. Always will, always is. One Bitcoin equals one Bitcoin. But we don't price Bitcoin in Bitcoin. We don't price things in Bitcoin. We price things in the U.S., dollars, in Israel, in shekels, in China, in renminbi, in Venezuela, in bolivars. So if you look at the price of Bitcoin in those currencies, in dollars,
+
+[21:21] It's volatile. But that's because the dollar is volatile, right? Sitting here in Chapel Hill, I'm sure yours is the same. According to Zillow, my house went up 40% in value in the last 12 months. That's bullshit. That's ridiculous. My house did not grow. My house did not get more efficient. In fact, it wore out. I had to put money into it to make sure it didn't devalue. So it didn't go up. What happened is the currency went down. The Fed printed 50%.
+
+[21:50] of all the money that's ever been printed in the history of the republic from 2020 to 2022. Think about that. 50% of all the money in 246 years printed in two years. So the price of Bitcoin should have doubled, right? If you print twice as much money, price of Bitcoin should double, denominated in dollars. That's exactly what it did, went from 10,000 to 20,000. Huh, interesting. So people say, no, but it went to 70,000. I'm like, no. I mean, it did.
+
+[22:19] but that was for a short period of time and that was just excess speculation and leverage once you take that leverage out of the system the value of the bitcoin is double you know from two plus two and a half years ago look in venezuela there's never been a bear market in bitcoin because it's priced in bolivars which have gone down 99.9999 so it's always number go up so we have to separate
+
+## [22:44] Golden Rule
+
+[22:46] How we price assets, like look at the stock market. Stock market, all-time highs up until this year, right? No. That's because you price it in dollars. If you price it in gold, right, which is the only money in the world, there's only one money in the history of mankind, gold. Money is an asset that exists in the absence of a liability. Gold is the only thing that satisfies that. Bitcoin does too now. It's actually a digital form of gold. But everything else is currency, backed by debt or credit.
+
+[23:16] If you price the S&P in gold, it's dead flat since 1997. Dead flat. Because they've devalued the currency, and that's called money illusion. And so if you look at the history of bad dictators and bad leaders, what do they do? They replace capitalism with cronyism. They put all their friends at the top. They siphon all the assets into the 1%, and then they devalue the currency.
+
+[23:45] And what happens? Those assets, stocks, bonds, real estate, all go up and poor people get poor, like really poor. Well, how do you stay in power if the poor people got really poor? You buy them. You give them free money. In Argentina, they give them free electricity. We're talking about giving people UBI or money from the STEMI checks. So in California, they give people money for inflation. So you cause the inflation by printing money.
+
+[24:13] And then you give people money to appease them so they'll vote for you. And the guy got reelected. My mind is just, I mean, literally blown. You know, because I go back to, and I, like, to be completely honest, you challenged my thoughts a lot in the past. Because, you know, in the summer, like, I was fairly convinced that Bitcoin needed to go lower.
+
+[24:39] But I think I was convinced of that probably for the wrong reasons. Right. So, like, I mean, there are, of course, cyclical indicators that I have that suggested it would go lower. But in terms of in terms, I mean, there's, you know, there's like the pure multiple and like the running one year ROI and like the NVRBZ, all that sort of stuff suggested we could, in fact, go lower. But one of the things that I thought would make Bitcoin go lower and it didn't.
+
+[25:03] was the stock market going lower. And so I was very challenged by that because I kept thinking, well, you know, if interest rates are going up and the Federal Reserve is continuing to sort of roll off assets from the balance sheet, then there's no way the S&P can go put in a new low and Bitcoin won't also do the same. And that's actually what happened, right? Like the S&P put in a new low and Bitcoin didn't.
+
+[25:29] So it's sort of like I was right on it, but not necessarily for the right reason. Right. Like it was it was actually because of all this fraud in the space, which I mean, you know, it was really hard to see exactly what was going to happen and how it was going to play out and the extent of it. But it is certainly it is certainly challenged my my belief, I guess, on on what Bitcoin has to or.
+
+## [25:49] Digital Truth
+
+[25:55] or doesn't have to do. Well, no, Ben, I think it's important. And look, with every investment, we get richer or wiser, never both, right? When we're right, we don't analyze. We're just like, oh, look how smart we are. We're awesome. When we lose money or we're wrong about something, we're like, how did I make that mistake? What did I miss? And the thing about it in investing, if you need to be right all the time,
+
+[26:24] Find a new life. Find a new business. Because the best of the best, right? George Soros, Julian Robertson, 58%. The average investor, sub-50. And the only way you win is, as Soros said, it's not whether you're right or wrong. It's how much money you make when you're right and how much money you lose when you're wrong. So if you cut your losers fast and let your winners run, you can still do okay, even if you're not right more than half the time. And so your perspective was totally logical.
+
+[26:52] and was being perpetuated by the traditional guard to say, this isn't anything new. This isn't a new asset. No, it is absolutely a new asset. It is a new technology that is going to disrupt all of the technology that we have used for the last hundred odd years to transfer value, Fedwire, ACH, and SWIFT. All of that's going to get replaced.
+
+[27:21] And basically what we're doing is we're moving. What Bitcoin does is it moves us from a system of trust to a system of truth, right? In the old days, I lent you money. I wrote down in my ledger, Ben owes me a hundred bucks. You come back, you know, a year later, pay me 110. I'm like, oh, no, Ben, you owe me 220. It says right here. I only borrowed a hundred. It's my word against yours. And I have the only ledger.
+
+[27:49] So the Medici's came up with this thing in 1200 and said, you know what? One ledger is bad. Two ledger is better. Ben, you keep a ledger. Mark, you keep a ledger. We both write down a hundred. Now, while you're away earning your interest, I write down 200. You show up to pay and the Medici say, no, no, no, no, no. Mark, that's not the number. We wrote it down. Has to be, but we had to pay them a fee to do that. And the banks have had a great run being that trusted middle person.
+
+[28:19] Well, now, if I want to lend you money, it's on a public ledger. And that public ledger is public, immutable, open for all to see. Everybody knows. Mark lent Ben 100 bucks. He owes him 110. And in a perfect world, it's decentralized. It's a smart contract. So that on the day it's due, they debit your account and it comes to me. Or credit your account. I always get my debts and credits wrong. Credit your account. And it comes to me. So I...
+
+[28:48] I find this resistance to it kind of funny. And we keep trying to stuff this new technology in this old model. And that's what I say. Stocks and bonds, they are reliant on traditional models of commerce and profit. This technological innovation isn't. I talk about this all the time. Ask anyone over 35. Who's your broker?
+
+[29:18] UBS, Merrill Lynch, whatever. How much gold do you have? I don't know, 3%, 4%. How much Bitcoin do you have? Are you kidding me? Zero. It's a Ponzi scheme. Haven't you heard that Peter Schiff guy? How often do you use DeFi? What's DeFi? Ask anyone under 35, who's your broker? What's a broker? I mean, I got a Robinhood account. You mean that? Okay. How much gold do you have? Are you kidding me? Boomer rocks? Haven't you heard that Peter Schiff guy? Zero. How much Bitcoin do you have? I don't want to talk about it. Why not?
+
+[29:48] Because it's a big portion of my net worth. I'm kind of embarrassed. Okay. How often is DeFi? Every day. So that digital divide is real. Digital natives grew up with the technology. Phones in their hand. They get it. Here's the thing. My generation is going to pass down to my kids' generation, the Echo Boomers, $37 trillion with a T. Remember, $1 trillion second for 31,710 years. Big number. So 37 of those babies. What are they going to do with it? Are they going to convert it?
+
+[30:18] Into stocks and bonds? Probably some of it, but most of it is going to stay digital or is going to go digital because that's what they're comfortable with. They're comfortable. Like I watched my son play Fortnite or Valorant or whatever, and he's swapping stuff and buying stuff all with virtual currencies.
+
+[30:40] I had to put my real money in there for him to do that. So, you know, there was an original exchange, but he's not converting back to dollars. He's just swapping, you know, tokens and all kinds of mana or whatever. And that's the way the world works. And so in the future, everything will be digital.
+
+[31:00] right every stock every bond every currency every commodity every piece of real estate every private business every everything will be will be digital it will all trade seamlessly 24 7. i mean the idea that you can't transfer money on a sunday because the banks are closed it's ridiculous right the fact that you can't you know make an investment after four o'clock it's just silly um so and i'm not saying you should trade 24 7 and and never go to sleep but it's just silly that
+
+[31:28] we run on bankers' hours, right? It's called bankers' hours, in a 24-7 interconnected global world. And why are US hours the right hours? Why do people in China have to, you know, comport to our schedule? Or why do people in Europe have to comport to our schedule? It doesn't make any sense. Right. So would you say that it's somewhat safe to say that, and I get this question a lot, and I think people are always worried about missing, you know, like the bottom and whatnot, but...
+
+## [31:51] Bottoming Process
+
+[31:58] Historically for Bitcoin, we normally see it kind of carve out a bottom over a fairly long period of time. So do you think the general assessment that Bitcoin is sort of in this long process of carving out a macro bottom, you know, over the next like three to six months is a generally valid way to look at it? Or do you think things could move quicker than that? Look, 100%, I think we're in a bottoming process, right? I really believed up until, you know,
+
+[32:27] the events of the last week, I believed that the 17.5 WIC low on June 13th or 15th, whatever day it was, was the low. Now I was wrong because I just didn't realize how much leverage was left at Alameda and FTX. I mean, they just lied. I mean, they lied. And the idea that they had only a billion dollars of assets against
+
+[32:57] you know 10 billion of liabilities it's just it's mind-numbing so so i missed that i missed that completely now the fact that we only got down into the mid 15 thousands on that i mean in theory if you look at the charts right as we were you know making that that um lows around that 18 000 level it was starting to look like another descending wedge and again that descending wedge if you break it
+
+[33:26] There was really not a lot of support until 12, 13,000, right? The previous kind of jumping off point before the big run at the end of 2020 into 2021. So I was pretty nervous about that if that did break. And so when it went into free fall from kind of 21,000 down to 15 after the FTX news, I was like, all right, here we go. We're going to test that 12, 13 level. We didn't.
+
+[33:56] that's actually pretty strong and and i think what it's telling me is uh we are in this bottoming process and crypto spring again is a bottoming process so you go back to you know uh december 2017 through kind of april 2019 we stayed around you know 4 000 for that five month period and then we took off and went from four you know on up
+
+## [34:26] 100K Bitcoin
+
+[34:25] And I think that's kind of what's going to happen here is we'll bump along here. We'll start to heal. My guess is first quarter next year is the beginning of crypto summer. The halving is January, February of 2024, I think. And it's usually nine-ish months before we get that next parabolic move. And the speculators will come back. Their wounds will be healed. And the gamblers will come back.
+
+[34:55] I hope this time there'll be less leverage. I really do. I think putting a lot of leverage on these assets is dumb, but hopefully they won't do as much. And so maybe the parabolic move this time is not as sharp. I know everybody says, oh, it's going to 250K immediately. I'm like, well, look, the model that I look at, the Metcalfe's Law model that I look at says 2024, the 100K level is certainly a possibility.
+
+[35:22] My $250K target comes from the fact of digital gold, right? The monetary value of gold is $5 trillion, half of the total value of gold above ground. And, you know, at $5 trillion, roughly $250,000 a coin. I used to think that was going to happen sometime over the next three, four years. Maybe that gets pushed out now. I don't know. I'm pretty comfortable with this.
+
+## [36:00] Regulation Disruption
+
+[35:50] Metcalfe's law model that Tim Peterson, my friend Tim Peterson, put together. Do you think that, and this is the last question about crypto, and then I just want to ask you one main thing about the stock market. Do you think that upcoming regulations for especially the altcoin market, I mean, there's still this idea of, are they securities, are they not? Which one, I mean, it would seem likely that some of them will be securities, but we don't always know exactly which ones or what they're going to use.
+
+[36:18] Oh, Ben, Ben, the regulatory, the regulatory crackdown, avalanche, whatever we want to call it. It's going to be horrible. It's going to be horrible. And, you know, I don't know if you if you're a fan of the movie National Treasure. I'm a big movie guy. I love the movie National Treasure. Benjamin is his name. And, you know, he's at the end. He's talking to the FBI guy.
+
+[36:47] And he said, Ben, you know, you did this great thing. You found all this, you know, priceless treasure. You know, what would you like? And he's like, I'd really like to not go to prison. And the guy says, someone's got to go to prison. And so they go find the guy, you know, the other bad guy up in Boston. And look, Sam and Caroline, someone's got to go to prison. Now, my guess is they won't go to prison because, you know, they got friends in low places, but someone's got to go to prison.
+
+[37:18] I think that the regulatory backlash because of this is going to be swift and tough, right? Yellen was, it's always amazing to me that she can be prepared to make a statement while stuff's happening. Well, unless you knew about it before, how could, so how do you, you know, we didn't even have all the details on FTX and she's out calling Monday morning for regulation. So I believe that this is all part of the plan.
+
+[37:47] right that you know the gandhi quote that gandhi didn't say but i can never remember who said it but they they always attribute it to gandhi you know first they ignore you then they laugh at you then they fight you then you win so 2009 to 15 then first they laugh at you a bunch of nerds and geeks playing with your magic internet money whatever then they laugh at you 16 to 21 ha ha ha bunch of nerds and geeks playing through magic internet money have fun then they fight you
+
+[38:14] So right now, 2022 to 2027, that's a long time. They're going to be fighting and the regulations are going to be bad. Altcoin regulations, worse. Bitcoin, they have deemed not a security. I think it would be hard for them to go back on that. Pretty much everything else, they might deem a security and cause a lot of stress. But at the end of the day, it's because this innovation, blockchain technology and cryptocurrencies, disrupts the traditional banking system.
+
+[38:43] traditional banking system doesn't want to be disrupted and they will use every tactic in terms of working with regulators to try to slow down that that regulatory i mean that that innovation change but at the end of the day innovation always wins and so it's going to be a tough period and you know the last part of the quote is then you win i will argue if you're in bitcoin if you're if you're a believer in in digital assets you've already won right you're already way ahead and
+
+[39:13] You know, a sensor proof, you know, unconfiscatable asset that is immune to the ravages of inflation, which is just theft of value by the government to give to the people at the top is an amazing innovation. It really is a world changing innovation and owning some of it, not all of it, but owning some of it in your portfolio, I think is critically important.
+
+[39:39] The thing that I wanted to specifically ask about it, though, is do you think that, and I mean, you sort of already answered like a lot of it, but by saying, you know, like Bitcoin's probably more likely not going to be security since I already said it's not, everything else could be. Do you think that, because we know that in a bull market in crypto, altcoins...
+
+## [39:58] Bitcoin and Real Projects
+
+[40:03] typically give oversized gains with respect to Bitcoin just because, I mean, they have smaller market caps. It takes a lot less money to move the market. Do you think that there is there any chance that Bitcoin shows relative better performance over the next one to two years because of that, because of upcoming altcoin regulation? Great question. And I think I think definitely that is a chance. Will there be some.
+
+[40:27] emerging projects that do way better, of course, right? Because they're venture capital projects. So they have a much higher risk reward. And, you know, the risk is you go to zero. The reward is you could make, you know, 20, 50, 100 times your money. Bitcoin is not going to make 100x from here. You know, do I think it could do 10x from here? Easy. Do I think it could do 50x from here? Maybe. You know, 100 would be really hard.
+
+[40:54] I do agree that on a relative basis, there is a high likelihood in a highly challenged then they fight you phase that the king, Bitcoin, kind of outperforms. And I think that this FTX scenario has laid bare just the nonsense that was going on, you know, where people were investing in the equity of business, getting a big pre-mine of tokens.
+
+[41:23] you know, putting a small amount of those tokens, liquid, you know, Sam, they call them Sam coins, right? I mean, he was just perpetuating fraud on massive scale, you know, listing 1% of the coins to pop up the price and then borrowing against it as good collateral. I mean, FTT, the perfect example. There's no there there. It's a total house of cards. And I think that stuff is over. I think the scam coins and the sham coins and the Sam coins, I think those are gone.
+
+[41:53] But there are real projects out there. And look, I don't know if it's Bitcoin, Lightning, L3, L4, and everything's built on Bitcoin. There are a lot of people that believe that. I haven't seen any evidence that that is going to happen yet. More likely, we have a series of L1s and there are bridges between them. And there are a lot of good L1 projects out there. But I can't guarantee which one of those is going to win. So I invest in both.
+
+[42:19] And I think people should too. I think you should have a diversified portfolio. You know, concentration makes you rich. Diversification keeps you rich. Should we avoid the stuff that's going to be squarely in the crosshairs of the SEC? Yep. Because that pressure is going to be relentless, I think, over the next few years. Should we focus our portfolio on a mix of assets that are uncorrelated to one another and have...
+
+[42:47] High probabilities of success? Yeah. So I look at Bitcoin, easy ad. Ethereum, easy ad, right? People say, oh, it's a shit coin. Oh, it's a Ponzi. Well, if you call it a Ponzi, you don't know what a Ponzi is. Is it possible it doesn't work? Is it possible proof of stake is inferior to proof of work? Probably. I believe that. Is it possible that something else could outcompete Ethereum? Sure. But the reality is...
+
+[43:14] DeFi is real. Smart contracts are real. Most of it, most of the good stuff is built on Ethereum. So it's hard for me to say that that's just going to go away. And some of it's going to transfer to other projects. Sure. But I can own those too. So it's funny. I go to Twitter spaces at night just for fun. And I'll go to a Bitcoin space and they'll be like, get out of here, you shit coiner. Dude, I have more Bitcoin than you. Read the sign.
+
+[43:43] And they're like, yeah, but you own Ethereum. You own all these other coins. I'm like, well, yep, I made a lot of money on them. So sue me. Then I'll go to a Ethereum center. Get out of here, you Bitcoin maxi. I'm like, I own more Ethereum than you. And again, I don't mean this in a braggadocious way. I'm like, I'm part of you, right? I'm part of your community. I mean, I have an NFT as my PFP because I believe in the community value of NFTs. We haven't even talked about that.
+
+## [44:00] Collaboration vs Competition
+
+[44:10] You know, I think NFTs are the future of ownership. Everything in the world would be an NFT, digital property, right? So, I don't know. It's just a funny, the tribalism needs to go away. We need to collaborate, not compete against each other. We don't need to drag each other down. It's not a zero-sum world, right? You and I go out with our spouses, and I say to your wife, or, you know, significant other, whatever, you know, you look really nice tonight. My wife hears, I look like shit. That's not what I said. I said they look nice.
+
+[44:40] as a plus there doesn't have to be a minus doesn't have to be zero sum and the world needs to be more positive some we can all help each other and collaborate and and get wealthy together
+
+[44:51] I think that's really a great perspective to have. It doesn't always have to be us against them. A lot of people, I think, take on the mentality that if they don't own a certain altcoin, then it's a scam. If it's going up, it's a scam. Don't worry about it. I don't own it. I'm not going to talk about it. But one of the last topics I wanted to talk about, because we've covered crypto a lot, and I really want to get your opinion on the stock market.
+
+## [45:14] The Stock Market
+
+[45:19] Look, back in August, again, you called pretty well what was going to happen in the fall. And...
+
+[45:26] I think if you look at statistical data, like if you look at historical bear markets, and especially bear markets that include recessions, they can last well over a year, right? So there's a real risk of this stock market, bear market, lasting well into 2023, if history is any indication. What do you think, though? I mean, do you think that this bear market has legs to continue on in the stock market well into 2023? Or do you think it's sort of in its own bottoming process? No, we aren't.
+
+[45:56] are absolutely in a bear market. And I can give you all kinds of chapter and verses as to why that is. The biggest reason is there are no up four or 5% days in bull markets. Zero. None. Doesn't happen. Because a bull market is a market that goes up a little bit most days, but goes down sharply on bad news or perceived bad news.
+
+[46:25] Just like there are no down 4% days in bear markets. They're all in bull markets. Because people have this perception of, oh, some company missed, so let's take everything down. Well, one company missing isn't the market, so we're still in the bull market. The opposite is happening today. We had these big up days last week because, oh, they're going to only raise 50 basis points to 70-75. I'm like, are you kidding me? They're still contracting liquidity. The economy is still awful. Corporate profits are terrible.
+
+[46:53] where he says, oh, but Walmart beat today. Like, are you joking? This is the, you walk up to the high jump bar, you take it off the rack, you put it on the ground, you jump over it, and you call yourself the world high jump champion. If you told me a year ago you were going to make a dollar, you told me six months ago you're going to make 50 cents, you told me last week you're going to make a dime, and you report 11 cents, that's not a beat. That is not a beat. That is a massive miss.
+
+[47:22] But that's what Walmart and everybody else does is they cook the expectations and then they call it a beat. And so what happens in these types of markets, particularly in the first two weeks of November, this is very important. So in 1986, they changed the rules on when mutual funds ended their year. So it used to be the year ended on 1231. No longer.
+
+[47:52] All transactions in a mutual fund, which are now the largest owners of assets, have to be completed by 1031. And so what happens is they puke out everything that hasn't worked because nobody wants to show that they own stuff that went down. So they're just puking it all out in October. And it's usually the first couple weeks of October. And then they window dress in the last week. They buy all the stuff that went up to show that they owned it.
+
+[48:22] You didn't own it. Look at your performance, right? You're down 25%. You didn't own that. So that's why energy rallied and all the stuff that had worked, people were buying it the last week of October. So then what happens is the bad stuff, people are shorted, okay? And as they sell it, it goes down more. But then people, okay, you have to wait 30 days to rebuy or it's called a wash sale and it doesn't work for tax purposes.
+
+[48:51] There are those then that say, oh, first couple weeks in November, I'm going to buy back the worst garbage stuff. So just go through the stock market right now. Stocks that are down 80%, 90%, suddenly are up 20%, 30% off the bottom. Some up 50%, 60%. Why? Because they're rebuying them and there's no liquidity and there's everybody short. So there's a short squeeze. And this happens every single year.
+
+[49:21] And it used to happen the first two weeks of January. It was called the January effect. So again, in the olden days, all the tax off selling happened in December. And then people would buy back the nasty stuff in January. And you get this big run and all the stuff that didn't work. And it would be a rotation. And it was literally called the January effect. Well, now it happens in November. So that's what's happening now. And so we had this big bounce off the bottom. It was like, oh, the bear market's over.
+
+[49:50] Like, show me where corporate profits are rising. Nope. Show me where economic growth is getting better. Show me, I mean, Meta announced the day after, I love this, the day after the election. Really? The day after the election. You wait till the election, you know, it's the jobs president. You wait till the day after and you lay off 11,000 people. Another big company, the day after the election announces, you know, 20,000 layoffs. So layoffs are happening, you know.
+
+[50:20] Companies are failing. Bankruptcies are happening. The FTX thing blows up. I mean, we're talking real economic disruption. Show me signs that things are getting better. And this is very, again, very similar to 2001. After 9-11, you had the big cathartic crash. And then the Fed came out and said, oh, we'll save it. We'll print more money. And we had a little rally into year end, kind of the Santa Claus rally that we always have. And so the year 2001 was only down like 13%, 14%.
+
+[50:49] And we rallied into January and then bang, the bottom fell out and people were like, oh my God, Enron's a fraud. Oh my God, WorldCom's a fraud. Oh my God, no one's making any money. All these tech companies are worthless. And we were down 22% in 22. So again, I'm not predicting that's going to happen because we were already down in the 20s at one point this year. Now, right now, we're saying, well, the Dow might make it back to flat for the year. And that just sets up for a really bad year next year, I think.
+
+## [51:20] Closing Thoughts
+
+[51:20] I was actually looking at the Dow back in like 2000 to 2002. And there were times during the bear market where it actually put in a new local high and then it still went down and put in a new low. So I thought that was really interesting. Bear markets, real bear markets, and I think we're in a real bear market, don't last a few months. They last years. I think we're maybe halfway through, maybe two thirds of the way through. We'll see. Yeah, my general expectation is around the same.
+
+[51:49] I think probably it has legs until maybe the end of next year and then we'll be out of it or something. But we'll see. The dog wants to be on TV here. Oh, yeah. Well, Mark, you know, it's been a pleasure having you here. We've been going for about an hour, so we probably should wrap it up. But hey, pleasure to have you here. Would love to have you on in the future. I think you provide a really great perspective on the space that has, I mean, constantly challenges what I think. And I think it's great. Again, if you guys aren't following Mark on Twitter.
+
+## [52:16] Outro
+
+[52:17] make sure you do so. Link's down in the description below. I'll link all of his stuff down below so you can go follow him. Mark, pleasure to have you here. Look forward to seeing you in the future. No, I appreciate it. You know, one sign of a great investor is you actively seek out people with a different opinion and have dialogue and debate in search of truth. So I applaud that and commend that. Just means you're a great investor. And the second thing, if two people always have the same opinion, one is unnecessary.
+
+[52:46] So it's good to always try to be necessary. So enjoy, enjoy the holidays. Thanks for having me. And we will talk again soon. All right, we will wrap it up there. See you guys. Bye.

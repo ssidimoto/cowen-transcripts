@@ -1,0 +1,101 @@
+---
+video_id: 2tyzFiHfZSA
+title: "Precious Metals: Portfolio Optimization (Gold, Silver, Platinum, and Palladium)"
+date: 2020-06-30
+url: https://www.youtube.com/watch?v=2tyzFiHfZSA
+duration_s: 913
+words: 2726
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 <Untitled Chapter 1>"
+  - "00:25 Introduction"
+  - "01:47 Expected return vs volatility chart (Monte Carlo simulation)"
+  - "10:23 Quadratic programming"
+  - "12:54 Precious Metals (PM) in portfolio?"
+  - "14:25 Premium list"
+---
+
+## [00:00] <Untitled Chapter 1>
+
+[00:00] hey everyone and thanks for jumping back into the precious metal verse today we're going to be talking about optimizing your precious metal portfolio based on modern portfolio theory so if you guys like the content please go ahead and subscribe to the channel give the video a thumbs up and also let me know what you guys think about the content in the comment section below
+
+## [00:25] Introduction
+
+[00:19] and if you want to discuss these charts you can check out my telegram channel as well which you can find in the description below so let's go ahead and jump in so we're going to be looking at four different precious metals in this video and how you can use historical data to potentially optimize your portfolio based on your expected returns and the volatility or the risk
+
+[00:39] So the four metals that we're looking at are gold, silver, platinum, and palladium. And we're going to start with a brute force approach, so Monte Carlo method, to obtain the portfolio with the highest risk-adjusted returns. So this is the Sharpe ratio. And then we're also going to look at the portfolio with the lowest volatility. So maybe you're a little bit more risk-averse than most people, and you would rather...
+
+[01:07] sit on a a portfolio where the where the volatility would be lower but your expected returns would also be lower we're then going to finish the video with um you know using quadratic programming to just solve for the portfolio waves which maximize your risk adjusted returns so we're gonna systematically go through the process so i hope it's informative to you guys um and then you can always leave me a note down in the description or in the comment section below
+
+## [01:47] Expected return vs volatility chart (Monte Carlo simulation)
+
+[01:36] telling me what you want to see in the future you know are there other precious metals we certainly cover a lot of different assets asset classes on the channel um so just let me know what you guys think so to begin with the first thing we're going to look at is we i ran 100 portfolios so i just looked at 100 different portfolios um so there's really no initial pattern emerging here and you can see that what we're looking at is the expected return and this expected return is based on historical data
+
+[02:05] for these four precious metals going back to the 1990s the early 1990s you obviously you could change your expected return to be what you project out for the next decade to be and use that and feed that in and we're probably going to do that in a future video but for this video we're just looking at historical
+
+[02:25] returns and we i even got the daily time frames so we have the daily time frame but it's annualized so you know if you see say 0.06 then for annual this would mean six percent annual versus volatility and this this is what a lot of people would consider to say your risk level now it's color coded by the sharp ratio and the sharp ratio is your expected it's your it's essentially your you know your excess return over your your volatility level
+
+[02:54] and you can see that it goes from around 0.12 to 0.4 which by other asset class standards is not that great but we'll talk about we'll talk a little bit more about that at the end of the video so in terms of 100 portfolios so we just ran 100 different completely random portfolios we plotted the expected return versus the volatility it turns out that the portfolio that maximizes your sharp ratio or your risk adjusted returns is the green star
+
+[03:22] and you can see that for that the portfolio would be weighted around 44 gold 0.6 silver seven and a half percent platinum and 48 palladium now is this important it's not important at all we only ran 100 portfolios when you have four different assets only running 100 different portfolios is essentially nothing and it's meaningless but i just want to get you guys accustomed to the approach
+
+[03:46] If you wanted to minimize your volatility, so you don't want to maximize your Sharper issue, but you'd prefer to minimize your volatility, you could come over into this level over here. And by the way, this red star here, you can see it's as far left on the curve as you can go. And to do this, you'd be looking at around 58% gold, 6% silver, 27% platinum, and 9% palladium.
+
+[04:12] let's run let's run more portfolios because 100 portfolios isn't a whole lot but i just want you kind of you guys to see the the bullet shape develop of the efficient frontier um you know using this modern portfolio theory so running a thousand portfolios you can see that our gold has gone from 43 it found a much better portfolio to maximize the sharp
+
+[04:33] It found 67% gold, 2.2% silver, 1.9% platinum, and 28% palladium would maximize your Sharpe ratio given 1,000 random portfolios. To minimize your volatility, you can see the gold is a lot higher. So it would be 81% gold, 1.5% silver, 16.6% platinum, and 0.6% palladium. This again is with 1,000 portfolios.
+
+[05:01] again you shouldn't dwell on these numbers i'm just showing you how they converge and then we're going to use a little bit of quadratic programming at the end to just solve for the best portfolio but if you if you ran it for say 10 000 portfolios you can see that we're starting to hone in things aren't changing quite as much it would be around 64 gold 0.7 silver 0.3 platinum and 34 palladium
+
+[05:23] and then to minimize your volatility so at the leftmost point on this curve so this would basically be the beginning of the efficient frontier because down here would essentially be the inefficient frontier you wouldn't want to be down here at a portfolio because well for the same risk level you could be all the way up here with a much higher expected return based on historical data so with that said to minimize your volatility given 10 000 random portfolios it found that the portfolio consisting of 72 gold
+
+[05:51] one percent silver 22 platinum and four and a half percent palladium minimized your volatility now the largest amount of cases i ran for this before i just you know went switched over to quadratic programming just to get a nice looking bullet shape here was a hundred thousand portfolios and you can see that the weight isn't really changing you know as much now but it is still changing some so in order to maximize your portfolio here it ended up being around 73 gold
+
+[06:19] and 26 palladium with small portions of silver and platinum and then to minimize your volatility it was mainly just 77 gold and 21 platinum with a little bit of silver and palladium mixed in okay so this covers it for just looking at say a hundred thousand portfolios and going to monte carlo approach now before we get into the quadratic programming portion of the video i wanted to show one more thing what if
+
+[06:46] you wanted to or a couple more things what if you just wanted to you don't care about the sharp ratio you don't care about the minimum volatility ratio all you care about is you want to look at your expected returns of the past so or look at annualized returns historically and then use that to project what would be
+
+[07:04] you know essentially this data point way up here that maximizes your expected returns you don't even care that it gives you a volatility level of 30 which would mean by the way if your expected return is eight percent and your volatility is say 30 then to a 68 confidence level so one standard deviation your expected return would be eight percent plus or minus 30 which means you could easily see a negative return you know an expected annual return does not mean you have to see
+
+[07:33] eight percent it just means that within one standard deviation your expected return would be say eight percent plus or minus thirty percent which is a lot higher than say your expected return being say six percent plus or minus seventeen percent if that makes sense for the lowest volatility level so for the highest expected return based off the hundred thousand portfolios that i ran it turns out that it would have been um five and a half percent
+
+[07:58] gold 2.4 silver 91 92 platinum and 0.3 palladium so this would be to maximize your expected return based on historical data you know since the 1990s now
+
+[08:13] With all that said, let's get into the other part before the quadratic programming of looking at what if you don't care, again, about the startup ratio, you don't care about minimizing your volatility, you just have a certain risk level you're okay with and you apply this across various asset classes. If your volatility that you're okay with is 20%,
+
+[08:37] then you're you're in order to go to 20 if you went up to the efficient frontier so this curve up here then maximizing your expected return for a risk level of 20 your weights would have been around 44 gold and 50 55 palladium with a little bit of silver and platinum this would have given you an expected return of 7.2 okay and i should note that i gave this a little bit of tolerance so each percent here said 20
+
+[09:06] it's plus or minus 1%. And then 25% is also plus or minus 1%. So it could be down to 23% or 24% and could be as high as 26%. So a 20% volatility would correspond to one of the data points right here, giving you an expected return of around 7.2%. And these would have been the weights. If you had a little bit higher of a risk appetite, then maybe your risk level is 25%. And you came up here, you...
+
+[09:35] found the portfolio that gave you an expected return of 7.9 so way up here that portfolio would have consisted of 21 gold and 25 palladium and that's just a random portfolio i mean that was what maximized it at that level there's obviously other portfolios around that level that would have you know had very it could have had very different weights
+
+[09:58] and then finally to to get the highest expected return um at a volatility level of 30 percent then it would have looked like uh basically hardly anything in most of the assets and then most of it um 94 in palladium so i hope that makes sense uh at least in terms of these fork for fork uh precious metals this is what the data suggests now what if we just switch over to quadratic programming
+
+## [10:23] Quadratic programming
+
+[10:25] you know we map out our efficient frontier and we find the best sharp ratio well to find the best risk adjusted returns based off historical data for the last few decades it turns out that your portfolio would identically consist of 73.3 gold 26.7 palladium and 0 silver and 0 platinum so essentially what it's doing is it's saying you know what
+
+[10:49] To maximize the Sharpe ratio, you really don't want any silver. You really don't want any platinum. You just want gold or palladium. Now, I know this doesn't necessarily please everyone. I get that there's a lot of people that think, especially, you know, silver is very undervalued. And for all I know, it could be undervalued. I'm just going off historical data since the 1990s. If I were to change the data to maybe go to, you know, start at some other time frame, then...
+
+[11:15] maybe we get slightly different results um and maybe in a future video we'll we'll go through okay these would be the results if you were looking at say different time frames um but for the purposes of this video i just what i did was i just went as far back
+
+[11:30] that i could find reliable data for for each asset so of course i could find gold back a lot further some of the other coins you know some of the other currents or the precious metals i could find back further but in order to find daily data for all four of them the best i could do in about 30 minutes of searching was the 1990s and this is daily data okay so in order you know again the best one in terms of quadratic programming would be around 73 gold and 27 palladium
+
+[11:59] in future videos we'll also again talk about different time frames we'll also talk about putting in maybe you know a projected return and using that as our expected return and you know that would obviously take a lot of you know additional research into you know into each uh precious metal to identify you know what do we think an expected return could be over the next five to ten years so if you guys like the content please go ahead and subscribe to the channel i historically have spoken mostly about cryptocurrency
+
+[12:28] But it turns out I find applying these methods to other asset classes are very useful. And we can systematically go through each asset class and apply similar types of analysis. So we're going to continue to build this out. I would encourage you to subscribe to the channel, give the video a thumbs up, share it with a few other people if you think it was worthwhile. And then also the last thing I wanted to talk about was...
+
+## [12:54] Precious Metals (PM) in portfolio?
+
+[12:57] If the Sharpe ratio is so low, is there a reason to include precious metals in your portfolio? For instance, with cryptocurrency, we found that the Sharpe ratio, given data from 2015, is around one. And with traditional markets too, you know, it tends to be around one. I mean, it can obviously fluctuate around that level, but around one is a decent Sharpe ratio. So with the Sharpe ratio of precious metals being so low, given historical data going back a few decades,
+
+[13:26] is this something you would want to include in your portfolio and in order to assess that we'd have to you know put put in you know these precious metals into a portfolio consisting of index funds consisting of other asset classes and while it might you might think well why would it why would precious metals um be included in something if the sharp ratio is so low you have to remember that including assets that are uncorrelated to each other
+
+[13:54] can help you know if you're if you're including say gold and the covariance between gold and another asset you hold is low then when you're when you're calculating your covariance matrix and solving for um you know solving for your you know your your risk adjusted returns having uncorrelated assets is is useful because it overall would reduce your volatility which reduces your subsequent risk so
+
+## [14:25] Premium list
+
+[14:16] that's not to say you know one way or another yet we're gonna we're gonna dive into it if you want to make sure you see these videos in the future be sure to subscribe to the channel if you like the content a lot and you want access to some premium content i do have my own website it's actually intothecryptoverse.com because i did launch this channel primarily looking at cryptocurrency so go check that out into the cryptoverse.com and you'll get access to premium videos premium newsletters
+
+[14:44] dating back um a little while and also access to a google sheets dashboard where i have you know um regression analysis on like you know things like the total cryptocurrency market cap we also have stuff on tesla we're going to be putting more stuff on precious metals so check it out um would love to have you guys join if you sign up uh you can you know it's just a monthly subscription so if you if you sign up i'll see you in your inbox soon otherwise please subscribe to the channel and i will see you guys next time

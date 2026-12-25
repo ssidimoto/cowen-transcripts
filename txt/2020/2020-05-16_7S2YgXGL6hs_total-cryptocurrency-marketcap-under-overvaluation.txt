@@ -1,0 +1,90 @@
+---
+video_id: 7S2YgXGL6hs
+title: "Total Cryptocurrency Marketcap Under/Overvaluation"
+date: 2020-05-16
+url: https://www.youtube.com/watch?v=7S2YgXGL6hs
+duration_s: 781
+words: 2468
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:40 Chart"
+  - "04:40 UnderOver Valuation"
+  - "05:30 Total Marketcap"
+  - "06:25 Cryptoversecom"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about the total market cap of the entire cryptocurrency asset class and we're going to be looking at its fair valuation using logarithmic regression so if you guys like this content go ahead and subscribe to the channel turn your notifications on come join the discussion in the telegram channel which you can find a link to in the description below and also we'll see it's up here in the upper right hand corner of your screen and if you want access to the premium list
+
+## [00:40] Chart
+
+[00:29] then check out the website here, intothecryptoverse.com. This will give you weekly insights into, you know, various metrics like logarithmic regression, risk analysis, etc. So let's go ahead and jump in. So we've talked about this chart before. And essentially, the idea is to look at, say, a, you know, quote unquote, fair valuation of the total cryptocurrency market cap. Now, for the first few years, it's just taking Bitcoin's market cap. And the reason is because, you know,
+
+[00:58] Originally, there were no other coins that existed. And then you slowly had coins come into the space. And from that point on, we're taking into account the total cryptocurrency market cap. You can see, for instance, the market cap reached almost a trillion. It was over 800 billion during the peak of the last market cycle. So this is what we're going to be looking at in this video. So what I've provided here...
+
+[01:24] is the red line is our fair valuation so it helps you to identify when the market cap as a whole of all of the cryptocurrencies out there is undervalued or overvalued you can see that i've also provided these dashed green lines to help further identify the bottom and then the top so essentially if you see the if you see the total cryptocurrency market cap coming above this green line
+
+[01:53] like you see it here, here, here, and here, then it probably means that we're in the final days before a legendary crash. And this is just to help you stay aware of what's going on and help you identify when you might want to start taking profits if you have not already. Now, this is not financial advice. This is just using these mathematical models to try to make some sense of this very volatile market.
+
+[02:21] when we're near the green band on the bottom then historically it's a really good time to be buying so between the green and the red
+
+[02:29] when we're in this region, then you have to be a little bit more cautious because at this point, it's more of, say, a shorter-term speculative gamble than it would be an actual, say, long-term investment. It would have been akin to purchasing Bitcoin in the summer of 2019 at around $13,000 to $14,000 as opposed to just purchasing it when it was near the 200-week moving average at, say, $3,100 back in December of 2018.
+
+[02:57] So by looking at charts like this, it helps you reduce the noise in the market. You don't care about daily emotions. You don't care about anything like this. You just look, okay, where are we in the grand scheme of things? I'm going to allocate some time to look into cryptocurrency today. Let's see where the charts have us.
+
+[03:16] and then you know i'm going to look at it i'm going to plan accordingly and then i'm going to continue on about my life and not checking cryptocurrency prices every five minutes so this is generally not healthy and again the purpose of this channel is not day trading it's more so for the people who you know are just looking to time those longer term momentum shifts into the market so you can see during the last market cycle we spent a significant amount of time between the fair valuation line and then our you know our
+
+[03:43] definitive undervaluation line, so between these regions. In our current market cycle, we've only really just begun this phase. You can see we dipped below it in 2018, but now we've really come into it. And we're going to be looking, what I suspect to happen would be for us to continue along this path for at least another 12 months or so. Now, obviously, I would not have predicted the market cap coming back up to
+
+[04:11] uh you know this point over here back in in the summer of 2019 uh i don't think many people actually predicted that um but what what's important again is not what the market cap does or what the price does of any individual asset it's how you react to it um so what i think i could be wrong what i think is going to happen is that we're going to you know continue in this slight uptrend channel for the next 12 to 18 months so if
+
+## [04:40] UnderOver Valuation
+
+[04:39] you know if i also i just wanted to quickly show how you can look at these under and under and over valuations if you look historically speaking the undervaluation typically comes to around say 30 to 40 percent so meaning about around negative 60 to negative 70 percent say undervalued or so uh so this historically is the best time to buy and you can even see during our last crash down to around uh 3 800 but on the daily time frame which is what this would have captured
+
+[05:08] around 5500 for bitcoin or say the total cryptocurrency market cap accordingly you can see we were right around that region so this helps you again identify these these times to get into the market we're still below the the fair valuation line so once we get up to a hundred percent then this means looking at say our fair value we would be you know currently at that fair valuation now currently the total cryptocurrency market cap
+
+## [05:30] Total Marketcap
+
+[05:34] at the time of this video, is around 265 billion. The trend line, the fair valuation, says that it should be at 407 billion.
+
+[05:45] Now, this means that we're, you know, undervalued by about 35% or so. I don't, again, I don't anticipate us shooting back up to the center line in the immediate future, but you never know what's going to happen. And that's why I say you always need to have a plan if and when that does happen, because you don't want to just sit in the cryptocurrency market for 10 years and watch, say, like 20 or 30x gains just disappear. This is not what you want to do. You want to have a plan.
+
+[06:11] look at these types of charts to identify under an overvaluation. And I actually do have this chart in a Google Sheets document for those people who want to follow along. And just to show you, if you want to, you can sign up at intothecryptoverse.com. You'll get access to the premium list.
+
+## [06:25] Cryptoversecom
+
+[06:31] It gives you access to a weekly report. And again, it's not just some soft report where I show my feelings. It's just hard numbers. I talk through what I think they mean. We look at risk metric. We look at logarithmic regression. We look at traditional markets sometimes. Check this out. If you want a discount, you can pay with crypto for 6 or 12 months and you'll get either like 5 or 10% off. So check out that, intothecryptoverse.com. Again, we're capping one of the perks.
+
+[07:00] right now is a private telegram group and currently we have around 226 people in the group we're capping it at 250 so once we get to 250 then we're not adding you know we're going to close it down to new members maybe i'll have like say a waiting list in case there's any form of attrition which i imagine there would be over the macro scale but you know you're it's going to be a lot harder to get into the group so if you really want to get into the group and be part of the community
+
+[07:27] for the duration of say the the next market cycle which will like us take us out to 2023 or 2024 then make sure you go ahead and check this out because again this perk will be disappearing once we get to 250 members and again right now we're at around 226. so just keep that in the back of your mind you can obviously sign up for the reports and the premium videos that come out once a week anytime but access to the premium telegram group the private group will be disappearing
+
+[07:53] um so let me go ahead and continue on here because i want to reiterate a few different things uh again you know this is more or less what i think is going to happen we're probably just going to continue to move sideways for an extended period of time and then ultimately breaking out above our previous all-time high in terms of the total cryptocurrency market cap sometime in late 2021 or early 2022 which would
+
+[08:16] also correspond to Bitcoin hopefully getting to $20,000. We've said many times that 2019, 2020, and likely the first half of 2021 are probably going to be the best accumulation years for Bitcoin moving forward. Now, again, don't discount the chance that Bitcoin could go to $20,000 at any time, but at least use this information to know what is the likely scenario to play out if we continue to repeat, say, past market cycles. So I imagine this would take us out to
+
+[08:44] you know 2023 sometime in that time frame peaking at just over say 10 trillion dollars in market cap and you know sometimes people will say well what about could it be seven or eight trillion or what could it you know what about 15 trillion and my response again is what's a few trillion among friends here we're you know we're talking about in general where do we think it's going to be and if bitcoin gets to around 100 140 000 you know we're looking at a market cap of bitcoin
+
+[09:11] uh maybe between say two and two and three trillion somewhere in that range which would mean that the rest of the altcoin market would would probably make up around around seven you know six trillion seven trillion or so but this would be at the peak and then again a lot of those coins will lose value with respect to bitcoin and then we'll likely repeat the whole the whole cycle again but with a much more extended market cycle for the next run so one of the things i wanted to show you just to help
+
+[09:39] you know some people like these different visualizations is to just kind of draw like a right angle that shows you basically the the amount we went up from the bottom and then the time it took to get there and you can and you can see as i as i march through this that the you know the the move up and then the time to get there
+
+[09:56] uh so the move up becomes less and then the time to get there becomes longer so going through say each market cycle this is more or less what i would expect so again this is not you know this channel isn't it's not a game of scalping it's not a game of day trading it's nothing like that if you if you want that there are plenty of channels out there that exist plenty of them and and that's not what the focus of this channel is it's more so for looking at the markets from the macro scale
+
+[10:23] timing our investments, not financial advice, but timing our investments so that we can take advantage of a longer term shift in the momentum of Bitcoin and other cryptocurrencies. Now, remember, the majority of my portfolio right now is Bitcoin. It has been, it is now, and it always will be. So Bitcoin is the market mover in 2023.
+
+[10:48] if bitcoin does go to six figures and you know 90 of the altcoins that you thought were going to return to their all-time highs never do you know a lot of your friends and family might think oh man you must have done so well because you got into cryptocurrency in 2019 or something like that and you know deep down you'll just be thinking i've only hadn't put all this money into into just all these random coins so again there are going to be some coins that probably outperform bitcoin but there's a there's a huge risk associated with it and
+
+[11:17] For every dollar you're not putting into Bitcoin, obviously there's an opportunity cost by putting it into a different coin. And it's not that other coins won't do well, but the way I see it is I don't want to miss the move that Bitcoin has.
+
+[11:31] and and typically you know i think when bitcoin makes a run at twenty thousand dollars and when bitcoin makes a run at a hundred thousand dollars the rest of the market's gonna sit still and watch what happens just kind of like in our current move a lot of a lot of coins have more or less sat still as bitcoin has gone from you know 3800 up to uh around ten thousand dollars in just a couple months now obviously some coins have outperformed bitcoin but for the most part bitcoin has
+
+[11:56] has been one of the leaders there. If you just look at, say, your ROI from March 13th through today. So I hope you guys like the channel. I would also appreciate it. We are, you know, we're nearing 20,000 members. We currently have around 19,300. So why don't we show Bitcoin how it's done? Why don't we show Bitcoin how to break through that 20,000 resistance? Hopefully we won't then retrace back down to...
+
+[12:25] 3,100 subscribers. Let's show Bitcoin how it's done and let's break through $20,000 and continue on moving up and then spread the word. If you guys think your friends would like this type of analysis on the cryptocurrency markets where we actually use math and look at it from a different perspective than you'll find somewhere else, then please share the video and leave a comment down below of what you think.
+
+[12:48] again subscribe to the premium list if you want to join that and the private telegram group which will be capped at 250 so we have around 24 slots left so thanks for tuning in i will see you guys next time bye

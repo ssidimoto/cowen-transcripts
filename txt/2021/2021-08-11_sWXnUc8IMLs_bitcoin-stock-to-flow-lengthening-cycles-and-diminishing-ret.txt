@@ -1,0 +1,556 @@
+---
+video_id: sWXnUc8IMLs
+title: "Bitcoin: Stock-To-Flow, Lengthening Cycles, and Diminishing Returns (A Discussion with PlanB)"
+date: 2021-08-11
+url: https://www.youtube.com/watch?v=sWXnUc8IMLs
+duration_s: 5483
+words: 14519
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:00 Who is PlanB? What is Stock-To-Flow(S2F)?"
+  - "03:48 S2F Formula/Ratio for Bitcoin"
+  - "05:05 The S2F Chart/Model"
+  - "07:00 S2F Across Assets"
+  - "07:45 The Basic Thesis"
+  - "08:53 The Implication"
+  - "10:18 Beyond the S2F of $100T"
+  - "11:40 S2F as a Function of Time/Blocks"
+  - "12:50 S2F vs. Lengthening Cycles Theory(LCT)"
+  - "14:30 The S2FX Model"
+  - "14:50 Tops, Bottoms and Averages"
+  - "17:45 PlanB S2F Predictions"
+  - "21:00 Where’s the Top? Where’s the Bottom?"
+  - "23:23 “$100K by Christmas & $500K in 2022”"
+  - "24:15 Dubious Speculation"
+  - "25:00 Bitcoin During the Genesis of S2F"
+  - "27:00 Lengthening Cycles & Diminishing Returns"
+  - "28:25 As Measured from the Halving"
+  - "31:00 As Measured from the Cycle Bottom"
+  - "34:00 Cautious in the $100K to $200K Range"
+  - "36:10 The Misconception Between LCT and a Super Cycle"
+  - "37:10 S2F and Logarithmic Regression"
+  - "38:56 HODLers Take Note!"
+  - "40:00 S2F vs. LCT & DRT Take Two"
+  - "44:40 Diminishing Returns Formula"
+  - "45:50 3 Data Points (Red Line) vs. 1000s of Data Points (Green Line)"
+  - "47:30 Two Theories Converge"
+  - "50:00 10X From Here (?)"
+  - "50:50 The Beauty of Mathematics"
+  - "51:55 Similarities to Previous Cycles"
+  - "54:45 “Lines, Peaks & Bottoms are Outliers”"
+  - "55:55 Reasons Why PlanB moved from Logarithmic Regression to S2F & S2FX"
+  - "1:05:24 Extrapolation vs. Interpolation"
+  - "1:06:20 All Models are Wrong but Some are Useful"
+  - "1:08:55 S2F After Halvings"
+  - "1:10:40 Could the Last Cycle be an Outlier?"
+  - "1:12:35 S2F Meets DRT… “Time Will Tell”"
+  - "1:14:44 My Short-Term Views"
+  - "1:17:11 Dubious Speculation Take Two"
+  - "1:18:55 Lengthening Cycles & Diminishing Returns are Not Mutually Exclusive"
+  - "1:20:27 Overlapping Views… $64K was NOT the Peak"
+  - "1:22:20 Tops, Bottoms, Averages and Wiggle Room"
+  - "1:25:30 The Next 6 to 18 Months will be Interesting & Helpful"
+  - "1:26:38 The Region that Will Distinguish the Models"
+  - "1:28:00 The Bitcoin Daily S2F & Price Chart"
+  - "1:29:00 No Super Cycle Take Two"
+  - "1:29:55 Bouncing Back and a Six Figure Bitcoin"
+  - "1:30:20 Final Thoughts Outro"
+---
+
+## [00:00] Intro
+
+[00:00] Hey, everyone, and thanks for jumping back into the cryptoverse. Today, we're doing a collaboration with Plan B, the author of the very popular stock-to-flow model. He's agreed to come on the show. We're going to basically just discuss a lot of the similarities and differences between the stock-to-flow model, the stock-to-flow cross-asset model, and lengthening cycles. Plan B, it's a pleasure to have you on the show. I'm looking forward to our discussion.
+
+[00:30] Yeah, Ben, thanks for having me. I've been looking forward to this as well. And it's a very interesting and important topic. Yeah, it is. And I think, you know, most people in crypto, unless they're living under a rock, have heard of the stock to flow model. I know you published it in 2019. And so far, it's doing incredibly well. Could you give a brief?
+
+## [01:00] Who is PlanB? What is Stock-To-Flow(S2F)?
+
+[00:55] summary on what it is and how you came to use this model. Sure. And I will give a little bit of my background as well. So I'm from the traditional finance world. I worked 25 years in traditional finance. I started my career at the trading floor. That was foreign exchange trading. And then I moved on to managing bank balance sheets and insurance balance sheets and pension balance sheets.
+
+[01:26] And those were big balance sheets of around $100 billion. So we did that with the team. And I had a lot of contacts and business with investment banks, but also with central banks. And from there, I saw, of course, that not everything is well in the traditional world with negative interest rates and quantitative easing.
+
+[01:52] So I was looking for assets like everybody does that still have a yield. And Bitcoin was one of the things that popped onto my screen in 2013. And the one thing that I missed in that world at that moment was a model for valuation. So we have in institutional finance always models to...
+
+[02:19] value everything from equities to bonds to derivatives, whatever. But a bit like gold, there was no valuation for Bitcoin. And that's, of course, also because there is no cash flow associated to Bitcoin, no yield, no interest rates. So what I did was took an idea from the commodities world that I knew, the gold world especially.
+
+[02:48] that I later also found in Safedine's book, The Bitcoin Standard, and that is the idea of stock-to-flow. Stock-to-flow is a measure of scarcity, and it's used to compare markets, for example, gold, silver, palladium, platinum markets. So I thought, well, Safedine already did that.
+
+[03:14] You put Bitcoin next to all those markets and compare those commodities basically in stock-to-flow terms. Stock-to-flow is the stock of something is the reserves that are above ground. So for gold, for example, that would be 200,000 tons. And then you divide that by the annual production of gold, which is around 3,000 tons.
+
+## [03:48] S2F Formula/Ratio for Bitcoin
+
+[03:42] And stock to flow for gold of, well, a little above 60. And you can do the same with Bitcoin. There's, I think, 18 and a half million Bitcoins at the moment. That's the stock. You divide that by the number of Bitcoins that are produced every year. And I don't know that by hand, but it's, well, 365 days.
+
+[04:09] times 24 hours, times six blocks, times 6.25 Bitcoins. And then you divide the two, you get a number close to 55, 56 as the stock to flow ratio of Bitcoin. Well, my idea was to use that stock to flow ratio as an input, as a...
+
+[04:37] variable to explain the price or the market value of Bitcoin. So what I did was make a time series with the last eight years at the time with stock to flow as the X variable and the price of Bitcoin as the Y variable. And then, well, just fit a straight line through the data cloud.
+
+## [05:05] The S2F Chart/Model
+
+[05:07] The chart we're looking at right now shows that line. So you have scarcity, that stock to flow on the x-axis. It goes from 1 to 100. And then you have the market value of Bitcoin on the y-axis. And it goes from 100,000 to around, what is it now? Well, a little under a trillion.
+
+[05:36] And then you see the prices, the monthly close prices of Bitcoin. Those are the dots, the colored dots. And you can see that they grow in stock to flow. It gets scarcer and scarcer. And it grows in market value as well. And I should say it's a little detail, but both stock to flow and the value are in a logarithmic scale. And that's important, especially for value. Because as you can see,
+
+[06:06] looking at values over nine orders of magnitude. So if we don't do a logarithmic value, you would not see any values, say, below 10 billion that would all fade away into a straight line. So it's very important to look at logarithmic scale if you're looking at data that has a range of so many orders of magnitude.
+
+[06:35] And so this model looks at, it's a linear regression basically through the historical data points of scarcity, stock to flow and value. And that was, yeah, well, that's a very simple thing, but that's the stock to flow model. And I later extended that into the stock to flow X, the cross asset model. And that's also in this chart because
+
+## [07:00] S2F Across Assets
+
+[07:03] You can see the bigger dots in the upper right corner, and that's the silver market, the diamond market, the gold market, and all the way up right, the red dot is the real estate market. And what's very interesting is that if you look at not only Bitcoin through time, which is a time series model, we'll talk about that later, but also if you compare,
+
+## [07:45] The Basic Thesis
+
+[07:33] assets across each other, it falls into that same line, roughly. So, yeah, so the basis, the basic thesis for the stock to flow model is that when Bitcoin's scarcity or stock to flow jumped last halving from 25 to 50 or about 50, it gets to the same
+
+[08:03] order of magnitude stock to flow as gold. And the model then says, well, yeah, then value should also grow towards that same market value as gold, which is 10 trillion at the moment, around 10 trillion. And it was around 10 trillion the last 20 years, which are all the purple dots into that big yellow blob.
+
+[08:31] Yeah, so that's the hypothesis. It's just a hypothesis. And we're tracking that hypothesis now for two years out of sample. So after the data, after the model was made, and it's been a spectacular journey. Yeah, to say the least. Yeah, I mean, so far, it seems like things are holding up. And I guess the implication behind this model is it, and I...
+
+## [08:53] The Implication
+
+[08:57] Correct me if I'm wrong, but once if we, you know, assuming Bitcoin gets to 100 trillion market cap, by the way, that reminds me, if you don't follow Plan B on Twitter, go follow him, 100 trillion USD, we'll link it in the description below. But when we get to 100 trillion, would you say that, would you still use the stock to flow model for Bitcoin after it reaches that milestone? Yeah, that's a great question because, well, I get that question a lot.
+
+[09:25] it's the infinity thing, right? Stock to flow goes to infinity and then value should go to infinity as well. It goes to crazy numbers. But I think that indeed, as you say, we can use this model as it is with the dollar as a denominator for value. We can use it until we reach the value and the stock to flow of,
+
+[09:55] of real estate and that's the red dot on the on the upper right and yeah um because we can we can interpolate between all the assets that we know so so uh silver diamonds we're beyond those now gold is next and real estate is next so but if we if we go beyond that that stock to flow of a hundred
+
+## [10:18] Beyond the S2F of $100T
+
+[10:22] of real estate and the value of that real estate market of 100 trillion, there is no data anymore. So we're going to extrapolate then and then things become really difficult. Very dubious extrapolating. Yeah, I've learned at school that that's always uncertain. So we might do another halving after that, but I want to be conservative.
+
+[10:51] Yeah, well, 100 trillion dollars is a number I like. Yeah. Yeah, I have a question for you. So, you know, both lengthening cycles and or I should say both logarithmic regression and the stock to flow model are they're both linear regression models. It's just a matter of what your coefficient is, right? Whether you're using time or you're using the stock to flow ratio or coefficient.
+
+[11:19] i know it's not you know it might not be directly related to time but i mean since the stock to flow uh since the stock to flow value is dependent on right the supply of a bitcoin and then the supply of bitcoin is sort of on a i mean it's on a this by block right but it's sort of based on on time as well it you know maybe maybe not implicitly um would you say that there is that it sort of takes into it like it's a function of time or a function of blocks i should say
+
+## [11:40] S2F as a Function of Time/Blocks
+
+[11:47] Yeah, I think it's very similar. So if you look at this chart, for example, it has stock to flow as the input variable. But if you would change that for time, however you measure it, and we talk about it later probably. But if, for example, you put the months or the days after Bitcoin was introduced in there, you basically have this logarithmic time regression model.
+
+[12:17] the diminishing returns or the lengthening cycles view. But yeah, so the models are very similar in a way. There's some differences as well. But I think that's also where we ended our Twitter discussion. I thought it would be a good idea to jump on a call and discuss this. Because yeah, they are very similar. And it's probably...
+
+## [12:50] S2F vs. Lengthening Cycles Theory(LCT)
+
+[12:47] good to look at the small differences and get our definitions right. So what exactly are we talking about? And then we probably see that we're not that far from each other. Right. And the more we look at the models, I feel like we realize there's more similarities in them than there are differences. Of course, I think if we look at the model, I guess the one question that, or I guess one thing that could distinguish them
+
+[13:16] is the lengthening cycle model, I guess, would project that the market cycle peak of this cycle should be not in 2021. And so if it occurs in 2021, then it certainly would call into account lengthening cycles. Now, I guess the stock-to-flow model would still... So this is, I guess, a question that I'm sure everyone wants to know the answer to. Does the stock-to-flow model...
+
+[13:45] allow for a market cycle peak this cycle beyond 2021 yes it does okay and can you explain could you explain like what like what you what what you could envision there uh you know how you could see that playing out what do you think for say like the rest of this year and and what what that would look like in terms of the stock to flow model yeah yeah i can and it's it's uh i think one of the
+
+[14:13] main topics of our discussion. We'll get back to it later. And maybe it's best to have the Stop-to-Flow X model, so the other black background, yeah, that one, for explaining it. So one of the major differences between the lengthening cycle, diminishing returns view, and I should say,
+
+## [14:30] The S2FX Model
+
+## [14:50] Tops, Bottoms and Averages
+
+[14:43] in my view, the entire technical analysis view of the world and the stock-to-flow model, stock-to-flow X model, is that the stock-to-flow X model is not at all interested or focused on peaks and bottoms. So it's a statistical view and it's looking at averages. It's looking at
+
+[15:13] is what I called them in the Stock to Flow X article. So it's average levels. And you see those levels here in the thick white line. Those are four-year, approximately, four-year averages that I'm trying to predict. And the reason that I don't, you know, the all-time highs are interesting, of course, but I don't care at all.
+
+[15:42] how high the all-time high will be, where it will be. And that's, I guess, and same for the bottom of the next bear market, if there is a bear market. And I guess the context of that is that there is a big difference between technical analysis and quant investors in institutional...
+
+[16:10] investment companies like me. So, for example, look at the top, the top of 2017. That was a maybe one day event. And one day is not enough for a big investor to offload, to sell all his stuff. I think even a week would not be enough to...
+
+[16:36] to sell your stuff without moving prices in stealth mode and and and that's more true for for the the bottoms the bottoms are like most most of them are liquidation events those are maybe one minute events where all the long uh the the leverage longs are are sorry the leverage shorts in this in this case are killed and um
+
+[17:02] I'm sorry. The leverage longs are killed, of course. So they're all liquidated. That's a spike, maybe one minute, maybe an hour, but then it shoots up. But that will define the bottom. So for me, it doesn't make that much sense to use all the tops or all the bottoms as the inputs for a model. And I see that a lot on Twitter there.
+
+[17:28] So you draw a straight line, for example, between the top of 2013 and 2017, and then you expect the next top to be on that same line. And that's not my view of the world. I'm much more interested in what that average price level will be after, in this case, the halving. And that's what I...
+
+## [17:45] PlanB S2F Predictions
+
+[17:58] predict with the stock-to-flow model, which predicts an average of $100,000, and the stock-to-flow X model, which predicts an average of $288,000. Yeah, because if you look at this model, and I mean, as you said, this model that you're showing here is not at all concerned with where the peak is. It is more interested in what's the average, where is the actual price of Bitcoin?
+
+[18:27] actually spending most of its time and and like right and during this last cycle so you you know we spent a ton of our time over here and you know we went above it by a few thousand dollars we went below it by a few thousand dollars but right what's a few thousand dollars among friends we don't really care about that you're basically have the line right through essentially what the average price was not the peak um and so when you look at this model it certainly seems from my perspective that it you know it would allow for a a
+
+[18:56] somewhat linked in cycle but again that's not specifically what this model is concerned with it's more concerned with just getting the average price correct is that is that correct yeah absolutely absolutely and there's a lot of misunderstanding uh on twitter about it and maybe i'm not clear about it so i'm very happy i can give that clarity right yeah i think this is a great a great way to clarify because i've i've seen this chart many many times and i've spoken to you and i'm i look at it and i'm saying you know
+
+[19:21] We could have both. I mean, you know, this model could be very, very accurate and still sort of lead to more debates about, you know, which one do people think. But I mean, you know, I feel like they're actually very, very similar the more, you know, the more we look at them. Oh, absolutely. And it's always a bit funny when people say the model is so accurate because, in fact, the model is...
+
+[19:49] It's not very accurate, right? It's maybe unusable as well for day trading or even monthly trading. It's a very long-term model. And I always say I'd rather be roughly right than exactly wrong. I'd rather have that level, that price level that was around $7,000 in the last cycle, in the last phase. I'd rather have that next level roughly right.
+
+[20:18] And to clarify it a little bit more, so we're looking at the Stock-to-Flow X model now. So if we go one chart back to the Stock-to-Flow model, yeah, that's the one. That shows the famous or infamous, I don't know, 100,000 level. Yeah. And it's funny because where that comes from, it's from a discussion with Dave, the wave. Okay. Because, yeah.
+
+## [21:00] Where’s the Top? Where’s the Bottom?
+
+[20:47] I don't know why, but talking about levels is always difficult in a technical analysis context. So if you have technical analysis people in the discussion, they always want to know where is the top, where is the bottom, et cetera. And I don't know. I don't know. But there's something I want to know. So the question that Dave asked me is, well, when is the model invalidated and when is my model invalidated?
+
+[21:17] the lengthening cycle theory. And so I said, well, yeah, I'm talking levels, $100,000 level. But that means that the peak will be higher than that, right? It will be, to be on average, $100,000. The peak can be, if we look at 2017 or 13, it can be. And the errors, that's the white dots below, it can be 3x or even 10x above that level.
+
+[21:45] So I wouldn't be surprised at all if the all-time high, the peak would be $3,000. So 3X, the $100,000 number, $300,000. And yeah, and the same with Stock-to-Flow X. So the 288 is an average. So yeah, it wouldn't be strange at all to have a $500 peak in this Stock-to-Flow X model.
+
+[22:13] To get at an average of $100,000 in this cycle, so in the four years after the halving, it should cross the $100,000 level somewhere. It has to. Otherwise, I mean, because at some point we would expect the price to have months where it goes down and whatnot. So if you want to get an average price of $100K, we've got to go above $100K. Yeah, so I sort of guesstimated that it would be one and a half years after the halving, so that would be Christmas.
+
+[22:43] 2021, easy to remember. And that's where the 100,000 number comes from. But basically, I will be averaging all those four years to look at if the model is invalidated or still useful. And not exactly at the December. But it's a nice target because it differs a lot from...
+
+## [23:23] “$100K by Christmas & $500K in 2022”
+
+[23:12] I guess, from the lengthening cycle and diminishing return view. Maybe to add one more point, I wouldn't be surprised to see 100,000 before Christmas this year and then an extension of that bull market towards 288 and maybe 500,000 in 2022. So to answer your question specifically, yeah, so the peak could be.
+
+[23:42] well after December 2021. So you would probably say that, you know, like a 300k Bitcoin is unlikely to happen in 2021, but a 100k Bitcoin is still very much doable in 2021. Would that be an accurate assessment? Yes, that's what I feel would be right. But my model, you know, my model, of course, says nothing about that.
+
+## [24:15] Dubious Speculation
+
+[24:10] Right. Yeah. And that's I feel like that's what and I see that, too, with models all the time. You know, like we have our model and then we sort of give our projections, our understanding of how we think we're going to get there. But if it gets there a slightly different way, I don't feel like it necessarily invalidates the model. It just, you know, it means that our our dubious speculation on exactly how it got to those levels could be could be slightly off. I mean, so far, if you look at this model, I mean, we've basically we were tracking it pretty closely up until the summer.
+
+[24:40] And we've only just now, you know, fallen a little bit below it. But I mean, looking at other cycles, I mean, this is not really that uncommon. It's not like you expect it to be exactly on the line for the entirety of the cycle. There's going to be some deviations from it, right? I mean, yeah. Yeah, and I always like looking at March 2019 when I made the model. So that's in that green area.
+
+## [25:00] Bitcoin During the Genesis of S2F
+
+[25:06] In the beginning of 2009, that's very similar to where, so that's well below the model's price prediction and quite similar to where we are now. And deviations were huge at the time. And it's very interesting because we, at that time, I know it very well still, we crashed from 20,000 top to, well, below 4,000. It was between 3,000, 4,000 when I made the model.
+
+[25:35] Most people, like 80%, 90% of the analysts were predicting prices below $1,000. And then I came up with this stock-to-flow model. No, no, no, no, no. It will go to $55,000. At the time, it was $55,000, not $100,000 because I rounded the parameters a bit. Even $55,000 was an unimaginable number at that time. But you can see the price.
+
+[26:04] in march 2019 was well well below the uh the model price right yeah i mean i yeah i mean 100k i think is certainly as the stock to flow model shows you know it's possible it allows for 100k in 2021 but i i don't think that that would if it doesn't go to 100k by 2021 that doesn't necessarily invalidate stock to flow right i mean we could still we're still right around the line even if it takes it a little bit longer is that is that correct
+
+[26:33] Yeah, it could be that it stays below 100,000 and then it jumps to a million, for example, in the year after and still average that 100,000 after four years. That would be quite a move for sure. Yeah, yeah, yeah, yeah. I might be selling at that point a little bit. Yeah. Maybe this is a good time to go to the lengthening cycle theory that you know.
+
+## [27:00] Lengthening Cycles & Diminishing Returns
+
+[27:01] much more about and maybe I could learn a little bit there because I saw some videos, of course, of yours and followed the discussion that Dave DeWave and I had and you and I had, but I'm not an expert in the lengthening cycles theory because like I see it, maybe if we reach 100,000 this year, that would not invalidate the lengthening cycles and diminishing returns theory either.
+
+[27:29] Right. So I guess it depends on what happens after. I guess the question is, if we hit 100K this year and then we have an 80 percent correction and go down, then that would invalidate lengthening cycles. But if we have 100K this year and then go to 150K or 200 next year, then it very much would show that. And I should say another person who's pretty big into the theory is Bob Lucas.
+
+[27:54] uh for you know for the four-year cycle and so i've spoken with him before on the channel as well and he's actually very similar in terms of you know it doesn't really matter where the where the peaks are uh you more so look at the bottoms and whatnot um but this is an interesting chart and i i kind of just want to get your thoughts on this uh this is actually you know the chart that you you've shown on your on your twitter and stuff um
+
+## [28:25] As Measured from the Halving
+
+[28:15] And I generally measure things from what I would call the cycle bottom, not the halving. But I also do enjoy occasionally looking at it as measured from the halving. This is one of the reasons why I've speculated that we would have lengthening cycles, even as measured from the halving. Now, as you and I both know, extrapolation from two data points, it's not like we're taking it to the bank, right? We're not going to say that this is something we know for a fact is going to happen.
+
+[28:45] If you look at, say, cycle one, which is the light blue line, you can see that, you know, I mean, it gave a really great return. And this return far exceeded the returns that we saw after the second halving. Furthermore, the peak from the second cycle as measured from the halving occurred later than the peak for the first cycle. OK, so like this one occurred after what, like 13 months or so. This one occurred after closer to 18 months after the halving.
+
+[29:14] um and so you know my speculation was just well so far we've seen the cycles lengthen and we've seen their returns diminish okay and and so my thinking is is i'm not you know i think a lot of people
+
+[29:31] have looked at the lengthening cycle model and diminishing return model over the years and feel like, oh, you know, he's just out to get Bitcoin. He doesn't want to see Bitcoin go to, you know, a million dollars by 2021 or something. But I just I just think that we have if history is any indication is the way I would put it, you know, there's there's a there's at least a probable chance. There's a there's a decent probability.
+
+[29:55] that this cycle extends further out than the last two. And the other argument is that, which is not as popular of an argument, is that the returns should theoretically diminish. And the reason I say diminish is not only from looking at the chart and saying, okay, well, it looks like they're diminishing, because you can see again that the last cycle did not go up nearly as much as the first cycle as measured from the halving.
+
+[30:24] And so then I was just speculating, well, then why would we expect this one to go up as much as the last one if the last one couldn't go up as much as the one before that one? From a fundamental point of view, I mean, it just takes a lot more money to move the market, right? And that's why microcaps and altcoins can put in a lot higher gains because their market capitalizations are so much smaller. Obviously, you're fully aware of this. That was generally the thinking behind lengthening cycles and diminishing returns.
+
+## [31:00] As Measured from the Cycle Bottom
+
+[30:53] I want to show another chart before I get your thoughts on this, because I also like to measure it from the cycle bottom as well. And this chart has something that the halving chart doesn't have. And that's the first cycle. And, you know, I guess if you if you built the model around the halving, then, you know, this first cycle is somewhat irrelevant. But I want to at least show all the data, show all of Bitcoin's price history and show all these major moves and say, well, you know, if you look at this one.
+
+[31:23] It was about a 700x from the bottom. This one was about a 500x from the bottom. And then this one was a very modest 100x from the bottom. Or slightly over 100x because I think Bitcoin back then went to like 160 or it was somewhere in that ballpark on a wick or something. And then it ultimately went to 20k. But essentially you're looking at $200 to 20k. So you have about 100x return. Now the market cycle bottom for this cycle.
+
+[31:50] was 3,100 or so, right? Give or take back in December of 2018. And of course, you know, there was also another capitulation in March of 2020 that took us to 3,800. But the cycle bottom in 2018 was 3,100. So my speculation is that, well, so far, all we've seen happen from one cycle to another, whether you measure it from the halving,
+
+[32:13] or whether you measure from the market cycle bottom, because obviously, you know, different people will have their preferences, and we probably should look at all of them just to get the full picture anyways. If you measure it either way, we see not only diminishing returns, but lengthening cycles, because the first cycle, as measured from the bottom, ended after, you know, 250 days or so. The second cycle took closer to 750 days. The third one took, you know, 1,100 days.
+
+[32:39] And so my speculation is just, wow, you know, I feel like there's a higher chance than not that this cycle will ultimately extend further out than the last cycle. And I would say that it would do that whether we want to measure it from the bottom or whether we want to measure it from the having. And I think a lot of people are starting to like that idea a little bit more than they did back in 2019, because in 2019, you know, everyone wants to they just want to see it go up quickly. And then everyone, you know.
+
+[33:06] make all their money we all cash out we all just do it again in a few years um now that we're getting closer to 2022 i think maybe more people are getting on board with the idea okay well what if we can you know keep keep the party going for a little bit longer that would be you know that'd be kind of nice and that's that's not as uh as much of a contention i think i think it's the diminishing returns and the reason i i say it is for us to go to um uh
+
+[33:35] an ROI that we saw similar to the last cycle, it would mean going up over 100x from the bottom, slightly over 100x. Well, 100x from the bottom would put us at a modest $310,000. Really, it would be a little bit higher because we know this is slightly over 100. And again, this is a logarithmic scale, obviously, like you used. So the reason why I'm going to get cautious, I would say I'm personally going to be very, very cautious.
+
+## [34:00] Cautious in the $100K to $200K Range
+
+[34:02] in the $1,000 to $200,000 range is because $1,000 to $200,000 would still technically be diminishing returns. Because in order for us to have diminishing returns, as measured from the cycle bottom, it just means we can't go above $300,000. But as measured from the halving, which is what you have it as, it would mean not going to over $250,000.
+
+[34:30] I believe. Because, I mean, if we're talking, if I'm just going to do some mental math here, if we're thinking about, you know, the price of the halving of Bitcoin was like, what, like $8,500? It was like between $8,000 and $9,000. And then the market cycle ROI from the second halving after the second halving was about 30x, I believe. I think it was 30x or so. And so a 30x from, say, $240 would, you know, it would put us over $200,000.
+
+[34:58] um i mean a 30 like for instance like a 30x from from from or sorry a 30x from from 9 000 to put us at 270 000 a 30x from 8 000 to put us at 240 000 so you know i'm looking i'm looking at that price range and saying you know is it possible is it possible we put in a return that we put in that's similar to the last cycle it's possible right i'm not gonna
+
+[35:24] The one thing I've learned with Bitcoin is you never unilaterally say it can't do something, you know, because that's one way to eat your words later on. But I would say that it's not as likely to happen. And so that's why personally I'm going to be getting, I would say, a lot more cautious between the $100,000 to $200,000 range. Like I fully think it can go to $100,000 to $200,000. I would have a harder time, I guess, accepting.
+
+[35:52] uh or or thinking about a 300 000 bitcoin so i think the way i would navigate that is you know i would probably personally i'd be i'd be getting very very very cautious but i certainly would be rooting for everyone who's who's hoping to ride the wave all the way up to you know to 300 or beyond one one common misconception that i would like you know i want to clear up is um i think there's a misconception between say like lengthening cycles and super cycles you know and super cycles
+
+## [36:10] The Misconception Between LCT and a Super Cycle
+
+[36:21] I think are more so people that are calling for Bitcoin to go to like, you know, 500K to a million dollars this cycle. Like they just think it's going to keep going and going and going for, you know, the next six years, five years or something. And it's never going to it's never going to have a substantial pullback. It's never going to have a substantial bear market. I don't think that. Right. I do think we will have corrections.
+
+[36:44] um you know there's gonna there's gonna be all sorts of things that bitcoin has to navigate obviously there's there's government government issues that we have to navigate we're already sort of starting to to deal with that now um and you know that's sort of that's sort of what i see i think the cycle is linked in i think i think the cycles diminish um but the interesting thing and i i really like this chart of yours is i think i yeah is this chart because what you're showing is you're showing the stock to flow model
+
+## [37:10] S2F and Logarithmic Regression
+
+[37:12] And you're showing the logarithmic regression model. And what you'll notice, and I'm speaking to the viewers, I mean, they're more or less the same for this cycle. And in similar, I've seen some comments where people say, well, does this mean that, you know, they'll say, well, does this mean that Bitcoin is only going to be, you know, 200K or 100K by 2025 or 2026?
+
+[37:40] No, that's necessarily not. It's not necessarily true. It's similar to the stock-to-flow model, right? You can go above the regression line and you can go below the regression line. So I sort of see it moving above and below it. And if you look at the logarithmic regression model, this is what I have. And this is what I would project out for the next couple of decades, basically, is us probably staying within these bounds and ultimately trending higher like the stock-to-flow model would suggest.
+
+[38:10] I think the main question will be what happens over here? You know, are we going to go to an average price of a million dollars or it looks like slightly over a million dollars between 2024 and 2028? Or will we be closer to, say, you know, these levels in 2024 or 2028? So I'd say those are probably the two. That's probably the biggest difference between the models. But I think and I would love to hear your thoughts on all this because I know I just went off on a pretty long talk there.
+
+[38:39] You know, I think for this cycle, it seems like they could more or less both be in agreement and then sort of trail off later on to figure out which one it's going to trail towards. Yeah, and I agree that also for me, that's one of the big questions. The big similarity in this chart shows is that in the long run, if you're a hotler, it doesn't really matter because both models expect higher prices and a lot higher prices.
+
+## [38:56] HODLers Take Note!
+
+[39:09] and returns that cannot be made with other assets. So it doesn't matter which model you take. If you're a HODLer, you can follow both models. And maybe this is a good time to get indeed into some definitions. Because if I hear your explanation of the...
+
+[39:37] Diminishing returns and lengthening cycles view, then it's really based, maybe we should change to that other charts that compare, yeah, that one or my version of this one will do fine. It's all based on the tops, right? As long as the top, the all-time high is further away and lower the last cycle, then that's, you know,
+
+## [40:00] S2F vs. LCT & DRT Take Two
+
+[40:06] consistent with the logarithmic growth model, and, well, that's what you expect. And that's, of course, different with the stock flow model, that it's not looking at the all-time highs, and that it's not, especially its definitions are not based on the all-time highs. So, for example, with this chart, and it's the same with, maybe we could switch to that other chart, a similar chart that I have.
+
+[40:36] Because I know I made some fun of you guys and I'd like to do that. I know everybody likes to poke sometimes. Is this the one you're talking about? Where we were at a 10, 11 months point. Yeah, you said RIP, lengthening cycles and diminishing returns. Yeah, rest in peace, lengthening cycles. But anyway, I would have expected.
+
+[41:02] And I now understand that's not totally true because you mainly are focused on the all-time highs, so it's early to call. But I would have expected that red line or the other line in the other chart to be below the blue line, or basically more below the blue line, that the entire path of this cycle would be lower.
+
+[41:27] Yeah, I fully understand that. And to be completely honest, it took me by surprise. I'm not going to pretend like I thought it was going to go to 64K by April because I didn't. But at the same time, if you look at it from cycle bottom, which I know maybe you care more about the having, but if you look at it from cycle bottom, once upon a time, this cycle was ahead of cycle two.
+
+[41:53] And, you know, and that was my argument and trying to that was my my own way of like rationalizing why this was OK over here. It was because I was like, look, guys, you know, if you measure it from cycle bottom, we were ahead of cycle two at one point and we didn't ultimately keep pace with it. Because if we had kept pace with it, Bitcoin should have already gone to a million dollars a few months ago, you know, if we kept pace with it. So that was sort of my argument where, you know, I think we're we're probably going to ultimately fall below this cycle. And.
+
+[42:22] You know, honestly, it took longer than I thought it was going to take to fall below it. So but I mean, now we're below it. And I I'm very skeptical that we can get back above it. I'm very skeptical that we can get back above it in terms of like because I think to get back above it now, we'd have to go up to like 90K by, you know, within the next month or two.
+
+[42:44] i mean even like right now like i feel like i guess it's coming in on dip right here so as at this exact moment last cycle we actually sort of dipped back down uh but you can see over here in the summer it was close to 30x which would have mean around 90k 90k for bitcoin but then it dipped back down to 20x from the from the bottom so that would you know that wouldn't um be as be as much so but you can see where
+
+[43:11] We're below it now and I guess my speculation is that we'll probably stay below it. Yeah and as far as the all-time high will be lower and later than the yellow, blue and orange lines, then it will of course be in line with the lengthening cycles and diminishing returns view, no matter what the path was. If we go to that chart where both the stock to flow and the logarithmic, yeah that one.
+
+[43:40] Because, yeah, like we said, I think in the long run, there's a lot of similarities. Everything goes, all models predicted will go up. And it's, I guess, in the short run where there's differences as well. So let's go one step back. No, no, not one chart. Same chart, same chart. Oh, sorry.
+
+[44:10] Yeah. But in our minds. So now the other one with the stock to flow and that's the one. Yeah. Just a question, definition thing. Because I know the time model, as I call it, but the logarithmic growth model, I know it very well because that's where I started my analysis for Bitcoin before the stock to flow time.
+
+## [44:40] Diminishing Returns Formula
+
+[44:40] Is it true that this, well, basically a linear regression through lock time, lock price, that that is indeed the view of diminishing returns, the basic underlying mathematical equation of the diminishing return? Is that true? Because I don't know. Because David DeWay, for example, doesn't have a formula. I don't think you have a...
+
+[45:08] so the the formula can obviously be um i mean it can be expressed in actually a number of different ways um but the main formula that i use is um it's okay so it's 10 and then you raise it to the power a times the ln of x minus b where a and b are fitted coefficients x is time from january of 20 you know 2009 when the model started and
+
+## [45:50] 3 Data Points (Red Line) vs. 1000s of Data Points (Green Line)
+
+[45:36] The fit is interesting because you can fit it a number of different ways. I mean, do you fit it? And this is, I think, an interesting thing that I actually don't really talk about that much, honestly. I sort of just, I guess, kind of glossed over it. These two lines are completely different. And I'll tell you this. I trust the green line a lot more than the red one. And I should say why. I mean, the red line is fit to exactly three data points. Three data points.
+
+[46:06] Right. And it's very hard to. And, you know, I mean, so so one, two, three. It was only fit to these three. The green line is fit to what I deem to be non bubble data, meaning when we're in the bear market, when we're in the accumulation phase, right, when we're when we're in the phase where we're just not doing anything exciting for months at a time, we're just going sideways, plus or minus, you know, a few percent here or there, similar to, you know, what we were talking about earlier back in 2019 and whatnot.
+
+[46:35] So the green line is fit to thousands of data points. And then the red line is fit to three. And so, yes, the idea generally being behind a logarithmic regression model is that the highest gains occur earlier on. Right. So these gains are going to happen earlier in the life cycle of the asset and that it ultimately diminishes with time. But I think from a fundamental point of view, again, it makes sense because, again, it just takes exponentially more volume to move the market.
+
+[47:05] every additional 10x right it was a lot easier to take bitcoin from like 1 million market cap to 10 million than it is for for it to go to say 1 trillion to 10 trillion it just takes a ton more money now obviously that money can come from like institutions and whatnot but i would i would just argue we need that money to get to those levels um yeah there's another there's another one as well so this was this is just bitcoin can i make one one more here
+
+## [47:30] Two Theories Converge
+
+[47:29] Because, yeah, so I like this chart because it shows that indeed the fitting of this, well, we basically use the same formula, but it makes a difference, of course, if you fit through the peaks or the bottoms or through all the data, which is what I do. And my gray line would be in between your green and red line. But indeed, as you said, fundamentally, it has time as an input and it's a logarithmic shape.
+
+[47:58] And it depends on the fitting, which data points you use, et cetera. And, for example, the time range as well, of course, how that line exactly looks like. But, yeah, so I know this kind of models very well. And I'll let you finish and then go back to that other chart again. Well, you know, one interesting thing is they converge eventually, you know.
+
+[48:26] Because I don't think that, you know, I don't think that Bitcoin, you know, it's not just going to be able to put in like, you know, 100x after ever having forever. So, I mean, I think it makes sense that they would ultimately, ultimately converge to one another. And if you if I don't actually have the chart on me, I forgot to include it. But if you look at, say, like annualized volatility or something, it is it is reducing over time, even if it doesn't feel like it. And in some years it goes up.
+
+[48:52] Because it's not like a monotonically decreasing function. But, you know, like if you go back to 2009, I should say 2010, 2011, the volatility back then is, I mean, it makes what we have today look like nothing. I mean, because back then we could go up 10x in a really, really short period of time. And it was fine. Like there's no issues with it. Today, you know, if we were to go up 10x.
+
+[49:18] I mean, the market would just absolutely be insane if Bitcoin went up 10x from the current prices. Yeah. And that's the difference, I think, in the, well, it's not only the lengthening cycle and diminishing returns view, but the fact that volatility goes down is one view. That's hurt a lot. Right. But I think the distribution of Bitcoin price returns.
+
+## [50:00] 10X From Here (?)
+
+[49:45] is a distribution that's not normal or even a power law distribution where volatility or standard deviation or variance is not defined. So I would not be surprised if we see a sequel of 2013 and a 10x from here. I think that would be totally...
+
+[50:15] consistent with having a non-normally distributed price pattern, a price returns pattern of Bitcoin. So, yeah. I actually, I don't necessarily know that 10x, I mean, 10x is a lot.
+
+[50:36] I mean, it's one of those things where it's like it's like I would love for it to happen, you know, like I'm not rooting against that to happen. I just I wonder if Bitcoin really has that in it this cycle, you know, to go to that like 500K. Here's an interesting chart that I want to I want to quickly show you and get your thoughts on. This chart is is actually the red line is more similar to what you have on your chart.
+
+## [50:50] The Beauty of Mathematics
+
+[50:59] But the only difference is this chart is of the entire asset class, not just Bitcoin. It looks like Bitcoin because Bitcoin basically is the asset class. But I like to include all of it as well to look at the model. But one thing that you mentioned that I've discussed as well is the similarities between 2013, right? Like the double peak here. Because that's what I think. That's what I sort of think is happening. I think that we are...
+
+[51:27] There's a lot of similarities. And one interesting thing is if so. So let me let me explain this really quick because I really want to hear your thoughts on it. This chart, the red line is what I'm calling like the fair value of crypto and anything below it is undervalued. And that's like basically when you want to load up and then you obviously want to see it go all the way back up to the peak. Right. Like this upper upper regression line. And but you can see that in 2013 we had sort of this like.
+
+## [51:55] Similarities to Previous Cycles
+
+[51:56] first peak that didn't actually make it all the way to the top. And then later on it did, right? Similar to here, like we didn't make it to the top and then we came back down. And I'm speculating that later on we will. And if you take the percent difference between the white line and the red line and shift it by 100% so that you get the undervaluation here on the logarithmic scale below 100%, this is what you get.
+
+[52:25] And this is why I think that this was not a market cycle peak, because I feel like it's so similar to 2013. Now, I think the main question now is, well, if it's identical to 2013, then it means we need to go up by the end of the year, right? If it's identical, which would basically mean just making a beeline straight up to being about 900% overvalued.
+
+[52:53] And then the fair value by the end of the year will be about $1 trillion. So that means it would put the total around $10 trillion for the entire asset class, right? And that would be if it happened by that point. But here's another interesting thing. There's actually a lot of other similarities between 2013 and 2017. Because if you look here, we came down, we put in this first bottom, right? And then we came up. We did the same thing in this cycle. We came down to the first bottom.
+
+[53:22] And then we came up and this was that 2019 run, you know, that took Bitcoin to 14K. And then after that, we dumped again and then we came right back up to the fair value. So we dump back up to the fair value, dump back up to the fair value and then one final dump before the first before the intermediate peak. Right. And then one final dump here before the intermediate peak. And also the ratios are the same, actually. So if you look at this ratio, 2000 percent over value to 700.
+
+[53:51] That's about a three X. And then this one about it was about twelve hundred percent or so. It's hard to see on a logarithmic scale and the white lines covering it. But it was about twelve hundred percent, maybe a little less, maybe eleven hundred. And then the intermediate peak came up to about, you know, around four hundred or so. So basically it was it was they were similar ratios between the say that the prior peak and the intermediate peak of one third. And so if you if you even more dubiously extrapolate from there and take a time ratio.
+
+[54:20] it would actually you know it would put the it would put the peak further out in 2021 but i just wanted to to show that yeah i have i have a similar regression line that goes to the middle of the data as well yeah and if you go yeah that chart that's all based on on peaks again right so this this the regression line the red regression line accounts for all the data it's all the data all the data yeah so the
+
+## [54:45] “Lines, Peaks & Bottoms are Outliers”
+
+[54:47] So all the lines and analysis on peaks and bottoms are, in my view, less interesting because I see them as outliers. A COVID crisis that no model could have foreseen. A China ban where 50% of the mining capacity of the network was relocated to other countries that no model could have foreseen. So those are...
+
+[55:15] outliers for me from a statistical point of view in the modeling and drawing lines is not something I would do but I understand your view and if you go back to that other chart yeah so I understand
+
+[55:35] this more, so the red line using all the data points. That's essentially what you have on your model, I believe. Yeah, yeah. And if we go to that chart again, so we're the stock to flow and that fair price that uses all the data points. And that is a model I know very well because I had that model as my go-to model before I had stock to flow and stock to flow X.
+
+## [55:55] Reasons Why PlanB moved from Logarithmic Regression to S2F & S2FX
+
+[56:04] I basically ditched that model in favor of Stock-to-Flow X. And maybe it's interesting to tell you why. Because, yeah, I know that the appeal of this logarithmic model is it's this nice curve that's not going to infinity. So it feels a lot more realistic. And it's more conservative. So that's also very comforting.
+
+[56:32] There's actually five reasons that I ditched that time model, that logarithmic model for the stock to flow. And the first reason is that it doesn't tell you why and especially when the price rises are. So one thing that I notice when I look at the price of Bitcoin is that all the action is in a short period of time.
+
+[57:02] basically flat the price for, well, three years. And all the action is, if you look well, it's always after a halving. And like you said, there's only been two halvings and now we're in the third halving phase. So that's not much. But of course, stock to flow doubled before the first official halving as well, right? 2012, November was the first halving.
+
+[57:31] The stock-to-flow doubled before that as well because that stock-to-flow then was about eight and it was four and two before that. So the fact that the stock-to-flow model tells you when the big price movements likely are going to happen, that's after the halvings, is extra information that I think is valuable. So that's the first reason I thought that would be.
+
+[57:59] better but the second reason is and it's hard to explain but i don't like to have time so the number of months or days after bitcoin was invented i don't like to have time as an input variable because it's yeah it's i'd like to i'd like to have something else that's not time and and from a fundamental perspective yeah from a fundamental theoretical perspective and and
+
+[58:29] And actually, if I'm really honest, I don't like time series models as well. So I'd rather have a non-time series models. That's why you prefer this. You like this one? Yes, with the other assets in there. So basically, that color line is the time series line where you see the monthly close. And I just fitted a straight line through there.
+
+[58:58] which, of course, is a little bit lower for a stock-to-flow model than the line that you see there. But as soon as you include other assets, so like silver, diamonds, gold, and real estate in this chart, as soon as you include those in the regression analysis, then it's not a time series model anymore.
+
+[59:27] And that takes away all the problems that time series models have. They can be spurious. By the way, this model and the time model can be spurious, can still be spurious. It can be a nonsense correlation still. So that's why it's so very interesting to see what's happening now. But a cross asset model, a non-time series model, is much less prone to, has much less chance of being spurious.
+
+[59:57] So that's why I don't like time as an input. I don't like time series. I'd rather have something with other assets. And yes, the fact that you can compare with other assets like real estate, gold, diamonds, and silver is the second reason I prefer this stock-to-flow model because then I'm able to compare it with gold and real estate.
+
+[1:00:27] You can interpolate because we have a stock-to-flow asset 100, which is real estate. So all the time models, all the logarithmic regressions is extrapolation in time in the future. And we have not seen the future yet. So we don't have data points in our model set, in the data set that we made our model on with a time, with an input variable.
+
+[1:00:57] in the future. So that's all extrapolation. With the stock-to-flow X model, we do have data with larger stock-to-flow than Bitcoin. And that's gold and real estate. So we can interpolate, which is so much better than extrapolation. And yeah, so that's the second point. I prefer the stock-to-flow over time. The third point is, well, it's basically that
+
+[1:01:27] that halving point again. So the halvings are so unbelievably important. But the fifth point, let's see, I guess it's three points then. The other point is if we go back to the time series and stock to flow combined chart. Sorry, this one? Yeah, yeah, yeah.
+
+[1:01:53] The time models are very sensitive to the data frame that we are using. So if we're fitting the data, which are all fitted on the... If we fit it on another time scale, say 2010 to 2016, it would be a totally different gray line. Oh, yeah. I completely agree. Yeah. And that's not...
+
+[1:02:23] so much the case with stock to flow. Yes, it will defer a little bit, but not that much. So it's much more stable. It's much more robust, the parameters in the regression and less sensitive to the data range. So that's the last point that I thought. So basically, it's halvings that tell you when the price is going up.
+
+[1:02:53] interpolation instead of extrapolation. And it's less sensitive to data range. So even if I would fit it now, including the red dots on this chart, which are all after I made the model, that would not change the model at all. And it probably would change the gray line a little bit. So yeah, that's why I think it's a little bit better. And that's why I went...
+
+[1:03:23] with it so if you do fit um you're correct i mean when you're correct completely correct when you say you know if you fit because i've actually done that exercise before i have a chart that shows like if you fit the data say like let's just you know pretend like you fit the data just through the first cycle or the first you know this first little move and then you then you refit it to say the second through the second cycle and then you refit it through the third cycle the logarithmic regression curve changes right it doesn't it doesn't stay um the same
+
+[1:03:53] But the longer, the more cycles you have, like now we're in cycle in the fourth one, if you measure from the bottom or in the third one, if you measure from the having, they're changing a lot less now, I should say. Like the difference between fitting it through, say, 2017 or fitting it through 2019 isn't even close to being the same difference as if you fit it through 2011 versus, say, 2013. Like it is, it's more so converging.
+
+[1:04:21] to what i would consider to just be whatever the fair value is so but i would agree that yeah it very much is dependent on what time series you use um so i yeah yeah i completely i completely agree uh with with that statement for sure i guess maybe maybe one one point there um because i think if the if the bitcoin price goes to 100 000 or beyond this year so before christmas what i think that would change this this gray line
+
+[1:04:49] Well, I think it depends on how long it spends there. You know, I mean, if it spends like a day or two or, you know, if it goes to 100K or let's say it goes to 150K and it just hangs out there for a couple of years.
+
+[1:05:01] Yeah, sure. If it goes to 150K and then drops back down to 50K or 80K or something, you know, then it might not change it as much. So I guess I agree with you. Very true. Then it would be an outlier, right? Yeah. It's sort of going back to the whole peak argument that you made is like, OK, well, not a whole lot of people actually sold there because we were only there for a day, you know.
+
+## [1:05:24] Extrapolation vs. Interpolation
+
+[1:05:23] As far as the extrapolation versus interpolation. So your main argument, right, is that it's interpolation because there exists an asset class that has a higher, that's already gone up higher on the curve. Therefore, we're just sort of interpolating that Bitcoin can make it there. Is that sort of the argument? Yeah. Okay. Yeah, and it's a technical argument, right? It's for time. We don't know the future. So that's always.
+
+[1:05:49] By definition, in time series models, it's extrapolation, and that makes it difficult, or it could be spurious. And interpolation, yeah, that's always more robust, right? Right, because I feel like at their core, I mean, I would agree, yeah, you're interpolating between asset classes, but at its core, we're both looking at prior data, fitting regression, fitting some type of regression model.
+
+## [1:06:20] All Models are Wrong but Some are Useful
+
+[1:06:16] and assuming that regression model is going to to hold because you know if bitcoin if bitcoin were to go back to i mean i don't think this is going to happen but like if bitcoin were to go back to 10k now and and then just hang out there for a couple years then both models would be wrong you know yeah yeah yeah true and let's be be honest about that i mean they're they're both models we don't know which one is is truer
+
+[1:06:37] in the way that it's a closer fit or whatever. And they can be both wrong, right? If we dip now below 10,000 and spend the next five years there, then, well, that's what nobody expects, right? Right, well, as they say, all models are wrong and some are useful. Exactly. And I think that's the important point. Like, I feel like the logarithmic regression model, the lengthening cycle model, the diminishing return model, the stock-to-flow model, the stock-to-flow cross-asset model,
+
+[1:07:04] i don't know that any of them are going to get it exactly correct and i don't even know that there's a way to define them as getting exactly correct you know um but i think they all provide value in some way that you know it can get people to see the market in a slightly different way um and
+
+[1:07:23] You know, I think that provides value. And as long as those models are, you know, are more or less holding up as time goes on, then I feel like there's reasons to continue to use them. But I mean, at some point, if they get invalidated, they get invalidated. I mean, I don't I don't expect the model, the LinkedIn or the I don't expect the LinkedIn cycle model to hold up for the next hundred years. You know, like at some point there's it's just going to I would assume that it's going to go into some other type of.
+
+[1:07:52] price action. You know, like I don't I don't I'm not I'm not claiming that, you know, every having for the next hundred years, we're going to have a slightly longer cycle. I'm just saying that's what we see now. And you're sort of saying a similar stuff. But with your own model, you're saying, well, you know, we're looking at the stock to flow and we can we can probably follow it up until it reaches, say, real estate. But you're you're you're probably not going to make the claim that, you know, we can follow it all the way up to, you know.
+
+[1:08:20] you know, 100 quadrillion market cap or something, you know, because we just simply do not know. It's too far out in time to really fully understand. By the way, since you're showing this chart, I want to know your opinion about this. So if you look at the last, so we're now at this red-orange blob, right, to the right, where you have your, oh, no, I don't know.
+
+## [1:08:55] S2F After Halvings
+
+[1:08:49] Yeah, there. No, no, no. Bitcoin, sorry. That blob of, yeah, that's the data points after May 2020 halving, right? Where the stock to flow is above 50. But if we go back one phase to, yeah, to that halving cycle, that was the 2016 to May 2020 halving cycle. So that with the peak,
+
+[1:09:19] at 20,000 in 2017, what we see there is that it's a little bit below the stock-to-flow X line, right? Right. It came out too low, a little bit too low if you compare it with earlier cycles and the other assets. And that's an important thing because for me, that means, well, it was too low.
+
+[1:09:48] It's probably an outlier for some reason, like diamonds are an outlier here as well. But I expect this cycle to be on the line again. So therefore, that jump from where we are to where we are going, which is gold, the yellow big circle, will be bigger because the last cycle was so low.
+
+[1:10:18] So, and that's always what I have in mind when I see the diminishing cycle theory, which, and I understand that very well, which makes the case for, well, last cycle was lower than the previous cycle and was longer than the cycle before that. But I always think about this fact that last cycle could be an outlier that's really below where it should have been.
+
+## [1:10:40] Could the Last Cycle be an Outlier?
+
+[1:10:47] And it might be the futures, it might be the ICOs. I don't know why, but yeah, that's something I always have. And I would like to hear your... Yeah, I mean, it's certainly possible. And that's why you can't extrapolation from a few data points. Again, we can't take that to the bank, right? I think the main thing that we'll have to keep an eye on here is, was this one an outlier?
+
+[1:11:16] Was it an outlier or was it showing what the actual trend was? I don't know. I don't feel like we have enough data. So I think what you're suggesting, if I'm not mistaken, is that Bitcoin, are you suggesting that Bitcoin should or will likely overtake gold by market cap this cycle? Well, yeah, the model is saying that we're hitting that.
+
+[1:11:45] that straight uh black line so the model uh so so the goal or a little less than gold but but certainly above say five trillion uh yeah so five trillion would put us what that would put us um well i mean i because i think i i think i think two that's 288 yeah 288 yeah because i've always thought that two to four trillion was a good target for bitcoin this cycle i always thought two to four but yeah like so um
+
+[1:12:14] Yeah, I always find it strange that these last cycle, the blue and the green dots are so compressed and under the model line. Although, would you say it's trending that way? Because all of these were sort of on top of the line or above it, and then over here.
+
+## [1:12:35] S2F Meets DRT… “Time Will Tell”
+
+[1:12:39] We were kind of clustered over here, but then also below it. And then this one's even further away from it. Would you say that that looks like a trend that we're getting further away from the line? Well, yeah, that's the other view. That's more like the diminishing. That's the diminishing return theory. Yeah, yeah. It's very interesting what's going to happen. I understand very well why someone would have that view. And I see, you could see that line from, well, one, two, three.
+
+[1:13:07] maybe four phases, which is N is four. That's a little number. Or you could see the last phase as an outlier and that we're returning to the model line again. But time will tell. There's another question, if I may. If we go back to the stock flow time thingy. Because what I noticed is that...
+
+[1:13:35] On the short-term prediction, what I noticed, not with you, but for example with Dave DeWay, is that he is bearish a lot of times. I think right now he's bearish, right? A Bitcoin price of 20K, I think that's what he expects. And I would understand that because if you look at the red dot right now, the price right now, it's above that.
+
+[1:14:05] gray line it's above above the time model line so it would be uh it would it is to be expected that it goes below that line again which is well i think the question is is when does it go below that line does it go below it now or does it wait two years and then go below it you know yeah yeah yeah so so that's exactly my question to you what would be your uh most likely scenario for the end of the year because obviously for me that is 100k
+
+## [1:14:44] My Short-Term Views
+
+[1:14:33] Why? Because, well, we just had a halving that sort of says that it has to happen after the halving. But I'd like to know what your short-term view is or if you have. It's kind of funny because, yeah, like I get asked that a lot. And, you know, my short-term views are, mostly my short-term views are that people don't have any idea what's going to happen in the short term. And we, you know, we guess, but it's really, really hard to know.
+
+[1:15:01] Back in the summer, I was I was like back in April and May and March even like I was getting pretty, pretty bearish. But the reason the reason wasn't necessarily because this chart, the reason, as I showed, was because of this chart. I was I was pretty bearish over here because I it it just felt very uncomfortable that we were ahead of the last cycle. You know, and I couldn't shake that out of my mind that like, why are we why are we ahead? You know, why is diminishing returns like are we?
+
+[1:15:31] are we not on diminishing returns? You know, are we going to outperform it? What's going to happen? So I was, I was somewhat bearish and, um, I have this, like, you know, this risk, uh, I don't have it on here, but I have this like risk chart that I look at and it was flashing that, you know, it's the highest wristband, which account, but the wristband accounts for diminishing returns. So like diminishing returns was an assumption. Um, and you know, I mean, obviously assumptions can get you in trouble sometimes. Um, fortunately, I mean, I was happy to see us come down. Honestly, it was sort of a sigh of relief.
+
+[1:16:00] And now that we're below the chart, I'm somewhat like I think my perspective on it is I'm somewhat apathetic as to as to what happens in the next few months, because I ultimately see Bitcoin having a LinkedIn cycle and and going above 100K. I don't think that it has to happen in 2021. I don't mind it happening in 2021. I mean, I really don't. And I've been buying Bitcoin.
+
+[1:16:29] every week for the last three months. But I think that what happens in the short term is somewhat irrelevant. And I would ultimately look towards that we should trend up over the next, you know, I would say the cycle peak is probably within the next one to two years. And I mean, it certainly could happen in 2022. I mean, I don't even want to completely discount the idea of going to 2023, to be completely honest.
+
+## [1:17:11] Dubious Speculation Take Two
+
+[1:16:57] I know that sounds a little crazy, and maybe it somewhat is. No, it would fit the diminishing, the lengthening cycle. Here's a dubious, again, we know how, one of the things I talk about on my channel a lot is dubious speculation, right? Because we know extrapolating anything is very dangerous, right? Very dangerous. And, you know, you can get these like Arrhenius plots where you essentially are plotting, if you plot the peaks,
+
+[1:17:26] as a function of inverse time which again i know we're getting back to the time series data which maybe you're not the biggest fan of but if you if you plot like say the the moment in time of the peaks um of peak one peak two and peak three on inverse time and then you extrapolate out um only three data points so
+
+[1:17:47] The problem with extrapolating that is it's extremely sensitive to where the prior three peaks were. So because the three peaks were only there for a moment in time, you really don't know how useful it is. But if you did go through that exercise, it would actually put the next peak in the summer of 2023. But then if you use this model and extrapolate out the time ratio between this peak to this intermediate peak and then this one to this one.
+
+[1:18:13] and then do the same thing for here to here, and then this one to the next one, they would actually put the peak in the summer of 2022. So my thinking on the market is that, can it go to 20K? I think it can go to 20K. I don't think it can go to 10K again. It can go to 20K, but it doesn't have to, if that makes sense. Do you think we reached the upper boundary before we reached the lower boundary again?
+
+## [1:18:55] Lengthening Cycles & Diminishing Returns are Not Mutually Exclusive
+
+[1:18:42] Yeah, that's the that's the key to the lengthening cycle argument here is that I think we'll we'll trend up higher before we trend back down here. So if we go and one thing I should say that I think a lot of people misunderstand, lengthening cycles and diminishing returns are not mutually exclusive. Like they don't they're not they don't have to both be right. You know, like one could be right and one could be wrong. We could. I mean, I don't believe this is the case and I know you don't believe it either.
+
+[1:19:11] But there is at least one universe in our multiverse that exists where 64K could have been the peak. And if it is the peak, then that means we would have had diminishing returns and non-lengthening cycles. So then if Bitcoin ultimately goes higher than 64K, which I think it will, you know, before it goes back down to the bottom of the regression line. I mean, I would say it could come back down to the red line.
+
+[1:19:35] and still be fine but if it's going back down here we're not you know this is not lengthening cycles this would be a shorter cycle um so i yeah i would i would say that i i think that it will likely go to the upper line the upper green line
+
+[1:19:47] before it goes to the lower green line. But that doesn't mean there can't be some volatility in here. Right. It doesn't mean there can't be some volatility. And I don't I don't really know. I mean, September a lot of times is a bad month for Bitcoin, you know, historically speaking. But I mean, I don't know how much of that is also related to, you know, to China and whatnot and the miners and like the rainy season. I don't know. And I mean, now that might not be an issue. I don't really know. I'm just sort of I'm just speculating there. But September.
+
+## [1:20:27] Overlapping Views… $64K was NOT the Peak
+
+[1:20:14] is not always the best month. And we've sort of seen that many, many years. The average return of Bitcoin in September tends to be negative rather than most other months it's not. Yeah, so that shows us that we both have similar views or overlapping views as we concluded earlier. There's differences in the models. There's, I think...
+
+[1:20:41] that the time model allows for a lot more wiggle room. But, you know, when it goes under the gray line, that would also be good. That would not be good for the stock flow model. But basically what you're saying, and I'm saying the same thing, and correct me if I'm wrong, that 60,000, 64,000, what was it, is not the top that we go up from here before we go down.
+
+[1:21:10] And it might look very similar to 2013 with that difference. In your view, the peak, of course, would be lower than 2013. Because in 2013, we shot up 10x in two months. And if you follow the 2013 model, I mean, that's this one.
+
+[1:21:34] And that would be putting in a 500x from the bottom, which that would put us at about 1.5 million per Bitcoin if I believe if that were to happen. So, I mean, that's that's, you know, obviously there's there's going to be some level of diminishing returns. I think the question is, does it diminish from the last cycle or not? You know, because I feel like most people are, you know, most people are not going to say that Bitcoin is going to go to a million dollars. Therefore, they would say, well, it's at least going to diminish from this first cycle, the first having. Right.
+
+[1:22:01] Because after the first halving was just insane gains. I guess the question is, is it going to diminish from the second cycle? Yeah. Well, I find it very refreshing, very interesting to see. And you confirmed that, yes, you are very much looking at the bottoms and the tops and base your models on there. I'm more maybe looking at the averages that you see here as well.
+
+## [1:22:20] Tops, Bottoms, Averages and Wiggle Room
+
+[1:22:31] And it's just a different view. The conclusions or results could be dissimilar. But it's always fun to see where they diverge, where they can go. I think they both have some wiggle room. So I think, and let me just explain. I just want to know if you agree with this.
+
+[1:23:00] The wiggle room for the this the time model is it doesn't say when it has to happen, but it just is going to trend up in that direction. Right. It doesn't say when the moves have to occur. Yeah. But the lengthening cycle model, though, it does not have wiggle room in the sense that it will measure it from bottom to top, whether from the having or from the bottom. So there is no wiggle room there.
+
+[1:23:26] if it goes to if bitcoin goes to 500k this cycle then we clearly did not have diminishing returns right we clearly did not have diminishing returns um yeah whereas and and lengthening cycles there's no wiggle room in the sense that if it peaks in 2021 then we clearly did not have lengthening cycles so obviously those could easily be proven wrong if either of those things happen but that so that that's sort of what constrains those models the main thing that constrains stock to flow if i'm not mistaken is
+
+[1:23:52] you know you don't you don't necessarily care about exactly when the peak occurs the wiggle room is that as long as it's as long as the average price goes to this level is it's fine but the main the main the constraining thing is you would expect the move to occur like around around these levels right so around um like around around where you have it here
+
+[1:24:13] So I think both models have their constraints and their wiggle room. It's just that they're slightly different on what they're constraining and slightly different on what the wiggle room is. Yeah, true. That's true. If we go back to the chart where you measure the faces from the bottom. That one, yeah. Where would 300k be?
+
+[1:24:41] Yeah, so 300K would be at 100X because the bottom was around 3100. So it would basically put it right on par with the last cycle. So the last cycle was a little over 100X because you can see it goes a little over it. But remember, this is a log scale, so it doesn't always do it justice to know. I mean, it's not close to 200X, obviously. But again, the bottom of the last cycle, not this one, but was like around 160.
+
+[1:25:06] and then we went to 20k so it was a little over 100x so if bitcoin were to match that cycle and go to 300k then we'd be we'd be putting in returns that are are very similar to what we did last cycle and that's what i have a hard time yes yeah that's that's where the diminishing cycle the diminishing returns things come from that's yeah yeah i understand well i think it's pretty clear and uh
+
+## [1:25:30] The Next 6 to 18 Months will be Interesting & Helpful
+
+[1:25:31] Wow, it will be an interesting next six months and maybe one and a half years. I think the next six to 18 months will be very, very helpful. And I think the cool thing is we can look back and if the price is just sort of coming up through here and then it comes back down, you could still make a case that both models are still very much useful.
+
+[1:25:57] No, no, no. I would have to recalibrate, right? If it's not on average 100K and it only peaks above 100 and stays below, then my model is... Well, I'm saying that, I mean, like, you know, if it comes up here and then it comes back down and we're sort of in this region and, I mean, you can see the... I mean, according to this, I don't... I mean, this is the regression line that you have. It looks like by 2024, you know, the fair value should be...
+
+## [1:26:38] The Region that Will Distinguish the Models
+
+[1:26:25] coming close to 100k by the by the end of 2024 it should be the fair value should be around 100k which is a few months after you think that the the move to a million should begin yeah okay yeah this i think this is the region that will distinguish the models um uh not necessarily for sure i don't think this this region is going to distinguish them i mean this one this one will be the one that distinguishes them yeah yeah well if we go below
+
+[1:26:53] the gray line now and stay there for two years, then of course, Dr. Flow is gone. If we go below the gray line for two years and lengthening cycle, I mean, without putting in a new all-time high, lengthening cycles is gone. I guess the one thing that would not be gone is diminishing returns, right? We still have diminishing returns. We just don't have lengthening cycles. Oh, right. Yeah, because the peak was earlier. Right. That's the thing. And I think that's what people are like, you know, it's like you don't have to have both. You could have one and not the other. Yeah.
+
+[1:27:23] Yeah, yeah. Interesting, interesting. Yeah, I think the fundamental difference is looking at all-time highs and bottoms versus looking at the average and basis and what that brings. And I think a combined view is, of course, always adding information. And yeah, it's interesting. This is a nice one as well.
+
+## [1:28:00] The Bitcoin Daily S2F & Price Chart
+
+[1:27:49] Yeah, no, I was watching this chart because it got pretty well tested the other day at 29K, but here we are. Yeah, I'll be tweeting this again when we're entering the dark blue area. It will be around 50, right? Right, yeah. It seems like we won't be too far into the future. Maybe for the viewers, I don't know if most will know this chart, but the dark blue line is where...
+
+[1:28:17] Most of the data points are, right? There's like 66% of the data points are in that blue, that dark blue zone. It's the one standard deviation zone. And the light blue zone is the two standard deviation zones. It's around 95, I think it is. 95% of the data points is there. Sometimes it goes above or below, like at the peak in 2013, it was above.
+
+[1:28:47] No one ever gives you a hard time if it goes above it, right? Well, that's not true, actually. In the beginning of this year, when we were at 50,000, 60,000, everybody was saying, oh, your model is broken, all models are broken to the upside, and we're going into the super cycle, which, by the way, I don't believe in.
+
+## [1:29:00] No Super Cycle Take Two
+
+[1:29:12] I think we will have a bear market off the next all-time high because that's just greed and fear and investor behavior. It's not all rational. And super cycle, of course, is very rational in line with efficient market hypothesis. But I don't think that that would be the case. But no, I get hell no matter what. It will be broken above or below. Even during that COVID peak in 2020, March 2020,
+
+## [1:29:55] Bouncing Back and a Six Figure Bitcoin
+
+[1:29:42] which is a bit similar to now. People said, well, the model is broken because you didn't have COVID in there, and we go to 1,000, blah, blah, blah. And then, of course, it bounces right back, like I expected to do right now. Yeah, well, I mean, hopefully we'll ultimately go to these six-figure valuations, and then we'll see. I guess we'll continue to talk about the models. I mean, I'm sure I'll want to have you on in the future.
+
+## [1:30:20] Final Thoughts Outro
+
+[1:30:11] Once we have more data points and whatnot, maybe later on in the cycle or something, we can look at the models. But any last points? Do you think this is a good place to wrap it up? Yeah, I guess so. No more points on my sheet. And well, it's great talking to you, Ben. I learned a lot today. And yeah, also for the viewers, if there's any questions, just put them on Twitter.
+
+[1:30:40] And you can find me on Plan B at 100 trillion US dollars. And I would encourage, yeah, everyone definitely subscribe to the channel if you're not subscribed. But I will link his Twitter. It'll be the first thing in the description below. And make sure you go follow him. He's definitely one of the guys worth following in the space. And he puts out regular updates on the stock-to-flow model.
+
+[1:31:07] Even when the price goes down, right? He doesn't shy away. He puts out regular updates, which I think is really great. And so definitely go follow him. It's a pleasure to have you on. And I look forward to having you on in the future as well. Thank you, man. All right. Bye.

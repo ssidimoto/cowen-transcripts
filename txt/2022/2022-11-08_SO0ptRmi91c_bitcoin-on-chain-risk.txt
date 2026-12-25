@@ -1,0 +1,147 @@
+---
+video_id: SO0ptRmi91c
+title: "Bitcoin On-Chain Risk"
+date: 2022-11-08
+url: https://www.youtube.com/watch?v=SO0ptRmi91c
+duration_s: 1109
+words: 3462
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Bitcoin On-Chain Risk"
+  - "01:14 Table of Contents"
+  - "01:46 MVRV-Z Score"
+  - "03:21 Puell Multiple"
+  - "04:36 MVRV"
+  - "05:05 mCTC"
+  - "05:56 Transaction Fees"
+  - "06:25 MCTC"
+  - "06:58 Terminal Price"
+  - "07:22 Normalize Between Zero & One"
+  - "08:20 Total On-Chain Risk"
+  - "11:59 Major Bottoms"
+  - "14:31 ITC Premium"
+  - "15:16 Summary"
+  - "15:59 RHODL Ratio & Supply in P/L"
+  - "17:15 Closing Thoughts"
+---
+
+## [00:00] Bitcoin On-Chain Risk
+
+[00:00] Hey, everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be discussing the on-chain risk. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out the sale on IntoTheCryptoverse Premium at intothecryptoverse.com. You'll get access to this metric that we will show the development of, as well as a lot of the other charts you'll see me talk about on the channel quite frequently. So check it out. We are running that sale for the month of November.
+
+[00:30] what we're going to do in this video is systematically go through several on-chain indicators i will say as always that on-chain metrics are dubious at best therefore as always it fits it it fits in perfectly with the content of this channel the reason they're dubious at best is because on-chain data could be manipulated for instance if someone had
+
+[00:54] a large amount of bitcoin in one wallet they can move that bitcoin to another wallet and make it make it seem like something's going on when really they're just moving moving bitcoin around maybe they're splitting their bitcoin up so you don't really always know
+
+## [01:14] Table of Contents
+
+[01:08] how valid they are. But with that caveat, I still think it is a useful exercise to go through. So what we're going to do is we're first going to go through the NVRVZ score, the Peel multiple, the NVRV score, the minor cap to thermal cap ratio, transaction fees, market cap to thermal cap ratio, and the terminal price. We might talk about these two briefly. However, they are not included in the risk for, or they're not included in the on-chain risk metric for Bitcoin.
+
+## [01:46] MVRV-Z Score
+
+[01:38] By the end of this video, we will combine all of them into a single risk metric. So just make sure that's sort of the end goal. The first thing we're going to do is we're going to look at the MBRV Z score. And what you may notice is that it goes through, it goes from, you know, all the way down here, the lowest value it's really ever gone was perhaps back over here when it hit all the way down to about negative 0.653, but it's also gone pretty high above.
+
+[02:02] 10 as well so it's gone all the way up to 10. this last cycle you can see it only made it up to maybe a little over seven or so but regardless there's a range right there's a range and and oftentimes the things in a bull market that can sound quite bullish for bitcoin on thermo or on on technical indicators for on-chain stuff can actually be a sign that things are bearish but in bear markets
+
+[02:24] things that start to sound really bad can actually be a sign that the market is resetting and is perhaps slowly shifting the other way, although the bear markets can last quite a long period of time if history is any indication. If you look at the NVRBZ score and you sort of draw a horizontal support line at the bottom, you can see that more or less we tend to come down to these lower levels. You could argue that we haven't made it to that level yet this cycle.
+
+[02:50] Of course, as always, there simply are no guarantees. If Bitcoin were to have another move to the downside, it would essentially go back to the prior range bottoms that we saw in previous cycles. With that said, where we currently are is still a relatively low level, which is why you will see long-term investors accumulating Bitcoin even at these prices, and even if there is a risk of it going lower. So this is one metric. This is the NBRBZ score. So keep that one in your head.
+
+## [03:21] Puell Multiple
+
+[03:20] We have the pure multiple, which you can see sort of goes all the way down here. The lower bound on these prior ranges, I suppose, is over here where it's the lowest it's ever gone. It's just below 0.3. The highest it's really ever gone is maybe just above 10 or so. But you can see how it just sort of spends its time in this range. And when we're in the lower part of the range, it's typically a good time to accumulate. When you get to the upper part of the range, it typically is a good time to at least consider taking some profits if history is any indication.
+
+[03:49] you would note that at the peak of the bear or a peak of the bull market or at least the technical top in april we didn't actually go to the same level that we went back over here in 2017 and prior ones but you might also notice that we haven't really gone to the bottom either so of course there's a risk that bitcoin does make it back to the bottom of the range
+
+[04:11] There was also a risk that it would make it to the top of the range and it didn't. So this is another metric that we can keep in mind. And the reason for developing these risk metrics are to basically say, you know what, it's easy as an investor to apply a bias to what we think should happen based on what our own positioning is. But if we just simply assign numerical values to these ranges and then sort of combine them into one risk indicator, I think that tells a much more compelling story. If you look at the market value to realized value,
+
+## [04:36] MVRV
+
+[04:39] you see a somewhat not as similar chart to the NVRV Z score. It typically just puts in these higher lows if history is an indication. So there is one way to account for that in the risk metric for this one specifically, which we've done, and that's to assume that you see these diminishing losses in the NVRVR metric itself.
+
+## [05:05] mCTC
+
+[05:04] We can also look at the minor cap to thermo cap ratio. Again, if you're not familiar with what all these terms are, I'm afraid that I don't really have the luxury to spend too much time going through each description. However, that's the description for this one, and perhaps what I can do is briefly scroll down so that you can see the description for each of these, pause the video, and if you want to read it, you can do so. I just don't want to spend too much time reading literally every single description on these metrics, but that way you can at least go through and see what...
+
+[05:33] you know what it is they're they're in fact saying so this is the minor capitalization divided by thermo capitalization chart and again it it typically just puts in lower highs but it's also been putting in higher lows so the question is is this low
+
+## [05:56] Transaction Fees
+
+[05:47] high enough or does it have to have to go just you know just a bit lower and of course people are currently placing their bets on what they think is most likely to occur if you look at transaction fees it tells a somewhat interesting story you can look at on a log scale but on a linear scale you can see when things start to get pretty chaotic and and their the transaction fees start to spike it gives a pretty clear signal on on a major top for bitcoin and again this is another metric that shows that 69k was a somewhat irrelevant top from a lot of from a lot of others
+
+## [06:25] MCTC
+
+[06:17] standards like you know this is where it peaked back in december and we also saw it peak over here back in april and arguably april was the more important top and then finally uh you can look at the or maybe two more you can look at the market cap to thermo cap ratio uh and then this is what you get not really a clear trend although there is arguably a range that it trades in between here's the description for it if you want to pause the video and read over it
+
+[06:44] But again, you can see how all of these metrics have these ranges that they're just sort of in between. And when it's at the lower end of the range, it's typically a good time to accumulate. When it's at the upper end of the range, it's typically a better time to take profits. And perhaps one more to look at really quickly is the terminal price. And you can sort of see the range here between the balance price and the terminal price. Normally, major bottoms occur below the balance price and major tops occur above the terminal price.
+
+## [06:58] Terminal Price
+
+## [07:22] Normalize Between Zero & One
+
+[07:11] and so on and so forth right this has happened many many times um and and and i mean this is just what we've seen happen occur for bitcoin over and over and over again so then the idea is to go back and say all right we have all of these indicators now what if we normalize all of them between zero and one because currently they're all on various scales sometimes going below zero you know sometimes sometimes going all the way up to 10 or sometimes going up
+
+[07:40] to very different values like this one, which you can see goes all the way up to 22 at this level over here, 25 and even higher at other phases. So what we can do is we can normalize all of them to be between zero and one, right? So if you normalize all of them to be between zero and one, and then you make a risk indicator for all of them, and you put them all in the same chart, this is what you get, right? This is what you get. It's a hot mess.
+
+## [08:20] Total On-Chain Risk
+
+[08:08] how do you make sense of this it ebbs and flows you can see the cycles of bitcoin sort of in the chart but what are you supposed to do with this well you can combine them and what you can do is you combine all of them into one on-chain risk indicator to sort of rule them all and you get the total on-chain risk of bitcoin and this is what you get
+
+[08:35] you can see that this on-chain risk indicator for bitcoin gives a fairly convincing signal at bottoms and at tops if we look at every prior major bottom for bitcoin you can see that the on-chain risk historically goes almost to zero back over here it went to around 0.00343
+
+[08:57] that marked the bottom. And then in 2015, it went all the way down to 0.00982. If you look at 2018, it went all the way down to 0012. So far, the lowest it's gone this bear market is perhaps around 0.07. So we don't have those two zeros like we historically have seen. I look at this chart as a long-term investor in Bitcoin, and I say,
+
+[09:28] is this a an attractive level for bitcoin right is it an attractive level with with a multi-year time time horizon and i think the answer is obvious right for me the answer is yes of course this is not financial advice in the context of is the bottom end we simply do not know yet okay a lot of the prior bear markets have lasted
+
+[09:50] a full year, if not longer. The 2013 bear market started in November of 2013 and it lasted until January of 2015. The 2018 bear market started in December of 2018 and lasted until, or sorry, it started in December of 2017 and then lasted until December of 2018. This bear market started in November of
+
+[10:12] 2021 and so far has gone till november of 2022 you could make the case as i've said before that this bear market even based on a lot of these on-chain risk indicators started back in april of 2021 and if you if you argue that then you can make a more compelling case that the bottom already occurred back in june of course if you take november as the top then arguably we're stored it we're still with it well within that window
+
+[10:41] of of putting in a final low on bitcoin in its bear market so it really depends on on what your stance is on you know do you think that it's it's more so following the april top or are you of the opinion that price is all that matters at the end of the day and indicators are are just sort of a way that we can try to understand price but at the end of the day
+
+[11:03] price is all that matters and you measure it from the 69k peak regardless of whether it was the the technical top based on indicators so that's where we currently stand if you look at the current on-chain risk it's 0.128 so
+
+[11:19] arguably the on-chain risk is showing that it's actually not as high as it was when bitcoin was at 6k back in in 2018 we talked before about you know what is the equivalent of the 6k level for bitcoin this cycle you know is it is it 40k is it 30k is it 20k where is it based on the on-chain risk it we're currently at a lower level than we were when we were at 6k back in um
+
+## [11:59] Major Bottoms
+
+[11:47] you know, back in 2018, right? This current level would correspond to, you know, potentially you could see more downside. But one might argue that the downside, if the low is not in, might not be that much further lower, if this metric is any indication. Now, one caveat is that Bitcoin has never really experienced a full-scale recession. So if that's where we're headed, which is where it seems like the Fed is wanting to push us,
+
+[12:17] Hard to say how these metrics are going to hold up. But if you ignore everything else and you just look at the data that exists, macro indicators ignored, this is what you get. And it shows you that there does exist a scenario where the bottom is in, where you say we've gone low enough. But there also exists a scenario very clearly based on this chart that you could go just a bit lower.
+
+[12:43] and then find that major bottom and i would actually put forth the one idea is that in the same way that 64k was the technical top you could have 17 5k is the is the technical bottom but we also went just a bit higher half a year later in in 2021 so maybe you'll see something like that to the downside in in 2022 or early 2023 again this is just an idea i don't know if it's really going to play out or not
+
+[13:11] But this indicator would suggest that if you're arguing that this is the 6K of 2018 based on price data, it's actually not based on this indicator. It would actually maybe be like the 4,500 of 2018, right? So like maybe halfway between those two levels. So could there be a scenario where...
+
+[13:40] we get into a recession at some point and and bitcoin gets some type of a scare we go down and then everyone's calling for lower prices because we you know we slightly go slightly lower and then it just goes right back up as every every indicator has now fully reset a lot of the indicators that we're following on the channel i just put out a video yesterday on this a lot of the indicators that we we follow show that a lot of the indicators
+
+[14:06] More than half, well more than half, have already hit major bottoms. The ones that haven't do not require, they don't require like a 5k Bitcoin or a 10k Bitcoin to hit. I mean, it doesn't mean that Bitcoin can't go lower, but...
+
+## [14:31] ITC Premium
+
+[14:22] they would only require slightly lower lows for all of the indicators to start saying the bottom isn't only slightly lower not that much lower so this is an interesting indicator again when you look at all of them on the same chart it's really hard to make sense of anything you combine them all and it gives a pretty clear signal so if you like the content make sure you check out into the cryptoverse premium you'll find this data there we also have a lot of on-chain stuff for a lot of other cryptocurrencies as well including ethereum i know a lot of people um
+
+[14:52] I've been following that quite closely. And you guys know my stance on Ethereum. I think it is a blue chip like Bitcoin. I want to be clear about that. I think it has a really bright future ahead of it. My opinion in 2022 for Ethereum is that I'm just bearish on it in 2022. But as we get out of 2022 and start looking towards the next cycle, then...
+
+## [15:16] Summary
+
+[15:13] you know then i'm i'll flip back the other way but that's where we currently sit that's what i i currently think about the market um and and i i just want to follow the risk levels this is what i usually do i provide my opinion about things as to as to where things might go based on various things but at the end of the day
+
+[15:30] You have to sort of drown out everything and just look at the risk associated with current price action. Recognize what is the potential downside. If, you know, what is there? There's always potential downside, right? There's no such thing as a sure thing. There's always potential downside. There's always potential upside. What is the risk of going lower versus what is the risk of going higher? Okay, something to consider.
+
+## [15:59] RHODL Ratio & Supply in P/L
+
+[15:54] This is a chart I think it's pretty interesting. And again, there's a couple other metrics that you can look at as well. And if we were to add on the last two on-chain metrics that we were toying around with for this, it's the R-HODL ratio and the supply and profit and loss. I really like this chart. It really shows the cycles of Bitcoin. And if you were to include those on this chart, it would shift it.
+
+[16:22] somewhat right it makes some some small adjustments but you can see it's not really that changed it would still show that uh we could go a bit lower but by excluding these or by including them it would also show that we've gone to
+
+[16:39] you know almost not quite right but almost the level we hit in 2011 because 2011 including both our hodl ratio and supply and profit to all the indicators ended up bottoming out at around 0.0461 and a 0.0458 so 0.0458 and the lowest that's gone this time around is around 0.0566 but the interesting thing with this is that the on-chain risk has gone lower even though the price didn't so like even if you exclude these you'll you'll see
+
+## [17:15] Closing Thoughts
+
+[17:09] that the on-chain risk went lower even though the price did not so there does exist a scenario i suppose where bitcoin could simply go sideways for a year and and this metric would likely continue to sort of go down i think think think to things like transaction fees when you when you see these mania phases it really builds up quite quickly but when you go through bear markets
+
+[17:36] even once the bottom is in, the transaction fees can still stay relatively low and maybe even go just a bit lower. I mean, if you apply a moving average to this stuff, you can see that the 30-day SMA of transaction fees was lower over here, right? I mean, this is on a log scale. During the bear market, it was going down, but after the bottom was in, it still went lower for a while.
+
+[18:00] right it still went lower for a while even even past that 30-day window right i mean because after after the bottom is in everyone is pretty uninterested in crypto in general just because of how how much it's gone down so something to consider hopefully you guys enjoy the content remember you can check out the stuff at intothecryptoverse.com we are currently running a sale for the month of november and then um uh so make sure you guys check that out thank you guys for tuning in subscribe give the video a thumbs up i'll see you guys next time bye

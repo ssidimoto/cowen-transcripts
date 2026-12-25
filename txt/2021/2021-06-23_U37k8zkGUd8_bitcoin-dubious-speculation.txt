@@ -1,0 +1,113 @@
+---
+video_id: U37k8zkGUd8
+title: "Bitcoin: Dubious Speculation"
+date: 2021-06-23
+url: https://www.youtube.com/watch?v=U37k8zkGUd8
+duration_s: 1066
+words: 3527
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and channel news"
+  - "01:00 Dubious speculation overview"
+  - "04:35 Downside risk analysis"
+  - "09:08 Macro market outlook"
+  - "12:25 Technical indicators"
+  - "15:37 Final thoughts and outro"
+---
+
+## [00:00] Introduction and channel news
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin dubious speculation if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below before we jump in i've noticed that i you know anytime i get a haircut or or anything
+
+[00:24] i get a lot of really funny comments in the videos so uh i want to let you guys know to keep those coming they're they're nice to read um as opposed to the you know the not so nice comments here's a here's a short collection uh ben's v-neck is is bullish for v-shaped recovery um surprise ben is allowed to broadcast from prison i guess the haircut
+
+## [01:00] Dubious speculation overview
+
+[00:51] And the undershirts aren't necessarily doing me any favors, but they do make me laugh when I read these. But let's go ahead and jump in. So every once in a while, we like to do a little bit of dubious speculation. And the reason we do this, as always, is not to say, well, this is where we're going to go. This is where we have to go. It's just to say, well, where could we go based on prior moves?
+
+[01:17] and a lot of times i do this with reference to the 20-week sma we know we did it with bitcoin we did it with year into the upside and then now i just wanna i just wanna look at it to the downside here what is like where could we bounce from have we already hit a level that we could see a nice bounce from in the short term so i decided to dive into a few different indicators and we'll just see what they say again this is nothing more than dubious speculation i know a lot of people
+
+[01:45] like to take some of these things and just like waltz down to the bank and cash it in but it's not something you can do with this stuff it's completely dubious i have no idea what is going to happen in the short term bitcoin could be at 40k tomorrow it could be a 30k tomorrow i don't know all i do know is if it's at 40k the perma bulls will be making fun of the bears if it's at 30k the perma bears will be making fun of the bulls i don't really know i think bitcoin will generally trend up with time but we're going to have corrections along the way that's sort of where i stand but
+
+[02:14] with reference to this indicator if you're new to the channel you'll know what this indicator is it's nothing more than the natural log of the price over the 20-week sma okay and again as i've always said if you're you know if you're um if you have if you know someone in middle school and they're learning about say like natural logs and they're saying why do i have to ever learn this stuff you show them well that in the future if they ever decide to analyze price of bitcoin it might be useful to know
+
+[02:43] how to how to operate these things so what does this tell us well the first thing we should note is that if this if the price is equal to the 20-week sma then you get the natural log of one and anyone knows what the natural log of one is it is zero okay um it is zero so what we could do as always is we could put a line at zero and note that if if the indicator down here
+
+[03:11] is below zero then we are below the 20-week estimate if it's above zero we're above the 20-week estimate and you'll note that in the last in the last market cycle we basically just held support at this level for the for basically the duration of the entire cycle once we really started
+
+[03:32] once we really got going. This time was a different story, but again, we really didn't have any systematic tests of the 20-week SMA, and we went a lot longer between tests, similar to 2013. Again, each cycle will have its own characteristics. I mean, some people think that my interpretation is that 2021 has to play out exactly like what happened in 2013. On the contrary,
+
+[03:56] If 2013 were to play out, then it would basically mean that we don't do anything until November. And then in November, we'd go up like crazy. And by do nothing, I mean probably, you know, be range bound between like 30 to 50K for the next six months. And then we just shoot up like three or four X. That would be if we were to, you know, repeat 2013 with maybe some slightly diminished returns that I didn't know. I can't. This is 126 up to.
+
+## [04:35] Downside risk analysis
+
+[04:22] Or let's say once we broke the prior all-time high, it was, say, 279 up to about a 4x or so. On the contrary, again, I think it's going to take a little bit longer than that. But again, that's not the purpose of this video. So where are we now? What could be the potential downside risk or the downside target before we actually turn around? Well, we can know where we currently are, and we'll draw a line there, okay?
+
+[04:49] And to show you how this works, we know that the natural log of x, which is the price that we're solving for, divided by the 20-week estimate. Well, where is the 20-week estimate? The 20-week estimate is at 48,707. So we're going to change this to 48,707. And where are we currently? Well, right now we're at about point negative.
+
+[05:12] let's zoom in so we actually get it as accurate as possible about negative 0.36 okay about negative 0.36 where does that put us it puts us at again 30 just so you guys make sure it works 33 981 that's basically what the price is currently okay so you see how it works where would we need to go i mean could could you do this analysis without taking the natural log you could but where's the fun in that okay so
+
+[05:39] where would where where have we gone in the past where have we gone before we saw a significant move to the upside now remember this metric this indicator is based on something that's dynamic the 20-week sma but recently for the last several weeks the 20-week sma has actually been relatively static it hasn't really changed
+
+[06:01] a whole lot. I mean, if you come in here and look at the 20-week estimate, it's just been plateauing for a few weeks. Now, it's probably going to start coming down because if we go, say, 20 weeks back from the current area, we're going to be starting to delete some of these candles and replace it with some over here. And unless we quickly move up, the 20-week estimate is going to start moving down. But let's just assume the 20-week estimate is constant, which it's not. But let's just assume it is. Where could it put us if we went to, say, a level where we've often seen
+
+[06:31] the the price at least in the short term not necessarily a sustained turnaround but we've seen it sort of rebound from so this this is a certain level where we've seen it rebound from so let's let's take a closer look at this one so you can see here we had a little bit of a rebound okay
+
+[06:48] In April of 2014, off of that level, we also had a little bit of a rebound here in October of 2014 at the same level with reference to the 20 week. And then also in January of 2015. And then January of 2015 is really when the next cycle really geared up and started to go on this crazy run that we saw. We also turned around at a similar level.
+
+[07:12] in april 2018 now again not all of these are the market cycle bottoms obviously the first two here were not and again i don't think we're going to have like a a three-year period where we don't put a new all-time high so i certainly don't think we're going to be um you know i certainly don't think that like like let's just if we were to fast forward say 18 months if we're still not putting in new all-time highs and then okay then at that point you could probably pretty clearly say that 64k was the top of the market cycle
+
+[07:42] I do think we will put in new all-time highs before then, and this is why I don't think we are at a market cycle top. But where would that put us? You can see we're not there right now. Where would it put us if we went to this level? Well, you can see this level is around negative 0.53. So if we were to go to negative 0.53, where in fact would it put us? Where would the price be? Well, the price would actually be at 28,669.
+
+[08:12] $28,669, which coincidentally is pretty close to where we came early, about $300, okay? Now, remember, the 20-week SMA is not constant, okay? So that's something we need to remember. Store it in your back pocket, tuck it away. Always remember it's not constant. So if you think like...
+
+[08:39] If four weeks from now you're still using that as the area that we have to turn around, you also have to remember that the 20-week SMA will be different at that point. And so it might be worth redoing the calculation if we're still in this sort of chopping sideways movement where we're going up and down, back and forth between 30 and 40K, where basically everyone is leverage trading going long or short. It's just constantly getting wrecked because we just keep wiping everyone out.
+
+## [09:08] Macro market outlook
+
+[09:07] in both directions so but what's interesting about that is you know you it's basically the level it's close to the level that we hit earlier today now again my thinking on the market is that we need a three to six period three to six month period of of a lull in the market where things are no longer bullish in fact they're going to be somewhat more bearish we're down
+
+[09:30] I mean, even today, I mean, I know the price has rallied some since this morning, but we're still down about 50% from the prior all-time high, not quite 50% at this moment, but we're still down about 50% from the prior all-time high. So it's not like anyone's scheduling their Forbes interviews at this point. So what I would say, though, is if we look at this, we can say, well, we know that we've gone to that level before. You know, that is a point where we have seen it turn around in the past, not necessarily in a sustained manner.
+
+[09:59] 2014, we ended up putting in lower lows later on, but we did get a little bit of a rally in the short term. In January 2015, it was a sustained move back up to the upside. Now, you could also go to this point back in December of 2018 and note that we even were further extended from the 20-week estimate. And if we draw a line at that point,
+
+[10:17] we can note that it actually corresponds sitting at negative 0.63. So if we were to go to that level of extension from the 20-week estimate, where would that put us? Well, that would actually put us at closer to $26,000. Remember though, this is the 20-week estimate, which is changing. Imagine the 20-week estimate, say like 45K, and we go to negative 0.63 on that valuation. It would correspond to closer to $24,000. So this just shows you how you can maybe use this to try to get an idea of where could we go.
+
+[10:47] and based on what time frame okay and obviously it's a function of the 20-week sma which is dynamic it changes every single week so it's something to keep in mind now obviously you might point to this one over here and say well this one went down a lot further you know this was a pretty crazy drop back in back in 2011. i don't think we're going to go to those levels again if anything i i think that you know
+
+[11:11] one nice thing about diminishing returns a lot of people don't like diminishing returns but remember diminishing returns are so returned and a lot of these returns are better than you'll find in most other asset classes but a lot of people don't like diminishing returns because it means you won't make as much money as the people that were in the cycle before you generally speaking but it also means that the downside volatility at least on the macro scale can be less i mean look look at this cycle over here look how far down below the 20 week estimate we went it was pretty pretty significant
+
+[11:38] The following cycle, we had three moves into this area. The next one, we had two. So far, we're sort of flirting with these areas. So maybe we won't see the same level of extension to the downside from the 20-week estimate. You might say, well, does that mean we can't go below $29,000? Well, it could mean that we go below $29,000. If the 20-week comes down and we see the same level of extension that we already saw, then of course we could go below $29,000. Is this something you should bet the family farm on? Probably not. Probably not. So with that in mind,
+
+[12:07] that's where we currently are. I mean, you know, we went down earlier today. Obviously, this won't be remembered if we don't go back down there again and have a weekly close at it. But that's where we were earlier today at around the same level that we have bounced off in the past before at least a move in the short term. Now, if you go to say the 50-week estimate, I think it's somewhat interesting because you can see that there have been
+
+## [12:25] Technical indicators
+
+[12:30] a fair number of bounces off the 50-week estimate in the past. There was one right here in 2014. There was another one here in 2018. We had a bounce here in 2019. And if we get rid of this indicator and sort of zoom in on some of these, you can see that, okay, so in 2014 we had a nice little bounce. Obviously it did not lead to new all-time highs, but we did have a nice little bounce.
+
+[12:57] uh that took us up a decent amount i mean especially if you measure it from the bottom of the wick if you go to the bottom of the candle is around 73 and then you fast forward to the you know over here we had a nice little balance about 50 even in 2019 i mean again like you know this is not a market cycle top over here but we did have a little bit of about sort of off the off the 50 week estimate that was about a 50 move if we were to get a 50 move off the 50 week sma
+
+[13:22] then that would correspond to taking us up to around $46,000, which coincidentally is still below the 20-week SMA. But it's above the 21-week EMA. So...
+
+[13:35] In my opinion, things will remain somewhat bearish until we're putting in weekly closes above the 20-week estimate. I know some people don't like that definition, but that's the definition I'm going to use, and I'm just going to stick with it. I do understand that on other channels, they might use a different definition for a bear market. They might say that it has to be, you know, like a...
+
+[13:53] a period of one year of or one and a half years of nothing but lower prices. My definition of a bear market is anything below the 20-week SMA. And I think it's somewhat undeniable that the entire market has changed since we had weekly closes below the 20-week SMA. Think about how altcoins have changed. Think about how the performance of altcoins have changed since Bitcoin went below the 20-week SMA. That's why one of the reasons why I say things are somewhat bearish. The market has systematically changed since that happened.
+
+[14:22] if we get back above the bull market support band and start closing weekly closes below it then i'll be bullish on bitcoin right i'll be i'll be sorry we yeah we have weekly closes above it and we hold it out support then i'll i'll turn back and say hey guys i'm bullish like let's go to 100k i'm just warning you that i think that's going to take months for that to happen okay
+
+[14:42] It could take months to see it actually go above it and sustain it. There's a difference between going above it and then sustaining it and going above it and not sustaining it. Like here's an example where we were below it, we came above it, but then we ultimately did not sustain it. Again, here's an example. We were below it, we went above it, but we ultimately did not sustain it. And then here is an example. We were below it, we came above it, and then we did sustain it, and then we went on this crazy run. So it's not enough just to go above the 20-week estimate. We also want to go above and sustain it, okay?
+
+[15:10] That's the key thing, I think, to remember when we're talking about Bitcoin being in somewhat bearish times. You know, I'm not here to I'm not here to say like, you know, to cherry pick what, you know, to cherry pick with you or argue with you over what's the bear market or what's the bull market. I'm just telling you my definition of it being below the 20 week SMA. That's my definition. If you don't like the definition, then, you know, maybe pretend I'm saying something other, you know, using some other type of terminology. But that's just my definition. Anyways.
+
+## [15:37] Final thoughts and outro
+
+[15:40] this this other indicator you know we've talked about it before i it was i just made it in like a in an evening one night i it's actually more or less just a joke indicator to show how easy it is to fit to four data points um and we know we fit it here here and here on the upside as well as this one so those were the four fits and then it gives you this which uh you know i mean not the best but we did come up a couple times to it but it was not fit to those data points
+
+[16:09] um and uh i mean it wasn't really fit to any of the data points to some degree it was it was more more or less just eyeballed um but then you you look at the downside and you also see okay well we had this one at the bottom we had another one at sort of the bottom but not quite this one hit it this one hit it yeah right there right now but you should note though that just because it hit it doesn't mean it can't go low i mean here's a great example of where you know it's coming close to it
+
+[16:40] then ultimately trending lower later on so just something to keep in mind if you're curious where that the that indicator is right now it's currently at around 30 747 or about three thousand dollars shy of the current prices or where we were earlier today
+
+[16:54] um but anyways hopefully this video has been useful sometimes related to a little bit of dubious speculation on the channel to understand some of the downside potential for bitcoin in extension of the 20-week estimate based on historical moves if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below remember to check out the premium list if you want to know how to navigate these markets and check out the merch store you can find links to those in the description below as well
+
+[17:19] As always, if you want to leave a comment roasting me, that it's completely fine. It's a nice comical relief when sorting through all the comments of people kind of sharing their emotions on the market and whatnot. But anyways, make sure you guys subscribe, give the video a thumbs up. I'll see you next time. Bye.

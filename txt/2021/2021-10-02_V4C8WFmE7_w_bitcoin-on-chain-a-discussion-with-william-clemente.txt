@@ -1,0 +1,288 @@
+---
+video_id: V4C8WFmE7_w
+title: "Bitcoin On-Chain (A Discussion With William Clemente)"
+date: 2021-10-02
+url: https://www.youtube.com/watch?v=V4C8WFmE7_w
+duration_s: 2687
+words: 8635
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 INTRO"
+  - "01:45 Bulls vs. Bears On-Chain"
+  - "03:43 Strong Hands vs. Weak Hands"
+  - "06:27 Long-Term vs. Short-Term"
+  - "08:37 Smart Money vs. Dumb Money"
+  - "09:00 Whales🐳HODL🌊Waves"
+  - "10:55 Bear in Mind"
+  - "12:00 Transactional Speculation"
+  - "14:22 Macro Shifts in the Market"
+  - "16:32 Fine Wine🍷Tools"
+  - "18:42 Bullish On-Chain Data"
+  - "20:48 Sell into Strength"
+  - "21:31 Dead Cat Bounce?"
+  - "24:09 Are Whales Selling?"
+  - "26:13 Delta Valuation Model"
+  - "27:50 Buy into Fear"
+  - "29:09 Summary Leanings"
+  - "29:58 One Spark🔥Demand"
+  - "32:50 Off-Chain Data"
+  - "33:28 Market Cycles"
+  - "39:47 PlanB’s S2F"
+  - "40:58 Clemente’s Floor Model"
+  - "43:39 OUTRO"
+---
+
+## [00:00] INTRO
+
+[00:00] Hey everyone, and thanks for jumping back into the cryptoverse. Today, we're going to do a collaboration with Will Clemente. He is a popular on-chain analyst. His Twitter is already blowing up because of all the great analysis he puts out.
+
+[00:17] i will say before we get started please go follow will on on twitter you will not regret it he does a ton of great work on there and i have nothing nothing but good good things to say about him well it's a pleasure to have you on the channel hey ben thanks for having me on man i've been uh pumped all morning to hop on here and uh shoot the breeze with you yeah here we go so on chain is is something we sometimes talk about on the channel but
+
+[00:47] it's it's nice to actually get the opinion of someone who studies this stuff day in and day out so just sort of like to to open everything up could you could you walk us through you know where you see the market right now specifically for for bitcoin um you know maybe maybe describe like the current market conditions based on what you're seeing on chain what you you know are you bullish are you bearish why do you think that and i'll just give you the floor for a little bit and then we'll
+
+[01:16] talk about some more specific questions after that sure do you mind just uh enabling the share screen and i could pull up some charts sure thanks all right cool can you see yeah we can see all right cool so i think like there's there's two main bull and bear cases in on chain um first of all we we have the bullish case which is uh predominantly you know just
+
+## [01:45] Bulls vs. Bears On-Chain
+
+[01:54] the accumulation that we've been following and we'll get into the different ways that that we're looking at this um and then the bearish case is more so in the in the transactional activity um and so we'll start we'll start with these accumulation trends um so first you're seeing and i guess i guess where we can start is um over time you see that this behavior between long-term and short-term holders um you see this divergence between the two where when you're going into strength you see um
+
+[02:24] The long term holders begin to sell their bags and the short term guys. So the speculators come in the market and basically buy their bags the whole way up. You head into weakness. The long term holders then reaccumulate those coins. The short term guys move out of the market. And then once a certain amount of supply is locked up by these long term holders amidst the bear market, you get some sort of supply shock or supply squeeze effect and you move up. And so you can look at this two different ways.
+
+[02:50] So first of all, we can look at what I have on the screen here, and this is using Glassnode's entities data and specifically their liquidity. So this is looking at the spending behaviors of all the different entities on chain. So an entity is defined as, it's just a forensically clustered address that's saying, okay, it's one person, it's one corporate balance sheet, it's one fund, it's one custody solution. And so you're looking at the spending behavior.
+
+[03:17] of those entities so for there's highly liquid liquid and illiquid the highly liquid guys they sell over 75 of the coins they take in or they only hold on to 25 of the coins they take in the liquid guys they take in about half move out about half and then the illiquid guys they hold on to at least 75 75 of the coins that they take in so aka they only sell 25 of the coins they take in
+
+## [03:43] Strong Hands vs. Weak Hands
+
+[03:43] So this ratio I have up on the screen in this blue line, this is a ratio I created with Willy Woo maybe two months back. And it's a very simple comparison of you're just measuring the strong hands. So the liquid guys divided by the highly liquid and liquid guys. And so what you get is essentially the movement of coins from strong to weak hands or from weak to strong hands. And so when you look at this in kind of a broader sense, what you'll see is that when we head into these major bull rallies,
+
+[04:13] you start to see coins get locked up by these long-term investors. So you see here, we get a down draw here. Boom. And then when we head into the bear market, you see a lot of coins move from these long-term investors and start to get...
+
+[04:26] start to become liquid again as we're moving down. And then you get into the bottom of the bear and you start to see a bottom carve out of that. And then we move into the next bull phase and you start to see those coins get locked up again. And then heading right before, you know, into this little mini summer bear market, whatever you want to call it, you start to see a lot of coins become liquid along with this. Another thing we can talk about, but the exchange balances, right? Everyone, everyone I think is aware of.
+
+[04:52] the exchange flows at this point, you start to see a lot of coins move on to exchanges. You had about 145,000 coins that moved on to exchanges in about a three week period in early May, along with these coins becoming a liquid. So this, at this time, you know, would have, would have turned bearish. Didn't have this metric at the time though, just for the record. But here, what you see is that, let me see if I can get a more zoomed in version. Here you go. So keep an eye on the blue line.
+
+[05:19] you'll see we had this bullish divergence where coins were starting to get locked up by these long-term investors with little spending history while at the same time we had price kind of grinding sideways bearish and then we got some you know i guess you could call this an i like called an impulse right upwards and then recently you started to see a second move up um let me pull up the most recent newsletter here i've just drawn i've just drawn it out a bit better
+
+[05:48] um you'll see here the the purple line is is the exchange supply shock ratio that's comparing the amount of coins available bought on exchanges to the amount that aren't but you see this divergence between the two in summer and then we've just got this recent one over the last call it you know month or so and so that that's one of the main trends that i'm following um you can also look at
+
+[06:11] So this is more so looking at like the qualitative view of the investors that are buying coins. You can also look at it in a more. So this is using the liquid data. The other way to look at it would be based off of the amount of time that the coins are being held. So you're differentiating in two ways because you're defining these strong hands.
+
+## [06:27] Long-Term vs. Short-Term
+
+[06:39] by either their spending behavior or just the amount of time that they're held. So like glass nodes run some statistical studies and they find that once coins are held by entities for a certain amount of time, the likelihood of those coins being spent drops off. And so hence we have something called long-term holder supply. And that's glass nodes definition.
+
+[06:59] And so what you see is the same dynamic that we that we talked about earlier into the bull market. The amount of supply held by long term holders decreases into the into the bear market. It increases and then conversely with short term. You're also seeing a large amount of coins getting locked up by not only the entities with little selling history, but also these long term guys. So you're starting to see a these long term holders by discounted BTC.
+
+[07:26] but also the short-term guys aging past that 155-day threshold. And to me, that's pretty interesting because when you go back five months ago, well, where were we five months ago? That was May 1st, right before we absolutely dropped off. And so to continue to see the long-term holder supply increase, which is...
+
+[07:45] by the way, at all-time highs, along with illiquid supply being at all-time highs. When you continue to see that increase, to me, that's pretty remarkable. Just given the context of where we were five months ago, you had these people hold the whole way down and have kind of set that floor. And if I can find, can you see Glassnode? I just don't know if I move the tab, if you can still see it. Yeah, I can see your screen. Okay, cool. It's interesting because it really does show, I guess,
+
+## [08:37] Smart Money vs. Dumb Money
+
+[08:29] I mean, it's more or less what we all sort of naturally think anyways, the idea that there's longer term holders. And when the market goes parabolic, they're selling off to the people that are more so just in it for the shorter term timeframes. And it's almost like the smart money selling to the dumb money to some degree. Exactly. Would be sort of like the most brutal way to put it. No, exactly. That's what it is.
+
+## [09:00] Whales🐳HODL🌊Waves
+
+[08:58] I couldn't get that chart to pull up. But here's another one. This is whales. So you're looking at all the entities with more than 1,000 BTC. And then you're filtering out all the exchanges. You're filtering out Grayscale. You're filtering out the Purpose ETF, QBTC, like all these known entities that we can identify, right? And so you're just getting what are the unidentified whales in the market. And what you see is like when you look at this in a broader context.
+
+[09:26] when you have these large upticks you know you have this one that that didn't translate to positive price action although i would argue that this slope isn't quite as high as this one and maybe i should also highlighted these zones here although we dumped after but a general the general point i'm just trying to get across with this chart is that when whales start buying you know that that's generally at the beginning of of when you want to really start buying uh heavily you know
+
+[09:54] Whales really kind of initiate these price rallies because they have the big money in the space. And they also start to sell into strength, just like the long-term holders. So this is basically a chart following the smart money in the market. And we've just started to get an uptick in the whales in terms of their buying. And you can see like they sold the top here. They sold into strength in 2017. They sold the top in 2019, also in 2013. And so this is a pretty telling sign to me.
+
+[10:23] we've had whales buying since i think it's july 27th or july 28th they bought over eight billion dollars of btc and so that in correlation with um you know some of those other accumulation metrics we touched on um also you can look at like the hotter waves right um this is showing like the last time supply was moved in each denominated cohort you have an all-time high in supply that hasn't moved in at least a month so over 93 of supply hasn't moved in at least a month and so
+
+## [10:55] Bear in Mind
+
+[10:51] that that's that's real that's really the bullish case for me um but when we talk about what's what's the potential bear case um that really lies for me in a lot of the transactional activity so we're looking at transaction count what's the mempool look like um you know we can look at fees as kind of a proxy for for demand of of the network um you can also look at
+
+[11:14] active addresses, active entities, which is using Glassnode's clustering data. And then also entities net growth is another chart that I like to look at. So I can pull that one up. And this is looking at, so we look at all the entities on a given day. You look at the new ones coming on the network and the ones that are perceived as dormant. So they hold no coins and they aren't active at all. You subtract them and you get this net entities growth chart. And what you see, let me throw a moving average on here.
+
+## [12:00] Transactional Speculation
+
+[11:44] uh here so go ahead go ahead sorry oh no i mean i was just i was i'll let you finish with this with this train of thought i was going to go back to one of the other charts but yeah go ahead and show the um the transaction stuff you were talking about so you'll just see like this is dropped off a cliff and we're still kind of hanging down here in like no man's land um you know i think you could make an argument like a counter argument to this though and say you know maybe just the speculators are gone um and when you look at like
+
+[12:17] what what size transactions have dominated volume it's it's been really large transactions like over the last week you've seen i mean over the last month um we've seen a spike over the last week but it's really been over the last month you've seen these large um you know 10 million dollar plus transactions dominating all the volume on each given day so i think you could you could
+
+[12:38] build a case also you talk about um you know batching transactions i mean exchanges are now using uh batching for their transactions um also the lightning network although i think that has a smaller effect than the other two things although that's probably the popular narrative with bitcoiners but the lightning network is still very small so i don't think it could suck that much of the transactional activity off of the base layer
+
+[13:00] But to me, I think you could make a case both ways and say, A, there's no demand to use the network, but then you could also say, well, you know, these are larger entities that are dominating right now, aka, you know, probably institutional-sized capital. Yeah, I mean, it's interesting because I was looking at that a couple weeks ago, like the transactional, you know, it's not super high right now compared to what we may expect.
+
+[13:28] But the fact that, you know, that large transactions are sort of dominating, you know, I mean, it sort of begs the question, who is that, right? Like, who are those people that are accumulating? And a lot of these guys, you know, I mean, a lot of these guys, these big players, they're not really so much interested in these short term moves, right? So like, for instance, when you're showing one of the other charts, you showed that there was sort of like a fake out in March of 2020, I think, where it sort of seemed like, hey, like, we're heading up. But then there was, you know, there's that pandemic drop, right?
+
+[13:57] uh which i mean took all markets all markets by storm there but those are the sort of things i guess where you know on chain is not really meant to predict what's going to happen tomorrow right it's not it's not trying to say like hey this is going to happen tomorrow because again it's all on chain we can't we don't see everything that's on on exchanges and whatnot and i'm sure it doesn't account for you know cascading liquidity events and that type of stuff um
+
+## [14:22] Macro Shifts in the Market
+
+[14:22] Would you agree that on-chain is more so used, say, like for macro shifts in the market, like gearing up for another bull phase, even if it means like it might not happen next month or two months from now? Because, I mean, we can see that the transactional count is not high. We also know historically a lot of times speculators will come in once it's already going parabolic, right? So like if you go back and look at this chart.
+
+[14:50] You know, in 2020, the price of Bitcoin was doing relatively well. I mean, we went from $3,800 in March to, you know, to well over $20K by the end of the year. But it's not like the transactional, the transaction stuff didn't really go up until the very, very end. And then it really spiked going into 2021. You say that also with the long-term and short-term holder dynamics too. Right, yeah, exactly. So it's almost like, it's almost like,
+
+[15:18] it would make more sense to be buying. Once you get to that mania phase where the transactional account is going through the roof, it's like, well, you kind of wish you had your position before you got to that phase, right? Yeah, totally. So I think you framed it well. Some people say that they use on-chain on shorter term timeframes. I think there's some tools, on-chain tools that you can, but...
+
+[15:46] For me personally, I think the sweet spot, maybe it's just the way that I interpret things, but I think the sweet spot is like one to three months out. I mean, I know some people that look at like intraday exchange flows. I mean, I don't look at any of that. And like, I'm, you know, I'm dude like on chain for a living, right? The thing is, the thing is, if I was a whale and I was going to, you know.
+
+[16:10] if i could just send some large amount of bitcoin to an exchange and dump the price right everyone like freaks out oh my gosh this guy's selling you know i'm gonna do that right just it tells ten dollars in transaction fees to just send the btc to exchanges and then you can go short and then the market dumps because they freak out because everybody thinks that someone just moved a bunch of coins on to sell and then also like the heuristics just like
+
+## [16:32] Fine Wine🍷Tools
+
+[16:34] It's like fine wine, right? I don't drink wine. But over time, the algorithms and the clustering heuristics that these data scientists are using at Glassnode, it gets better over time. Whereas the exchange balance data a month ago is not going to change much. But over the last day or two, well, when you look back at it maybe in a week, it might look a little different. So when you're talking about stuff on an interday basis,
+
+[17:01] You can get caught up in a lot of noise there, so I don't pay too much attention to that. I think when you're looking at the shorter-term timeframes, you can look at order books, and we can get into this too, like these massive bids on Bitfinex and perhaps a nuanced view of that that I have. But I look at order books and then also the derivatives data.
+
+[17:24] The derivatives data, in particular, the futures data is probably the most important information for what's going to happen over the next couple of days, what's going to happen even over the next couple of hours. When you're looking at things like the futures basis or funding rates, or you can look at just open interest.
+
+[17:42] these these derivatives metrics are much more important on the shorter term time frames. And then also your price structure. Right. You're talking about, you know, just moving averages in the sense of mean reversion and then also price structure. I think those things hold a lot of weight in the short to intermediate term. But when I'm when I'm looking at what's.
+
+[18:01] um you know the the macro of bitcoin right when i think of i kind of think of myself as as an economist of bitcoin um it's just you know economists don't have a fully open transparent ledger that they're able to pull their statistics from but i think we can build a case for what's going to happen in the broader sense and then when you're talking about these more shorter term price fluctuations you can use some of the tools that i mentioned yeah i mean
+
+[18:25] One of the things that I've often, and I think I'm not the only one, but I'm sort of coming around to it and I'm appreciating on-chain data more and more as I explore it myself. One of the things I'm interested in, and I think a lot of people are interested in, is anyone who's been following on-chain data for the last two years or so is fully aware that most on-chain...
+
+## [18:42] Bullish On-Chain Data
+
+[18:49] data is is very bullish right and and i mean again why shouldn't it be i mean the price of bitcoin has gone up from 3100 in 2018 and now it's trading you know at just shy of 50k there's obviously been a lot of i mean if you had to be either a bull or a bear you would have been much more better off being being a bull during that during that time frame but like in the future what are some indicators and i know you already touched on one of them so maybe we could revisit that as well but what are some indications that
+
+[19:18] we are getting overheated from an on-chain perspective and like could we look back specifically at you know that phase of 58 to 64k and say hey like in hindsight this is what was happening even if you know so so in the future when we see this same type of stuff happen again
+
+[19:40] It could be an indication that, you know, that we are we are in fact getting maybe not to like, you know, a market cycle top. I mean, even even a market cycle is somewhat ambiguous anyways. But we're getting overheated in the short term and maybe we need to pull back for a little bit. So could you like walk us through what you're going to be looking for to try to identify that? Yeah, totally. I think it's a it's a really valid question. You know.
+
+[20:05] I think, first of all, on-chain really has gotten the spotlight over, call it, the last year or so. And at the same time, we've been in this raging bull market. So I think there's a bit of correlation there. And then having some of the bigger names bullish in that 50, 60 range definitely wasn't a great look for the space. But we live and learn. We have new metrics now. Remember the blue line we were looking at earlier, the liquid supply shock ratio? That's one of the metrics where...
+
+[20:32] if i had used it back then maybe i'm just coping but you know if we had that back then i would like to think you know once you started to see a really strong move down in that before price moved down that i would see that as a leading indicator similar to how we used it to call the reversal at 30 35k another thing is we talk about the behavior of these long-term guys and the whales so as a general premise like these these these entities don't perfectly sell the top right they don't like a top tick every market cycle
+
+## [20:48] Sell into Strength
+
+[21:00] you know, they, they, they accumulated the whole bear market, or in this case, you know, a lot of these guys bought 30, 35 K they're slowly selling into strength into the, into the, you know, the, the main part of the bull run. Um, they're not worried about perfectly timing these tops. So when you start to see long-term holders and whales start to sell, that's an indication of, okay, you know, maybe we're in like the fifth, sixth inning, right. And then you have this crazy euphoric, you know, speculative bid that drives the price up, um, into these kinds of.
+
+## [21:31] Dead Cat Bounce?
+
+[21:28] blow off tops that we've seen traditionally this is one of the metrics that i've been looking at lately to kind of identify are we having some kind of dead cat bounce right people are talking about is this just another complacency shoulder like we have here from an on-chain perspective this is one of my favorite metrics to try to build a case for or against that
+
+[21:50] This is our spent output age bands. So we're looking at all the spent outputs on a given day. And similar to the HODL waves, we're separating all these different entities into, we're separating all the outputs, not entities, based off of these different denominated time cohorts. And so we're looking at every day, how much of, what percentage of all the outputs are coming from these different, you know, these different specific cohorts.
+
+[22:17] When you had this dead cat bounce in 2017, you see this crazy spike. We had outputs over six months because I've deselected up here. You can see I deselected all the ones under six months. So we're looking at the closest thing you can get to that long-term holder threshold. Because remember, that's five months. So here we're looking at six months. It was 45% of all the outputs when we had this dead cat bounce were those long-term investors.
+
+[22:41] And so this would have been a huge red flag that you're seeing all these long-term guys use this move here to just jump ship and take exit liquidity. Whereas here, we had this one-off spike in August. But generally, we've actually seen the average age of all spent outputs in decline. And we can see this in another chart. This is ASOL. So this is average spent output lifespan. Very similar. Seeing a decline there.
+
+[23:10] And then also this is this is coin days destroyed. So the way you think of this, let me zoom out. The way you think of this is like if a coin is in a wallet for one day, it's accumulated one coin day. If it then moves out of that wallet, then it's destroyed one coin day. And so, you know, when you have high destruction, that means that old coins are selling.
+
+[23:35] And so you can see we've been in this like perpetual decline since like November of last year and more specifically zooming in here. I mean, you can see we had this spike on this rally, but generally, you know, we continue to decline in terms of the amount of coin days that are being destroyed. So you're seeing you're seeing strong hodling behavior. We talk about accumulation from these long term guys. You're also seeing low spending in them. It's just another way of kind of looking at the same thing.
+
+## [24:09] Are Whales Selling?
+
+[24:04] So to me, like to answer your question, I know I went off on like a whole tangent there, but what I would be looking for is, are these long-term guys starting to jump ship? Are we starting to see whales selling? That can kind of give us an indication of, oh, you know, we're getting towards, you know, the latter half of the bull cycle. And then also we can look at some of these more oscillator kind of metrics in terms of on-chain. So this is one of my favorites.
+
+[24:29] This is the market value to realized value ratio. So we're looking at the market value, obviously, is just, you know, supply of Bitcoin multiplied by the price. And then we have the realized value. So realized cap is the capitalization of Bitcoin based off of when coins were last moved. So, for example, like if Roger Ver, let's say, you know, he bought Bitcoin at like a dollar. Let's say he bought 100,000 coins. That's $100,000 that he put into the network.
+
+[24:57] In realized cap terms, now, if he hadn't moved those coins at all, there would still only be $100,000 added to realized cap, even though in market cap terms, right, I'm just using a 47K Bitcoin example, you know, that's a $4.7 billion chunk of that market cap. So you're basically getting like an on-chain VWAP, which is just a volume-weighted average price, and you're getting the average price based off of where investors kind of...
+
+[25:25] bought in or what their cost basis is. And then you run the ratio of the market of the market cap to realize cap. And so when you Z score that, and this is what this metric does, you'll see, you know, you get these nice little buy zones down in the bear market. And then also we have these overheated zones above. And so we kind of poked into that, but we didn't really poke above the range like we did in previous cycles. So this is another valuation mile, you know, based off of this, I would say we're, we're relatively you know,
+
+[25:55] underheated if you will let me pull up another this is one that i've created myself i actually created it like two days ago well this hold on let me i'm going to use the newsletter because it's labeled so it'll just be easier for people to follow along sure so this is i call it the delta valuation model and so what delta cap is and this is all this is using delta cap it's the difference between the average cap
+
+## [26:13] Delta Valuation Model
+
+[26:23] So the all-time moving average cap of Bitcoin and the realized cap, which we just talked about what that is. And so Delta cap is, you know, it's a very conservative floor, right? Like it's rarely gotten hit and it usually underestimates, but this is like the absolute on-chain floor. And so when you take a multiple of that, you've also got these nice tops that you can kind of pick off.
+
+[26:47] put these little red circles here uh and then and then the the blue line is just the mean between the two and that's just been an interesting level that price has interacted with historically like you look at 2019 but you can see we're in this you know right in the middle of it we're not really you know
+
+[27:03] If you're along the bottom line, right, like if you're near a delta cap, you can take statistically more risky buys, right? Because your upside is way more skewed than the potential downside. And then same with the top. Like, you know, once we cross above this blue line, it's probably a good time to start de-risking a bit. So the green line is sort of like if the bears are right and we end up going into like a long bear market, then the green line would probably be sort of like the absolute floor as predicted on chain. Is that right?
+
+[27:33] Yeah, for sure. And you can use that in confluence with RealizeCap. So RealizeCap, as we mentioned, is basically like the cost basis for all the market participants. And so whenever you start to go below RealizeCap, by definition, you have capitulation in the market, right?
+
+## [27:50] Buy into Fear
+
+[27:58] you're essentially saying that the market is below what everyone's average cost basis is so let me just pull this chart up so you can see what i'm talking about so once you go once you start going below realize cap that's that's when you want to start accumulating heavily um versus you know when when you get really close to um the some of the top cap models it's time to de-risk it's also the same time when people don't like to buy as well right when everything right oh yeah
+
+[28:28] Like here, you'll see like, this is when, you know, the market and aggregate is underwater, underwater, underwater. So using this in confluence with the Delta cap, you know, if I were to, I don't want to like waste another 10 seconds, but if you added on Delta cap here, right. Buying between Delta cap and realized cap is when you really want to buy heavily. Yeah. I mean, it's, it's sort of like one of those things where.
+
+[28:52] Yeah, like no one really wants to buy at those levels and most market participants leave. But that's actually where all the real money is made. You know, buying in the bear market is the ideal scenario, I think. So let me ask you, let me ask you a couple more questions here. So you've, you know, I really like what you've done because not only, I mean, you showed the on-chain data, you've made the bullish case, but you also presented some stuff that said, all right, well, what about the transactional stuff? Like that doesn't look like it at the moment. It's like incredibly bullish, but.
+
+## [29:09] Summary Leanings
+
+[29:21] we also know that the bullish times come at the phase where you don't really want to be the person buying at that point anyways um what are you leaning towards like right let's say like what are you leaning towards right now like oh if you if you take everything under the sun that you have do you lean bullish do you lean neutral or do you lean bearish so i definitely lean bullish especially when we talk about um you know
+
+[29:45] into the into the latter half of q4 um leading into q1 of next year and that's just based off of these supply dynamics because i think transactional stuff is definitely important to keep in mind but i think the the supply stuff trumps everything where i think of it as you know we've basically laid out the gasoline right and all you need is one spark and so
+
+## [29:58] One Spark🔥Demand
+
+[30:07] Once the liquidity that's on exchanges is overcome, once you start to – let's say you have some big announcement and there's a huge amount of demand. Well, once that liquidity on the exchanges is maxed out, then you have to source coins from the outside, right? And no one wants to sell because we're seeing this large amount of holdings. So the only way for people to buy Bitcoin would be for the price to have to go up. They have to bid the price up.
+
+[30:36] we have the fuel laid out we have the gasoline laid out but now you know it's a it's a question of like do we get that spark you know do you get it an announcement we're talking about these whales right we had sailor announced that he bought whatever two weeks ago i forget how much he bought um i think it was a couple hundred million and you know it was all in the on-chain data i made a post and i said look you know we've been tracking whales have bought x amount of btc you know sailor bought a small chunk of those well
+
+[31:02] Who, who, you know, what are the other names that have bought the rest of the coins, right? Like he accounted for like two or 3% of all the whale accumulation we've been tracking. And so, you know, I think, you know, if you start to see some people stick their neck out, you know, you'll start to see some external demand come in. Also, you know, he's talking about like the ETF chatter. There's, there's many things or, you know, you talk about maybe Elon reversing his stance on, on the regulatory, I mean, with the ESG stuff.
+
+[31:31] We have some favorable regulatory news come out. I think there's a lot of different. I think like there's a lot of different catalysts that could set it off. But when you talk about, you know, is is the you know, is it laid out in preparation for some kind of massive rally from a supply standpoint? I think absolutely. But right now we just we just need the demand to come in. And if you start to see that once again, like once that once the liquidity is is completely saturated on, you know, on exchanges.
+
+[32:01] you're no one no one's at least now from what we've been watching over the last couple months no one wants to sell their btc these long-term guys are sitting on their coins their holdings are at all-time supply i mean at all-time highs the only way that these people are going to be able to get their hands on btc if these trends continue is going to be for price to get bid up so that that's kind of my base case also the transactional stuff sometimes is a lagging indicator because as we talked about sometimes that just happens when
+
+[32:27] all the speculators are gone. And we're talking about, you know, we've got these, you know, the networks dominated by these large transactions as well. And so I definitely lean in the camp of being bullish, but, you know, I don't think it's everything is completely rosy from non-chain standpoint. You want to see that follow through from that transactional stuff once we start to pick up. Like one other thing is you can look at like off-chain stuff to also make an argument against retail being in the market. You look at like Google searches.
+
+## [32:50] Off-Chain Data
+
+[32:57] right or you look at coinbase app downloads and all that all that kind of stuff um you know that that's all way down i remember coinbase was like number one on the app store now it's down at like 40th or something yeah well i mean the whole speculator argument i mean that's what we need right like the the everything's
+
+## [33:28] Market Cycles
+
+[33:15] ready. We just need the speculators to speculate and bid the price up. And bidding the price up, we'll get the longer term investors to move Bitcoin to the exchanges to sell it to them whenever it gets to those prices, I guess. So, you know, there's also been a lot of talk about Bitcoin and market cycles and that sort of stuff. And I'm curious what your thoughts are. You know, you mentioned, you know, things look great right now. And from an on-chain perspective, there's a lot of reasons to be bullish. Do you have
+
+[33:45] you know do you do you have like any ideas or any any projections on where you think bitcoin's headed do you think it's going to end this year like do you is there is there reason to be super bearish heading into 2022 or just kind of give me your thoughts right there like do you think we're gonna we're gonna rally for a bit longer or what do you think sure so from like a very macro perspective um i'll show you this chart and then the other one i don't i don't know where it is which newsletter put it in so i'll just
+
+[34:14] talk it out loud. So this one is looking at that illiquid supply shock ratio and measuring it over time. What you see is that over time, this has been kind of this perpetual decline until early to mid last year. And this was just saying, you know, in aggregate, supply was becoming more speculative or moving to more speculative market participants. So we started off in the bottom half of this channel, moved up into the latter half, and then coincidentally, you know, right after COVID of last year,
+
+[34:43] Perhaps maybe because people are now viewing Bitcoin as some kind of inflation hedge. You've seen us break out of this channel and now we're kind of free floating in what's uncharted territory. So this and then you pair it with something called the long term holder supply shock ratio. We like to make all these fancy names for these things. It's just a ratio of the long term holders divided by the short term guys. And so when you plot this out, we've we've reached this this.
+
+[35:10] zone of of what i consider to be supply shock right like it's you know and when you head into the bull market you see you see the ratio decline as short-term guys take up larger portion of supply um and then into the bear market you see the the converse effect where
+
+[35:24] the long-term guys soak up supply. We've reaccumulated all the way back into that zone of supply shock faster than we have any other time aside from the mid 2013. Like, you know, 2017, it took a while. It took about a year and a half for long-term holders to completely reabsorb those coins. Now it's taken like five months. So, you know, that's completely different. I personally stand in the camp of we move away from the four-year cycle, especially because
+
+[35:54] miners are really relevant like their selling pressure is irrelevant plus a lot of them aren't even selling like i work for a bitcoin mining company and i can tell you like you know these guys are looking to hold their btc for the most part and then also you see that in the data um you know you've seen generally
+
+[36:08] You know, you see some selling into strength like in February of this year. But generally, you know, miners are holding their coins more than ever because they have access to the capital markets. And so I just don't think the miner sell pressure is relevant at all. You talk about like when you have the ETF, right? Let's say they have to sell 2% of the supply that they hold, you know, as a fee. Well, that sell pressure is going to be way larger than especially whenever we get an ETF, you'll probably see a lot of new capital flood in. But, you know, that sell pressure can be way larger than anything from mine.
+
+[36:38] or also exchanges. Not all exchanges do this, but you also see like Coinbase say they're taking 10% of their revenue and putting it into crypto assets. But most exchanges just take the fee and sell it onto the open market. And when you look at all these different dynamics, I think.
+
+[36:54] The mining, the whole four-year cycle evolving around miners, I don't think you could really make that argument anymore. I think you could say it's a psychological thing potentially. But when you talk about we have these new mark participants in the market and we can see they're here, we know they're here. I think perhaps you're setting up for more free-floating price structure. I'm not in the camp of this whole super cycle thing.
+
+[37:20] I just I just think of Bitcoin as being more free floating. And, you know, you plot Bitcoin out on these very pretty logarithmic, you know, these logarithmic cups. I think potentially Bitcoin just becomes more free floating in correlation with macro stuff, you know, like real rates. And we have these more like dampened volatility moves up and down. That's just my framework of thinking. You know, we'll see if the four year cycle theory holds after this year. But I think some of these some of these like.
+
+[37:49] data points analyzing investor activity are pointing to kind of unprecedented waters if you will yeah no i mean i i mean i completely agree with you i think you kind of hit the nail on the head um and i mean you know on this channel you're in you're in good company uh when talking about you know no longer being on the four-year cycle because i yeah i've never really um believed that as much but it's interesting that you you know you mentioned the idea of sort of a fleet a free-floating type thing
+
+[38:18] the problem i think with market cycles to some degree and we've talked about this a little bit recently is is how they're somewhat ambiguous like in defining like what even is a market cycle like when does it start when does it stop you know like i mean do you define it by a certain drop in the market like does it have to drop 80 is that what defines a market cycle because if it's only an 80 drop then you could say that middle of 2013 was a new cycle because we had an 80 drop in the middle of 2013 and then we kept on going
+
+[38:45] So it is interesting. And I do think that as we continue on, I agree. I think we're going to veer away from that four-year cycle. But I would say, and I imagine you would agree that, maybe you would agree, I don't know, that the halving, while it might not always catalyze a 100x move in the market, it probably will be a reason for some hype to be generated around Bitcoin at the time. We've seen that now three times.
+
+[39:15] Yeah, I think about it like if we all have these four-year cycle models, like if all these institutional guys are looking at the stock-to-flow model or whatever, we have these logarithmic models. They're saying, okay, well, this phenomenon happens every four years. Why am I going to wait until the months before? I'm just going to front-run the thing, right? We're going to another perpetual bear market. I think when everybody is looking for the same thing to happen, then you...
+
+## [39:47] PlanB’s S2F
+
+[39:39] probably don't get that and so i think that that's probably the case with the whole four-year cycle yeah the markets the markets adapt to you know to what we've seen and even and even you mentioned stock to flow we had stock to uh we had plan b on our channel uh not not so long ago and one of the things that he clarified for everyone is that the stock to flow model does not say that we have to peak in 2021
+
+[40:02] um in fact you know his his his prices are are average prices you know not peak prices so in order for us to have average prices of either 100k if it's the stock to flow model or 288k if it's the stock to flow cross asset model you actually have to we need we need to spend some time up at those you know at prices higher than that in order for that to be the average so considering we're not even above those prices yet
+
+[40:27] It would also stand to reason that we have a way to go. I think he's also leaning bullish in 2022 with regards to his cross-asset model, the one that an average price of $288K, I think. Yeah, I'd like to know what his on-chain floor model is. It seems like it's been doing pretty good so far. Yeah, it's been doing pretty. Yeah, it has.
+
+## [40:58] Clemente’s Floor Model
+
+[40:51] Yeah, like I think he said 43K for September. We closed right above it. I have a floor model that's at – let me see. Yeah, where's your floor model currently at? Right. It's just above 39K. This is it right here. So it's not perfect. Like you'll see we went below mid-2017, very briefly in 2018, and then recently. But what it's doing is like –
+
+[41:17] It's not like some crazy calculation. It's just the stock-to-flow model using glass nodes of liquid supply data. So it's basically an attempt to create an evaluation of Bitcoin's real-time scarcity because you're getting the active movement of these illiquid entities. And yeah, that's right around $39,000. So we'll see how it holds.
+
+[41:40] Like I said, it's broken before. I still think though, it just serves as a good proxy to say like, okay, we're near the floor. It's probably a good time to start averaging. Yeah. I mean, that's one of those things where like, you know, like it, all models are wrong. Some are useful, right? Like all, there's not a single model. I think that's going to tell exactly what will happen forever. Like, right. There'll always be deviations from it. I look at this chart and I say, well, the main, the main takeaway I get from this chart is anytime it's below the line, you would have been, you would have been.
+
+[42:10] doing really well had you just bought bitcoin and waited yeah um not not to say that all right yeah the model's not useful if it's below the line no it just when it's below it historically you you know you're doing quite well i mean you you see even when it hit in the bull market uh back in was that like 2017 it still would have been a good time in 2018.
+
+[42:29] and then even even before takeoff when we were at when we were at 10k earlier earlier in 2020 and then the most recent you know june and july or the the slump we had going into the late june and july and whatnot is another example is there any way to i don't know if you've looked at this have you have you speculated on on what this model would be like a month from now three months from now is that something you've looked into yet well no because like
+
+[42:54] It's hard to predict what the illiquid guys are going to do and, like, predict their movement. Like, I guess you could do backtracing and try to come up with some, like, predictive modeling there. But I think it would just be really difficult to, like, predict exactly what, you know, we might have some crazy, you know, the Fed comes out, says they're tapering. All of a sudden, all these illiquid entities start dumping their coins, right? Yeah, so I think it's just hard to predict what's going on.
+
+[43:21] you know with these liquid guys you kind of just follow day to day right yeah this floor model seems a bit more conservative than i think the one that plan b was showing right yeah yeah well hey there's nothing wrong with being conservative the more models the better right you know we just look for confluence and that's all it is yeah i think that's a great point well you know will uh it's been great having you on i you know i think that i think that on-chain data is certainly something that
+
+## [43:39] OUTRO
+
+[43:47] we'll want to spend more and more time looking at, especially as it evolves and the main on-chain analysts become more aware of, or at least we get more of these indicators out and we kind of see how they behave with time. Because one of the biggest things we don't have is we just don't have a lot of data, right? And the more data, the better, right? The more data, the better. But it's been a great time having you here. I would recommend everyone...
+
+[44:13] to go check out will's twitter again he's actually pretty active on twitter and if you like these charts he posts these charts all the time on twitter and um i i do think he's he's certainly a good follow well it's been a pleasure having you on and hopefully we'll have you on on again in the future uh maybe when the market's a little bit crazier yeah that'll be fun thank you so much ben i really appreciate you having me on man and uh
+
+[44:39] I love the conversation. Maybe I'll get you on my podcast here in a couple months or something. All right. Sounds good. All right. Bye.

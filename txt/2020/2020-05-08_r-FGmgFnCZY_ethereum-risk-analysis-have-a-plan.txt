@@ -1,0 +1,159 @@
+---
+video_id: r-FGmgFnCZY
+title: "Ethereum Risk Analysis - Have a plan!"
+date: 2020-05-08
+url: https://www.youtube.com/watch?v=r-FGmgFnCZY
+duration_s: 1378
+words: 4125
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and updates"
+  - "00:33 Understanding risk metrics"
+  - "02:05 Managing market volatility"
+  - "03:34 Historical risk performance"
+  - "05:08 Dynamic selling strategies"
+  - "06:18 Profiting without emotion"
+  - "08:20 Premium content services"
+  - "09:41 Long-term investment planning"
+  - "11:02 Bitcoin and Ethereum comparison"
+  - "12:17 Risk in Ethereum pairs"
+  - "13:52 Historical ratio performance"
+  - "16:02 Market movement catalyst"
+  - "17:36 Ratio strategy analysis"
+  - "18:53 Slow portfolio rebalancing"
+  - "20:18 Strategy risks and context"
+  - "21:09 Conclusion and community"
+---
+
+## [00:00] Introduction and updates
+
+[00:00] Hey everyone, thanks for jumping back into the cryptovers. Today we're going to be talking about Ethereum. And we're going to be looking at the risk metric of Ethereum. We have not talked about it on this channel in about two or three months, so I thought it was time to give you guys an update. If you guys like the content, please subscribe to the channel. Also give it a thumbs up. And if you'd like to talk about these charts, I'll post one or two of them in the Telegram channel, which you can see here in the upper right hand corner of your screen, or find a link to in the description below. We have...
+
+## [00:33] Understanding risk metrics
+
+[00:29] almost 3200 members to go check that out so if you're not familiar with this this risk metric it's just something i use personally to to weight my moves in and out of the market i did a video yesterday of of the bitcoin risk and you know the risk metric for for bitcoin is um is a little bit better optimized i can say that because it's true and the reason for that is is that we have a lot more data for bitcoin it's you know it's been around for um
+
+[00:59] you know, 11 years now, the genesis block being in January 3, 2003. We have price data back to 2010, at least reliable price data. So we have a lot more data and there's a lot more confidence in the risk model. In the Bitcoin risk model, it accounts for diminishing returns and lengthening cycles. So we would expect reduced macro level volatility over the long haul. So it accounts for this.
+
+[01:23] Because if it didn't account for this, then the gauge of the risk in each cycle would change because it might be expecting a bigger dump or a higher rise in the price, but it's never coming because of the fact that we're seeing reduced volatility and diminishing ROI. So with Ethereum, it does not take that into account yet. I'm hoping to transition to doing that with Ethereum.
+
+[01:51] But there's just really not enough data to really adequately dive into that with a lot of confidence. So instead, it's more of a general approach. But again, I will look into optimizing it a little bit more. But if you're unfamiliar with this, essentially, it's just defined as going from zero to one. So it's just normalized. In this way, you can identify.
+
+## [02:05] Managing market volatility
+
+[02:15] hopefully the pits of the bear markets fairly easily by just looking to see when the risk is between 0 to 0.2. Because when the risk is in this regime, we don't stay there very long and it's usually just a matter of time before we start moving out of this risk regime. Alternatively, on the other hand, if the risk is, say, above 0.8, then you're looking at a time that you likely should be selling at least part of your position.
+
+[02:46] And on this channel, I'm not going to go into it in depth in this video because I've published enough videos that talk about it. But we talk about the idea of dynamically dollar-cost averaging in and out of the market using the risk metric so that it weights your buys at lower risk levels higher and it weights your sells at higher risk levels higher. This way you can optimize, essentially, your long-term swing trades, in a sense.
+
+[03:15] The basic synopsis of the risk metric, you can see it goes basically from inception all the way to present day. And you can see several times where the risk was flashing up in this upper region up here, indicating that it was getting close to a time to sell. Now, I like to take the color-coded part out so you can numerically see what's going on. And again, it looks different than Bitcoin. It's not the same.
+
+## [03:34] Historical risk performance
+
+[03:45] But you can see that in each cycle, and note that this is just one cycle of Bitcoin in a sense, so these are sub-cycles within the Bitcoin cycle. So you can see early on, back in January of 2016, the first quarter of 2016, this is when the Ethereum price really started moving. We're going to look at this a little bit later in the video as to what was going on during that time. We've covered it before, obviously, but we'll talk about it later in the video.
+
+[04:11] And you can see that the risk level came up to around 0.8 or so. It then retraced for the better part of a year and then ultimately shot back up to its maximum value that it's seen. So the risk basically was this is defining our maximum risk because the shorter term volatility has been unprecedented during this time. This is why this risk level is higher than this one because clearly this move from here to here is much more substantial from
+
+[04:40] you know, say, here to here, and there is a significant period of time between this peak and over here is about a year. So it starts to reestablish where the risk is if it can continue to, say, support itself at a certain price point. But the general idea is that if you dynamically dollar cost average yourselves, say, starting at 0.5, and you just incrementally go up, then this should help you maximize your profits while at the same time...
+
+## [05:08] Dynamic selling strategies
+
+[05:10] Admitting to yourself that you'll never time the top. And just admit that you're human. Admit that, you know what, I'd rather secure profits than just, you know, take this all-in approach. A lot of people say they're going all-in on something. It's completely ridiculous. The idea that you should really, I mean, this is not financial advice, but I mean, as far as I'm concerned, no one should ever go all-in on anything because you're just, your risk portfolio, you know, your risk assessment is just through the roof.
+
+[05:38] So it's better to diversify and look at it that way. So essentially the idea is you can start selling at a risk level of say 0.4 potentially because, and we've talked about this before, for Bitcoin I more so sell when the risk is getting to around that 0.5 regime, so above 0.5. With Ethereum, because it's not optimized for diminishing returns, I don't actually think.
+
+## [06:18] Profiting without emotion
+
+[06:05] that this risk metric will predict a risk level between 0.9 and 1. I think it's more likely to be between say like 0.8 and 0.9 or even 0.7 to 0.8 at the peak. And because of this, we've talked about this in many videos, because of this you can make a good argument to say, okay, well, at a risk of 0.4, when we get above 0.4 is when you should start considering selling a small position. Not a lot, but if you're doing it dynamically, it would be a small portion.
+
+[06:35] portion. And if you did it, say, using, say, Y between 24 and 25, 2Y between 25 and 26, this would add up to 21Y. So you would just essentially take 21Y equals the total number of Ethereum that you hold. So then whatever the total number you have, you divide that by 21, and that would be what you're selling in this risk regime. And then 2Y in this one, 3Y in this one, 4, 5, and 6Y up here, if it were to get there. So this is basically the idea.
+
+[07:05] Now, you could also do it statically when you could just sell a certain percentage at each risk point. But I do think there is some merit to say, at least considering selling when we're above the 0.4 to 0.5. In this risk regime, you can see several times we came up into that region and then ultimately came back down. It's happened several times. So this is just something to consider.
+
+[07:30] It's not necessarily set on its own. You can set whatever risk tolerance you're okay with. But ultimately, you just need to find something that works for you and stick to it. Because if you don't have a plan, then you're going to go into a futuristic bull market. And greed is going to overcome you. You're going to be filled with this FOMO, in a sense. You're probably going to be continuing to put more money into the market.
+
+[07:56] Your family and friends are going to think you're a genius. And then one day, things will come crashing down. And then at that point, people are probably still thinking you're a genius and that you're unbelievably wealthy. But yet, you're probably more so thinking, I wish I had sold. So at least this metric allows you to systematically take profits. It's not based on emotion. So just take it into consideration. And by the way, if you want to...
+
+## [08:20] Premium content services
+
+[08:23] I do post these videos periodically. I think the last video I posted on this was two or three months ago. But if you want, say, a live risk value, I do have a premium content channel, essentially. So you can just go to intothecryptoverse.com and sign up. And if you pay with crypto, you can get a discount because it'll charge you for six or 12 months. Alternatively, you can also go to patreon.com slash intothecryptoverse and sign up that way. And you would get access to the live...
+
+[08:51] with the live risk metric for Bitcoin and Ethereum, as well as logarithmic regression curves, private Telegram channel, access to these Google Sheet documents that have other stuff on them, and a weekly report that will show you the risk bubbles and talk about them, among other things. For instance, in the last report, we talked about, statistically speaking, what's the best data by Bitcoin? And in the next report, we'll talk about, okay, well,
+
+[09:17] historically speaking what is the best day of the week to buy ethereum if you were to set up a dollar cost averaging approach and you wanted to say optimize that just based on on prior data how would you do so so that would be the topic of the weekly newsletter that will be released this sunday so if you're interested in that then check out either into the cryptoverse.com or patreon.com into the cryptoverse
+
+## [09:41] Long-term investment planning
+
+[09:41] So let's continue on here because you can see that when the risk level drops down to these levels of below 0.2, it's historically when you really should be buying. And it's only happened twice for Ethereum so far. And currently we're ticking our way back up to that 0.4 risk regime. So it's not that far away. The current value, the current risk level for Ethereum is, I think it's around 0.36, 0.37, somewhere around there.
+
+[10:10] So I would say come up with a plan, whether it's using my model or someone else's model or something you make up on your own. It really is important that you come up with a plan because you want to be able to look back in two or three years and know that you went into the market with a plan, you capitalized like you were planning to, and you now have a better life because of it.
+
+[10:34] But again, this stuff is not meant for day trading. If you're going to say, you know, if the price goes down one day and then you're going to freak out and capitulate or if the price goes up one day and, you know, you just put a ton more money in. This is not for that type of investor. It's more so for people who are macro level traders who want to, you know, slowly move in and out of markets over the macro scale rather than trying to lose all their money day trading. So this is the general idea.
+
+## [11:02] Bitcoin and Ethereum comparison
+
+[11:03] So I wanted to put these two side by side so you can see them. So up here we have price, so this one is Bitcoin, and then this one is Ethereum. And I guess I accidentally cut it off here because it goes below this, but you get the general idea. You can see there's definitely some similarities here. It is interesting that if you look at, say, this peak,
+
+[11:27] And then again here, it looks very similar to this one with Ethereum, and then the second one following it. And then you can maybe associate this move down with this move down. And we've talked about this. This is how, you know, if you look at the logarithmic regression equation fit to non-bubble data for Ethereum, and you measure the percent difference between the price and that primary regression band.
+
+[11:53] and extrapolate it out to 2023 and then look at the fair value of ethereum at the time the fair value would be around a thousand dollars and then it the speculative bubble if it were to continue to follow bitcoin's path of diminishing returns then it would put the price of ethereum at around ten thousand dollars so basically we've got 10 times overvalued in 2023 if it were to continue to follow that pattern
+
+## [12:17] Risk in Ethereum pairs
+
+[12:19] So that's where we, or at least I came up with that number. It wasn't just something that I said, you know what, 10,000 sounds like a good number. I'll just say that. You know, 10,000 seems reasonable considering past data. Obviously, past data does not guarantee future returns. We know that, but at least we can use past data to inform our future investment decisions. If you choose to take the opposite and say, you know what, this is what it did in the past, therefore I think it's going to do the opposite in the future, then you can do that.
+
+[12:49] um there's nothing wrong with that but we're just using past data to try to inform uh what we how we how we proceed in a sense um so uh with us let's continue on uh i just wanted to quickly show this so this is this is the ethereum bitcoin risk um so it kind of shows better here like you know the the peak uh the cell the the you know the big cell zone here but this is with respect to bitcoin so essentially this means um
+
+[13:17] You know, back in 2015, Bitcoin got above the 20-week moving average, but in the short term, you know, Ethereum ratio with respect to Bitcoin, you know, it first went down a little, and it went up, it came back down, and then it went up by like 1,700%. I don't remember what the exact percentage was, but we'll look at it in a minute, I guess, but it went up significantly. And then it was slashing the sell signal, but this was not sell to fiat, it was sell to Bitcoin. And then again, down here, it got back into the buy region.
+
+## [13:52] Historical ratio performance
+
+[13:46] And then it went back up to the cell region. And this is again with flipping between Ethereum and Bitcoin. And today, you know, I mean, obviously we're going to have to talk about the elephant in the room because, you know, the elephant in the room is, okay, well, Bitcoin's going up and Ethereum, you know, Ether's just kind of sitting humdrum. What's going on? And, you know, we've looked at this before, so I just want to go ahead and pull it back up. So, if you go back...
+
+[14:13] to uh you know back to 2015 so this is back in let's say october of 2015. so this is when bitcoin first got above the 20-week before it subsequently held the 20-week moving average for the duration of the bull market okay so october of you know middle of october 2015. if you go to the ethereum bitcoin ratio in october of 2015
+
+[14:40] you can see that during that weekly candle, it first went down. The second one, it went up a little. The third one, it pumped significantly. It then ultimately retraced back down. And then in the first quarter of 2016, you can see from January through March, this was when Ethereum made its move. And if we were to, say, take a measured move, it pumped, okay, so it was around 1,800%.
+
+[15:10] And this was with respect to Bitcoin. Now, remember, after Bitcoin held the 20-week, it took a while for Ethereum to see this move. So if we were to just say, let's look at a date range between, say, October 12th out to when Ethereum really started moving with respect to Bitcoin, it was 91 days. So we're talking three months before it really started moving. And remember, if you look at...
+
+[15:40] the time it took so bitcoin first got above the 20 week in october let's say october 12th of 2015 and then it started holding it as support right here 105 days so pretty similar so 105 days started holding the best support it was already holding the 100 week moving average of support but those times were different so looking back at ethereum you can see that essentially this move
+
+## [16:02] Market movement catalyst
+
+[16:07] coincided with bitcoin being above the 20 week and then holding it as support this is what the catalyst was for the move we've talked before about what does ethereum need to see a move and the catalyst is something that is necessary but not sufficient is bitcoin needs to be above the 20-week moving average it doesn't mean that the minute bitcoin goes above the 20-week moving average that you're going to see ethereum pump
+
+[16:32] And we've talked about it, you know, it could take a little while. It doesn't necessarily have to happen right away. So what we would want to see is either Bitcoin continue to stay above the 20-week, well above it. At some point, I would expect Ethereum to start moving. And especially if Bitcoin comes down to the 20-week and then confirms it as support over a multi-week period, then I think it's going to give more confidence back to Ethereum.
+
+[16:59] But you have to remember that this is a game, a macro level game. It's not a daily game or anything like that. And we've also talked about, and this has been right six out of six times, if you just look at past data, the idea was converting from Bitcoin to Ethereum, or sorry, converting from Ethereum to Bitcoin, or say a stable coin when Bitcoin goes below the 20-week and then reconverting later, has worked six out of six times. So how have you done that in the past?
+
+## [17:36] Ratio strategy analysis
+
+[17:27] it would have worked out for you in your favor six out of six times. You would have ultimately ended up with more Ethereum than you had. If you had done it this past time, you also would have ended up with more Ethereum. Because if you look at the ratio, you can see that Bitcoin broke the 20-week on the week of March, what was it? It was March 2nd. It was this week. And then at the top of this candle, so basically right when it broke, the ratio was 0.0253.
+
+[17:58] Had you gotten in when Bitcoin went above the 20-week moving average, so let's look at that. Let's go and look at above the 20-week moving average. The candle closed above it on April 27th. So looking here on April 27th, and then looking, okay, candle closed, the value is 0.0237. So you would have accumulated more Ethereum. Now clearly in the short term, the valuation of Ethereum with respect to Bitcoin has gone down.
+
+[18:28] So the other argument is that converting from Ethereum or converting from Bitcoin back to Ethereum, obviously not all of it. Bitcoin is the majority of my position. It is, it has always been, and it will always be the majority of my position. But Ethereum is number two in my book in terms of where it stands in my portfolio. So what I'm doing is I'm just slowly moving.
+
+## [18:53] Slow portfolio rebalancing
+
+[18:56] to ether as we continue to go forward in time and bitcoin stays above the 20-week moving average i'll just continue to slowly move to ether potentially some from bitcoin also from stable coins because i would i would be expecting a move from ether now if you look at if you were if you have just say converted everything which i know some people like to just go to this all-in approach which i've mentioned is not a good approach but had you done that
+
+[19:23] in the past and taking this 20-week moving average just kind of like your your switch that you flip it would have been right all but one time and the time that would have been it would have not worked out would have been in in april of 2019 when bitcoin went above the 20 week but ultimately the ethereum bitcoin ratio continued to bleed for the rest of the year um even when bitcoin was above the 20 week ethereum bitcoin was bleeding so you know there's no free lunch there's always a risk involved
+
+[19:52] Clearly going below the 20-week has been right six out of six times. Going above it, if you were just, say, converting everything from one coin to the other, it's been right all but one time. We've shown that in prior videos. I'm not going to go through each case where it would have been right, but you can go back and look in a prior video to confirm. And this is why I say everything's about slowly moving in. You slowly move into the market, and then you slowly move out. I think this is the best way to do it.
+
+## [20:18] Strategy risks and context
+
+[20:20] And it helps keep you sane during all these various price moves. So at least consider this as a possibility. We know that last time it took Ethereum three months before it really started to break out. And I think Ethereum can break out again, but it is contingent on Bitcoin staying above the 20-week moving average. So if you see that break, then we're kicking the can down the road.
+
+[20:49] And at that point, I would be converting out of Ethereum back to Bitcoin and or stable coins if Bitcoin were to go below the 20-week moving average. And when I say go below, I mean closing a weekly candle below, not just having a wick go below. I'm talking about closing a weekly candle below the 20-week moving average. That's the sign that I use. So with all that said, if you guys like the content and want to see more of it, again, I do have a premium.
+
+## [21:09] Conclusion and community
+
+[21:16] a list that you can sign up for. It's $50 a month. You'll get access to a weekly newsletter with risk analysis, valuation insights, and logarithmic regression, a private telegram chat room, and access to Google Sheets with the risk metrics of Bitcoin and Ethereum, as well as for those people who like ADA, Cardano, the risk metric is also on there for Cardano. And then this one is for people who want one-on-one correspondence. They like telephone calls over Skype or something.
+
+[21:46] um and if you would prefer to not use patreon i also do have my own website so you can check that out it's just into the cryptoverse.com and you can sign up using either um fiat credit card or uh cryptocurrency and if you sign up with cryptocurrency it'll charge you for six to twelve months as i said but for paying up front you get up to like a 10 to 12 discount for 12 months and like a five percent discount for six months so
+
+[22:13] Obviously, if you aren't interested in paying, I can understand. Definitely at least subscribe to the YouTube channel because I'm sure I'll post some update at some point in the future on this. So subscribe to the YouTube channel. Give the video a thumbs up if you enjoyed the content. Leave a comment down below if you want to tell me your thoughts on it. You can tell me if you think it's a good metric. If you don't like it, just let me know what you think. And finally, check out the Telegram channel.
+
+[22:42] We have a lot of, you know, we have around 3,200 people there. So come check it out. Come chat with us. I'm pretty active there, actually. So if you want to talk, then you can find me there. All right, guys, that'll wrap it up for this video. I will talk to you next time. Bye.

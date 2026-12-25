@@ -1,0 +1,98 @@
+---
+video_id: xJC-PRtoRXo
+title: "Gold Price Prediction using Logarithmic Regression"
+date: 2020-06-26
+url: https://www.youtube.com/watch?v=xJC-PRtoRXo
+duration_s: 867
+words: 2765
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 <Untitled Chapter 1>"
+  - "03:05 Difference between the Price and the Regression Line"
+  - "05:20 Plot the Negative Values"
+  - "06:29 Fair Valuation Line"
+  - "07:20 Percent Difference between the Price and the Regression Line"
+---
+
+## [00:00] <Untitled Chapter 1>
+
+[00:00] hey everyone and thanks for jumping back into the precious metal verse today we're going to be talking about gold if you guys like the content please go ahead and subscribe to the channel turn your notifications on and like the video while we normally jump into the crypto verse and talk about cryptocurrencies we're going to be providing some of our data science models to other asset classes as we've talked about and today we're looking at precious metals
+
+[00:24] notably gold is what we're looking at so go ahead and subscribe also check out the telegram channel here you can find a link to that in the description below as well as the premium list if you want access to exclusive content so let's just go ahead and dive in so what we have here is the price of gold which is the white line and then the green line is our logarithmic fit so first of all look at the y-axis the y-axis is on a logarithmic scale so it's going up 10x
+
+[00:51] 10x and 10x so each move from major tick to major tick is a 10x increase this is so we can capture you know the moves of gold over a long period of time so that you can you can see you know the what it's doing um over say a decade otherwise anything that was going on in this portion over here would be completely dwarfed by the prices today this is why we use the logarithmic scale
+
+[01:15] so the idea is can we can we identify you know a fair value of gold and the way we did it with the total cryptocurrency market cap and the way we're applying the same methodology here is we just took the the percent difference between the price and the regression the the logarithmic difference between those those two and minimize the sum over the entire
+
+[01:35] um price history and when you do that and you fit it to the equation 10 raised to the power a times l of x minus b where x is time and a and b are fitted coefficients then this is the equation you get this green line that you see here and the idea of the green line is to provide what so you know what is the quote unquote fair value of gold
+
+[01:57] um obviously it's somewhat you know it's it's you know somewhat arbitrary i agree but let's just uh let's just run with this and say okay this is our fair valuation price of gold if we're above it then we tend to be in our you know our overvalued territory when we're below it we tend to be in our undervalued territory right now you can see we're basically on the line we're just slightly above the line um now we've also talked about that it's you know it's
+
+[02:23] good to add a general tolerance band there just because of of small price fluctuations on any on you know in any given year or so could really impact it especially um you know some of the ones early on so what we did was we we just gave it our uh you know our our tolerance band in a sense to say okay well in this band you know
+
+[02:45] if it's above it or overvalued if it's below it we're undervalued and if we're in the middle of the band then we could say we're pretty much at our fair value price of gold so our current fair value according to this model is around fourteen hundred dollars now what if we were to look at you know what if we take the percent difference between the price
+
+## [03:05] Difference between the Price and the Regression Line
+
+[03:08] and the regression line so this is this is so that we can identify you know how it moves with respect to the regression line this is what you get now we have a data point for every every single year or every single month of every single year i should say um but note that on this chart we're missing negative values and the reason we're going to fix that in a minute
+
+[03:31] The reason is because we're looking at it on a logarithmic scale, and it only plots positive values on a logarithmic scale. Unless you go in and hack the code and present it in a different type of way, then this is what you get. And we are going to present it in a different way in a minute. So first of all, you can see we had a peak here, another peak, and then a third peak. So you can see each of these three triangles that formed from the early 1970s.
+
+[04:01] out to 1990 and then currently we are in the phase you know starting a little bit before 2010 you can see the first triangle formed and the idea is well what if we are going to repeat what happened last time remember these data points are not prices they represent the percent difference between price and the regression line but remember the regression line is monotonically increasing so it never goes down so
+
+[04:29] over time you know the price as long as it's you know i mean even if it's even if the percent difference between the price and the regression line is not as much here as it was say here because the regression line is continuing to increase monotonically then the price would still be going up
+
+[04:46] So here's our, you know, this is our general, our, you know, our three triangles here. This is just a basic trend line that I drew connecting from peak to peak and identifying that, you know, maybe we come back up to this point, which would be, you know, I mean, currently the valuation shows that we're a little bit more than 20% overvalued in terms of our fair valuation.
+
+## [05:20] Plot the Negative Values
+
+[05:11] but that hasn't stopped us before from going to an overvaluation of you know 350 so you have to take this into consideration another thing is let's plot the negative values so these are the negative so this shows when when we're actually below the band um so the red data points and it's interesting that if you just uh you know you you can extend this out and basically connecting i i just drew up i drew a pair a line from here
+
+[05:37] to to here and then just do another parallel one connecting this point here you can see our you know when we're undervalued we don't really form uh that same type of pattern it tends to be more of a um you know a concave down pattern so this one you saw this small one over here we had a larger concave down pattern uh from
+
+[05:57] 19 you know the early 1900s out to 2010 and now maybe we are interest entering another you know another long-term bull market it's obviously unclear yet but with the you know with the current economic climate gold does tend to do well especially when there's a lot of uncertainty in traditional markets so it would not surprise me if if it continued to do well so let's plot it a little bit more
+
+## [06:29] Fair Valuation Line
+
+[06:23] intuitively so here we're just showing that if it's if it's a hunt if it's at 100 then this is our fair valuation line um if it's below 100 let's say it's at so 40 or 50 then it's then it means it's undervalued so this would be you know 50 or 60 undervalued in the early 2000s um and you can see that you know since 2015 till 2019 or so we were at our fair evaluation line only recently
+
+[06:51] going above our fair valuation line so if if you're not familiar with this i just want to remind you that this is the cryptocurrency market cap regression line our fair valuation line and i'm showing this so we can relate it back to gold you can see we we draw these bands up here to identify speculative bubble peaks and then the lower band down here is to identify you know our hopefully our absolute bottoms which typically is around negative 40 percent for the total cryptocurrency market cap
+
+## [07:20] Percent Difference between the Price and the Regression Line
+
+[07:20] and if you draw the percent difference between the price and the regression line you see this trend line here where you know each peak while it you know the price is continuing to go up but the volatility from the regression line continues to get to get the volatility continues to go down and this is just a sign of the market maturing and becoming more efficient so here you can you can compare this peak here to being overvalued here
+
+[07:45] this peak to this peak and then this peak to this peak so currently we're around a thousand percent overvalued if you want to see more on the crypto stuff then i would encourage you to subscribe to my channel because we talk about crypto a lot on my channel so going back to gold this is our our percent valuation here and i i just drew you know a general trend line from from this peak to this peak we don't really have
+
+[08:07] um i mean because gold tends to move a lot slower than the cryptocurrency market we don't have a ton of useful information in terms of say drawing macroscopic moves like this where we're drawing it from the regression line to the price um but you know if we were to come back up to the top here then this could correspond to an overvaluation of um
+
+[08:30] you know, a significant overvaluation. I mean, this is 100% overvaluation here, so it could correspond to getting up to around the 350% overvaluation again. Now, bear with me here because we're going to go through a few different charts. So the first one is we're just going to draw a trend line, and I'm not a huge fan of imaginary lines, but I do find myself tending to draw them because I think it's interesting to look at macroscopic views with them.
+
+[08:58] more of the you know the smaller time frames i don't think they're as useful but you know when we're looking at longer time frames i do think they can can provide some useful insight so first we're going to draw a trend line from the lower the lower price down here so you can't really see it because it's masked by the it's masked by the logarithmic regression line but if you look here you can see we're drawing it from our price the the price here connecting it up to this peak over here
+
+[09:28] And the bottom, we're drawing a parallel line to this line. You can see it's connecting here to when we break below, and then it also connects up here at the peak. So this is the first one. The second one is drawing the peak here, basically this channel that we were in for a couple decades or so. The third one is drawing bottom to bottom to then support the bottom support here. And then the last one is just drawing peak to peak. If we put all these together,
+
+[09:57] This is what it looks like. And because it's kind of hard for me to, you know, with all the dashes, it can be a little bit hard to look at. So I changed it to just straight lines. But typically when I'm drawing things that are not concrete and they're more, you know, a speculation, I usually draw it as a dashed line. So here we are. Try to stare at this chart for a minute without, you know, just to try to get an idea of what's going on. But.
+
+[10:24] a slightly bullish scenario for gold so if we were slightly bullish maybe we would come back up to the top of the purple band in the early 2020s so if we were to do that you can see that it would put us at a price just north of two thousand dollars because this data point or this line here corresponds to two thousand and we would be going slightly above that and then that would be kind of keeping in line with the peak here to the peak here and then maybe drawing another peak here
+
+[10:54] and then maybe we would return back down to our regression line an even more bullish case that we'll talk about again in another video we'll look at trading view in another video so again subscribe to the channel if you if you want to follow along would be moving up over the next say six or seven years to the red line window so you know you can see we were in this red line down here again right here
+
+[11:18] a third time here um maybe we come back up up i don't think you know i i think the chances that we come all the way back up here and in only six years are are fairly low um but again you know the move that took us from 2000 to 2010 was you know i think it i mean it was it was a fairly significant move like a 600 move um
+
+[11:41] And I mean, you can see we went from around $200 to over $1,000 during that decade or around that decade or so.
+
+[11:53] Don't discount the fact that that could happen. Maybe we don't make it into the band. Maybe it acts as resistance and we come back down to our regression line later on. But I think it's interesting to overlay all these different trend lines to try to get an idea of where the price may be going. Obviously, our more neutral stance in terms of saying, well, we're not going to go up or down would just be to say, OK, well, maybe we'll just continue chugging along in our regression band, which remember, currently we're slightly.
+
+[12:22] above so maybe we'll stay within the band um for a few more years or maybe we come back up to you know this longer term uh purple trend line that connects this peak um to this peak so basically just connecting peak to peak and then maybe projecting that this could be the next peak i know that this would correspond to just over
+
+[12:46] two thousand dollars so this is our our slightly bullish case and then remember our our more bullish case so you know the star is the line for gold and and maybe maybe you know there's a lot of uncertainty in the markets and traditional markets for you know uh several years and then people hedge their bets on gold um if that were the case then
+
+[13:05] you know maybe maybe we are able to revisit our our red line here in terms of say a resistance zone later on and if that were the case you know this would correspond to around say six thousand dollars uh per um free for gold uh so six thousand dollars i know it seems like a lot but again it's actually fairly akin to the move we saw from um you know the early 2000s to approximately 10 years later so
+
+[13:32] uh this is this is the point of the video i want to show you guys i hope you guys enjoyed the content i do try to focus um on creating graphs that you won't find other places so that i can provide something unique if you guys like the content you want to see more of it you want to see this applied to other asset classes
+
+[13:48] Go ahead and subscribe to the channel. Give the video a thumbs up. Let me know what you think about it in the comment section below. And remember, I will provide some of these graphs if you want to download them on my Telegram channel, which you can find a link to in the description below. And if you want access to a weekly newsletter, a weekly premium video.
+
+[14:05] and a Google Sheets dashboard with access to information on cryptocurrencies primarily. Right now, we're going to be expanding that. We've started to expand it to other asset classes. So if you want to check that out, go to my website at intothecryptoverse.com. I hope you guys enjoyed the show. And again, subscribe, and I'll see you guys next time. Bye.

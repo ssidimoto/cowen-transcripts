@@ -1,0 +1,99 @@
+---
+video_id: ojA8iwrfPdM
+title: "Ethereum Logarithmic Regression"
+date: 2022-06-26
+url: https://www.youtube.com/watch?v=ojA8iwrfPdM
+duration_s: 953
+words: 3046
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:05 Logarithmic Regression"
+  - "06:55 Fair Value"
+  - "10:48 Accumulation Phase"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about ethereum using logarithmic regression if you guys like the content make sure you subscribe to the channel give the video thumbs up and check out the sale on into the cryptoverse premium at intothecryptoverse.com let's go ahead and jump in so as you guys know we often like to talk about the prices of cryptocurrencies
+
+[00:25] through the lens of logarithmic regression. One of the reasons we like to use logarithmic regression is because it's one of the best ways to model something that has more explosive price appreciation earlier on, and then it sort of settles down as time goes on. It doesn't mean you can't make a lot of money from cryptocurrencies. We just have to respect the fact that we are likely going to continue seeing diminishing returns. This is something we've seen with Bitcoin. It's been a thesis we've had for a long period of time that we will see diminishing returns from one cycle to another.
+
+## [01:05] Logarithmic Regression
+
+[00:55] and it makes sense to assume the same thing for ethereum therefore it of course makes sense to use something like logarithmic regression where you would likely see the continuation of those diminishing returns now the ethereum logarithmic regression chart is something that is extremely useful at least it has been extremely useful for identifying accumulation phases before a future ethereum bull market
+
+[01:21] okay now it's been a while since we talked about it but one of the things that i often get asked about is when are we going to have another ethereum accumulation phase of a lifetime video if you're unsure of what i'm talking about if you go back to july of 2020 i put out a video called ethereum the accumulation phase of a lifetime and then ever since then everyone wants to know when's the next one going to come out at least i occasionally see it probably not everyone but i do occasionally see that comment
+
+[01:48] And the reason we put it out back then was for a number of reasons. First of all, we had already gone through a fairly brutal bear market. And then we were in the accumulation phase. It looked like we had put in like a double bottom. And we were back at the fair value logarithmic regression band for Bitcoin or for Ethereum. We were at that fair value. And so was Bitcoin. It was also around its fair value fit to again, quote unquote, non-bubble data. This regression band that you see in this video is the same regression band.
+
+[02:17] that you can see here it's the same one i haven't changed it at all it's the same exact regression band maybe i slightly changed the color of it but it's the same one i have not refit it maybe i will but i have not refit it it's just the same um the same exact chart that we showed back then now one of the things to to consider when looking at this chart
+
+[02:37] is will we eventually make it to the regression ban now this chart probably looks really similar to another chart that you've seen before and that's the one for bitcoin right it's the bitcoin regression ban and again for bitcoin it's also fit to again quote unquote non-bubble data the idea that you take just this data fit the logarithmic fit fit it using logarithmic regression and then just extend it out and say well
+
+[03:04] this is the accumulation phase for instance for bitcoin it was only fit through i believe you know somewhere in here early 2019 but it still did a great job of saying hey this is still an accumulation phase even by late 2020 right it still said this is an accumulation phase for bitcoin okay so with bitcoin probably by the end of the year i will refit the lower regression band just to slightly tweak it this is something we said during the last bear market that whenever we have a new market cycle we will need to refit it just to get it
+
+[03:32] as accurate as possible so do look for that but it begs the question if bitcoin is already in its lower regression band why isn't ethereum right why is it not and then it begs the question well if ethereum goes to its lower regression band
+
+[03:50] What does that mean for Bitcoin? Well, that takes us back, of course, to the Ethereum Bitcoin valuation. And as you guys know, as I've said over the last several videos, I do believe the Ethereum Bitcoin valuation remains extremely bearish over the medium term, okay? Now, I know the last couple of weeks, the Ethereum Bitcoin valuation has seen a nice little bounce, right?
+
+[04:12] And these bounces can be brutal for people because, you know, it can always get people to just FOMO back into the market. We talked about this idea of, you know, this Wyckoff distribution of the Ether Bitcoin pair. Also, a lot of regulations coming. Also, the Fed's not really looking like they're about to pivot immediately, especially with inflation still very much out of control. And therefore, usually everything, a lot of cryptocurrencies bleed against Bitcoin during these bear markets. So with that in mind.
+
+[04:40] if we were to assume that bitcoin stays between say like 15k to 30k 25 to 30k um for you know for for several more months then we could envision a scenario where bitcoin is continuing to sort of chop around in this range i mean maybe it goes slightly below it and if it does we'll likely just try to get a slightly better fit but where bitcoin could still say you know more or less in this range over here and maybe bitcoin's going to have a bounce and a lot of people are looking for a bounce um
+
+[05:09] But you could argue that Bitcoin might actually stay in this range and Ethereum could actually make it down to that lower regression band, right? And that would still be in line with the idea of the Ether-Bitcoin pair. Again, I know it's in a local bounce and people might point to that to say, well, this is wrong. But let's assume that the downtrend continues.
+
+[05:30] you could see something like this where ether bitcoin goes down bitcoin usd stays relatively constant i mean it might go down a little bit and bounce back up and um and whatnot but you can see that the ethereum bitcoin valuation from this local high is already down 25 and to the low that it's already put in it went down 36 so if something like that were to continue
+
+[05:52] you could envision Ethereum making it down into the lower regression band, even if Bitcoin doesn't significantly go below its own. For instance, the Ethereum USD valuation, we need to bleed about another 50% or so to get down to the fair value of Ethereum fit to, again, quote unquote, non-bubble data. And for Ethereum, that just means more or less fitting it to this data over here, right?
+
+[06:13] You know, I've received those questions before again about the accumulation phase of a lifetime for Ethereum. What does it take for us to get back to that? Well, I've said before, right, you know, in a bear market, I know everyone likes to YOLO all their money into altcoins and whatnot. But and I've been very open about this, that I, you know, I think cash is kink. I think that, you know, Bitcoin remains probably the wisest play if you're going to buy anything in crypto.
+
+## [06:55] Fair Value
+
+[06:41] And the reason is because a lot of things are just in macro downtrends against Bitcoin right now. I know a lot of them are in a local bounce, but you try to, you know, if you look past the local bounce, you can see that most everything remains in a macro downtrend against Bitcoin. And so I look at this chart and I say, you know what, we can envision what this might look like, right? I mean, we can envision what this might look like. The first question is, well, what is the fair value fit to non-bubble data? For Bitcoin, it's currently at around 23.4K.
+
+[07:11] just below 23.4 k again if we were to refit it in a few months it might bring that down slightly by a couple thousand dollars so you know have that have a little bit of uncertainty in there um and then the lower bound on bitcoin's regression band is already is still below 16k um but if you have if you just give a little bit of uncertainty to that by maybe a couple thousand dollars or so and and you look at the ethereum usd
+
+[07:35] regression band what does it range from well it currently ranges from approximately 415 to 860 but the fair value of ethereum fit to non-bubble data is 600 i mean you know i don't really know how to say it that's just what it is i don't control what it is i'm just here you here to tell you what it is and and that's the fair value of eth fit to again quote unquote non-bubble data all right and it it sort of begs the question well
+
+[08:03] How does Ethereum go to $600? Does it have to? It doesn't actually have to to get to the fair value. Remember, the fair value is a monotonically increasing function. So depending on how long it takes us to go down, we might not have to go down as low. By a year from now, the fair value fit to non-bubble data is probably going to be closer to $800 or $900. If that sounds crazy, I will remind you, Ethereum already went to $900.
+
+[08:29] Right? Like it already went there. So let's not get too up in arms about something like that. But with the idea of a $600 ETH, does it make sense from a market cycle perspective? You know, could you see an ETH at $600 from a market cycle perspective? Does it make sense to go down another 50%? Well, you know, I will say it's, you know...
+
+[08:51] Talking about the bearish scenario is never a popular thing, right? It's like it's a popular thing. But one of the things to think about is comparing these bear markets, right? And one interesting thing is if you look at Ethereum's downside in the first bear market, it ended up being around 94%. Now, the interesting thing about that is that Bitcoin's first market cycle saw a downside to the tune of about...
+
+[09:17] 94 right so like ether went down 94 95 during its first cycle bitcoin went down 94 during its first market cycle what did bitcoin go down its second market cycle well went down around 87 where do you think an 87 correction will put ether from its all-time high of around 4 800 well it's already gone down 81 so you might say oh we've already gotten close to it
+
+[09:45] Well, remember, these percentages can be kind of tricky if you're not familiar with percentages. An 87% correction for ETH puts it at $600. That's where it puts it. So with that in mind, if we were to sort of fast forward and sort of just expand this regression band out, and again, we don't know. It's hard to know exactly what the future is going to bring. Obviously, the macro looks quite a bit different today than it did back in.
+
+[10:13] um you know than it did in 2020 and 2019 but if you were to look at something like this you know if if the ether usd evaluation ends up coming down to these levels and even goes to the lower bound of the regression man and if it if it moves around in here you can kind of see what would maybe lead us into the next bull market right and and and how we might i mean maybe we don't go that high that i just drew i just sort of drew a random line um but if if we were to do something like this and actually i know a lot of people are hoping for a balance in the short term so let's try that in
+
+## [10:48] Accumulation Phase
+
+[10:41] But if we do end up coming down to these levels and then gearing up for another bull market after the Bitcoin halving, I feel like you could kind of envision something like that happening and it would actually fit really well with this regression ban. And so a lot of people keep saying, well, when's the next accumulation phase of a lifetime? Is it now? Was it yesterday? Was it three months ago? And Ben didn't tell us. First of all, I don't offer financial advice. But I will say that whenever.
+
+[11:11] If and when Ethereum goes back into the regression band and then we start trending sideways like we did over here, then you can start looking for that accumulation phase of a lifetime type stuff, right? I think right now we're at the point of the cycle where most people are completely fine talking about the downside risk, especially because the market's already wrecked everyone or a lot of people. And so it's not that hard to imagine the market continuing to ultimately go down, especially when you look at these things and it looks like
+
+[11:41] a lot of valuations against bitcoin are in macro downtrends not just ethereum i mean honestly the ethereum bitcoin valuation while i think it looks bearish it's not nearly as bearish as some you know valuations against bitcoin there's a lot of bitcoin pairs that look i mean just absolutely ridiculous and it looks like the alt bitcoin pairs are are not all of them right but a lot of bitcoin pairs are likely just asymptotically headed to zero um
+
+[12:08] They'll never quite, a lot of them won't quite make it there, right? There's always a buyer, or typically is. But when thinking about this and an Ether that's at $1,200, I have to imagine if Bitcoin saw an 87% correction over here when the macro looked better than it does today, why does it not make sense to assume that this could ultimately play out and that we eventually enter an accumulation phase? And again, I know a lot of people here have been...
+
+[12:34] um kind of upset that i've been bearish on ethereum and especially the ethereum bitcoin valuation but i as i said before right i i will be of ether bull again one day and especially i will be an ether bitcoin bull one day meaning i'll be a bull on the ether bitcoin valuation one day but unfortunately that day is not today it will come eventually but i think we need to look at a better we need to have a better macro outlook we need to have
+
+[13:01] something where it looks like the Ethereum-USD pair is finding a more convincing bottom, and it's not just another lower low and lower high. And we also want to be a little bit more confident that Bitcoin-USD has bottomed. And there are a couple indicators that say that Bitcoin-USD has bottomed, but there's a lot of them that still say we could have another leg down eventually. The other thing to remember for the Ether-Bitcoin pair is that
+
+[13:27] The bottom for Bitcoin USD occurred in December of 2018, but the bottom for Ether Bitcoin did not occur until about eight or nine months after that, right? About nine months later. So it could be that Bitcoin USD bottoms sooner rather than later, and then perhaps Ether Bitcoin bottoms half a year after that, right? And once you get into a phase like that, where it looks like not only Bitcoin is bottomed, it looks like Ether USD is bottomed.
+
+[13:53] when they're in accumulation phase and it seems like the Ethereum Bitcoin valuation is finally turning back around, especially as we get closer to the 2024 Bitcoin halving and assuming that the Fed is pivoting and then inflation is under control and then Bitcoin is showing strength, then you can kind of envision that accumulation phase of a lifetime. I think the important thing to remember right now is that bear market rallies can happen. You know, you see them all the time. They're nothing new.
+
+[14:22] We can see that the Ether Bitcoin pair is, while it isn't a local uptrend, it seems to be in a medium term downtrend, right? And you could argue that it's like a long term uptrend, right? A long term uptrend, a medium term downtrend.
+
+[14:40] then a little short-term uptrend right so you know some things can be short-term bullish or short-term bearish and then long-term bullish or long-term bearish right you can have different types of you know different levels of being bullish and bearish on something based on on the time frame that you're looking at of course um but
+
+[14:59] That's just kind of what we're looking at, right? I think that's kind of what we're looking at right now is that we need to be somewhat careful with the EtherUSD pair, especially with it looking relatively bearish against Bitcoin going through the end of the year more than likely. And in saying, you know what? If Bitcoin gets stuck between, let's say, 15K and 25K,
+
+[15:20] for for months to come you could easily see the ether bitcoin pair seeing some you know continued continued move to the downside and with regulation with regulatory risks and whatnot and and some of the things we've seen in the last few months um it's not that hard to imagine us seeing a bit more downside before ultimately finding a more convincing bottom
+
+[15:40] for the ether usd valuation if you guys like the content remember to subscribe give the video a thumbs up we also have that sale on into the cryptocurrency premium at intothecryptoverse.com so check it out lock in the lower rate and i'll see you guys next time bye

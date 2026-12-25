@@ -1,0 +1,71 @@
+---
+video_id: pAfZw11uEaE
+title: "Bitcoin Derivatives: Open Interest"
+date: 2022-02-03
+url: https://www.youtube.com/watch?v=pAfZw11uEaE
+duration_s: 466
+words: 1571
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to derivatives"
+  - "00:53 Understanding futures"
+  - "02:35 Analyzing open interest"
+  - "03:57 Denominated in BTC"
+  - "05:48 Monitoring market tools"
+  - "06:52 NFT project update"
+---
+
+## [00:00] Introduction to derivatives
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to be putting on a different hat than we normally do we're usually looking at some type of data analytics based on price action uh we've recently in 2022 we've started talking about on-chain data
+
+[00:19] But now we're going to talk about something that we've never spoken about before. Specifically, we're going to be looking at derivatives. In this video, we're going to be discussing the open interest of Bitcoin futures. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel, which you can find a link to in the description below.
+
+[00:40] We also do have a new Into the Cryptoverse NFT that launched today. I'll talk a little bit more about that at the end of the video. So one of the things that we don't really talk about so much on this channel is derivatives and open interest.
+
+## [00:53] Understanding futures
+
+[00:58] one of the things that i thought would be useful since we're trying to expand what this channel is all about i want people to learn about various things whether it be you know whether it be on-chain stuff whether it be our more typical data science type type stuff that we look at as some of the charts but also to understand what's going on the market by the futures contracts
+
+[01:18] okay now if you're not familiar with what a futures contract is futures are basically just contracts that allow you to uh to buy or sell a cryptocurrency or any asset really but they they allow you to buy or sell something at a given price at something that's predetermined uh at some point in the future at a specified time in the future so basically it gives you the option to to say sell
+
+[01:45] a certain thing at a certain price in the future or buy a certain thing at a certain price in the future
+
+[01:51] And so people like to use these types of things to try to predict where they think things are going to go. And if you decide to say you have the option to buy an asset at a certain price in the future and the price of the asset is a lot higher then, then you'll want to exercise that option and then have the option to buy that asset lower. Then you can instantly see that you're getting a good deal if the actual price of it is higher. Of course, there is obviously a lot of...
+
+[02:21] risks involved and and you know i'm certainly not advocating that anyone go do this the purpose of this video is not to advocate to go do it it's to say what can we learn from the people that do it okay so there's a clear distinction here all right so you can see on this chart we have the open interest of bitcoin futures denominated in us dollars going all the way back to to 2020.
+
+## [02:35] Analyzing open interest
+
+[02:47] early 2020. And one of the things that we should note is that, you know, there have been pretty clear two major peaks that we had in the open interest, one in April, and then one in November. Now, in April, this one seemed a bit more obvious to me, okay?
+
+[03:05] that that the market was getting overheated I wasn't even looking at the futures contracts back then but from other charts I was looking at it seemed like the market was getting relatively overheated and and therefore we needed a three to six month low right we called for that
+
+[03:20] this one over here was not as obvious to me but according to the you know according to the futures we were actually at the similar levels as we were back in in april you can see the total open interest on the exchanges that we have here back in april was around 25 billion or so uh maybe about 27 billion right around the peak and then for this one for the the november one it reached around 27 billion as well so they basically reached around the same amount of open interest
+
+## [03:57] Denominated in BTC
+
+[03:45] both during April and in November. If the rainbow colors here are hard to really identify or if they're getting annoying, I'll go ahead and switch this over to a line chart. This just adds them all up pretty simply. So this might be useful for understanding when the market might need to cool off for a bit or something.
+
+[04:09] Now, I think one thing to consider, though, with this chart is that as the valuation of Bitcoin in general trends higher, you would expect this to trend higher. So I do fully expect that eventually the open interest will exceed $27 billion. I don't think it will be limited to that with the exchanges that we're using here. As the valuation of Bitcoin goes up, we would expect that to be the case.
+
+[04:32] And if you go look at it denominated in Bitcoin, you can see that it's basically just been sideways for a relatively long period of time. And actually, recently, it's moving back up. This is not the first time that the price of Bitcoin has been going down while the open interest has been going up, denominated in Bitcoin. We also saw something similar back during the summer low, right? The price was going down, the open interest denominated in Bitcoin was going up. But if you flip it back over to the US dollar, you can see that it was actually flat. And the reason it was flat was because...
+
+[05:00] You know, while the amount of total Bitcoin, you know, open interest was heading higher, since the price was going lower, the actual USD valuation of this open interest was actually more or less flat. Right now, it's not flat, okay? It's been continuing to decrease because the price has been going down. And I suppose that the amount of, you know, the amount of...
+
+[05:23] open interest going up was was actually a bit sharper over here than it has been in this one and also do note that back in the summer we kind of reached a bottom and then we more or less went sideways for a while with a slight descent uh right now we've actually just been continuing to go down so far and have not yet found a definitive bottom it does not mean that bitcoin has not bottomed it just means that you know it's not as obvious yet that it has okay and and so what we want to do is continue to monitor what's going on
+
+## [05:48] Monitoring market tools
+
+[05:52] with the open interest of these bitcoin futures and you can also break it down by exchange i mean you can you can look to see what's going on and let me flip this back over to the to the us dollar here but you can see okay what's going on based on on various exchanges are we seeing a lot of open interest at various times or are we not
+
+[06:07] um and and so this is i do think it's useful if you want access to this chart just go check out into the cryptoverse.com premium list and you'll get access to this chart as well as all these other on-chain charts you see over here and some of the other stuff so let me know what you guys think do you like do you like talking about derivatives you want to talk about it more uh we can certainly talk about things more we have this for other cryptocurrencies as well um but hopefully hopefully this is just one more tool that we can use on this channel to help us navigate
+
+[06:36] the cryptovers okay so you know we've mostly done we mostly have have have spent most of our time just talking about regular data science models more recently we've been discussing on-chain stuff now we're going to talk a little bit about derivatives as well we just want to explore different things now i also mentioned the into the cryptoverse nft if you want to pick one up i would encourage you to go ahead and go do so any of them that have not been sold by february 8th
+
+## [06:52] NFT project update
+
+[07:01] will be burned so you have a few days but make sure you go pick one up there's only um there are a select number of them i think there's about 80 of them uh we just started selling them i think a few have already gone so if you want to go get one make sure you do so soon and if you hold this one and the one we're going to launch in two days in your in your address on may 3rd then you can claim a third into the cryptoverse nft for free so go check it out you'll find a link to this
+
+[07:30] in the description below also pin it in the comment and also let me know what you guys think about the open interest of bitcoin futures and whether you like the idea of including that in the analysis on this channel thank you guys for tuning in make sure you subscribe if you're not subscribed and i'll see you next time bye

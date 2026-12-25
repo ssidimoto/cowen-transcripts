@@ -1,0 +1,49 @@
+---
+video_id: f9Hazi5zO1Y
+title: "Bitcoin: Market Value to Realized Value Z-Score"
+date: 2024-12-07
+url: https://www.youtube.com/watch?v=f9Hazi5zO1Y
+duration_s: 351
+words: 898
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to MVRV Z-score"
+  - "01:08 Understanding the metric"
+  - "02:01 Analyzing market cycle tops"
+  - "03:41 Recent cycles and outlook"
+---
+
+## [00:00] Introduction to MVRV Z-score
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and we're going to be discussing the market value to realized value z score or mvrv z score if you guys like the content make sure you subscribe to the channel give it a thumbs up and also check out the sale on into the cryptoverse premium at into the cryptoverse.com let's go ahead and jump in so the mvrv z score is something that
+
+[00:29] has historically been useful for helping us to better identify you know true euphoric mania phases it can also be used to identify market cycle bottoms so we essentially have three different lines on the chart right the first thing we have the blue line which is the market cap of bitcoin the orange line
+
+## [01:08] Understanding the metric
+
+[00:56] that's just below the blue line that is the realized cap okay that's the realized cap if you look at the this line right here this is the mvrvz score now the mvrvz score is just simply equal to the market cap of bitcoin minus the realized cap divided by the standard deviation of the market cap so the the cool thing about this metric is that
+
+[01:25] Essentially, whenever the market cap of Bitcoin goes below the realized cap, that tends to mark market cycle bottoms, right? You can see in 2011, and in 2015, and in 2018, and then again in 2022. So whenever you see that go below zero, that's historically been a low or pretty close to it, right? Pretty close. So I mean, you can see this past cycle, it went below it.
+
+## [02:01] Analyzing market cycle tops
+
+[01:55] And then it went below it once more about, you know, almost half a year later or so. It can also be used to help us identify sort of true euphoric mania phases. Now, if you go back and look at last cycle, there was sort of a mid-cycle top in June of 2019. And if you looked at the MVRBZ score, you could see that at that top, the MVRBZ score only went up to about 2.67.
+
+[02:25] However, historically, market cycle tops for Bitcoin corresponded to MVRBZ scores that were basically between 7 and 11 or so. This is around 11. So between 7 and 11. So back in 2019, to help us identify that this was a...
+
+[02:51] mid cycle top and not a market cycle top we were able to look at the mvrv z score but then in 2021 you can see that the mvrv z score went all the way up to seven right seven and that was sort of a warning signal that the market was getting pretty heated
+
+[03:13] This is actually further evidence. You know, a lot of people talk about this, that in 2021, sort of the real top was early on. And then we sort of had, you know, like a dead cat bounce that somehow made its way to a new all time high. So perhaps it's not best called a dead cat bounce. But and ultimately, I think price action is king. So you sort of respect price over the indicator. But you can understand why a lot of people were more convinced of the first top than the second top. Now, we also had a top.
+
+## [03:41] Recent cycles and outlook
+
+[03:43] in march by the mbrbz score that also hit three now remember the one in 2019 hit around 2.67 now back in march we suggested that this was likely not a market cycle top but a mid cycle top essentially you know sort of an early top that occurs where the euphoria kind of front runs everything and then we have to spend a while going down before we then pick back up again
+
+[04:11] So you could look at a chart like this and simply say, all right, well, it made sense that this was not the market cycle top because the MBRBZ score only went to three. And historically, market cycle tops for Bitcoin have corresponded to when the MBRBZ score hit somewhere between like seven to ten, right, or around seven to ten. In fact, the first cycle top.
+
+[04:38] the MVRBZ score topped out at around 7.68. The last one topped out at around 7.15. So, and you can see sort of the ones in between went even higher. Again, right now, the MVRBZ score high for this cycle is 3.29. But this is another metric that, you know, that certainly could be useful in helping to
+
+[05:04] confirm whether a high corresponds to a market cycle top, or, you know, if that true euphoric sentiment is there, or if we just think it's there, right? And that's kind of the thing about, you know, back in March 2024, it felt like the market was overheated. And it was right, we got a mid cycle top. But a look at this chart would have helped to suggest it was not in fact, the market cycle top. So I do think this is just another chart.
+
+[05:34] that we can put sort of in our toolkit to help us better navigate bitcoin again you can get access to it um at into the cryptoverse.com we do have the sale going on we'll go ahead and wrap it up there uh thank you guys for tuning in subscribe video thumbs up and i'll see you guys next time bye

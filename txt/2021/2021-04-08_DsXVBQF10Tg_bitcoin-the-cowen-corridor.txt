@@ -1,0 +1,46 @@
+---
+video_id: DsXVBQF10Tg
+title: "Bitcoin: The Cowen Corridor"
+date: 2021-04-08
+url: https://www.youtube.com/watch?v=DsXVBQF10Tg
+duration_s: 474
+words: 1543
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin the cowan corridor if you guys like the content please subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below let's go ahead and jump in so there's a lot of indicators floating around i have several of them you guys you guys have seen many of them right we have the
+
+[00:23] the logarithmic regression bands, we have our bull market support band, we have the regression rainbow, you got we've been talking about this is not mine, but the pie cycle top indicator, right? So there's tons of indicators out there. And the problem is, you know, we do not yet know how predictive any one of them will be. We have all models, we have all of our models. One thing we know about models, all are wrong. Some are useful, right? Some of them are useful.
+
+[00:51] All of them are going to be wrong. None of them are going to predict anything to a T, right? We know that. So to show you guys how simple it is to come up with an indicator that looks really good, I just spent a couple hours last night doing so. And I will reserve the math behind it for the premium list. We'll do that for the weekly video this week. But I just want to show you guys how simple it is. I mean, it's a very simple equation.
+
+[01:21] And it looks really convincing, right? It looks really convincing when you just put it on the chart. And so this will just be another indicator we use, just one more indicator. And what this shows, what this indicator shows is, well, if you look at this band here, it does a fairly decent job of showing where we get too extended, where we're too far extended, okay?
+
+[01:47] And we can keep going and we see the same thing, right? I mean, this is more or less a fit to four data points rather than three. And then you also go to today and you see, well, where is it? And this is where it is, right? I mean, it sort of has held here as well. But the thing is, like any indicator, we do not yet know how predictive it will be. And what I would like to say with this indicator is that it doesn't...
+
+[02:15] necessarily predict any type of market cycle top as you guys know i consider that to be one market cycle i don't consider it to be two cycles i know some people do i just consider it to be one market cycle i say a double peak cycle and so this would not be predictive of a market cycle top that was the market cycle top that was the market cycle top and that was the market cycle top
+
+[02:38] But it can represent when things are too extended in the short term, okay. And maybe things have to calm down for a little bit. So you can see here, we calm down for a bit here, we come down for a bit. Again, we come down here, this was a massive cooldown phase. And then if you go to recently, we went up to it at around 42k. And we know we calm down for a bit. And then we went back up well above 42k. And we did not quite all the make it all the way there, we need to go up a couple more $1,000. But what this shows
+
+[03:08] is diminished volatility over time right we know that volatility diminishes over time for bitcoin so that's actually baked into this indicator as a function of time actually as a function of time not not explicitly where you also take into account like instantaneous volatility but it's also just baked into it as a function of time that hey
+
+[03:32] it will diminish with time we're not even going to give it the option to not diminish with time when i say that i mean macro level volatility again if you take the the percent moves from bottom to top from one cycle to another we can see that it's diminishing with time right i mean this was 85 000 64 000 12 000 measured from bottom to top bottom to top bottom to top so we know that volatility is decreasing on the macro scale however some cycles tend to have more
+
+[04:00] Intra cycle volatility than others this cycle has a lot more interest cycle volatility More so compare comparable with this one then the last one which basically Just wrote up that bull market support band the entire cycle This one has not done that in the same way this one more so emulates this one over here than the prior one So we look at this and we say well We got the top well, can we get a can we get a?
+
+[04:28] a bottom of the band as well. And I did that too, right? And so the general idea is, you know, when Bitcoin's ever coming to this region here or to, you know, back over here, it represents key opportunities for Bitcoin. And, you know, I could have, I thought about, I thought about making this indicator so that the price was completely encompassed by the bands. And you can see there's a wick above it here. There's maybe a small wick above it right there. There's
+
+[04:57] tiny bit going below it right here and a tiny bit right here the reason why i left those in because i mean it would be very simple to to exclude those is just so that people know that it can be broken okay so the problem is is if you encompass it completely and then one day it breaks then it becomes oh the model's no longer valid well we already know the model is is not going to be 100 accurate we already know that um
+
+[05:24] It goes along with our saying that all models are wrong. Some are useful. So I left them there. And what they do show, though, is that if we ever do go above it, if we ever do go above it or below it, it represents a crazy opportunity that doesn't exist that often, right? It doesn't exist that often. And so if we ever find ourselves at the bottom or the top of these bands,
+
+[05:50] you might you might think of it like okay well at least in the short term things are getting overheated okay now back in january we went to 42k things got pretty heated and then we had a 31 correction but that did not preclude it from continuing on so what it what it indicates so far is not that hey this is a market cycle top it just might mean in the short term in the short term
+
+[06:13] it's probably too far extended and we need to cool off a little bit. Okay, similar thing in 2013, right? It wasn't necessarily indicative of the market cycle top, wasn't necessarily indicative of the market cycle top, but it came back down and then we went up much higher later on. And so you can see each of these had a wick above it. That just represents a crazy, a crazy move by Bitcoin. And we're also, again, we're baking in into this indicator, we're baking in a function of time.
+
+[06:43] Okay, so time is taken into account. So let me know what you guys think of this. I mean, I literally coded this up in about two hours. Nothing too crazy. We'll make it an indicator for the premium list. If you guys want it, make sure to check out intothecryptoverse.com. I'll be discussing the math behind it.
+
+[07:03] in the in the premium video this week it's not too complicated and maybe it'll get people thinking on you know how can they create their own indicator right how can you go create your own indicator and start experimenting with things rather than rather than just trusting that every indicator out there is going to tell you exactly when to buy and ever exactly when to sell because they will not do that so if you guys like the content make sure you subscribe to the channel let's go for 300 000 subscribers
+
+[07:25] Give the video a thumbs up. Also, check out the Telegram channel, which you can find a link to in the description below. Also, check out the premium list into the cryptoverse.com. Make sure you guys check that out. A whole lot of stuff there. You get the trading view indicators, weekly reports and videos, the Telegram alerts channel, the Telegram chat room, the risk dashboard and more. The Into the Cryptoverse app. We have more stuff coming in Q2, so make sure you guys check it out. At the very least, subscribe to the channel. Click the bell icon to turn on your notifications. Give the video a thumbs up and I will see you next time. Bye.

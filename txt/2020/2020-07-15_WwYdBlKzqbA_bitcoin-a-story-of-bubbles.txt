@@ -1,0 +1,112 @@
+---
+video_id: WwYdBlKzqbA
+title: "Bitcoin: A Story of Bubbles"
+date: 2020-07-15
+url: https://www.youtube.com/watch?v=WwYdBlKzqbA
+duration_s: 1070
+words: 3430
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to analysis"
+  - "01:31 Bitcoin regression bands"
+  - "04:27 Premium content offerings"
+  - "07:29 Trend lines and projections"
+  - "12:17 Long-term cycle outlook"
+---
+
+## [00:00] Introduction to analysis
+
+[00:00] Hey everyone and thanks for jumping back into the cryptovers. Today we're going to talk about Bitcoin. We're going to be looking at a regression analysis that I actually have not shown before. It'll look really similar to another one that we showed a few weeks ago, but it's actually completely different. So if you guys like the content, please go ahead and subscribe to the channel, give the video a thumbs up, and also let me know what you guys think about the video in the comment section below. We also do have a public telegram channel that you can join.
+
+[00:28] if you would like to discuss these charts with with some other people we have over 4 000 people in the telegram group so i would love to see you guys join so i put out a chart that looks like this a few weeks ago and and actually it's been out for months and months but one of the videos that i put out recently uh you know it did pretty well it was called you know bitcoin the beauty of mathematics
+
+[00:50] and it had these regression lines okay i had a fair value line you know our undervaluation region and then the overvaluation speculative bubble region but i should have been clear in that video that fit was to the total cryptocurrency market cap not just bitcoin okay it was it was all of crypto um and there were some people that were confused by that because you know i projected a 10 trillion dollar market cap sometime in say the next three years three to four years or so
+
+## [01:31] Bitcoin regression bands
+
+[01:18] and which would which would signify a price of bitcoin that is much higher than a hundred thousand dollars but i just want to clarify that that was for the total cryptocurrency market cap not the price of bitcoin so in order to to you know show you guys what many of you were thinking you were looking at i created these bands which is the same thing it's basically the same methodology that i carried out for the total crypto market cap
+
+[01:45] But this time, we're just doing it with respect to the price of Bitcoin. So the yellow line is that fair value line. And this is the fair value line of just the price of Bitcoin. The green line tends to be our undervaluation regime. So when we're near the green line, we're basically saying, okay, Bitcoin has historically been undervalued. You can see the wick that we had in March went right below that green line. But you can see that's where it went.
+
+[02:12] and then our red line historically is our okay we're in bubble territory we're in we're getting into mania phase things are just you know they're gonna go crazy for a few weeks and then we're gonna ultimately retrace back into this regime now the first bubble you can see you know it came up in in april of 2011 came up to the peak in june of 2011 and then ultimately fell back down and then in the second you can see it came straight back to the green line which is where it was before
+
+[02:42] Then it spent some time between the green line and the yellow line, so these two regression lines here, before breaking through to above the red line. And then it actually came down to the support region, basically saying, okay, you know what, we're still in that speculative bubble phase. And then it continued on to a much higher high. It retraced. Notice that once it actually broke the red band, like clearly saw we broke the red band on monthly candles.
+
+[03:10] it did signify that we were going down to the green band just like it did over here when we broke the red band on the monthly candle we did inevitably go to the green band before ultimately kind of building back up and breaking back out second cycle you can see the same thing well if this is the first cycle second cycle and then third cycle you can see that once we broke that red band on the monthly time frame we came down to the green band yet again stayed in this region for quite a long period of time back up
+
+[03:40] Last time, broke the red regression band on the monthly time frame, ultimately came back down. And recently, we actually just did have our first wick down to that green line. Now, I should remind everyone that these regression fits would change depending on what time interval you're using to fit. Currently, I'm using all of cryptocurrency price or all of Bitcoin's price data. If you were to say refit this in three to four years,
+
+[04:06] it might actually look a little bit different. And that's why we say, you know, these aren't magical fits. It's just fit to the data up until the point we have it. We would need to redo these, you know, every so often, maybe every market cycle or every year or so, just so we know we're as accurate as we can be with where we are with respect to the fit of the price of Bitcoin.
+
+## [04:27] Premium content offerings
+
+[04:27] The interesting thing, right, is you guys remember this line or this regression fit here. Let me turn off the other one. This one shows, you know, just our accumulation region, our primary accumulation band. And then this one shows the peaks of the price of Bitcoin. So first peak up here, second peak, third peak.
+
+[04:47] This is just a wick, but if you change it to, say, a weekly time frame, it does become more obvious where these peaks are. So you can see them a lot clearer here. Does that make sense? All right, so now we're going to dive into this further. But before I do that, I want to let everyone know that...
+
+[05:07] We do have the premium list. If you want to join it, just go to intothecryptoverse.com. You can pay with cryptocurrency and get 6 to 12 months at a discount. So please check it out, intothecryptoverse.com. We're adding a new perk to the premium list, and I think it will appeal to a lot of people. It was requested significantly by people that are already on the list, and that is a Telegram group.
+
+[05:33] in which case i basically just broadcast various charts my own analysis uh you know throughout the day or whenever whenever i have time so that you guys can see what i'm thinking more so in real time rather than just seeing kind of the next video on on something so you know it takes a lot more work to make a video and then upload it to youtube
+
+[05:52] um now what we're doing is we're you know if i if i you know if there's a market movement moving uh whether i you know i want to show up an update to the regression band on bitcoin or you know maybe we're talking about tesla that day because tesla is going through the roof or if ethereum is making a move if different coins are making move i can't realistically cover you know 10 different videos in one day but maybe i can post updated charts and give you guys thoughts on my on where i think you know things are headed
+
+[06:19] and also post risk updates and when we have those four people on the premium list already but i can i can help alert you to what's going on there if something significant is moving so um if you guys like that idea then be sure to check out the premium list in addition to getting access to that new channel that new telegram channel you will also get a weekly premium video a weekly report
+
+[06:42] uh backed by you know quantitative finance data science and then also you'll get access to a google sheets document with the live risk levels of things like bitcoin ethereum chain link cardano litecoin um the s p 500 uh we're going to be adding more stuff we have regression analysis of tesla the total cryptocurrency market cap so please check it out there's others you know i'm trying to add value to it constantly so the newest thing being added is
+
+[07:07] a telegram channel where i basically just broadcast my own thoughts and analysis on the market straight to you guys so if you want access to that then be sure to subscribe to the premium list and if you if you want to be added to that channel just dm me on on telegram and we'll make it happen so please check that out so the next thing
+
+## [07:29] Trend lines and projections
+
+[07:30] and this is key this is what we you know this is we've spoken about this before um with respect to the total cryptocurrency market cap but we also want to talk about it with respect to bitcoin just to show what it's doing okay so the idea is let's take
+
+[07:45] the percent difference between the price and the yellow line, the fair value line. Now, at first glance, you might wonder what this is. Well, I wanted to show this on a log scale, but I thought it might be kind of monotonous to make sure people are viewing it in a log scale. So I just went ahead and took, I just transformed it. I took the natural log of that metric already. So it's already, it's been transformed from log so you can view it in linear now.
+
+[08:11] But one of the things that you might not be aware of is it looks like on the weekly time frame, of course, that these are similar. I mean, you can see they peaked at about 2.65 above the fair value fit. But the thing is, that first cycle, we really spent hardly any time at the top. And because of that, if you view it on a daily time frame, you can really start to see.
+
+[08:39] the trend line form so what we're going to do is we're going to draw this trend line so we're going to start here and then we're going to draw it to this peak here okay once we do that we're going to just simply scroll over and then take this and just extend it like that all the way out okay now um i don't know what that was um so now what we're going to do is we're going to expand this back out so we know right we already know that
+
+[09:12] you can see that it's fit to the top of this peak, to the top of this peak, and to the top of this peak. Now the issue is it's hard to view all this data when you're looking at the daily time frame. So let's go ahead and switch back to the weekly time frame. Now here, you already know that this looks like a good fit here, it looks like a good fit here. It doesn't look like a good fit here just because we only spent such a short period of time at that level, but I just showed you that we were up at that level.
+
+[09:41] So you can just imagine that there was, you know, like a price wick up to, you know, that region or somewhere, you know, somewhere in that region. Okay. Now, you know, we've shown this before, this type of analysis just with respect to the total cryptocurrency market cap rather than the price of Bitcoin. But, you know, the same type of strategies, you know, is still there. You just extend this line out all the way to say, let's extend it really far out all the way to, you know, 2030.
+
+[10:11] okay and um you know you can you can see uh kind of this this longer term trend run and if we draw draw say our our you know our basic bottom area which is here you know you can see that at some point we are going to we're going to cross right i mean we're gonna we're we're likely gonna just oscillate in this window and things are gonna get closer and closer together um and obviously you could draw this this trend line down here a lot of different ways i mean you could
+
+[10:40] You could pick it up from the bottom and do something like that where you show we're ultimately going to cross. And if you were to look at, say, the fair value line, which is around here, that's what it's more or less trending towards. The idea is that while some of you may be discouraged that we're not going to see these as amazing speculative bubbles as we've seen in the past, it doesn't mean that there's not a lot of money to be made. And this is not financial advice. But even if you were to see something like this,
+
+[11:09] You know, this is still a huge gain. And I think a lot of money will be made in the next cryptocurrency market cycle. And obviously, Bitcoin is one of the ones that you certainly, you know, it is the index of the market. And I don't know exactly how this goes. It might go something like that, maybe something like this. But in general, you can see that trend that is forming. So, you know, maybe you're discouraged. This is what it looks like. And you'd rather see it come way back up here. But just remember that while this market cycle might not be as
+
+[11:39] Spectacular is the last one, which was not as spectacular as the one before that or the one before that. The people that are getting in at the next peak, so if you go back up here, the people that are getting back into the market, say, at the next peak, they're going to really feel the pain that you guys are feeling now, but even to a greater extent, because they're going to have to likely wait a lot longer. And in addition to having to wait a lot longer,
+
+[12:07] that the gains that they'll probably see won't be nearly as high. So this is the general interpretation of what I'm trying to show. Now, if you show the regression band on here, we've talked about how this is pretty indicative of...
+
+## [12:17] Long-term cycle outlook
+
+[12:24] of trying to figure out when we're going to cross various levels. But I've talked about that in a different video, the primary regression band and the top. So what I want to talk about at the tail end of the video is just get a general idea of how long it takes between these various time frames. So if we were to take a measured move from, say, when we broke below, let's say we take it from when we broke below the red line.
+
+[12:53] to the to the time we to the amount of time it took to break back above it the first time it was 532 days the second time you can see it was closer to a thousand days or so okay and then if we if we scroll over and say project out the next one so if we just take a move here we go you know to where we broke through it and then come out or already
+
+[13:18] We're already at 763 days. Let's assume that this is a linear scale. I obviously have no idea if it will be. Let's just say it takes around 1,500 days to break through it. If you extend this red line, you continue extending it, it's going to continue to go up, obviously, because it does monotonically increase. Let's just say it's somewhere in that area.
+
+[13:39] So maybe we break above the red line at a valuation maybe between $50,000 to $70,000 per Bitcoin sometime in maybe the summer of 2022. And, you know, you can imagine if we overlay the regression band because we have an idea that we're going to get to the fair value of Bitcoin at $20,000 maybe in about, you know, 15 months or so. So if that is the general, so $20,000 is around this region.
+
+[14:07] okay so if we ultimately just come up to you know 20k somewhere in that range and then let's go ahead and hide that again and then we break out you know over here so let's change the color let's change it to orange and then we break out here and then go into our final speculative bubble um maybe by you know sometime in in 2023 um something like that okay obviously i drew this correction we
+
+[14:34] way worse than it needed to be but you get the idea this is generally what i'm seeing um the nice thing though is is we don't actually really have to just move like this it doesn't have to be boring it doesn't have to be you know such a slow move um we could see these mini speculative bubbles just like we saw in 2019 you can see that we came up to the red line but we did not break through it
+
+[14:54] So this is ultimately what I see happening. I see something like this happening. Of course, there could be many smaller speculative bubbles in the meantime that occur.
+
+[15:05] But ultimately, I do think it's going to take a little while for us to really build up that momentum to get to the point where we can revisit the red line, which at current valuation is around $25,000. By 2023, 2022, it's probably going to be closer to maybe $50,000 to $70,000, depending on when it happens. And then hopefully we see a small break above that line. So this is generally the idea.
+
+[15:32] one of the things too that i wanted to show if we go ahead and delete these is if we were to you know take a measure move here from when we broke through the red line to the peak this one was around a 1600 move this one was around an 1800 move um and then this one was around a 300 move
+
+[15:57] but remember this one isn't exactly you know it it's it's not exactly i'm not drawing it exactly to where where it moved because we remember it only spent like a day there so it wouldn't it might not necessarily show up that well um but you can see that you know these peaks
+
+[16:12] This one was around 1,600%. This one was around 1,800%. This one was only 300% above the red line. So the next one, I imagine we will go above the red line, but I don't think we would go that far above it. And remember, the way that we can really think about this is where is the price with respect to the fair valuation? Are we getting back up into this region?
+
+[16:36] which as i'll remind you is kind of our our longer term trend line here so are we getting back up into this region and if we are maybe this is saying okay you know what it's been a fun ride um hopefully all of us are up you know 10 to 20x by that point on bitcoin alone and you know it's just time to take the profits and run uh so if you guys like this content again please subscribe to the channel
+
+[17:00] give the video a thumbs up and remember we do have the premium list at intothecryptoverse.com if you if you want access to a weekly premium video a premium report a google sheets dashboard with live risk metrics and also the newest addition to the premium list is a private telegram channel that i just broadcast my own my own charts on so if you guys like this type of stuff we look at bitcoin ethereum chain link cardano um we also look at tesla
+
+[17:28] I'm going to be having a video on Netflix coming out soon. So if you guys want access to this, please check out my premium list. Also, remember to check out the Telegram channel in the description below, the public Telegram channel, if you just want to discuss these charts. We do have over 4,000 people. So I'm happy that you guys tuned into the video. Please subscribe, and I'll see you next time. Bye.

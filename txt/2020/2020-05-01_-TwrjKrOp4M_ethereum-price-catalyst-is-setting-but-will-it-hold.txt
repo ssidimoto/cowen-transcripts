@@ -1,0 +1,144 @@
+---
+video_id: -TwrjKrOp4M
+title: "Ethereum price catalyst is setting! But will it hold?"
+date: 2020-05-01
+url: https://www.youtube.com/watch?v=-TwrjKrOp4M
+duration_s: 1457
+words: 4121
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Ethereum price analysis"
+  - "02:06 Market cycle overview"
+  - "04:12 Bitcoin correlation"
+  - "06:58 Analyzing market support"
+  - "08:26 Price action and ROI"
+  - "11:53 Ratio performance"
+  - "13:54 Portfolio strategy"
+  - "16:08 Risk assessment"
+  - "19:32 Final market outlook"
+---
+
+## [00:00] Ethereum price analysis
+
+[00:01] Hey everyone, thanks for jumping back into the Cryptoverse. Today we're going to be talking about Ethereum. There's been a lot of exciting price movement recently in terms of Ethereum and Bitcoin. And so we're going to dive into that and we're going to be looking at the ratio of Ethereum of Ether with Bitcoin. So if you guys like the content, we try to provide more of a data science approach, macro level picture to cryptocurrency. So if you guys like this content, go ahead and subscribe to the channel down below.
+
+[00:30] I'd love to have you join for future videos. And also check out the Telegram channel here if you'd like to join and comment on the video or just talk cryptocurrency with almost 3,000 other people. We're almost about to hit that milestone. So let's go ahead and jump in. So I made this graph a while back and I like to update it for everyone every once in a while so that you can see if we're more or less staying on track.
+
+[00:58] Now, obviously, we've talked about this regression band in the past in the sense that there really isn't a whole lot of data to fit it to because Ethereum has only been through one market cycle. But we do the best we can and we work with what we have. After a second market cycle, maybe we'll be able to get a better fit. But for now, I fit it to these three regions primarily. It might be in the future that I exclude this region, depending on...
+
+[01:27] what the you know what price does in the coming in the coming years but for now this is the data that i'm using to get this primary regression band fit um so if you follow say the fair valuation of ethereum using this fit then it would put us at a fair valuation you know of around a thousand dollars in 2023 which is where that you know prediction of say a ten thousand dollar ethereum comes from
+
+## [02:06] Market cycle overview
+
+[01:52] which I've shown in prior videos because, you know, seeing a blow-off speculative bubble where it's overvalued by about 1,000% or so. So seeing a speculative bubble off that up here. Now, the reason why I'm showing this chart again is, you know, there's been a lot of positive price movement in Ethereum in the last few days. But if I plot the difference, so this is the chart I showed a few days ago.
+
+[02:22] about to pop so in a sense is are we about to see a big move from ether okay now if i update this chart to show you what's happened since i made that video this is what's happened you can see if i just toggle back and forth while the move that ethereum has seen has been has been good um we've we've continued moving upwards
+
+[02:47] It's nothing on the macro scale. You know, this is just, we're haggling over pennies here. What is, you know, what's a few dollars among friends when we're looking at the macro level picture and looking at these moves that we've seen in the past? You know, what we've seen in the last few days is relatively small. So, again, keep your eyes on the bigger picture. If we go back to this chart.
+
+[03:16] you know i i talked about is the ratio of ethereum to bitcoin is it about to to start moving up and if you follow this channel we talk extensively about the 20-week moving average now the reason we talk about it again is because it's indicative of a bull market if bitcoin can hold it as support and bitcoin is the market mover and you need to respect that and you know i think the sooner
+
+[03:42] I think when people get into the cryptocurrency space, they tend to think that every coin has its own price action and everything. And maybe there's a few coins that you can make the case for, but typically the coins that are kind of doing their own thing are relatively newer coins rather than coins that have been around for, say, five or six years. So most coins are pretty much pegged to Bitcoin.
+
+## [04:12] Bitcoin correlation
+
+[04:12] And so we talked about this video in the sense of, you know, we've had, we kind of have this, this pattern occur throughout each, you know, sub cycle in a sense. So you can imagine this is, this is the first sub cycle of an overall Bitcoin market cycle. And this is the second sub cycle of a Bitcoin market cycle. So the first sub cycle of Ethereum Bitcoin ratio skyrocketed once Bitcoin got above the 20 week moving average and held it as support.
+
+[04:41] and continued to stay above the 20-week moving average. And then it had again when Bitcoin reached its previous all-time high in the first quarter of 2017. Now, since then, you know, the ratio of Ethereum with Bitcoin has basically been bleeding out for, you know, basically since this market cycle peak. We came back down, and then in January of 2018, we kind of saw our...
+
+[05:07] our double top we see these double tops occur in both this first sub cycle and the second sub cycle and you can see you know you can kind of see this basically this lengthening period where you see a bear market an accumulation phase and then we start moving again so what we're hoping to do is we're hoping that in in this next bull market that we hope comes and that will take
+
+[05:37] bitcoin to six figures in by 2023 approximately 2023 and we'll take ethereum to five figures by 2023 you know we we hope that we see something similar to what happened in the last cycle and while you can't make a ton of extrapolations from something that hasn't been around that long we can at least say okay well we know this is what was the catalyst for ethereum in the past
+
+[06:05] And again, one of them was Bitcoin getting above the 20-week moving average. And this is why the recent price action of Bitcoin is exciting, because we've again gotten above the 20-week. Now, many of you would note that we've gotten above the 20-week three times during this cycle. So this is the third time. And it remains to be seen whether we're going to hold it as support. In the past two market cycles, going into the halving,
+
+[06:32] we were either above the 20-week or we were holding it as support. And after the halvings, we continued to hold the 20-week moving average as support until the basic, you know, more or less until the speculative bubble popped. So if history were to repeat itself in that sense, then we would expect Bitcoin to hold the 20-week moving average. But, you know, that still remains to be seen.
+
+## [06:58] Analyzing market support
+
+[06:57] For those people who are interested in a potential move for Ethereum, we know that one of the checkboxes that really we need to tick to basically check off is Bitcoin above the 20-week. We need Bitcoin to be above the 20-week. In every move, in every drastic move that we've seen Ethereum make on Bitcoin, Bitcoin was above the 20-week.
+
+[07:22] Here it was holding it as support or just getting above it when it saw this move. And at this point, it was still above the 20-week moving average and getting to its prior all-time high. So we need to see that occur. Now, a lot of people are saying, I've gotten a lot of people that have said, well, why has the Ethereum ratio with Bitcoin not moved up yet? And we've spoken at Link about this on the channel. You want to see weekly candles. Daily candles are pretty much irrelevant.
+
+[07:51] We need to see it actually confirm that we're staying above the 20-week moving average because everything's watching Bitcoin. If Bitcoin is just, say, faking everyone out and it's going to come straight back down, then other coins are going to bleed. If Bitcoin were to drop from here and then go below the 20-week moving average, the Ethereum-Bitcoin ratio would drop further. So not only would Ethereum lose value with respect to fiat, but it would also lose value with respect to Bitcoin.
+
+## [08:26] Price action and ROI
+
+[08:21] So we want to continue to see that move up. Now, I wanted to remind you, this is one of the graphs that shows what Ethereum does when Bitcoin is either above the 20-week or below the 20-week. So one of the things you can note is that when Bitcoin is below the 20-week, and this is the price of Ethereum in US dollars, you can see that when Bitcoin is below the 20-week, the value of Ethereum
+
+[08:48] tends to drop each time. So if you had exited, say, your position in Ethereum when Bitcoin got below the 20-week and then you re-entered it, so far, every time that would have occurred, you would have been getting Ether for cheaper if you had done that. Obviously, that doesn't mean it's going to happen again, but since inception, that has been the case. And this time, while it did come close to overtaking it,
+
+[09:18] it was still slightly below. So the ratio is still slightly below. But really, we'll need to really wait for full confirmation of that when the weekly candles close in a few days. But one of the things you can note clearly is that when, more or less, when Bitcoin's below the 20-week, Ethereum's losing value. When Bitcoin is above the 20-week, again, Ethereum is gaining value. And this is with respect to fiat. So you can see here, it gains
+
+[09:48] you know, a completely unbelievable amount. The ROI was, you know, significant going from 10 to the zero up to 10 cubed, which is a thousand. So we're looking at a thousand X ROI in the span of a couple years. You know, Ethereum has seen a pretty, a pretty incredible history here.
+
+[10:10] And then last time, or sorry, I should say in 2019, when Bitcoin got above the 20-week, Ethereum also saw a move up. Now, eventually it did come with a move down, but the thesis is that when Bitcoin gets above the 20-week moving average, this is when Ethereum has the chance to shine. Because when it's below it, we know that Ethereum isn't going to really be doing a whole lot if you just measure it from when it dropped below to then when it got back to the 20-week.
+
+[10:39] if you just take those two price points. I mean, clearly you can see in this case Ethereum dropped and then went back up, but ultimately it didn't really do a whole lot when Bitcoin was below the 20 week. But in every case, once Bitcoin gets above the 20 week, the value of Ethereum tends to start rising. And it doesn't always happen immediately. I mean, you can see here it went down at first even. Sometimes it takes it a while before it really gets going.
+
+[11:03] And sometimes it moves up quicker than others. You can see that we've just now printed our first little data point here that's showing Bitcoin getting above the 20-week, and now this is what the price of Ethereum is. So the price of Ethereum from here will just fully be dictated, in my opinion, this is not financial advice, but in my opinion, the price of Ethereum will be fully dictated on whether Bitcoin can hold the 20-week moving average.
+
+[11:31] or either continue moving above it. And if it continues to stay above the 20-week, whether it's either moving above it or just basically staying humdrum, then I am going to become very bullish on Ethereum here in a short while because this is when Ethereum tends to shine during its sub-cycles.
+
+## [11:53] Ratio performance
+
+[11:52] This is the chart of Ethereum with respect to Bitcoin, when Bitcoin is either above the 20-week moving average or below it. So here it paints a different picture to a small degree. So when Bitcoin is below the 20-week, you can see the ratio of Ethereum to Bitcoin bleeding significantly. This is typically speaking, it bleeds. It bled here, it bled here, it bled here, and it did bleed here. So it looks, if you take this last data point,
+
+[12:21] where we were above the 20-week and then look to see where we are coming back to it. It did lose a small amount of value with respect to Bitcoin, but it's not really that significant. But again, this is, you know, the idea here that I have with the 20-week, it's not like it's always going to be the perfect indicator. I mean, if you go through, so I went through grad school in engineering, and one of the things you know is any model, basically every model is wrong in a sense.
+
+[12:50] It can give you information that gets you closer to the truth, but ultimately every model is wrong. And this is a bit of a stretch to compare, say, a model with different parameters and whatnot in it, maybe describing something, to just looking at, say, price action for cryptocurrency. But still, everything has its risks associated with it. But regardless, it's still held true, even if just barely. Now, does the opposite hold true?
+
+[13:17] does ethereum always pump when bitcoin is above the 20-week it does not always i mean first you can see here that we saw it drop down and this is why i talk extensively about you want to see weekly candles not daily each point here represents a day so the first week or so after bitcoin got above the 20-week moving average back in 2015
+
+## [13:54] Portfolio strategy
+
+[13:41] the valuation of Ethereum with respect to Bitcoin was going down. It wasn't until, you know, weeks and months after that that it really started moving up. So, you know, you need to consider that. And ultimately this was when Bitcoin got above it and then it was holding it as support later on. And this is what ultimately fueled this amazing move that Ethereum saw was the establishment of a bull market. The establishment that, okay, Bitcoin is back.
+
+[14:10] You know, cryptocurrency is back and therefore the top cryptocurrencies, Ethereum being one of them, probably, you know, the most utilized cryptocurrency in the space that actually has real world utility. I mean, there's a lot of others too, but Ethereum is definitely the front runner in terms of real world utility. And I don't really think you can make a strong case otherwise. Now there's a lot of coins that are going to try to challenge Ethereum and we'll see how that goes.
+
+[14:37] But Ethereum has an incredible head start. It's got a ton of developers. It's carved out a niche already in decentralized finance. It has a lot going for it. So Ethereum, for me, is definitely a top pick, in a sense, in terms of a coin that I would want to have in my portfolio. So while I don't always hold all other coins, I always hold Bitcoin and I always hold Ethereum.
+
+[15:02] But I'll swing trades sometimes in Ethereum to try to maximize the amount of Ethereum I have based on these indicators of the 20-week moving average. And if you want more information, like if you like this content and you think you could benefit through, say, managing your own portfolio by following these models more closely and getting access to premium content, then I would encourage you to check out the Patreon channel here.
+
+[15:29] You'll get access, if you do the middle tier, which is $50 a month, you'll get access to a weekly report that I write, which will give you the risk associated with investing in Ethereum that week, as well as you'll see historical risk factors. Also, you'll get the same thing for Bitcoin and Litecoin if you're invested in those coins. And you'll get a lot of other things, too, in terms of a private Telegram group that you can join and really kind of filters out the noise.
+
+## [16:08] Risk assessment
+
+[15:57] from the public group. I mean, I really like the public group. There's almost 3,000 members. But the nice thing about the private group is that there's only around 110 members. So the conversation is more focused when we do talk about this stuff. So I think it's worth checking out. So if you guys want to check it out, now's the best time to check it out because it's the beginning of the month, and that's when they do their billing.
+
+[16:22] Please check that out if you want to support the channel and you think that getting access to a premium report and some private patron-only videos would be beneficial to you, then check that out. So again, what we're ultimately looking for, right, is that 20-week moving average. So in this cycle, you can see the valuation went down. But ultimately, the trend was up over the next two years because we were holding the 20-week as support.
+
+[16:51] over here in 2020 we went up okay so so far if you look at when ethereum was either above the 20-week moving average or below the 20-week moving average you will note that the the the the thesis that you know i put forth holds up almost all the time the only time in the history that it has not held up is here
+
+[17:14] And that is when Bitcoin went above the 20-week moving average, but the evaluation of Ethereum to Bitcoin continued to bleed. So there is a case where it did not happen. We've talked about this in a prior video. The argument, in a sense, is, well, we're still in a bear market, and it was maybe a premature run. You could obviously make up a lot of different cases as to what was going on in this area.
+
+[17:43] But ultimately, I think primarily from where I'm looking at the data, I think there's a lot of evidence to say that because of the lengthening cycle theory, that the bear market and accumulation phase was still in full effect. And that's ultimately why Ethereum was bleeding with respect to Bitcoin. Now, remember, it's not like you were losing money in terms of fiat if you were holding Ethereum during this time, because remember, the value was actually going up.
+
+[18:10] The value of your Ether in fiat was improving during this time, more or less. I mean, if you take it from here and cut it off here, it improved. It did go up and then it did come back down, but ultimately it was improving during that time period. So if your primary goal is to just hold Ether, then...
+
+[18:35] you're still seeing a good return even if you're not trading against bitcoin the idea is if you were trading it against bitcoin during this time the valuation would have decreased when we were above the 20-week moving average so there's always a risk associated um in these trades but what we what we note is that to see these moves that we've seen in the past we were above the 20-week so we're just going about the 20-week now you can see that going into the 20-week we've actually decreased our valuation with respect to bitcoin
+
+[19:04] which is similar to what we did over here back in 2015, 2016. So moving forward, what we're looking for is Bitcoin to either stay above the 20-week moving average or continue to hold it as support. And if we can do those two things, then I think Ethereum is going to see some gains if Bitcoin can manage to hold that position.
+
+## [19:32] Final market outlook
+
+[19:32] I wanted to show you guys a couple more things so first let's look at Trading you know like let's look at some of the the trading view stuff So here you can see the weekly indicator the weekly chart for a theory and Bitcoin so again this March 2nd if you zoom in To March 2nd here. This was when Bitcoin broke the 20-week moving average So if you look
+
+[20:02] here, March 2nd, this was when Bitcoin broke it. So then this would have been the value of Ethereum with respect to Bitcoin at the time that it broke. So it would have been around 0.0253. So this would have been the following week. And then currently the valuation is around 0.0242. So currently it is, like I mentioned, it is slightly below where it was when the 20-week broke. And then again, for those who are new to the channel,
+
+[20:31] The reason why we put so much emphasis on the 20-week moving average is because during a bull market, this is where Bitcoin finds support. And during a bear market, this is where Bitcoin finds resistance. And we've noted that whenever Bitcoin gets above the 20-week, it really starts to move relatively quickly. And whenever it drops below the 20-week, it really drops. I mean, significantly here, it dropped straight to the 100-week moving average, which was...
+
+[20:59] a 22% drop and then the second time we broke the 20 week we dropped all the way down to the 200 week moving average which was a 34% drop and if you take the wick of that if you look to see where the wick came it was actually a 53% drop so breaking the 20 week is not a good thing for Bitcoin and holding it as support is what we want to see and you can see that going into the prior having we were holding
+
+[21:27] This is the having, the yellow line. We were holding it as support, you can see. And even during the cycle before, Bitcoin was holding that 20-week moving average as support going into the having. So if we can continue to hold it as support, then I think Ethereum is going to see a move in the coming days, coming weeks, where it's going to rise with respect to fiat and it'll rise with respect to Bitcoin.
+
+[21:55] The only caveat here, obviously, is if Bitcoin drops below the 20-week, then we would expect the valuation of Ethereum with respect to fiat and Bitcoin to go down. So that's the caveat. So that's the primary thing to watch out for. As I've mentioned about 457 times in this video, I'm sorry for repeating myself over and over and over, but this is the primary point. This is the thesis that we're going with.
+
+[22:24] So let's see how it plays out. And remember, again, there was that one time where during the bear market and say slash accumulation phases in 2019, that when Bitcoin went above the 20-week, Ethereum, with respect to Bitcoin, did bleed. But we noted that in order for Ethereum to see these types of moves, that Bitcoin had to have been above the 20-week moving average for that to occur.
+
+[22:54] you know take the risk obviously investing in cryptocurrency is a risky business uh you know there's no such thing as a sure thing anything is possible i would just say if you're okay with the risk at least that we're at least we're checking off our checkbox that bitcoin is above the 20 week right now so at least um ethereum has some room to grow if we can if we can hold that level so finally if you again if you guys like the content
+
+[23:21] I do try to provide a different approach than most people, so please subscribe to the channel. Turn your notifications on by clicking the bell icon. Join the Telegram channel, which you can find a link to in the description below. And for those who want to join Patreon and get access to exclusive content, then check that out. It's just patreon.com slash intothecryptoverse. You can see I have three different tiers. Most people choose the middle tier because you get everything with this tier.
+
+[23:48] We also get access to the private chat room and a Google Sheets document that I try to keep updated every week with updated risk levels and valuations of the total cryptocurrency market cap, as well as a few other things. So thanks for tuning in. Leave a comment down below. Give me your thoughts on what you think about the video. You can tell me you stopped repeating the same thing 457 times, and maybe I'll try, but just let me know. All right, guys, I'll talk to you next time. Bye.

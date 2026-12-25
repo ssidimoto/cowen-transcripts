@@ -1,0 +1,98 @@
+---
+video_id: NbYQhyGKg5o
+title: "Bitcoin CME Futures 4H Gap: Will Bitcoin go back to $3500?"
+date: 2020-06-15
+url: https://www.youtube.com/watch?v=NbYQhyGKg5o
+duration_s: 861
+words: 2664
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Bitcoin futures market"
+  - "05:39 Logarithmic regression band"
+  - "07:36 Analyzing a potential drop"
+  - "10:05 Team Check vs. Team Wrekt"
+  - "11:57 Future market outlook"
+---
+
+## [00:00] Bitcoin futures market
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today we're actually going to talk a little bit about the futures, the CME futures of Bitcoin. Just briefly, I don't typically cover this on the channel, but if you guys like the content, please go ahead and subscribe to the channel. And be sure to check out the Telegram channel in the description below, because the nature of this video is actually coming from this big, this huge debate that has been going on in the Telegram channel.
+
+[00:28] You can find a link to the Telegram channel in the description below, so make sure to check that out. And let's go ahead and jump in. So the thing is, is what we've talked about before is the idea of, you know, Bitcoin going to say the 200-week moving average, even the 300-week moving average. And if you look at the BLX, you can see that the 200-week moving average is at around $6,000.
+
+[00:49] and the 300 week moving average is at around four thousand dollars and just so you guys are fully aware and can see it for yourself i will go ahead and pull that up so let's go ahead and go show the uh the 300 week and the 200 week moving average so this is the 200 week right here this red line and then let's go ahead and add on the 300 week moving average
+
+[01:14] So the 300 week is essentially where our WIC came down to. And then the 200 week is where we always have, or it's where we've held historic support for Bitcoin.
+
+[01:25] We said before, and we always have to be prepared, that a drop to the 200-week moving average can always happen during the market cycle. We're not even in the speculative bubble phase right now. We're still in our accumulation phase. You can see that here, our primary regression line, our logarithmic regression line. We're still in our accumulation phase.
+
+[01:45] the lower bound on this being around $5,000, the upper bound being around $12,000. So until we're either, say, above $12,000, getting into the $13,000 range, we're really not in bubble territory. And remember, this increases monotonically. So in the future, the fair value price by, say, the beginning of 2022 will be $20,000. So it's going to keep going up. Now, the question is, would we expect to hold?
+
+[02:14] If we were to drop, would we expect to hold the 200-week? And if not, would we potentially hold the 300-week? And this is where a lot of debate comes in. And I think we have around 3,600 people now in the Telegram channel. So there's certainly a lot of people weighing in. But I would like to give credit where credit is due. One of the guys who spearheads this conversation, his name is Cech.
+
+[02:39] He has this theory, right? And it's not just his. I mean, it's just going on the CME futures. If you go over here to the Bitcoin CME futures and you go to the four hour time frame, which is way shorter than we typically look at on this channel. But you can see that there is a gap at around 3570. And this was back in February of 2019. So if you're unfamiliar with, say, futures and the gaps and people say they need to be filled, there's a lot of, there's a, you know, I would say a certain number of people.
+
+[03:08] that think we have to go back to this price range and fill this gap. Because since this point, we had this gap and we never filled it. From here, the price of Bitcoin just went up. We almost, we came close to getting back down to this level back in March because the price went down to $3,800, but we did not make it down to the $3,500, $3,600 area, so $3,570.
+
+[03:36] So, with that in mind, the ultimate question is, how likely is this to occur?
+
+[03:44] For me, personally, I think it's very unlikely during the market cycle that we go back down to $3,500. I'm not going to say it's completely out of the realm of possibility. We know that investing in cryptocurrency, it's highly speculative. It's super volatile. We could easily drop to $3,500. I'm not saying that that can't happen. But if we were to drop to that level...
+
+[04:09] We would have to fall through not only the 200-week moving average, but also the 300-week moving average. We would have to fall so far down that on the primary regression line, it would go below our lower bound. And note that back in March, we did go below the lower bound on the minute time frame.
+
+[04:32] But this chart is only fit to daily data. So we don't care about those wicks. There's obviously times where we probably would have gone slightly below it in the past. But if you take into account just the daily data, you can see that we come straight down to the bottom of the regression band. Because we don't care about, I mean, what's a few K among friends? We're not looking at minute price movements. We're looking at daily price movements. So the question is,
+
+[04:59] can we drop to 3570 to fill that gap? And what are the chances of doing so? Because one of the arguments is that a lot of people are sitting on the sidelines because their idea is that these gaps have to be filled. And to me, I don't buy into this. I don't think filling a gap on the four hour timeframe or anything like that is that important. But at the same time, if it happens.
+
+## [05:39] Logarithmic regression band
+
+[05:24] Well, you know, it happens and we'll be ready for it if it does in terms of, say, you know, that capital you have sitting on the sideline entering the market. But just to give you an idea of what it would look like. So this is where we currently are. So this is, you know, this is updated. You can find this on my website, intothecryptocharts.com. And you can see that during, I mean, obviously early on we're slightly below it, but this is just a regression fit to quote unquote non-bubble data.
+
+[05:53] um so for the most part you can see that when we're when we're in this regression band it's the time to buy and note that this band was fit to data up until the beginning of 2019 and despite not being fit to anything else it still predicted the bottom on the daily time frame fairly well earlier in march now the thing is is we already know that as we continue to go through each market cycle
+
+[06:20] it would probably be prudent to refit this that doesn't mean it's not useful it just means that when we have more data it would be it would be wise to get a better fit if you only fit it to say this data then the regression fit would look a lot different than if you say fit it to this data or even all of this data we have not fit it to any of this data over here whatsoever um so you know as we as we continue to go through each market cycle i think it would be important to then say refit it so that we can get an idea of the next market cycle
+
+[06:49] for now you know i have it fit to data going up to 2019 early 2019 just the first quarter in this region right here
+
+[06:56] And I have not touched it since then. And I don't intend on touching it in the short term. I think it's doing a pretty good job of identifying a shorter term speculative bubble and also identifying, say, our fair value, our absolute bottom. I think it's doing a wonderful job so far. And I think it's also in line with LinkedIn cycle theory, getting out to 2023. And then if you take the percent difference between the price and the regression line.
+
+[07:21] And extrapolate that out, you get around a 300% to 400% difference in 2023 based on a fair valuation of Bitcoin of $30,000 to $50,000, which would put the price of Bitcoin up between $100,000 to $150,000. So I think the regression line is fine how it is. This is what people are saying essentially needs to happen to fill that gap.
+
+## [07:36] Analyzing a potential drop
+
+[07:43] So it would essentially be dropping all the way down here. And I just drew this line. I think this corresponds to roughly around $3,000 or so. There's certainly a lot of bears that say that we have to drop to $1,800, which would be even lower or even sub $1,000. So I just want to show that if that were to happen, again, we're not saying it can't happen. If it were to happen,
+
+[08:09] it would completely, you know, I mean, basically we would be starting a completely new trend in one sense because we're no longer on this, you know, on this regression line increasing at a rate that has been fit to essentially, you know, 10 years of non-bubble data. So I'm not saying it can't happen, but personally, I don't believe it will happen. I think that...
+
+[08:34] every market cycle is is fueled by you know every bull run is fueled by the bears or the the bears that used to be bears back when they were waiting for say a hundred dollar bitcoin here or maybe two or three thousand dollar bitcoin over here and it just never happened and then they're the people that then come in later on at you know um
+
+[08:55] ten thousand five hundred dollar bitcoin and then they buy into the market thus fueling the market further um giving those people who did buy at four thousand five thousand six thousand dollars uh continued gains because you can continue to see that roi pile on as as former bears then fomo into the market so the question is is what do you think is going to happen i want to know what you guys think about in the comments below do you think that this is a likely scenario
+
+[09:22] So essentially us dumping over the next, say, several months down to the $3,500 range. And then from there, building off into 100k Bitcoin over the next, say, three years. Because even the guy check that thinks this is what's going to happen, as well as a lot of other bears.
+
+[09:43] Many of them still think that Bitcoin is still on course. They're not saying that it's going to zero. Not all of them. They still think that we're still heading up long term. But this is one of the reasons why they're not buying in right now. So for me, I think that they'll be the dumb money fueling the rally later on. But I'm curious to see what you guys think. So are you... Do you...
+
+## [10:05] Team Check vs. Team Wrekt
+
+[10:06] take into account or do you think that so the guy's name is check in the telegram group you can go go check out the daily discussions where um you have you know essentially a war between two different trains of thought um so do you prescribe to team check where you essentially form a check mark where he kind of comes down and then back up or and this is the guy's name by the way or do you think that team check is really team wrecked
+
+[10:36] So basically they're gonna get wrecked because they're waiting for, you know, a $3,500 Bitcoin. That is never gonna happen. Then they're gonna FOMO into the market and then there's gonna be like maybe another shorter term speculative bubble, which is where they come in. You're potentially taking profits and then maybe they're getting wrecked at that point. This is the idea. So I'm curious to hear what you guys think. You know, obviously I don't make many videos where we talk about
+
+[11:00] uh you know the four hour time frame with with cme futures uh the bitcoin cme futures or anything like that but for those of you who are completely unaware you can you know you can see um that this is one of the reasons why you you see 3500 a lot of different places it's because there is a gap on the four hour time frame uh that starts at around 3570 and it was printed in february of 2019. so
+
+[11:29] let me know what you guys think about it in the comments below just leave me leave me a note say team check if you agree that bitcoin's going to 3 500 or team wrecked if you think that the people waiting for this point are are ultimately going to be the dumb money that are going to be continuing to fuel
+
+[11:45] the gains that you're seeing by continuing to dcan from like you know whether it was the 200 week moving average or if you were able to snag some at the 300 week whatever it may be let me know in the comment section below um we have an agreement that if if check is right he'll get this smart money admin tag in the channel uh and if he's wrong
+
+## [11:57] Future market outlook
+
+[12:06] he'll get the dumb money admin tag in the channel um and it all depends on the bet essentially is do we go to 3.5k before we go to 10.5k so if we get to 10.5k first then this i think is where a lot of a lot of former bears will likely buy into the market because they're going to note okay we're above our prior local high and this multi-year trend line
+
+[12:34] is now completely broken. You could argue that it's already been broken, depending on how much wiggle room you decide to give it. It's somewhat arbitrary, obviously. But, you know, if the price of Bitcoin comes back up, up here to 10.5, then it's going to be fairly evident that this long-term trend line is broken, and that then maybe some of the former bears will then FOMO in and say, okay, the bull market's starting, we're breaking the trend line.
+
+[12:56] And remember, even if we do ultimately get rejected and then come back down below the 20-week moving average at 8,300, and even more so if we go down to the 200-week moving average at 6,000, remember, this is just par for the course. We know that this is likely, there's a good chance this is going to happen. We're prepared with capital on the sideline. This is not financial advice. We're prepared with capital on the sideline in the event that it does happen. But also, you know, we have exposure in the event.
+
+[13:26] possible event that this was our our final bottom of of hitting the 200 week this market cycle and we're just going to slowly start building our way up and holding the 20 week moving average at this point so let me know what you guys think about it in the comment section below comment either team check if you agree they're going to 3500 or team wrecked if you think that the people going to waiting to buy in at 3500 are going to be the dumb money feeling filling the next bull market
+
+[13:54] uh thanks for tuning in be sure to check out the telegram channel if you want you know access to this discussion daily and then also we do have a premium list at intothecryptoverse.com if you want extra content where we look at a lot of different things related to bitcoin and other cryptocurrencies as well as traditional markets a lot more in depth than we cover on on the public channel so go ahead and subscribe to the channel and i'll see you guys next time bye

@@ -1,0 +1,40 @@
+---
+video_id: 0o0rcwZLeWQ
+title: "Bitcoin On-Chain Analysis: MinerCap To ThermoCap Ratio"
+date: 2023-09-17
+url: https://www.youtube.com/watch?v=0o0rcwZLeWQ
+duration_s: 381
+words: 1233
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] hey everyone and thanks for jumping back into the cryptiverse today we're going to talk about bitcoin and we're going to be putting back on our on-chain analysis hat and discuss the minor cap to thermo cap ratio or the minor capitalization divided by thermo capitalization if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the sale on into the cryptiverse premium
+
+[00:21] at into the cryptoverse.com we're going to try to keep this video somewhat short and sweet now i will say that on-chain analysis is dubious at best of course because it could be it could theoretically be manipulated um and so we must remember that when talking about on-chain analysis with that set i still think that on-chain analysis is useful as long as we keep that in mind now the minor cap to thermal cap ratio is is an interesting
+
+[00:47] sort of metric to look at and first of all i suppose we should define what it is precisely that we're talking about okay now i will say you know a lot of times on this channel we talk about a lot of the same metrics we look at the markets using several different indicators but we tend to recycle a lot of those indicators and make updates to those indicators you know every couple of weeks or so but i do want to do a better job of trying to incorporate some other types of indicators and metrics just to give us a more holistic view of the market the minor cap to thermal cap ratio
+
+[01:16] is is ratio that well let's let's first define what it is we're talking about okay so when a miner successfully mines a block we know that they are rewarded with newly minted bitcoin okay now and that's called the block subsidy now if you add that up with the transaction fees in that block you get something known as the miners revenue the all-time cumulative miner revenue is called the thermo cap
+
+[01:43] And it's calculated by taking the running sum of daily miner revenue in USD. So that is how you calculate out the thermo cap. The miner cap, the miner capitalization is equal to the sum of balances of all mining entities multiplied by the price of that day. It says a mining entity is an address that receives newly issued supply or transaction fees. So we're basically just looking at the miner cap divided by the thermo cap. So we're looking...
+
+[02:12] essentially at these two things the minor cap and the thermo cap that's what we're looking at so we're looking at that ratio okay now if we go on here and we look at this ratio you'll notice a couple of things the first thing you might notice is that we see diminishing returns from one cycle to another in this ratio
+
+[02:34] okay so yes we've seen diminishing returns from one bull market to another with bitcoin which was very controversial view last cycle right you know it was very controversial view but it's still we still have experienced diminishing returns from one cycle to another even with this ratio but we've also seen diminishing losses from one cycle to another if you sort of just hover above each low you can see that each low is higher
+
+[03:01] This initial low is lower than the lows that came in the cycle after that. And those lows are lower than this cycle. And then those lows are lower than this cycle. So we have seen diminishing losses in this ratio as well. But then another observation would be to say that while it did not occur over here in this first cycle, in the second cycle, you can actually see that that test of that level of that initial low, we revisited that later on when Bitcoin got a double bottom. And we actually went slightly lower.
+
+[03:31] on the minor cap to thermo cap ratio just sort of drawing the line across we actually went slightly lower on that ratio the next cycle if we sort of hover across this line you can see that we sort of double tapped this level and then we touch that level again all the way back out in march 2020 so in in 2015 we sort of hit this low in january and then about seven months later we hit it again in august last cycle we hit these lows in december
+
+[04:00] and in February, and then we hit it again in March of 2020. So from February to 2019, February 2019, this is about 13 months later. If you measure it from December, of course, it's more, you know, we're talking about 14, 15 months out. But regardless, what you'll notice is we get diminishing ROI of this metric from one cycle to another. You can even imagine sort of drawing an imaginary trend line through these peaks. But you can also see that we get diminishing losses from one cycle to another of this metric.
+
+[04:28] But we also tend to hit a low and then retest it later. Now, in 2015, it corresponded to a double bottom. In 2020, it corresponded to a higher low.
+
+[04:40] But it is interesting that this is the level that we ultimately backtested with this ratio. It kind of goes back to that chart we talked about yesterday, the stablecoin supply ratio, because there was a lot of interesting ways that we could look at the market using that chart and how 2019 and 2023, the stablecoin supply ratio oscillator topped out at the same level. And after a lot of these major tops, they then bottom.
+
+[05:04] at a very similar level and so i wonder if this metric would be useful in identifying where the secondary scare of bitcoin terminates just like it identified it when it terminated in 2020 it corresponding to just this prior these prior lows over here and it identified it in 2015 when we basically took out you know just sort of swept these lows over here on this ratio so just one more indicator to sort of add to your toolkit i'm not saying that you should take it to the bank but it is an interesting way
+
+[05:34] to in fact view the market and again a reminder we do have a lot of charts on the website i know i do recycle the same you know the same ones quite frequently um well we have quite a bit and and i'll hopefully try to do a better job of of going through some of those metrics more frequently and and trying to include you know one or two new charts um hopefully every week or every couple of weeks or so just so we're keeping the analysis fresh and we're looking at the market in in other ways
+
+[06:01] rather than rather than the same way we've looked at it that way it'll at least keep the the analysis somewhat lively especially as the social risk continues to diminish and no one really cares anymore but anyways we'll wrap it up there thank you guys for tuning in make sure you subscribe if you're not subscribed again check out the sale on into the cryptiverse premium and i'll see you guys again next time bye

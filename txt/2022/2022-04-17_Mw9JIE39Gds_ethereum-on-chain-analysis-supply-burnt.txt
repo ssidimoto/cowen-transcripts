@@ -1,0 +1,62 @@
+---
+video_id: Mw9JIE39Gds
+title: "Ethereum On-Chain Analysis: Supply Burnt"
+date: 2022-04-17
+url: https://www.youtube.com/watch?v=Mw9JIE39Gds
+duration_s: 436
+words: 1309
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to Ethereum"
+  - "00:28 Understanding Supply Burn"
+  - "02:42 Daily Burn Analysis"
+  - "03:13 Cumulative Burn Metrics"
+  - "05:37 USD Valuation and Outlook"
+---
+
+## [00:00] Introduction to Ethereum
+
+[00:00] Hey, everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Ethereum, the supply bird. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up. And remember to check out the sale on Into the Cryptoverse Premium, which you can find a link to in the description below or go to intothecryptoverse.com. We will get access to the chart you're about to see, as well as a lot of other charts.
+
+## [00:28] Understanding Supply Burn
+
+[00:26] let's go ahead and jump in now one of the things we like to do occasionally is to put on our on-chain analysis hat and in this video what we're going to look at is the amount of ethereum supply that is being burned now if you're not familiar with this or if you're not familiar with it being burned at all essentially you should know that after the london hard fork back in all back on august 5th of 2021
+
+[00:54] Each block now has a base fee that is burned. Now, when we're talking about the amount of supply that's burned, we're not including, say, Ether sent to addresses where it's a nonsense type of address. We're not including that. We're just including the ETH that's being burned as part of the base fee.
+
+[01:21] of every block ever since the London hard fork. And I think this is a useful chart because it allows us to really understand how much ether is being taken out of the system. And one of the things when you think about Bitcoin and Ethereum in general is we always talk about the supply. Now, for Bitcoin, the supply is 21 million. There's only ever going to be 21 million Bitcoin.
+
+[01:46] For Ethereum, that's not the case, right? We don't have that for Ethereum. So it is somewhat important to, you know, to bring down the levels of inflation. I think, honestly, I think inflation of cryptocurrencies will become a hotter topic as time goes on. Okay, so I mean, there's Bitcoin, which again, there's only ever going to be 21 million. There are some cryptocurrencies that...
+
+[02:11] you know, that have really high levels of inflation. Some have lower levels of inflation. Some are deflationary. But it is something that we really should track. I mean, especially if you're holding Ether, right? I mean, again, if it's highly inflationary, if something highly inflationary, if you're holding an altcoin.
+
+## [02:42] Daily Burn Analysis
+
+[02:28] you know, you're being somewhat diluted, right? If they just, it's the same thing as fiat, right? If they just print more money, it sort of dilutes what you currently have. The same thing goes with cryptocurrency, okay? So that's why it's important to really track what's being burned. And you can see, I mean, this is daily resolution here. The supply burnt on a daily timeframe. I mean, you can see that it had been more or less, you know, in this range over here of around 10,000 ETH or so per day.
+
+[02:57] plus or minus a few K, right? What's a few K among friends? And then it actually had a local top over here at around 20 K ETH in one day, right? Now, since then, it's actually fallen all the way down to just a few thousand ETH per day. But another way to visualize this is to look at the cumulative supply burned. And this sort of shows, I mean, it shows you that, you know, as of April 16th, 2022,
+
+## [03:13] Cumulative Burn Metrics
+
+[03:25] There's approximately 2.12 million ETH that have been burned. And so what I think will be interesting to track is how this changes when the market is back to being bullish. Right now, we're obviously in a very boring time in crypto. I know there's a lot of debate between whether it's a bull market and whether it's a bear market. It doesn't really matter what you want to call it. I think we can all at least agree the market's relatively boring.
+
+[03:53] Whenever the good times come back, whether it's next month, a year from now, whenever it happens,
+
+[04:00] It'll be interesting to follow this because one of the things you can kind of see is that, you know, as the price goes up, there's more activity on chain, more people are transacting and doing stuff with Ether. When the market, when the price is down, there aren't as many people interested. And therefore, the network usage probably isn't going to be quite as high. And therefore, the amount of supply being burned isn't going to be as high either. But you can't imagine, you know, a future scenario in a bull market when not only do you have...
+
+[04:28] fundamentally prices going up because of fundamental reasons, but also you couple that with fees or, you know, the blocks and ether being burned, it might actually provide a little bit more fuel to the rally.
+
+[04:41] This is an interesting metric. I do think it's worth tracking to kind of see where things are. Is there a lot of interest in, you know, is there a lot of people using the network? Are there a lot of people using the network? Are there not? And by association, right, if you see this ever going through the roof, that's probably just going to throw fuel to the fire.
+
+[04:59] On the other hand, when the market is bearish or relatively boring, like it has been since November, you can see the network activity generally drops down. And that's reflected in the amount of ETH being burned on a daily basis because there haven't been as many people using it. But even now, even when the market is relatively boring, you can still see that we're pulling off around a few thousand ETH on a daily basis. You can also look at this stuff on, say, 90-day. This is a 90-day SMA of it.
+
+## [05:37] USD Valuation and Outlook
+
+[05:28] Nice little local top over here in January. And then ever since then, it's been a downtrend. So right now, the 90-day SMA of Ether burned is approximately 6.71 Ether. Another way to look at this, too, is to actually visualize it in U.S. dollars. Okay, so we first talked about it in Ether. Now they can visualize it in U.S. dollars. And what you'll notice is that at the local top, we took off...
+
+[05:52] $74.2 million worth of ETH in a day. Now, that's different from where the local top is when denominated in Ether. The reason it's different is because, again, you have to multiply it by the price at the time. And so over here, there was actually more U.S. dollars worth of Ether burned at the actual top, right at the actual local top back in November. And then since then, it's actually come down quite a bit. And it's currently sitting at around...
+
+[06:19] around $11 million worth of ETH burned every single day. And then finally, if we go look at the cumulative amount, you can see that we've actually burned over $7.5 billion worth of ETH, really just since mid-2021, which is kind of crazy to think about. I mean, that's $7.5 billion worth of ETH that would have been on the market, theoretically. It could have been on the market.
+
+[06:48] you know, just in summer 2021, right? It would have been some supply out there that could have theoretically been sold. Now it can't, right? It's burned. It's gone forever. So these are things that are more fundamental things to track. And I do think it's worthwhile to track. So again, if you guys like the content, remember to subscribe. Check out the premium list into the cryptoverse.com. Lock in the lower rate. That sale will end on April 17th. So that'll end tomorrow. Thank you for tuning in. Subscribe. I'll see you next time. Bye.

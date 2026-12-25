@@ -1,0 +1,161 @@
+---
+video_id: diedEJbq2so
+title: "Bitcoin: Total Indicator Risk"
+date: 2023-02-08
+url: https://www.youtube.com/watch?v=diedEJbq2so
+duration_s: 1425
+words: 4724
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and overview"
+  - "01:02 Understanding risk metrics"
+  - "02:30 Components of the risk indicator"
+  - "04:30 Navigating market volatility"
+  - "07:21 Bitcoin dominance and strategy"
+  - "09:19 Dynamic DCA strategy"
+  - "11:41 Current risk assessment"
+  - "13:43 Cyclical analysis and risks"
+  - "16:51 Portfolio management and views"
+  - "19:20 Final thoughts and conclusion"
+---
+
+## [00:00] Introduction and overview
+
+[00:00] Hey, everyone, and thanks for jumping back into the cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be talking about the total indicator risk. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out Into the Cryptoverse Premium at intothecryptoverse.com. We do have several different tiers available, including a free one. Make sure you check it out. Link is in the description below or the pinned comment.
+
+[00:27] In this video, we're going to be providing a seasonal update to the total indicator risk, which is something that you'll probably have seen me cover on this channel a number of times throughout the years. Now, I do want to mention a couple of things. I will be addressing some common misconceptions in this video and talking about various strategies. At no point am I providing financial advice in any way. I want to be clear about that.
+
+[00:53] But I just simply want to sort of address various questions that I've seen in the comment section and just try to be as transparent as I can be, okay?
+
+## [01:02] Understanding risk metrics
+
+[01:03] If you're looking at this chart, it probably looks somewhat familiar. And it's because we've talked about the risk levels and the risk metric on my channel for a long time. Now, the constituent parts of the risk metric have actually changed over time. If you go back and look at some of my videos from, say, 2019 and 2020, when we talked about the risk metric, it was actually slightly different back then. But the premise remains the same. And that is the general idea to scale into the market.
+
+[01:31] at low risk levels and to scale out of the market at high risk levels there is often a common misconception that i see especially sort of on the public side and that is that if i'm talking about the downside risk then a lot of people assume that that means i don't have a position in bitcoin but it's actually simply not true and i've been clear through the years
+
+[01:56] that the way to navigate the cryptoverse is not to pretend like we know exactly where the top or the bottom is, but you have a strategy and to carry it out over a multi-year time frame. That's all we can really do. I don't think anyone's going to give you the answers you're looking for in terms of identically timing the top or the bottom. It always becomes obvious, of course, in hindsight.
+
+## [02:30] Components of the risk indicator
+
+[02:21] But at the time, it's really hard to call the top on the day or the bottom on the day in any consistent manner. At least I don't claim to be able to do that. And I want to be clear about that. So one of the things that I want to talk about is there are differences, of course, between this risk metric and the one we had on the channel back in 2019 and 2020.
+
+[02:41] This risk metric right now that I'm showing, we've actually shown a number of times on the channel. So I don't think this is the first time, but I just want to be clear that it is not the same one that we talked about back in 2019. Back in 2019, it only included price and volatility, right? We only looked at price and volatility to determine what the risk metric was. This one takes into account price risk, on-chain risk, and social risk. So it takes into account three different things.
+
+[03:08] To be clear about every part of this risk metric, it includes the Bitcoin risk, which was this risk metric over here that we talked about in 2019. It has not been changed. It includes that risk metric, which, by the way, when you look at it, it actually did go above the 0.9, in the 0.9 to 1 risk band back when Bitcoin went to, you know, that 50, that 60K level. It actually made it up to about 0.94 risk, which is where I scaled out mostly during the first peak.
+
+[03:38] during the last cycle. Not the second peak, the first peak. That's when it went to the high risk level. So this risk metric includes that one. It also includes the total market cap risk. It also includes logarithmic aggression, the logarithmic aggression for the market as a whole as well. That's from the Bitcoin Beauty of Mathematics series videos. The corridor that I use, which is...
+
+[04:01] sort of a function of some various price-based metrics, the fear and greed index, the MVRV Z score, the PL multiple, the MVRV score, the minor cap to thermo cap ratio, the market cap to thermo cap ratio, transaction fees.
+
+[04:15] the terminal price and then also some social risk metrics like followers to exchanges on twitter layer ones on twitter and analysts on twitter and then youtube views and follower and new youtube subscribers to popular cryptocurrency youtube channels so it accounts for all of these things so it takes into account a lot of different metrics and so the reason for doing so
+
+## [04:30] Navigating market volatility
+
+[04:35] And this kind of goes back to one of the video series that we also do, which I probably should provide a video update soon as well, is the video series where we talk about the bulls versus the bears. And the reason why it's useful to use more than one indicator is because some indicators will flash.
+
+[04:52] well before other ones flash, right? And if you go back to Q3 on this channel, there were a lot of videos that we put out back in June, July, August, September, and October, and even November, where we talked about the dangers of assuming that June was the bottom. And back then, there were no shortage of people calling June.
+
+[05:12] the bottom and they pointed to very specific indicators to say that it was in the bottom including things like the hash ribbons including things like oh well it's been a year since the all-time high if you ignore the second peak um as well as a number of other indicators right plenty of indicators you could have looked at i mean the the greed the fear and greed index was at very low levels as well
+
+[05:33] The problem is that there's always other indicators that you could have used that were a bit more conservative. So rather than cherry pick the indicators that we want to tell the narrative, right, to sort of define what we want to see, why don't we just include, you know, 15 or so different indicators, normalize their behavior between 0 and 1, and then make a risk metric out of them. And when you do that, this is what you get.
+
+[05:59] Okay, so it goes from zero to one. In this case, we're making zero risk be dark blue and red is one. So zero to one. At low risk, you generally want to scale into the market. At high risk, you generally want to scale out. Again, not financial advice. This is just based on historical data, which is always subject to deviate in the future. So we need to be cognizant of that.
+
+[06:21] I want to remind you before we get too much further, because I find myself constantly saying this not only on my own YouTube channel, but also on the NFA live streams we do on Thursdays and whatnot. You can talk and understand the downside risk of an asset and still have a position in that asset. I know that sounds crazy, but that is something that you can do. And that's something that I often do. No matter the price of Bitcoin.
+
+[06:50] Whether it's 23K, 20K, 40K, 50K, 10K, I'm always going to be here to talk about the downside risk, right? It's just part of my nature to understand what is the downside risk at any time. I can assure you that in December 2018 and March of 2020, there were not a lot of people prepared for 50 to 60% moves to the downside. It did not stop them from happening.
+
+## [07:21] Bitcoin dominance and strategy
+
+[07:11] At any given time, we need to be aware of what the downside risk is. Not to say that it has to happen, but to be prepared in case it does happen, okay? Now, over the course of the last year or so, you've probably heard me say things like the Bitcoin dominance should go higher. Because I still believe that, I have just simply not gained exposure in the altcoin market for over a year now, okay?
+
+[07:37] Have I missed out on some pretty great rallies in the short term? Yes, I missed out on the, you know, the January, February, and March rally of 2022. I missed out on the June, July, and August rally of 2022. I missed out on even the current rally, right? But the point is, for me, is that I think the dominance is going to go up. So I would rather put whatever dollars that I'm going to put into the cryptoverse, I'm simply going to put them into Bitcoin.
+
+[08:05] There's the common misconception that because I talk about the downside risk and because I put out videos like, you know, what is the worst case scenario that some people might assume that I don't own Bitcoin, just want to set the record straight. That's not true. I do own some and I've picked up plenty of Bitcoin, right? Plenty of it over the years. And I still have picked some up in 2022 as well and this year. Okay. Now, why then do we talk about the downside risk? Why would I pick up Bitcoin if I think there's a real risk?
+
+[08:35] that it could go lower well that's a good question the reason is because number of things first of all just because it goes lower doesn't mean that i'm going to have the ability to capitalize on it you think back to march of 2020 you know a lot of people waiting for sub four thousand dollars were granted their wish for like five minutes what happens if you were sleeping what happens if you didn't have limit order set right
+
+[09:00] A lot of things can happen just because you think it's going to go somewhere. It doesn't mean it's ever going to go there. And if it does, it doesn't mean you're going to be able to capitalize on it, which is why in this video, we spent a lot of time in 2019 and 2020 and 2021 talking about dynamic DCA. Okay, the whole idea.
+
+## [09:19] Dynamic DCA strategy
+
+[09:20] is scaling into the cryptoverse when the market is undervalued and scaling out of the cryptoverse when the market is overvalued so when the risk is between 0.4 to 0.5 this is going back to the last cycle i would dca a little bit when it was between 0.3 to 0.4 i would double my dca
+
+[09:39] which is dollar cost average. When it was between 0.2 to 0.3, I would triple it. When it was between 0.1 and 0.2, quadruple it. And when it was between 0 to 0.1, it would be five times. Unfortunately, we never went to the 0 to 0.1 risk span in the last cycle in the bear market. We never went there. So I was never able to do the 5X DCA, right? Like I still always had some cash that I had not put into the market because I was waiting on this nebulous thing that never actually occurred.
+
+[10:08] it doesn't mean I did not have a position. And the cash that I did not put into Bitcoin just ended up going into other things like Ethereum and the altcoin market. There was still plenty of money to be made as long as you had cash to deploy in the bull market. In the same way, it's useful to scale out, in my opinion, when things are overvalued. But they can stay overvalued for a long time. Now, again, we made it to the highest wristband over here, the 0.9 to 1 wristband.
+
+[10:35] at the first peak in the last bull market. So going back to the total indicator risk, we're currently sitting at 0.202. And what I'm going to do is we're going to look at the raw values rather than look at the color coded version. Okay, right now, the lowest this risk level has gone, this cycle is 0.117. If you remember back to Q3, we put out a video on this and we talked about the bulls versus the bears. And the risk level, you know, went down to like 0.148 or so maybe a little bit lower 0.135 near the bottom.
+
+[11:05] And of course, back then, we said, hey, this is a pretty low risk level, all things considered. If you buy at, you know, at 1920K back in July, in a few years, you're probably not going to care. In a few months, who knows, right? Who knows? And a few months later, we talked about how typically the Q3 rally is a fake rally, a bear market rally, and we go put a new low in Q4. And we did. So yes, it was a low risk level.
+
+## [11:41] Current risk assessment
+
+[11:35] It did not stop us from going lower later on. It did not stop us from going lower. Okay, so we need to be aware of that. We ended up going lower in Q4. And again, right now, the current risk is 0.202. So the whole idea is to scale into the market.
+
+[11:55] slowly but surely, when we're undervalued, and to scale out when we're overvalued. If you go back to this chart, it's the same thing we always say in the Bitcoin Beauty of Mathematics series, right? When we're below the fair value logarithmic regression trend line, the idea is to slowly scale into the market. And when it's overvalued, the idea is to slowly scale out of the market. That's the whole idea with how I approach the market.
+
+[12:22] I spend a lot of time thinking about the downside risk, mainly because I've been burned so many times in crypto. And I want people to be aware that there's downside risk is always going to be there, no matter how sure we think we are about where the price is going. So I make no apologies for it. And I will continue to remind people that despite...
+
+[12:41] us talking about the downside risk and despite us talking about worst case scenarios it does not change my long-term view on bitcoin i do think it's going to eventually head much higher and it does not change the fact that i have a position in bitcoin even if you think i don't okay so please be aware that understanding the downside risk of an asset does not equate to whether owning that whether i own that asset or not in fact if i
+
+[13:06] if I own the asset, I'm probably more likely to try to understand what is the downside risk because I'm either wanting to potentially pick up more or trying to figure out if I should skim some off if the asset is really overheated in terms of its risk level. Right now, even at 23K, the risk on Bitcoin is still relatively low in the grand scheme of things. So it still could go much higher and there still is plenty of room for it to come down.
+
+## [13:43] Cyclical analysis and risks
+
+[13:31] It all depends on how things play out here over the next year if we actually get this sort of this sweet spot down here at these relatively lower risk levels. Now, from a cyclical point of view, Bitcoin normally bottoms around November, December, January. So there is at least an argument to be made that November could be the bottom, right? I mean, this is something that you have to just accept, right? June could have been the bottom.
+
+[13:59] I said I was very clear about it. I was like, I don't think it's the bottom, but it could be. November could be the bottom, right? Just like June could have been the bottom, November could be. And I would say there's a little bit more weight into considering it now than there was back in June, okay? Because from a cyclical point of view, it seems like the bear market has run its course. The main risks I think we have are regulation risk and recession risk. Regulation risk, I don't really think it's going to hit Bitcoin as hard as it might hit the altcoin market.
+
+[14:28] Recession risk is a real thing, but we still might not be in a recession for a long time. Could be six months, could be 12 months, could be longer, right? I don't know. The job market still remains relatively strong. And the Fed is likely going to keep raising interest rates to make sure that inflation doesn't go away, which could provide some headwinds to risk assets. But in general, until either inflation goes back up or the economy starts to slow down in material way, risk assets could continue to show strength. So I would still look at this risk metric and say, you know what?
+
+[14:57] In the grand scheme of things, it's a low risk level. So for me, in the grand scheme of things, it makes sense to have a position, okay?
+
+[15:07] And I've had a position for a long time, and I had a position for all of 2022. I didn't sell all of my Bitcoin in 2021, and I still picked up Bitcoin in 2022. I think there's always a disconnect, too, between the public side and the end of the cryptoverse premium, because on end of the cryptoverse premium, I'm pretty open about what I'm doing and that sort of stuff. And for instance, during the June capitulation,
+
+[15:31] I was very open that I thought we were going to go lower eventually, but I still picked some up back in June. I had a limit order filled at around 17.6. Still pretty open about that. I was like, look, I think we're going to go lower, but I still had a limit order filled. The reason is because I have to admit to myself one thing, and that's I don't know exactly which way the market's going to go. Even though I thought June was not the bottom, was I willing to bet having no Bitcoin on it? No.
+
+[16:00] I wasn't, right? And just like today, we could easily see a new low eventually. Am I willing to sit in 100% cash waiting for a new low? No, right? I'm not. Majority of my portfolio is Bitcoin. You might say, well, why don't you get Ethereum? Why don't you get more Ethereum? Why don't you get altcoins? Well, if you look at history, history shows us that the altcoin market still bleeds even after Bitcoin bottoms, okay? Look at a lot of the altcoins from last cycle.
+
+[16:27] They had pretty bad 2019s and 2020s when you look at their year-to-date ROI as a function of time. Many of them put in new lows. And if they didn't put it in 2019, many of them put a new low in 2020 in March of 2020. So I still think the dominance of Bitcoin is poised to go much higher. Therefore, if I think that, why would I put a lot of money on the altcoin market? Because I think my risk-adjusted returns are better in Bitcoin.
+
+## [16:51] Portfolio management and views
+
+[16:51] So again, the way that I choose to navigate the market right now, my crypto portfolio is heavy Bitcoin. I also am heavy cash in case we see another downturn. Note that if Bitcoin were to put on a double bottom, the altcoin market would likely get even more wrecked than it did the first time that Bitcoin went down to 15K. You have to be aware of that. How do you take advantage of potential scenarios that could play out like that? You have to have cash, is my opinion, right? If I don't have cash, I can't take advantage of it.
+
+[17:20] I also think there's this common misconception that you're either 100% deployed into the cryptoverse or you're not. And you're either with us or against us. That's not the way to navigate crypto, in my opinion. The way to navigate it is to sort of have, especially during sort of like a sideways accumulation year, one foot in, one foot out. One foot in because history shows us like 2015 and 2019 that you can get some pretty nice rallies.
+
+[17:45] but one foot out in case you get another mini bear market the last three to six months, like we saw in 2019, like we saw a couple times in 2015. So I think that you have the primary bear market years of 2014, 2018, and 2022. I think you have the recovery years of 2015, 2019, and 2023. 2015, we saw a new low. 2019, we did not. We have two data points. One put in a new low.
+
+[18:12] one didn't. There's a lot of people that are already claiming they know what's going to happen in 2023. We only have two data points. And in both cases, one put in a new low, one did not. I'm sort of going into this thinking, hey, we could put in a new low. And if we do, I'm going to be ready for it. And if we don't...
+
+[18:30] then I'll still be it. I'll just continue to DCA later this year and throughout a lot of this year and just be patient, wait till the next halving and hope we trend up to new all-time highs again. That's how I navigate the market. It's not any more complicated than that. Please do not mistake.
+
+[18:45] my my videos on managing you know or at least discussing the downside risk please do not mistake that with my position in bitcoin or my long-term view on bitcoin i think a lot of people are tired of hearing me talking about the downside risk and they assume that i think just bitcoin's only ever going to go down that's not true i think we will go to much higher prices i just think that we're in a recovery year
+
+## [19:20] Final thoughts and conclusion
+
+[19:06] And like I've seen in 2019 and in 2015, people tend to get ahead of themselves. They start talking about new all-time highs, and we typically just come back down eventually and retest the lows at the very least or get somewhat close to them, okay? So this is my general outlook on crypto. And again, right now, the current indicator risk for Bitcoin when you incorporate price risk, on-chain risk, and social risk is 0.202. If you exclude the social risk, it's obviously gone lower.
+
+[19:36] right it's gone lower but it still hasn't gone as low as it did in prior bear markets right it still did not go as low as it did in prior bear markets even when you exclude the social risk this is the most common form of criticism i've gotten from the social risk is that well if you exclude it we've already gone down to these levels and it's true and that's why i have a position in bitcoin right but even when you exclude the social risk
+
+[19:58] we still have not gone down to historic lows that we've normally seen. And that's why I have to remain somewhat open-minded about, well, could that happen later on? Like, could it happen? It could. And therefore, if it does, I want to make sure I'm ready for it, even if it doesn't happen, right? Hope for the best, plan for the worst. The other thing that kind of irks me a little bit...
+
+[20:19] if I'm being completely honest, right, I just want to be an open book, is, you know, in 2015 when we bottomed in January and in 2018 when we bottomed in December, I don't remember, you know, collectively crypto Twitter, not that crypto Twitter really existed, especially in 2015, but it did sort of exist in 2018. And there was also YouTube as well. I just simply don't remember everyone collectively calling the bottom, which is what it feels like is happening this time. It feels like every, I mean, there were some people calling the bottom in June.
+
+[20:46] A lot of people called the bottom in June, but then an even more, a larger number of people called the bottom in November. Of course, everyone who called the bottom in June is more or less calling the bottom in November as well because, you know, they are probably, they just, you know, don't want it to go much lower. But if everyone's calling the bottom, which it feels like a lot of people are, I do wonder, you know, is this...
+
+[21:11] Is it too much? Is there too much social interest right now? Because if you were to go break this down and just look at the social risk, like if we break this down in the social risk, the social risk right now is 0.195. So it's been going lower. Last cycle, the market didn't bottom until the social risk was essentially at zero.
+
+[21:32] So that's one reason I'm a little bit skeptical, which is why I think it's worthwhile to keep an open mind about will Bitcoin eventually go to a lower price or not. I just don't know. Are there too many people still calling the bottom for it to be the bottom? I don't know. I mean, it's mental gymnastics to some degree, and I tend to stay away from that. So just a final reminder.
+
+[21:55] And I feel like I have to address this just because of all the comments that I see, not only on my YouTube channel, but on Twitter and other places as well. Just because we talk about the downside risk to an asset does not mean that it's not worth owning that asset. It is nothing to say to that. It's just about we need to understand what it is so that we can better navigate the market. And if there is a chance to buy at lower prices, I would consider that a good thing, not a bad thing.
+
+[22:21] Because I ultimately think Bitcoin is going to go much higher. It's just a matter of time. I just view this as how do I deploy my capital in the most efficient way possible between now and when Bitcoin makes that run to, you know, 100K, 200K and higher. That's what I want to do. And that's how I'll continue to navigate the crypto. Hopefully this has been helpful in terms of in terms of coming up with a strategy. If you don't have access to this, like if you don't have.
+
+[22:45] into the crypto versus premium, that's completely fine, right? Like just figure out something else to go by. You don't have to use my risk metric. There's other metrics out there that you can use. There's plenty of them. And I've often said many times as well, you know, you don't need some super complicated strategy to be successful in crypto. You just need a constant strategy, stick to it, and wait. And normally good things happen, all right? This bear market,
+
+[23:14] It's thrown us plenty of curveballs so far. Probably going to throw us some more as well, especially as we get further out to 2023 in the accumulation phase, which arguably we're already in. Doesn't mean we can't retest the lows, put on slightly new lows. You need to be prepared for all these scenarios. I'll continue to follow the risk metric.
+
+[23:29] i will continue to get into the market at low risk levels and i will scale out of the market at high risk levels it's not more complicated than that even though i will continue to talk about both the downside risk and the upside potential of crypto thank you guys for tuning in make sure you subscribe give the video a thumbs up and i'll see you guys next time bye

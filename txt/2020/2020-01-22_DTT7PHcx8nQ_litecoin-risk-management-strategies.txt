@@ -1,0 +1,89 @@
+---
+video_id: DTT7PHcx8nQ
+title: "Litecoin: Risk management strategies"
+date: 2020-01-22
+url: https://www.youtube.com/watch?v=DTT7PHcx8nQ
+duration_s: 783
+words: 2217
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to risk charts"
+  - "01:04 Historical halving patterns"
+  - "02:40 Current market outlook"
+  - "04:20 Risk-based trading strategy"
+  - "05:28 Dynamic dollar cost averaging"
+  - "11:20 Bitcoin comparison and summary"
+---
+
+## [00:00] Introduction to risk charts
+
+[00:00] Hey guys, thanks for jumping back into the Cryptoverse. Today we're going to be talking about Litecoin and how you can manage your risk in Litecoin. We have done this previously with Ethereum and Bitcoin, so if you're interested in those coins, then check those videos out. And if you guys like this content, then please subscribe to the channel and turn your notifications on and like the video. And if you want to discuss these ideas and charts further, then check out the Telegram and Discord channels in the descriptions below.
+
+[00:26] So what we have here, basically, if you're not familiar with this chart that I've made, it's the price of Litecoin on a logarithmic scale, and then a risk color-coded dimension, which is an equation that I've developed, and it essentially is a measure of the risk associated with buying and selling Litecoin at that time. So the risk indicator goes from zero to one.
+
+## [01:04] Historical halving patterns
+
+[00:53] And dark blue is zero, which is historically a great time to buy Litecoin. And the red, the dark red, is one, which is historically a great time to sell Litecoin. So one of the interesting things with Litecoin is that it does tend to repeat itself in a sense. You can see that we had this pretty drastic downtrend in the price, which also corresponded to a very low risk level. And then moving into the halvings, so the red dashed lines are the halvings.
+
+[01:23] moving into the having um prior to the having i should say the price increased and then decreased into the having so it corrected into the having and then following the having the price was lower than the peak directly before the having but it was higher than the low from the low from before the having so you can see it it still was able to maintain a
+
+[01:50] a price appreciation from before the having. And then it more or less stayed constant for the next year and a half before really taking off. So you can see again, we had this downtrend. We entered an uptrend right before the having, and then we corrected into the having, just like we did over here. And unlike this first case, we've decreased even further. However, you should note that
+
+[02:19] um these this price appreciation here is not identical to this one and this one actually took place over a much longer period of time um the second one i should say took a place over a longer period of time than the price appreciation prior to the first having so that is something to take into consideration um and recently we've seen um the risk
+
+## [02:40] Current market outlook
+
+[02:43] come up a little bit and the price come up a little bit just as Litecoin is trying to find its true valuation, which maybe it'll stay at for the next year or more. And I've discussed this in a previous video with Litecoin that I kind of expected it to, you know, go through this correction and at some point we would expect it to stabilize and potentially stay that way until Bitcoin reaches its previous all-time high of $20,000 and then expect
+
+[03:12] you know, some type of a bigger move. Now I should say this is not financial advice. This is just how I manage my own portfolio. So with that said, let us note that, you know, about half a year before both halvings was historically a great time to buy Litecoin.
+
+[03:35] and then you know following the having once litecoin the price of litecoin stabilized was also a decent accumulation period so it's possible that we're beginning to enter this accumulation period that could last us all of 2020 at the very least um now obviously it might not but i mean if if we were to mimic what has happened in the past then at the very least litecoin the price of litecoin would pretty much stay
+
+[04:04] where it is plus or minus $20 or $30. But I mean, you know, if we were to do anything like we did in 2016, then it's not going to, you know, it's not going to be going off to say several hundred dollars in 2020. So just keep that in mind. Now, if we take the color out and just show the risk as a secondary y-axis. So the price is this.
+
+## [04:20] Risk-based trading strategy
+
+[04:31] this white line and it corresponds to this primary y-axis over here and then the light blue line corresponds to the secondary y-axis which is risk and you can see that both before the halving of 2015 or 2015 and then before the halving in 2019 or I guess the best time to get to get in was around the very end of 2018 but these historically were the best times to get in and then
+
+[05:00] right before the having, both times was a good time to take some profits. Now, some people, you know, part of the hard part with taking profits is a lot of people think, well, I don't want to take profits because what if it keeps going up? And I have covered this extensively in the last two videos I made on Bitcoin and Ethereum, but just in case you're only interested in Litecoin and for completeness, I'm going to give you a brief overview of what I spoke about in those videos.
+
+## [05:28] Dynamic dollar cost averaging
+
+[05:31] So one thing you could do is you could take this risk indicator and, you know, maybe you're a person that just puts in the same amount every single month or every single week into Litecoin. Let's say you're just putting in $500. Then what you could do is only put in the money when the risk is between levels that you are okay buying at. So if your risk...
+
+[05:55] Tolerance is say between zero and point five and you're okay buying in that region Then maybe you continue to put five hundred dollars in and then once it pops above this region Then potentially you start to take profits and in litecoin by by keeping this say at say zero to point five it would have allowed you in both 2015 and 2019 to take profits prior to having now you could even Move your cell region further down
+
+[06:25] um and and potentially take profit sooner but this is more or less just a moderate uh investment strategy in a sense where you're you're basically buying anytime the risk is below 0.5 and and you start to sell anytime it goes above 0.5 now that doesn't mean you sell everything um and we'll get to that in a minute another way you could do this as i've mentioned before is dynamic dollar cost averaging
+
+[06:50] where when the risk is, say, between 0.4 and 0.5, maybe you're buying, but you're buying smaller amounts or you're putting in less money. And then if, say, the risk gets down to, say, 0.1 to 0.2 or even below 0.1, maybe you're putting in a higher multiple of whatever this was. That way you get your dollar cost average, your average buy-in as low as possible. And to really weight that in a way that will...
+
+[07:18] give you the most bang for your buck in the end. So another way is to dynamically dollar cost average and one way you could do this is if your monthly budget is say $500 and the risk is between say 0.4 and 0.5 then one method is maybe only put $200 that month and then bank the other $300 and then if the next time you invest it's between this region then you say put in $400 of the $500 and now you've banked an extra $400 between these two months.
+
+[07:45] And then if we get over here, then you can take that extra 100 from the 400 you banked and add it to your monthly $500, put in $600. So it does take a lot of patience, but I have been doing it, so I know it is possible. It does take some level of discipline.
+
+[08:03] to do that. And then I think what's even harder is to start selling it at various times. So one way you could do this is to suppose you accumulate, say, 150 Litecoin during, you know, maybe this accumulation phase. Then if the risk were to ever get above 0.5, let's say I were to get between 0.5 and 0.6, then you could sell 30 Litecoin, one-fifth of your stock. If it were to get to, say, between 0.6 and 0.7, then you would sell another fifth.
+
+[08:31] and then so on and so forth um and you would keep selling as long as the risk keeps going up and if you feel like you know if if the risk reaches say some peak up here and you haven't sold everything um then you either maybe hold on to your litecoin and hope that it comes back up or potentially you sell it on the way down and just exit the market until we re-enter these lower buy regions over here but one way by setting it up incrementally like this is that
+
+[09:00] You can take advantage and take profits when you are up significantly, but you also retain a significant amount of your position in case the price and thus the risk keep going up. You could also dynamically dollar cost average yourselves, where maybe you sell 10 Litecoin in this region.
+
+[09:24] 20 over here, 30, 40, and then 50 at the highest region. So this would be a higher risk tolerance, basically. So you're really hoping to sell most of it at the top, but at least down here you're taking some profits. And in the case of the halving, moving into the halving, maybe you would have sold, say, 10 Litecoin, and then you could have reinvested whatever you sold it for down here so that whenever we get back above 0.5, you have more Litecoin to start selling again.
+
+[09:54] So this is just one thing to consider, and I know I've exhaustively covered this in my other recent videos, so I apologize if you watch all the videos and you're tired of hearing this strategy, but I just want to make sure that I do reiterate this for anyone who has not been watching the other videos. So check out the other videos if you want to dive in further into some of this stuff.
+
+[10:19] So again, another way you could do it is be more conservative and say maybe you only buy when the risk is below 0.3. And note, we recently did touch into the 0.3 region, but now we're back up to between 0.3 and 0.4. So keep that in mind. I will be publishing updates to the Litecoin chart. I think I've maybe decided on doing a public...
+
+[10:44] Litecoin chart every couple months on the risk. But if you want more frequent updates, then check out the Patreon channel. It's just patreon.com slash into the cryptoverse. I'll link it in the description below. And if you join that and you want more frequent updates, then you can just request them through that and I'll try to give you an update as soon as I can. Or I'll just, you know, I'll typically post.
+
+## [11:20] Bitcoin comparison and summary
+
+[11:13] um at least one to two updates per week on on on several different coins so um that is one option now the last thing i just want to show is is how this compares to bitcoin um so again you can see that bitcoin is has gone through this cycle many times where um you know there's a great time to buy great time to buy in say 2011 and then in
+
+[11:37] early 2015 and then in late 2018 were were great times to buy for um uh for bitcoin um and then the time the the best times to sell um so one was uh way back over here in 2011 but then the next peak was in 2013 and then again in um 2017. so the point the point of this is is to not say
+
+[12:03] you know whether or not we know when the next peak will be maybe it'll be in 2021 if it's a four-year cycle maybe it'll be in 2022 or 2023 if the cycles are lengthening but the nice thing about using a risk indicator is that we don't care when it happens um we're just prepared for when it does happen and and when it does happen um we'll we'll we will have um determined
+
+[12:26] ahead of time what we'll do. And we'll sell various portions of our position in Litecoin and take those profits and not look back. And if the price continues to go up, then we continue to sell more Litecoin. And if the price goes down, then we're happy that we took the profits when we did. So if you guys like this strategy, again, check out the Telegram channel and the Discord channel if you want to talk more about it. And feel free to check out Patreon if you want even...
+
+[12:55] more access to this type of content. I think that wraps it up for this video. Until next time, bye.

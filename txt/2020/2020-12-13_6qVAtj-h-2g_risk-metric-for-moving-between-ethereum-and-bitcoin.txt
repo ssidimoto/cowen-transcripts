@@ -1,0 +1,101 @@
+---
+video_id: 6qVAtj-h-2g
+title: "Risk metric for moving between Ethereum and Bitcoin"
+date: 2020-12-13
+url: https://www.youtube.com/watch?v=6qVAtj-h-2g
+duration_s: 759
+words: 2477
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and overview"
+  - "00:26 Understanding the risk metric"
+  - "02:26 ETH-BTC trading strategy"
+  - "03:58 Managing risk levels"
+  - "06:19 No man's land defined"
+  - "07:39 Dynamic DCA approach"
+  - "09:30 Customizing for risk tolerance"
+  - "10:48 Premium list and conclusion"
+---
+
+## [00:00] Introduction and overview
+
+[00:00] Hey, everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk exclusively about the Ethereum Bitcoin valuation and the risk metric that we use for the Ethereum Bitcoin valuation. So if you guys like the content, please subscribe to the channel, give the video a thumbs up and also check out the Telegram channel, which you can find a link to in the description below. Thank you guys for helping me get to 70,000 subscribers on to 80,000, I guess. So.
+
+## [00:26] Understanding the risk metric
+
+[00:26] know the the risk metric here is is one of the this is one of my favorite risk metrics it's the ethereum bitcoin risk metric and the reason why this is one of my favorites is because it's essentially showing the momentum shift between the two crypto cryptocurrency assets that are at the top bitcoin number one and ethereum number two and i think they're going to stay one two for the foreseeable future so with this in mind
+
+[00:52] we you know having having an indicator that can help us identify shifts of you know momentum shifts between one coin to the other it can actually be quite helpful and and this one shows this is the ethereum bitcoin valuation versus time note that the y-axis is a logarithmic scale and for those who are unfamiliar with logarithmic scales the each major tick is 10x okay each major tick is 10x
+
+[01:18] And then we also have this color coded by the risk metric. And the risk metric just goes from zero to one. It tries to help us identify times of undervaluation against Bitcoin and overvaluation against Bitcoin. Because we do not fall on this channel for the narrative of this time is different. And on the off chance that there is a time that is different, I would still prefer to stick with a strategy that assumes that, you know,
+
+[01:44] times really don't change a whole lot in terms of momentum shifts between coins. Of course, of course, you can always redefine sort of what the new normal is. But so far, I find that using something based on historical data and assuming that returns are diminishing and that, you know, we're not going to vastly outperform historical volatility, then I think using something like this can be quite insightful.
+
+[02:10] And the other thing, too, is that even though you might not necessarily time the exact top or the exact bottom, it can surely help, I think, with momentum shifts in the market. Again, this is not financial advice. This is just something that I use. So what we're going to do to try to...
+
+## [02:26] ETH-BTC trading strategy
+
+[02:27] break this down a little bit more you guys know we take the color out of it and we just simply look directly at the risk level on the secondary y-axis so this allows us and this enables us to i more easily identify
+
+[02:40] where you might want to say move into ethereum move out of ethereum move into bitcoin move out of bitcoin so the thing that i i like talking about when i talk about this risk metric is there is a strategy for those out there that don't ever want to go back to fiat or stable coins but they're just interested in trading say ethereum to bitcoin and bitcoin to ethereum no matter what phase we are in the market cycle whether we're at the peak
+
+[03:04] whether we're at the bottom you guys know me i want to go back to stable coins or fiat during the peak or what we what we think is the peak
+
+[03:11] But if you are of the strategy where you have no interest in going to these other coins or other stable coins or fiat at the peak, and you just want to go back and forth between Ethereum and Bitcoin, and your strategy is not to increase your fiat, but it's your strategy to increase either your Bitcoin stack or your Ethereum stack or both. And so you just go back and forth. Now, one of the things I should say is that...
+
+[03:38] This is not an all-in or all-out approach. So when we talk about the risk metric, we cannot look at it like it knows identically the top or identically the bottom. So this is why I've often said that using it in a way to slowly scale in and out of assets is the best way, in my opinion. So one of the things we've talked about before, again, is...
+
+## [03:58] Managing risk levels
+
+[04:01] doing something like this, where you move into the asset when the risk is low, and then you move out of it as the risk gets high. Now, it sometimes can be somewhat confusing if this is the first time you're seeing something like this, because you'll see that, well, there's peaks way up here, and then there's also some secondary peaks, some lower peaks that are much lower than the ones we've seen before that. For instance, the one in 2018 that took Ethereum to $1,400.
+
+[04:31] had a peak that just went above 0.6 risk and you might be wondering well how is that possible because we know that ethereum went to around 1400 during that time so why would the risk level on it only be 0.6 well it's because this is the risk against bitcoin and bitcoin was also just off a run where it went up 100x so when you're looking at say valuations of of one asset against another asset it's also doing quite well
+
+[04:59] then it might, it's not always intuitive. However, by approaching a strategy or by having a strategy like this, and you say, maybe you decide to slowly shift some Ethereum to Bitcoin whenever it gets to the 0.6 risk level. Okay, I think this is a valid strategy that I use. This has already happened a couple times this year. We went to the 0.6 risk level right here. And then a few weeks, a few months later, right here.
+
+[05:25] it worked out quite well i typically just have a stop loss back to bitcoin at that point at the 0.6 risk level to make sure that i'm essentially banking those profits that ethereum has seen and i don't want to get i don't want to my main concern is just i don't want my emotions to take over i don't want to get too focused on well this time is different type mentality
+
+[05:44] Now, of course, one thing that you could do is you could wait for, you know, you could wait for the risk level to go much above 0.6 and you could wait for it to go to 0.65 or 0.7 and then maybe just a stop loss at 0.65 or 0.6. I think this is a valid approach as well. However, if you get too fancy with waiting too long, you know, there's no guarantee that we're going to stay above the 0.6 risk level forever. Right now, we're only around 0.5 risk in terms of the Ethereum Bitcoin valuation.
+
+## [06:19] No man's land defined
+
+[06:12] So this would be more or less what I would consider no man's land if your strategy is simply between Ethereum and Bitcoin and Bitcoin back to Ethereum. Now, if your strategy involves fiat, then this changes the game. But if it's just Ethereum to Bitcoin, I would consider, you know, 0.4 to 0.6, no man's land, probably good to hold, you know, a decent amount of both assets. Though personally, I would hold more Bitcoin.
+
+[06:35] But in terms of waiting for, say, a key momentum shift in the market and maybe taking some profits of Ethereum back to Bitcoin or Bitcoin back to Ethereum. So Bitcoin back to Ethereum would be when it's down here at the 0.4 risk level, which we were in for a lot over the last couple of years. When we're back up here at 0.6, it would be the other way. So it would be Ethereum back to Bitcoin. Now, some of you might wonder, well,
+
+[07:02] why would I trade my Ethereum back to Bitcoin at the 0.6 risk level? Because this likely doesn't represent, I mean, this would not even represent an Ether over $1,000 at the current Bitcoin valuation. Well, the point is to, and what I do, is to dynamically DCA the sales. So instead of just selling everything here, which I think would be absurd, especially because I really do think a several thousand dollar Ether is on the cards over the next few years.
+
+## [07:39] Dynamic DCA approach
+
+[07:31] What I would prefer to do is to sell a small portion of it. So what that means is I scale it linearly. And so I would sell one tenth of my Ether back to Bitcoin if following this approach. At 0.6 risk, two tenths at 0.7, three tenths at 0.8, and four tenths at 0.9.
+
+[07:56] um and that would be if i just simply followed the ether bitcoin valuation i only traded from ether to bitcoin bitcoin back to ether and did no trading back to fiat whatsoever so i think this is a good approach it's worked out several times already um you can see already this year we talked about this several times and it actually went to the 0.6 risk level twice against bitcoin and then you know back when bitcoin tested the 20-week moving average
+
+[08:22] we were talking about okay well you know this is the time to focus on bitcoin accumulation because we know that if bitcoin goes up if bitcoin goes down or if it hugs the 20 week ethereum is very likely to just bleed against value bleed in value against bitcoin um that doesn't mean we don't love ethereum it just means that's what the data suggests and i don't like to fight the data i like to just go with what it says um and and so from here what i will be looking for is well can ethereum make a run like it has done
+
+[08:51] for the last five years around this time of the year. You know, we've talked about it before. Sometimes it starts around mid-December. Sometimes it starts around early to mid-January. And if it does make another run, then I'm going to be wanting to look out for the risk bands as we scale up them, okay? And if we do scale up them, if we make it to 0.6 and it means transferring, say, one-tenth of Ether back to Bitcoin and then we drop, so be it. If we go up to 0.7 and then it means selling another two-tenths,
+
+## [09:30] Customizing for risk tolerance
+
+[09:20] So be it. But the whole point is to bank the profits and to not get too greedy. Now, if you want, if you think this one is too conservative for you, another strategy, of course, is to make the sell band and the buy band different. So you could keep the buy band the same, but for the sell band, maybe you only start selling Ether.
+
+[09:42] to bitcoin whenever the risk gets to 0.7 or 0.8 or 0.9 and that's the great thing about it is you can scale it to whatever risk tolerance you're okay with and i see a lot of i see a lot of people out there they'll have these like all in or all out trades they'll they'll make calls based on on on you know traditional technical analysis or whatever
+
+[10:01] um but it doesn't really account for everyone's individual risk tolerance because it depends on you know it depends on how old you are what your goals are and and one thing about the risk metric that i think is really useful is you can tailor it to your own goals if you're you know if you're if you're older and you're you're you're going to be retiring soon then you probably would want to be more conservative and not and not be too aggressive because there's always a chance we don't go back up here
+
+[10:27] If you're younger and you really see this as your opportunity to really get ahead and you tremble at the idea of selling any Ether at a phase that we might consider very early on in the market cycle, then you could simply just raise the risk level. And this can be tailored to your own approach.
+
+## [10:48] Premium list and conclusion
+
+[10:49] The risk metric is on the premium list. We still have the sale going on, and I've been saying that for a while, but we still have a ton of interest, so we still have the sale going on. Make sure you check out the sale in the description below. You get access to the risk dashboard, which is what I use to trade. We're gonna have some more developments there over the next few months, probably.
+
+[11:07] um you also get access to weekly reports weekly premium videos the private telegram alerts channel the private telegram chat room and a few other things some of the trading view indicators as well so make sure you guys check it out you can find the sale in the description below also check out the telegram channel which you can find in the description below
+
+[11:26] I hope this video has been informative to everyone. Now, if you decide not to join the premium list and you still want to follow an approach similar to this, well, then I would consider, you know, maybe just sitting down for a while and figuring out what metric will you use? And if it reaches that metric, then don't get too greedy and just stick to it. Because when we're in times like this, when we're not going crazy in terms of the market, I mean, it's up a little bit, but it's not, there's nothing out of hand yet. When you're in a time like this where you can think rationally,
+
+[11:55] then stick to your decisions later that's a lot better than saying oh I don't have a plan and I'm just going to later on decide what I'm going to do so
+
+[12:04] A lot of people had that plan back in the last market cycle and it did not work out well for a lot of people. So my main concern for everyone is I don't want people that are in the market and buying in 2018, 2019, 2020, I don't want you guys to watch the next market cycle come and go and to not personally benefit from it. So hopefully you guys enjoy the content. If you guys like the content, make sure you give the video a thumbs up. Check out the premium list.
+
+[12:30] check out the sale in the description below and again subscribe to the channel let's make a push now for 80 000 subscribers hope you guys enjoyed it and i'll see you next time bye

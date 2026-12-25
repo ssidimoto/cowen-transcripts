@@ -1,0 +1,81 @@
+---
+video_id: OS389bR6uww
+title: "Bitcoin Logarithmic Regression Projections: Into the Unknown (Part 2)"
+date: 2020-11-14
+url: https://www.youtube.com/watch?v=OS389bR6uww
+duration_s: 636
+words: 1880
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to methodology"
+  - "01:08 Bottom-to-top projections"
+  - "02:27 Peak-to-bottom analysis"
+  - "04:24 Decreasing macro volatility"
+  - "06:03 Impact of the bitcoin halving"
+  - "09:34 Closing thoughts and outlook"
+---
+
+## [00:00] Introduction to methodology
+
+[00:00] Hey everyone, and thanks for jumping back into the cryptoverse. Today we're going to talk about Bitcoin and logarithmic regression of the price into the unknown part two. You guys liked the last video, so I wanted to do a follow-up, and we're going to measure things slightly different in this video. So if you guys like the content, please subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel, which you can find a link to in the description below.
+
+[00:27] Let's go ahead and jump in. So this chart just simply shows the regression of logarithmic regression curves overlaid over the price of Bitcoin. Now, the first thing I really want to say is that all of this should be taken with a grain of salt. We will be doing some very dubious extrapolations, but I think we're going to be here for a while for the market cycle. So might as well buckle up and have some fun.
+
+[00:52] making some dubious projections along the way. So in the last video, we looked at projecting bottom to bottoms and top to tops. In this video, we're actually going to be looking at bottom to tops and top to bottom. So that's what we're going to go ahead and look at. So the first thing we'll do is we'll go ahead and put the approximate prices of Bitcoin at these various times to try to identify any trends from bottom to top first. So we note that
+
+## [01:08] Bottom-to-top projections
+
+[01:21] from this bottom at 201 or so up to 1184 was a multiple of approximately 589x a modest 589x then we had a modest 122x from the bottom in 2015 up to the top in 2017
+
+[01:42] Okay, so one of the things we can note is the ratio between these is 0.207. Now, of course, the ratio between the next two will also not be, very likely, not be 0.207. But what if it were? If it were 0.207, then that would put the next peak at 25x. So just taking the multiple from 589 to get to 122 and projecting that same multiple to the next cycle.
+
+[02:11] and a 25x from the bottom would put bitcoin peaking at approximately 80 252 uh give or take a few dollars right what's a few bucks among friends and then we say well uh
+
+## [02:27] Peak-to-bottom analysis
+
+[02:25] Does this make sense? But the first thing we can do too is we can also look at measuring from peak to bottom. I mean, it's essentially, you know, whether we're measuring from bottom to peak, peak to bottom, now we're just looking at the severity of a theoretical future bear market. One of the things we note is that
+
+[02:44] From this peak to this bottom, it was approximately 0.06, so about a 94% loss. The next one was 0.14, or an 86% loss. The next one was 0.16, or an 84% loss. So if we were to continue to project this out, what number do we use? Because this pattern here going from 0.06 to 0.14,
+
+[03:06] It's quite the jump. And then this one, not so much. So I just randomly chose 0.17. We're going to dive into this a little bit more. But for now, I just chose 0.17. And that would indicate if the peak were at $80,000, it would take us back down to $13,642. Now, I should first say I do not think this will be the peak, and I do not think this will be the bottom. As we've noted before,
+
+[03:31] All future bottoms have been higher than the peak from two cycles before. So if you look at this bottom at 162, it was higher than the peak two cycles before. This bottom was higher than the peak two cycles before. I would expect this bottom will be higher than the peak two cycles before.
+
+[03:52] which would be 19,881. So I certainly do not think that after the next peak, we will go all the way back down to 13,642. Just to give you guys an idea. Now, one thing we can talk about is, well, what if we change up the multiple? And let's say, let's make this 0.3 just for the hell of it. And say this is 0.25 because we made a pretty big jump here. Not so much here. What if we make another big jump?
+
+## [04:24] Decreasing macro volatility
+
+[04:18] Then this will put the peak at 117,000 and then the theoretical bottom at 29,000. Now, one of the things that you might wonder, like, why would I project this up so much? I do think that macro volatility of Bitcoin is decreasing. And it's not what I think, it's what the data suggests. And if you take a look at the data, this is just simply taking on an annualized basis the maximum price of Bitcoin minus the minimum divided by the minimum.
+
+[04:46] times 100 to get it easily into a percent that people can generally understand. If we project this out over a couple decades or three decades or so, it shows that volatility as measured on this annualized basis, at least in reference to the maximum and minimum price of Bitcoin in that year, it is reducing, right? It is reducing over the macro scale. Therefore,
+
+[05:11] I would expect, I mean, maybe something like this, I don't really know, but I would expect volatility would, I mean, we know it's reducing from the upside. You know, we're seeing smaller and smaller peaks as measured from the bottom. However, it also likely means that future bear markets will not be as intense as past ones. And what I mean when I say that is I don't think that we're going to continuously see
+
+[05:39] 85 90 drops from the peak i think that's going to slowly be curtailed over time just in the same manner that we could expect a slightly diminished roi maybe not maybe more than just slightly um diminished roi from each market cycle bottom as compared to the to the last cycle and then that one's lower than the cycle before that and that one's lower than the cycle before that so we expect diminishing returns as measured from bottom to peak we also would probably expect the peak
+
+## [06:03] Impact of the bitcoin halving
+
+[06:06] peak to bottom to also be less severe. And the reason why this market cycle, in my opinion, could be special is because I think the next bear market will actually happen during a halving. And I know that might not resonate with a lot of people, especially if you think that the price is going to peak at the end of 2021.
+
+[06:31] And there's a chance you could be right. There's a chance I could be wrong, right? I mean, we'll see what happens. But if it does take longer to get to the next theoretical peak, then it could push the bear market into the next halving. And therefore, the next halving, instead of catalyzing a new bull market, it could help curtail the effects of the bear market and make it so that our measurement or our losses from peak to bottom are not quite as severe. This is what I think will happen.
+
+[06:59] Again, I could be wrong. It's happened before. So one of the, and you might wonder, you know, like, why do I say this, right? Why do I say this? Well, we could also say with the having, it could make.
+
+[07:14] this even less severe like i mean we could make a huge jump maybe instead of 0.25 it's 0.35 from the peak and then our bottom is at 41 000 which to me actually would make a lot of sense considering that that's what i would that's where the fair value of bitcoin would be at the time as measured by the logarithmic regression fit to quote unquote non-bubble prices of bitcoin but if you're wondering about about um like why i always push lengthening cycles it's just i mean here you can measure
+
+[07:42] from the bottom of each cycle to the peak, bottom to peak, bottom to peak. The first one was 315 days. The second one was 742 days. The third one was 1,064 days. I'm essentially just projecting it out and saying, you know what? I'm gonna continue to extrapolate this. It may be wrong, right? It could be wrong. There's a chance it could peak earlier.
+
+[08:06] As I've often said, I think the peak could come as early as the end of 2022. It could come as late as 2024. I've often said I think it will likely come in 2023. I don't think this market cycle is going to be remembered by a rush of institutional money in 2021 for them to just come crashing down at the end of it. I think it's going to be a slower buildup over several years.
+
+[08:32] And it's going to be more and more institutions coming to the table, more and more retail coming to the table. And then the effects of the next bear market won't be quite as severe. More people are going to know about Bitcoin. And you can already see, even without halvings in past bear markets, the extent of the bear market in terms of it dropping from its peak has reduced down. So if it does reduce down, if it does correct back down,
+
+[08:59] in a bear market close to the next halving, then this could help curb the effects of the next halving even more. And this is good for Bitcoin, right? I mean, having 80, 85% drops from the peak, 90% drops from the peak is not very attractive from most investors' point of view, because most people that are new to the space, they get in at a peak, which is the worst time to get in, and then they live through the bear market. And so hopefully in the future,
+
+## [09:34] Closing thoughts and outlook
+
+[09:26] People who are buying at the peak might not have to live through quite as drastic of a bear market. And I think that will likely happen. So hopefully that explains it. Again, no one really knows what's going to happen. We're just somewhat projecting and extrapolating somewhat dubiously several different trends. It could play out. It could not play out. I think the next peak will be somewhere around six figures between $100,000 to $200,000. If I had to guess, I would say closer to $100,000.
+
+[09:55] 120 140 then 200 000 i certainly don't think it's going to be going up to a million dollars this market cycle and i think that the data has made that evidently clear so if you guys like the content please subscribe to the channel give the video a thumbs up also check out the telegram channel which you can find a link to in the description below and if you want to join the premium list at intothecryptoverse.com you can and you'll get access to weekly reports weekly videos an alerts channel on telegram a private telegram chat room a risk dashboard
+
+[10:24] And also, I've put these regression lines into TradingView, and you'll be able to access that as well. So hopefully you guys enjoyed the content. Please subscribe. I'll see you next time. Bye.

@@ -1,0 +1,179 @@
+---
+video_id: ZicA7fVvsWo
+title: "What is Chainlink? (Part 1)"
+date: 2021-10-27
+url: https://www.youtube.com/watch?v=ZicA7fVvsWo
+duration_s: 1776
+words: 5159
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:52 What is Chainlink"
+  - "01:00 What does Chainlink do"
+  - "01:18 Chainlink definition"
+  - "03:09 Chainlink Architecture"
+  - "05:24 Chainlink Data"
+  - "08:43 OffChain Data"
+  - "11:02 Oracle Network"
+  - "15:08 What are Smart Contracts"
+  - "20:43 DeFi"
+  - "25:34 Problems"
+  - "28:32 Conclusion"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about what is chain link a fundamental analysis video if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below chain link is a project i've been following for a number of years and i actually have it in my portfolio and i wanted to do a fundamental analysis video on chain link
+
+[00:30] in the same way that we did one on ethereum i would actually recommend watching the one on ethereum as well if you have not seen that one i will leave a link to that one in the description below and it goes through important concepts that you will also see in this video okay so with that said let's go ahead and jump in so what is chain link is it something you wear around your neck or a chain link fence no chain link
+
+## [00:52] What is Chainlink
+
+## [01:00] What does Chainlink do
+
+[01:00] is a framework for building decentralized Oracle networks to facilitate off-chain data and compute needs of hybrid smart contracts, enabling a reference and execution of on-chain data if they are called upon to do so. I'm glad we got that out of the way. Thank you for enjoying the fundamental analysis video. We'll see you guys next time for some price discussion. Clearly, I'm kidding.
+
+## [01:18] Chainlink definition
+
+[01:28] But let me repeat this again because we got a lot to unpack here. We're going to use this video to unpack all this. So Chainlink is a framework for building decentralized Oracle networks to facilitate the off-chain data and compute needs of hybrid smart contracts, enabling the reference and execution of on-chain data if they are called upon to do so.
+
+[01:57] okay so maybe just pause the video look at that sentence for a little bit try to understand what we're talking about obviously we're going to unpack this as we go and with that in mind you know this video is not going to we're not going to really be talking about the price of chain link that's so much but i would like to address i know a lot of people at the current phase of the market cycle are somewhat disheartened that link has not performed better okay and and it's been my contention all along
+
+[02:27] that to a large degree link operates very differently than a lot of other cryptocurrencies with regards to its price again it does improve your covariance matrix when you're talking about portfolio theory okay it doesn't move as much in tandem as other cryptocurrencies might with bitcoin all right and remember even during the bear market chain link was was doing relatively well okay and again i know some people are upset by the price
+
+## [03:09] Chainlink Architecture
+
+[02:55] and maybe they should be because it's only up a very modest 28 462 percent since inception so perhaps we should have a moment of silence for their hardships so going back to this we said it's a framework for building decentralized oracle networks and we mentioned two specific things off-chain data and on-chain data so what we're going to do is we're going to unpack this as well
+
+[03:24] all right so the first thing we can do is we can we can sort of look at what chain link is trying to accomplish okay so this diagram uh and i have the source down here in the bottom left it this is architecturally how web3 is going to look as the world transitions to hybrid smart contracts which will need data from billions of edge devices and sources and we've talked about sharding before we talked about when we talked about what is ethereum right we talked about what is ethereum you know what is sharding why do you want to use sharding
+
+[03:52] How does that fit in with everything? What is Web3 going to look like architecturally? And I think this is a good way to conceptualize it. So essentially, with sharding anyways, you're going to do your raw data analysis off-chain, because you don't want to clog up the network doing it on-chain. This is one of the ways that Ethereum is hoping to scale as well, using sharding.
+
+[04:21] to help declog the network but raw data analysis off chain then the output of that analysis back to the blockchain right so that's the idea you you perform the computation somewhere else that don't need to be performed on the blockchain and then you give that output back to the blockchain right so this is this is what you know this goes back to the what is ethereum video but at least this diagram should helpfully conceptualize
+
+[04:50] what web 3 is going to look like as the world transitions um uh to uh to hybrid smart contracts right and and i mean this is it looks very similar right to the whole um the cloud fog edge problem right we've i mean i'm sure i'm sure many of you guys know about that already but
+
+[05:10] This is sort of a conceptualized version of what Chainlink is trying to accomplish. You can see Chainlink is down here, master both worlds. Up here, you have trust efficiency with the main chain and then the sharding. All right, let's continue on. What is on-chain data? What is off-chain data? All right, well, on-chain means it's on the blockchain, right? It's actually on the blockchain.
+
+## [05:24] Chainlink Data
+
+[05:36] um blockchains are highly trusted why because you have the ability to verify across the entire network okay why else they're cryptographically secure their external disconnection from other processes okay so they're they're self-contained but it does come at a cost you know with everything in life i mean with engineering and whatnot there's always a trade-off right if you if you're doing something one way it probably means that there's a trade-off to not doing it another
+
+[06:06] We've talked about this with decentralization and centralization before. I'm a big fan of decentralization, right? But decentralization does have its own costs associated with it, right? You can easily think of scenarios where having it might not be the best thing. And that's why our world has more or less just been a whole centralized.
+
+[06:31] show for for quite a long period of time is because people want to have the power to do stuff and there are of course you know you you can of course imagine scenarios where um decentralized uh routes are are not necessarily the most ideal in the short term and this goes back to again the what is ethereum video and and with ethereum wanting to to scale but also not sacrifice decentralization well again what is the
+
+[06:59] what is the limitation about well you see other chains pop up that are essentially clones of of go ethereum and they just raise the block limit right they they raise it and then parade themselves around like they're the best thing since sliced bread when literally they're just a clone of ethereum and and they basically are sacrificing um decentralization and you might say well how does that sacrifice decentralization well again it's just because
+
+[07:24] if if you're if you're allowing if you're allowing the block size to go up then it's going to make it computationally more expensive for nodes to operate and with more expensive requirements it makes it makes it so less people can run nodes and therefore it becomes more centralized so there are trade-offs for decentralization but again it's because of that some people prefer centralized
+
+[07:49] projects okay and we saw this during the last during the first leg of of this market cycle there are plenty of projects that were a lot more centralized in ethereum like wait i mean first of all i would say bitcoin and ethereum um are two massively decentralized protocols but when we talk about ethereum okay it is massively decentralized compared to all these other all these other um
+
+[08:13] projects okay and and it's trying to solve things in a way that other projects are not willing to solve them note that chain link is is is an erc20 on the ethereum blockchain if you're not familiar with that so that's what i mean when it comes at a cost to limited functionality okay doesn't mean that we're not working towards improving it but that's where we currently are
+
+## [08:43] OffChain Data
+
+[08:34] Intermediate transactions are not desired as they require network validation, just like final transactions. And then the blockchains are decentralized computer networks that seek to keep final transactions. So we want to talk about off-chain data now. Off-chain data is real-world information that is not on the blockchain. It's not on the blockchain at all. And there has to be a bridge between the on-chain and the off-chain.
+
+[09:02] Off-chain data can provide something that blockchains cannot. Information outside of the blockchain. If you're on the blockchain, how do you access information elsewhere? A reduced cost in smart contract execution. This makes sense, and you guys understand this. We see what happens when the networks get clogged. The gas fees go up like crazy, and then everyone starts complaining. But if you process things off-chain,
+
+[09:31] then it helps the main chain scale because you're not you're not performing all these all these different computations on chain so that is a plus off-chain data can also provide scalability for smart contract applications we'll talk more about that later privacy and immutability if required for the smart contract
+
+[09:52] and then data storage to interact with the smart contracts when information is needed and so you might wonder well what are what are some things where this is actually useful in real life how does this you know this is great and all but can you can you break it down in a way that makes a little bit more sense for say the average uh potential user of of this well do you need external data feeds or reliable automation bots or verifiable randomness cross-chain communication
+
+[10:21] um i mean we're probably going to be living in a multi-chain world do you need do you need to connect to your back end do you need to connect to swift payments you need to monetize your existing apis look there's got to be there's got to be business a business model with all this in mind okay business is what is what's going to drive the adoption you can see what their what their goals are okay i mean it's obvious right it's simply obvious and and and so this again is is sort of just a step by step
+
+## [11:02] Oracle Network
+
+[10:50] approach to understanding what is chain link okay so it is an oracle network that stores and uses off-chain data for smart contracts to reference and execute on-chain data if they are called upon to do so okay so we have the oracle network what is an oracle network what is that well an oracle network is uh when we talk about oral oracle networks blockchains are essentially isolated decentralized networks that cannot connect to the outside world
+
+[11:20] on their own they need a mechanism that feeds real world data to them that is as trustworthy as the blockchain itself oracles function as a link connecting the real world with the blockchain world okay so let's focus in on this oracles are trusted sources of information and they provide a solution that is highly scalable they provide off-chain data computation information and features to blockchains
+
+[11:50] to execute smart contracts so centralized or chain link is a decentralized oracle network okay and you're going to see this come up a lot a decentralized oracle network it's a framework for building decentralized oracle networks and is made up of many of these decent chain link is a framework for building decentralized oracle networks and is made up of many of these uh with no cross dependencies is probably a better way to put it okay so
+
+[12:20] Let's look at this. We have a monolithic Oracle network limited to one Oracle network model. The nodes are forced to support all services. You have lower quality free data sources. Singular network introduces risks. You also have a heterogeneous Oracle network. In this one, you have the diversity of Oracle network models.
+
+[12:43] the nodes specialize in oracle services you can support any premium data sources and you also have no cross dependencies across networks so this is important to to keep in mind so you can see sort of the difference between one of the monolithic oracle networks and a heterogeneous oracle network which is what link is is hoping to accomplish so again it's a decentralized oracle network or at least it's providing the framework okay again is a better way to say it it's
+
+[13:09] it's i mean this is probably what a lot of people would think of it's just a decentralized oracle network but again it's a framework for building decentralized oracle networks and is made up of many of them with no cross dependencies decentralized oracle networks are single interfaces to connect to any blockchain network they aggregate external data resources and notify any changes to the blockchain as you can see here okay everything's going to be working as well i mean a lot of this a lot of it's going to be working
+
+[13:42] uh in you know with the smart contract and we haven't gotten smart contracts yet and i i have a feeling a lot of people already know what smart smart contracts are but um just keep that in the back of your mind in recent years we have seen oracle networks function as the back end for decentralized finance or d5 and smart contract networks if you're not familiar with d5 we'll talk a little bit more about that but remember d5 is is one of the main sources of utility that we could argue that is driving the adoption of cryptocurrency
+
+[14:10] Chain lane decentralized Oracle networks allow a better risk management for smart contracts since initiatives and incentives are provided to ensure data is real and correct while resolving disputes by using and comparing multiple data feeds. Decisions can be made on a set of rules agreed upon by all parties involved based on a consensus. All right. I mean, you guys are I'm sure fully aware of this, but this again is for people who are probably new to cryptocurrency as well. So.
+
+[14:39] This is a new form of adjudication and contractual system layer based on verifiability rather than trust. Now, let's talk about DeFi and smart contracts. All right, and we've already mentioned on these a couple times, but I want to talk about them more. I want to dive into what is DeFi, what are smart contracts. You might think, well, I'm getting a little bit off base here.
+
+## [15:08] What are Smart Contracts
+
+[15:04] But look, this is important in understanding, right? It's certainly important in understanding what's going on. So let's go through this. What are smart contracts? Smart contracts are censorship-resistant contracts that guarantee an outcome without the need for a middleman. They are applications which run on a blockchain. They function as a basic if-then, if-x-then-y type of rules. I've said it many times. Cryptocurrency investing is a lot of if-then statements. If-x-then-y, okay?
+
+[15:33] But you could also argue that smart contracts are the same thing, right? It's just a lot of if this, then that. If something happens, then carry out this other thing. It's a fairly straightforward process. They cannot be changed once they are implemented on the blockchain. All right, this is important. And it also sort of goes back to when we talked about Ethereum and what does it mean to be Turing complete. Go watch that video if you haven't watched it yet. Smart contracts extend the functionality of blockchains from transaction execution.
+
+[16:02] only to a transaction system they are verifiable code that compose an agreement between all parties involved and this is the beauty of smart contracts don't trust verify this is the whole idea behind cryptocurrency decentralized and a lot of cryptocurrencies have have become very centralized okay but the the core behind crypto is decentralization right we already have centralization elsewhere but i mean we're talking about decentralization
+
+[16:32] and you have verifiable code that can be verified by both parties there's no you know there's no fine print there's nothing like that you both parties verify the code it's there they agree to it we're good to go nothing can be implemented later to change that because again it is in the smart contract when an outcome is given to a smart contract the codified set of agreements and or conflict resolution is released while holding everyone accountable for the end results
+
+[17:02] Obviously having this type of security is going to be extremely useful. One thing we don't have today in a lot of the centralized world, right, is you don't fully know if everything's going to be settled at the end or if someone might not stick to their end of the bargain. The great thing about smart contracts is they don't have a choice. They simply do not have a choice.
+
+[17:24] Financial applications do not carry counterparty risks anymore. For obvious reasons, data is key to executing smart contracts. When we talk about counterparty risk, by the way, what we're talking about is there's always a risk of what happens if this other person doesn't do what they're going to say they're going to do. Again, smart contracts make it, so they have to do it. It's set up in place so that people have to follow the rules. If the data is incorrect, then smart contracts do not execute correctly, no matter the amount of cryptographic or economic hardness.
+
+[17:52] A smart contract application is any decentralized service that acts as a mechanism to execute an agreement on a blockchain. It's important because blockchains and smart contracts are transparent while solving the back-end problems of the traditional financial sector. Now, this is a sort of a visualization between hybrid smart contracts and how they will become more advanced over time. All right, so you have your decentralized Oracle network.
+
+[18:22] with a cross-compute or cross-chain compute off-chain data that goes to external services such as data providers existing documents payment systems and then you also have off-chain compute via keepers and then down here you have all the different smart contracts right smart contract one two and three and potentially more than one blockchain again we're probably going to be living in a multi-chain world and chain link is setting itself up to be perfectly integrated into this multi-chain world
+
+[18:53] so in recent years we have seen oracle networks function as the back end for defined smart contract networks okay so we've talked about this before but they allow better risk management the decentralized oracle networks allow better risk management for smart contracts since initiatives and incentives are provided to ensure the data is real incorrect while resolving disputes by using and comparing multiple data feeds this is where really i mean this is this is where i think chain link is going to really make its push
+
+[19:21] is it's so far it's it's very far ahead in terms of in terms of these uh decentralized oracle networks than any other one out there in my opinion in my opinion it's extremely far ahead and it's integrating itself seamlessly now so that later it's just i mean it it's going to help i think it's going to help with the revolution of cryptocurrency i think it's going to help considerably
+
+[19:45] and you know you might look at it today and say well then why is it not higher why is it not higher on you know up on the on the top 10 and whatnot well once upon a time it was and actually uh back in august um of 2020 chain link was in the top five since then we've seen layer ones explode on popularity we've watched money balls go from one to another eventually eventually i i do think link will have its day again i do um it's just a matter of time
+
+[20:14] I mean, at the time of this video, just for future reference, if you're watching this video, the price of Link is around $33, I believe. Last week, I think it was a couple weeks ago, it was down to like $27. But I think right now it's maybe just over $30. Hopefully I can watch this video in the future and see it at several hundred dollars or maybe even more than that market cycles down the road. But anyways, let's continue on here.
+
+## [20:43] DeFi
+
+[20:43] okay so we've also talked about the the idea of of these smart contracts and i i wanted to just mention this this was got you know gotten from the ethereum video uh a collection of smart contracts can execute an end goal by a collection of peer-to-peer permissionless networks
+
+[21:02] some of the benefits privacy security censorship resistance and trustlessness the downsides as i've said before maintenance difficulty scalability and user experience and the whole idea is that yes we understand these things exist today we are working on fixing them right well not me working on fixing them but the developers right the developers of of of the theorem right they're working on on fixing these things in a way that does not compromise
+
+[21:29] decentralization again it's it goes back to the blockchain trilemma okay um and and and and trying to solve one thing without compromising another it's very difficult and there's going to be a lot of blockchains that'll claim they've already done it but again ethereum is ahead of these other ones in my opinion so
+
+[21:52] defy is a type of smart contract and is short for decentralized finance i'm sure many of you guys know it is a form of hybrid smart contract that combines off-chain code versus off or on-chain code versus off-chain proofs their financial contractual agreements lending borrow and yield exposure and or protection versus risk and i'm sure a lot of people have done yield farming well some of you guys have probably done yield farming and whatnot maybe you've lent out your your cryptocurrency obviously there's plenty of different applications that'll allow you to do that
+
+[22:21] uh lending and borrowing um we talked about yield farming and whatnot plenty of decentralized applications to do that as well arguably defy is currently a risky environment gaining the most adoption right now it is incredibly risky we will make no mistake about it because people are still figuring out uh the smart contracts coding them correctly and and then trying to figure out which ones are good which ones are not a lot of them just copy each other to be completely honest like a lot of these smart contract platforms where people are going around the money balls going from one platform to another
+
+[22:49] you know, farming the native token and then dumping it because they don't, you know, they kind of are aware that it's just sort of a money bog going around. You know, this is certainly something that it is a risky environment. Okay, we're seeing new farms pop up every single day. But at the end of the day, you know, some will stand the test of time, most won't, most won't. As these systems mature and grow, we will see them stabilize over time.
+
+[23:17] okay and we'll continue to see this every cycle and more utility comes every market cycle as well which i think is one reason why we see cycles lengthen again you cannot argue that market cycles of crypto do not lengthen the first one lasted a very short period of time back in 2011 and then the next one lasted what two and a half years
+
+[23:36] uh that took us in the end of 2013. the one after that lasted four years which took us to the end of 2017. mainly the speculation back in 2017 was just icos that a middle schooler could code and put spin up a nice wordpress site and pretend like it's the best thing since sliced bread there just wasn't a whole whole lot to speculate on which i think is why cycles can extend in length and as a measure from the having the bitcoin having this cycle has already extended in length and i think it's probably going to continue to extend in length
+
+[24:03] okay and and there's just a lot more to speculate on each market cycle right what do you have this cycle i mean you also have smart contracts um where people are are going to their yield farming you have um i mean all that's a subset of course of decentralized finance there's a lot more to it than that
+
+[24:18] you also have nfts as well you have institutions coming into the space it's different right i mean it's not that it's not that this time is different it's just that this time is more of the same and that every time is different if that makes sense so let me say that again this time is not fundamentally different from the idea that it's like going a completely different route than it ever has before no it's the same in that every cycle is different because of there's of being more to speculate on
+
+[24:46] okay so it's more of the same of every cycle being slightly different okay it's not oh this cycle is different because it's doing something no all of them are like that but it's it's just a slow growth each cycle and we'll as we continue to mature and grow we'll see them stabilize over time so you know next market cycle things will be
+
+[25:06] more stabilized there'll still be volatility of course but they'll be more stable than they were this cycle which was more stable than they were last cycle and so on and so forth and hopefully we'll see things become less risky with time as more people understand like what is you know what is what works and what doesn't the contractual centralized financial structure today are banks or third parties who hold your assets or products and promises to honor their agreements these are how there are however several problems that arise we've talked about that as well
+
+## [25:34] Problems
+
+[25:37] because you don't really right don't trust verify don't trust some third party to do it for you verify it for yourself so why trust these entities when you don't have to how do you know they'll keep their end of the bargain how do you know they aren't using these contracts behind our backs to benefit themselves how do you know you won't be censored or locked out if if we do something disagreeable to the company bank managing our holdings how do you know you don't know right you don't know you could wake up one day and everything's completely locked and you can't use it anymore
+
+[26:05] and you have to jump through a thousand hoops to be able to use it again how do we know the agreement is just and valid there's a lot of things we have to we have to navigate when you talk about centralization and third parties that control things how do we know and verify that there aren't other contracts that are underlying the contract we are signing and what their relationships are how do we verify the historical trustworthiness of this system banks and companies have proved themselves to not always hold the the company or the
+
+[26:39] sorry the public's interest at heart okay there's definitely some examples in recent history we know there's the 2008 mortgage crisis the financial crisis back then where companies a lot of different companies back then profited in the billions of dollars um while they distributed mortgages they knew would go insolvent uh only to buy them up later for for pennies on the dollar uh there was also the short squeeze not too long ago if you guys remember for game stop that wasn't that long ago i mean it was what earlier this year
+
+[27:09] we had the short squeeze and and and you you also had yeah you had these platforms basically making it so you could not you could not even buy gamestop stock or you couldn't even buy it and then also don't even forget about uh back when the metal market was rigged um a while ago and uh there was a fine of 920 million dollars okay so a proposed solution
+
+[27:35] With DeFi, an agreement structure based on a hybrid smart contract that uses a different form of mechanism to execute transactions. Blockchains are smart contract systems that provide the following. They force transparency and clarity of the contract by being open and transparent. They allow individuals to control their own assets and become responsible for them. You have global open source systems that anyone can use without the risk of censorship. And they provide better yield.
+
+[28:02] less than one percent in banks versus eight percent in defy now note that these percentages will probably change with time but right now with banks you get basically nothing with defy i mean you can you can pretty easily find higher interest rates the protocol and code can be verified and inspected and permissionless and thus anyone can execute them as smart contracts can run autonomously they guarantee an outcome anyone can access without custodial authority and you can interact without middlemen
+
+## [28:32] Conclusion
+
+[28:28] Finally, you can track collateral in real time and calculate exposure and leverage. So the modern corporate system, of course, looks something like this. And you basically have people that are deciding on all these different decisions potentially without your best interest in mind. Decentralized finance, everyone decides. Everyone gets a vote. Everyone gets a vote.
+
+[28:54] Maybe we'll do a second video on this. There's obviously a lot more to talk about with Chainlink, but I wanted to provide at least an introductory video to why Chainlink is important, what it's providing. Again, it's providing a system for decentralized Oracle networks, and we've systematically gone through the importance of all of this. So let me know if you guys want a second video on this, and maybe we'll do one. We'll dive into Chainlink even more than we already have.
+
+[29:24] if you guys like the content make sure you subscribe to the channel give the video a thumbs up check out the telegram channel which you can find a link to in the description below thank you guys for tuning in i will see you next time bye

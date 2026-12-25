@@ -1,0 +1,160 @@
+---
+video_id: bUm30jMoOJU
+title: "Jerome Powell: \"I Won't See You Next Time\""
+date: 2026-05-01
+url: https://www.youtube.com/watch?v=bUm30jMoOJU
+duration_s: 1880
+words: 5012
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 FOMC meeting and politics"
+  - "01:55 Interest rates and policy"
+  - "06:21 Yield curve and mortgage rates"
+  - "10:34 Gensler and crypto trends"
+  - "15:48 Crypto, AI, and market cycles"
+  - "19:55 Risks of a new Fed chair"
+  - "24:32 Recession outlook and conclusion"
+---
+
+## [00:00] FOMC meeting and politics
+
+[00:00] Hey, everyone, and thanks for jumping back into the macroverse. Today, we're going to talk about the last FOMC meeting and discuss how that is the last FOMC meeting with Powell as chair of the Federal Reserve, assuming everything goes according to plan. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out my website, benjamincowan.com. We do have a sale going on right now for Into the Cryptoverse, so make sure to check that out.
+
+[00:30] Now, what I want to do in this video is go over some of the things that were said yesterday at the recent FOMC and talk about what are some of the implications for the future. It's honestly difficult talking about, you know, some of this stuff because it does start to lean into some of the political side of things, which I really try hard not to do because there's not really a way to talk about politics without it alienating.
+
+[00:59] a lot of people because everyone believes a certain thing and most people are not open to you know other views but that goes for everyone right it's like not just one side or the other people are very much like set in their ways for the most part and typically the only thing that makes people change their views is when certain things play out that directly affect them in a negative way so i want to talk about a few things
+
+[01:27] And I'm going to try to not lean too much in the political side of it. But it's also hard because even Powell himself said that this is completely unprecedented, that you basically have the administration going after, you know, people at the Fed. And there's sort of reasons made up for it. But the argument, of course, the real reason, arguably, is because they're just mad that the Fed hasn't lowered rates. OK, now.
+
+## [01:55] Interest rates and policy
+
+[01:55] Before we get into that, I just want to say something that is objectively true. And, you know, you can go verify it if you don't believe me. But under the last administration, the Fed raised rates from 0.25% to 5.5%, right? So if you were to go over to the sort of interest rates and look at what interest rates actually did under the last...
+
+[02:25] administration, right under the last administration, they went up from point two five, all the way up to five and a half percent. But because they dropped slightly, because of that little drop there, there's this argument that the Fed is not independent, and that they were doing it to, you know, to sort of influence the election. But
+
+[02:53] How can we look at something like this and say that this drop right here influenced the election when for years interest rates were actually trending up? Now, I want you to imagine for a moment what would happen in the current administration if rates were to trend up the same way they did back in 2023, 2022, 2023 and early 2024.
+
+[03:22] the response would have been a lot different. Right. So the reality is that since Trump has taken office, interest rates have dropped. And after Biden took office in 2021, interest rates went up a lot and then briefly dropped in late 2024. And then, of course, they briefly dropped in late 2025 as well. So.
+
+[03:49] I would look at this, and if you didn't have a political bias, you would probably look at that and say, yeah, like, they're doing an okay job. Yes, did they screw up inflation as transitory? Absolutely, right? Like, inflation was a much bigger deal than they made it out to be back then. And so I'm not going to sit here and pretend like the Fed, you know, is perfect. They're not. They got a lot of stuff wrong. But ever since that mistake, they've done a pretty good job.
+
+[04:18] Think about yourself, right? Think about in the markets. How many mistakes have you made? How many mistakes have I made? If you've watched my videos long enough, you'll see that I've made mistakes. And when someone does make a mistake, they have two options, right? You give up and go do something else or you get better at it and you try to do better in the future. And when I make mistakes, which happens, it's happened before, it'll happen again.
+
+[04:43] when i make mistakes i try to learn from it and i i don't let it get me down too much um i try to learn from the mistake and you could argue that ever since the fed made that mistake with inflation as transitory they've done a pretty good job of of bringing inflation back down and and trying to engineer the soft landing you could argue that if the federal reserve
+
+[05:09] we're not having to watch energy prices go up due to geopolitical conflict in the middle east they would be cutting rates right now so to some degree it's like shooting it's like the administration they're like shooting themselves in the foot they're like oh they want you to lower rates but they're also causing an energy crisis so it puts the fed in a tough position where they would probably have lowered rates already in 2026 had we not had this energy crisis just a few months ago
+
+[05:39] we had several rate cuts priced in for 2026. Now, after the energy crisis began back in February, rate cuts aren't even expected until like late 2027. So in this case, you know, you have this administration going after the Federal Reserve. But the problem is that
+
+[06:06] What it could look like to future people at the Fed is that if they don't listen to the president, the same thing will happen to them. And that could lead to the erosion of trust in the institution itself. Now, a lot of people are cheering on Powell no longer being the chair because the person replacing him obviously would like to lower rates. And I've seen a lot of misinformation out there.
+
+## [06:21] Yield curve and mortgage rates
+
+[06:34] One of the big pieces of misinformation is that lower interest rates necessarily lead to lower mortgage rates. But that's actually not true. The Fed directly controls the short end of the yield curve, but it does not control the long end of the yield curve. It does not control the long end of the yield curve at all. It sort of indirectly affects it because if the Fed lowers rates prematurely.
+
+[07:01] it actually can make the long end of the old curve go up, not down. So if you think that the Fed lowering interest rates by itself in a vacuum will cause your mortgage rate to go down or mortgage rates to go down so that you could refinance, that's actually not always true. It can sometimes be true. But if you look at, say, like, let's look at the 30-year yield. I want you to look at the 30-year yield here. Have you looked at the 30-year yield?
+
+[07:30] There's been rate cuts. But guess what? The 30 year treasury has only gone up since rate cuts began. So you can't just look at the Fed and blame them. You could argue, in fact, that if the Fed had kept rates at five and a half percent, the long end of the yield curve would actually be a lot lower by now, which would actually make the housing market more affordable. That might seem counterintuitive, but the reason it makes sense.
+
+[07:59] is because as rates stay high, it slows down economic activity. And then the markets then start to price in a recession over the reacceleration of inflation. But as you lower rates before the market truly needs it, the long end goes up and mortgage rates don't come down. So if you're in the camp of just sitting there saying that the Fed is at fault for not causing your lower mortgage rate, there's a chance there's some truth to that, but for the wrong reason.
+
+[08:29] The mortgage rates could be lower had the Fed maintained their interest, had maintained the Fed funds rate at five and a half percent for a lot longer. But the fact that they started to cut before the markets truly needed it, you see the long end of the old curve go higher. I'm not saying the Fed made the wrong decision. I want to be clear. It's a mistake to wait for a recession to cut rates. So I think it's OK that they did cut rates. But because they cut rates.
+
+[08:59] before there was a recession there was just simply no reason for the long end of the old curve to go down therefore there hasn't been a great reason for mortgage rates to drop durably the way the mortgage rates drop durably is the market starts worrying more about the labor market and a recession than inflation re-accelerating and as the energy prices go up then the market starts to worry more about inflation okay so when you think about the independence at the fed
+
+[09:29] I know you can look at the interest rate chart and sort of gaslight people and say that, oh, they did this to influence the election. But guys, look at what interest rates did before the election for years, right? This was slowing down the economy for years. The economy was still expanding, but it's not a much slower pace. And you could argue a lot of that was due to interest rates being so high. So if we can get past that and the problem with politics, the reason I don't talk about it,
+
+[09:59] is because there's like never any gray area with a lot of people. It's black or white. And if you're not with them, you're against them. And I just don't really think that's the way to go. Like there is a gray region. The Fed can make mistakes, but that doesn't mean that everything they do is political. Because if it is, why were they raising rates throughout all of 2022 and 2023 and even part of 2024?
+
+## [10:34] Gensler and crypto trends
+
+[10:26] Because inflation was high. That's the reason why. So, in this case, I want to remind you guys of something. Do you remember when Gary Gensler stepped down on January 20th? Why don't you think about this? January 20th, Gensler steps down. Was Gensler great for the crypto industry? I don't really think that, you know? I mean, I look at what they went after back then, and it felt like they went after...
+
+[10:53] legitimate players that were actually trying to provide value to the industry and ignored the fraud. And not completely. I mean, I think they did go after some fraudulent actors, but there were a lot of fraudulent actors that were able to slip through the cracks and there was this blind spot for them. They completely missed so much of the fraud that existed in the space and I think spent too much time worried about the people that were trying to do things the right way. And so Gary Gensler steps down.
+
+[11:22] on january 20th of 2025 and everyone celebrates and everyone celebrates 20 steps down bitcoin was at 109k now look at the market what do you think happened right people celebrated but crypto has only gone down since then for the most part with the exception of briefly sweeping the high for a few months but prices never really went that much higher
+
+[11:54] in fact if you value bitcoin in terms of gold bitcoin actually topped against gold the month about one month before ginsler resigned so since gary ginsler left office here it is even even the lower high since he left bitcoin is down 59 against gold okay you can try to spin this into a political narrative if you want to
+
+[12:24] but the reality is this ginsler left it then opened the floodgates to meme coins to presidents launching meme coins to influencers launch launching meme coins to basically everyone launching meme coins without fear of any repercussions so what that did is it led to this massive misallocation of capital in the cryptoverse
+
+[12:53] And it led to a cycle where Bitcoin didn't really ever reach euphoric conditions. Bitcoin had a top at $126K, but it was never truly a euphoric moment for the cryptoverse. Social interest only ever trended down. And if I pull this up on the website, you'll see what I'm talking about. So what I'm going to show you is...
+
+[13:21] the social interest right so if you look at the social interest let me just pull this chart over here so you guys can see what i'm talking about if you look at the social interest you can see that it's just been trending down for years why is that and why has it been still dropping even after ginsler left office right here in january 2025 it's because people lost faith in the industry itself not everyone like i mean obviously there's still a lot of people that believe
+
+[13:52] But there's a lot of people that lost confidence in the industry itself because they saw the industry for what it became. When you first got interested in crypto, did you get interested in it because the feds were at the conferences and the presidents were tweeting about it? No, you got interested in it because it was not the cool thing. It was not the thing that was accepted everywhere. And it wasn't something.
+
+[14:22] that was embraced at the government level i would say crypto was a lot better off before governments got involved essentially what happened is people cheered against they sort of looked at trad fi and said you know what we need a way out of this and then there's bitcoin they looked at at monetary policy and then bitcoin's over there and bitcoin's great but then everyone comes in and tries to use bitcoin
+
+[14:52] to enrich themselves in other ways that goes to launching meme coins right even the miners which are doing a necessary job are just bleeding to bitcoin they're just bleeding to bitcoin for the most part and the miners that are not bleeding to bitcoin are the ones that pivoted ai okay the crypto companies themselves bleed to bitcoin i think the treasury companies eventually will also bleed to bitcoin and the reason is not a conspiracy theory
+
+[15:19] it's just because bitcoin is the best asset within crypto it represents the best of the industry and everyone else is trying to enrich themselves by latching on to that narrative by launching meme coins by launching other companies that are trying to take advantage of that and that's why eventually they all bleed to bitcoin because bitcoin represents the best of the industry
+
+## [15:48] Crypto, AI, and market cycles
+
+[15:47] And so what happened? Why did social interest dry up? Because every time someone launched a meme coin, retail couldn't help themselves. They had to go buy it, right? They had to go buy it because they were fearful they were going to miss out. And every time they went to buy it, they got rugged and they went to buy it again and they get rugged again. And you look back all these years later and you see that all these meme coins that were launched, including the ones launched by the president of the United States, are down a ton.
+
+[16:17] you know like they're down a ton and we're just supposed to pretend like that's okay but it's not right it's not it's not okay it's not okay that that that that happened and that the industry just kind of like celebrates it in a way and and turns a blind eye to what actually happened the the industry was looted that is why you never that's one of the reasons you never had a rotation into awkward now we could say it's because of monetary policy
+
+[16:46] Could that be the reason there was never a rotation into crypto? That's been my narrative for a long time. But I've also said, you know what? AI still had a great bull market. AI still was euphoric. It was operating under the same monetary policy conditions crypto was. So why is it that AI and the S&P and the NASDAQ were able to do really, really well, while crypto just keeps on bleeding out? Why is that?
+
+[17:21] The reason is because there just hasn't really been that great use case in crypto, right? Developers left crypto to go to AI because the real developers in the space that were actually trying to improve the space were ignored. And people didn't care about what they were working on. They only cared about the meme coins that were being launched. And because of that, now the space is being punished. It's because for the entire cycle.
+
+[17:49] We focus on ETFs and strategic Bitcoin reserves and meme coins. None of that stuff fundamentally makes the space better. All it does is try to get more capital into the space, but it does not make the space better in and of itself. So that's a big issue. And because of that, the market hasn't gone anywhere for years now, right? Bitcoin's trading at 76K. You know, it was at 76K in November 2024. And I will tell you a sobering reality.
+
+[18:19] Is this the Bitcoin divided by gold chart? Now, I want you to think about how many times you've made fun of the gold bugs over the last decade. Well, guess what? Just a few months ago, just a few months ago, Bitcoin was at the same valuation against gold that it was at in 2018. In 2020, late 2017, even late 2017. So you're talking about nine years.
+
+[18:47] where Bitcoiners were dunking on gold bugs. But after all this time, Bitcoin was the same valuation against gold that it was nine years ago. What changed? What changed here? Like we were going up and then this happened. What changed? Monetary policy. But also, you could argue that people lost faith in the industry itself because we stopped focusing on what was important.
+
+[19:19] And that's Bitcoin. And people focused on meme coins. So when Gensler left, it just opened the floodgates to fraud. That's what happened, right? It opened the floodgates to fraud and made people feel like they could launch anything they wanted to without fear of any repercussions. And so when you look back on it, all these years later, you see, you know what? People celebrated when Gensler left.
+
+## [19:55] Risks of a new Fed chair
+
+[19:52] But it actually marked a turning point in the industry. What if the same thing is about to happen now, but with the Fed? People celebrate because Jerome Powell is no longer chair. And we're going to have a new chair who's going to want to cut rates. The problem is that the new Fed chair is going to face the same issues. He's going to want to cut rates, but you have rising energy prices.
+
+[20:21] And there is a risk, and I hope this does not happen. There is a risk that they cut prematurely, and it leads to another wave of inflation. The other risk, which I think makes a little bit more sense, is that because inflation is going up again, it's going to make it so the Fed can't cut. And so by the time they actually do cut, it'll be too late. The labor market is already somewhat weak. There's no net new job creation, essentially.
+
+[20:53] But the reason it feels bad to people is because if you don't have a job, it's hard to find one. But if you have a job, there's a lot of people that are able to keep those jobs because initial claims are low, layoffs are low. That hasn't really picked up yet. But all it takes is for that to pick up, for this entire cycle to change. So what I'm curious about is, like Bitcoin, when Gensler left, people celebrated. And you look back and you're like, yeah, you know what?
+
+[21:23] He did a lot of things we didn't like and it didn't really make the most amount of sense. But the replacement, I mean, basically the alternative was the rampant fraud that everyone knows about today. So when I look at the stock market, I don't think this is quite the same. I think there's a chance that the new Fed share will be able to do the right thing.
+
+[21:51] you know i think there is i he's against uh just money printing which i think is is a good thing um so there's a chance there that i think there's a higher chance that he could do the right thing um then then you know then what happened with crypto when when genzo left but i do wonder are we going to look back at this moment in a couple of years and realize the markets were better off with powell
+
+[22:21] than without him and that i think is the concern that we have to think about because when this played out with with uh the sec everyone cheered thought it was a good thing and it actually wasn't you know it wasn't a good thing for the markets that's what i'm thinking about now i'm sure people are going to disagree with some of this and that's fine maybe maybe i'm wrong you know maybe maybe there's not a reason to worry but
+
+[22:55] When you look at a chart like this, if this is right, what if interest rates do come down and they start to come down aggressively in 2027 and say 2028? Maybe they go down, but for the wrong reason. Maybe they go down because the recession finally arrives after all these years. Maybe that's how it plays out. And a lot of times, historically, when interest rates go down, they go down.
+
+[23:26] in a recession right like interest rates going down are not always bullish right sometimes they actually correspond to recessions and the reason is because they cut but they wait too long to cut but you can't blame them because if they cut too early they got to deal with rising energy prices this is not an easy game we can sit here and be armchair economists all we want to but i don't envy the job they have at the fed it's a difficult job it's a very difficult job and how do you how do you cut rates
+
+[23:57] with energy prices spiking how do you do it yeah you just run the risk of inflation taking off again and having an even bigger issue than we had the first time so what if we eventually get those rate cuts but they are too late but they're too late because of inflation that was caused by a geopolitical conflict historically
+
+## [24:32] Recession outlook and conclusion
+
+[24:22] When oil prices spike, it is the beginning of the end of the business cycle. It's just that the beginning of the end can still take another year or two to play out. But it historically has been the case. So the risk is that markets lose trust in the institution itself. Because if it just operates as, say, a cabinet of the executive branch, if it's just like an extension of the executive branch, then can you truly expect them to make the right decisions based on
+
+[24:54] what is truly needed? Or are they going to make decisions based on what will happen, how that will improve things in the very, very short term, but very much damage the economy over the long term? In the short term, in 2020 and 2021, printing money made a lot of sense to a lot of people because the alternative was kind of scary. But then you look back and you're like, you know what? A lot of this stuff, it was just a massive...
+
+[25:23] you know massive bubble i mean think about it look at a lot of individual stocks we talked about this before like look at target i'm sure some i'm sure a lot of you guys have shopped at target before look at where it was in 2020 right here guess where it just went below the pandemic low money printing can solve issues in the short term but it doesn't always solve like underlying issues and things can unwind
+
+[25:56] Right. This is not the only example. This is not the only example. I mean, after sweeping the pandemic low, historically has been a really bullish thing for a lot of assets. And, you know, like Dow's another example. Right. Where like after and I was pointing this one out, you know, last year is swept the pandemic low. But what do you notice? Printing money can fix short term issues. But over the long term, it doesn't really change anything. So I think that's the concern here.
+
+[26:25] with what happens here with the Fed. And listen, Powell did an okay job. I think he did a fairly good job, except for the whole inflation is transitory thing. That's my only, that was the only thing. And if you look at the business cycle chart that we've talked about on many occasions, right? We've talked about this chart a lot of times. And again, it's a good way to visualize the business cycle. Powell has done a good job
+
+[26:57] of trying to engineer a soft landing, right? Trying to engineer this soft landing. And it's worked so far. The problem is that the plane hasn't landed, right? The plane has gone from 40,000 feet to 20,000 feet. But the problem is it's still 20,000 feet off the ground where business cycles end. And so how do we go from 20,000 feet to the runway?
+
+[27:28] I think with Powell, there was a decent chance of a soft landing. I think they're doing the best they can. With a new chair, that introduces a lot of uncertainty. And of course, it could very well lead to a hard landing. And my base case, I know it's going to be hated, right? And I've said this many times. My base case is that the business cycle will end with a recession. It will, in my opinion. That is the way it will play out. And I think it will. It'll happen.
+
+[27:59] uh within this current administration right it'll happen within the current administration um and so that means basically within the next couple of years or so is is the way this will likely play out in the end and it's already playing out right you could argue that it doesn't even matter who the fed chair is maybe it doesn't matter maybe you get a hard landing anyways but so far they've done a pretty good job of engineering a soft landing that could change if people start to lose faith in the institution itself
+
+[28:29] So just think about this, because, you know, the markets, when they do turn and interest rates drop too late because of an inflationary, artificial inflationary spike, that's historically how the cycles end. And this stuff has been playing out for years. Altcoins have been bleeding to Bitcoin. So higher risk assets have been bleeding to lower risk assets, right? Altcoins have been bleeding to Bitcoin.
+
+[28:59] Now look at Bitcoin against gold. So alts have been bleeding to Bitcoin. Bitcoin has been bleeding to gold. Stocks have been bleeding to gold. It's all been happening for years, right? For years, this stuff has been playing out. And normally when the stock market breaks down against gold from these levels, it does eventually correspond to a recession. Now it can bounce around for a few months and make people think that it's not going to happen. But I think it probably will.
+
+[29:34] That doesn't mean the stock market can't go higher. In the dotcom era, it did go higher for many, many months when you look at the S&P M2 fractal. But it's hard to look at this and not just assume that, you know, it'll end the same way it always does. Like, I just don't think this time is different. I think we're going to look back and realize, you know what? It's basically the same. But it's just hard to realize it when you're in it. On January 20th, when people were celebrating, the pro-crypto administration and Gens are leaving.
+
+[30:06] Imagine telling them that Bitcoin would barely go higher after that and then would drop and go well below those levels. That would have said you're crazy. There we are. I think you could say the same thing about other markets too. So let's give us some time. Let's see what happens at the Fed. I hope I'm wrong. I mean, I really do. I don't really want to go into that future that we talked about. But when Gensler left, I also didn't want to go into the future that we're in right now with crypto. And yet here we are.
+
+[30:38] Like just because we don't want it to happen doesn't mean it won't. So those are my thoughts about about this whole mess that we're going to potentially face is that sometimes people cheer on the very things that actually mark turning points in the markets. And it only becomes obvious years later. So I think we're going to look back. I think in 2028, we're going to look back and realize the markets were actually better off with Powell than without him. And that a lot of people sat here.
+
+[31:08] and cheered on the very thing that led to an eventual change in the market so if you guys like the content make sure you subscribe to the channel give the video a thumbs up and again check out benjamin cowan.com i'll see you guys next time bye

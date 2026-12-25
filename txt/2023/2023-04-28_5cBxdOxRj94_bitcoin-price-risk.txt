@@ -1,0 +1,91 @@
+---
+video_id: 5cBxdOxRj94
+title: "Bitcoin: Price Risk"
+date: 2023-04-28
+url: https://www.youtube.com/watch?v=5cBxdOxRj94
+duration_s: 774
+words: 2427
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction"
+  - "00:25 Price risk metrics"
+  - "02:35 Historical comparison"
+  - "05:32 Investment strategy"
+  - "07:40 Future outlook"
+  - "09:28 Market conclusion"
+---
+
+## [00:00] Introduction
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and we're going to be taking a look at the price metric risk indicator if you guys like the content make sure you subscribe to the channel give the video a thumbs up and check out the sale on into the cryptoverse premium at intothecryptoverse.com that is going to end at the end of the month make sure you check that out lock in the lower rate let's go ahead and jump in so yesterday we spoke about
+
+## [00:25] Price risk metrics
+
+[00:28] the on-chain risk the day before that we spoke about the social risk and so i thought it would be prudent for us to go to the price risk and the constituents of the price risk include the bitcoin risk metric this is that legacy risk metric that i created back in 2019 if you're not familiar with it we actually do have quite a few videos on it
+
+[00:56] um but i could i could just briefly pull it up right here so it's this risk metric right here that was created back in 2019 and it actually did a fairly good job of calling the first peak here not as good at the second peak which is why you know why we've been working on on developing the social risk and the on-chain risk and combining them to give us an even better overview than we than we previously had but this is the price metric risk that
+
+[01:24] also includes the classical risk metric that was developed back in 2019 it also includes the total market cap risk so the total market cap risk is different obviously than just the bitcoin risk because it includes the entire market capitalization of crypto so it's the total market cap risk it looks something like this so those are the two risk metrics that are already included into this one we also have logarithmic regression
+
+[01:53] risk for bitcoin total market cap regression risk for bitcoin and the entire asset class so when we talk about market cap regression we're talking about the the chart that comes from you know the bitcoin beauty of mathematics video series
+
+[02:09] if you're not familiar with it it looks something like this so this might ring a bell so we've actually normalized these moves between zero and one and are are coming up with a risk metric from the total market cap risk we're also looking at a corridor that i created a long time ago we also include the fear and greed index as well
+
+## [02:35] Historical comparison
+
+[02:29] and also the option to turn on and off the running one-year roi now when you do this you get something that looks like this right so the idea is it historically goes from low risk to high risk um and so on and so forth and i mean you can see that there was a period in 2019 where we went from really low risk all the way up to you know in the the 0.5 to 0.6 wristband and and then we came all the way back down
+
+[02:56] to the lowest wristband again, and then back all the way up. I think that there's a good chance that something like this is going to happen again, where we come back down for the same reasons or very similar reasons as what happened in 2019. If you remember in 2019, we had another inverted yield curve. And it was actually at the, you know, once the treasury yield spread on the three month of the 10 year reached its lowest point.
+
+[03:24] the top the local top for Bitcoin was actually already in once it reached its lowest point and it was upon the uninversion of the yield curve back then that ultimately led to say the secondary bear market for Bitcoin before the true bull run that took us to new all-time highs so I'm not exactly sure of course how high we're going to go
+
+[03:45] this year on the risk metric but i would anticipate something not that dissimilar from what we saw back in 2019 also note that 2015 had a had a similar type similar types of rally in terms of time but what was different about them is that they were not as extravagant it is interesting though that you know this move here off the low it doesn't really look like much but it was actually about an 80 rally
+
+[04:12] off the low here regardless the price the the price metric risk went from near zero all the way up to around 0.2 or so came all the way up to above that level and then had a final drop in august note that if you were to include this capitulation wick it was actually a double bottom with this one and it would have corresponded to coming into this risk band again sometime in the third quarter
+
+[04:36] of 2015. a very similar thing can be said over here as well if you were to include the capitulation wick that went all the way down you can see here it only goes down to around five thousand dollars but if it did include the capitulation wick all the way down to 3 800 it would have gone fairly deep into the zero to point one wristband
+
+[04:56] i'm still of the opinion that we will see something like that as in the pre-halving years we do tend to get ahead of ourselves we see some type of rally only for it to generally get faded in the second half of the year i think that's likely going to happen once again for very similar reasons that we saw in 2019 just namely we have an inverted yield curve we have to deal with the resolution of that yield curve and it's upon that resolution of the yield curve that you get that final pullback
+
+## [05:32] Investment strategy
+
+[05:22] before the bull market that is likely going to take us to new all-time highs begins. But I will say one thing, and I repeat this every time we do a risk metric video, is that the goal, no matter what, right, no matter what people are saying, no matter, you know, no matter the news headlines, no matter what, the idea is you come up with a plan and you stick with it.
+
+[05:49] no matter what right you don't you don't get super fearful anytime there's a a one thousand dollar move to the downside you don't think that you have to yolo in every time there's a five percent pump to the upside the idea is if you have a steady income and you're dca into crypto then you pick a risk level you say all right i'm not going to dca above this risk level whether it's
+
+[06:13] above the 0.1 risk level, the 0.2, 0.3, 0.4, 0.5, whatever it is, right? It's up to you. Whatever it is, you choose a risk level and you say, you know what? Above this risk level, I don't want to DCA into crypto. And then you pick another risk level and you say, right? Above this risk level, I want to DCA out of crypto, right? So the idea is
+
+[06:38] you know, when it comes up to these areas way up here, you slowly DCA out, right? You tune out, everyone calling for 300K, you tune all that stuff out and you say, well, you know, the risk level is at 0.9, it's probably not going to go that much higher. And that was by back in the sort of in the early phase of 2021, we called for a summer low because we were looking at these risk metrics or at least the classical one and saying, well, it's at 0.94 risk and we're at, you know, we're at 60K. How can we possibly go to 300K?
+
+[07:04] when we're at the highest risk band when you account for diminishing returns, right? I think the biggest misconception is that people don't account for diminishing returns. They just assume what happened last cycle will happen in a future cycle. But that is certainly not always the case. So if you account for diminishing returns, it allows you to sort of figure out what those higher risk bands are going to be when accounting for that.
+
+## [07:40] Future outlook
+
+[07:28] from one cycle to another or as a function of time. So again, right now, the total price metric risk is at 0.341. In the grand scheme of things, it's not a super high risk level. But also we should note that in pre-halving years, we tend to revisit some of the lower levels, right? You can see that happened in 2015. It also happened. It didn't really happen in 2019. I mean, it sort of did. We fell back in.
+
+[07:55] to you know less than 0.2 risk by the end of the year but really the actual massive capitulation occurred in early 2020 just before in fact the the bitcoin having so about two months before the bitcoin having is when this capitulation occurred that took us back down to that lower risk man so if something like this were to play out let's say in the latter half of this year or early next year
+
+[08:20] I do think that would be sort of the final window to establish your positions before we go into the next halving and into the next period of quantitative easing and lower interest rates and so on and so forth. That, I think, is ultimately what you're looking for. And until we get the resolution of that, it's hard to know exactly where the altcoin market is going to end up. Typically,
+
+[08:47] once Bitcoin falls back in, in the latter half of the pre-having year, altcoins get crushed. And, you know, we've seen this time and time again. Literally, you know, generally people don't want to believe it because, you know, their altcoin is the next best thing. But the reality is, yes, while altcoins can go up, some in the pre-having year, mostly because they are being pulled up, kicking and screaming because of what Bitcoin USD is doing. When Bitcoin falls back in,
+
+## [09:28] Market conclusion
+
+[09:15] That's where you see the altcoin market get wrecked even more. And so that's an example of how Bitcoin dropping back down to even a higher low or a double bottom could lead to altcoins actually putting in lower lows, right? If you look around at crypto, I mean, again, the dominance of Bitcoin is moving higher. Bitcoin USD is relatively a lot stronger than the altcoin market. And so you have to imagine what will happen if we do repeat.
+
+[09:43] what happened in 2019 or if we do repeat what happened in 2015 or if it's some combination of the two right it's probably going to be a combination of the two we there's a good chance we're not going to go all the way up to say like 0.6 something 0.65 risk which i think is ultimately what we hit here at the top you can see it doesn't actually include the the wick that went to 14k if you include the wick to the wick that went to 14k we actually went to around 0.65 risk on on sort of an hourly time frame
+
+[10:09] In 2015, we didn't go up nearly as high. So it's probably going to be somewhere in between these two, right? Where it's not, I mean, obviously we've already gone higher than this, but it probably won't go as high as this. And then we come back, fall back in second half of the year, get that one final scare in Q3 or Q4. And then we are likely off to the races for sort of the next more sustained move in crypto that I think could theoretically take us.
+
+[10:38] to new highs but until then i think it's it's worthwhile for me to at least consider that this pre-halving year will be on will will not be different than the other ones and it will likely play out in a very similar manner and perhaps 2019 of course is a worthwhile comparison simply because we also have an inverted yield curve do note though that this one is much more inverted than the one we had back then and we are dealing with different things and what we were dealing with back then of course inflation is an issue today which wasn't an issue back then um
+
+[11:07] And of course, there's several other factors as well at play. So again, the idea is a dynamic DCA strategy at low risk levels to come into the market.
+
+[11:19] a dynamic DCA strategy of selling at high risk levels, and you just tune out everything else, right? I mean, there's some merit to that type of strategy because you don't want to spend your life just staring at a chart, hourly candle after hourly candle after hourly candle, right? There is some merit to following a strategy and just sticking with it no matter what, right? And if you look closely at this chart, I mean, the risk here...
+
+[11:46] was pretty low even at even at 20k back in june which is why you know which is why even back then i said look i'll buy bitcoin i'm not gonna buy anything else because i've seen what happens in the pre-having years and i know that altcoins get absolutely crushed uh most of them do at least on their bitcoin pairs during the pre-having years so i will mainly stick with bitcoin again we'll still we'll still see how high it goes
+
+[12:13] eventually i think this sometime later this year you'll see it fall back in that'll be sort of the last window i think before the next sustained move takes place uh within bitcoin and and the cryptoverse as a whole which again will correspond to the next bitcoin having it'll correspond likely to a shift back to quantitative easing and so on and so forth if you guys like the content make sure you subscribe to the channel give the video a thumbs up and again check out the sale on into the cryptoverse premium at intothecryptoverse.com you can get access to this chart
+
+[12:42] under certain tiers available on the website. Make sure you check that out. Lock in the lower rate. We're going to end the sale at the end of the month. I'll see you guys next time. Bye.

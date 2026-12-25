@@ -1,0 +1,99 @@
+---
+video_id: jS1GQacc-gY
+title: "Chainlink: Timing entries into the market"
+date: 2020-12-14
+url: https://www.youtube.com/watch?v=jS1GQacc-gY
+duration_s: 917
+words: 2929
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Chainlink valuation intro"
+  - "01:45 Link/Bitcoin risk analysis"
+  - "03:40 Link/USD risk metrics"
+  - "07:00 Strategy and market outlook"
+  - "10:03 Fair value indicator update"
+  - "13:23 Link/Ethereum analysis"
+---
+
+## [00:00] Chainlink valuation intro
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about chain link and its valuation against bitcoin ethereum and usd so if you guys like the content please subscribe to the channel give the video a thumbs up and also check out the telegram channel in the description below
+
+[00:16] Thank you guys for helping me get to 70,000 subscribers. Let's keep on pushing upwards. So on this channel, we like to look at things in a little bit of a different way, more so in terms of data science, really analyzing historical patterns, not assuming each time is different, but that we're going to have ultimately have more or less of the same. And so that we can use these trends to ultimately increase our whatever stack that may be. And so, for instance, this chart is one we've shown before. This is the link Bitcoin.
+
+[00:45] chart the link bitcoin valuation the primary y-axis of course is a logarithmic scale versus time color-coded by the link bitcoin risk metric right and we've looked at this extensively in the past um one of the one of the things about link is is that it has never experienced a bull market and as we've said before we do not know how it will perform in a bull market
+
+[01:09] not only against usd but against bitcoin now during a bear market during the bitcoin bear market and the bitcoin accumulation phase link increased about two orders of magnitude on bitcoin however we do not know how link will fare when it's going up against a bullish bitcoin and so far it has been losing value however it's lost value
+
+## [01:45] Link/Bitcoin risk analysis
+
+[01:32] Since the peak that we had in the summer, it's more or less still on the same course that it's always been on. It's just that it has bled down a little bit more this time against Bitcoin than it historically has. Okay, so we're going to look at this chart, but we're going to pull the risk level out and put it on the secondary y axis. Okay, so that's what this chart is. And, you know, we've talked about before how the red region up here.
+
+[02:00] it tends to be you know a great selling opportunity of link back to bitcoin if you follow the premium list we do have the sale still going on check out that in the description below um that includes the risk metric stuff so we did have a cell up here back to bitcoin at around 150 000 satoshis and the nice thing is that we you know i have been buying link recently
+
+[02:22] um there's been three key times over the last few months that i bought it and we'll talk about that in a few minutes as well but you can see with respect to bitcoin which is not what i based my buys on i mean i do want it to be at least below 0.65 but there's the other metric the link usd risk metric that i that i use more so to time entries into link you can see it has come back down to a level
+
+[02:45] it has not been at since 2018 so maybe the third quarter of 2018 was the last time the link risk against bitcoin went to this level to give you an idea of how bullish it has been for the over the last two years it has not been to this level in over two years okay so one of the nice things though is that we can look at this and say well
+
+[03:10] it could come down right it could continue to come down against bitcoin this is always a possibility i mean back in the summer of 2018 it came down to around 0.3 or so so this is always a possibility however we're getting into territory where when you look historically speaking there have not been that many opportunities to buy it at these risk levels against bitcoin it just simply has not existed for very long when it when it does come around maybe a few months here or there
+
+## [03:40] Link/USD risk metrics
+
+[03:38] but it's been over two years. Now, one thing that I have, I don't know if I've showed this chart on the public channel, of course, it's on the premium list, but it's the link USD risk, okay? And this is ultimately what I need to see. I need to see it below 0.5 for me to move into link, okay? So I wanna see it below 0.5, and if it's below 0.5, then I start buying. If it's above 0.5, then I don't buy. And that does not, so basically it doesn't matter.
+
+[04:07] what the link Bitcoin risk is, if the link USD risk is not below 0.5, I generally just don't buy Chainlink. But when it gets to that level, then it's a key opportunity, in my opinion, to enter the market. And I mean, it can take a lot of patience, especially when you're just watching it go up. But that was why we were making videos on Chainlink since 2019. Back over here, we were talking about Chainlink.
+
+[04:32] in preparation for this move um and so i don't know when the next move is going to be i mean if if it's going to take as long as between this one and this one and this one and this one it could be a while frankly speaking i don't think it'll be nearly that long though considering that uh you know the the it seems like it appears that
+
+[04:50] things might be picking up soon if Bitcoin can hold these levels. But I just want people to be aware of this other risk metric that I mainly talk about on the premium list. And if you take out the risk and put it on the secondary y-axis, you get the white line here. This is where I buy. So the green region is where I would personally buy link. If it's not in the green region, I just simply don't buy it. And I like to scale up my buys if it falls further and further down. Now, we've actually, this is our third time.
+
+[05:19] entering the 0.5 risk level so it happened over here when it went below eight dollars now the risk levels are dynamic they adjust over time so back in uh a few months ago we went to below eight dollars i picked up link there it happened again right here you might say well ben this is not below 0.5 risk well these are daily closes if if you actually look at um
+
+[05:42] hourly candles you can see we did in fact go back below 0.5 risk and then we just hit it again yesterday or two days ago depending on on what time zone or whatever um but we hit it when it went below 1144 so 1144 was the 0.5 risk level a couple days ago and at that risk level is where i i purchased more link now unfortunately um it seems like every time we hit the 0.5 risk level at least for the last few weeks we immediately bounce off of it
+
+[06:12] And as much as I would like to believe that the 0.5 risk level will always lend itself as the local bottom for LinkUSD, I simply also know that's not the case. In the future, we will go back down to the 0.4 risk level. We will go back down to the 0.3 risk level. My point is that I simply do not buy it at all.
+
+[06:39] if it's above 0.5 risk i would prefer to let someone else take that risk and to inflate the price so that if it does come back up into say this region then i can systematically dynamically dca the cells back out take the profits and the reason i take the profits is because i link i like link so much that i want to make sure i accumulate more of it we said this over here we set it here at the top when i was i was selling
+
+## [07:00] Strategy and market outlook
+
+[07:06] and saying you know what this has been a great run we're getting close to the end i didn't sell all of it i mean i sold two thirds i was out i was out completely out two thirds of my position by this point if we had pushed higher i would have sold most of the remainder probably not all of it because we also have to recognize that the risk level for link is probably somewhat immature mainly because um
+
+[07:29] uh it hasn't been around that long uh you know link has only been around since 2017 we really don't know what it's capable of in a bull market and because of that i think it's prudent to exercise some caution when selling link so while i do stick to the risk metric if we were to go up to say 0.9 or 1 risk in the short term i would still hold on to a small portion of the link just in case it pushes higher than than the risk metric would would say that it would
+
+[07:57] simply because it has not lived through the entirety of a bull market. But for now, we just went down to the 0.5 risk level yesterday or two days ago, again, depending on your time zone. But now I think it's time to see what happens. We'll see what happens. We'll see if we can push back up. If we go below 0.5 risk, I'll just consider this as completely...
+
+[08:23] uh entering into reaccumulation zone because so far we have you know we've been in we've been in reaccumulation zone for bitcoin for a while and now we've even dipped below 0.5 but for for link usd we have only recently been in it three times here a couple weeks later here even though we had a wick that went down and then most recently a day or two ago right here this is the only time uh as far as i'm concerned
+
+[08:52] that I would have accumulated link. And so if we can get below 0.5, then I mean, I think that would allow people to come in with more confidence that they're getting a good deal. Because I think a lot of people look at the price and see that it was like $2 earlier this year. And then you're looking at it and you're like, oh, it's like $13. Like whose bags am I buying at $13? But I think that the longer that we spend at these higher levels, the more confidence there will be.
+
+[09:20] And it ultimately does, you know, to a large extent, depend on what Bitcoin does. We know that. And right now, the price of Bitcoin is at 19.2. You know, Bitcoin is very much on track. I would argue that it's ahead of schedule. I know some people would disagree with that. But I would say that Bitcoin is, in fact, ahead of schedule right now. If it stays like this, if it stays very bullish and can continue some sideways movement for a little while,
+
+## [10:03] Fair value indicator update
+
+[09:50] then I think that link will start to make a move, okay? I think that link will start to make a move. The problem is that as long as Bitcoin volatility remains high, then link is just simply not going anywhere. And yes, looking at almost a $13 link is great, right? This is great, but we're not here for a $13 link, right? We want to see like a $40 link or a $50 link. Some of you guys want to see even more than that in the short term.
+
+[10:19] I would say that, you know, to be patient with Link, it's been an amazing run over the last few years. This is the fair value regression band we talk about a lot. This is simply fit to quote unquote non-bubble data. And it does not include this data here. So it's only fit up to data to this point and what I consider to be non-bubble data. Take that for what you will. We actually recently made this a...
+
+[10:46] indicator that you can get on the premium list again so if you want to check out the premium list sale that we still have going on check that out in the description below you will get access to this indicator now i had a lot of questions from people about this indicator and so i've actually tweaked it before launching it i did not change the green band but there were some people that were you know talking about if we could if we could have something that you know more encompasses all of this lower data down here you know these wicks that you see um
+
+[11:16] And also maybe get a little bit more clarity on some of the upper regions when we're starting to get overheated, like in these regions right here. So what I did, I didn't do a whole lot. I just added on two more regression bands. So it looks like this now. So now we have this low valuation region, which basically encapsulates, except for this one wick, it encapsulates all of the price data, more or less.
+
+[11:43] these candles here, all of this movement down here. And it also encapsulates the recent move that is basically, I mean, the candle is still essentially around the green band, but we have had a wick down into the blue band. And so the only reason I'm adding this is because once I launch it, hopefully it will stand the test of time. And so we've added on...
+
+[12:09] I just simply added on one more layer at the bottom to encapsulate this data, this data, this data, and also maybe the data that we're seeing now. And then I also added on the red band to see that, okay, if we get above that, then you might want to consider it into short-term bubble territory, right? Wherever it is, if we're above the red band, I would argue short-term bubble for sure. If we're in the green band, we're around the fair value.
+
+[12:38] If we are in the blue band, we're completely undervalued. The one thing I don't like about this indicator is that it assumes that we will have exponential growth against Bitcoin forever, which we know is simply not true, right? We know it's not true. As much as we would like to believe that link will just continue to go up exponentially against Bitcoin forever, we know that it's not going to happen. And so the trend will change at some point. And if it changes here, right, so be it, right? If it does something like this and then, you know, it completely changes its trend.
+
+## [13:23] Link/Ethereum analysis
+
+[13:08] so be it but in case in case it doesn't and in case we do follow this pattern i want people to be able to use this this indicator in trading view so again if you want access to it check out the premium list in the description below um if you if you take a look at link ether it is actually pretty undervalued right now still uh and we've been this undervalued before oh if you if you go from the 20 week moving average we're currently 26 below we've also seen periods where we've been around 40 something percent below
+
+[13:38] Here we were about 16% below. There have not been many times in history where LINK has been this undervalued against Ethereum. And by the way, when I talk about undervaluation, I mean, this is compared to a fairly bullish valuation of LINK against Ether because it's essentially saying that, okay, since existence, more or less, LINK has been above the 20-week moving average, the 20-week SMA and the 21-week EMA.
+
+[14:04] since inception except for a few key times and so this is what i i want to to outline is that we are very undervalued right now i don't know how low we're going to go that's a fool's game i think trying to time the exact bottom but if you if you look at it here on a daily time frame you know maybe maybe we'll put in the bottom soon it looks like we've started to come back up a little bit however we also know that this necessarily doesn't mean anything especially if bitcoin were to all of a sudden
+
+[14:30] uh go back down to 17k or something in the short term then we would expect link to also come back down as well because as long as bitcoin volatility remains high the rest of the market is is going to kind of be at its bidding in a sense right if bitcoin we know that bitcoin runs the roost right it simply runs the roost so uh we'll keep an eye on things remember if you guys like the content subscribe to the channel
+
+[14:55] Give the video a thumbs up. Also check out the Telegram channel in the description below. We have over 10,000 people in the Telegram room. We could always use more Link Marines. And then also check out the premium list again if you guys want access to the premium content. Hopefully this video has been useful to you. And subscribe, and I'll see you next time. Bye.

@@ -1,0 +1,60 @@
+---
+video_id: FYBIOWjRGJA
+title: "Bitcoin On-Chain Risk"
+date: 2025-04-27
+url: https://www.youtube.com/watch?v=FYBIOWjRGJA
+duration_s: 553
+words: 1608
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:10 OnChain Metrics"
+  - "02:50 OnChain Risk"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be discussing the on-chain risk. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on IntoTheCryptoversePremium at IntoTheCryptoverse.com, where you can, of course, get access to this risk indicator. Let's go ahead and jump in. So, on-chain data...
+
+[00:28] is a very interesting way to track Bitcoin and to really follow what it's doing from a pretty unique perspective that you can't really do with other asset classes. And you've probably heard of a lot of different on-chain indicators or on-chain metrics. The pure multiple, the MVRV score, the MVRVZ score, obviously transaction fees. We've seen those spikes several times throughout the years.
+
+## [01:10] OnChain Metrics
+
+[00:57] The terminal price, the market cap to thermal cap ratio, the minor cap to thermal cap ratio, also supply and profit and loss, and the R-HODL ratio or R-HODL ratio, whatever you prefer. All sorts of indicators that you can look at. And to give you an idea of what, say, one of these indicators would look like, let's go check out the MVRVZ score, right? So if we were to go over here,
+
+[01:26] and go all the way down on the website to the on-chain charts you can just look around here's like the supply supply and profit and loss um but if we scroll down you can see there's the pure multiple we mentioned that one as well and if you keep going you know eventually you'll find the mbrv z score now this is a metric that you can see seems to be like a pretty good indicator for navigating you know for navigating bitcoin right whenever it goes below zero
+
+[01:56] It tends to be a pretty good time to buy Bitcoin. When it goes above six, it's usually at the peak of a mania phase. And, you know, in between, sort of hit or miss, right? Like sometimes it'll go up to these levels and then go back down before going back up. And then other times it'll go up to these levels and just keep on going up. So you could argue that it's in a sort of a neutral state right now, right? Like it's not...
+
+[02:23] it's not very low like it was at the end of 2022, but it's also not extremely high like it was in 2021 or near prior major market cycle tops, right? So it's kind of somewhat, you could argue it's neutral, right? It's somewhere in the neutral area. But you can normalize this between sort of the min and the max, create a risk metric for it. And if you were to do that,
+
+## [02:50] OnChain Risk
+
+[02:51] And let's go back over to the on-chain risk metric, right? If you were to do that for the NVRBZ score, you get something that looks like this, right? And the current risk for the on-chain, you know, for Bitcoin on-chain is around 0.5, right? Approximately 0.5 or so. You know, sorry, for the NVRBZ score risk, it's currently 0.472. The total...
+
+[03:19] on-chain risk is 0.516, but the MVRV Z-score risk is about 0.472. But what you'll notice is that it's, again, as we said, it's kind of in that neutral zone, right? Like, it's not extremely heated like it was in 2021, 2017, 2013, and 2011, but it's also not really, really low either, right? It's kind of like still 2019-esque, right? It's like a little heated, still in quantitative tightening.
+
+[03:48] One of the big reasons pushing Bitcoin higher, people just sell their alts for Bitcoin. Obviously, that's not the only way. You got institutions, you got the ETFs, right? I mean, you have other ways, but it's that phase of the cycle. And what's interesting is that last cycle, we didn't get out of this phase until after QE began, right? After quantitative tightening was actually over and QE actually began. But you can create a risk metric.
+
+[04:17] for not just the mvrvc score but also the peel multiple and the mvrv risk and the minor cap to thermo cap transaction fee risk market cap to thermo cap terminal price risk our hodl ratio supply and profit and loss now these two were not including the risk metric the last two but if you if you look at the others right you can see there are seven of them um you get all these lines now we're gonna just take an average
+
+[04:45] of those lines, right? We're just going to look at the average of them and you get a chart that looks like this. Okay. And so again, as I said, the on-chain risk would suggest that Bitcoin is sort of in like a neutral area. It's not, you know, obviously there's the bulls and the bears and obviously, you know, both sides have their reasons to sort of think the way they think.
+
+[05:16] But when you look at charts like this, I mean, it's very split, right? It's neutral. It's not, and it has been neutral for a while now, right? Like Bitcoin, anytime it goes up here to the 0.6 to 0.7 risk ban, it cools off, right? And then it goes, and then it went back down here to the 0.3 to 0.4. And then it went back up to the 0.6, 0.7. And again, it cooled off once again. And so...
+
+[05:42] I would argue that if you're only looking at this risk metric and this risk metric alone, you're not looking at any other thing. You're not looking at social interest. You're not looking at the price. You're not looking at any of the TA or moments. If you're just looking at this, it would suggest it's neutral right now. It's not extremely overheated like you've seen at major market cycle tops, but it's also not extremely low like you've seen near...
+
+[06:11] bottoms, right? It's kind of just somewhere in between. And that might be why there is so little interest right now. Like I think a lot of people want, you know, they crave more volatility, whether it's up or down, right? The volatility can often bring the market alive. And people return back, they return back to see it going parabolic, or they come back to watch the train wreck, right if it's going down. But again, I think because it's been in this range for so long,
+
+[06:41] a lot of people have just lost interest primarily because while bitcoin has been in this range altcoins just keep bleeding back to it right and you know that's kind of one of these parts of the cycle where it's it's really hard for people to get through because it just it's taking place over a longer time period right so this this process we've seen here was a lot quicker in the last cycle um because that was when the fed sort of shifted monetary policy in the pre-having year this time it's it's much later
+
+[07:08] in the cycle. And I feel like the on-chain risk sort of captures that similarity to sort of this period here, where it doesn't really go all the way up to these higher risk bands. And it could just simply be due to the fact that monetary policy just doesn't quite support it yet to go back up into the highest risk bands. It doesn't mean that it can't. It doesn't mean that it won't. It just hasn't yet. And I think that would be the most plausible explanation for it. But those are my thoughts.
+
+[07:36] um on on this on-chain risk metric if you want to include the other two on-chain metrics that we mentioned you can do that you can just add it up you know sort of include it in the overall total risk and then you can see if you look at it like that current risk is 0.536 one of the cool things about how this on-chain risk metric is created is that you can also tailor it to what you might find more interesting for instance you could argue that something like transaction fees might not be
+
+[08:06] the best on chain risk indicator, right? And maybe it's not, especially, you know, if certain launches can just send it sky high, maybe it's not the best one. And so if you don't believe in that one, or you just think it shouldn't be included, you can just turn it off and say, you know, we'll just exclude that one, right? And see what it's doing there. And so that's one of the cool things that, you know, about creating it this way is it gives you flexibility and it allows the user
+
+[08:35] to basically figure out what they find important if you don't want to come up with that yourself i mean we've just basically said the seven do a pretty good job of of providing a risk metric but if you don't like one let's say you you just don't like the terminal price risk metric but you still feel like it should be in there maybe you just don't want to wait it as much you could just turn it down to 0.5 you know 0.5 and say well we're going to wait it a little bit less than the others but anyways guys
+
+[09:02] That's the on-chain risk metric that we have on the end of the Cryptoverse website. Make sure you guys check it out. Sales going on, luck and low rate. And I will see you guys next time. Bye.

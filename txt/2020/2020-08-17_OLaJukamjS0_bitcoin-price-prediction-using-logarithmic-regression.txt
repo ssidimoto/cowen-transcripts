@@ -1,0 +1,161 @@
+---
+video_id: OLaJukamjS0
+title: "Bitcoin price prediction using logarithmic regression"
+date: 2020-08-17
+url: https://www.youtube.com/watch?v=OLaJukamjS0
+duration_s: 1425
+words: 5088
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction"
+  - "00:31 Logarithmic regression model"
+  - "02:16 Market cycle projections"
+  - "04:45 Mathematical model refinement"
+  - "07:36 Investment strategy"
+  - "10:23 Lengthening market cycles"
+  - "13:19 Risk management and DCA"
+  - "14:17 Premium service benefits"
+  - "19:22 Technical support analysis"
+  - "22:15 Closing remarks"
+---
+
+## [00:00] Introduction
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and looking at its price with logarithmic regression so if you guys like the content please subscribe to the channel give the video a thumbs up also feel free to give the video a like if you found the content useful we do have a telegram community over 5 000 people so if you're looking for a community to discuss crypto with this is you know this is my community so if you want to join it check it out
+
+## [00:31] Logarithmic regression model
+
+[00:26] and then there's also the premium list at into the cryptoverse.com let's go ahead and jump in so you guys have seen this chart before right it's our our logarithmic regression of bitcoin prices the green regression line shows the it shows our our regression fit to non-bubble data right so it's to non-bubble data we disregard all of this bubble data up here where bitcoin's going into this mania phase um it's it's hard to really rationally
+
+[00:54] know predict exactly you know how high things can go to a t but what we can do is look at our our support regions and and fit those to a regression line to get a better idea of where we are and despite all the bullish sentiment recently and the bullish movements by bitcoin we're still within our primary logarithmic regression accumulation region right this is not financial advice this is just simply looking at the macro scale
+
+[01:21] and and saying you know what when we're in this region it tends to be a really good buying region and when we're outside of it it means we're getting into speculative bubble territory and you know we've spoken about this a long time right we noticed this bubble form we saw this crash and and by the way this was fit well before this crash occurred it just happened to go straight down to the bottom of it uh and we're still business as usual right dynamic dca bitcoin uh is the name of the game
+
+[01:50] And you either can, you can live through the, you know, you can live through the ups and downs and systematically come up with a strategy that will continue to, you know, to do well in terms of seeing a nice ROI. Or you are the dumb money and you just get chewed up and spit out essentially by Bitcoin. And it can do that to you if you're overexposed in the market. So I just want to remind people to stay responsible.
+
+## [02:16] Market cycle projections
+
+[02:16] now a lot of people were saying you know bitcoin is it's gonna it's gonna not it's not gonna make it back to 10.5 it's gonna go back down to 3100 but it didn't right and we speculated this before right it didn't and and instead it's continued to climb and you know once we got to 10.5 and then 11k again the bears were coming out of all their you know all the friendly neighborhood bears were coming out to say we're going back down but what do we say to those friendly neighborhood bears not today
+
+[02:45] you know bitcoin is still climbing uh and part of that reason right is is because of of this crash you know every every market cycle we like to see this capitulation and you know the first capitulation was back over here it took us to the top of the regression line right we re we re-entered it later the second crash from this cycle took us into the regression line we kind of peeked back out of it and then we re-entered it and then stayed in it for the duration of that
+
+[03:13] uh you know accumulation early stages of the bull market and then we went into speculative bubble mode first capitulation into the regression line a bubble later on then back into the regression line going to the lower part of the regression line which was good to see right because this first capitulation didn't really take us there whereas you know in this region we did make it to the lower to the lower region the lower valuation region so the undervaluation regime of bitcoin and then now
+
+[03:41] know we're just continuing on up on our on our merry way the the same path that we drew a long time ago
+
+[03:47] nothing has changed right it's business as usual nothing has changed um we're still not even outside of the regression line yet i mean even even given the fact that bitcoin moved from 3800 up to over 12k and we're still within our you know our you know our general dca region right our general dca accumulation region now if we were to go into spec to the bubble mode right you know we might do something like we did last time it doesn't necessarily have to take us to the upper region
+
+[04:14] I would prefer that it didn't, right? And if you guys follow the channel, you know, we talk about lengthening cycles a lot. So my thinking is that it would be sometime out here when we reach this region. And it would be nice if we did so, right? Because we can see that both of these monotonically increase. I would expect that, you know, we might see some of these smaller bubbles along the way before the final one that could take us up to the upper regression line, which I'm hoping to be somewhere between one and $200,000, probably closer to 100 than 200,000. But really, I mean, you never know.
+
+## [04:45] Mathematical model refinement
+
+[04:43] and what's a few k among friends um i i want to i want to discuss a point that i'm sure you know mathematicians or you know anyone from a stem background but obviously would obviously ask and that is well you know the regression line depends on on what you fit it to right i mean obviously we know it depends on non-bubble data but if you had fit it over here it would have looked a lot different than if you fit it say to this data this data this data and this data so to give you an idea i mean you're right
+
+[05:12] if you only fit it to say this first data these first data points here the regression line would look like this and we would have reached a million dollar bitcoin a couple years ago okay
+
+[05:21] If instead you fit it to say this first region, the second region, and the third region, you can see that it starts to hone in more on, it's essentially converging, right? It's converging to where it ultimately will be. I guess I didn't do it to just the first and second region, but you can imagine that it would just be somewhere in between in the middle. So as we go through each market cycle,
+
+[05:44] we want to use this information to refit our curve in order to get a better prediction of the future. But you can see that if we had only fit it to data from before 2017,
+
+[05:56] it's it wouldn't be that different than it is today right you can see that the fair value would currently be around 10k as opposed to the fair value being closer to 9k so as we go through each cycle i think it's going to converge and and as and as we do so i mean i think ultimately the price of bitcoin will slowly converge over over you know two or three decades um probably
+
+[06:17] somewhere around a million dollars right somewhere around a million dollars maybe in 20 to 25 years uh well we have a long way to go and i think on that path there's going to be a lot of profits to be made
+
+[06:26] a lot of money to be lost depending on whether you're the smart money or the dumb money it's all about having perspective you know it is about timing the market don't let people say it's not about timing the market it is time in the market uh that's not true it's time in the market but timing the market sure you know it sure does help right if you're buying bitcoin at 20k and it goes to 100k you're up 5x if you if you're buying it when it when it's in the regression line you know when it capitulated down to 3 000 and it goes to 100k you're up 33x there is a
+
+[06:55] huge difference in these in these markets that are still fairly immature but we do know that it is maturing because we can see that the auto correlation of the Bitcoin price um is changing over time to meaning it's it's it's becoming more mature as time goes on meaning it's if you compare the price of Bitcoin to a lagging version of itself it's becoming less and less correlated as time goes on so we expect right for us to stay within these regression lines and if if we put on say all of our regression lines to kind of just
+
+[07:24] which take into account all the different prices, even bubble mode. This is what you get. I'm overlaying our accumulation region regression and our sell regression, but it's getting a little messy. So let's go ahead and remove those. The dash lines that you see are the halvings. So these are the Bitcoin halvings. You can see that after the first cycle, we went parabolic almost immediately.
+
+## [07:36] Investment strategy
+
+[07:46] after the second cycle it took a bit of time before we went parabolic we we stayed you know between the orange and yellow regression bands continued to move up slowly uh you know some of this doesn't look that bad but i mean there were 34 30 to 40 crashes in here looking back in hindsight it looks like this is a is a is just a fun little ride you know to ride bitcoin from 200 to 20k
+
+[08:08] But for those of us that were there, we know it was hard. It was very difficult, right? Because you had to watch, you know, you would watch it go up to, you know, a certain level and then it would just crash 40% like over the next couple of days. So it's no, there's no free lunch in this. You know, it takes a lot of, you know, patience, discipline, staying resolute, right, in your goals. But again, you know, you can see that the first cycle.
+
+[08:34] We came down to between the purple and yellow regression lines. Okay, so that was our bottom there. The second cycle, we came to the yellow and orange. Okay, so we went down one. We went from this region down one. And then in this cycle, we made it down yet again, right? And we expect this. And even before this happened, I said there's a good chance we're going to come into this region just if this trend holds.
+
+[08:56] And I think that going into that region is a really good capitulation region, right? This capitulation was felt around the world more so than this one over here. There's nothing like waking up to seeing your portfolio down like 55 or 60%.
+
+[09:09] that will really just kind of wake you up in the morning, right? I mean, this is the gut wrench that can help fuel the bull market, okay? And for the people, and we said it all along, for the people waiting for us to return to that region, you're likely going to get left behind. You know, it's just a simple fact, right? You're likely going to get left behind. There's a chance that it works out, right? But is it worth not owning Bitcoin, right? Is it worth not owning any Bitcoin on the off chance that we return to that region? So it's all about managing your risk.
+
+[09:37] and just staying disciplined, right? It's about DCA-ing in the right times of the market. And I've said before, 2019, 2020, and the first half of 2021 are likely our accumulation years. And later on in 2022, 2023, you're probably going to be wanting to not be accumulating anymore for some reasons so you can avoid short-term capital gains because if you hold it for more than a year, your tax rate will be a lot less, right?
+
+[10:04] so looking at say you know maybe midway through 2021 into 2021 to really start scaling out for me personally i invest in a lot of markets and i want to get into markets like crypto when it's time to get into crypto and i want to get out when it's time to get out right this is the you know get out line is a nice way of putting it up up on this top region so we can look at our peaks right as we've done before
+
+## [10:23] Lengthening market cycles
+
+[10:26] and know that they come down approximately two log lines right two and a half two to two and a half log lines uh maybe going and i guess i drew the circles kind of big but you can see this one goes from the green to just below the yellow so it's dropping around two and a half log lines and then it's going down another two to two and a half log lines uh to the next peak so if we were to project out so first of all let's draw the arrow so you can see going from this you know around 30 bucks to around a thousand i think it was around eleven hundred dollars a little over eleven hundred
+
+[10:54] then going from 1100 from peak to peak to 20k and then continuing on out in this trend noticing that the cycles are lengthening not just measured from peak to peak but also measured from bottom to bottom which i've shown in many videos we can tell that they're likely lengthening
+
+[11:10] And also, if you just think about it, like the amount of volume it takes to move Bitcoin from the amount of volume that it would take to move Bitcoin from, say, 20K to 140K is just going to be absolutely enormous. Right. So it's going to take I feel like it's going to take a longer period of time to do it. I don't think it's just going to be a run up to 100K in 12 months or anything. I think it's going to be longer, which just to me, I mean, it's better. Right. I mean, it gives us longer to accumulate. It gives us better to really.
+
+[11:38] play the game that the market gives us right the dances between the coins the dances between bitcoin and ethereum the way that other coins interact with with how bitcoin is doing like link and cardano uh we've also spoken about like tezos on the channel uh we'll probably be speaking about a few more i know i know v chain is a popular one that people have been asking about
+
+[11:57] um so there will be more we talk about during the market cycle but you know just to give you an idea right this is where i i ultimately see bitcoin going over the next several years it's just business as usual now the way that we get there can look very different we could go into a speculative bubble this summer uh come back down to reality and then continue back on our merry way and remember
+
+[12:16] I don't think we're going to go back down to 3K. I really don't. It's possible we go back down to the 200-week moving average, which is currently over 6K. If we were to go down to it, it might be 7 or 8K by the time that were to happen. But there's a really good chance that we don't go back down, right? There's a good chance that we stay above and we just continue on up. And you can see during the last cycle, we stayed between the orange and yellow band for years. And now we're between the orange and yellow band. And even if we were to fall down,
+
+[12:45] and back to this band it's not necessarily the end of the world right we can see that these monotonically increase sometime in 2021 the bottom the blue band the bottom is going to be at 10k so you know this would just be business as usual as well so whether we you know stay within this band and continuously go up maybe we go up slower to 20k and then accelerate up to 100k
+
+[13:06] That's one thing, right? That would be nice. Maybe we see short-term bubbles along the way where we kind of go up. Maybe we go up to 14K, 18K, maybe even 20K, then come back down to 14K for a while, then go back up.
+
+## [13:19] Risk management and DCA
+
+[13:17] The name of the game, right? Business as usual, it's going to happen. We're going to see 30%, 40% retracements. If you see a 50% retracement and it goes below the 20-week moving average, this is when you might want to take a step back, right? This is when you might want to say, okay, well, hey, what's going on here? Let me see. Should I consolidate my positions? Oh, no, it's holding the support at the 20-week. Things are probably going to keep moving up.
+
+[13:40] so so this would be like you know potential scenario another potential scenario right as we we move sideways for a bit maybe we come back into this region and then go up but ultimately i think the i think the goal is ultimately the same right somewhere between a one to 200k bitcoin we recognize that it might not make it there maybe it makes it to 80k right and you might wonder well how do you how do you take advantage of a situation like this if you're planning on selling at 100k and it never makes it there well this is your mistake right don't set an absolute value
+
+## [14:17] Premium service benefits
+
+[14:06] right you know what i do is i dynamically dca in and out of the market based on risk levels which i talk about on the channel and is and is provided live for people on the premium list um so before i i'm going to jump into trading view here in a minute but before i do i want to remind you that if you want access to the premium list then please uh you know check out um
+
+[14:28] into the cryptoverse.com, right? So on this premium list, you get access to a whole lot of things. And I want to warn you, the prices are going to be going up sometime this month or next month. If you get in now, you're grandfathered in, right? You're going to be grandfathered in at the lower prices for however long, right? I mean, at least for the market cycle, for sure. A lot of people might decide after the market cycle that they have other priorities. But if you're looking for a way to navigate the market cycle,
+
+[14:55] and you want you know some mathematics say supporting what your what your approach is rather than your emotions then i would encourage you to sign up you get access to six different perks right so six different ones uh it's pretty much growing monthly in terms of what the perks are currently you get access to a telegram alerts channel which will tell you kind of like when like i'll post like really interesting graphs on there that i don't put on the youtube channel
+
+[15:21] I'll tell you about the risk levels of the coins, a lot of different things on that channel. You also get access to a Telegram private chat room. So you get access to a really high quality chat room with a lot of other people. So you can try to help bounce ideas off people. So this is another useful, it's a utility of being on the premium list. So those are two things.
+
+[15:42] The third thing is you get access to a Google Sheets risk dashboard, which is what I use to trade the crypto. I look at the risk levels based on historical information for different coins. You get access to a Google Sheets risk dashboard, right? Which provides you ways to look at dynamic DCA selling strategies so you can input different types of...
+
+[16:03] uh you can put in how much crypto you own it's all anonymous of course you don't even you could just make it up right you could say you own you know a hundred thousand bitcoin or something if you want and just see how the different strategies um
+
+[16:14] would play out, right? It's a projection. There's going to be some uncertainty involved, but you put in how much crypto and then what the projected peak of, say, Bitcoin or Ethereum is, what you think it is. And then it'll walk you through various selling strategies. And then you can see, okay, well, what's the difference? If I take a more aggressive approach, my potential ROI is higher, but I'm paying for it in units of risk. And if I want to maximize my ROI,
+
+[16:39] for a given risk level, how can I do that? And we also have premium videos that go over modern portfolio theory and how you can maximize the sharp ratio and develop a portfolio potentially on the efficient frontier rather than just kind of blindly throwing money at different coins that you think have a cool name, right? So you get access to, so those are four things. You also get access to a weekly premium video.
+
+[17:02] and a weekly premium report and i want to remind people one of the common questions i get is well hey ben you publish a video almost every single day
+
+[17:09] i can't even keep up with some of this content so why would i need access to the other videos well first of all the premium videos i even put more effort into those if you can imagine than the public videos second of all as we continue on in the market cycle there's going to be less and less public videos when the risk level of bitcoin is like 0.8 or 0.9 i'm not going to be advertising that to the world right so you know this is just something you have to consider in the future the public videos are going to scale back the premium videos are going to scale up
+
+[17:35] so this is one thing to consider and again the prices will be going up so if you want to get in early uh when with you know grandfathered into lower price then you can pay with fiat monthly or if you want to pay for six or 12 months you can do so with crypto um and you actually get a 15 discount if you pay for 12 months so a lot of people like that option because you know they know they're going to stay on it for at least a year so why not just get a discount i also do have
+
+[18:04] uh a patreon for those people who prefer to sign up on a website that maybe they've used before rather than my own website you can also sign up here it's just this first tier we'll get you access to all the same stuff right you'll get access to everything um it's just a matter of me you know maybe looking at it uh signing up on patreon rather than into the cryptoverse.com and i i did get some questions like about this other tier yeah there's another tier so if you're if you're wanting one-on-one correspondence like dedicated one-on-one correspondence and like chat rooms and stuff
+
+[18:33] or say like on Telegram and whatnot, then you can sign up for this one. I don't typically converse one-on-one with that many people. But if you really want access to the one-on-one, like you have a very specific situation and you just want some ideas of, you know, of like say your portfolio and whatnot, then you can always sign up for this tier. And I haven't advertised it before. There are a few people that if they want it and they don't want to sign up on Patreon, you can do it on the website too, right? It's just, you have to go to the, I'll put this in the link below too, or the description below. It's just VIP.
+
+[19:03] Basically, all that's going to get you extra is just dedicated one-on-one correspondence with me. So if that's something you want, then just sign up for that. If you don't need that and you're just happy corresponding with me in the private chat rooms, then you certainly don't need to sign up for it. Now, the last thing I want to do is I just want to look back at Bitcoin in TradingView. So we have our regression lines in here. You can see that we've recently moved up.
+
+## [19:22] Technical support analysis
+
+[19:33] If we put on the 20-week and 200-week moving averages, let me switch it over to a weekly time frame. So here's our weekly time frame. And you can see that we're still above the 20-week. And remember, we know that holding the 20-week as support is what we did during the last market cycle. So this is what we're looking for. And you can see it happened several times. And even though we did have some pretty nasty crashes, let's call them corrections.
+
+[20:02] percent, 40 percent, et cetera, they always went down to the 20 week. It was once the 20 week broke on the weekly time frame that then it held it as support or held it as resistance, right? And remember, once we broke the 20 week the first time, we did not hold it as support. We broke it the second time, did not hold it as support. Broke it a third time. Now, are we going to hold it as support? That's the question. I think there's a good chance that we will. You can see during the first market cycle, if we go all the way back,
+
+[20:32] The first time we broke through the 20-week, we held it as support. During the second market cycle, we broke through it here, did not hold it, and then we broke through it the second time. So the first one was one, the second one was two. Maybe the third one will be slightly poetic and say it's the third time that does kick off the bull market like we've been projecting. So if that were to happen, we're going to come back down to the 20-week at some point. Currently, the 20-week is at 94.61. So it's been moving up rather quickly.
+
+[21:00] um if we were to test it in a few weeks the price at that time could be 11 or 12 000 if bitcoin continues to go up in the short term so just keep this in mind um and so you know you might you might expect to see something like that right or maybe bitcoin goes into speculative bubble mode right comes up and then comes back down and tests it at 12 13k and then continues on up for you know for a long time and does something like that right this is this is what we're looking for
+
+[21:27] uh if only we get so lucky that it it comes back down to our fair value or even undervalued you know this this to me would be would be a huge opportunity right we know what bitcoin is capable of we know that there's a good chance it's going to trend up over the years especially with the current narrative of the economy and and printing money etc um so just keep all this in mind right keep all this in mind if you see it come down if you see a crash like that i would just consider it an opportunity you recognize how quickly things can change right
+
+[21:57] The price of Bitcoin reached $3,800 in March. And, you know, not even half a year later, it's already back up to 12K. So business as usual, right? It goes both ways, up and down. We know that Bitcoin goes up. We know that Bitcoin goes down. But we also know that Bitcoin mainly goes up. So I hope you guys enjoyed the content. Remember, if you want to sign up for the premium list, you can check it out at intothecryptoverse.com. You get access to those six different perks.
+
+## [22:15] Closing remarks
+
+[22:24] If you would prefer, you can sign up on Patreon and you get access to all the same perks. And then again, if you want that one-on-one correspondence, like in Telegram or occasional phone calls, then you can sign up for the VIP. I mean, it's always been listed on the Patreon site, but it's just there for the people who need it. If you need it for one or two months, then you can get the advice or get what you're looking for and move on.
+
+[22:51] uh but you know check it out check out the telegram channel at the very least we have a public telegram channel over over 5 300 people in it maybe even 5 400 now so if you're looking for a community to get involved in i think that would be a really a really good one to check out of course it's my it's my own community uh so thank you guys for tuning in if you haven't subscribed make sure you subscribe because you can at least get access to all the future videos you'll get if you click the bell icon you'll even get notified of the future videos so
+
+[23:21] know we'll be here through the market cycle i hope i hope to provide a a reasonable sound in a sea of complete nonsense and noise we look at things a little bit more rationally try to apply some data science quantitative finance rather than just saying oh every every coin is just going to go up a thousand x so thanks for tuning in make sure you subscribe i'll see you next time

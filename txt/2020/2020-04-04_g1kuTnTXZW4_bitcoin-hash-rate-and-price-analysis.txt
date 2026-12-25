@@ -1,0 +1,70 @@
+---
+video_id: g1kuTnTXZW4
+title: "Bitcoin: Hash rate and price analysis"
+date: 2020-04-04
+url: https://www.youtube.com/watch?v=g1kuTnTXZW4
+duration_s: 583
+words: 1870
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction"
+  - "00:46 Hash rate fundamentals"
+  - "02:46 Extrapolating future trends"
+  - "06:34 Price and hash rate relationship"
+  - "08:03 Conclusion and channel updates"
+---
+
+## [00:00] Introduction
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today we're going to be talking about Bitcoin. We're going to be going back to some of the fundamentals, which I haven't admittedly talked about in a little while. But I think it's important to go back to these every once in a while to get an idea of what the fundamentals of Bitcoin, what they're doing. And of course, we're going to overlay the price so that you can see what that is doing in relation to it.
+
+[00:27] so if you guys like the content please subscribe to the channel uh and also give it a like and also check out the the telegram channel here you can find the link to it in the description below if you'd like to discuss the charts and a quick shout out to coinmetrics.io because i this is where i got the data from so what we're looking at is we're looking at the hash rate in tera hashes per second um versus time and note that this is a logarithmic scale now
+
+## [00:46] Hash rate fundamentals
+
+[00:56] all right i don't explain this in every video but i want to go over this so a logarithmic scale just means that you know 10 to the 4 and then the next um if you go up it's hard to see but there's if you go up all these ticks here this is 10 to the 5 10 to the 6 10 to the 7 10 to the 8 so each of these right here is 10x okay so 10x 10x and so on and so forth so it's not a linear scale and one of the things that you notice is that as we move forward in time the hash rate
+
+[01:26] you know it's starting to level off is it it is not increasing at the same rate as it once was and if we overlay the price of bitcoin on the y-axis on the the secondary y-axis you can you can get an idea and appreciate um what the price of bitcoin was doing at the time so you can note that when the hash rate was increasing during this the first market cycle
+
+[01:49] it still was increasing after the peak, and it wasn't until the price really started moving down later on that the hash rate actually started decreasing. But it didn't really decrease that long, and it stabilized, and then ultimately started increasing again, going into the next bull market. And again, this time though, the hash rate continued increasing far past the peak, and ultimately leveled off many months later.
+
+[02:19] and and and didn't really decrease um like it did during the first cycle but it pretty much just leveled off for a while and then started gearing gearing back up into action during the third market cycle but one of the things you notice is that each time each cycle that we have we're we're not increasing by as much not only on the bitcoin pro side but on the hash rate side as well and note the bitcoin price is also on a logarithmic scale so if
+
+## [02:46] Extrapolating future trends
+
+[02:46] Let's extend this in both directions so that we can try to extrapolate a little bit later on. We know that extrapolating is dangerous, but it does not mean that we cannot use past trends to at least inform our decisions. It does not mean that things have to continue that way, but we can at least see what they were doing. So one of the things you can note is if we look at the orders of magnitude that the hash rate increased,
+
+[03:15] during this first cycle and i'm basically drawing it from the bottom to then where the bottom of the price was so which corresponds basically to the the bottom of the hash rate how many orders of magnitude was that and we could say that that was around 10 to the 7 maybe 10 to the 8 if you want to go all the way down to this level here and you can see it did get pretty close to it so it's 10 to the 7 10 to the 8 increases in order of magnitude um so that's pretty impressive
+
+[03:41] And it also happened in a very short time. So the slope is fairly steep. Now, if we were to draw the next cycle, so basically going from the bottom to the bottom of the next one, it only increased by about 10 to the 4. So about three orders of magnitude less increase from the first cycle. The next one is only about 10 to the third. So you can see that the amount the hash rate is increasing each market cycle, so each bull run,
+
+[04:10] is decreasing. And we would continue to expect to see this. It's going to get harder and harder to increase the hash rate in orders of magnitude as we really go up this curve. So if we were to continue this, this also, I think, supports the idea of lengthening cycles because we would expect the hash rate to increase, maybe one to two orders of magnitude. But we also know that we would expect the slow
+
+[04:40] to decrease so if the slope is decreasing um then in order to go up another one to two orders of magnitude then the only way we can do it is if we push it forward in time we draw it out further in time i drew this out to 2024 that was an arbitrary point um note however remember that the price tends to peak before the hash rate really levels off so it's kind of a it's it's more of a lagging indicator if you will but we might expect something like this
+
+[05:10] And I just drew on here a hypothetical hash rate that you might see over the coming years. So not only do I think that the price data for Bitcoin supports lengthening cycles, I also think the hash rate data supports it. Because we're going to continue to move up the curve for hash rate and continue to see it go up. But in order to do that, it's going to take more and more time. And so that's kind of more or less from a fundamental point of view, one way to think about it.
+
+[05:40] Here, I just drew from the bottom to the top, just so you guys can get an idea of where the slope, so that you can kind of get a better appreciation for the slope and how it's decreasing. And so we would expect the next one, if we were to draw, say, from this bottom out further,
+
+[05:59] we would expect it continued to decrease as well. So I think this is pretty basic. Let me know if you have any questions in the comments below about the slopes decreasing or the orders of magnitude decreasing. Sometimes in my head, I think it sounds simple enough, but when you've looked at it for a long time, it's easy to miss things that are, or it's easy to forget to explain things that would seem obvious to me, but then, you know, it's,
+
+## [06:34] Price and hash rate relationship
+
+[06:29] Clearly not obvious if I if I didn't if I wasn't working with the data frequently So the last thing we're going to look at here is the price of Bitcoin versus the hash rate with a color-coded time dimension. So 09 refers to 2009 19 refers to 2019. So, you know, the first cycle was from, you know, this point to
+
+[06:53] this point over here and you can see that it covered many orders of magnitude not only in hash rate but also in price the second market cycle didn't go for as far up as we already saw on the hash rate or price and then the third market cycle did the same thing or it continued that trend of decreasing not only in the orders of magnitude of hash rate it goes up
+
+[07:11] but also in the orders of magnitude in Bitcoin price that goes up. So if we were to just draw some imaginary lines, which everyone loves, we can see that these are more or less converging. And we would expect the next cycle to go up in hash rate, but it'll take it a lot longer. And also we would expect the price to go up, but not nearly as much as it has in the past. And we can also see that...
+
+[07:36] being um leveled off by this this line here so we might expect something like this where um you know the cycles continue to while the time is lengthening if you were just looking at the price and the hash rate it would seem to be getting um you know those would be diminishing in a sense so time's getting longer to see the price go up not as high as it did last time and for the hash rate to not increase as much as it did the time before
+
+## [08:03] Conclusion and channel updates
+
+[08:04] So I hope you guys enjoyed the video, trying to look at some of the fundamental stuff. I did get a comment yesterday on the video asking for more fundamental analysis. So here you go. Again, if you guys like the content, subscribe to the channel, give it a like. Check out the Telegram channel here. We have 2,300 people in the channel. So if you want to join that, I post some of these graphs in there. So if you want to join and talk about it with other people, then feel free. And then finally, if you guys like the content and want to support the channel,
+
+[08:31] uh want to see what other content i produce i do have a premium content i do have premium content that i offer and you can pay in fiat or crypto just check out the description below um and we have a private telegram channel and i post risk updates for various coins and and instead where you know a lot of people have been following me for a while and i've talked about uh putting out reports every month
+
+[08:54] But after polling my supporters, you know, they'd prefer weekly newsletters. So instead of having one report every month, it's like 20 pages, single spaced, that most people don't have the time to read. I'm going to be putting out a weekly newsletter probably every Sunday night. I'm not sure if I'm going to be able to do it by this Sunday.
+
+[09:15] just because I'm just now changing it. But it's going to probably come out every Sunday night. And it's just going to be a few pages updating some of the charts, looking at some different types of analysis, and kind of giving my thoughts on the market. So if you guys want to check that out, again, check out the description below. And if not, if you're just here for the free content, that's fine. Just subscribe to the channel and check out Telegram. So that'll wrap it up for this video. I will talk to you guys next time. Bye.

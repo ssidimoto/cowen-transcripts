@@ -1,0 +1,116 @@
+---
+video_id: 7PkebMU_2mg
+title: "Designing the perfect cryptocurrency portfolio: Bitcoin and the Efficient Frontier"
+date: 2020-06-27
+url: https://www.youtube.com/watch?v=7PkebMU_2mg
+duration_s: 1307
+words: 4159
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today we're going to talk about portfolio management. Have you ever wondered if you could design a portfolio within the cryptocurrency asset class that meets your own risk-reward goals? Would you rather have a more useful method and battle-tested method rather than just posting your portfolio somewhere and asking people to rate it? Well, please subscribe to the channel because in this video, we're going to be going over...
+
+[00:27] risk management with cryptocurrency and how you can maximize the weightings of your portfolio to to maximize the sharp ratio which is used in traditional finance so go ahead and subscribe to the channel check out the telegram channel in the description below and also if you want to check out the premium list you can also find that in the description below as well so the question is how can you design an optimal portfolio based on your risk tolerance so the first thing we're going to do
+
+[00:54] is we're going to just look at four coins in this video. And we're going to make future videos over the course of the next several weeks, looking at different portfolio types, further expanding upon this. But what we're plotting here is we're plotting the expected return of the portfolio versus the volatility. And a lot of times people measure risk in terms of volatility. So the expected return, you can think of these as percentages, by the way. So 0.8 would be 80%.
+
+[01:23] a volatility of one would be 100 volatility so what we're going to do is we're just going to look at four coins and i just i picked these because they've been around for a little while you know they have a lot of history bitcoin ethereum xrp and litecoin and the idea is that we're going to run a lot of simulations testing different portfolio weights okay this is i i think this is really interesting so so please just uh bear with me here for a minute
+
+[01:50] If you're not familiar with the sharp ratio, then I'll link the video down below. You should go watch that first so you have a better understanding of what we're going to talk about here. The points are going to be color-coded based on the sharp ratio. The higher the sharp ratio, the better your risk-adjusted returns. So you want the sharp ratio to be high, as high as possible. The reason why you see a single yellow data point is because on each...
+
+[02:15] graph, I'm going to highlight the best sharp ratio in yellow. So this would be the portfolio out of all the ones that were tested that maximize your risk-adjusted returns. So let's go ahead and jump in. So by running one portfolio, it was just a completely random weight that it chose. These are the weights that it chose, and this is where it popped up on the expected return versus volatility. Now, before we go through, as we increase the number of portfolios that we're looking at by orders of magnitude,
+
+[02:44] okay can you guess as to as to what this graph is going to look like i mean obviously you can fast forward through the video and and see it but just take a minute to think about okay well what would this graph look like if we started to to fill everything in do you do you think that the you know the portfolios are going to be weighted over here you know up in this region what do you think the distribution looks like so maybe just pause the video try to think about it and then you can see if you're right
+
+[03:09] So let's run 10 portfolios. Okay, so if we were to run 10 portfolios based on these four coins, then the maximum Sharpe ratio, which again is your risk-adjusted returns, would be this data point here. And this would correspond to a volatility of around 75% and an expected return, annual return, under 80%. Now, we're going to get into exactly what that means. It doesn't necessarily mean you can expect an 80% return.
+
+[03:37] at the end of the video we're going to talk about how you can interpret this data and you can see the weights change because in the first in the first slide we just had one weight it was just completely random in the next slide we're looking at 10 portfolios so we have 10 portfolios to choose from and it turns out that this portfolio with 26 bitcoin 43 ethereum 10 xrp and 20 litecoin would have optimized your risk adjusted returns one caveat
+
+[04:06] to the methodology I'm using right now is in the expected returns. So the expected returns are based off historical data, historical returns for these four assets since 2015. So obviously this is one caveat. Ideally speaking, you would use projected returns, and this is what the secret sauce is in a lot of investment banks, what people get paid the big money to figure out. So we're gonna be talking about projected returns as well. But for this video, just to get you guys, you know,
+
+[04:35] acclimated to to this type of content we're going to be talking about expected returns and it's basing it on historical data and then the volatility which is just based on the volatility of that portfolio now let's make it a little bit interesting let's amp it up to a hundred portfolios so here we have a hundred portfolios and you can see the weights have shifted again
+
+[04:55] When you have 100 portfolios to choose from, it happened to be that this data point maximized your risk adjusted return. So, you know, maybe it doesn't necessarily mean that your expected return is as high as it could be. But in terms of per unit risk that you're taking on.
+
+[05:11] it's you know it's doing fairly well in this situation you would have had around 48 bitcoin 44 ethereum and then you can see that these other two coins are are lowering their overall contribution now some of you are probably wondering well you know why why would there be any contributions from say you know a coin like xrp or litecoin when clearly it seems to be that you know bitcoin and ethereum especially as of recently are performing much better the reason is because
+
+[05:38] If you only had Bitcoin and Ethereum in your portfolio, one way you can reduce your risk is to get more exposure to the broader market. And if you can add an asset to your portfolio that has a low covariance, that minimizes the covariance between, say, that asset and the assets that you already have, then this can reduce the overall volatility of your portfolio. And if you can reduce that, well, then you're reducing your risk. By reducing the denominator,
+
+[06:07] then you're you're dividing by a smaller number therefore it increases the sharp ratio so diversification is key this is why you know if theoretically speaking an index fund in you know in traditional finance an index fund is is is a really good um you know this is not financial advice but an index fund is is typically a good investment because you're you're gaining exposure to the market while reducing your volatility
+
+[06:32] Okay, so let's make it a little bit more interesting. Let's look at 1,000 portfolios. So we're starting to really amp it up here, kind of getting an idea of what the shape of this is going to look like. So you can see that the data point, the Sharpe ratio, is maximized here. Now, this one corresponds to a higher weight of Bitcoin. This one corresponds to 68% Bitcoin, 27% Ethereum, and then you can see XRP and Litecoin are only about 2% each.
+
+[07:00] Now, if we were to really start moving 10,000 portfolios, we looked at 10,000 portfolios, 10,000 different weightings to these portfolios. You can see that, well, in this case, Bitcoin was around 48% and Ethereum was around 52, with XRP and Litecoin making up a fairly small percentage. Now, if we continue on and we really ramp this up.
+
+[07:22] uh continuously we go to a hundred thousand portfolios you can see this is flipped but this is where it starts to really converge and you and you want to see some type of convergence in these values otherwise you just you know as long as you keep increasing it and you're finding different you know drastically different weights then it means there's still likely a portfolio out there that would continue to maximize the shark ratio and you just haven't found it yet
+
+[07:44] um but you'll notice in the next so this one and then the next two we're really starting to hone in on on what the the best portfolio based on historical returns would be and you can see now we're at around 55 bitcoin and 44 ethereum if we go to 200 000 so we're going from 100 000 to 200 000 56 57 and 42 so we went from 55 and 44 to 57 and 42 and then if we go to a million portfolios
+
+[08:14] you can see that this barely changes we went from 56.8 bitcoin to 56.9 ethereum went from 42.3 to 42.4 for the astute observers you may notice that these numbers don't always add up to 100 exactly it's just because i rounded these were the only four coins i used in this optimization um so what does this mean so i really need to understand it because if you don't understand it then it can't be useful to you so if your expected return
+
+[08:42] is on is on um over here and you have your volatility right then again you want to maximize the sharp ratio and in this situation you can see that a lot of times the sharp ratio is maximized around this point here now some of you may notice that there's a nice curvature here okay this is known as the efficient frontier the efficient frontier is for a for a certain volatility or a certain risk level
+
+[09:09] how can you maximize your expected return for that risk level? And there exists a point on this efficient frontier for each risk level. So essentially what you're doing is if you go to any volatility, whether it be 80% or 70% or 100%, if you maximize the Sharpe ratio at that volatility, then it would identically exist on the efficient frontier. Now, the reason the efficient frontier is important is because maybe
+
+[09:38] you you want to to chew off a little bit more risk than what the sharp ratio would you know for in terms of say your risk adjusted returns this would be the best portfolio based on historical returns um but what if what if you wanted to say increase your your risk and you were okay with um some of the move to the downside if it were to happen well you could go up to a volatility of 100 so you're increasing your risk
+
+[10:03] and then you could come up here and you would see that this portfolio up here would then maximize your expected return so your expected return might be over a hundred percent um but your risk on that is higher so remember there's no such thing as a sure thing it's all probability so what does it mean well it does it doesn't mean that we necessarily have to see an 80 return if we were to you know choose a portfolio right here obviously we know that we we can't guarantee that you're going to see an 80 return
+
+[10:30] But if you think about just the statistics of it, if the volatility is 70% and the expected return is, say, 80%, which is basically where this maximizing the Sharpe ratio on the million portfolio case came. So right here, if this is your volatility and this is your expected return, then your annual return would be projected to be between 10% and 150%.
+
+[10:58] with a 68 confidence level now some of you might think oh well that this is insane this is this percentage is is so you know far off that how can you how is this useful well i mean this is what a lot of people use in traditional finance i mean again the secret sauce in terms of your expected return can make a huge difference but in in an asset class like like cryptocurrency anyone telling you you know otherwise
+
+[11:22] you know, they're just making stuff up. I mean, no one knows where Bitcoin is going to be next year. No one knows where Ethereum is going to be. But based on the statistics, we can say, well, with a 68% confidence interval, which is one standard deviation, your annual return will be between 10% and 150% if you chose these portfolio weightings. Now, one of the caveats, again, remember,
+
+[11:45] uh you know one of the shortcomings to to what i'm showing you right now is again the expected return is just being based off of historical returns okay which you could argue this this isn't really necessarily the best way to go about it because we've shown that the cryptocurrency market is going to experience reduced volatility over time we already know that but currently it's not taking you know it's not taking that into account it still thinks that something like 2017 could still happen again
+
+[12:15] and because of that you know it might lead you to choose weights that are not necessarily optimal and it's a good thing right you know if you think about well how can we get our projected returns well the first year of this youtube channel was spent talking about various models for predictions for the next bull market um seeing a peak probably because we think about lengthening cycles out in say 2023 plus or minus say six or eight months or so
+
+[12:39] Well, we've developed this methodology, especially using logarithmic regression and looking at the percent difference between the price and the primary regression line or the fair value regression line. We can use that to maybe feed into our projected returns to then look at the volatility of that and then maximize that. And this...
+
+[12:57] could be more useful than just saying taking our our previous expected returns um or our previous returns and then projecting them to our future expected returns we might be more useful to identify what the data says um where we've been and maybe use that to project where we're headed rather than just using historical data especially since we know how volatile the cryptocurrency asset class can be um so
+
+[13:21] I hope this has been useful. We've been talking about getting into modern portfolio theory for a while now. Again, if you don't understand the Sharpe ratio, I would recommend you go watch the video. I made a video on the Sharpe ratio. In this video, you may notice some differences between maximizing it at around a value of 1.2 versus...
+
+[13:43] what we showed in the last video, where the Sharpe ratio of Bitcoin over its entire history is around 3.5. By the way, a value over 3 is considered excellent. If you look at all of Bitcoin's history, the Sharpe ratio is around 3.5, and this is annualized. The issue is that it's including data from 2011, 2012, 2013, 2014, and so on. So here, we're just using data from 2015.
+
+[14:09] um the reason well there's more than one reason i mean one of the reasons is because some of these coins just haven't been around i mean these coins have not been around as long as bitcoin so we can't use you know prior returns from 2011 for ethereum when ethereum wasn't even around until 2015. another reason is because i think it's important to say start in 2015 because this was you know this was the beginning i would say of the of the last market cycle and use that information to say project out the next market cycle
+
+[14:36] so this is why we started in 2015 at least for as a more pragmatic way to show um the efficient frontier in this video so
+
+[14:45] let me know what you guys think about it in the comments below i'm curious to know have you guys heard of the efficient frontier before if you're i'm sure if you're in traditional finance um you know if you're if you're like a statistician you're maybe you're an economist you've probably heard of this before are you excited to see it apply to cryptocurrency are you excited for the channel to show you know how we can how we can use this tool to come up with a portfolio that matches you know different risk
+
+[15:13] um tolerances that different people may have so you know one of the things i want to do is you know we're going to talk about you know different uh you know different arrangements of portfolios let me know in the comments below if there's a if there's a certain portfolio you would like to see if you know if there's one that i see that's like upvoted more than the others or i see that it's it's been suggested several times maybe i'll look into that portfolio for a future video
+
+[15:39] so let me know what you guys let me know what you guys want to see and this one i just chose you know these four coins um you know just because they're they're pretty high up there and they've been around for for a while and they're pretty high up there in terms of market cap i mean bitcoin and ethereum are one two xrp is three if you're not including say like a stable coin and then litecoin obviously it's dropping down the ranks but i mean these coins have been around for a while so this is why i chose them uh it does not mean
+
+[16:03] I think you should invest in any of them. It's just a thought exercise. So let me know what you guys think about the Efficient Frontier. If you want more access to this type of information, I have a whole lot of premium content. So check that out at my website, intothecryptoverse.com. We look at all sorts of stuff related to cryptocurrency and other asset classes. You get access to a premium video every single week.
+
+[16:28] a premium newsletter every week, and also a risk dashboard where you can identify risk levels of coins that you can use to dollar cost average in and out of the market. Note that the risk levels that I'm referring to now are different than the risk levels here, which are associated with the volatility. Okay, so note that difference. So if you want to join my premium list, check out my website at intothecryptoverse.com, and I'll see you in your inbox. I'll send you an email the minute you sign up.
+
+[16:56] And let me know, let me know again in the comments below what you guys want to see here, because we have a whole lot we can explore. Obviously, there's a lot of different types of asset classes we can explore besides cryptocurrency. Maybe we can even mix asset classes. But I mean, to be completely honest, looking at things like the Sharpe ratio, it's better to do, you know, intra asset class rather than going like, say, inter asset class to various ones just because of some nuances that we'll talk about later. But one of the things.
+
+[17:26] that i've talked about on this channel that we're going to do for this year is we're going to break things down by sectors within the cryptocurrency asset class so we're going to for instance look at you know decentralized finance and investments in decentralized finance like tokens that you could purchase you know within the decentralized finance world we're also going to look at say like peer-to-peer currencies or privacy coins various sectors
+
+[17:50] within the cryptocurrency asset class and then we're going to try to apply this methodology to them so that then you know if you think about your cryptocurrency portfolio as a whole you have it broken up into into various chunks you have you know your privacy coins your your your d5 sector your store value you know your bitcoin which is like the index that you want to you at least want to follow that um your peer-to-peer currencies
+
+[18:13] you know, supply chain, gaming applications, all these different sectors we're going to talk about and we're going to be looking at how you can design that portfolio and maybe you can use that to say, oh, well, I didn't realize that by adding this specific coin over here that it actually reduces my risk and then my expected return is the same or higher. So this is one of the nice things about using this tool is it can help point out
+
+[18:40] assets that you may have otherwise never considered as something that you would want and again the reason why including you know diversifying is important is because it reduces your your volatility your overall exposure to you know say a single a single coin um if you think about it a lot of you know there's you have two different risks associated with any asset
+
+[19:02] you you know you have your your market risk which you know within crypto obviously a lot of coins kind of ebb and flow with the market as a whole so we know that bitcoin is the market mover and then you also have your idiosyncratic risk which is is is crypto specific so if you think about it in terms of stocks like you know if you if you go buy if you go buy say uh 10 different stocks and then you decide okay i'm gonna go buy apple
+
+[19:26] Well, obviously, Apple will ebb and flow with the markets. I mean, with everything going on, we saw the markets drop and then they've rebounded. So the market as a whole is moving together. But then there's also the idiosyncratic risk that is applied to, say, your specific stock that you're invested in. So, for instance, let's relate it back to crypto. I mean, imagine you purchase a...
+
+[19:51] you know a defi you know something within within decentralized finance and you you think it's going to go up well obviously it's going to be subject to the market risk okay but
+
+[20:01] in addition to being subject to the market risk there's also the risk of that very specific asset because what if you know what if someone finds a vulnerability in the contract then it could start to move outside of what the market is doing so you have two different two different risks there we'll talk about that um the reason and what you know i'm going to make a specific video on a lot of these different topics because there's really a lot to unpack but the reason why diversifying is important is because if you think about it if
+
+[20:26] if you buy one stock then the return you know your your projected return is obviously going to be um you know maybe the market the market return plus or minus like a sigma and that sigma is more or less just noise when you're talking about say like an entire asset class if you just pick say one or two then obviously that sigma could be very important with respect to the market but if you pick say you know 10 or 15 then the sigma on it
+
+[20:52] um you know it just basically cancels out with all the other sigmas that are you know just noise either up or down this is why in traditional finance index funds are really a good way to go because it reduces your you know that that risk of the market the idiosyncratic risk so let me know what you guys think about the video in the comments below
+
+[21:11] again please subscribe to the youtube channel if you want to see more of this information in the future we're going to really be exploring exploring this space and how we can use it to our advantage within cryptocurrency and other asset classes so please subscribe check out the telegram channel and again check out the premium list if you want to get access to premium content as well as even
+
+[21:35] premium content associated with developing the efficient frontier, the sharp ratio, you know, your expected return versus volatility. So thank you guys for tuning in. I hope you guys enjoyed it. I'll see you next time. Bye.

@@ -1,0 +1,109 @@
+---
+video_id: JrJyvyWU5t8
+title: "Bitcoin Logarithmic Regression"
+date: 2020-10-30
+url: https://www.youtube.com/watch?v=JrJyvyWU5t8
+duration_s: 895
+words: 2848
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to BTC trends"
+  - "00:51 Market cycles and support"
+  - "02:28 Regression curve mechanics"
+  - "03:53 Accumulation and cycles"
+  - "06:18 Peak to peak analysis"
+  - "07:59 Future price projections"
+  - "10:15 Investing versus gambling"
+  - "12:49 Conclusion and channel info"
+---
+
+## [00:00] Introduction to BTC trends
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and we're just going to be looking at the logarithmic regression curves of the price of bitcoin so if you guys like the content please subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find the link to in the description below let's go ahead and jump in so
+
+[00:22] We've spoken about these curves maybe once every month or two, the regression bands that we have. And I like to just do an update so that we're here every step of the way, right? We don't just want to like not look at these for two years and then just come in, you know.
+
+[00:38] uh two months after the peak and say oh yeah like it makes sense no we want to follow it every step of the way so that you know the viewers of this channel can can hopefully benefit from it so again this is not financial advice but we're just going to go ahead and dive in from here so these regression curves you can see are are meant to be an illustration for general regimes of of the price of bitcoin where it tends to find support
+
+## [00:51] Market cycles and support
+
+[01:02] looking at trends in terms of how the peaks are with respect to the regression lines for instance we've noticed before these general periods of re-accumulation for the price of bitcoin right and you can see the one that we're currently in during the first cycle the price of bitcoin found support on the yellow regression line during the second cycle the price of bitcoin found support on the orange logarithmic regression line
+
+[01:29] and so far it has found support on the orange one again it doesn't mean we're going to go down to the blue one we speculated back over here that we might go into this regime if history is any indication and we actually did go into that regime if you look back in march this capitulation in march of 2020 took us into the regime between the final two regression curves so the reason why this is important and i've said this before is
+
+[01:56] the the capitulation of march 2020 in my mind was more significant than the one we saw in the last quarter of 2018 and and the reason being as well as you know the one in 2020 i think was not seen by most not expected by most i think looking for corrections was always a possibility but waking up and seeing bitcoin 60 down
+
+## [02:28] Regression curve mechanics
+
+[02:18] is certainly going to turn a lot of stomachs and and so that capitulation in my mind was actually more meaningful than the one back from 2018 because the logarithmic regression lines increased monotonically to to stay within a given band the price of bitcoin has to be consistently and methodically moving upwards
+
+[02:40] even though the price of bitcoin hit 3100 back in 2018 the capitulation in 2020 took us to a lower regression band just because you can see that these logarithmic regression prices or the logarithmic regression curves are monotonically increasing so the price of bitcoin always has that pressure to continue moving up otherwise it's going to continue to get knocked down into lower and lower regression bands so there is that aspect to the price of bitcoin and realizing that
+
+[03:08] it is increasing logarithmic regression by the way just means that you know the faster growth happens earlier on and as you go through time we essentially are leveling off one common question is well you're already plotting it on a logarithmic scale so is this really you know how are you calling it a logarithmic growth
+
+[03:28] All we're doing, by the way, we have the regression equation. We have 10, and we're raising it to that power of that regression equation. So that's how you conquer that issue if you're finding the own issue in your own fitting strategy, right? You have to put in 10, raise it to the power of the regression equation, and then you can get curves that look like these. So as we said,
+
+## [03:53] Accumulation and cycles
+
+[03:54] During the first cycle, we had this accumulation phase, a general area of support. Second cycle, this one. Third cycle, this one. You can see we have come below it some, but in general, I think this is where we will slowly, you know, be between. And right now, if you look at the last cycle, we were between the orange and yellow band since, you know, the beginning of 2015 to the beginning of 2017. During this year,
+
+[04:21] or this market cycle, I've often said that 2019, 2020, and at least part of 2021, if not all of it, but at least part of it, will be the accumulation phase for Bitcoin. Now, with that said, you can still have short-term speculative bubbles. We had one in 2019. It's possible we see more speculative bubbles in the short term.
+
+[04:44] You know, if the market cycle is going to take more years, as we anticipate on this channel, that it makes sense that there's going to be some periods of lower volatility for Bitcoin and some periods of higher volatility. And during these periods of higher volatility, you know, there's going to be, of course, people that think we're going to go to $100,000 immediately. But you just need to recognize that it will take longer. It has to take longer to get to $100,000 than it, you know, than...
+
+[05:11] orders of magnitude in the past because it's going to take a lot more volume now i understand institutional money um the idea of that coming in i still contend it's going to take longer than another year a lot of a lot of uh a lot of people think right that we're going to peak next year at 100k i think it will take longer again if it if it happens next year great we'll be ready for it it just means we get we get rich quicker who cares right however
+
+[05:34] you need to be ready for the possibility that the peak will not be in in the in the last quarter of 2021 and if it's not it doesn't mean that bitcoin is is um you know completely dead or anything like that it just means it's continuing on the same cycle it's always been on lengthening cycles and and so this is this is my general idea here and and so we're essentially looking for bitcoin to track continuously and methodically moving up over the next several quarters
+
+[06:03] Okay, there's going to be some bad months, there'll be some good months. We've always said Bitcoin goes up and Bitcoin goes down, but it mainly goes up. And it's the fact that it mainly goes up, which is why we're here. And the fact that it mainly goes up quickly when it does sometimes go up parabolaically. So one of the things we can look at are the peaks and recognize that each peak is kind of dropping down regression bands, approximately two and a half regression bands from peak to peak.
+
+## [06:18] Peak to peak analysis
+
+[06:28] we can look at the bottoms and and recognize that you know they also seem to be uh somewhat dropping down and and let me give you an example so the first one the first one after the major blow off up here was the the final capitulation found support around the purple regression band now we ultimately dropped down a lower regression band
+
+[06:53] but the price was higher, and again, it's because the regression bands monotonically increase. The second cycle, the lowest price of Bitcoin was actually all the way over here, beginning of 2015, and that found support at the yellow regression band, and then we moved sideways into the orange one, okay? And then, this one, so far, the orange regression band was where we found support.
+
+[07:19] at the bottom so if you look at where the price of bitcoin found support at the bottom it is it has dropped down a regression band okay so this one in 2011 it was the purple one approximately in 2015 it was the yellow one and then in 2018 it was the orange one and in each one after we found support at that regression band we ended up moving sideways at some point into the following into one regression band lower so
+
+## [07:59] Future price projections
+
+[07:46] it corresponded to moving into the purple and yellow regime this one came to the yellow and orange and then this would be the yellow or the orange and blue and you can see we did at least already visit that at one point this market cycle so now if we connect these dots and project out and with the idea of linkedin cycles um generally speaking you know i think we're going to have a peak sometime and i've said this many times
+
+[08:12] sometime between the fourth quarter of 2022 and the second quarter of 2024 some of you might think that's a cop-out right like i'll just pick a pick up a specific time this is not the point right the point is not to to pick a very specific time and say it has to happen then because no one really knows when it's going to happen i think the most likely time is 2023 but if you know if that's off by a few months or so so be it
+
+[08:37] We cannot know exactly when it will happen. We just need to be ready for it when it does. And if we were to continue dropping down, you know, two and a half log lines, it would put us peaking somewhere between the purple and green one. And so this would mean, depending on exactly when it happens, you know, somewhere between $100,000 to $200,000 per Bitcoin.
+
+[08:58] And then subsequently, we would then go into a bear market and probably bottom out maybe between $30,000 to $50,000, maybe like $40,000 or so. The reason I say that is because the price of Bitcoin has always been at our fair value logarithmic regression curve at the halving. And so the halving in 2024 would put the fair value, I think at approximately $40,000. So I think there's a good chance that...
+
+[09:23] um you know we'll at least be between you know around that level within a few percentage points you have to remember that if we're at 45 or 50 000 that might sound like a huge difference but at that point it's it's not as big of a difference as you know a ten thousand dollar increase now just because it's all based on on percentages and and so we have to remember you have to we have to remember that at the end of the day
+
+[09:46] even if there is a bull market there likely will be a a subsequent bear market and so if you know one potential peak could look like this where we continue to track the current regression band for you know another year or so and then we go parabolic and we move up progression bands another idea
+
+## [10:15] Investing versus gambling
+
+[10:04] would be you know maybe maybe we have um some some short-term bubbles in here and we and we peak up higher and then come back down and still we're on on track now this is the curve that shows you the regression fit just to the the non-bubble data and then the peaks and you can see how they are converging we understand that the price of bitcoin the volatility is is reducing over time and it's because of this reduction in volatility that we're also experiencing
+
+[10:33] um diminishing returns each cycle it doesn't mean you can't make a lot of money it just means that you need to be cognizant of the fact that this likely does exist and and the people that are trying to tell you that bitcoin will go to 500 000 to a million dollars this market cycle
+
+[10:47] are most likely not going to be correct because it's just it's it's too far extended from our current trend it's not impossible right nothing's impossible of course but the idea that it has to go there is what will get a lot of people in trouble the same thing that happened in 2017 a lot of you know a lot of people kept saying oh it's going to keep going higher if you bought it if you bought bitcoin at 20k then you probably were expecting it to go higher or 19.5 wherever it was so
+
+[11:15] bear in mind that there will come a time most likely where we will enter into this space up here and a lot of people are going to look back and say i wish i bought more bitcoin in this regime and and the response is going to be like well you had years to do it you legitimately had years to do it just like you had years back in 2015 2016 and even early 2017 we're going to look back and say well at the very end of 2018
+
+[11:41] half of 2019 we had a bubble out of it 2020 probably at least part of 2021 we will be within this regression band so you would have had years to accumulate for it so when you're if if you find your friends you know coming up here and buying bitcoin at this point and saying ah you're so lucky for buying it down here you're not lucky you just made a an investment based on on the data it was a calculated risk and it paid off there's luck has literally nothing to do with it
+
+[12:09] um and so if if what i would say though is if they're investing up here and they're able to see a decent roi that would be luck because that's just a gamble like you know investing down here in my opinion is an investment investing up here is a gamble because yeah in the short term you might be able to squeeze a little bit more out of it out of out of the price of bitcoin but you recognize that it's such a short-term speculative play that you could i mean going to the casino could also accomplish the same effect
+
+## [12:49] Conclusion and channel info
+
+[12:38] So this is the point. Investing versus just getting into that point where you're just throwing money into the wind and hoping it sticks somewhere. So if we look at a potential path here, one path would be to continue to slowly move up within the regression band and then to peak later. Another one would be to have short-term bubbles that we can always have. And during an extended market cycle, it's not unlikely to have them. We had this one in 2019.
+
+[13:07] where we peaked at $14K. You could argue that this market cycle had an intermediate one as well, just over $100 to $200 before it continued on up. This one, we had one at $14K. It's possible we have more. But ultimately speaking, I think the one that we're looking for to get us to $100K is still a few years off.
+
+[13:29] So if we overlay the regression bands with all of them, you know, our one, the non-double data, the one fit to peaks, and the other ones, you can see how they differ and is the reason why we're dropping down regression bands each time because, I mean, you can see the rate of change here, the slope, it is decreasing, right? I mean, this one is angled more upwards, this one is not, and so we are dropping down these regression bands.
+
+[13:54] let me know what you guys think like do you guys like the videos on the regression of bitcoin let me know what you guys think in the comments below remember we do have the premium list at into the cryptoverse.com you can check that out if you do check it out remember you will get access to premium reports premium videos a private telegram alerts channel a private telegram chat room a risk dashboard which is what i use to trade also trying to identify bubbles as well short term and long and macro bubbles
+
+[14:24] and also a dynamic dca strategy dashboard which will help try to help you understand how you know what risk tolerance you are okay with so you can pay with crypto and get a discount of up to 15 for paying for 12 months so check it out make sure you subscribe to the channel if you guys like the content give the video a thumbs up also check out the telegram channel in the description below help me get to 50 000 subscribers trying to get there by the end of the year thank you for tuning in and i will see you next time
+
+[14:54] Bye.

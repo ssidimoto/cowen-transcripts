@@ -1,0 +1,117 @@
+---
+video_id: 9Ek6mprvO7k
+title: "Chainlink price prediction using logarithmic regression"
+date: 2020-04-23
+url: https://www.youtube.com/watch?v=9Ek6mprvO7k
+duration_s: 1101
+words: 3249
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Analyzing Link performance"
+  - "01:26 Logarithmic regression model"
+  - "05:40 Bitcoin trend impact"
+  - "07:28 Cryptocurrency market cycle"
+  - "12:33 Future price projections"
+  - "17:13 Conclusion and resources"
+---
+
+## [00:00] Analyzing Link performance
+
+[00:01] hey everyone and thanks for jumping back into the cryptoverse today we're going to be talking about link we're going to be looking at the logarithmic regression of link prices so if you guys like this content please subscribe to the channel turn your notifications on by clicking the bell icon and check out the telegram channel which you can see in the bottom right hand corner as well as in the description below we have a growing community of around 2600 people and you can stay up to date with all the charts that i'm making and the videos that i'm publishing so
+
+[00:28] I got a lot of requests to make this video because I've published logarithmic regression for other coins like Bitcoin and Ether, and naturally a lot of people were hoping I would make something on Chainlink considering its performance in the bear market. It's outperformed Bitcoin by about 10x during this bear market. So I want to go ahead and jump in, but I also want to talk about the fact that
+
+[00:57] you know the way that i normally make these videos is i look at a lower you know support line um and i wasn't really able to because there's not very much data it's really hard to know exactly where i can i can find this region you know do you do you assume that you know this is the this is the support is this region the support there's just not enough data and when you when i try to do stuff without
+
+## [01:26] Logarithmic regression model
+
+[01:21] you know, with very little data, then I end up making lines that are probably not going to be correct. So instead, I decided to do something a little bit different that I had done for the total cryptocurrency market cap analysis that I've done before. And that is...
+
+[01:36] look at a like what i would say fair valuation of of link um now this is not financial advice this is just you know me trying to come up with some type of measure of the of the price of link based on historical data um that would be useful to you guys so um this is what i came up with and you know basically it's looking it's minimizing the the sum of the logarithmic
+
+[02:03] difference between the price and the regression line. So it's just minimizing that sum. Is that the perfect method to do it? You know, it's up for debate. You know, there's plenty of different ways you could do it. But what I found was ultimately, you know, out of the four different ways I found to try to come up with something that I thought was useful, they basically all looked like this line.
+
+[02:25] And so we're just going to we're going to use this line as our as our base point. But of course, we're going to add some level of tolerance to this price just to say, OK, if it's in this region, maybe we would consider this quote unquote fair value based on historical performances of link. You know, here in the in the bull market, you can see it, you know, it popped up pretty high above one dollar and then came back down to this regression line.
+
+[02:53] and then went to the under value region. So I would say, you know, this region up here is over value, this is under value, and then this is, say, the fair value, okay? This is just one outline, one way to look at it. Now...
+
+[03:07] I also created this line down here just because I wanted to note that, you know, there was a, you know, a slight trend in the price down here to say that this is maybe, you know, could be considered a very strong buy region. And as far as Link is concerned, you know, I'm not even sure if it would ever visit this region again. I mean, at some point I imagine it would way out into infinity in time. But, you know, it's still pretty low even at today's prices. I mean, for it to get back into this band.
+
+[03:36] The price would have to drop down to, say, 50 or 60 cents or so, which remains to be seen if something like that would happen. But this is kind of our lower bound region here. On the contrary, this would, say, be our upper bound region. So basically, these are all the same regression lines. I'm only varying one of the two coefficients to get all of these lines.
+
+[04:02] And this one is, you know, uses this point up here as the constraint and this one uses this point. So you can see that the lower bound of that, you know, the red region corresponds to this peak and the upper bound corresponds to the first peak over here. And, you know, this peak was, you know, fairly impressive itself because, you know, it came in 2017, 2018 when everything in the market was going up essentially. But this peak is...
+
+[04:31] or this move here i should say is much more impressive um because a lot of coins did very well during this time but most did not perform this well and out of the coins that did perform this well they most certainly you know for the most part were not holding that level um for an extended period of time most of them came back down
+
+[04:51] So, you know, as I said, it can be difficult using logarithmic regression to identify, say, lower bounds and upper bounds when the price just seems to, for the most part, continue going up even in a bear market. But anyways, you know, this is something, you know, that I came up with. This shows, say, a fair valuation, say, our hugely undervalued region. And then way up here is...
+
+[05:18] you know, I would say, again, not that it's financial advice, but just to say that this would be our, you know, completely overbought region, you know, likely sell region. And you can see, you know, we hit it in this point right here in 2018, and as well as we hit the lower bound in 2019.
+
+## [05:40] Bitcoin trend impact
+
+[05:41] i've also talked before about the 20-week moving average for bitcoin and historically when bitcoin is above the 20-week moving average it performs um or say altcoins perform very well when it's below the 20-week moving average altcoins perform not so well so here i've outlined this so you can quickly see it when bitcoin is below the 20-week the the points are colored in white when it's above the 20-week the points are colored in blue what do you see link
+
+[06:08] tends to have these huge breakout moves when bitcoin is above the 20-week moving average so currently the 20-week moving average of bitcoin is around 7800 so if you if you follow the markets you know you might you know if you follow link anyways it's also useful to follow bitcoin because if you can follow bitcoin and identify you know when it's going above the 20-week moving average then based on historical patterns you might see a move in link
+
+[06:36] commiserate with what we've seen in the past so this is you know this is one of those things that obviously doesn't have to keep repeating itself that cycle doesn't have to repeat but it doesn't mean you can't use historical data to help guide you know what types of investments that you're making so currently Bitcoin is still below the 20-week moving average because you can see the prices in these price points are white
+
+[07:01] But if we were to get above the 20-week moving average, then I would expect that LINK would see a nice move as well, and we would want to see Bitcoin get above the 20-week. Now, what's really impressive is this move here came and stayed constant for the most part, despite the fact that Bitcoin fell below the 20-week. So that's what's really remarkable with LINK, and is one of the reasons why I've been covering it since last year.
+
+## [07:28] Cryptocurrency market cycle
+
+[07:30] I want to extend this out a bit because a lot of people are wondering, well, where could this put us at a theoretical speculative bubble in the entire cryptocurrency asset class? Where might it put us? And this is obviously very speculative. Making any type of price prediction obviously carries a huge level of uncertainty.
+
+[07:52] one of the things that i noticed in the crypto space is that most people just throw out numbers but they don't actually show any reasons why they believe that's the case they just put a number out there because that's the number that would make them a millionaire or help them reach a certain target in their mind but they have no basis for it so at least i try to provide some evidence um the the validity of the evidence is
+
+[08:16] is you know a little bit hand wavy um but you know at least hopefully it provides a perspective that you might not get anywhere else so again please subscribe to the channel if you if you guys like these you know unique perspectives to the cryptocurrency market so
+
+[08:33] let's extend these out i've extended it out to 2025 and a lot of people are going to say well why do you extend it out so far why why do we think that we need to go this far out why don't we just look at say 2021 because that's when the cryptocurrency market is going to peak right like wouldn't it be 2021 um and if you follow my channel you know you know that my thoughts on this are you know i would love it for cryptocurrency
+
+[08:57] the whole the asset class as a whole to go through a huge speculative bubble by the end of 2021 and keep on that four-year cycle that so many people think is going to happen however i think the evidence suggests otherwise and quickly i just want to show what i mean so this is the cryptocurrency market cap and trendline uh so basically it's it's doing something very similar to what i've done with link um but obviously it's been it extends over a decade of data
+
+[09:26] So you can see when we're undervalued and when we're overvalued in terms of the cryptocurrency market capitalization as a whole. Currently, we're sitting near that very undervalued phase. And I anticipate that we're going to stay in this region for an extended period of time. If we look at the percent difference between the peak and the primary regression band, then it looks like this. And this is the...
+
+[09:49] Just that percent difference red line is the fair valuation. So if the if it's going below the red line, that means it's undervalued This is you know these three peaks here correspond to the three peaks you see in on the chart and You can see that we're seeing these diminishing returns in terms of the whole cryptocurrency market capitalization And the time between these bubbles is getting longer. So that leads me to believe that the next bubble will likely be further out
+
+[10:20] Here I'm putting it on the same chart, superimposing it, just so you can try to appreciate how this chart is derived from this chart. Again, it's just the percent difference between this and the red line for all prices, so you can better identify overvaluation and undervaluation. These are used for, say, macro-level moves in the market. And again, here's another graph.
+
+[10:44] of of just the bitcoin price which you know shows diminishing returns as well as you can see the slope is getting lower and lower and if we continue to extend this out we might expect to see a six-figure bitcoin sometime in 2023 again if you look at market cycle bottoms you can see that you know the first one the difference between the first and the second was two and a half years the next one was four years so a lot of people think we're on a four-year cycle because you know the having is is approximately every four years i think
+
+[11:14] what's more likely is the cycles are lengthening. It's not clear if it's increasing on a linear scale or if it's going to go up exponentially. Maybe it's every four years and this was just some anomaly. Don't discount anything. Be prepared for anything. Be prepared to react for anything. But I think the evidence suggests...
+
+[11:39] that you know we're not going to see a speculative bubble peak in the cryptocurrency asset class in 2021 um maybe you know something like this is something that i might expect and this is looking at the roi of bitcoin over over an extended period of time so the running roi i think this is yeah this is the one-year roi so if you're just looking at the one-year roi it paints things in a different picture than just plotting say the price
+
+[12:04] So you can see how things continue to get extended. And this nicely drawn imaginary line shows these things peaking here, here, and here. And that we would ultimately expect another peak, maybe somewhere near this imaginary line, that would also show us diminishing returns in the cryptocurrency market. Or at least for this one, it's for Bitcoin. But ultimately, I think it would be projected out to the whole cryptocurrency market.
+
+## [12:33] Future price projections
+
+[12:33] So let's get back to Link, because that's what everyone is here for. So with this knowledge in mind, with the idea that the next speculative bubble peak is not until, say, 2023, plus or minus some tolerance, you know, what is the path that Link might go over the next few years? And realistically speaking, this really, I don't think, is bad news for Link holders, because Link...
+
+[12:59] tends to perform fairly well, even in a bear market. So as long as even the bear market slash accumulation phase continues, and Link just keeps doing its thing, where it continues to gain ground on Bitcoin, whether Bitcoin is above or below the 20-week moving average, but whenever Bitcoin is above it, seeing these huge moves, this just gives you more and more time to, say, accumulate Link.
+
+[13:27] over the next say year or so i'm a big proponent of saying 2019 2020 and even part of 2021 are the times to accumulate um and so this just gives you more time to ultimately accumulate before potentially a breakout speculative bubble going into 2022 and 2023 maybe even 2024 so if the time of the projected bitcoin peak is say in
+
+[13:53] the middle of 2023 and this would correspond to something like this line here then maybe a path that we could take would look something like this where we get up into this you know this final speculative bubble region that might range between say thirty dollars up to around a hundred dollars you know in about three years or so obviously this is a very bullish prediction
+
+[14:19] even if we were to do something like this it's not you know it wouldn't be completely unheard of for something like this to happen i mean if you know bitcoin dumps down to the 200 week moving average if we think of an ultimate bearish scenario where it maybe dumps down to the 300 week moving average again because we did have a wick already down to that point at around 3 800 so don't discount anything just be prepared for anything
+
+[14:42] So even in the case of a bearish scenario, maybe we come back down to this lower band at the bottom. But ultimately, smart money is looking at the evidence that we see in the cryptocurrency market to suggest that a peak is likely not happening in 2021. And that ultimately, we are expecting more likely to see a peak later on than 2021.
+
+[15:12] But again, if it happens in 2021, we will be prepared for it. And smart money will be taking profits if we enter into that speculative bubble phase. And I have all sorts of videos on my channel that help us identify when that might occur. And it's not just looking at, say, the relative strength index and that sort of stuff. I have a lot of custom videos that look at different types of metrics, even risk metrics, to identify when something like that might happen.
+
+[15:41] all the data that i can to suggest when things might happen so that we can plan accordingly but we're prepared in case something else happens um so again you know i just this this whole video is just meant for you know for for the link holders the link marines to look at something um that is somewhat based in in data and not just throwing out a number and to try to identify what are likely paths forward
+
+[16:07] over the coming years and obviously one would be if you know if if from a fundamental point of view if if a recession um if this is a long and extended recession and people tend to liquidate their high-risk assets and and bitcoin dumps um back down to say the 200 week moving average or further or further then be prepared for a move like that um on the on the other hand there is no obvious correlation between cryptocurrency markets
+
+[16:37] and and the traditional markets i made a video on that in the past there's really no correlation between them just like there's no correlation between gold and and and the stock markets really um so at the same time you know we might just keep marching on cryptocurrency might just keep doing its thing maybe we're going to stay in this regression band that i showed um back here um for
+
+## [17:13] Conclusion and resources
+
+[17:02] the total cryptocurrency market cap so imagine this is say 2023 maybe we're going to stay in this region for a long time before breaking out so that is a possibility um just be prepared for anything now the last thing i wanted to say again is you know if you if you want check out the telegram channel we have 2600 members we could definitely use some more linked marines in there if you guys want to join the discussions we we talk about a lot of different coins and we try to keep things focused
+
+[17:30] on cryptocurrency-related topics. And for those who like this type of content and want more of it, I do have a Patreon channel where I do publish a weekly newsletter. I don't even know if a newsletter is the right word. It's a report on different analytical topics within cryptocurrency.
+
+[17:49] And that comes out tentatively every Sunday for right now. And as well, we have other perks, like a private Telegram channel and a link to a Google Sheet document that has various risk metrics and overvaluation, undervaluation, that sort of stuff. So if you want to support the channel, feel free to join that. And if not, at least subscribe to the channel so you can see the future videos.
+
+[18:14] thanks for tuning in i hope this is valuable to everyone let me know what you think about it in the comments below and i will see you next time bye

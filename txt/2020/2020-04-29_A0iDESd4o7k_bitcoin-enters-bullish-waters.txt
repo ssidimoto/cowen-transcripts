@@ -1,0 +1,82 @@
+---
+video_id: A0iDESd4o7k
+title: "Bitcoin enters bullish waters!"
+date: 2020-04-29
+url: https://www.youtube.com/watch?v=A0iDESd4o7k
+duration_s: 628
+words: 1867
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction"
+  - "00:20 Market sentiment and noise"
+  - "02:27 Historical context"
+  - "03:24 Moving average analysis"
+  - "05:08 Channel support options"
+  - "06:43 The 20-week milestone"
+  - "09:01 Future market outlook"
+---
+
+## [00:00] Introduction
+
+[00:00] Hey everyone, thanks for jumping back into the Cryptoverse. Today we're going to be talking about Bitcoin. So we've made it to above the 20-week moving average, or have we? So we're going to be talking about that in this video. If you guys like the content and you've been following along, I would appreciate it if you subscribe to the channel, click the bell icon to turn your notifications on, and also join the Telegram channel in the description below if you want to discuss these charts. So...
+
+## [00:20] Market sentiment and noise
+
+[00:26] We're going to be doing an update on where we are, and I've been posting a lot of videos the last few days talking about the 20-week moving average, as I have for much of my YouTube career. The idea that the 20-week moving average is one of the prerequisites that we have to have before we can even suppose that we might be starting another bull run. And last night, I did a live stream where I was talking to people about the 20-week moving average, and I also sent out a...
+
+[00:55] tweet on Twitter you know basically saying that you know I don't I don't look at short-term price movements that often and I really don't think that it's even worth looking at because short-term price movements are are often very irrational and I can be heavily manipulated but it just seemed to me that looking at market sentiment you know I carry out a lot of polls and the polls that I've been carrying out were you know the bearish I had seen
+
+[01:25] And even a lot of other major crypto YouTubers were basically saying that we're headed back down. And seeing this kind of reminded me of past market cycles when this is one of those points that you have to reach before you can start another bull run. If every time we start to move up at all, people are constantly saying we're heading back down or that we're going back up, I should say.
+
+[01:52] then you have to become skeptical, just like we saw during the run of 2019. But in this run, Bitcoin had basically gone up 2x in a matter of weeks, and people were as bearish as I have seen them, saying that Bitcoin's going back down to $1,800, that it's going to $1,000, and I've been pretty adamant that this is likely not the case, that it seems like this would...
+
+## [02:27] Historical context
+
+[02:18] completely break market structure. That's not to say that it can't happen, but just the probability of something like that happening is fairly low. So this is all noise. Every market cycle, you will see the same thing. You will see people say the same thing. When we were over here, when the price of Bitcoin bottomed out at $200, people were saying we were going down to $100 and $50 and less. They were saying we're going to zero. And again here,
+
+[02:46] they're gonna they're gonna say the same thing they're gonna say we're going down to a thousand dollars and i've seen 1800 thrown out a lot um this is all things that you will see every market cycle and you know it'll it'll happen basically forever it's just how the market works so by combining data science and market sentiment i try to i try to to to get a feel for where things are going but we do focus on on the macro level
+
+[03:13] picture on this channel because again looking at short-term irrational price moves are usually just not worth the time so we're above the 20-week moving average so what does that mean
+
+## [03:24] Moving average analysis
+
+[03:27] Well, first of all, we need to actually start printing candles above it. Before we jump into TradingView, I just want to remind you of this chart. It's the primary logarithmic regression band fit to non-bubble data. You can see that I haven't even fit it to this data right here. It was just fit to these red data points that you see previously. And it basically predicted the bottom of this drop. And I'd even said that the 300-week moving average was my ultimate bearish scenario.
+
+[03:56] and um it does seem like that we went down that low but only for a few minutes but really it was the 200 week that has acted as our baseline support which is where the candles found their support which historically has been the case so we you know we said that this while it doesn't always happen like this that the 20-week moving average is essentially
+
+[04:19] the same thing as this primary band at the current time. And that if we can start breaking above the 20 week then we're going to go into the top half of this band. And if we get rejected by it we're going to stay in the lower half of the band.
+
+[04:32] and for the time being we have gone above the 20-week moving average now we're going to jump into this 20-week moving average again just because i think it's worthwhile to do so before i jump into the trading view chart i just want to remind people that if you want to support the premium content that i provide in the form of weekly newsletters occasional private videos for patrons only
+
+[04:53] uh access to a google sheets document with updated risk metrics at various price points to allow you to dynamically dollar cost average in and out of the market following my strategy then please um check out the the patreon channel which you can find in the description below it's just patreon.com slash into the cryptoverse so so check that out if you are interested in supporting the channel and if you'd rather pay with cryptocurrency we have that option in the description as well
+
+## [05:08] Channel support options
+
+[05:21] But go ahead and join the channel. I think it's really helpful for people in terms of risk management and looking at the macro level view of things. So if you're not into the day trading aspect of, you know, constantly moving your positions around, you know, this is not that. It's looking at swing trades over a longer period of time, backed up by data science and machine learning to...
+
+[05:47] identify times to enter and exit the market based on on risk management so if you guys like that if you guys like the idea of that then check out the telegram or sorry the patreon channel you can see we have three tiers the first here being just the weekly newsletters that include risk analytics among other valuation type
+
+[06:09] insights um the middle tier includes a private telegram channel and access to the google sheets document that i was talking about and then the the highest tier is is certainly not for everyone it's it's mainly just for people who want that one-on-one correspondence with me to talk through their own um you know their own portfolio and and various questions that they might have so this is basically for
+
+## [06:43] The 20-week milestone
+
+[06:33] for people who want that. But again, if you guys want to support the channel, I don't actually have any affiliate links or anything like that. So if you're looking to support it, then this is the way you could do so. So let's get back to the charts. So one of the things that I think it's worthwhile to talk about is the 20-week moving average in terms, historically speaking, this is where we need to be.
+
+[07:02] We need to be above the 20-week to be holding it as support to confirm the start of the bull market. And it's going to take a few months. It's not going to be something that we can just say, okay, the bull market has started. You can see back in 2015, we broke through it. And once we broke through it, it was significantly later that we started holding it as support about three or four months or no, four or five months or so. So this could take a while.
+
+[07:30] And it's not even clear if we're going to hold it as support. We might not. We might drop back below it. But I think this is the thing that people were missing, that they had this bearish scenario that we have to go back down. But in reality, Bitcoin does not care about what your emotions tell you. In fact, normally it behaves in the opposite manner.
+
+[07:51] So we're above the 20-week right now. So the question is, is it what it seems? Well, we need to start printing full-body candles above the 20-week, just like we did here. Just like we did here. In 2015, you can see that we were printing candles above the 20-week moving average for years and years. Going above the 20-week moving average on a short time frame is not in and of itself adequate.
+
+[08:21] to even suggest that the bull market has started but it is necessary it's a it's a prerequisite before it can happen so it doesn't mean that it is going to happen but it's one of those things that we have to check off our checkbox to say okay we're above the 20-week moving average now that we're above it we need to hold the line and when we get to that we're going to say okay let's hold the line if we hold the line then we can start to become a little bit more bullish
+
+## [09:01] Future market outlook
+
+[08:51] on shorter time frames and hope to see us continue to see a slow tick upwards on the price chart. So these are the primary moving average that I look at. Of course, there's many others, but I'd like to keep it super simple on here because I think at the end of the day,
+
+[09:12] People over complicate things with Bitcoin and what the price is doing But more or less it behaves fairly well just by looking at the 20 week when we break the 20 week We tend to move up relatively quickly The 200 week is our is our support line during the bear market so bear market support The blue line the 20 week is bull market support and then the yellow line the 100 week moving average is our transition point so you know can we
+
+[09:39] It's basically where we pivot off of when we're moving back and forth between these other two moving averages that are key in identifying the state of the market. So we're going to be following this, obviously, for the next several weeks, months, years to identify whether we're going to hold this.
+
+[09:59] to try to to try to maximize the profits that we're seeing we're going to dynamically dollar cost average away out of the market but again this is not financial advice this is my strategy that i use based on on data science alone um and and so we'll we'll we'll continue to follow this if you want to support the channel again check out patreon at least subscribe to the channel so you can you can be updated with future videos and i will see you guys next time bye

@@ -1,0 +1,97 @@
+---
+video_id: nbtGZL2C134
+title: "Ethereum: The path to $10K using on-chain analysis"
+date: 2020-05-05
+url: https://www.youtube.com/watch?v=nbtGZL2C134
+duration_s: 914
+words: 2556
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and analysis"
+  - "00:39 Daily transactions trend"
+  - "01:41 Transactions vs price"
+  - "03:57 Future price valuation"
+  - "08:46 Hash rate analysis"
+  - "11:49 Cycles and community access"
+---
+
+## [00:00] Introduction and analysis
+
+[00:01] Hey everyone, and thanks for jumping back into the Cryptovers. Today we're going to be talking about Ethereum, and we're actually going to be looking at some on-chain analysis. So a lot of people have been requesting this for Ether. I've done it somewhat for Bitcoin. So we're going to go ahead and jump into on-chain analysis for Ethereum. So if you guys like the content, please subscribe to the channel. Click the bell icon to turn your notifications on.
+
+## [00:39] Daily transactions trend
+
+[00:26] And if you want to discuss these charts and maybe download a couple of them, then come join the Telegram channel, which you can see up here or you can find in the description below. So let's go ahead and jump in. So here we're showing, you know, we're first going to just start with the total number of daily transactions. So this is just the number of daily transactions versus time. So, you know, it's interesting.
+
+[00:55] And if we were to, say, draw a trend line, you can see an upward trend that takes us from July 2015 all the way out till January of 2018. And after this point, we've entered more, say, some sideways action. So this is our bear market and our accumulation phase. Clearly, for us to ultimately move up to, say, a new level in terms of, say, price discovery,
+
+[01:20] then we would we would ultimately need to get above this line and to start trending back upwards we want to see that real world adoption of ethereum i think this will help drive the price upwards now if i didn't you know if i didn't cover the the number of daily transactions with respect to price who would i be so this chart is showing the price of ethereum
+
+## [01:41] Transactions vs price
+
+[01:45] versus the number of daily transactions. And the data points are color-coded in time. So this would be, say, February of 2016, August of 2016, March of 2017. So we're moving in time from 2015 to the dark red is, say, 2020. So you can see in terms of price...
+
+[02:08] you know if if you plot at the price versus the number of daily transactions you can see that the price was increasing you know almost monotonically speaking with respect to the number of daily transactions as more or less just going up um and then ultimately at the end of this bull run that ethereum saw from 2015 through the end of 2017 the beginning of 2018
+
+[02:33] You know, we saw the number of daily transactions, you know, reach this peak around the time that Ethereum also peaked. So, you know, the push to a thousand dollar Ethereum was also accompanied by, you know, more than a million transactions per day.
+
+[02:54] Okay, if that makes sense. So I think this is quite insightful. You know, it's a lot different than what you'll, you know, the analysis that you'll typically find out there, because I'm looking at some of the on-chain data and comparing it to price in a way that I think hopefully makes sense to a lot of people. So you can see that after this blow-off speculative bubble peak, we ultimately retraced, and we not only retraced in price,
+
+[03:22] But we also retraced in the number of daily transactions. You can see that we came all the way back here. But if you look closely, you can see these darker red points that correspond to present time. They're slowly starting to move back up. And this is what we want to see. We want to see us slowly start to trickle back up because if we can really reach these daily transactions of, say, you know,
+
+## [03:57] Future price valuation
+
+[03:48] 2 million a day, 3 million a day, we're likely going to see the price start to really start moving with that in tandem with that. So if we were to, say, draw a trend line here, not that these imaginary lines mean much of anything, but you can kind of see where, you know, they're ultimately going to converge, theoretically speaking, one day in the distant future where, you know, I mean, you can't just, the number of daily transactions just can't go up by orders of magnitude indefinitely.
+
+[04:18] But it can go up for at least the foreseeable future. And if we were to extend this line out to, say, daily transactions of 100 million, so imagine 100 million transactions in a day, you can see that this would also correspond to a converging price somewhere maybe around $50,000 to $70,000 per Ethereum. And at 10 to 7,
+
+[04:46] So if we were to get to, say, 10 to the 7 daily transactions, then it would likely correspond to a value of Ethereum of between $3,000 to $10,000. And if we were to just show on this plot where a $10,000 Ether would be, which I think is certainly on the cards, I mean, maybe not exactly $10,000, plus or minus a few K, what's a few K among friends? I mean, we're all buying in.
+
+[05:12] Many of us are dollar cost averaging in now, hopefully dynamically if you follow my channel. And again, if you want to support the channel and get access to some of that premium content, then check out the Patreon page, which you can find a link to in the description below, as well as Pay With Crypto if you want to do that, which is also in the description below. But getting to this level, it would most likely have to be associated with the number of daily transactions.
+
+[05:41] increasing in a commensurate manner. And this would really show this real-world adoption that people really want in the sense that, okay, more and more people are starting to use Ether, and as a result, it's also driving the price higher. So ultimately, I think you might see something like this where we...
+
+[06:03] the number of daily transactions, you know, kind of move sideways for a little bit, and then ultimately starts picking up steam to blow off top out in, say, 2023, 2023 plus or minus, like, you know, six to eight months or something like that. And this is where, you know, I think this blow off top could happen. And whenever I make these videos, not sure that a lot of people think, oh, this is just a crazy future valuation of Ethereum, you know, but at the same time,
+
+[06:33] in the crypto space we've seen these cycles occur several times ethereum has only been through one of these cycles and the move that ethereum already made from you know less than a dollar up to over a thousand dollars is is you know much more significant i think than going from say 200 to 10 000 at least in terms of say her roi i mean that's that's indisputable so you know a lot of people think these ballpark numbers are crazy
+
+[07:03] But then what will happen is the mood will subtly shift. So in 2020, people are probably going to think this is insane. In 2021, people might slowly start to think, okay, maybe. By 2023, assuming this happens around 2023 or so, then you'll have people thinking that this is a lowball number and that likely it's going to 50,000 or 100,000. This is the dumb money speaking.
+
+[07:31] and they're they're very loud and you will see them everywhere but the people getting in today are likely the smart money you know this is not financial advice this is just my you know own analysis of the market but the people getting in today in my opinion this is the smart money at some point in the future we are going to reach a paradigm shift i think in the in the valuation of ethereum this is when the dumb money will come in say that it's going to 100k
+
+[07:57] And this is also the time where I think the smart money is going to be taking profits and running away as fast as they can until they see this blow off bubble start, you know, pop and then come back down to a, you know, a more sustainable level in the short term. So something like this. So you could see it going up and then coming back down to a, say, a fair valuation of Ethereum of like maybe two or three thousand dollars or so. This is just a...
+
+[08:26] you know a rational perspective i can go ahead and tell you now that if you're watching this video in say three years uh you might you might you know understand what i mean because people are gonna that that fomo is going into into the market smart money is going to be selling dumb money is going to be buying um i also want to show the price versus the hash rate so
+
+## [08:46] Hash rate analysis
+
+[08:50] And this is, you know, in this situation, they're both on log scales. You can see here they were both log-log as well. But if you look at this chart, we've also color-coded it in time. So again, going from 2015 to 2020, this is, you know, going from 2015 here. Over in this region, we ran around 2017, 2018, and then we've kind of curled back around to present time in 2020.
+
+[09:19] This clearly shows that as the hash at the speculative bubble peak, we get all this new interest into Ethereum. The hash rate continues to go up in the short term while the price goes down. And then ultimately the price follows and then we kind of have this accumulation area. So these trend lines I don't really think are that accurate. We don't really have a ton of good data to measure by.
+
+[09:48] but you can imagine again if we put on a ten thousand dollar ethereum and show something similar show us you know the hash rate increasing slowly to over ten to the six um and note the note the units here um then it could correspond to say ten thousand dollar ethereum and then ultimately retracing uh back down a bit like we did here so imagine say this crossover so we come up we peak
+
+[10:16] Hash rate goes up while price slowly goes down after the bubble. Price lags behind. We have this bear market and accumulation phase, and then ultimately we build up enough strength to push through and we continue on our path. I see something like this happen again. Peak, speculative bubble, hash rate goes up while the price goes down. The price eventually compensates another bear market accumulation phase.
+
+[10:42] And then if we redraw this line based on, say, this and this, it would look something like this, so we can imagine it ultimately converging as well. And then again, maybe we'll do the same thing. But note that the distance between these will likely decrease because it's going to be harder and harder to move up orders of magnitude on this chart.
+
+[11:03] Consider this and then say, so this basically shows a $10,000 Ethereum. And I'm basically speculating that this would occur, say 2023, maybe plus or minus a year or so. And then, you know, this bear market would be later than 2023. So the 2023 refers to the peak. The bear market will likely be in, say, 2024, 2025, 2026 slash accumulation phase. And then we would ultimately go back up over several years.
+
+[11:33] And then the next one would likely occur in maybe 2032, plus or minus a couple years. And this could potentially take us to, say, a $30,000 to $40,000 Ethereum. But this is, again, over a decade from now. And if you're confused as to where these numbers were coming from, there's a video on the homepage of this channel called Bitcoin, the Evidence for Lengthening Cycles. And I think if you watch that video, it'll clear a lot of this.
+
+## [11:49] Cycles and community access
+
+[12:02] clear a lot of this stuff up. The four-year cycle, I believe, in my opinion, is just a complete misconception of the market based around the havings. And whether you want to say it's based on four years or a certain number of blocks is irrelevant. I think it's going to be much longer than four years as we go forward. And remember, knowledge is power. So the more knowledge you have, the more informed your decisions can be. So this is why I like to show
+
+[12:31] all this data in a different way so that people can consume it in a way they're not used to. So please take this into consideration. Again, if you guys like the channel, check out the Telegram channel here. Also, subscribe to the channel. I would appreciate it if you want to get access to premium content to check out my Patreon channel. It's just patreon.com slash into the cryptoverse. So I basically have two tiers. One is $50 a month.
+
+[13:00] with this you'll get access to a weekly newsletter risk analysis which is based on a risk metric i've developed for bitcoin and ethereum and a few other coins various valuation insights logarithmic regression i'm fairly active in the private telegram channel so people will have requests and then a lot of times the you know the the the what happens to these requests is they ultimately get made into videos that either go on the public channel
+
+[13:28] Or sometimes they're patron-only videos. For instance, we just covered what is, statistically speaking, the best data by Bitcoin. And next week, we're going to be looking at, statistically speaking, what is the best data by Ethereum. So these subtle shifts in how you enter and exit the market can really make a huge difference. And it's not my opinion. It's just based on data science.
+
+[13:57] I'm simply the messenger of the data. So if you guys like that idea, if you want access to, say, Google Sheets with analysis on various cryptocurrencies and traditional assets, including this risk analysis that you can use to dynamically enter and exit the market, then check out patreon.com slash into the cryptoverse. And this is what most people, I think, should sign up for. And then the $300 tier.
+
+[14:23] is is more so for people who want that one-on-one communication with me so please check that out if you don't want to use patreon you also have the option to pay with cryptocurrency and you can find information on how to do that in the description below but if you do that you'll need to pay for six to twelve months because i'd have to manually process that and i would prefer just to do it all up front and by doing that you actually get a a small discount because you're paying up front so
+
+[14:52] I hope you guys enjoyed the content. Again, please subscribe to the channel. I want to grow the channel, share the video with some of your friends, like the video, and I'll see you in the Telegram channel if you guys want to discuss these charts and maybe download a couple of them so you can see them in higher resolution. So that'll wrap it up for this video. I hope you guys enjoyed it, and I will talk to you next time. Bye.

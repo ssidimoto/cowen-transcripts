@@ -1,0 +1,36 @@
+---
+video_id: apCLTjY8kKI
+title: "Bitcoin On-Chain Analysis: MVRV Z-Score"
+date: 2022-06-22
+url: https://www.youtube.com/watch?v=apCLTjY8kKI
+duration_s: 181
+words: 605
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:55 MVRV ZScore"
+  - "01:05 Conclusion"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be discussing the Market Value to Realized Value Z-Score. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com. Now, the Market Value to Realized Value Z-Score, or MVRV Z-Score for short, is of course an on-chain metric. And as I've mentioned many times before,
+
+[00:29] When we talk about on-chain metrics, we first have to put on our on-chain analysis hat. We also have to remember that on-chain data could, in fact, be manipulated. And so you need to keep that in mind when you ultimately look at this data. With that said, the NVRVZ score does have a fairly decent track record of identifying accumulation zones for Bitcoin. And one of the things you'll notice is that, and by the way, if you're not familiar with what the NVRVZ score is, it's just simply defined as the market cap.
+
+## [00:55] MVRV ZScore
+
+## [01:05] Conclusion
+
+[00:59] minus the realized cap divided by the standard deviation of the market cap so the point is once it goes below say zero you could argue that in fact it is being reset
+
+[01:11] And once it goes below zero, we eventually find some type of a market cycle bottom. We go into an accumulation phase and we gear up for the next bull run. You can see recently the NVRBZ score, in fact, did go below zero. But you can also see if you zoom in here, it's not necessarily at a bottom yet. We don't really, I mean, hindsight will of course tell us.
+
+[01:31] But there's no, you know, there simply is no way to know yet if it is bottomed. Based on previous bear markets, you can see that every other bear market that the Bitcoin has had when looking at the NVRVZ score, it in fact did ultimately go lower than it is right now. So something to consider when you think about these markets. The other thing to look at with the NVRVZ score is when we're at major peaks.
+
+[01:55] as long as i mean when we're up at these levels it generally is a decent time to to take profits on bitcoin and this is one of the reasons why back in early 2021 i was i was uh quite bearish
+
+[02:06] and and and thinking that we needed to have some type of a summer lull not only because um i i thought we were ahead of schedule but also just simply because so many indicators were sort of flashing red like this is you know this is the top or at least a local top and it ended up being one of the local top before we got another another top in in november so just something to consider as you continue to navigate the cryptiverse you can sort of see that you know it at least appears that the mbrvz score is settling in
+
+[02:34] to where it will enter into a new accumulation phase to support a new bull market um but that those types of of of processes can can actually take quite a long period of time to to ultimately play out if you guys like the content make sure you subscribe to the channel give the video a thumbs up remember we have these charts as well as a lot of other charts at intothecryptoverse.com thank you for tuning in subscribe give the video a thumbs up i'll see you next time bye

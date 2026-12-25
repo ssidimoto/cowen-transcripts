@@ -1,0 +1,61 @@
+---
+video_id: XOYQ16Ulluc
+title: "Chainlink: The path to $100 using on-chain analysis"
+date: 2020-05-06
+url: https://www.youtube.com/watch?v=XOYQ16Ulluc
+duration_s: 501
+words: 1474
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 <Untitled Chapter 1>"
+  - "00:37 On Chain Analysis"
+  - "01:23 Number of Active Addresses"
+  - "05:17 Valuation of Link with Respect to Bitcoin"
+---
+
+## [00:00] <Untitled Chapter 1>
+
+[00:00] Hey everyone and thanks for jumping back into the cryptoverse. Today we're going to be talking about Chainlink. We're going to be looking at the native token LINK. I'm looking at some on-chain analysis as well as how it compares to the price of LINK. So if you guys like the content, please subscribe to the channel. Go ahead and turn your notifications on and come join the telegram channel here. You can see the link is in the upper right hand corner of your screen and you can also find the link in the description below.
+
+## [00:37] On Chain Analysis
+
+[00:30] So we could use some more link marines in the chat if you want to come join. So let's go ahead and jump in. So again, we're going to be looking at some on-chain analysis. So we're first just going to start with the number of daily transactions. So you can see, note that this is a logarithmic scale, meaning that each major tick is 10x. So just let that sink in for a minute if that concept is new to you.
+
+[00:57] but anyways you can see the number of daily transactions you know over during the bear market it essentially went down going into the summer of 2018 and then since then we've been increasing and you can see we even had a pretty nice boost here you know in the first and second quarter of 2019 and since then we've been continuing to slowly move up now if we were to show at the same time
+
+## [01:23] Number of Active Addresses
+
+[01:24] the number of active addresses. So this is the number of addresses that have been active in the last 24 hours. You can see that it's basically the same thing. It gives you essentially the same results. And that makes sense because you would more or less expect the number of daily transactions to likely be coming from different addresses. And obviously some addresses will send, will have more than one transaction in a day.
+
+[01:50] which is why you can see that they're slightly different. They're not exactly the same. So if we were to plot these against each other, so if we were to plot the number of active addresses versus the number of daily transactions, you can see there's almost a one-to-one correspondence between them. Not quite, but it's very close to being one-to-one. And you can kind of see that they're ultimately...
+
+[02:13] you know, converging. And note that this is a log-log scale as well. So not only is the y-axis log, but also x is log as well. So who would I be if I didn't show this against price? So let's go ahead and look at that. So this is showing the price of link versus the number of daily transactions. Note that this is a log scale and this is a log scale. So both axes are log and it's colored in time. So as we move...
+
+[02:40] As we move from 2017 to 2020, we're going from blue to red, so you kind of get a feel for the time factor in there. And if we were to draw our favorite imaginary lines, just trying to fully encapsulate most of the data, it might give us an idea of what the number of daily transactions would need to do in order for the price to get to various price levels.
+
+[03:06] And of course, you could argue cause and effect. You could say, well, if the price is going up, then the number of daily transactions would also be going up. But regardless, in order to reach a certain price milestone, it will most likely be accompanied with a commensurate increase in price, because note that these are a log-log scale. So for instance, for us to get to a $10 link, it's really not that much different from where we are today. In fact, you can see that
+
+[03:35] At this price point, we could theoretically just have the current number of daily transactions and still be within this imaginary line uptrend at the upper region. Alternatively, if it ended up being at the lower end, then for us to get to a $10 link, we're talking about having 60,000 to 70,000 transactions or so. And this is daily transactions, remember.
+
+[04:01] This is our lower bound and this is our upper bound. So somewhere between 8,000 to 60,000 transactions in a day. And I know this is a wide range, but you can see how wide-ranging the data is in and of itself. So I hope this at least provides some metric that you can look at other than just typical.
+
+[04:25] moving averages and, you know, the RSI and the MACD, you know, at least this gives you some other more fundamental view on the price of link. So looking at, say, a theoretical $100 link, you know, then where might we be in order to see that? So in terms of daily transactions, we would expect the lower bound to be around $200,000, just north of $200,000, and the upper bound...
+
+[04:52] to be 3, 4, 5, 6, 7, so maybe just north of 700,000. And this would be transactions in a day if we were to follow this path that we've been on. So this just gives you an idea of what level of activity we would need to see in order to really support a $100 link.
+
+## [05:17] Valuation of Link with Respect to Bitcoin
+
+[05:15] I also wanted to show, lastly, just the valuation of Link with respect to Bitcoin. Again, versus the number of daily transactions and color-coded in time, you can see that it more or less looks the same. And Link is, you know, during this bear market and accumulation phase, Link has essentially outperformed Bitcoin by 10x or so. So that's actually a pretty substantial move that Link has had. And you can see that because in the same way that...
+
+[05:43] You can see that price has been going up as we've been experiencing these higher and higher daily transactions, noting that newer data in the red is present day, and that's also corresponding to the higher prices in general. You can see the same thing with respect to Bitcoin. So it's been continuing to gain on Bitcoin as we march forward through time. And again, just drawing our trim lines here.
+
+[06:08] trying to encapsulate some of the data. Obviously this lower bound trend line is prone to a lot of error because, I mean, I'm essentially neglecting all of this, but I'm trying to more or less guide the eye to the trend that I see. In order for us to get to this valuation of 10 to the minus 3, we would just need to likely see daily transactions just over 10,000 at a lower bound to an upper bound of almost 100,000.
+
+[06:37] and then you know up here that even goes off screen you know but in order to get to say 10 to the minus two so this would be going up you know get another order of magnitude with respect to bitcoin um you know we're essentially going off screen here because this is a hundred thousand this is a million so we would need to be well over um a million transactions per day i think in order for for us to see that now there's obviously you know uncertainties i mean
+
+[07:04] It's not like it can't just start coming up the curve like this. It's possible. But we're just trying to look at what has happened in the past and trying to somewhat dubiously extract that or extrapolate that out to give us some measure of how we can appreciate, say, a certain price point with the adoption of the native token, with the activity of that token.
+
+[07:29] So I hope you guys like the content. If you do, again, please subscribe to the channel. Make sure you click the bell icon to turn your notifications on. Come join the Telegram channel. We have a lot of people in there. We have almost 3,100 people. And I also do offer weekly premium reports, like a weekly newsletter. And you can find a link to that in the description below.
+
+[07:51] if you want to sign up for that and i provide all sorts of stuff i'll let you read about it but also essentially it's like risk analysis i don't actually have risk analysis yet for link but if there is enough you know if there's enough interest for that i can certainly look into adding it and then we also have tons of other stuff including a private telegram group and and a few other things so if you want to check that out check it out in the description below but anyways i hope you guys enjoyed the content and i will see you guys next time bye

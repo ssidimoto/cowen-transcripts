@@ -1,0 +1,81 @@
+---
+video_id: YdaqzNwoUmw
+title: "Cryptocurrency Portfolio Weighting Strategies"
+date: 2025-01-03
+url: https://www.youtube.com/watch?v=YdaqzNwoUmw
+duration_s: 742
+words: 2003
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to strategies"
+  - "01:04 Bull market performance"
+  - "02:51 Bear market considerations"
+  - "05:15 Recent cycle performance"
+  - "08:02 Lessons in diversification"
+  - "09:54 Market context and conclusion"
+---
+
+## [00:00] Introduction to strategies
+
+[00:00] Hey, everyone, and thanks for jumping back into the cryptoverse. Today, we're going to talk about various cryptocurrency portfolio strategies. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on IntoTheCryptoverse Premium at IntoTheCryptoverse.com. So when you think about navigating the markets, it's always interesting to try to figure out
+
+[00:24] What are the most effective long-term strategies, the ones that navigate both bull and bear markets? And also, what is the best short-term strategies, say, during just bull markets or just during bear markets? One of the things that's interesting is that, first of all, no one knows exactly when major drops are going to occur or when the tops will occur.
+
+## [01:04] Bull market performance
+
+[00:50] What you can do is you can at least look at the historical record to get an idea of what strategies worked out the best. All right. So we're just going to go through a few examples here. We're going to keep it relatively short. The first example is we're going to say, what if you invested $1,000 into the top 10 cryptocurrencies November 15, 2015?
+
+[01:21] Okay, so November 15, 2015, in case you are not aware, is way back over here, right? November 15, right here, 2015. So right around this area right here. So what happens if you had invested kind of just as this bull market was getting started? You can see right here, November 15, 2015, $1,000. If you just put $1,000 into the market back then, if...
+
+[01:53] you weighted your thousand dollar buys by market cap, your thousand dollars today would be worth $341,000. If you weighted it by the square root of market cap, your thousand dollars back then today would be worth $567,000. And if you weighted it by the natural log of market cap, your thousand dollars back then would be worth $738,000.
+
+[02:22] So what you'll notice is that by buying it then, weighting it by market cap underperformed the natural log of market cap. In fact, natural log of market cap outperformed market cap weights by more than 2x. You can see that during the bull market back then, it was also true, right? Now, what if we change the starting date, okay?
+
+## [02:51] Bear market considerations
+
+[02:55] And instead of doing it, say, at like the beginning of a bull market, we do it at the beginning of a bear market. So in this case, let's go to 2018. And let's actually look at January 1st of 2018. Now, it's going to take it out to today. But if you just are curious about it in a bear market, if you had invested $1,000,
+
+[03:24] into the cryptocurrency asset class, January 1st, 2018, would have sucked for a while. But your $1,000 today, if you weighted it by market cap, would be worth 4.5k, right? So you'd be up almost 5x, even if you bought the top of the market back then. What's interesting is, if you look at the square root and natural log of market cap, they underperformed in the bear market. So what you really want to do,
+
+[03:55] For those that have a crystal ball, and many of you I'm sure do because you criticize me all the time, so you must have one. For those with a crystal ball, if you know when the market's going to top, then historically, weighting it by the square root of market cap or natural log of market cap outperforms market cap weights in a bull market. But in a bear market, market cap weights.
+
+[04:22] outperform square root and natural log. And the reason for that is because altcoins get annihilated in a bear market, right? Alt Bitcoin pairs go down. And when you're taking the square root of market cap or the natural log of market cap, effectively what you're doing is you're putting less towards Bitcoin and more towards altcoins. So in a bear market, it pays to be a Bitcoin maxi, or you can go to cash, right? Cash is king in midterm years, 2014, 2018, and 2022.
+
+[04:51] But if you don't want to sit in cash and you just want to, you know, carry the Bitcoin maxi hat, which I often do, a combination of that and cash in those years, then you should know that at least holding Bitcoin will likely outperform even if Bitcoin still goes down in those years. And you want to be heavier market cap weights in bear market years and heavier square root and natural log weights in bull market years. Now, if you change this to, say, March of 2020, or sorry, April of 2020,
+
+## [05:15] Recent cycle performance
+
+[05:22] after the crash, let's go through it. And you bought the top 10. If you bought the top 10 back then, and you weighted it by market cap, your $1,000 within a year would have been worth $10,000. If you had weighted it by natural log, it would have been worth $13,000. Okay. The interesting thing, though,
+
+[05:50] I find this really interesting. And it really goes to show why this cycle, to a large extent, has been different, is that natural log from that point has actually underperformed market cap weights. Why is that, right? So what I said earlier held true for so long, right? Higher allocations into altcoins in bull market years, higher allocations into Bitcoin in bear market years, if you had to pick either Bitcoin or alts. But this cycle,
+
+[06:24] has been different in some ways, because market cap weights have outperformed log of market cap weights ever since 2020. Like, you know, you can see over here, they're basically equivalent. And then market cap weights have actually done better. Now, two reasons. One reason is it we're looking at coins that were in the top 10 in April of 2020, right? So those have really started to underperform.
+
+[06:51] a lot of those have become relics. So if you were to take it from just, say, the last couple of years, it might look different. And we'll look at that in a minute. But this goes to show you, if you wait it like that, and then you get into a cycle like the one we're in right now, where Bitcoin dominance just has gone up a lot longer than people thought, you can find yourself where you would have just been better off with Bitcoin, right? Now, if you change that, though, to the current top 10,
+
+[07:19] But you go back to that date, the problem is that some of them didn't exist. But if you knew what was going to be in the top 10 back then, some of them would have been multiple hundreds down. Obviously, that would have significantly outperformed. That $1,000 would have been worth $83,000 today versus $17,000 if it was just weighted by market cap. But what I really want to do is go look at a starting date of January 1, 2023.
+
+## [08:02] Lessons in diversification
+
+[07:52] Now, if you do that, you'll find that what we previously said holds true, right? That natural log of market cap has actually outperformed market cap weights. So here's the thing. What are the lessons to be learned? The lessons to be learned is that some level diversification is fine. The other lesson to be learned is that a lot of altcoins from one cycle will become relics in the following cycle. So holding on to those altcoins and becoming a bag holder is not the way to go.
+
+[08:24] generally speaking. So if you are going to follow this strategy, it tends to it tends to be a good idea to focus on, you know, the coins that are, you know, newer or in the top 10 this cycle and not kind of holding on to ones that were in the top 10 and prior cycles, hoping that they'll make a comeback. Sometimes they do. But the data, you know, certainly speaks for itself. And it shows that it's better to just move on with
+
+[08:53] you know, sort of the, you know, out with the old and with the new, it tends to be better to move on rather than to just kind of hold the bags from prior cycles. This is sort of a long-term thing. So, I mean, it essentially shows that diversification is okay, but it's better to understand that some alts do become bleeders and they never stop bleeding and that you need to be able to adjust.
+
+[09:23] your strategy right and you know for me i was mostly just bitcoin for three years because i thought bitcoin dominance was going to go up and it did right and i mean it was it was an effective strategy it was it was a strategy that was relatively low risk and i didn't have to worry about if i was going to get rugged on some altcoin but again like anything every cycle there are always some alts
+
+## [09:54] Market context and conclusion
+
+[09:46] to do outperform Bitcoin. And this this cycle has been no different, even though we have been in a Bitcoin dominance uptrend, it has been no different. But one thing to consider, because if you look at the advanced decline index of the top 100 cryptocurrencies, it looks really different from last cycle, right? Last cycle, we saw the ADI drop until 2020. And then it started going up. That was all because of the money printing. This cycle, this has been going down. That's why this cycle might feel different than last cycle. It feels different. Because last cycle,
+
+[10:16] alts were going up with bitcoin all bitcoin pairs were outperforming this cycle we've seen all bitcoin pairs underperform the reason more than likely is because quantitative tightening has not ended right and so that's why it feels different than last cycle and you can see it here right bitcoin has done better than most alts but some of those ones in the top 10 have certainly done done better than bitcoin if you measure them from the low right and that's the key thing if you measure them from the low but
+
+[10:45] You know, the other thing, though, is that if you measure them from, let's say, instead of going from, say, January 1, 2023, if you look at them as measured from, say, January 1, let's go to January 1, 2020. I'm calculated out. You can see that market cap weights outperform natural law, right? So that shows you that, like, you know, you can certainly cherry pick.
+
+[11:21] the bottom but if you had just stayed bitcoin heavy throughout the entire bear market even till now you're actually outperforming a lot of the people that dca at all all the way down now it doesn't mean that they're not doing okay i mean some results are up quite a bit but a lot of results are up quite a bit also got annihilated over here and many of them if you look at them they're actually at lower values on their bitcoin pairs today
+
+[11:45] than they were at the end of 2021. But hopefully this is a useful video for video for you guys. I know it's a little bit different than what we normally do over here. But it just goes to show you, you know, how do you weight portfolios. And again, you know, bear markets and bull markets are all part of the cycle. I wouldn't really worry too much about either one just know that you're going to have both and figure out what strategy works best for you. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up. But again, check out the sale on Into the Cryptiverse Premium at intothecryptiverse.com. You can of course play around with this.
+
+[12:14] uh portfolio tester and see you know what what you think works best for you anyways we'll wrap it up there thank you guys for tuning in and i'll see you guys next time bye

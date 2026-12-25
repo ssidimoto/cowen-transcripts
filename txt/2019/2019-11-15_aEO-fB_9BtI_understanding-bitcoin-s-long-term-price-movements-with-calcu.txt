@@ -1,0 +1,74 @@
+---
+video_id: aEO-fB_9BtI
+title: "Understanding Bitcoin's long-term price movements with calculus"
+date: 2019-11-15
+url: https://www.youtube.com/watch?v=aEO-fB_9BtI
+duration_s: 815
+words: 2180
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] Hey guys, thanks for jumping back into the Cryptoverse. I would appreciate it if you guys like and subscribe and turn notifications on if you guys like this content. I like to mix it up a little bit and show you guys graphs that you're not going to be seeing most anywhere else. And today we're actually going to be talking about a different one. I have not covered this one before, but it's one of the ones that I use.
+
+[00:20] Essentially, it's the derivative with respect to time of the 50-week moving average times the inverse of price. Now, this might seem complicated, but it's actually really not. The reason why we multiply by 1 over price...
+
+[00:33] is so that when we're looking at several different moving average derivatives, we can sort of normalize it by multiplying by the inverse of price. Now, what it does is it basically takes these derivatives and puts them on essentially the same scale. If we don't do that, the derivative is going to be, you know, it's definitely going to be skewed by whatever the price is currently for Bitcoin. And because of that, we multiply by inverse price. Now,
+
+[01:01] This might seem complicated, especially if you haven't had calculus before, but I assure you that as long as you can just listen to me explain what we're doing, then I think you'll more or less get the point of the video. So here we're plotting this derivative with respect to time of the 50-week moving average. Now, this zero line is important because when this...
+
+[01:30] When this curve is above zero, it means that the 50-week moving average is increasing monotonically. It's increasing. It's not decreasing at all. So even when you see this go down, the 50-week moving average is still technically increasing. It just might start increasing at a slower rate. So the slope is changing. Once it gets below zero, the 50-week moving average is...
+
+[01:59] is decreasing and you can see that you know throughout the entire history of bitcoin we've we've spent way more time uh in in in periods where the 50-week moving average is is increasing now one of the things that i think is very interesting is that once we you know each bull cycle each market cycle
+
+[02:21] You know, leading up to that cycle, we have a bear market. And in that bear market, once we cross this threshold at zero, which is when there is a change in the slope. So we basically go from negative to positive. So the 50-week goes from decreasing to increasing. We don't look back until the next bear cycle. So here, once we cross this threshold, we stayed above it. The 50-week moving average continued to increase.
+
+[02:48] for the next two to three years before the next bear market. And once we had this bear market, we were increasing, we crossed zero, then the 50-week started decreasing for about a year. And then once we crossed zero again, we were increasing for another two to three years. And then if you've been in the space for at least the last year, you'll note that the 50-week was decreasing for a while.
+
+[03:16] It wasn't that long ago, maybe halfway through 2019, where we started to see the slope change, and we came above zero, and we've been above zero ever since. Now, one of the things you'll notice is that once we cross zero in each of these cycles, we stay above it. So some of you might say, well, look at this, we clearly go above it here. If we zoom in here, we go above it. But the point is, once we really...
+
+[03:46] contact this threshold, we stay above it for a number of years, at least in the past. So I think this is a very interesting metric that I personally use for my analysis, and maybe some of you guys will use it now too. So again, this is a lagging indicator because the 50-week moving average is taking into account price data from the last
+
+[04:13] 50 weeks, so 350 days. So it's important to bear in mind that if this is dropping right here, it doesn't mean that the price is dropping right then. It means that if you were to take the last 350 days and then average it at some point, you see a sharp drop-off. And the reason this drop-off comes is because at a given point,
+
+[04:37] you know, we move past using the values from the previous mania phase in these calculations, and instead we're basically just in a bear market. And then that's when you see this sharp drop-off. And, you know, so we have it three times so far. You can see 50-week moving average is increasing. We drop off. We decrease for a very short period of time. We're above, back above this threshold. We stay increasing for a long period. The cycle repeats. The cycle repeats.
+
+[05:04] So the point is, is if we continue our previous cycles, then we're not going to drop below this threshold anytime soon. What this would indicate is that price might go down in the short term, but there's not going to be a sustained downtrend, which would cause this to go below zero and cause a 50-week to start decreasing again. Obviously, this is not financial advice. There's no guarantees in this space, but this is just observations based on past.
+
+[05:34] historical prices. Now, to show you guys what I mean, let's plot the 50-week moving average on the same graph. So on the left-hand side, we have the derivative with respect to time of the 50-week moving average times the inverse of price. And then on this axis, we have the price, but this is the 50-week moving average. So you can see here, when the 50-week moving average starts decreasing, it corresponds to when we cross the zero point here.
+
+[06:01] That's where we start decreasing, and then here we go above zero, and you can see the 50-week is increasing. Again, we decrease. This is where it crosses. Here we start increasing. We cross again. In the last bear cycle, we crossed this threshold. We went down. We saw a similar dip like we've done in the past, and now we're above zero, and the slope is increasing once again.
+
+[06:27] Now, again, this does not mean we're going to continue to increase, but based on past observation, it might lead some people to believe that that would be the case. Let's look at a different moving average. Let's look at the 100-week. If you look at the 100-week, it tells a similar story. We don't have this first drop-down just because 100 weeks is 700 days, and the 100-week moving average did not start decreasing until the bear market.
+
+[06:55] of 2014, 2015. And here, you know, the interesting thing is you can see that we drop down, we kind of have this drop, kind of come back up, and then we see a sharp decline before immediately recovering and getting back above zero. And when I say immediate, I mean this is over the course of around a year. And we, you know, we get back above zero, the slope continues to increase.
+
+[07:22] Then we level off, the slope decreases, or at least the slope isn't negative, but it's decreasing from its previous value. And then at some point, it turns negative and starts going back down. So currently, the 100-week moving average is decreasing. But there's likely going to be a sign change soon, and you can see that when it happens, it'll happen very quickly.
+
+[07:48] It doesn't take that long. And remember, this is a lagging indicator. It is not exactly indicative of the current price. So if we plot the 100-week moving average over top, you can see that it increases throughout this entire time, and it's increasing at a pretty fast rate here. Once this starts decreasing, the slope decreases, even though it's still monotonically increasing. We cross zero, it decreases for a very short period of time.
+
+[08:17] Again, here we are increasing for a long period of time, and you can see the slope change here. And the slope in the 100-week moving average became negative not that long ago. And the reason is because it's taking into account a lot of data. And what we might see is we might see a dip like this, which is going to be, basically it's going to be taking into account all of those lower prices.
+
+[08:47] that we saw that downtrend that we saw in 2018, it's going to really start taking those into account. And, you know, slowly but surely, the mania phase from the previous time is going to start not being weighted at all because it's not going to be in the last 700 days. So, you know, we're almost two years out from that point. So already it's starting to not...
+
+[09:13] So if you were to just go two years back, you can imagine that this is when we're starting to not include these prices anymore from the previous bull run. So let's actually plot this on top of price so you can see kind of how the indicators work. So here's the 50-week moving average.
+
+[09:38] times the inverse of price, and you can see that once it crosses zero, so once it goes from negative to positive, that is right when this bull cycle started. And then you can see over here, once we did the same thing, once we crossed zero, that is when this bull cycle started. Again, we've crossed zero again, and
+
+[10:06] once we cross zero we could speculate that might be when this bull cycle is starting okay so you know it's interesting um it's interesting that i think it's an interesting way to look at um to look at these metrics um because uh you know it can tell you longer term momentum shifts that you're not going to get being around being around the markets day to day
+
+[10:30] And I should note that this axis, this curve here, the price is plotted over here. So use this scale, logarithmic scale for the price, and use this scale for this derivative. So, again, we've crossed zero. Previous times we crossed zero, that was when the bull market started. Doesn't mean we're not going to drop down. Doesn't mean Bitcoin can't drop down.
+
+[10:55] a bit more, I mean, you know, it could easily, the prices could still decrease, but at least the 50-week moving average would still be increasing for the entirety of the next bull run, assuming the past market conditions are sustained. If we plot the same curve but for the 100-week, so now we have the 50-week and the 100-week, you can see that the 100-week, once it crosses zero here,
+
+[11:24] That is exactly when this parabolic run-up occurred. And, you know, once it fell below zero, actually, is when we had this initial peak in the price from 2015, where it went up, like, you know, 1% to 200% in a very short amount of time. So you can see currently we are dropping. Now, does this mean that...
+
+[11:48] similar thing is going to happen are we going to see a a run-up in the price like we did previously which is then going to culminate in this coming to a point and then sharply increasing which will then lead to a sign change and then the 100 week moving average will then start increasing again potentially for the entirety of the next bull market
+
+[12:08] So I know if you're not familiar with calculus, this stuff might be a little convoluted. I assure you if you just take a little bit of time to try to understand what's going on, I think you can really take a lot away from this. If you guys like this content and you want to see more of it, please like and subscribe and turn your notifications on. And we will continue to look at these types of charts in the future. So again,
+
+[12:36] This whole video is based on the derivative of the moving average with respect to time times the inverse of price. We looked at the 50-week, we looked at the 100-week, and we looked to see how once the slopes change and they really get above this zero threshold and they become positive, there has historically been no looking back in the bull market. And the 50-week...
+
+[12:59] We've already crossed it. We've already crossed it to the upside, so it's already positive. The 100-week is currently decreasing, but once we see that turnaround, and actually once we just see this culminate in this valley, which might occur somewhere over here, which is on this axis, maybe that'll correspond to a similar type move with Bitcoin in this market cycle.
+
+[13:29] and just, you know, take that what you want. I hope you guys like the content, and until next time, bye.

@@ -1,0 +1,141 @@
+---
+video_id: ixCIHbaaygA
+title: "Cardano Risk Analysis"
+date: 2020-05-02
+url: https://www.youtube.com/watch?v=ixCIHbaaygA
+duration_s: 1463
+words: 4354
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 ADA risk analysis overview"
+  - "01:45 Interpreting the risk metric"
+  - "06:18 Cardano market outlook"
+  - "08:21 Dynamic dollar cost averaging"
+  - "11:20 Risk-based selling strategy"
+  - "15:02 ADA's current risk level"
+  - "18:30 Premium content and updates"
+  - "20:34 Price chart and conclusion"
+---
+
+## [00:00] ADA risk analysis overview
+
+[00:00] Hey everyone, thanks for jumping back into the Cryptoverse. Today we're going to be talking about Cardano and the native token ADA. We're going to be looking at risk analysis using the technique that I've shown for Bitcoin, Ethereum, Litecoin, and a few other coins. So if you guys like the content, please subscribe to the channel. Go ahead and click the bell icon to turn your notifications on. And check out this Telegram channel here.
+
+[00:25] that you can see at the top right hand corner of your screen. If you want to come discuss these charts with a community of almost 3000 people, we'd love to have you there. So the idea of this chart here is to identify some level of risk associated with entering into a position on ADA. Now, this is not financial advice. This is just a risk metric that I came up with. You know, I share basically everything on the channel.
+
+[00:52] But the risk metric is something that I do keep to myself. So just know that going into video. But anyways, the basic idea of the risk metric, as I've shown for Bitcoin, is to identify speculative bubbles where the risk is one, as well as to identify macro level bottoms, in a sense, where the risk is near zero. So you can see for Bitcoin, you know, the risk hits.
+
+[01:21] are really low levels in this region over here at the end of 2011 and 2015 and 2018 and even started to come back down earlier this year when we saw that pretty significant drop in a single day. So this is the idea of the risk metric. It essentially goes from zero to one with a zero being historically low level of risk and a one being historically high. Now
+
+## [01:45] Interpreting the risk metric
+
+[01:46] I can tell you at least that the risk metric does not only depend on price, it also depends on time. For instance, you can see here the risk was dark blue, meaning overall it was as little risk as it has historically been. Whereas over here the risk is actually a little bit higher despite the fact that the price is lower. The reason for this is the risk is lower here based off historical data.
+
+[02:15] and looking to see how much it had dropped in such a short period of time. Whereas in this region, we've more or less just been in an accumulation phase, and so the risk associated with it is a little bit higher than when eta was down significantly from its peak in such a short period of time. So I hope this helps you get a better understanding for the risk metric. And it's just price is on the y-axis, time is on the x-axis.
+
+[02:44] and it's color coded with the risk metric so it helps you identify you know decent times to get in and then times to sell and obviously with such little data there's not a lot to go on but i'm more or less applying the same type of analysis here that i did for bitcoin but to ada the only difference is that with bitcoin it accounts for diminishing returns and lengthening cycles which i will do for ada at some point but just because there's not a ton of historical data for ada
+
+[03:14] it makes it hard to predict exactly what those cycles will look like. So maybe after another cycle, we can take the new data and try to come up with a better metric. But for now, this is what we have. So looking at this metric, you can clearly see, even without looking at risk, that in terms of the price of ADA in US dollars, there's more or less a bottom region, a support band.
+
+[03:41] um which historically if we dip into tends to yield a decent roi in the short term obviously this roi having been the best and then this one not being as great but still it had gone from around a little less than three cents up to 10 cents in just a few months um here again we drop back into this band and we're again moving back up um so the risk currently on on it is is 0.29
+
+[04:09] which is somewhat poetic in a sense, because if you follow the channel, we talk about what needs to happen for altcoins to really see a nice move, especially with their valuations against Bitcoin. And historically speaking, one of the things is Bitcoin getting to its prior all-time high, but some coins also tend to move when Bitcoin gets to the 20-week moving average, gets above it, and either stays above it or holds it.
+
+[04:35] on weekly time frames not daily time frames but on weekly time frames so this is one of the things that we're looking for um and and bitcoin is is going to be closing its candle here in about a day or two the weekly candle so we're hopefully going to start confirming this as a little bit more confidence into the market and seeing that confidence return to all points and we did make a video on ada maybe about a week ago or so talking about its move i think it was just over four cents at the time
+
+[05:06] um because of the launch of the dataless wallet which is the wallet that will be used on the mainnet and since then ada has continued its move we basically said if bitcoin if bitcoin gets above the 20 week which it did then ada will continue to move but likely it would lose valuation with respect to bitcoin um initially because you know typically when bitcoin moves over the 20 week i'm not sure if i said that in that video or not but it is something i say in a lot of videos
+
+[05:34] that when Bitcoin is below the 20-week or, you know, when it's making that move above it, other coins tend to underperform. But then later on, as long as Bitcoin can hold that level, that's when a lot of altcoins tend to shine. So here I'm removing the color-coded dimension so that you can see a more quantitative value of the risk. So the Y curve is the price of eta, and it's plotted on the primary Y axis on the left. The orange curve is the risk, which is basically just taking the color out of it and plotting it.
+
+## [06:18] Cardano market outlook
+
+[06:05] from 0 to 1 and it's plotted on the secondary y-axis on the right. So you can see that the orange line corresponds over here, the white line is over corresponding to over here. The reason it goes from 0 to 1 is because it's been normalized accordingly. We're going to assume that the price of ADEL will likely not increase this quickly in a subsequent cycle just because of the nature of diminishing returns within the cryptocurrency asset class and also because we would expect that even if we were to go up
+
+[06:34] this much that it would take a longer period of time as we've seen time and time again with bitcoin and a few other coins in the same manner we would likely not expect such a drastic a drastic drop in the price of ADA over such a short period of time so we're basically taking this first cycle to try to understand what might happen in a subsequent cycle based on what bitcoin has done now obviously ADA is one of those coins that there is you know there's risk associated with it more so than bitcoin
+
+[07:04] um but you know if it is able to to capitalize on on some of the market share here in terms of um proof of stake because there are a lot of coins that are trying to do this obviously and be transitioning to this at some point ethereum being one um then you know it ada really could take some of that market share but you know we'll have to see what happens we've been on this timeline for a long time
+
+[07:30] in terms of the release of Shelly. It's no lie. We're not here to just shill a specific coin or anything. We want to tell you the facts. It's been a long time coming for Shelly to be launched, but as a programmer myself, I understand that things can take longer than you anticipate. At least the testnet is launched. Bugs are being worked out over on the testnet. If you had ADA,
+
+[07:59] in either your data list or your wallets, and you can be actually running on the testnet right now and getting real ADA. And the mainnet will hopefully be launched sometime later this year. But I want to talk to you guys about an idea that I've covered on the channel many times, but in case you haven't seen it before, I'll go ahead and cover it here for completeness. And the idea is dynamically dollar cost averaging. So you can imagine...
+
+## [08:21] Dynamic dollar cost averaging
+
+[08:27] a static dollar cost averager. So basically this person just puts in X each month. They say, okay, I have $500 a month. I'm going to put into cryptocurrency or into ADA. I'm going to put in $500 every month, no matter what. And that's a fine strategy. If you want to stick with that strategy, that's fine. And then in the same way, maybe these people sell 20% at various levels on the risk chart.
+
+[08:54] Maybe they don't, maybe they just try to time the all-time high, but we know how that goes. Sorry if that was too soon for some people. But it's time to recognize, if you haven't yet, that you are human and that you should not anticipate being able to methodically time the top perfectly in a way that will leave you maximizing your profits when, historically speaking, how often have you been able to do that?
+
+[09:22] uh so so you know give yourself a little bit of slack so the idea is is dynamically dollar cost averaging and what it what it entails is essentially identifying a base value of x that you put in it could be a weekly time frame it could be a monthly time frame and then you multiply it by this this multiple depending on what the risk of the asset is at the time so if it's if it's between say 0.4 to 0.5 risk ban
+
+[09:50] then you're just multiplying it by 1. So let's suppose your x is $100. So then maybe this month you put in $100 if the risk is between 0.4 and 0.5. If the risk is between 0 and 0.1, you multiply that $100 by 5. So then you would put in $500. This allows you to get your weighted risk as low as possible, but you really want to be doing this during a multi-year accumulation period like we've been in.
+
+[10:18] We've been in this for years now, and following this strategy will help you accumulate, historically speaking, it'll help you accumulate more ADA while minimizing your risk associated with accumulating that ADA. Now, obviously, there are caveats to that. If price were to just start going up monotonically, then clearly the lump sum method would have been better. But this is one way to manage risk within the cryptocurrency asset class, which is a very...
+
+[10:47] you know challenging asset class to to deal with in terms of risk management just because of the high volatility but this offers you some way um to do so um and if you if you're happy with it and and you can stick to it then it just becomes a you know a methodical numbers game in a sense you're not too concerned about um what's going on in the short term or you know if you're squeezing every last penny out you're just sticking to your to your game plan
+
+## [11:20] Risk-based selling strategy
+
+[11:15] and you're running with it for years so then eventually you get into the cell region now for bitcoin i i call the cell region for me it is and remember this is not financial advice but for me for bitcoin the sale bands start from 0.5 and go up to one with with altcoins i i tend to i tend to actually front run this risk a little bit and start
+
+[11:39] looking at dollar cost average my cells between 0.4 and 0.5, not only because of the lack of historical data, but also because these risk metrics for altcoins have not been optimized to account for diminishing returns and lengthening cycles. So because of that, we would anticipate that the risk in the next cycle would not reach the risk stand of 0.9 to 1.
+
+[12:06] because we would assume the volatility would be reduced and then the price, whatever price it's going to, it would take longer to get there than if it had been, say, in the previous cycle. So then that's why, you know, for the most part, I imagine a peak for ADA in terms of, say, the risk chart could actually be between 0.8 and 0.9 rather than 0.9 and 1.
+
+[12:28] And this is nothing against the price of data or anything. It's just a function of the model. And I was just telling someone today, one of the things we do know is that all models are wrong, but some are useful. And we try to take the ones that are useful and take it to where it can benefit us in some way. So the idea here is that if you're following the dynamically dollar cost averaging your buys, then you can also propagate that same strategy to yourselves.
+
+[12:58] and selling in these intervals of y, 2y, 3y, 4y, and 5y. And the way you calculate y is you just take up, you sum these up, so y plus 2y all the way up to 5y would equal the total amount of eta that you hold. So then if you just, you know, move the equation around and solve for y, you get the y equals the total number of eta divided by 15. If that is the case, let's suppose, sorry this is a little bit off screen, but let's suppose that you have
+
+[13:27] 1,000,000 eta. Then when the time comes, then Y would be 66,666 eta. And if we were to draw this out for all the different levels, this would say you're selling 66,666 eta between this first span, 133,000 between 0.6 to 0.7, 200,000 between 0.7 to 0.8, 267,000 between 0.8 and 0.9, and 333,000 between 0.9 and 1.
+
+[13:56] And remember, this is assuming that we would actually get to this final risk ban, which, you know, I am somewhat skeptical that we would reach that level, considering, again, that it doesn't take into account diminishing returns and linking cycles. So just take that into consideration. Because of this, for a lot of altcoins, I think it's appropriate to, at least for me, to begin selling. I begin selling. This is not financial advice, but I begin selling.
+
+[14:24] between a risk band of 0.4 to 0.5. And we've showed this with Ethereum about four or five months ago. In fact, with the first video I did on Ethereum, I showed basically the primary buy regions between a risk of 0 to 0.3. And then between 0.3 to 0.4 was kind of like the gray zone where, you know, if you want to add a little bit more risk to your portfolio, then you could continue to buy.
+
+[14:49] But if you're a little bit more risk averse, that would be the time to neither buy nor sell. But it could just be something that you aren't really doing a whole lot in that region. You're just kind of playing the waiting game in a sense to see where things go. But if you wanted to have a little bit more risk, say higher than 0.3, then you could go up to 0.4. You can see that if you do follow this, then it would have allowed you to sell.
+
+## [15:02] ADA's current risk level
+
+[15:14] back in 2019 and again in 2020 when we came above that level. So we are heading up right now. Again, we're looking at the orange line, not the white line. The white line is the price. So the orange line you can see here, it's about to break through this 0.3 band. So currently the risk is 0.29. So if you're looking to pick up some ADA in this band, it could be your last opportunity for a while.
+
+[15:43] A scenario in which it wouldn't be your last opportunity is if Bitcoin gets rejected down, it's currently at around the 50-week moving average, if it gets rejected down to the 20-week moving average, and that especially if it falls below the 20-week moving average, then we would expect the risk of ADA to start coming back down. We would also expect the price of ADA with respect to Bitcoin to also drop, just because when Bitcoin is below its 20-week moving average, most altcoins tend to underperform compared to Bitcoin.
+
+[16:12] which many people have learned the hard way at this point. So take this into consideration. If we were to get above the 20-week, or sorry, if Bitcoin were to stay above the 20-week, then the price of ADA could really start moving. And then you can almost feel the risk regime start to shift just internally because you clearly had missed that, you know, the depths of the bear market, those lower lows. And instead, now it's starting to really move up. So if you were to follow it, say, to this...
+
+[16:41] to this standard say between 0 to 0.4 and you had 1 million eta again sorry that it's off screen then your y would be around 47 619 and therefore your your cell your eta cells if you were doing it dynamically would look like this remembering that we probably wouldn't get to this final wristband up here 0.9 to 1 but if you were if you were on the off chance hoping that we did you could continue to hold you know
+
+[17:09] an increasing amount of ADA each each cell region and the reason I do it dynamically like this is because a lot of people here in the cryptocurrency asset class are a little bit more or do have a higher risk tolerance so instead of just saying selling a certain percentage or the same percentage at each risk level instead you are you know you're you're you're increasing yourselves as the risk goes up so that you can
+
+[17:34] so that your weighted risk when you sell is as high as possible. So in the same way that the buys are as low as possible, you want your sells to be as high as possible. And one way you can do that is to do it like this. And there are a lot of people out there that might say, well, why don't I just hold my ADA until the risk gets back to 0.8 or 0.9 or close to one? You can do that and maybe you'll get lucky. But what if you don't? And, you know, what if you just watch the risk say, come say to 0.75?
+
+[18:03] And then we come back down. I mean, suppose this scenario where in 2020, 2021, ADA goes, the risk goes to, say, 0.7 and then comes back down and then doesn't go back up to, say, the 0.9 regime until 2023 or something. So this could be a way to secure profits and then to maybe reinvest those profits if the risk were to drop back down into this regime.
+
+## [18:30] Premium content and updates
+
+[18:31] i wanted to to talk to you guys again about a couple of things so i'm sure some of you are going to want updates on this on this on this metric i will provide periodic updates on my youtube channel if you want more frequent updates i do publish a um a weekly newsletter um and let me show you show you that um a version of it so it's called the quantitative investor um it's essentially four to five pages it comes out every week but in the newsletter it will show you the risk
+
+[18:59] the current risk associated with ADA, as well as Bitcoin, Ethereum, and Litecoin. So it'll show you these things. You can get your weekly risk level, and then you can use that accordingly as an actionable insight into your own dollar-cost averaging strategy. In addition to the risk metric, I do provide a lot of other stuff, like logarithmic regression and analysis of traditional markets.
+
+[19:26] So if you're interested in that and you think this content is valuable, then head on over to either my Patreon page, which you can just select this tier. It's just $50 a month. It'll get you access to a weekly newsletter with risk analysis, valuation insights, and logarithmic regression, a private Telegram chat room, and access to a Google Sheet with updated risk metrics at various price points for Bitcoin and Ethereum. And I'll go ahead and add ADA to the list as well.
+
+[19:54] so that you can check in and and see that see what the risk levels are um and so this is what most people sign up for if you want uh you know early access to youtube videos one-on-one correspondence with me in terms of like weekly phone calls and stuff um you can you can check out this tier i do also accept cryptocurrency so if you want to if you want to look at that just see the description below and you can pay with cryptocurrency and you actually there is a a slight discount for doing so
+
+## [20:34] Price chart and conclusion
+
+[20:23] Mainly just because I don't have to, with Patreon, they take some of the fees, and with cryptocurrency, I'm not losing any of that. And then finally, who would I be if I didn't just pull up the price chart? So I want to end this video by just looking at the price chart of ADA. And we made a video on this about a week ago, and at that time...
+
+[20:48] The price of ADA, I think, was a little over 4 cents. Maybe it was 0.042 or 0.044. I can't remember. But again, we said we would expect this rally to continue as long as Bitcoin got above the 20-week moving average. And if you look at the BLX, which I do like to pull up fairly frequently. So if you want to look at the BLX, this will provide us the Bitcoin chart, which goes back about a decade.
+
+[21:15] This blue line here is the 20-week moving average. You can see we're currently around the 50-week, which has not been as historically important as the 20-week. When we get above the 20-week, things tend to move quickly. So we're looking to hold this either as support or to continue to moving above it. If we do, then this run will likely be extended, especially in the wake of the data-less wallet launching that'll be used on the mainnet.
+
+[21:44] um and uh you know just the imminent release of shelley even though it's you know supposedly been imminent for for a couple years now it does seem like it is actually finally uh at least going to happen sometime in 2020. i i won't be any more optimistic than that until it actually happens but i think it'll hopefully at least happen sometime in 2020. um and you know we'll see what happens so this is you know the the price of ADA again i've drawn the
+
+[22:13] lower the lower bound here in terms of where it typically finds support so this is what i'm expecting i would just expect if bitcoin continues to either hold its current level or move up then ada would continue to move up and then eventually i i would expect to see a turnaround here once bitcoin starts closing these weekly candles and
+
+[22:40] is either involved in 20 week or holding it as support we might expect to see a move there now with the reason i say that is basically based off some analysis for ethereum uh but with you know admittedly with ada we don't have as much data to go on so it remains to be seen whether something like that would occur um but it was very optimistic to see that you know that ada was moving before the rest of the market um before the rest of the market did so it was kind of out in front
+
+[23:07] And you can see that from the bottom, ADA is already up around 40% or so with respect to Bitcoin at the peak and currently up around 28% at present time. And with respect to the U.S. dollar, from the bottom to where we currently are, it's up around 150 or 160%. So this is a pretty good move. We've been covering ADA since last year. We will continue to cover it.
+
+[23:36] Again, if you guys like the content, please subscribe to the channel. I try to post daily videos. Sometimes I post more than one video a day. If you want to talk about this stuff, if you like this type of analysis, you want to see more of it, then check out the Telegram community. You can find that in the description below. We have almost 3,000 members. We're about to get our new admin for the channel at 3,000 members, so check that out. And if you want access to the premium content in the form of a weekly newsletter,
+
+[24:06] and all the other perks that I mentioned in the Patreon account, or if you want to pay with cryptocurrency, you can find that information down below, then check that out. But at the very least, subscribe to the channel, and I will see you guys next time. Bye.

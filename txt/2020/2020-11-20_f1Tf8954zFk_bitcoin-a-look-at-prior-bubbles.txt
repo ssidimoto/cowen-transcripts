@@ -1,0 +1,79 @@
+---
+video_id: f1Tf8954zFk
+title: "Bitcoin: A look at prior bubbles"
+date: 2020-11-20
+url: https://www.youtube.com/watch?v=f1Tf8954zFk
+duration_s: 568
+words: 1809
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and overview"
+  - "00:22 Regression bands analysis"
+  - "04:01 Moving averages and support"
+  - "05:04 Market cycles and bubbles"
+  - "06:49 Current market momentum"
+  - "08:41 Premium service and closing"
+---
+
+## [00:00] Introduction and overview
+
+[00:00] Hey, everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be looking just at our logarithmic regression lines, the 20-week moving average, and just generally updating where Bitcoin is in the current phase of the market cycle. If you guys like the content, please subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel in the description below.
+
+## [00:22] Regression bands analysis
+
+[00:21] Let's go ahead and jump in. So this, if you're new to the channel, which I know a lot of you are, if you're new, this is our regression band for Bitcoin fit to non-bubble data. And this is our regression band fit to peak data. And so we use these to identify momentum shifts in the market. And in the intermediate range, we would essentially call this no man's land, okay, where it's, you know, the price in this.
+
+[00:48] in this region right here, it's really risky. And there's not a clear direction in terms of momentum. But when we're down here, when we're in these little areas down here, where we're riding the fair value line, which is a center green line, we are fairly confident that the momentum shift in the near term, and by near term, I mean over say maybe one or two years, should generally be up. Okay, when we're up here, we know in the short term,
+
+[01:18] the trend will likely be down. In between, it's hard to say. You know, I mean, here's an example. In 2013, we came up, we didn't even actually make it to the top, and then we came back down. So if you actually bought at this point, you would have seen a pretty hefty loss during that retracement. I mean, this was a 75% loss or so. Well, let's actually measure it exactly. So if you measure it from...
+
+[01:45] if we measure from the candle let's be a little bit pragmatic and just measure from the candle it's around 60 loss uh as measured from the top of the candle to the bottom and and so this is a good example of you know thinking that it could go to the top and then it didn't right it kind of came halfway up maybe more than halfway up this is a log scale though so you can't really just measure it visually uh we came about that you know this far up we came close to it but then ultimately we we retraced back down and then we peaked
+
+[02:15] So approximately, let's take a measured move. So from the top of the candle, we peaked 600% higher, but 33 weeks later. Okay, so that's over half a year later, even though at the time, maybe you would have thought we would have continued on up, but we didn't. So we also know it's in similar fashion, we had one of these in 2011 too, right? We came up.
+
+[02:43] But ultimately we did not continue on up in the short term We came back down and it was a pretty significant retracement
+
+[02:50] in 2020 in 2019 we had a similar move right this one was not as pronounced as the one back over here in 2013 but we did have another one of those bubbles that did not take us to the peak if we had gone to the peak at the time it would have likely corresponded to between 30 000 up to 40 000 okay that would have been our theoretical top now of course these are eventually i mean these are imaginary lines at the end of the day there's nothing
+
+[03:18] necessarily precluding bitcoin from going above it we're just trying to use some math and say well if it follows this trend this is where it would be it's not to say that it can't go above it it just means that if it is in that region there's going to likely be a lot of pressure
+
+[03:32] and that it would be a very, very risky buy to get in at that point. But now that we're a couple years, about a year and a half later, the lower bound on this is 50 grand and the upper bound is 75 grand or so. And as we continue marching on through time, these are going to monotonically increase. The fair value of Bitcoin is now over $10,000. So over the last week or two, we know the fair value of Bitcoin, which is measured by the quote unquote non-bubble data, is now over $10,000.
+
+## [04:01] Moving averages and support
+
+[04:00] Now we also want to zoom in here a bit and just you know provide a almost basically a daily update at this point
+
+[04:08] on on you know the 20-week moving average you can see that our bull market support line is all the way down here and the 21-week ema is is at 12.3 000 and the 20-week sma is at 11.9 so that would be our bitcoin bull market support band this is what we want to hold as support in the event of a correction yes bitcoin can keep climbing higher but we always have to be ready for for a downturn and no one can tell you exactly where it's going to peak
+
+[04:38] Obviously a lot of people are predicting a local top at 20K, but we also know that it could
+
+[04:44] top at 18k it could top at 19k could also go to 25k potentially before it tops right no one really knows and so we're just going to to take a step back and and see what happens all right and and try to follow follow this move every step of the way because ultimately speaking we are still a long way away from this upper regression band i mean we're not even close if you take a measured move from where we currently are to the upper regression band bitcoin we need to go up another 200 from here
+
+## [05:04] Market cycles and bubbles
+
+[05:12] And if it goes up over the next, say, one or two, if it goes up, say, over the next one year, it'll be even higher. If it goes up over the next, say, two or three years, it'll be even higher. So we're only poking our head above this for now. We have not, you know, we haven't rallied all the way up here yet. I still think there is a long way to go this market cycle, but we also have to recognize the possibility of short-term bubbles along the way.
+
+[05:34] And this is perfectly normal. We've had bubbles along the way in the past. Some of them have taken us back into the regression band like the one last year. We've had other bubbles that take us up in 2012. And then we came back into the regression band as well. So this is just par for the course. There's nothing really unusual about it. This one did not take us into the regression band. And there is always the possibility of another double peak cycle, right, where we come up high.
+
+[06:01] maybe halfway in between, and then we come back down, and then we have another higher high later on. You could argue that we might even have a triple peak cycle if you count this as the first short-term bubble. So it could go, right? One possibility is short-term bubble, short-term bubble that's higher, right? So we have one, two, wherever this one peaks, and then maybe later it'll go to the top. So it could be, right, a short-term bubble, a short-term bubble. We're still trending higher.
+
+[06:29] And then eventually a more extended bubble that takes us even higher up. So that's a possibility as well. And we've said for years now that short-term bubbles exist. And you should expect these to happen every step of the way. Even in a bull market, we will have 20 to 40% corrections. So zooming in, Bitcoin is now in its seventh straight week.
+
+## [06:49] Current market momentum
+
+[06:56] of weekly candles in the green right so one two three four five six seven this is seven weeks in a row this has not happened that frequently in the past i will remind you if you look at this on a linear scale and let's remove the regression band
+
+[07:13] you can see how amazing this move looks, especially compared to prior moves. And we know what happened after prior moves. So again, we expect great things from Bitcoin this market cycle. I fully expect it to go to around six figures, but going up this quickly is not necessarily the best way to get there, okay? Because...
+
+[07:38] It can be good in the short term because you can take profits along the way, right, depending on what your risk tolerance is. But this type of move is not sustainable forever. And the only question is, well, how high up can we go? And in my experience, Bitcoin has a way of going higher than people expect. And you could argue now that it is already higher than people expected. Most people, including me, did not expect it to go to 18K.
+
+[08:07] this quickly, right? Not a lot of people expected it this quickly. But this is a pretty substantial move and we'll see how high this takes us. But when the correction comes, I don't know when it'll come, but when it does come, remember it's business as usual.
+
+[08:23] I would encourage you not to freak out. This is just par for the course for the market cycle. So buckle up and strap in and we'll be here every step of the way. So if you guys like the content and wanna be here as we navigate this market cycle, remember, subscribe to the channel and give the video a thumbs up. I will remind you that we are having a Black Friday promotion. If you want access to the premium list where I talk about...
+
+## [08:41] Premium service and closing
+
+[08:47] risk management, taking profits and various assets, trading in and out of momentum shifts between various coins. Remember to check out the link in the description below. There's a Black Friday discount. It'll go on for about two weeks. So check it out. You'll get access to weekly reports, weekly videos, these trading view indicators, a Telegram alerts channel, a risk dashboard.
+
+[09:08] a telegram chat room and a dca selling strategy dashboard you get access to a whole lot of stuff i would encourage you to check it out so you can lock in the lower price you have about two weeks to do so so that'll wrap it up for the video remember to subscribe to the channel if you guys like the content we'll continue to follow this this move by bitcoin and i'll see you guys next time bye

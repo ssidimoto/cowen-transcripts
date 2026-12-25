@@ -1,0 +1,38 @@
+---
+video_id: a7Wc_4ne4KI
+title: "Bitcoin Pizza Purchasing Power"
+date: 2020-05-22
+url: https://www.youtube.com/watch?v=a7Wc_4ne4KI
+duration_s: 372
+words: 917
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] hey everyone and thanks for jumping back into the cryptovers and also happy bitcoin pizza day if you're unfamiliar it was on this day may 22nd in 2010 that 10 000 bitcoin were exchanged for two large pizzas now at today's prices 10 000 bitcoin would be worth approximately 92 million dollars
+
+[00:22] since the current price of bitcoin at the time of this video is around ninety two hundred dollars uh but what's interesting to to think about is how much would one bitcoin need to be worth so that 10 000 bitcoin could feed the global population um so that's what we're going to look at in this in this video i thought it would be interesting to take a look so first of all what we have is our
+
+[00:51] pizza purchasing power or p cubed if you will and this basically is the number of pizzas you could have purchased with 10 000 bitcoin as a function of time now i should remind you that the 10 000 bitcoin were exchanged for two large pizzas now the two large pizzas at the time
+
+[01:12] were only worth about $25. But the 10,000 Bitcoin at the time were worth around $41. So the person who agreed to go buy the pizza and then deliver it actually made $16 by accepting the $10,000 Bitcoin for those goods.
+
+[01:31] So the person who actually who made the deal got a pretty good deal because not only did they get $10,000 Bitcoin, but the valuation of the Bitcoin at the time was worth $16 more than the pizza cost. So this is our pizza purchasing power. You know, you can see it starting from around two because originally it was 10,000 Bitcoin was worth...
+
+[01:55] So, you know, you can follow along and see, OK, well, 10,000 Bitcoin at various points in history would have cost you, you know, how many pizzas could you have gotten with those 10,000 Bitcoin? The interesting thing is you have to consider the price here because, you know, we're assuming that essentially we're paying $20.50 for each large pizza, which is fairly high.
+
+[02:23] uh for for most pizza standards but let's just go with that number as we continue to investigate so let's assume that each large pizza costs 20.50 let's also assume that each large pizza could feed four people now clearly these are pretty big assumptions but we have to make assumptions assumptions somewhere so the question that obviously begs itself
+
+[02:51] is what does the price of bitcoin need to reach where 10 000 bitcoin could realistically feed the global population lunch so this is what we're going to look at um so if we if we continue on we have the total number of people fed so this basically is in a given year or in a given day of a year if you had taken those 10 000 bitcoin went to your you know local pizza shop
+
+[03:19] spent 10 000 bitcoin to get as much pizza as you could how many people could it affect based off the assumptions that we've made now you can see that around the first peak we would have been getting close to feeding maybe around uh and and then by the way i should tell you that this is a logarithmic scale so each each major tick is 10x so this would be like 10 people 100 a thousand ten thousand a hundred thousand so by the first peak
+
+[03:49] that we have in in 2011 10 000 bitcoin could have fed um you know not quite i mean so this would be a million a hundred thousand so we're talking about maybe 50 60 000 people now by the second peak it could have fed over two million people and by the third peak it could have fed around 39 million or so so 39 million people now if we expand this out so we know that there's
+
+[04:18] According to some source I used, we know that there's 7.58 billion people accounted for in the world. So there's 7.58 billion humans on planet Earth. So how can we get to this numbers where if we backtrack, 10,000 Bitcoin would be able to feed the entire global population lunch. So if we say that each large pizza can feed four people,
+
+[04:44] then it follows that we need 1.895 billion pizzas to feed the global population lunch. If each large pizza costs $20.50, then the total cost to purchase those 1.895 billion pizzas would be approximately $38,847,500,000. Now, it follows then that if we wanted to, if 10,000 Bitcoin,
+
+[05:14] had to equal $38,847,500,000, then each Bitcoin would need to be worth approximately $3,884,750. Now, are we going to get to $3,884,750 anytime soon? No, we're not. It probably would take decades to get to this point. And once we do get to that point, if Bitcoin gets to that point, then the number of people in the world
+
+[05:43] will likely be a lot higher than 7.58 billion people. But again, what's a few billion among friends? Happy pizza day, everyone. I hope you guys enjoyed the video. If you guys like the perspective that I provide, feel free to subscribe to the YouTube channel. Check out the Telegram channel, which you'll find a link to in the description below. And also check out the premium list if you like looking at Bitcoin using various data science models, including now our pizza purchasing power. See you next time. Bye.

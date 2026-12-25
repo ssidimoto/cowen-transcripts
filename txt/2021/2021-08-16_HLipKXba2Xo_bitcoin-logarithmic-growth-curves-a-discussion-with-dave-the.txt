@@ -1,0 +1,313 @@
+---
+video_id: HLipKXba2Xo
+title: "Bitcoin Logarithmic Growth Curves (A Discussion With Dave The Wave)"
+date: 2021-08-16
+url: https://www.youtube.com/watch?v=HLipKXba2Xo
+duration_s: 3204
+words: 7105
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:45 Various Models & Different Paradigms"
+  - "03:45 Logarithmic Growth Curves (LGC)"
+  - "05:17 The Fundamental Concept"
+  - "08:10 Indicators Falling Short"
+  - "10:00 Geometry"
+  - "11:00 “New Kid on the Block”"
+  - "12:30 S Curve"
+  - "13:03 Stable Between $500K and $1M"
+  - "13:42 Diminishing Returns and Plateaus"
+  - "15:10 Boundaries of the LGC"
+  - "15:58 Wearing Different Hats"
+  - "18:26 Short, Medium and Long-Term TA"
+  - "19:13 There’s No Certainties"
+  - "21:30 Initial Summary"
+  - "22:55 Medium-Term Outlook"
+  - "24:19 Cycle Theory Revisited"
+  - "29:45 When Peak?"
+  - "30:30 LCT… we have a problem"
+  - "32:55 Boom & Bust… Getting Messier"
+  - "34:20 When Bottom?"
+  - "37:34 Bullish on Alts"
+  - "40:15 100K in 2022"
+  - "42:35 Models Getting Tested"
+  - "44:07 Alts vs. Bitcoin"
+  - "45:49 The Layered Approach"
+  - "47:52 HODL, Swing and Trade Secrets"
+  - "48:58 “Juggling on a Tightrope”"
+  - "49:50 Final Summary"
+  - "52:10 Outro"
+---
+
+## [00:00] Intro
+
+[00:00] Hey, everyone, and thanks for jumping back into the cryptoverse. Today, we're going to have another discussion with another person in the space. We had a video the other day with Plan B, who is famously known for the stock-to-flow and stock-to-flow cross-asset models. There was someone that was brought up a couple times during that interview, Dave the Wave. And so I thought, what better thing to do than just bring him on the show?
+
+[00:29] and show us a different perspective to the market. So remember, having more than one perspective, in my opinion, is key to successfully navigating the cryptocurrency asset class. So Dave has a fairly popular Twitter page as well. We will link that down below. I would encourage you guys to go follow him. But yeah, Dave, it's a pleasure to have you on the show. I'm happy that you've agreed to come and show your perspective on Bitcoin. Thank you.
+
+[00:59] Yeah, all good. I enjoyed your video the other day with Plan B, and I thought doing a follow-up video, maybe discussing my ideas, but better in the context of your guys' idea would be a good way to go. Yeah, so there's all sorts of theories floating around the crypto space.
+
+[01:22] i you know i always find it fascinating to you know to find various models sometimes they differ by a lot sometimes they're not that different but could you could you walk the audience through what you see in the market like what do you see happening where where is bitcoin for you and and just give me your general thoughts on that yeah i i think um when it comes to models you'll find various
+
+## [01:45] Various Models & Different Paradigms
+
+[01:53] people are going to come up with their models, but they are based on, I think, a lot of the time they're based on different paradigms. I know that's a bit of a buzzword, but, you know, we all have some sort of conceptual apparatus by which we interpret things, right? And, you know, I know you maybe favour the quant.
+
+[02:23] side of things, the math side of things, which is great. And I think maths and the technicals are really good, but I, I, my focus is a lot of it is on the macro, macro ideas, macro concepts, which is a little bit more qualitative in contrast to quantitative thinking. So, you know, we sort of, we have a different models and they're based on different paradigms and often
+
+[02:53] they can appear unintelligible to each other. And yet there's room for a conversation among them. I've got sort of Thomas Kuhn in mind here with his idea of paradigms. But, you know, that's first and foremost before you can start getting into models and how they can be different and yet at the same time a little bit similar. Right. Yeah. So,
+
+[03:26] Where do you, you know, with your, I would say, so with your qualitative view of the market and this macro outlook for Bitcoin, what are you thinking right now? Okay, you can see my screen. Yep. Yep. All right. So the main idea that I've had for quite some time is the LGC, what I call a logarithmic growth curve.
+
+## [03:45] Logarithmic Growth Curves (LGC)
+
+[03:58] It's slightly different to log regression. And I was looking at log regression, uh, a bit earlier, which interestingly plan B was also looking at, uh, if I, um, you know, something like this, uh, you know, where, where that line was a mean and the tendency was this would
+
+[04:29] this line would keep coming down, right, as the market developed. And I got to, I think, pre, just before this crash we had here, right, I was very much looking at this blue line as a meme, right. I hadn't really thought of lowering this line further down as more of a technical support for the price.
+
+[05:00] But after this crash here, where we went from 6 to down to 3, the 3K range, it just hit me that, well, actually, this could be already drawn and into a log LGC. Now, the fundamental concept, like I mentioned concepts before, because the LGC is primarily a concept, right? A logarithmic growth curve is something that plateaus. You get explosive.
+
+## [05:17] The Fundamental Concept
+
+[05:30] moves at the beginning right exponential explosive moves and then this thing plateaus eventually so it kind of has to be in my mind it has to plateau out at the top here and i've got that plateau between 500k to a million k right the numbers get pretty big in here and yet in a geometric or logarithmic sense they're not it's not that that much up here um
+
+[06:01] So, yeah, the LGC is pretty fundamental there. Now, I noticed people around this time or around this time here, people started thinking about an indicator, using an indicator for LGC, and I've got that here. So there was this indicator drawn, and I think this come out before the second capitulation event, right?
+
+[06:38] Right. And I've actually got a, I've actually got a, well, I did have a tweak for that. Let me get rid of this. So, you know, this is going back in March last year, over a year, a year ago, right? And, you know, I thought, as soon as I saw this, I thought this is not.
+
+[07:28] a logarithmic growth curve. First, it seemed pretty high for the curves that I'd drawn. And I suspected, well, it's gone too high. And sure enough, you know, I said at the time, no wiggle room to the downside and it doesn't plateau, as a log growth curve should do. So going back to this chart, you can see that, you know, really, it closed beneath it.
+
+## [08:10] Indicators Falling Short
+
+[08:02] when price bounced back up i think this took us all well most of us by surprise here um you know it fell well short of this where did it have it at like 100k is that where it had it out it's got it um yeah it's got it at 100k um that would have been 100k though back in back in april or may
+
+[08:36] Let's have a look. I've got this. I've got the hair here. Yeah, 100K. Bangor on 100K. My LGC, it was a bit lower, 70, 80K. So, you know, price fell. Just pretty much went from, see, the LGC price never closed below it. And price went right to the top of this channel. Pretty much. It didn't quite touch the top, but pretty close, right? A lot closer than the syndicator. Now,
+
+[09:06] The other problem with this indicator is it's why I call it the curve to nowhere, right? See that? It doesn't plateau out. These lines are all over the place. And so, you know, so you can see the attempt to draw a formula for it. But see, what I've tended to do is with this LGC, let's get, sorry, let's get rid of this one.
+
+[09:37] is I've just hand drawn it, right? And, you know, that could be like seen a bit crude, but what we're dealing with, I think, here is a geometry. So, you know, the logarithmic scale that most of us are familiar with, right, is also, this is all about geometric values. So you can, a lot of my TA is geometry. It's a spatial measurement.
+
+## [10:00] Geometry
+
+[10:06] of this y-axis, which is increasing logarithmically, right? And so, you know, you can use the tool to, if it's taken out far enough, to draw this curve, hand drawn, drawn the tops of them, they all plateau out. The essential point here is this convergence at the top, right? And I think that's something you've got on your charts too, Ben, right? You see that.
+
+[10:35] channel is converging. Yeah, they do end up converging a couple of decades from now. Right, yeah. I don't know if you have it plateauing like this. And I've got another, I've got a macro explanation for that. Well, this, sorry, go ahead. Yeah. The idea behind this is, you know, back in the day, they were talking about price discovery, right?
+
+## [11:00] “New Kid on the Block”
+
+[11:05] price stabilization, store of value, right? So that's pretty much what I have in mind here, that you've got this nascent currency, this new currency that's just come onto the block, so to speak, new kid on the block. And it's in the process of capitalization and becoming a currency. So, you know, this market cap here could be somewhere in the up there with gold, right? Maybe even
+
+[11:37] a bit north of gold. But, you know, whereas gold, that's been capitalised for thousands of years, this thing is being rapidly capitalised in over two decades. Well, two decades, right? Two, three decades. Now, the parallel here, right, for logarithmic growth is other, is new technologies. So, a lot of people talk about the S-curve.
+
+[12:07] right we're all familiar with the s curve yeah we you have uh explosive you have this uh explosive um uptake of technology and then it plateaus out now the s curve um is it's the same thing the s curve is the log curve right but on a different scale so the s curve is on a linear scale we have zero at the bottom and 100 percent
+
+## [12:30] S Curve
+
+[12:38] at the top, right? Now logarithmic, so you've got the S curve, you get this vertical rise and then it tapers off at the top, it's everyone, as you have massive option. If you put that off the S curve on a logarithmic scale, on this scale here, on the log scale, right, there's linear, that's linear. So this thing here is just taking off. And, you know, what are we thinking, 500?
+
+## [13:03] Stable Between $500K and $1M
+
+[13:09] 1 million, it'll do something like that. Okay, so it looks like on your chart, is the idea that it'll ultimately become fairly stable between 500k to a million dollars? Yeah, and you know, in a linear sense, it won't. It will be still volatile, like a stock market or an asset might be volatile, but in a log sense,
+
+## [13:42] Diminishing Returns and Plateaus
+
+[13:39] right, in this sense, by zooming out, this will be relatively stable compared to this. Like, you know, you talk a lot about returns, ROI, right, diminishing returns. So the returns up here are going to be a lot less than what we've seen here. And I've mentioned the S-curve really more just to give an example of logarithmic growth. So new technologies.
+
+[14:06] give you logarithmic growth, explosive growth at the beginning, that tapers out, plateaus at the top. And I think, I could be wrong, but my model is lined up with that, that it plateaus out at the top. You know, this is something you're quite familiar with, the diminishing returns idea, right? That as time progresses, you know, as returns are going to become less and less. Yeah, I mean, I think that's...
+
+[14:36] I mean, I think it's pretty obvious. It's an unfortunate consequence of the market. But again, if we weren't experiencing diminishing returns and we were putting in the returns that Bitcoin saw from the first couple of cycles, then Bitcoin would already be over a million dollars. I think that there's a lot of people.
+
+## [15:10] Boundaries of the LGC
+
+[14:59] hoping that we don't have diminishing returns as measured from the last cycle right which would mean yeah we still go to 300k this cycle i think is is sort of what what they're saying but that actually brings me to another question i have for you um now looking at your chart you know i i see that every time it it hits the upper um logarithmic growth curve boundary
+
+[15:25] you have sort of a downward sloping line taking it back down to the bottom. Are you speculating that Bitcoin needs to go back down to the bottom before it can go back up to the top? Or do you think it doesn't matter and it's more so it just needs to stay between the bounds? Okay, now that's a really good question because I was going to talk about that.
+
+## [15:58] Wearing Different Hats
+
+[15:54] Next was, an important distinction has to be drawn here, right? I'm wearing different hats. So today, primarily, I'm wearing my moddler's hat, right? And when I'm talking about the LGC model, yeah, I'm talking about the long-term. And so as far as, I'm not too concerned about these massive...
+
+[16:27] divergences or moves off the mean, I'm kind of more concerned with this channel here, right? And I think, you know, along with yourself and plan B, I'm probably kind of more concerned in a way with this mean price being in, staying in here. So the difference, so that's a similarity, but the differences of course would be
+
+[17:00] if price moved above this if price moved price carried on here you know it did 10x and it does another 10x or whatever up here um this would be invalidated right so the model of the other is this this you know i'll just get rid of that oh well goodness me that's just if if the focus that becomes this instead right
+
+[17:32] which you have just mentioned, right? Right. Then this, then I'm wearing my TA hat, medium term TA. Now the medium term TA, the nature of TA is it's fallible and everything's fallible, right? But TA is, the medium term is less probable than the longer term, right? So medium term TA, I consider
+
+[18:06] Third, expect it to be wrong. Short-term TA, I half expect it to be wrong, right? Short-term, we're talking about probabilities. Probabilities, you're talking about qualitative thought, I think. It's hard to quantify these things, right? So in shorthand, I would say short-term TA, half expect it to be wrong. You're basically gambling. So I don't do day trading and, you know, sure, why not have it?
+
+## [18:26] Short, Medium and Long-Term TA
+
+[18:36] have a bash at it but don't put all your money into day trading where you're going to get wrecked then you might as well go to a casino um short term ta half expected to be wrong it's interesting do a bit medium term ta the odds are more in your favor right so i will do a lot of medium term ta um and i third expect it to be wrong right long term and long term's the model
+
+## [19:13] There’s No Certainties
+
+[19:07] I quarter expect this to be wrong. So that's the way I'd phrase it. So I'm hedged every which way, right? I'm hedged because there's no certainties. And everything is based like, you know, some people are looking for certainty and that's a natural desire. But I don't, I think it's more rational to just recognize, well, the future's uncertain and you build, that's your basic.
+
+[19:37] building platform and on top of the uncertainty principle you start developing your models and your TA and whatnot and so there's lots of hedging going on within that and I consider uncertainty actually a virtue of the system you know but it's not anything goes it's like well you know like this LGC I'm pretty confident in it
+
+[20:07] I think confidence is a good word, right? You can have confidence in something, but you don't think it's a sure bet. So coming back to your question there, Ben, this is medium term TA. The LGC model, price, yes, just has to stay within here. So it could do, like you're talking about the lengthening cycle, right? So we both agree on DR, right?
+
+[20:35] But whether or not you've got a lengthening cycle in here, you know, that's an interesting question, and people might have different views on that. But if price went up here, it's fine for the long-term model, as long as it didn't go north of 100k, right? If price goes down, it's fine. It's within these parameters, it's fine. If price goes up here, my medium-term TA is kaput, which I third expect.
+
+[21:05] to be wrong anyway. And that's why I trade alts because on the alts, I tend to be a bit more bullish, which is a hedging strategy and which I call that negative capability. You know, you're juggling a few different balls. The last thing you want is one hermetically sealed system of certainty, right? I'm very much, as a trader, very much interested in playing the alts. So you would say,
+
+## [21:30] Initial Summary
+
+[21:36] Long term, which is what you're most confident about, we will stay within the channel, in the logarithmic growth channel. Short term, it's more or less a wash because it's really hard to predict short term moves like what's going to happen tomorrow. No one really knows. But medium term, you hedge your bets by figuring out what you think Bitcoin is going to do.
+
+[22:03] but you're not necessarily trading your bitcoin you're trading your altcoins and you you trade them based on how you feel bitcoin will perform that's right and the ultimate volatile against usd okay all right a lot of people want to trade their alts against bitcoin but if you're going to be fully hedged and you've got you're long your bitcoin and you're long a few major alts
+
+[22:32] then you're wanting to trade the volatility because the alts are more volatile and the natural partner is USD, right? And it's more volatile against USD. And you're taking profits in USD. So you're fully hedged and you're counterbalancing your long positions. So what would you say your outlook is for the rest of 2021 and maybe 2022 and 2023? Do you have...
+
+## [22:55] Medium-Term Outlook
+
+[23:02] sort of like a medium term i mean i know that's not that's not necessarily the macro scale because i think with when you talk about the macro scale you're talking about the next couple of decades um but with the medium term let's say you know the next like through the end of the year going into the next couple of years what are your what are your thoughts on the market oh so we're getting this i mean we're moving away from the model now into um
+
+[23:33] TA, right? Medium term TA. Would you agree? Right. Yeah. I mean, I think. Yeah. Yeah. I mean, so you have your logarithmic growth curves, right? And we generally, so you're saying you would generally expect it to stay within those bounds no matter what. In terms of, you know, like it doesn't really matter if it breaks the downtrend or not. It's just going to stay within these curves. And anything further than that is just.
+
+[24:01] you know, technical analysis, which is subject, is more subject to being, to being inaccurate, right? Yeah. Yeah. And I think that, you know, that's, that's an interesting, so I draw the distinction between the long term and the medium term. Now, what I think we're talking about here is cycle theory, right? And I wrote an article about this a while back.
+
+## [24:19] Cycle Theory Revisited
+
+[24:39] And like, you know, way back in, when's this, 2018? Yeah, 2018, end of 2018. I was actually looking at lengthening cycles, right? And, you know, lengthening cycle, diminishing returns. And I was, yeah, that's all good. And I, you know, I've seen you're using this a lot also. And the idea's there. And I kind of...
+
+[25:11] I started wondering about it because I wrote an article here, Cycle Theory Revisited, at the beginning of the year. So I kind of like, you know, started finding this idea a little bit problematic because we had this nice cycle ride and then we had this move up.
+
+[25:41] And I was like saying, oh, I'm worried about this, guys. I think this is taking off too fast. And I think we were kind of on the same page there, right? You saw it's all taking off a bit fast too. And that was fine. That was like, okay, maybe that's an anomaly. But, and sure enough, it came back to the curve, right? And that was all fine. And actually I've got something here looking at that, just a...
+
+[26:18] an explanation, you know, price got overheated too, oops, spelling mistake, too quick at departure from the base. And then the bottom and again, the buy zone. So this has always been the buy zone. Like people think I'm a bear, but actually I was very bullish. It depends on your timeframe, right? Buy, buy and buy in here, buy in here, plenty of time for buying, but it's human nature. We buy the tops.
+
+[26:45] I saw price getting overheated on the parabola, because this was a parabolic rise. I'd much rather just say, chug, chug, chug, chug, chug, and there's a nice cycle up again. But it doesn't work that way. Markets, you know, and markets are not efficient. Efficient market hypothesis, see, that's where you, myself, and Plan B all agree, I think. We all think they're super speculative markets, right? They all take off on us.
+
+[27:15] And so these are kind of outliers in a way, these peaks and these dips. But I'm interested on the medium term in that because if I can trade that to my advantage, I'm going to, I'm going to, right? Because I don't have a certainty about where everything's heading. So hey, why not hedge your bets? But see, here I, you know, I called it earlier. I said, oh, this is going to correct guys. But, you know, I kept taking off and went right up to the channel. But sure enough.
+
+[27:45] It's coming off again. And the prediction here is support of the buy zone. I don't know if it'll go deep into the buy zone. I'm kind of thinking low 20K, but that's a TA call, right? Because I'm looking at this parabolic rise and a correction, a solid correction of that. And I use FID levels and TA, you know, it could be wrong, but it could be right. You know, the jury's still out on that one.
+
+[28:16] So, back to where we were. So, you know, when this took off again, I thought, well, hello, that's interesting. This before was an anomaly, but it's happened again, right? And I thought, well, this cycle, if it's a cycle, is certainly irregular, irregular compared to this one. This was all nice and neat. And actually, this one back here was quite irregular, right? And yeah, sure, you can start comparing.
+
+[28:47] this to what's going on here. But my, and you could technically, you could call this an extended lengthening cycle, right? But my problem with that, if I go back to the chart, is it all starts getting a little bit, if we're talking about lengthening cycles, so we've got, what's that, a four-year cycle? And they can be measured from base to base or peak to peak.
+
+[29:23] Doesn't really matter, right? Because the corrections are usually a year. But say we put our site, where's the peak, do you think? Out here, right? In 2022, right? I mean, ultimately, I don't know where it's going to peak right now, but I know, obviously, it ranges from some people thinking it's going to peak next month.
+
+## [29:45] When Peak?
+
+[29:53] to, you know, to people thinking that it's, we're in the middle of a super cycle and we're not going to go back down. Yeah. But just for argument's sake, to talk about lengthening cycles. So we go from, say, we've had four-year cycles, say a five-year cycle, right? It seems pretty risky. We could do that. We could, like, find support here and take off again and get a double top or a higher top at the, you know, go up to, you know, whatever. So...
+
+## [30:30] LCT… we have a problem
+
+[30:22] it's five, you know, this is about five years, right? Now, if it's a lengthening cycle theory, so you're like, if you're talking about that in a macro sense, like lengthening cycle and diminishing returns in the same sentence, then the thing is, what do we get after that? Is it going to be a six year cycle? And then after that, is it going to be a, you see the problem? Well, I think that's getting a little, yeah.
+
+[30:52] i think the problem is is and you know i've mentioned this a couple times before but um like that's that's a fair point like at some point also you know you could argue that the cycle length or the cycle length is somewhat subjective right based on where do you measure it from you know and there you can't there can always be some subjectivity in where you measure it from um yeah and yeah i mean and if you have increasingly irregular moves like we had this cycle
+
+[31:20] you know imagine imagine the 2019 um or like say i guess you know imagine in 2020 when we capitulated to 3800 imagine if we had actually gone below 3100 and put in another bottom then that would completely change things you know and it's not that hard to have imagined that it could have dumped another 800 you know yeah yeah that's right it was just a big work down
+
+[31:44] yeah right yeah so you're basically saying you know what like why don't we why don't we start calling it a certain you know length of cycle and just say hey we're going to have these these moves and it's what's more important is we're going to have uh logarithmic growth and diminishing returns within that yeah you know i i'm thinking like you know i'm thinking it's going to be increasingly regular and that the concept when i come back
+
+[32:13] to a macro concept here that i started with at the beginning of this talk is that there are macro the macro ideas here is that an increasingly liquid market an increasingly mature market it's going to be less volatile um in the sense of like cycles these big huge cycles so it's going to break up i think and so what we what we what we could be seeing here is a breaking up of these
+
+## [32:55] Boom & Bust… Getting Messier
+
+[32:45] green cycles that we saw, where this market was quite, you know, it's a new market, immature market, less liquid, you know, you hit this huge move up. And now it's breaking up into what I call little boom and bust cycles, so to speak, right, or speculative episodes. So here you get this move and then correction, a move and a correction. And it's going to be something messier. I'm thinking, like,
+
+[33:14] Who knows, right? It's like a ping-pong ball going back and forth. Yeah. Oops, that one went backwards. But yeah, exactly. So it's sort of like it's going to become a lot messier than it was earlier. And then like this one here, sure, you could say, well, that was a lengthened cycle, even if it comes back to 20K. And actually, in the midterm, I think it might do this. Come back to...
+
+[33:44] I don't say 20k, so the low 20k range, but you know, cause I mean 20k is pretty low. So I try to keep it below 20k range, right? Could come back here and then go on another runner. And technically you could say, yeah, well that was the length and cycle, but you know, the likelihood, see what I mean? It's going to like, it's going to become a lot choppier in here.
+
+## [34:20] When Bottom?
+
+[34:12] Sorry, I was just going to comment. I would say that it probably depends on what it does. First of all, if it goes back to those levels and then it just goes sideways in that bottom channel for a couple of years, then we could look back and say, well, the cycle was actually shorter than the prior cycle.
+
+[34:33] yeah yeah i mean would you say would you say that there's i mean would you say that because we already we already went down to like you know the 28 to 29k range you think there's a possibility that that was that was the bottom like that was sort of like the the shake out that we needed to to push to 100k or do you think oh okay yeah so now we're getting into ta all right yeah yeah i'm just i'm just yeah everyone everyone wants to know everyone wants to know these opinions
+
+[35:02] Fair enough too, and I got no problem with, you know, when I start doing TA, I mean, you know, I'm not concerned about it being invalidated because the medium term TA can be invalidated. That's fine. It's not my model. It's the LGC that's sort of like my, you know, my precious, so to speak, right? That's the model that we'll see work out.
+
+[35:28] But yeah, I mean, yeah, let's, why not look at that? Now, okay, let's get rid of that, these things, these cycles. And so I kind of like, I've got rid of cycles out of my mind altogether now, whereas when it comes to medium term, right? And I just love the simplicity of this chart, right? So we've got the one year moving average here.
+
+[36:00] And interestingly, that is meeting right on a bisection of the LGC, right? So let's emphasize that. And technically you've got this parallel going on, and hey, look, it even went north of this wine here, took a while to roll over. And, you know, the thing is with medium-term TA, it takes time to play out, to be...
+
+[36:35] validated or invalidated, it takes time. So I don't, I won't really know for a month or so if this plays out, right? It could, who knows? That's a rounded top. Whereas these, and this is the explanation I have for that, is it's a more mature market. Maybe these things, we're not going to see these things again. That was what everyone was looking for too.
+
+[37:02] That's right. Everyone was, there's no blow off top, right? Everyone was looking for that. And so it's rounded. And if it did blow off, it probably might've hit the top of that channel there. Right. Um, which is only, you know, like yourself, I trust this line less than I trust this one, cause this is where all your data points are. Um, but you know, this, this is yet to play out. Um, I've, I think it's, I, two thirds expect it.
+
+## [37:34] Bullish on Alts
+
+[37:33] to come off. Now, I've been pretty bullish on the alts, anyone following me on the alts page sees me, I've been buying the dips and establishing positions for the longer term. And yet, on Bitcoin, I'm talking about this correction, you know, and once again, that's wearing different hats. So, you know, it takes time to play out. And there's a lot of
+
+[38:03] different factors involved in this because this could correct back down here and, you know, do something like it did in here, right? And then you could see a final washout. And I was looking at this right from day one. I was predicting this would roll over and the natural parallel is these. But you know, it's funny because we look at the number and
+
+[38:37] When I look at the low 20K range, say it came down to, it did eventually, I'm thinking one year correction, one year, one year, this year, corrective year, right? Say it comes down on a capitulation, and here, you know, it's still a pretty good price, but we have, it's human nature, we have these peak prices fixed in our mind, right? Rather than the average.
+
+[39:09] the main price, which really is this, this, um, one year average, right. And it was down here for quite a while. These were all very good prices and you know, it's, it stayed up for a while, but yeah, that's, that's my main view that it's going to, um, come off. I don't think it'll go deep in here. I think it's, I think just the same as you didn't see
+
+[39:41] the blow-off top, right, I doubt you're going to see, you know, it's such a capitulation. And that, I think, you know, I think that is due to increasingly liquid market. So this rounded top here could be reflected in a rounded, maybe a capitulation from this level down.
+
+## [40:15] 100K in 2022
+
+[40:12] rounds out, I'm speculating here, right? And then it could take off, it could take off again, because no one expected this. And then no one expected this again, so high. So it could come out, come down, and then take off again. And I wouldn't be surprised to see 2022, a really good year, and price and getting our 100k next year.
+
+[40:39] So you would speculate that 100K is more likely to happen in 2022 than it would be to happen in, say, 2021? Totally. Totally. I would be very surprised. And, yeah, you know, it could spike. Yeah, I mean, even the logarithmic growth curve that you have sort of seems like...
+
+[41:05] it would theoretically allow for around 100k like if it went to like by the end of the year if it i mean if it went to 100k it would still be more or less constrained in the model is that correct oh we're getting it pretty close oh yeah i think it would be you know it's getting up there right like if we look at you know draw a um you know at the end of the year what's that right
+
+[41:39] You know, if it went up to 100k, that would be, it's getting up there. Right. It'd be right about there. Yeah, I mean, if it was a spike and then come off, no problem. Right. But if it was a, what's the likelihood of that? If it went up there, it would say price did this, it would probably go bump, right? And then, who knows? It would break this curve. It would break the LGC.
+
+[42:12] So I would say, I mean, I would say 100K by December, the LGC is very much at risk of invalidation, right? Unless it corrected pretty quickly, just as my medium term here is at risk of invalidation. It just takes a bit more time. This takes a few weeks. That would take a few months to completely invalidate it.
+
+## [42:35] Models Getting Tested
+
+[42:40] This takes, this here to, like at the moment, this is being tested. But it was tested back here. That's what you expect. You expect it to be tested. Yeah, I mean, all models. LTC was tested here. All models are constantly getting tested right now. And that's the strength of the model. You want to have like a crucial test because that kind of confirms it. Shows how robust it is, it's tested, and you get the confirmation.
+
+[43:08] So, you know, this needs to, if the price over the next few weeks on my, did a double top, then my medium term TA, that's invalidated. That's okay. That's TA. It's not bloody, it's not a dogma. There's no certainties with it. Even though the probability is, I think it's.
+
+[43:38] likely, it can be invalidated at the same time. But just as that needs a few, a little bit of time to be invalidated, the same thing would be, be involved with 100k in December. But yeah, it's pretty unlikely, and if I, you know, I would be prepared, I'd throw the towel in if price was north of 100k this year, for sure.
+
+## [44:07] Alts vs. Bitcoin
+
+[44:05] Would you say, you mentioned that, you know, you've been with altcoins and whatnot, you're fairly bullish on them. If you think that Bitcoin is, you know, more or less due for a correction, say, through the end of the year, would you, like, are you sort of concerned about that? Or are you buying altcoins as a hedge against Bitcoin just going up?
+
+[44:30] and making sure you're buying those more volatile assets to sort of cash in on that? Or are you sort of just playing the altcoins as more of like a short-term play during this move by Bitcoin? Oh, yeah. Yeah, I did have something about that. Because, I mean, normally we would expect, like if Bitcoin...
+
+[45:10] if bitcoin were to drop like we would probably i mean altcoins would probably drop a lot harder yeah well you know this is the the old trading is a pure play on volatility and it's a hedge right and so when i do my bitcoin charts and my long-term bitcoin charts i'm wearing one hit and when i'm trading the else i'm wearing another hat
+
+## [45:49] The Layered Approach
+
+[45:39] Because I'm hedged. It's like, I call that negative capability, right? And I'm more interested that the next certain thing, besides the LGC, the next certain thing is volatility, right? And so it's a pure play on volatility. So I call this the Christmas cake or the layered approach. One layer, you want to have some assets, cash, health, you know, basic stuff, employment.
+
+[46:10] whatever right good life healthy life and then we're all invested in bitcoin core bitcoin um hopefully at lower levels um so i'm a kind of i consider myself a maximalist light but i prefer the word centrist because i'm not a maximalist so i'd hold a core in bitcoin right and then on top of that i'd hold a few major alts
+
+[46:41] for the longer term, and by long term I mean until the next market, right, could be a couple of years away, a year or two, and I'll be selling most of that, right, I might even sell a bit of Bitcoin, right, because the whole point of all of this is to realise real wealth, right, to make profits and put them into real assets and, you know, level up.
+
+[47:12] in terms of your real worth, not just digits on the screen, right? And then on top of that, right, so there's a few layers going on here. On top of that, I'm swing trading to more volatile levels for USD. So this is a, I'm wearing a different hat again. So here I'm a USD bull. And so recently, this year when, I mean, people
+
+[47:39] It was sort of, it's only after the event that people started saying, well, was that a bull market? Was that an old season? Right? And then prices, you know, start coming off or taking off. But I got on quite low and I sold a lot, you know, and so this was quite a lucrative trade here. And I've also, I distinguish
+
+## [47:52] HODL, Swing and Trade Secrets
+
+[48:03] I'm giving away some of my trade secrets here, but I distinguish between the position longer term, hold, right, and the shorter term, swing trade, swing trade, position trade. Now, that's not day trading, that's multi-month swing trading. I'm getting a bit of feedback here. And then on top of that is leverage day trading, if you must. I mean, that's fine a little bit.
+
+[48:37] on top of these, but if that's your main layer. I'm getting some feedback here, Ben, on the volume. How are you? It sounds fine on my end right now. Right. No, it's not too bad. So, you know, it's complexity, isn't it? It's not a lot of people looking for simplicity, but if you're trading...
+
+## [48:58] “Juggling on a Tightrope”
+
+[49:04] There's complexities involved here. I compare it to someone juggling on a tightrope. So you're walking across a tightrope, you've got pitfalls on both sides and you're juggling a few different balls. That's the life of a trader slash investor. You can't reduce everything down to some simple model, even if you have a model, or some fundamentals.
+
+[49:35] You've got to be a little bit more flexible. So yeah, that's my approach on the alts. Okay, yeah, thanks for sharing. Well, you know, we've talked about cycle theory, or lack thereof, right? Diminishing returns, the logarithmic growth channel, or logarithmic growth curves.
+
+## [49:50] Final Summary
+
+[50:01] Is there, you know, I appreciate you coming on today. Is there any last charts or words you would like to say to the audience? I think we've pretty much covered it. What have I got up here? Yeah, I'll maybe finish up with going back to the LGC, right, to the model, because, I mean, that's our focus, isn't it? Focusing on the longer term models. We all want to know what price we'll do.
+
+[50:40] today, tomorrow, by the end of the year. But, you know, if we're investors or longer term traders, it's the models that are of primary importance. But I found that interesting, like listening to you and Plan B talk the other day that, you know, I think a lot of us were looking at this logarithmic regression, you know, how, no, it's not going to work.
+
+[51:14] You know, with price coming down here, this mean was too high. And so this is tended to be, we drag this down. You know, the trend lines are unsustainable. The multi-year trend lines, they get broken all the time. And, you know, bringing this, oh, yeah, I'm getting bad feedback here, Ben. I don't know if I can carry on. But bringing that LGC
+
+[51:48] mean down to support is the crucial aspect. So finishing up the curve, you know, that, so it's sort of like you've got a combination of them. Oh, look, I can't even talk. I'm getting feedback now. Okay. Well, I mean, I think we, we, we've gotten the general, the general idea behind the, behind the model, the logarithmic growth model.
+
+## [52:10] Outro
+
+[52:19] um and your thoughts more or less like medium term on on what you're you're sort of expecting but that again is different than the than the more macro model that you've that you showed but i mean you know i really wanted to bring you on the channel again because uh you know you were mentioned on the the interview i did with plan b so i thought you know a lot of people would like to hear a different model
+
+[52:43] and so i do appreciate you coming on on the show and presenting it again if you guys are watching this go check out dave the wave on twitter we will link his twitter page in the description below okay so make sure you guys go check him out it was a pleasure to have you on dave and i will i'm sure i'll talk to you again very soon okay thanks a lot ben if you want to check me out on twitter easy enough to find
+
+[53:11] you can if you go into my profile you'll find my newsletter and information about the alts page also all right cheers for that

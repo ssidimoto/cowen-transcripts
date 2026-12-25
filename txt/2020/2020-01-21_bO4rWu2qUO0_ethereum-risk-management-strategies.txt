@@ -1,0 +1,157 @@
+---
+video_id: bO4rWu2qUO0
+title: "Ethereum: Risk management strategies"
+date: 2020-01-21
+url: https://www.youtube.com/watch?v=bO4rWu2qUO0
+duration_s: 1566
+words: 4594
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:30 Ethereum risk analysis"
+  - "03:35 Ethereum risk indicator"
+  - "07:18 Types of investors"
+  - "17:55 Conclusion"
+  - "20:35 Patreon"
+---
+
+## [00:00] Intro
+
+[00:00] Hey guys, thanks for jumping back into the Cryptoverse. Today we are going to be talking about Ethereum. We're going to be looking at risk analysis and providing an update. If you guys like this content, please subscribe to the channel and turn your notifications on and like the video. And also feel free to check out the Telegram and Discord channels in the description below.
+
+## [00:30] Ethereum risk analysis
+
+[00:20] I think the Telegram channel is approaching 1,500 members, so if you want to discuss ideas there about these data science models, then feel free to join. So what we're going to be looking at is we've provided this risk analysis for Ethereum maybe one or two months ago. I don't remember exactly when I posted it on here, but we have...
+
+[00:42] the price of ethereum on the primary y-axis over here and it's also a log scale so for those unfamiliar with log scales 10 to the 0 is 1 so this would be one dollar and then 10 to the 1 is 10 dollars 10 squared is 100 10 cubed is a thousand 10 to the 4 is is 10 000.
+
+[01:04] And then the grid lines correspond with the primary y-axis. Now the secondary, or I should say the color bar over here, goes from 0 to 1. And it's a risk indicator that I made. Now if it's dark blue, then the risk is 0. And if it's dark red, then the risk is 1. And basically...
+
+[01:27] dark red means very high risk so if it's one it's a very high risk time to get in meaning you likely want to be selling and if it's dark blue it's it's historically a good time to get into the market meaning you probably want to be buying now this is not financial advice this is just an indicator that i use myself when trying to determine long-term momentum shifts in the market so um
+
+[01:52] What we have here is, as you can see, this looks pretty similar to Bitcoin in the early days. We have this initial run-up where it actually got to dark red. And notice that this run-up here had a higher risk associated with it than this one did. And it's just an artifact of how quickly it moved up. And even with Bitcoin, this is something that is taken into consideration.
+
+[02:18] Now, the difference between this risk indicator and the one that I use for Bitcoin is the one for Bitcoin is a little bit more sophisticated because there's a lot more data to sample. So it accounts for diminishing ROI. It accounts for just the time it takes to see that diminishing ROI. Whereas Ethereum, we don't have as much data to work with, so it's a little bit simpler. So with that said, with the Ethereum risk indicator,
+
+[02:47] in the future, I likely would be selling everything if the risk ever popped above, say, 0.8, above 0.7, above 0.8. I'm going to be mostly out of the market at that point just because this is not accounting for maturation of the asset. Now, if we look into this model, you can see that the risk hits lowest point.
+
+[03:12] over here in December of 2018 and currently the risk is is you know it's not it's not the lowest it's ever been but it's currently around 0.338 so that might be important to you if you've developed your own method of where you where you might be buying and where you might be selling
+
+## [03:35] Ethereum risk indicator
+
+[03:35] So when I showed this color bar, it's obviously hard to tell the exact numerical value, so I'd like to also draw the risk indicator on a secondary y-axis. So the white line is the price, and it corresponds to the primary y-axis over here, and this orange line is the risk, and it corresponds to this axis over here.
+
+[03:55] you can see how it um it goes uh you know it goes all the way up and then it went all the way down um down to close to zero and now we've you know we're moving back up um and then we moved back up throughout 2019 throughout the first half and then through the second half we we basically went from a risk of um maybe around 0.45 or so down to um
+
+[04:21] say 0.3 and now where you choose to buy so the the risk that you choose to take is obviously up to you now there are people out there that will claim to tell you you know exactly when you should enter the market and exactly when you should exit now this is not what this channel tries to do we try to talk about
+
+[04:43] these longer term shifts and how you can dollar cost average your way into a market as well as dollar cost average your way out. So a lot of people have this mentality of I have to sell everything whenever I do sell. But when they buy, they don't have that same mentality. They'll dollar cost average their buys, but they don't dollar cost average their sales. So this is an important aspect to take away is that, you know, you're not going to, you're most likely not going to be the one person who sells the top, the very top.
+
+[05:12] And, you know, it's just not going to happen. And if you can admit to yourself that that's not going to happen, then it becomes easier to dollar cost average yourselves. You know, would you rather sell, let's say Ethereum in the next bull run were to, say, peak at, let's just say $5,000. Maybe you would sell some at $1,000 and $2,000 and $3,000 and $4,000 and $5,000. And maybe your average sell is, let's say it's around $3,000.
+
+[05:40] that's still, you know, doing quite remarkable. And a lot of people will just, you know, they'll hold everything up to 5,000 and then they think it's going to 10,000. They watch it, you know, drop 50% in, you know, a month or a week.
+
+[05:56] It goes down to 2,500 and then they become in denial that it's just a correction. And this is the typical denial mode of people in a speculative bubble. I mean, I've seen so many of them. I was a part of a lot of speculative bubbles in 2019, and I learned my lessons in years past, so I knew when to get out. And one of the ways you know how to get out is if you just post anything.
+
+[06:26] If you say anything that isn't exactly roses about the project and if everyone just labels it as FUD and just wants to kick you out, you know it's probably time to just get out of the market. So the thing with that is, I know I'm going off a little bit here, but the thing to remember is that
+
+[06:49] you know the social the social part of of the markets the market sentiment is is one of them is also a really good indicator um uh for the just for the market conditions so i also i also do use that to slightly inform uh what i'm going to do i mean if if everyone is is just um you know fomoing in and and buying like crazy then it also is likely going to be corresponding to a risk of um you know something way up here
+
+## [07:18] Types of investors
+
+[07:17] So let's just keep moving forward because I want to you know We covered some of these things in the Bitcoin video that I published yesterday So if you haven't seen that one you should go watch it
+
+[07:29] But we've talked about different types of investors, and I'm not going to go through all of them here that I went through yesterday, but I will just touch on some of them because I know some people just watch the Ethereum videos. So one type of investor that we have is the aggressive and dynamic dollar cost average investor. So this is someone who is not, you know, they're trying to be a little bit wittier with their buys. So when the risk is higher.
+
+[07:55] Now obviously they're not using this risk indicator because this is mine But I mean it's not that difficult to just create something yourself to define his risk
+
+[08:04] but they might you know dollar cost average less up here and and when we're when we're all the way down here maybe they're dollar cost averaging more um so as as the price continues to drop rapidly they're they're likely putting more into the market when the fear is high and and as it as the fear subsides and the greed starts kicking in if they are still buying then they're buying less and the reason i call this the aggressive
+
+[08:29] investor is because they're investing to very considerably high risk levels. You know, upwards of say between even 0.6 and 0.7, which if you're in investing at this point, then it's more or less, you know, I mean, all of cryptocurrency is speculative, but I would tend to say that stuff down here is more of a long-term investment.
+
+[08:54] and investing when the risk is up here, that is just super speculative that just within the next few weeks, you think there's going to be a blow-off top, and you're just hoping to basically squeeze whatever you can out of the market. So this is more of a long-term investment. Buying up here, as I said, is more speculative gambling in a sense, and just hoping that it continues to shoot up in the short term.
+
+[09:24] What we're going to be looking at here is these different types of investors. So we also have the moderate and dynamic dollar cost average investors. So this is potentially if you're buying, say, at risks between 0 and 0.5, and you're dollar cost averaging your way in, but you're putting in different amounts.
+
+[09:48] as as the price is is getting um lower and lower and as the risk is also getting lower and lower now i should point out that the the lowest price obviously does not always correspond to the lowest risk i mean if i just go back to this to this over here even the price the price here is is significantly lower than it was over here but yet the risk was higher here um so obviously you can't just correlate the price to the risk it's it's how it gets to that price and how quickly it gets to that price
+
+[10:19] So we also have, you know, this idea of, well, you've bought Ethereum and you've been buying it for years. Let's say you've been buying it ever since, let's say, February of 2018. Or even maybe you started...
+
+[10:40] buying even further up maybe you started buying in january and you're one of the ones that bought at 1400 but let's say you've just been buying buying buying and maybe you bought a little bit up here but you're putting in five times the amount when the risk was you know between zero and point one and let's say you did this for two three years
+
+[11:01] And by the time the risk gets back above, say, 0.5, maybe that is your threshold for selling. Maybe you start selling. Now, a lot of people will say, oh, the risk, you know, maybe it gets into this region. Should I sell everything?
+
+[11:16] You know, while you can sell everything, you know, that is completely up to you. That's not what I'm doing. I would say I would not sell everything the minute the risk gets into a sell band that you're comfortable with. Unless that sell band to say like, you know, 0.8 or 0.9 or higher than, I mean, at that point, you're just playing with matches in a sense if you're just holding everything. But one thing you could do is let's suppose you've accumulated 100 Ethereum during these.
+
+[11:45] you know during say these couple years you could sell them you know you could sell 20 when the risk is in this region 20 here 20 here 20 here and 20 here um and if let's suppose that we don't make it up to this risk ban over here um or let's say i should say let's say we don't make it up to a risk between 0.9 and 1 then you would have sold 20 between 0.5 and 0.6 20 between 0.6 and 0.7 20 between 0.7 and 0.8 and then um
+
+[12:14] you could have just, you know, you could have sold back on the way down. So this is one way to do it. And at this point, you know, you would have sold 60 Ethereum on the way up, and maybe you would have sold a little bit more on the way down. But the point is that you would have sold a majority position of your Ethereum. And maybe you're holding on to 20 or 30 Ethereum, but you can look back on it and say, you know, I sold...
+
+[12:37] 70 to 80% of my position at a price that was 10 times higher than what I bought it for. I'm going to count that as a win and move on. I'm going to not be mad that I held on to the extra 20 because I didn't know for sure that it wasn't going to go higher. Now, if it did go higher, you could have continued to sell. Now, this method obviously does not appeal to everyone. Some people...
+
+[13:05] you know they want to they want to push that risk further and obviously if they're if they consider between say 0.5 and 0.7 um a buy region in and of itself then maybe they're still buying in this region but another way to look at it is you could you could um sell a small percentage
+
+[13:22] at this risk because it's a relatively low risk compared to what it historically has been and then if as it goes up you could continue to sell more and more so you could sell 5 and 10 20 40 and then maybe 25 you know the last of your stack if it ever were to reach that point
+
+[13:40] Now, again, as I said, I don't think that using this specific risk model for Ethereum will ever get us back to between 0.9 and 1. I've tried optimizing it. I'm going to keep trying to see if I get something that I'm satisfied with. But until that time comes, just bear in mind that most likely the next blow off top for Ethereum, considering diminishing returns.
+
+[14:07] would maybe see a risk peak at between, say, 0.7 and 0.9, somewhere in there. So, you know, considering selling when it gets to these levels is not necessarily a bad move. And one of the nice things about it is, you know, you first have to change your mentality. If you're able to sell, let's say you just sell five out of, if you have 100 and you sell 5%, then if the price continues to go up,
+
+[14:35] then you can just keep selling and you can be happy about that. And if the price goes down and it goes back into this buy region, then you can take whatever profits you took and reinvest it into Ethereum and then grow your stack. It's basically having to admit to yourself that you don't again know exactly where to sell and you don't exactly know where the best place to buy is, but by dollar cost averaging both.
+
+[15:00] it will usually work out to your benefit and the the thing the only thing that you really have to um think about is time you know in the cryptocurrency market if you believe that it's going up in the long run and you believe that ethereum is going up in the long run then time is your friend just become more disciplined in your in your longer term positions and um don't bring in emotion to it just look at
+
+[15:26] look at where the risk is. If we were to go down from here, if the risk were to say drop to 0.1, which clearly would mean that the price took a nosedive, I would say treat that as an opportunity because this was a huge opportunity over here and this was when a lot of people were probably selling. And look what happened. I mean, you could have made about three or four X in the short term. It's when there's fear in the market that
+
+[15:55] is the most appealing to me because you want to be buying into the fear. So let's continue moving forward. I think a majority of people are the aggressive and static dollar cost average investors. So they just set aside a certain amount every paycheck and they just put that into the market and that's fine.
+
+[16:21] it you know being a dynamic dollar cost average investor requires a bit more patience and a bit more restraint because let's say your monthly budget is say 500 and you know you're over here maybe you just want to put in all 500 but you could come up with a plan to say you know what i'm going to put in 200 i'm going to put in the rest into say a stable coin and earn interest on it through decentralized finance um and
+
+[16:47] you know you could you could just move forward like that and then if it were to come down here then if your monthly budget is 500 then you only put 400 so then you've banked you know 300 from here and 100 from here that is now 400 and maybe you've earned interest on it and maybe it's at say 450 or let's say 500 just for simplicity i don't you know depends on how long obviously you have it you're accruing interest on it um you know when you get down here
+
+[17:15] your monthly budget is only 500 but you've already banked an extra four or five hundred dollars from not doing it over here and then down here and you know this would this would follow that same pattern so then despite the fact that on average you're only putting in 500 a month you're putting in more as the risk goes down and if the and obviously there is risk in that because if you don't if you know if if you were to just to pop back up over here you have to be okay not put in quite as much so it requires
+
+## [17:55] Conclusion
+
+[17:43] patience and it requires you know the acknowledgement that you know it might not be it might not ultimately be the best thing but it's my strategy that i'm going to stick with no matter what so this is an aggressive dollar cost average investor meaning you're you're buying even into high risk levels and you're you're just putting in the same amount every single month um now one of the things i would like to point out is i just wanted to compare this with bitcoin um so you can see again
+
+[18:12] you know this this over here looks pretty similar to bitcoin and one of the one of the things that i will be optimizing with ethereum hopefully in the next several months again is just making it look a bit more like bitcoin where where this um becomes uh
+
+[18:31] a darker red. But it's hard just because there really isn't that much data. So as we get more and more data, I will keep playing with the model to see if I can get a better version. But until then, I think this one serves its purpose. Just remember the ramifications. I think it's a really good buy model. I think it's a good indicator for when to buy. It's just that with selling, you're going to have to be a little bit more cautious and thinking that it might not ever get up to that 0.9 to 1.
+
+[19:00] risk level. So I think that'll wrap it up for the analysis. Now, I did want to mention that in the last Bitcoin video, I did show my dog, and people were asking, or I was polling people on what they thought she was a mix of, and a lot of people got it right, and I'm sure you can actually see her. She's right here.
+
+[19:26] In this, I was just going to see if anyone could guess what her name is. She is six years old, but I named her after a country, or I named her after a city slash town in Africa. So if you think you might have an idea.
+
+[19:46] Just throw out some guesses. Let me know what you guys think. So finally, I'm sure many people want to know the future of these risk indicators. So ultimately, I think the goal would be to put them in trading view or make them an indicator in trading view and have it be some type of model where you can just pull up at your leisure.
+
+[20:13] And just look to see where the risk is and make your own judgment. But until I put it in there, and I haven't fully decided if that's what I want to do, if I just want to put it on my own website. But if you are looking for updates every, say, two or three days, then I do have a Patreon channel. And I know I've mentioned this in several videos. But if you want to join the Patreon channel, you can see it here. It's just patreon.com slash into the cryptoverse.
+
+## [20:35] Patreon
+
+[20:43] If you want to join this, you can just join the $30 a month tier, and you'll get these patron-only updates. And this is where I provide risk updates. I usually do them at request, or every two or three days, just so that everyone knows.
+
+[21:02] you know, where the risk level stands. So if you want to join us here, you will also get access to a patron-only chat room where we'll talk a little bit higher level about some of the stuff that I'm doing. And then if you want, you'll also get the subscription to the full edition of Bitcoin Letters. So this was actually, this was first released this month for free. And if you're curious as to what it looks like, this is what it looks like. It was 21 pages.
+
+[21:32] And you can see we talk about a ton of different stuff. We talk about return on investment. We talk about your ROI for 90 days and one year. And this is broken up by month. This is your ROI based on basically how long you would have had to wait to see different levels, different return on your investments. We go into market cycle.
+
+[22:01] um return on investment from each market cycle bottom we look at the you know we look at the the arguments for the four-year cycle and against the four-year cycle we look at risk management for bitcoin we look at you know how you how you can sell and buy at various regions
+
+[22:21] we talk about logarithmic regression some of the benefits to using it some of the constraints that it has and then we even we show these fits of different logarithmic regression curves we look at decreasing volatility and try to use this volatility to estimate upper and lower annualized volatility we look at derivatives from calculus many people probably
+
+[22:46] you know, we're hoping they never have to think about again. We look at comparisons between the S&P 500. And then we also, if you haven't checked out this website, you know, go check it out. It's still in development. It's still really early on, but it's into the cryptocharts.com. So we have some live updated charts there. And then we look at the total cryptocurrency market cap. And as well, we report on Twitter polls. So this was Bitcoin letters.
+
+[23:12] and in february we're going to come out with ethereum letters now it's not going to be 21 pages i was really trying i made it a goal to get to 21 just out of respect for bitcoin
+
+[23:24] um but if if you wanted to subscribe to ethereum letters i will be providing a abbreviated version for free um and it'll just go over some of the charts not all of them but it'll go over some of them and if you want to receive the full edition then just subscribe to the 50 a month membership level and you will get a subscription to ethereum letters as well as a subscription to altcoin letters which will come out in march and this will be on
+
+[23:51] a lot of the coins in the top 10 as well as some other other coins in there as well and if you're wondering which coins it'll be um or if you want to say throw in a coin that you would like to see added just join this 50 tier and i will try to i'll i'll field requests from this 50 tier i'll make polls and whatnot um and and try to get get an idea of what people really want to see and what they want me to focus on so obviously i'll be focusing on many in the top 10.
+
+[24:20] There are certainly coins in the top 10 that I will not focus on. Obviously, Tether is one. I will not focus on that. It's a stable coin. But not all of the others, but most of the others I will go over in the top 10. And then some other sprinkled ones that are, say, in the top 100. So again, feel free to join that if you so desire. I think that wraps it up for this video. If you guys like this content, again, please subscribe to the channel and turn your notifications on and like the video. And also check out...
+
+[24:50] Telegram and Discord. And then finally, I don't really talk about my Twitter, but if you do want to join my Twitter account, feel free to, or if you want to follow me on Twitter, I should say, you can do that, and I'll always put updates there as to anything I post, and also I'll do polls and whatnot from there as well, and just make some other statements every once in a while. So if you want to follow me on Twitter, feel free to do that. It's just Into Cryptoverse.
+
+[25:20] um and also if you wanted to look at this report just go to into the cryptoverse.com and and you can basically just find it from there so i'll just show you basic really quick how to do it so into the cryptoverse.com you would just click on reports so we also have charts and videos and that will take you to these reports so you could just click on say bitcoin and go to the first edition
+
+[25:50] And then here it is. And you could even download it if you want. And then it'll pop up and you can read all about it. It's 21 pages. So again, I think that'll wrap it up for this video. Thanks for tuning in. And I will talk to you guys next time. Bye.

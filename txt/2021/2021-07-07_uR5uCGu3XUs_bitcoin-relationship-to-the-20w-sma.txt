@@ -1,0 +1,103 @@
+---
+video_id: uR5uCGu3XUs
+title: "Bitcoin: Relationship To The 20W SMA"
+date: 2021-07-07
+url: https://www.youtube.com/watch?v=uR5uCGu3XUs
+duration_s: 880
+words: 2743
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction"
+  - "00:18 Market sentiment and SMA"
+  - "02:20 Bitcoin and altcoin behavior"
+  - "04:11 Historic comparisons"
+  - "05:29 Log price analysis"
+  - "07:16 Price targets and data"
+  - "10:20 Cyclical trends"
+  - "12:14 Future outlook and summary"
+---
+
+## [00:00] Introduction
+
+[00:00] hey everyone and thanks for jumping back into the crypto verse today we're going to talk about bitcoin and the relationship with a 20-week sma if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below let's go ahead and jump in so a lot of times crypto can seem somewhat relative just like time
+
+## [00:18] Market sentiment and SMA
+
+[00:25] And the reason it seems relative is because a lot of times sentiment changes constantly, okay? If prices, generally speaking, are above the average price of the last few months, then people feel pretty good. If it's below the price of the last few months, then people don't feel so great. And if you think about it, if you think about, say, speculation, not on Bitcoin,
+
+[00:54] but using bitcoin's moves either above the 20 week or below the 20 week as a gauge as to the health of the rest of the market then i think you'd be doing yourself some favors if you if you start to think about that now what i mean generally speaking is the relationship of the spot price of bitcoin with the 20-week sma
+
+[01:17] can give us some insight okay it can give us some insight into how bad sentiment currently is it can give us insight into how bad it could theoretically get and it could also maybe help come up with strategies in terms of navigating this market cycle one of the things you guys know is that all as because we've spoken about it on the channel at length is that when when bitcoin when the price of bitcoin is below the 20-week moving average
+
+[01:44] Altcoins tend to not put in any crazy runs, okay? Yeah, I mean, Ethereum is at almost $2,400. So what, right? I mean, it's like, so what? Who cares? I mean, a few weeks ago, Ethereum was at $2,800, $2,900, and people were getting on the FOMO train, and now it's at $2,400. But...
+
+## [02:20] Bitcoin and altcoin behavior
+
+[02:09] it goes to show you how relative things are but because ethereum's price a few weeks ago was like 1700 now everyone's super enthusiastic about a 2400 ethereum the problem is what differentiates the current state of the market now to where it was a few months ago if you remember when bitcoin was above the 20-week sma and over here
+
+[02:36] it didn't really matter if bitcoin pulled back by 20 or 30 percent in fact if you remember correctly this is what we said we needed to happen we needed that to happen for altcoins to continue going crazy we wanted bitcoin to have a pullback as long as it stayed above the 20-week sma and as long as bitcoin was sort of playing in the sandbox up here it didn't really matter what happened this week was a 21 drop in february in late february
+
+[03:03] a lot of coins continue putting in new all-time highs after that okay so now bitcoin has dropped below the 20-week estimate and what has it done well all coins to some degree have lost confidence you may say what does that mean what does it mean for all coins to lose confidence it's not that the price has to go to zero though on some of them it might what it means is that they don't have the confidence needed in the short term for most of them
+
+[03:31] to put in new all-time highs okay ethereum is at almost 2400 that's still two thousand dollars away from the prior all-time high cardano is at a dollar 42. you know that's still over a dollar away from its prior all-time high so it's easy to rationalize why these moves from altcoins are are sort of just lead immediately leading to new all-time highs
+
+## [04:11] Historic comparisons
+
+[03:57] but i also think it's important to consider the the idea that generally speaking when we're below the 20-week estimate when bitcoin's below the 20-week estimate there is reason to be cautious there is reason to be cautious now does that mean that we haven't found a bottom no it doesn't mean we haven't it doesn't mean we have or have not okay for instance if you had loaded up on altcoins back in march of 2020 at the very bottom over here
+
+[04:26] and if you guys were watching this channel we were very pro coin accumulation at that time but it was because of where we were in the grand scheme of the cycle if you remember over here buying all coins right here would have been very lucrative if you had bought and then you just held off coins in and you use bitcoin as a guide um but this was a major capitulation this was a major capitulation followed by an immediate v-shaped recovery okay and if you remember
+
+[04:55] a few weeks a couple months ago i said i do not expect this drop to be a v-shaped recovery i do not expect it to be a v-shaped recovery this is what a v-shaped recovery looks like okay i mean this is what it looks like i mean it goes down and then goes straight back up and over here the speculation was well i don't think we're going to have a v-shaped recovery and if we don't have a v-shaped recovery then that means you know that that means all coins are likely not going to put in immediate new all-time highs
+
+## [05:29] Log price analysis
+
+[05:23] So what happened? We came down. And then so far, we've just been going sideways. But what's interesting is the relationship with the 20-week estimate. So the 20-week has started to curve down. And if we go look at this chart, it shows us, again, this is the natural log of the price of Bitcoin over the 20-week SMA. So it's just this simple equation.
+
+[05:48] And what you'll notice is, or for anyone who's familiar with this function, the log of 1 is 0. So if the price is equal to the 20-week estimate, then it comes out to be 0. So if you draw a line at 0, anything above that line means the price is above the 20-week estimate. Anything below that line means the price is below the 20-week estimate. If it's above it and or the 21-week estimate, it's green. If it's below both of them,
+
+[06:18] then it's red right now it's red and you'll see the current area that we're at okay so then the question becomes well how does the current sentiment of the price of bitcoin compare to prior drops how does it compare does it you know does it does it put us in in the remote ballpark as to what we've seen in the past are we are we you know uh ten thousand dollars away where would that put us well
+
+[06:46] Remember, this metric is just based on the 20-week SMA. And also, remember, the 20-week SMA is dynamic. It's not static. So if we were to do the same type of dubious speculation in four weeks, it would give us different results. But a lot of us are, you know, it's all relative to what happened last week, okay? So if we were to speculate on what sort of would the sentiment be like for it to be somewhat akin to...
+
+## [07:16] Price targets and data
+
+[07:15] prior drops just based on the 20-week estimate where we need to go well if you look at the prior drops below where we currently are we've gone below the current levels a number of times in history the worst one was back in 2011 when bitcoin was still in its infancy it dropped incredibly quickly below the 20-week estimate and you can see that it came all the way down here the other ones were not nearly as bad in 2014 we came down to this level which corresponded to negative 0.52
+
+[07:44] negative 0.52 and then negative 0.52 for all of these major drops okay all these major drops and while we kept dropping further than this level you can see that it took a while okay what happened is the 20 week had the 20-week estimate had to come down and then we we still went to the same extension from the 20-week estimate to the downside but it wasn't as far separated from the 20-week estimate as if it had just done it immediately okay
+
+[08:13] So that would have corresponded to around negative 0.53, negative 0.52 or something. And if you go over here and speculate on the current 20-week SMA and where the price would have to go to put us at similar extension to the downside from the 20-week SMA, it would put us at just under $28,000. We've already sort of been to those levels, almost, almost, about $1,000 away.
+
+[08:40] And we might say, well, Ben, I mean, this doesn't make sense because if we already went to those levels, why are we all the way up here? Remember, these are weekly. These are weekly data points, okay? It's weekly. And so you might not see it extended to the same degree as you may expect.
+
+[08:57] okay um but anyways what i think is interesting is if you look at say the drop in april of 2018 it came down to around negative 0.51 so if we solve for the price to be that extended from the 20 week if it were to happen this week then it would correspond to around 28 000 which again we've already been at least lower than 29 000 a number of times
+
+[09:21] To experience the same level of downward extension from the 20-week that we experienced at the market cycle bottom in December of 2018, we would need to go all the way down to about negative 0.62 on that chart, which would correspond, if we saw for the price, to $25,000. But remember, this is based on the current 20-week estimate. I mean, if the 20-week estimate were, say, $40,000,
+
+[09:46] then this would be different right this would be different in terms of the price that it would it would spit out to be at the same say like downward extension from the 20-week SMA because you have to remember that as always right the 20-week SMA is
+
+[10:01] is dynamic, right? It changes with time. So you can see if the 20 week SMA were $40,000 to be at the same downward extension from the 20 week SMA that we saw in December 2018, the price would actually have to go to 21.5k. So again, it's very dependent on where the 20 week SMA is. And you might say, well, the 20 week SMA is arbitrary.
+
+## [10:20] Cyclical trends
+
+[10:21] There's a lot of evidence to show that the altcoin behavior, you know, altcoin season generally only comes when Bitcoin's above the 20-week. Now, there are some altcoins that can do really well at other phases, but the altcoin market as a whole tends to do a lot better when Bitcoin's above the 20-week SMA going sideways than it is below the 20-week SMA going sideways. Remember, it wasn't that long ago when Bitcoin was above the 20-week SMA going sideways and everyone loved it.
+
+[10:47] why did everyone love it because this was this was all coin season right i mean a lot of people made a lot of money up here on altcoins when bitcoin was going sideways above the 20-week sma and i said you know okay well if bitcoin goes down you can sort of get a knee-jerk reaction by altcoins but that doesn't mean that they can't immediately put in new all-time highs but how many altcoins have been putting in new all-time highs now that it's going sideways below the 20-week estimate so you can see that the sentiment has changed a lot okay the sentiment has changed
+
+[11:13] and as we navigate this cycle we need to remain very cognizant of the 20-week sma and where it is and our relationship to it a lot of people like to say this time is different right a lot of i've heard that so many times you know i heard all sorts of stuff when we were going up that institutions would never let the price of bitcoin fall 20 again or 30 again so this is complete garbage that it certainly will happen if you look at the extension from the 20-week sma we've talked about diminishing extension from the 20-week sma
+
+[11:43] you see that it still follows that, right? I mean, nothing has actually changed. We're still getting diminished extension from the 20-week SMA every single time. Every single time we go back up to it. So nothing has changed there. This model, by the way, will eventually be broken because eventually it would imply the price is always below the 20-week SMA whenever the trend line goes below zero. So eventually it will be broken. Maybe the next runoff will break it. But the point is to say that so far, nothing's out of the ordinary, right? Nothing's out of the ordinary.
+
+## [12:14] Future outlook and summary
+
+[12:13] at all okay so i want us to you know let's be open-minded as we continue to navigate this bitcoin market cycle let's be you know cognizant of the fact that altcoins are unlikely to put in new all-time highs it doesn't mean that some can't i would love it if the altcoins that i hold are able to put in new all-time highs before then but i would be very skeptical that they could they could actually you know many of most of them i would be very skeptical of them having the ability to put in new all-time highs
+
+[12:41] especially with bitcoin trading well below its 20-week estimate and the thing is it's not even just below the 20-week estimate it's significantly below the 20-week estimate i mean if you go to the 20-week estimate and you go down i mean we're trading you know 26 27 or so below the 20-week estimate so it's not like we're flirting with this value so i i think that as we navigate things we need to be very flexible with with where we you know where we see the market i would also say that
+
+[13:09] you know in terms of in terms of um in terms of bitcoin's current location um like where it currently is i just as i've as i've said before i think we need time i i really do i think i mean time is on our side um i i think in the grand scheme of the cycle time is also in our on our side outside of the market cycle as well just in general time is on our side if you just don't even ever want to take profits and you just want to hold it for like 20 years i would contend that time is on our side
+
+[13:39] But, you know, the idea that we have to immediately go back up and put a new all time highs, I think is a little bit too optimistic. So let's be patient with things. Let's see where things take us. As we said before, at the very least, you know, we're going to get this summer lull in the market. Seems to be playing out. So let's just keep churning away. You know, it's now the first week of July is over. We'll continue churning away. We'll see where we are, you know, in a month or two.
+
+[14:06] and and see you know see how the market looks but of course we'll provide updates between now and then but sometimes it's good to just take a step back look to see where are we with respect to the 20-week estimate and also hammer home the points about how altcoins perform depending on where bitcoin is in relation to the 20-week simple moving average
+
+[14:25] if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below remember to check out the premium list at intothecryptoverse.com if you want to know how i'm navigating these markets thank you guys for tuning in click the bell icon to turn on your notifications and i will see you next time bye

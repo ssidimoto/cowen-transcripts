@@ -1,0 +1,80 @@
+---
+video_id: _RqnqPWakAc
+title: "Bitcoin Fear and Greed Index"
+date: 2022-02-10
+url: https://www.youtube.com/watch?v=_RqnqPWakAc
+duration_s: 669
+words: 2156
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to index"
+  - "00:58 Limitations of raw data"
+  - "02:39 Short-term moving averages"
+  - "04:52 Long-term trend analysis"
+  - "07:26 Market outlook and wrap-up"
+---
+
+## [00:00] Introduction to index
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and we're going to be looking at the fear and greed index if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below now i should say if you are unfamiliar with the fear and greed index you can see what it is here
+
+[00:23] This is where we are getting this indicator from. And a lot of people are fairly familiar with this indicator. And essentially what it does is it goes more or less between 0 and 100. When it's close to 0, it means there's a lot of fear in the market. When it's near 100, it means there's a lot of greed in the market. And it goes back and forth from extreme greed to extreme fear, from fear to greed, and over and over again. They actually have something like this for traditional markets as well, which I'm assuming...
+
+## [00:58] Limitations of raw data
+
+[00:51] this is is based off of but it's specifically geared toward the cryptocurrency asset class so what we have here is is the fear and greed index and this is color coded okay so this is the price of bitcoin color coded by the fear and greed index what's interesting is some of the times it can be misleading if you assume that
+
+[01:17] extreme fear or extreme greed has to turn around immediately these things can last for more than a day at a time right like if you have extreme fear on one day it doesn't mean that the next day the price of bitcoin has to shoot up in the same way if you have extreme greed in one day it doesn't mean that the next day the price of bitcoin has to shoot down you go look at this indicator you can see that in fact in november of 2020 before we had even put in a new all-time high the fear and greed index was already above 90.
+
+[01:45] OK, so it should not necessarily be used, in my opinion, as the only indicator to identify what's going on in the market. One of the reasons is because crypto investors like myself, right, we're a fickle bunch and we get excited really easily. We get fearful really easily. And so things can move very quickly from one end of the spectrum to the other. So one of the things we can do is we can, first of all, switch this to the raw values. We have the price of Bitcoin in the background.
+
+[02:14] But one of the things you'll notice, and I think one of the ways we can make this a little bit more useful, is if you just look at the raw data, it's hard to know what's really going on because it can go from, say, fear at 39 to extreme greed very quickly. And then it can stay in extreme greed for a long time. So then it brings the idea to one's mind, why don't we just use a moving average?
+
+## [02:39] Short-term moving averages
+
+[02:42] on any given day, it can move so much, but to sustain higher levels would mean that a moving average would actually start to go to those higher levels. To sustain lower levels, the opposite is also true, right? You would have to see it stay at those levels for a long time. So what if we overlay, or what if we actually turn this into a moving average rather than the exact raw data at the time? Well, if you do that, you start to see better trends that maybe are a bit more interesting, okay? So if you look at, say, like a seven-day moving average,
+
+[03:12] it smooths out some of the noise, okay? For instance, if you look at it like this, by the time we were, let's say, November 12th, the average seven day was at 88, or November 16th, the average seven day was at 88, okay? So it was slightly lagging behind what the raw data was doing. But again, moving averages are, by definition, lagging indicators. But why don't we take it up to longer-term moving averages? Here's 14 days.
+
+[03:39] Here's the 30-day moving average. This is basically a one-month moving average. And what you notice is that it starts to give a little bit more interesting information. One of the things you'll note is that the 30-day moving average for the Fear and Greed Index, it basically bottomed in the summer at around 20 or so. Most recently, the 30-day moving average of the Fear and Greed Index hit about just below 21.
+
+[04:08] So a pretty similar area for the fear and greed index to go when you look at the 30-day moving average. But furthermore, what you'll also notice is that, you know, if you go back to raw data, you can see that the 2019 move had a peak fear and greed index at 95, which is basically the same thing we reached over here, despite the fact that the price went a lot higher, right? A lot higher. Well, and by the way, the ROI was higher too.
+
+## [04:52] Long-term trend analysis
+
+[04:37] What happens, though, if you look at the 30-day, right? This one came nowhere close to this one. So this move was not nearly as sustained or as long-lasting as the one we saw more recently. But where it becomes really interesting, in my opinion, is where you go to the even longer moving averages, and this starts to shift over. Look what happens if you go to the 90-day. If you go to the 90-day moving average of the fear and greed index, what you see is you see it plateau at around 86, 87.
+
+[05:07] And when it started finally moving down, it didn't mean that the price was not going to be putting in a new all-time high because price did put in a new all-time high, right? It actually put in two new all-time highs. It went to 61K and then a little bit later went to 64. But this could have been in hindsight, of course, right? I mean, there were plenty of other indicators that were signaling that this was a local top. Obviously, we've talked about that on the channel. But this 90-day moving average,
+
+[05:37] Once it started going down like this, it was perhaps a sign of things to come, right? Market was actually starting to get a little bit fearful over this price action. Whereas, you know, you kind of see it over here. People took it in stride. Once we had this move to $58K, it came down, despite the fact that the price was moving up.
+
+[06:00] Fear and greed index started moving down. Now, arguably, you could just say, well, it was moving down because people aren't going to be super greedy or the mentality isn't going to be super greedy if the price is just the same for three months, right? So it kind of makes sense that it was going down. But one of the interesting things, we're just trying to figure out ways that maybe this can be helpful in the future. When you look at this, and in the future, if the fear and greed index is the 90-day moving average of it, it's just plateauing at...
+
+[06:27] 80 to 90 or something, it's probably a decent sign that the local top is close to being in, right? It doesn't mean that it has to be in right then, but it means that it's close to being at some point, probably within the foreseeable future, right? Rather than saying it has to happen tomorrow, it could happen a week later, it could happen a few weeks later. But even if it happens a few weeks later, it doesn't mean that...
+
+[06:52] whatever the top is, is going to be a lot higher than what we saw. Because again, the 90-day moving average of the fear and greed index hit 87 back in February at 58K. And then it started to go down. And what you'll also notice is that it sort of hit a bottom on the 90-day around the same place that it hit a bottom following the March 2020 capitulation, which also...
+
+[07:16] more or less, corresponded to where the 90-day moving average was back during the 2018 bear market that lasted for over a year. So I was thinking, looking at the 90-day...
+
+## [07:26] Market outlook and wrap-up
+
+[07:29] SMA of the fear and greed index could be somewhat useful. What's also interesting in terms of comparing, say, the 69k move to the 14k move, they're actually somewhat similar in that they were not long lasting. And relative to what we saw over here, they were somewhat pathetic. Okay. Another thing to consider is if the 90 day SMA of the fear and greed index typically turns around, let's call it between
+
+[07:57] If we look at it, say like right here, it was around 24, 25. If you look at it back in March 2020, it was like 26. In the summer of 2021, it was 27 or so. So if it turns around, let's say between 25 to 30, it's interesting to note that right now it's actually at 30.
+
+[08:16] OK, so it has dropped significantly recently, maybe slightly above 30. But it's right around that 30 level, 30.78 or so. Now, you might say, well, does that mean that the price has to go down? Well, no, it doesn't. First of all, the fear and greed index, again, is a fickle thing. And prices could go down one day and then there's extreme fear again. And then we could go back up to a higher price the next day. But the thing that you have to notice is that it is, in fact.
+
+[08:41] a lagging indicator okay so the bottom that we saw back in august of 2021 actually did not hit until a few weeks after the actual bottom hit because again it's a lagging indicator so it takes time to say round out some type of of a bottom so right now it looks like it's still more or less in a downtrend if we if we zoom in it's perhaps sort of starting to to turn back up a little bit but
+
+[09:10] It still could be a little bit more downside here in the short term. But of course, that will depend on what the price of Bitcoin does. I imagine if Bitcoin breaks up to 47K in short order, then the market's going to start getting greedy again. And therefore, this will turn up quicker. If on the other hand, the market dumps tomorrow, then you're going to get extreme fear again, more than likely. And then it could perhaps continue this trend.
+
+[09:35] But I thought this was an interesting way to look at it to actually look at a moving average of the fear and greed index rather than just looking at the raw data itself. Because again, looking at the raw data itself, it's pretty noisy and it's hard to really know what's going on.
+
+[09:50] especially when it you know especially when it can go up to really high values i mean here it went up to 83 when when bitcoin was at 12k so it certainly would not have made sense back then to offload all of your bitcoin because the you know because i went to eight into the 80s because i mean it still didn't stop bitcoin from from basically going up another 6x just a few months later so perhaps applying a long-term moving average
+
+[10:14] can give a better idea of what's actually going on rather than just trying to look at the raw data. And I think one of the reasons I wanted to add these moving averages was because, you know, when we're in downtrends like the one we were in for the last three months, you basically just see it showing extreme fear every single day. And so it becomes this like, you know, at some point it's like, well,
+
+[10:36] I mean, how is it super useful if it's just going to show extreme fear or extreme greed every single day? Well, there is utility in it, I think. You just have to sort of dig deeper into the data than just looking at, say, a single data point. Okay, so I do think it is useful. It becomes a lot more useful when you sort of smooth this data out rather than just simply looking at the raw.
+
+[10:58] If you guys like the content, make sure you subscribe to the channel. Give the video a thumbs up. We also do have the premium list at intothecryptoverse.com. Thank you guys for tuning in. I'll see you next time. Bye.

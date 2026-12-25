@@ -1,0 +1,71 @@
+---
+video_id: TTZf2SB2jJs
+title: "Bitcoin: Logarithmic Regression"
+date: 2022-04-08
+url: https://www.youtube.com/watch?v=TTZf2SB2jJs
+duration_s: 528
+words: 1740
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:45 Diminishing Returns"
+  - "01:53 Limits"
+  - "06:47 Fair Value"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the cryptoverse. Today, we're going to talk about Bitcoin using logarithmic regression. If you guys like the content, make sure you subscribe to the channel, get the video a thumbs up, and check out the sale on the premium list at intothecryptoverse.com. Let's go ahead and jump in. So as we've discussed many times, the best way, in my opinion, of course,
+
+[00:23] to track the price of Bitcoin is using something called logarithmic regression. And the reason is because logarithmic regression allows us to model the price of an asset in a manner that allows it to increase more early on in its life and last later. And that's a natural artifact of something called diminishing returns. Okay.
+
+## [00:45] Diminishing Returns
+
+[00:46] And remember, diminishing returns is not something to necessarily feel bad about. It's just something that we have to live with, something we have to contend with. And it's understanding the idea of diminishing returns that actually helps provide a more realistic perspective on where the market can ultimately head.
+
+[01:05] You know, we published these logarithmic regression bands years ago, back in 2019, in fact, way over here. And the lower regression band is only fit to quote unquote, non bubble data through the very end or early the very end of 2018 going into early 2019.
+
+[01:24] And you can see that despite the fact that it was only fit through that time, it did a really good job of modeling out the continuation of the undervaluation territory, right? The accumulation phase of a lifetime territory did a really good job of sort of tracking it. And you can see the price of Bitcoin tracked that for a long time. In the same manner, the upper logarithmic regression band more or less gives us limits on what we could theoretically expect. Now, if you remember back in April of 2021.
+
+## [01:53] Limits
+
+[01:53] It was the upper logarithmic regression band that told us that 100k was likely not going to happen in 2021. As we check in in 2022, we can see that the bounds on the upper logarithmic regression band currently range from approximately 89k.
+
+[02:13] to 132k. Now we're not saying that the price of Bitcoin is about to go to 89k or 132k. What we are saying is that based on historical data, and based on diminishing returns, still, an $89,000 Bitcoin is theoretically obtainable. Remember, if you were not to account account for diminishing returns, then you would have assumed that the price of Bitcoin could have gone to $300,000. And like a lot of people, you know, assuming assuming that it could happen relatively early.
+
+[02:43] But accounting for diminishing returns allows you to have a more realistic perspective on the market. That way you don't get too carried away in what your expectations are. We all want to be bullish, right? We all want to see Bitcoin go to a million dollars. And I ultimately do think Bitcoin will make it to a million dollars. But we need time, right? This is why we say time is on our side. A lot of times there's not any real tricks to this asset class.
+
+[03:05] other than just sticking around right i mean if you can just stick around for a while that's one of the biggest secrets or not really a secret right it's just one of the biggest sort of secrets in crypto it's not about day trading it's not about any of that stuff it's just about slowly acquiring your position and if the market gets overvalued significantly then you can take profits and if it doesn't get overvalued then you know you just carry on with your strategy
+
+[03:28] as normal okay i think a lot of the people that have made the most money in crypto are are some of the people that buy buy bitcoin and forget about it for a few years or the people who have a strategy and they stick to it whether bitcoin goes up whether bitcoin goes down no matter what they stick to it now to give you an idea of of the lower bound range the lower bound range right now if you sort of zoom into this you can see the lower bound range of the lower logarithmic regression band currently ranges from 14k to 31k
+
+[03:56] Now, the reason that's interesting is because the upper part of the lower logarithmic regression band, which again is fit to quote unquote non-bubble data, right? It's fit to data that does not account for, say, like mania phases. The reason why that's important is because the upper part of it, which we've spent a lot of time in in the past, is now above the summer 2021 low.
+
+[04:20] And so the thing is that you have to consider here is that eventually, the lower band, the lower part of the lower band will also reach that milestone eventually, right? This is where the idea of time is on our side comes from. It's just the idea that the longer we spend even just going sideways, I mean, imagine imagine the price of Bitcoin just goes sideways for the next year or something. I mean, obviously, we don't necessarily want that to happen. But
+
+[04:46] If you look back, that's basically what the price of Bitcoin has done for the last 15 months. So it is at least theoretically possible that it could happen like that. If the price of Bitcoin goes sideways for the next year, that eventually the current price, which is above the lower regression band, would eventually, if we just sort of go over here, the fair value of the asset class by the summer of 2023 would be around the current price of Bitcoin today.
+
+[05:11] So that would be the fair value by the summer of 2023, based on, again, non-bubbled data. The upper part of the lower logarithmic regression band by the summer of 2023 will be almost $60,000. Okay, so the whole idea...
+
+[05:26] is that no one really knows what's going to happen in the short term, right? We could go up, we could go down, we could go sideways, right? But the important part is to understand that whatever does happen, you need to have a plan for it, okay? So if we go sideways, hopefully you're just gonna carry out your same plan that you've been carrying out for the last year. If we go down, you recognize that it's an accumulation phase of a lifetime scenario. If we go up,
+
+[05:49] then you recognize we're getting into somewhat overvalued territory especially if we make it closer to that 140 000 range remember the the price predictions that i put out back in 2019 for you know for over the next few years was to ultimately hit one to two hundred thousand dollars by 2023 now
+
+[06:06] I know there's not a guarantee that we're going to make it there by 2023, but this is a projection we put out years ago, and it does seem at least somewhat possible that we could make it to six figures by sometime in 2023. And you can at least see that the upper logarithmic regression band does at least allow...
+
+[06:23] for a $100,000 Bitcoin, which is not something that it allowed for not that long ago. I mean, if you go back to February 2021, the rent that the bounds on the upper logger and the progression band were ranging from approximately 57k to 85k. And that was when we actually went into the upper logger and the progression. And if you sort of zoom in here, this is why we said back in in March and April that the market was too overheated, and we needed to cool off for a little while. If we go look at the fair value fit to all data, okay, so this first one is fit to
+
+## [06:47] Fair Value
+
+[06:52] non-bubble data the green band if we if we look at it fit to all data you can see that bitcoin is sort of just
+
+[06:58] humming along in our fair value logarithmic regression band. And I would argue that this sort of separates one cycle from another. If we go to the lower valuation down here, then I think we would have to admit that that would actually be in fact a new market cycle. However, if we continue just riding the logarithmic regression band, let's say the fair value, then I think we could argue that we're still in the same cycle. If you look at what happened in 2011, we went below it, reaccumulation phase, new cycle. 2013, we held it, and then we went and put another high.
+
+[07:27] in 2014 we fell below new cycle 2018 we fell below new cycle so far we haven't fallen below right now and if you're curious where this range is from the lower part of it ranges from around 29.7k to the upper part which is 44k but the current fair value of bitcoin fit to all data is now a very modest 36 000 so if you if you wanted to go by that then you could argue that the current
+
+[07:52] The price is trading approximately $7,000 above what the logarithmic regression band would say is the fair value. But yeah, I mean, what's a few thousand dollars among friends, right? I mean, it's just a few thousand here, a few thousand there. It doesn't really matter. The price is super volatile. We could go up or down in the short term. But as long as we sort of hold these levels, I think it's fine. And one of the things to consider with this chart...
+
+[08:15] is that the lower bound of our fair value is now where the summer of 2021 low was. So, you know, it's the lower bound on the fair value logarithmic regression band. It's also, and there's got to be a decent amount of support, I imagine, at around $29,000 if we were to go back down to that level. That's the area we would like to hold in the event of a further dump.
+
+[08:36] If you guys like the content, remember to subscribe to the channel, give the video a thumbs up. Check out the sale on the premium list at intothecryptoverse.com. That's going to end on April 17th. Thank you for tuning in, subscribe, and I'll see you next time.

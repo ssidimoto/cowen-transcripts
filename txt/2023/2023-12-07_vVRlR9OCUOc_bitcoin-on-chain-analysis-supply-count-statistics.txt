@@ -1,0 +1,62 @@
+---
+video_id: vVRlR9OCUOc
+title: "Bitcoin On-Chain Analysis: Supply Count Statistics"
+date: 2023-12-07
+url: https://www.youtube.com/watch?v=vVRlR9OCUOc
+duration_s: 718
+words: 2186
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] hey everyone and thanks for jumping back into the cryptiverse today we're going to talk about bitcoin and we're going to be like putting back on our on-chain analysis hat and looking at supply count statistics if you guys like the content make sure you subscribe to the channel give the video a thumbs up and check out the sale on into the cryptiverse premium at intothecryptoverse.com where you can get access to the chart we'll be talking about in this video as well as the same chart for many other cryptocurrencies the description of this chart is down here
+
+[00:28] But essentially, the idea is we're just looking at the, you know, the supply held by addresses that are holding, you know, between certain amounts of Bitcoin, right? So like, we'll start it off by saying, all right, how much Bitcoin supply is held by addresses with between 0.01 to 0.1 Bitcoin. And, you know, the actual number, I don't really think is as relevant. What's more relevant is looking at the trend, right? Is it going up? Is it going down? Okay.
+
+[00:57] For instance, at the 2017 peak, you can see that it went down pretty quickly. At these peaks over here, it never really went down. And I mean, if you look locally over here, there was, I mean, it's basically just been a slow uptrend. There was, you know, a bit of a downtrend over here going into this initial, this pump that we saw, but it's just started to go back up now. Okay.
+
+[01:23] If we were to change this to 0.1 to 1 Bitcoin, you can see that it dropped off a little bit into this pump, but it's continued to slowly go up. It's interesting. Again, if you look over in 2017, you'll see that there was a big drop off at that point, but then it just kept going up. And what's also fascinating is that it kept going up throughout the entire 2019 peak.
+
+[01:51] had a brief drop over here in late 2019 but really never stopped going up despite all the you know negative price action i mean bitcoin dropped like over 70 percent here but this metric just kept going up if you group it between 1 to 10 bitcoin you'll see kind of a similar trend right where it was it was going up um a huge move here right when when we had this this drop back in in november right this one started to go up quite quickly at that time
+
+[02:23] Basically, it's been trending higher ever since. The first time that it really started to show any weakness in terms of it dropping a little bit was back over here kind of going into this rally. You can see that it kind of found a local top over here in late September and was trending down throughout basically all of October into that pump.
+
+[02:49] And then it started to go back up again. And now on a lower time frame, it's starting to go back down. So these guys are kind of all over the place in terms of what they're actually doing. But you can at least see it's a little bit of a different trend than perhaps, say, the 0.01 to 0.1 Bitcoin. That one has put in a new high in terms of supply held by those addresses, whereas between 1 to 10 Bitcoin has not.
+
+[03:18] If you look to see the 1 to 10 Bitcoin right here, you can see that it put in these highs, and then now it's struggling to take those out. Whereas for the addresses with smaller amounts of Bitcoin, it's already taken out those highs. If you go to 10 to 100 Bitcoin, it looks quite different, in fact. So we also have to remember that this is native, right? This is native units. So we're looking at it denominated in Bitcoin. So you have to remember that like...
+
+[03:48] you know 10 years ago or even five years ago or whenever it was easier for people to get 10 bitcoin i mean if if the price of bitcoin was like a hundred dollars like in in 2013 or something you know 10 bitcoin was a thousand dollars right whereas today 10 bitcoin is you know 440 000 right so it's a lot more and so you you know you're not going to necessarily see the same type of thing um but this one you know
+
+[04:16] you can see that it it really topped out i mean back over here into this rally that we had going into you know late 2020 early 2021 and it came down kind of stayed at those levels for a long time and only started to go back up as we got into the end of 2022. now if we zoom in to what's going on now you can see that it was going up still going up still going up
+
+[04:44] But then it sort of topped out here in October. And it looks like the supply held by these addresses has actually been going down. And it hasn't started going back up either. At least not yet. It's back to where it was back in early 2023. So, I mean, there's a lot of different ways to interpret it. On-chain analysis is dubious at best. It's not like...
+
+[05:07] I mean, there's always a chance that the reason why the supply goes outside of this range is because the people that are getting Bitcoin, maybe they're accumulating enough to go above 100. And so then they get put into a different category. Maybe they've separated it out into different addresses, and therefore they're out of this category. And of course, the other reason could be because they're just simply selling. So there's all sorts of explanations why. But it is notable that the people with between 10 to 100 Bitcoin
+
+[05:36] have been, you know, this supply has been dropping, right? This supply has been dropping, whereas for between 0.1 to 1, it's been going up. Between 100 to 1,000, it's been going up recently, right? But it's not as high as it was back over here in March. So like if you look at what was going on back in,
+
+[06:03] I mean, just look at it over here, right? I mean, this is a crazy metric because like, it's almost like when this thing started to go up quickly in 2021, that was when like a lot of, you know, a ton of money came into the space. And that was actually where Bitcoin topped out when this metric started to really spike. It's kind of interesting, right? I mean, it sort of implies that, I mean, there's a lot of different ways to interpret it, right? But it sort of implies that the people that are coming in, you know,
+
+[06:32] late in the bull market and they're just throwing tons of money into Bitcoin, that's not always necessarily a good sign, right? I mean, that's what leads to these huge valuations. And it never really, I mean, after this thing got up here, the price of Bitcoin never really went that much higher from that point. And over here, I mean, you can see that it started to spike after the November low. It then came back down into this rally.
+
+[07:01] came back down again, and now it's starting to go back up again. So these guys are all over the place, right? It's going up at the current time. And I mean, again, at some point, you're getting into sort of the exchange territory, right? Where you're no longer likely looking at a lot of people that are just having this amount of Bitcoin by themselves. But it could be Bitcoin held by exchanges. Between 1,000 to 10,000 Bitcoin.
+
+[07:27] you know it really topped out back over here in in february 2021 and you know lower highs in late 2021 and and it really just kept going down i mean even through the november low this thing just kept going down and it only really started to go back up in april of 2023 and ever since then right ever since april of 2023 it's been slowly trending higher kind of a a drop right here going into this initial rally but then it spiked back up
+
+[07:55] Between 10,000 and 100,000, that's what it looks like. I mean, as we get into these higher ones, it's not necessarily as useful. Here's between 100,000 and a million. Kind of an interesting thing to look at in how it kind of behaves. I mean, normally what you see is that it goes up, right, during these periods over here, and then eventually it goes down.
+
+[08:19] as as the market goes to you know to these highs but interesting chart nonetheless you can also group these you know and just say greater than a certain amount of bitcoin like so like greater than one bitcoin you know supply held by addresses with at least one bitcoin and this is what it looks like right or you could say all right at least greater than 10 bitcoin and this is what it looks like right major drops going into into the
+
+[08:46] know into these loans over here and then it's just a slow steady increase ever since uh quite a big move here going into early november but ever since early november it hasn't really changed a whole lot right so if you're looking at greater than 10 bitcoin this one hasn't really changed a whole lot whereas if you you know if you include greater than 0.1 bitcoin it just just kept going up i mean it really does imply that a lot of the supply i mean a decent amount in these trends just
+
+[09:15] you know people with say doing a carrying out like a regular dca strategy or something like that seems to be where a lot of it's coming from um and we could look at greater than 100 bitcoin and and see the trend there and i mean this one was basically just sort of riding these lows and only recently started to go up kind of an interesting way to look at it right like this move here that we just saw with bitcoin also corresponded to
+
+[09:43] bitcoin supply held by addresses with at least 100 bitcoin it going up from 11.48 million to 11.56 million so a little bit of a move here which again i mean like it's dubious at best but it might it might help explain in hindsight of course you know you know some of the reasons for these moves but i just thought you know hey we haven't talked about some of this on-chain stuff in a while let's go through supply account statistics you can also sort it by usd denomination rather than
+
+[10:12] rather than native units of bitcoin and say all right well what about you know supply that is you know grouping it between say whoops what you know supply where is grouping it between let's say um 10 to 100 us dollars right and we'll just sort of zoom it over here and and that's been going down but this one isn't as useful because one of the reasons this can go down it's just that the price of bitcoin is going up right like if you have a small if you have a small amount in in in if you have
+
+[10:41] a certain amount of Bitcoin and it's a small amount in US dollars and then Bitcoin doubles up, then you might go out of a category, not because you sold, but just simply because the valuation of Bitcoin went higher. And we can look at it for different categories. I'll just put them on the screen so you can see them. But this is what it looks like. So anyways, I think we'll go ahead and wrap it up there. We'll keep this one short and sweet. Thank you guys for tuning in. Make sure you subscribe to the video. Thumbs up. We just saw the sale on Into the Cryptoverse Premium. Links in the description below. And you can also check this out.
+
+[11:10] uh for other cryptos as well i mean we have ethereum on here um though i think again it would probably be more useful to look at it for the native units rather than rather than in terms of usd and just to maybe pull it briefly up here is between 1 to 10 eth so eth supply held by addresses with between 1 to 10 eth it's basically just been flat i mean you know for the most part hasn't really seen a huge change uh between 0.1 to 1.
+
+[11:39] you know i mean it's it's a pretty different trend i guess than what we saw with with bitcoin we'll wrap it up there thank you guys for tuning in make sure you subscribe give the video a thumbs up i'll see you guys next time bye

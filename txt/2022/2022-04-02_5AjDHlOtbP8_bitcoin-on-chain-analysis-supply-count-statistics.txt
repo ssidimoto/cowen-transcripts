@@ -1,0 +1,63 @@
+---
+video_id: 5AjDHlOtbP8
+title: "Bitcoin On-Chain Analysis: Supply Count Statistics"
+date: 2022-04-02
+url: https://www.youtube.com/watch?v=5AjDHlOtbP8
+duration_s: 394
+words: 1347
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to on-chain"
+  - "00:39 Small Bitcoin holders"
+  - "02:06 Retail accumulation trends"
+  - "03:31 One to ten Bitcoin holders"
+  - "03:50 Ten to thousand BTC holders"
+  - "05:06 Large holders and conclusion"
+---
+
+## [00:00] Introduction to on-chain
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptiverse. Today, we're going to talk about Bitcoin, and we're going to be putting back on our on-chain analysis hat, and we're going to be looking at supply count statistics, namely, who is accumulating during this phase. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and if you want to get access to these charts and a whole lot more, make sure you check out the sale on the premium list.
+
+## [00:39] Small Bitcoin holders
+
+[00:27] that sale is going to end in less than two weeks. So you can lock in the low rate as long as you do not cancel. This is the supply count statistics where we're denominating it in terms of Bitcoin rather than US dollars. The first thing I want to look at, we're just going to sort of go through who is accumulating right now. Again, the on-chain data can be a little bit funky because it doesn't necessarily mean...
+
+[00:51] anything specific if someone transferred bitcoin from one wallet to another it doesn't necessarily mean that they're selling it could just mean they're transferring it to another one of their wallets maybe they're sending it from you know or maybe they're sort of spreading out their risk amongst different wallets so it's really hard to know but if we if we just look at this we can kind of get an idea in general of of the the supply being held by addresses with certain amounts of bitcoin and if you look at at it with say addresses that hold less than 0.001 bitcoin you can
+
+[01:20] that it is slightly moving higher at the current time but it's more or less just been sideways for the last several months after being in an uptrend for for quite a long period of time that you know wallet sizes that small aren't necessarily that important i think i mean 0.001 bitcoin or it's really less than 0.001 bitcoin so you're not really talking about um really serious investors
+
+[01:43] At that point, because I mean, like if Bitcoin is currently at forty seven thousand or, you know, just below forty seven thousand, I mean, one tenth of a Bitcoin would be forty seven hundred. So you're talking about just like, you know, forty seven dollars essentially worth of Bitcoin just to just to get into that bracket. So I'm not I don't think we should spend a lot of time on that one. But if you look at I say between say point zero zero one Bitcoin to point oh one Bitcoin.
+
+## [02:06] Retail accumulation trends
+
+[02:11] You'll see that it tends to be in an uptrend at the current time, but it also sort of is always in an uptrend to some degree, except for major peaks like we saw back in early 2018. You can see this came down for a long time and went sideways for a while before ultimately trending higher. We've just continued sort of trending higher even through what happened in November. Continuing on, if we look at 0.01 to 0.1 Bitcoin, still an uptrend, which is somewhat different from what we saw again back during the last cycle.
+
+[02:41] sort of came up, and then we had this massive sell-off, and then we continued trending higher. This time, we did see a little bit of a pushback down over here during this distribution phase, but then ultimately, it's just been continuing moving higher. And recently, it really started to accelerate, and it's still moving higher as we speak.
+
+[02:59] If you look at 0.1 to 1 Bitcoin, the supply there, you can also see that it's moving higher as well. So the supply of Bitcoin held by addresses holding between 0.1 to 1 Bitcoin is moving higher. So we're sort of getting into the mind of various types of investors, right? Some investors who have more Bitcoin, some who have less.
+
+[03:18] And then we're seeing, are they adding to their stacks or not? Remember, sometimes one could go down just because another one's going up and an investor is getting to a new threshold. So now their stack is denominated in a higher threshold than before.
+
+## [03:31] One to ten Bitcoin holders
+
+[03:32] 1 to 10 Bitcoin addresses holding that. Is that also increasing? It is. I mean, even from February 1st, you can see the supply held by this group was at 1.69 million, whereas today it's actually at around 1.73 million Bitcoin. So it's moved higher even over the last couple of months or so.
+
+## [03:50] Ten to thousand BTC holders
+
+[03:49] If we continue moving up, if you look to 10 to 100 Bitcoin, you can see that it has not really been moving higher. But it hasn't really moved higher in a long time. In fact, even since 2017, 2018, it was more or less sideways until the distribution phase of early 2021.
+
+[04:05] where it went down, and then it's just been going sideways again. I think one of the ways to think about it is that as the price of Bitcoin continues to go higher, it's just going to be harder and harder for people to accumulate 10 to 100 Bitcoin. I mean, you know, to get 10 Bitcoin today, you're talking about having nearly half a million dollars in Bitcoin. So this is a very difficult category for a lot of people to get in. And it's going to become more and more difficult. So you might not even really see this one go up that much in the future, as much as it has in the past, it might just be sort of sideways for a long time.
+
+[04:34] time. And then it goes down as more and more Bitcoin gets distributed among among more and more people. If you look at 100 to 1000 Bitcoin, this one's somewhat interesting, because it actually did go up during this phase over here. You know, it could be could be institutions, I mean, it could just be larger wallets consolidating into smaller wallets. But also one of the things to note is that it hasn't done anything of consequence since then. Okay, so perhaps if you are looking for a sustained leg higher at some point,
+
+## [05:06] Large holders and conclusion
+
+[05:02] You know, it might be nice to see this one moving up as well. Continuing on to 1,000 to 10,000 Bitcoin, that one's also been going sideways. It is at least different from the distribution phase that we saw back in March and April and May of 2021, where it was in a downtrend. Also note that it went in a sharp uptrend during the capitulation of December of 2018. Right now, it's more or less humdrum, right? I mean, not a whole lot's going on in the market. I mean, I know we're somewhat...
+
+[05:29] Feeling the FOMO from a $46,000 to $47,000 Bitcoin. Bitcoin's been at this price for a lot over the last year or so, okay? This isn't really a new price. Continuing on to $10,000 to $100,000 Bitcoin, I mean, you're really getting into exchange territory and whatnot. But again, even here, it's just been going sideways for a while after this distribution phase in early 2021.
+
+[05:50] Going to 100,000 to a million Bitcoin, it sort of actually went up a decent amount recently. But I do think to some degree, it was just wallets shuffling around some Bitcoin. And then over a million Bitcoin, you can see it just goes away. So I think that the on-chain stuff on the channel, we like to provide it just to provide a different perspective on the market that you're not really going to see with some of the other stuff. Hopefully, this provides some perspective on who is accumulating and who's not accumulating.
+
+[06:20] Use this information to better navigate the cryptoverse yourself. If you guys like the content, make sure you subscribe to the channel. Give the video a thumbs up. Check out this on the premium list at intothecryptoverse.com. And remember to lock in the lower rate. Thank you guys for tuning in. I'll see you next time. Bye.

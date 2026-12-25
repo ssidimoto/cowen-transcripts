@@ -1,0 +1,91 @@
+---
+video_id: fyIyozYmoHg
+title: "Chainlink: Price, Logarithmic Regression, Modern Portfolio Theory, and the Sharpe Ratio"
+date: 2020-06-23
+url: https://www.youtube.com/watch?v=fyIyozYmoHg
+duration_s: 812
+words: 2650
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:00 Chainlink Price"
+  - "02:20 Logarithmic Regression"
+  - "06:30 The Sharpe Ratio"
+  - "10:00 The Efficient Frontier"
+  - "10:50 Chainlink Price Analysis"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone and thanks for jumping back into the Cryptiverse. Today we're going to talk about Chainlink and we're just going to be continuing to follow its move. So if you guys like the channel, you always like the content, please go ahead and subscribe. And also check out the Telegram channel here in the description below and the premium list if you want access to exclusive content. So let's go ahead and jump in. So we have our link Bitcoin valuation. We've been watching this for a long time and especially breaking it down by whether Bitcoin is above the 20 week or below the 20 week.
+
+[00:30] you know when when bitcoin's above it you tend to see these several x increases in the short term uh when bitcoin's below it it it doesn't necessarily have uh you know any unique pattern you know we have we went down and up and then here we came up and back down so there really isn't a pattern when bitcoin's below the 20 week which is actually remarkable because when bitcoin's below the 20 week most other coins tend to perform very poorly whereas chain link has outperformed bitcoin for the duration of the market of the bear market
+
+## [01:00] Chainlink Price
+
+[00:59] so uh where are we today so we've talked about you know we've talked about uh well first let's let's talk about pride well i guess we'll go to the um to the bitcoin valuation first so we're in this general trend line here we've i have not touched it you can even see that we actually dipped slightly below it um but in the long term
+
+[01:20] you know this this trend line i think has been a pretty good indicator as to where we are in the in the grand scheme of things you know coming down near the bottom of it several times and then coming to the top of it several times as well now one of the things we've noted is we also have this longer term trend line with respect to bitcoin um and i think it's interesting because you know during a bull market
+
+[01:42] you know link hasn't really lived throughout the duration of entire bull market right i mean it's it's performed really well during the bear market it's already above its its 2017 highs but in terms of actually experiencing a full park a full bull market we don't actually know what that looks like with link yet um there you know there is this trend line here which seems to be that it is converging i mean chain link outperformed bitcoin during the bear market the question is
+
+## [02:20] Logarithmic Regression
+
+[02:10] can it outperform it during the bull market and if so by how much we do know that a lot of coins do tend to outperform bitcoin at key stages of the market cycle so we're certainly going to be watching this trend line here if you if you go back we're going to get into some new content by the way in case you've seen these videos before we also have our logarithmic regression of link prices i'm just going to give you guys an update here
+
+[02:34] We have our yellow line, which is our fair value fit. So it's identifying overvaluation versus undervaluation. You can see that by the long-term trend line, LINK is, by this definition, overvalued. But again, if you had done the same thing for Ethereum back in 2016, it also would have told you it was overvalued, but it just kept on going up over the next two years. So in the short term, we're still between our yellow band and our red band, which is where we've been for the last several months.
+
+[03:03] uh if you if we were to come up to the to the red band here which is where we found resistance at last time and where we came back down to our fair valuation line this would correspond to around you know eight dollars or so so i would say at least keep a at least keep an eye out on that point and then also for those who follow the channel we do like to talk about lengthening cycle theory and i do think that we're going to come back up to the top part of the band at least i think there's a good chance we'll come up to the top part of the band at some point
+
+[03:31] um but i think there's a good chance it'll happen in say uh you know 2023 or so and that would maybe get us to a hundred dollars uh per per link um now before i get into the sharp ratio here here's also just the price of the price of link with respect to bitcoin when it's below the 20 week and it's the price link with respect to fiat but it's based on whether bitcoin is above or below the 20-week moving average
+
+[03:57] Here you can see a clearer pattern. When Bitcoin's above it, link tends to do really well. When Bitcoin's below it, link doesn't really do a whole lot. You can see here we went from like 15 cents up to over a dollar. Here we went from 50 cents up to, you know, $3. This was a nice move as well. And then maybe we're still in the beginning stages of this one. You can see we're still kind of slowly building our way up. And now we've started to really move upwards today.
+
+[04:24] so let's go back i want to talk about the sharp ratio so we're basically bringing in some level of uh you know traditional finance into you know modern portfolio theory into cryptocurrency and we made a video about this the other day i would encourage you to go check it out it doesn't talk about link in that video we're going to talk about link in this video and the sharp ratio but if you want to learn more about the sharp ratio then go check that out it basically is a way for you to measure your risk adjusted returns
+
+[04:51] So instead of just blindly throwing money into different assets because you think they're going to outperform Bitcoin or another coin, you can actually try to identify, given your expected return and a certain volatility associated with that, where would that put the asset? And then there's a way you can maximize that, given your portfolio. So this was the Sharper ratio for Bitcoin, Ethereum, and the S&P 500. And note, this is including all historical data up until this point and this point for the S&P.
+
+[05:19] The reason I didn't go further back for the S&P 500 is because I thought it would be unfair to send its data through the 2008 financial crisis. But since Bitcoin wasn't run, then it wouldn't be skewed by that data. So we're just starting it in 2011 when we have that data available.
+
+[05:38] so for bit for bitcoin and then ethereum of course it starts when we have data for ethereum and this is a running sharp ratio so it includes all prior data up to each point that you see and it's granulated monthly so for bitcoin you can see that it's currently down to around a ratio a sharp ratio of three and a half ethereum is also approximately at three and a half in the last video i actually extended it out a month which showed the ethereum ratio going below the bitcoin ratio
+
+[06:05] But I've decided to hold off on that projection until we actually get the actual data for it. So at present time, you know, the Sharpe ratio of Bitcoin and Ethereum are pretty similar, including all historical data. Statistically speaking, a Sharpe ratio of three or more is considered excellent. And Bitcoin's is three and a half. And the S&P 500, as you can see, normally hovers around a Sharpe ratio of one.
+
+## [06:30] The Sharpe Ratio
+
+[06:31] But what if instead of taking all historical data, it's somewhat unfair because you're valuing, you know, people care about what's going on today, right? You know, if you're buying a link today, I mean, this is not financial advice, but if you're buying a link today or Bitcoin or Ethereum today, you don't really necessarily care so much about what Bitcoin was doing 10 years ago. And you wouldn't want that data from what it was doing back then to skew the ratio that it is today.
+
+[06:57] so this chart shows the sharp ratio over a 12 month running window so it only includes each point you see includes the last 12 months okay it doesn't it's not forward looking at all it's just each point it includes the last 12 months which is why it starts in 2011 as opposed to 2010 because it takes 12 months of data of bitcoin data to have a sharp ratio to begin with so you can see the sharp ratio of bitcoin you know it's it spiked up during that during the bull
+
+[07:26] bull run of 2013 it spiked up during the bull run of 2017 this one note was not nearly as high as this one one of the things we've talked about or we will do in future videos is there's also another ratio we can use called the sortino ratio and in this one it's slightly different in this one it does not punish positive volatility so the sharp ratio punishes um volatility to the upside
+
+[07:54] And basically by doing so, it makes it so that the ratio might actually be lower than what you might think it would be, given the historical data. The Sortino ratio compensates for this by only punishing negative volatility. So identifying for, say, every unit of bad risk that you take on. Not good, you know, not positive volatility, but bad risk. So we'll look at that in a future video. Here we're just going to show the Sharper ratio. We're going to go through it, you know, methodically throughout, say, like a video series.
+
+[08:23] um but we have on here the link sharp ratio over the last 12 months you can see the moving window and even as we've said it's outperformed it's been a better performer than bitcoin and ethereum during the bear market the sharp ratio also encapsulates that you know including the the volatility to the downside and the upside the sharp ratio for link is is significantly higher than bitcoin and ethereum presently it is you know at a sharp ratio of over six
+
+[08:52] And Bitcoin and Ethereum are just slightly over zero. So Bitcoin and Ethereum, in terms of their risk-adjusted returns based on a 12-month moving window right now, they're not necessarily a great investment in terms of, say, looking at a 12-month window. But that's because there is a pretty big move to the downside.
+
+[09:17] you know, in the last year, and we've seen that time and time again. We also saw it in March as well. So you have to take that into account when looking at the Sharpe ratio, the downside volatility. All that volatility increases the risk associated with your investment, and therefore your risk-adjusted returns are encapsulated by the Sharpe ratio. With all that said, the link Sharpe ratio is significantly above Bitcoin and Ethereum, which means it is, in terms of the level of risk that you're taking on,
+
+[09:44] your expected reward, you know, your return has been a lot higher for that level of risk that you've taken on. So this is something we're going to continue to closely follow during the second year of the YouTube channel. So be sure to continue to tune in for that. Subscribe if you want to see that.
+
+## [10:00] The Efficient Frontier
+
+[10:03] In doing so over the next year, we're going to be developing as we walk through these various ratios and how we can optimize them for various weights. There's something called the efficient frontier, which is the expected return versus the variance. Given a certain level of risk that you want to take on and a certain portfolio, whatever coins you may have in your portfolio. So given a level of risk and with our expected return, there is a weighting that would be optimal.
+
+[10:32] so we're going to be going through this uh you know through the video in this video series over the next year we're going to go through it you know systematically so if you're interested in this and of course we're going to include link if you're interested in this please subscribe to the channel so you can so you don't want to miss that i also like to pull up just the general the general price chart so
+
+## [10:50] Chainlink Price Analysis
+
+[10:54] we've spoken you know here's the link bitcoin ratio we already drew the longer term trend line you can also draw i mean i'm not huge on trend lines but you can also draw just the shorter term one and see that that's kind of where we went up to in the short term and we have this you know this kind of pattern right here um so this ratio is around point uh you know you can see it's 0.00049 so close to 0.0005 um so
+
+[11:23] of course keeping out on this obviously we're in it for the long haul i do think that that link has a good three years ahead of it in terms of say bitcoin getting into a bull market and i'm going you know staying the course and following the regression line over the next three years i think link will be um you know a winner rather than one that's going to continue to loot say lose value against bitcoin it's so far it's only shown to continue to do well and
+
+[11:48] If you look at a lot of indicators, you know, a lot of people throw a lot of different indicators at you, and a lot of times they just don't work out, you know, and then they just move on to a new indicator or they redraw it sometime later. One of the things that is true, statistically speaking, is that assets that are doing well tend to continue to perform doing well over assets that are not doing well. And Link, as you can see, has been performing very well over the last, you know, couple years or so.
+
+[12:16] this is definitely uh you know link is definitely something i hold um and will continue to hold you know for the for the duration of the of the bull market and of course i'll be taking profits along the way um we also have the the link usd chart and i mean just business as usual here too i mean we haven't quite broken our prior all-time high i mean we've gotten really close to it but you can see that the prior all-time high is is higher than than where we currently are so
+
+[12:44] Look to break that. If we manage to break that, then maybe we'll see a move up to maybe the $8 region, which is where our overvaluation regression line, which is still imaginary at the end of the day. But maybe this is where it'll take us. So I hope you guys enjoyed the content today. If you guys want to see more of it, please subscribe to the channel. Also check out the premium list.
+
+[13:11] You can find that at intothecryptoverse.com if you want access to weekly reports, a weekly video, and a Google Sheets dashboard with live risk levels. So please check that out. I would love to see you guys there. You'll get an email right after you join. That'll wrap it up for this video. I hope you guys enjoyed it. See you next time.

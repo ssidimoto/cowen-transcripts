@@ -1,0 +1,250 @@
+---
+video_id: pPnXhRdIf5c
+title: "Into The Cryptoverse Premium"
+date: 2022-05-13
+url: https://www.youtube.com/watch?v=pPnXhRdIf5c
+duration_s: 1954
+words: 6352
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and website tour"
+  - "01:19 Total market capitalization"
+  - "02:35 Valuation and trendline analysis"
+  - "03:05 Risk assessment charts"
+  - "05:57 Logarithmic regression models"
+  - "07:07 Return on investment metrics"
+  - "09:28 ROI bands and cycle analysis"
+  - "10:14 Moving averages and corridors"
+  - "11:57 Market top and sentiment indicators"
+  - "12:55 Relative asset valuation"
+  - "14:08 Drawdowns and DXY analysis"
+  - "15:15 Correlation and volatility metrics"
+  - "16:16 On-chain data analysis"
+  - "17:33 Exchange supply statistics"
+  - "18:54 Supply profit, loss, and inflation"
+  - "20:13 Puell multiple and valuation ratios"
+  - "20:55 Address count and network health"
+  - "22:19 MVRV and profit metrics"
+  - "22:55 Transaction and velocity data"
+  - "24:20 Mining revenue and hash rate"
+  - "25:11 Derivative and liquidation charts"
+  - "26:25 Social media metric analysis"
+  - "27:17 NFT market analysis"
+  - "28:00 Indicator dashboard and risk summary"
+  - "29:05 Portfolio strategies and conclusion"
+---
+
+## [00:00] Introduction and website tour
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to provide a tour of Into the Cryptoverse Premium. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel, which you can find a link to in the description below.
+
+[00:18] so we are having a sale right now on into the cryptoverse premium so this would be a good time to sign up if you plan on doing so however i wanted to let people know what you will get by signing up rather than having to make you sign up and then figure it out i just want to show you what you'll get if you do sign up
+
+[00:36] would like to say that even if you don't want to sign up i still would recommend watching this video because it should give you a fairly good idea of where the asset class currently is so even if you don't want to sign up still a good idea to watch the video and then finally if you have a relatively small portfolio then it would not make sense to sign up okay
+
+[00:54] So the smaller the portfolio is, the better off you're just DC-ing into the projects that you find value in. So I want to be clear about that. I'm not encouraging smaller portfolios to sign up for this thing. So this is something that I've been building out for a long time now. And we actually have several developers that have been working on this. And I just want to give you a tour.
+
+## [01:19] Total market capitalization
+
+[01:18] of what there is to see so one of the main aspects of into the cryptos premium is our website and again it's into the cryptoverse.com we have price metric charts on chain charts derivative charts social media charts nft charts we also have some more stuff that we're going to talk about after all of that okay
+
+[01:36] So the first thing I wanted to mention is to provide a general overview of the entire asset class, we have the total cryptocurrency market cap and trend line. And it shows you whether we're undervalued or overvalued as we continue to push forward through time. So we spent most of 2021 and even very late 2020, we were overvalued. We were even overvalued for the first quarter at least of...
+
+[02:04] of 2022 going into the second quarter and now you can see that we're currently about 23 undervalued now generally when you think about dca into crypto dca when we're undervalued tends to make more sense than dcaing when we're overvalued however when you do dca when the asset class is undervalued you should be patient and you should remember that you know this thing can be undervalued for quite a long time before we'll actually go back to being overvalued right
+
+## [02:35] Valuation and trendline analysis
+
+[02:31] this is one thing to keep in mind additionally we have the total crypto valuation and trend line now this shows the percent difference between the entire market cap and the fair value logarithmic regression trend line which again is a monotonically increasing function so we assume the asset class trends higher with time you can see that cycle bottoms have generally occurred closer to a 70 or 60 percent undervaluation with the exception of 2012 where we ended up
+
+## [03:05] Risk assessment charts
+
+[02:57] bottoming at around 40 undervalued and remember again right now we're closer to between 20 to 30 undervalued now continuing on we have risk charts and and this is one of the this is probably one of the flagship metrics of the website is we have the price of the price of bitcoin color-coded by the risk level and the reason why this is useful is because it helps you identify when we're either in a bubble or when we're not in a bubble uh when we're in
+
+[03:24] a you know an accumulation phase of a lifetime or when we're not in an accumulation phase of a lifetime basically the risk metric goes from zero to one and it goes from blue to red so blue is historically low risk red historically high risk and then you have everything in between you can even do things like isolate just certain risk levels and say okay you know historically when when looking at this phase
+
+[03:49] it tends to be relatively okay as long as you have like a two-year time horizon right two-year time horizon this phase tends to be relatively good if you just look at where we were between 0.2 to 0.3 risk if you look the 0.1 to 0.2 risk level you can see whenever you're there
+
+[04:08] it typically doesn't take nearly as long to see a decent return on your investment, right? It doesn't tend to take two years. Usually just one year later, you're looking at pretty good returns for Bitcoin. But again, when you look at everything, you can clearly see there are phases when we are significantly...
+
+[04:26] overextended now this shows just the 0.8 to 0.9 risk levels and you can see it does a fairly decent job of identifying these tops this is something we developed back in 2019. now unfortunately it was not so great at picking the november top but one of the reasons i think is because again it's only this metric is only useful for those parabolic rallies like you see at major tops
+
+[04:49] where the asset class is going up many multiples in a relatively short period of time, as opposed to just say like a 2x in a relatively short period of time.
+
+[04:58] We also can break these things down by the time we actually spend in the wristband. So you know that we only spend a very small percentage of our time in the 0.9 to 1 wristband. After all of Bitcoin's history, only 0.42% of our time is spent in that highest wristband. However, whenever we're at that wristband, no one ever wants to sell. If you go back and watch the videos on my channel from March and April, I kept saying, like, guys, we're going to go down this summer.
+
+[05:25] um you know we hit the highest wristbands we need to go back down this was when most people were calling for for much higher prices but you have to remember that when everyone's calling for higher prices it's generally not a good sign okay so this shows you the time in the wristbands you can also flip this over for the entire market capitalization as well and and even look at it for historical risk levels like this on a on the secondary y-axis and you can flip that to total market cap too
+
+## [05:57] Logarithmic regression models
+
+[05:50] And I think it's pretty useful for identifying really good accumulation phases and then really good times to ultimately take profits. Now, we also have logarithmic regression lines. We have the fair value fit to quote unquote non-bubble data. We also have the peak logarithmic regression band, which will probably ultimately end up refitting here soon so that it's a little bit more of an accurate fit now that we have more data points. But I think this is a really good metric to identify.
+
+[06:15] future accumulation zones and you can actually see recently we have come back into our fair value regression band fit to quote unquote non-bubble data we also have the logarithmic regression fair value fit to all data it shows the current fair value of bitcoin is somewhere just north of 37 000 however we spend various phases overvalued and undervalued and over and under and over under over under right it's just we we oscillate around this curve okay
+
+[06:42] we also have the logarithmic regression rainbow which remember every cycle we tend to drop two and a half log lines and i mean it seems like that has played out yet again um it looks like we're going into you know a re-accumulation phase before we before we ultimately trend higher in another bull market we also have the same thing for ethereum we have the ethereum logarithmic regression trend line and of course the ethereum logarithmic regression rainbow
+
+## [07:07] Return on investment metrics
+
+[07:06] now going on we actually can shift gears here to things like the return on investment so this is the one-year roi of bitcoin the running one-year roi it also has a fairly good um track record and identifying major bottoms but you can also switch this to say the four-year roi if you prefer to look at four year you can look at the two year you can look at the 90-day roi you can look at the 30-day roi you can switch this to a lot of different cryptocurrencies too maybe you want to go look at
+
+[07:35] you know at ethereum and you want to see what what ethereum's one-year roi looks like or you want to go see what you know cardano's two-year roi looks like or maybe you want to go see what it's for your roi looks like right so the idea is that you can you can shift around between various cryptocurrencies and look at what their roi is on on various time frames and it might help you identify local bottoms and that sort of stuff like this is like the avalanche
+
+[08:04] We also have monthly returns averaged out.
+
+[08:10] within the average at the bottom and then the monthly returns of that asset every single month so here's bitcoin there's you know ethereum but you can look at a lot of different cryptocurrencies as well including the total cryptocurrency market capitalization if you want to exclude the first few years you could maybe just include data from 2014 and this sort of shows you that september is usually not a great month but there there are sometimes deviations away from what normally happens it's just that it tends to be a red month and it has been for the last five years
+
+[08:38] You can also look at average daily returns, average, or just the average daily returns over all of the different years, and you can change it if you want to include it only from, say, 2021, then it averages out just this year and last year. Or if you just want to include this year, you can look at that too.
+
+[08:55] we have the monthly averaged roi for bitcoin averaged over each month the 90 days and this is what it looks like it shows you that you know summer months for bitcoin don't really give the best 90 day return but you can also go look at this on other time frames as well this is just discretized monthly which is the difference between what i showed you earlier you can also look at things like other assets as well if you want to know what that looks like
+
+## [09:28] ROI bands and cycle analysis
+
+[09:18] okay again ethereum doesn't really tend to have great returns in the summer i mean i'm not saying it can't go up some i mean it can it's just that it doesn't really have the best returns at that time we also have the roi bands for a lot of different uh cryptocurrencies this is the roi time so the number of days it takes to see a certain return on your investment so you can see the roi bands form every time we have a new market cycle and of course you can switch this to other assets as well
+
+[09:46] This is one of my favorite charts, but I think it's one of the most misunderstood, which is probably my fault. We also have things like the ROI from the cycle bottom, and you can actually go out until the next bottom. And I would argue that we're more likely in this phase at this point, right, where it ultimately is coming down to whatever the next market cycle bottom is going to be. The ROI from the halving, ROI from peak to peak. We have the Ethereum market cycle ROI and the Ethereum sub market cycle ROI. So breaking it up into each of its impulsive moves.
+
+## [10:14] Moving averages and corridors
+
+[10:14] You can also go look at a lot of the moving averages that we talk about, right? We have the bull market support band. You can zoom in on it. You can see that we're getting rejected by it in a bear market, which is usually what happens. We also have long-term moving averages. You can look at things like the 20-week and the 100-week and notice things like when they tend to cross, we tend to be near a bottom. They haven't crossed quite yet, but we are getting somewhat close. We have the corridor, which has been really great at timing local bottoms. So perhaps we'll see a local bottom here around the 25K level.
+
+[10:44] This has been fairly good so far, you know, in the summer of 2021 and then in January of 2022. But it is moving down relatively quickly. So if Bitcoin, you know, even if Bitcoin bounces a little bit, the corridor lower bound will continue to move lower than $25,000 over the coming weeks. But it has been really good so far in identifying local bottoms.
+
+[11:08] Sometimes you'll see wicks that go below, but generally it has been a pretty good indicator. We have the short-term bubble risk, which is the natural log of the 20-week SMA, or the natural log of the price over the... Actually, this one is the...
+
+[11:26] extension from the 20 week just in terms of a percentage so the other one is another thing i'm another chart i'm thinking about on trading view this one is just the extension from the 20-week moving average in terms of a percentage and you can kind of see where we are if you look at it on a linear scale the the the actual price it also tells a different story but i i recommend the logarithmic scale and it shows you if we're bearish or bullish again being above zero is where you want to be and when it's light blue
+
+## [11:57] Market top and sentiment indicators
+
+[11:52] it means that we're clearly in a bear market which is what we are in right now we also have the pi cycle top on here which was developed by philip swift back in 2019 and it's it's had a pretty good track record um at least this last cycle of identifying the 64k top
+
+[12:08] Notice that it did not, like many other indicators, it did not show the November top, but I do think partially that's in part because the November top could be viewed as a dead cat bounce or just a double top.
+
+[12:24] We also have the fear and greed index, which again is something that's developed elsewhere, but we've imported the data and we've allowed you to do things and look at the 90-day moving average of it. One of the things I think with the fear and greed index is that it can just stay relatively low for a long time. What's more important is maybe looking at, say, 90-day EMAs of it and recognizing that when it looks like this, it's a bear market, which is what it looks like right now, and that ultimately the bear market, at least last cycle, bottomed out when the 90-day EMA of the fear and greed reached 24.
+
+## [12:55] Relative asset valuation
+
+[12:52] It's currently at 28.5. We have a does it bleed page, which this allows you to look at a lot of different assets against Ethereum to identify does it bleed over various timeframes. You can look at Solana, you can look at Polkadot, you can look at BNB or XRP, and you can look at really any number of things. But furthermore, one of my favorite features is you can look at valuations of altcoins against other altcoins. For instance, maybe you want to know what the valuation of Avalanche against...
+
+[13:22] polka dot is or maybe you want to know the evaluation of um of say ethereum against bnb or maybe you want to know the evaluation of say matic against solana right so you can kind of figure out are there any trends going on with some of these altcoins that that might otherwise be going unnoticed one of the things i think about crypto
+
+[13:44] It's very cyclical. So, you know, in the last bull market, we saw some altcoins surge in late 2020 and early 2021. We saw other layer ones go up in mid 2021. And then we saw other layer ones go up in late 2021 and early 2022. It's a very cyclical thing. So it could be that, you know, money, just the money balls moving from one asset to another.
+
+## [14:08] Drawdowns and DXY analysis
+
+[14:08] This is the price drawdown from the all-time high. So you can see where we currently are. We did experience a fairly nice pullback here. This is for Bitcoin. This is for Ethereum. So it gives you an idea of, you know, where we are with respect to other moves in the asset class. At least what we've seen in the past, right? You can see how brutal the 2018 bear market was. I mean, it went all the way down to a negative 90% drop for ETH.
+
+[14:33] You can see how bad it was. There was also times, though, in 2016, 2017, where it wasn't nearly as bad. But it does give you an idea of where we currently are. And again, you can go look at this for a lot of different assets. Here's the total market cap. We also have the U.S. Dollar Currency Index, which I think is very useful because when it's in a parabolic uptrend, you can see when the dollar's moving up, Bitcoin's moving down. But when Bitcoin's moving up, the dollar's moving down. And one way to visualize this is to look at the dollar color-coded by Bitcoin risk.
+
+[15:02] so the risk that we talked about earlier so you can see when bitcoin risk level is is going into the dark blue that's when the dollar is in an uptrend when the dollar is in a downtrend that's when bitcoin's risk gets really high okay so i think this is a really useful indicator
+
+## [15:15] Correlation and volatility metrics
+
+[15:15] We also can look at the Pearson correlation coefficients, which I think are useful in terms of identifying assets that might be positively or negatively correlated. Again, it is important to remember that it's only really supposed to be used with data that's normally distributed. However, on short-term timeframes, I think it's still relatively okay. And then you also can see down here we have a correlation matrix for a lot of different cryptocurrencies, and you can actually shift this over various timeframes.
+
+[15:43] We also have the volatility we have here. You can see the default here is the 60 day volatility. One of the things we've noticed before is that normally when it goes above five, it represents a major shift trend in the market, whether it means going up or down. So if Bitcoin's price is going up and you see the 60 day volatility go above five, it typically means it's going back the other way. But on the other hand, when you see things like this and it comes up when we're going down, it means things are actually headed back the other direction.
+
+## [16:16] On-chain data analysis
+
+[16:13] if history is any indication when it gets above five now we're going to shift gears and we're going to talk about some of the on-chain charts so it's broken down into supply addresses valuation transactions and mining for each of these we have a lot of charts so first of all we have the hodl waves or hodl waves however you want to call them
+
+[16:30] we have them for a lot of different cryptocurrencies right it's not just bitcoin one of the things you'll you'll see every every chart all these charts we have a description on how to use them you can you can go look at say just long-term holders if you want or you could go look at short-term holders if you want to see kind of how those things look out look like
+
+[16:49] Remember, long-term holders, when they're in this plateau region up here, we're in a bear market, right? That's where we've been when we plateaued in the past, at least halfway through it. And you can see we plateaued a couple months ago. So you could argue that as of a couple months ago, we were, you know, potentially up to halfway through the bear market, maybe even further along. We also have the R HODL waves averaged as well. And again, I'm not going to go through the description of every single one of these things that would take way too long, but it gives you a very similar...
+
+[17:18] um view the rhodl ratio which has averaged you can take a look at that and see where we currently are and and whether it makes sense you know does it look like a bottom does it look like a top and i think this is another useful indicator to to navigate the asset class we also have supply held by exchanges and you can actually look at this in terms of native units or percentage of the total supply and you can shift it by bitcoin or ethereum
+
+## [17:33] Exchange supply statistics
+
+[17:45] okay so a lot of these charts you can shift it between between various assets we have the supply flow of exchanges so you can see if there's a lot of inflows or outflows you can see there's been a lot of inflows this month similar to what we saw in may of 2021. we also have the supply in profit or loss it's currently all the way down at around 56 percent major bottoms have occurred closer to around 45 or so
+
+[18:10] in um in 2011 or whatever in 2011 late 2011 it bottomed closer to 48. we're currently at 56.
+
+[18:18] We have supply stock count statistics where you can see the amount of Bitcoin supply held by addresses with at least certain amounts of Bitcoin. You can toggle between these various amounts of Bitcoin. If you don't like doing just greater than a certain amount, you can also group it and say how many people hold 1 to 10 Bitcoin in their wallet. And you can see that it's actually in a nice uptrend recently. Alternatively, you could go look at how many people or what's the supply of Bitcoin held by addresses with, say, between 0.1 and 1 Bitcoin.
+
+## [18:54] Supply profit, loss, and inflation
+
+[18:44] Okay, so this shows you, I may have misspoke, it shows you the supply held by addresses with that amount of Bitcoin. And again, you can toggle between a lot of different cryptocurrencies. We also have supply count statistics, which is the Bitcoin supply held by addresses with at least a certain amount denominated in US dollars. So it's the same thing that we just spoke about, but it's denominated in US dollars as opposed to the native cryptocurrency.
+
+[19:09] We have supply count changes in various cryptocurrencies as well. We have supply revived. Again, I don't have time to go through all of them, but this is another indicator. And a lot of these, you know, will allow you to do things like look at moving averages of it to identify, you know, significant tops like these, right? And potential bottoms as well.
+
+[19:30] you can see it had a nice bottom here um or a nice top here in may it then bottomed right right after the summer low and then it went back up and this is yet another example of of the november's hop not really registering on a lot of on a lot of metrics it did do some and we'll get to those in a little bit but on a lot of the on-chain metrics and the and the um and some of the price stuff we did not see that and again going back to the hodl waves you can see that long-term holders were selling during the first bubble
+
+[19:58] uh this is the first move to 64k but not on the second move if you go to supply burnt here you can see it for for ethereum pretty interesting chart it you know just allows you to keep track of the amount of eth that's being burned we have supply issued and inflation for a lot of different cryptocurrencies it's you know it's one of those things that i think a lot of people sort of ignore but inflation is an issue right inflation is an issue and
+
+## [20:13] Puell multiple and valuation ratios
+
+[20:25] it allows you to really understand the asset that you're getting yourself into in terms of how much devaluation could there be of the currency just because there's a lot being inflated, okay?
+
+[20:39] we have the pure multiple which again if you think about diminishing returns it seems to have a good indication here as to major tops and also major bottoms again according to this we could still have a little ways to go before a major bottom but it does allow you to at least manage your risk accordingly we have the supply equality ratio
+
+## [20:55] Address count and network health
+
+[20:58] The network distribution factor, again, for a lot of different cryptocurrencies, you can flip around. I'll just randomly click on one. This is Algorand. We have the stock-to-flow model, which I do think is a bit too optimistic this cycle. I don't think we're going to get to an average price of 100K. You can look at the deflection, though, and maybe see some longer-term trends in the deflection of it rather than the actual stock-to-flow model. We have address count statistics. If I can...
+
+[21:25] um there it is so this is the amount of number the amount of unique addresses with at least certain amounts of that cryptocurrency or you can also group it if you want to as well like say between one to ten bitcoin how many addresses is it going up is going down you can see that it went down during this bubble or during the bubble pop over here but right now it's actually going up we have address count changes address activity for a lot of different cryptocurrencies address creation
+
+[21:51] We have valuation statistics, the spent output profit ratio, which again, you can look at things like...
+
+[21:58] longer term moving averages for to help drown out some of the noise and figure out if there's any type of useful information in some of these things. If you don't like simple moving averages, you can look at exponential moving averages. We have the market value to realized value, the MVRV Z score. It's getting pretty close to what you might consider market cycle bottom accumulation territory, but it's not quite there yet. You have the FFMVRV, which is a free float market value to realized value.
+
+## [22:19] MVRV and profit metrics
+
+[22:24] again a lot of times you want to look at confluence along amongst a lot of different indicators we have the mbrv z score getting pretty low but not as low as we've seen in prior bear markets we have the net unrealized profit and loss for a lot of this again for a lot of different cryptocurrencies it's not just bitcoin it's you know you can go look at it for a lot of different cryptocurrencies we have the network value to transaction signal the free flow network value to transaction signal the realized network value to transaction signal
+
+## [22:55] Transaction and velocity data
+
+[22:54] We also have transaction statistics, like here's transfer count statistics. So the amount of Bitcoin transfer count with a value of at least a certain amount of Bitcoin. You can kind of see what that looks like. You can see it goes up when we're in a bear market and it goes down when we're in a bull market, typically speaking. You can also group it if you prefer, look at it like this and group it between certain amounts of US dollars denominated. We have transfer value statistics, transfer volume, transaction fees.
+
+[23:25] This is a good signal, I think. Look at the transaction fee signal on this. We have velocity, coin days destroyed. So think about holding Bitcoin for a certain period of time. And once it's moved, it's a coin day destroyed. The number of days that it was held, it goes into the calculation. Okay, so if you hold one Bitcoin for seven days before moving it, then that would be seven days. 90-day coin days destroyed.
+
+[23:57] Value days destroyed multiple. The terminal price, pretty interesting indicator. Shows you where potential market cycle bottoms could be. We have adjusted dormancy. Again, a lot of these, you might want to add a moving average to it to tell a slightly better story. Liveliness and gas statistics. And then the last thing we have for the on-chain data, that's interesting. The last thing we have on the on-chain data is mining. So we have miner flows to exchanges.
+
+## [24:20] Mining revenue and hash rate
+
+[24:28] Always want to know when the miners are selling, right? You can see they haven't been impressed recently with Bitcoin's price action. Block statistics, miner revenue, the hash rate, hash ribbons with price momentum added, or if you don't want to add it, you don't have to, but I like to add price momentum. The hash rate divided by the price, the market cap to thermo cap ratio, again, a great indicator for the various market cycles.
+
+## [25:11] Derivative and liquidation charts
+
+[25:01] the realized market cap to thermo cap ratio, the minor cap to thermo cap ratio, and the minor outflow to minor revenue. Now we have derivative charts, okay? So we don't talk about derivatives on here a lot, but we have the open interest of crypto futures. You can denominate it in US dollars or you can do it in Bitcoin if you kind of want to see what that looks like and see, you know, are things getting really, really heated or are they not getting so much heated? We have the open interest of crypto options.
+
+[25:30] The volume of crypto futures. Again, there's all descriptions down here for what this stuff means. The volume of crypto options. Again, you can switch between Bitcoin and ETH. We have liquidations. So total liquidations. You can look at it on various timeframes as well. You can go look at one minute if you want to look at one minute. I don't know why you want to look at one minute, but you could if you wanted to. Long liquidations. Short liquidations for various assets. You can go look at, say, Polkadot and see what that looks like.
+
+[25:59] You could go see what Solana looks like. You could go see what Ethereum looks like. We have the liquidation count. And then finally, we have a few other on-chain stuff. We have the long to short ratio, the funding rate, which I do think is a useful one, especially if you average it out. And then finally, funding rate for exchanges. So those are the derivative charts that we have. We also have social media charts. We have YouTube, YouTube subscribers to a lot of major crypto YouTube channels.
+
+## [26:25] Social media metric analysis
+
+[26:31] showing you the bear market in action we have youtube views showing you the bear market in action we have reddit subscribers reddit always takes a it takes a little bit longer for it to show up so this is reddit subscribers has some major some popular cryptocurrency subreddits we have reddit posts you can see it's been on a downtrend reddit comments we have twitter followers to various cryptocurrency accounts twitter followers to exchanges
+
+## [27:17] NFT market analysis
+
+[27:01] Twitter followers to layer ones and Twitter tweets. We also have Wikipedia page views as well, which, you know, isn't probably the best signal, but at least is somewhat interesting. And then we also have NFT charts as well. We have some on-chain stuff. We have the ERC 721 transactions and transfers. We have ERC 1155 transactions and transfers, and we have social media, Twitter followers, and...
+
+[27:34] twitter followers to this so the first one was to marketplaces this one was to nft projects we have twitter follower reddit subscribers to various various um nft subreddits we have reddit posts on various nft subreddits we have reddit comments on nft subreddits and wikipedia page views on various wikipedia pages related to nfts now
+
+## [28:00] Indicator dashboard and risk summary
+
+[28:01] one of the things that we've worked on is how do we how do we actually aggregate some of this stuff so that's what we've been doing recently we have this thing called an indicator dashboard and it shows you the the overall risk of the market the price metric risk the on-chain risk and the social metric risk so it kind of shows you where the risk is in the market if if they're all if they're all at one it's a very risky time if they're all you know
+
+[28:26] between zero and 0.2 it's probably a great accumulation phase and then there's a a version up here which averages all of them and then you can see what the risk is when normalized accounting for diminishing returns on all of them when looking at on-chain stuff price metrics and social metrics so i think the most heated thing right now are the social metrics by far they're the most heated thing because price action's down on-chain metrics are showing that it's down
+
+[28:51] The social statistics are still, in fact, relatively high. I mean, there's still a lot of people tuning in, but that could be due to the recent major sell-off. And so a lot of people are wondering what's going on, as well as some of the other main things that have happened recently in the cryptoverse. You can also go look at things like the risk levels for a lot of different cryptocurrencies. We have the main dashboard right here. You can click on the most recent premium video. We do three videos a week.
+
+## [29:05] Portfolio strategies and conclusion
+
+[29:19] you can look at your weighted risk if you want to this is like sort of like the um you can go play around with it and say okay what's my weighted risk if i if i have a certain amount of various cryptocurrencies you could also go look at something called the strategies dashboard which says all right maybe you have one bitcoin and
+
+[29:36] um you have a projected peak price and where you would want to start selling it you could sell it based on the beginning of the wristbands the middle the top and your strategy could be constant linear or exponential and it shows you what you would stand to make if that were to actually play out we actually talked about this on the channel back in 2019 2020 if you go watch those videos and and you know i mean if you stuck to the risk levels you would have basically sold um
+
+[29:59] the highest risk ban back this last cycle was at around 58K. So it didn't get the exact top at 64, but it showed the highest risk around 58K. So it was relatively close, but not perfect. And then also we have a telegram group where I put out daily alerts fairly frequently, actually, probably a little bit too much. We have a telegram chat room. We have a weekly newsletter that we put out.
+
+[30:26] and we have a few other things. So it's a lot of stuff, right? It's a lot of stuff. It's not for everyone. We do have a sale on it right now. So again, intothecryptoverse.com if you wanna sign up and you can lock in the low rate. I think that is it for, let me just make sure if I'm forgetting anything. I think that's it. You also get a discount on merchandise, but no one really cares about that.
+
+[30:53] and in fact most merchandise just bleeds against crypto anyway maybe now right now it's not bleeding against crypto but um there's that and you know that's that's more or less that more or less covers it i would say so
+
+[31:07] If it's your thing, check it out. You can always check it out for a month. You can navigate all the charts, figure out if it's useful for you. And if it is, you can keep on doing it. If not, you don't have to, of course. And remember, if you have a smaller portfolio, I would not recommend signing up because you don't want to eat into a lot of your DCA money.
+
+[31:25] if you know if that's going to be an issue so smaller portfolios i would say don't sign up only really sign up if if it's not going to make a huge dent in your um your ability to dca into the market and you want some tools to help navigate the cryptoverse we've been working on building this for a long time and i just wanted to show everyone you know the tools that we have now to hopefully better navigate cryptocurrency as the cycle presses on
+
+[31:50] okay and as we go from one cycle to another i think right now we're looking forward to a potential market cycle bottom and and you can see we've recently been dipping our toes into some of the lighter blue dots which historically you know leads us into a market cycle bottom at some point so why don't we go ahead and wrap it up there i hope you know hopefully you guys enjoyed the enjoyed the tour i know i went really quickly but again the purpose
+
+[32:15] of the video is to just show you what's there not to break it all down that's actually for the other you know the the premium side of things um but again if you have any questions you can always leave some comments down below and uh thank you guys for tuning in into the cryptoverse.com if you want access i'll see you guys next time bye

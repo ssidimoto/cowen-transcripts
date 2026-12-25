@@ -1,0 +1,134 @@
+---
+video_id: PhKljJPu5AU
+title: "Chainlink: A run for the ages"
+date: 2020-07-24
+url: https://www.youtube.com/watch?v=PhKljJPu5AU
+duration_s: 1169
+words: 3899
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to Link"
+  - "00:33 Bitcoin 20-week average"
+  - "02:06 Link valuation vs Bitcoin"
+  - "04:09 Future price projections"
+  - "06:20 Logarithmic regression"
+  - "08:01 Fair value analysis"
+  - "10:01 Model caveats and targets"
+  - "12:31 ROI and portfolio strategy"
+  - "15:31 Market sentiment and concluding"
+---
+
+## [00:00] Introduction to Link
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about chain link so if you guys like the content subscribe to the channel and give the video a thumbs up also if you guys like these charts you like the approach do check out the telegram channel you can find a link to it in the description below if you'd like to talk about you know where you think link is headed what do you think about these charts um etc so
+
+[00:22] make sure you subscribe let's go ahead and jump in so what we're going to talk about is we're just going to be looking at at these at these models for the you know the link price and and the first thing we're going to talk about is the the 20-week moving average of bitcoin and this is one of those ones that i just like to bring up basically every single video because i think it is a good reference point
+
+## [00:33] Bitcoin 20-week average
+
+[00:42] To you know to project or at least to you know better understand what what the price of link will do So we've noted if you haven't seen this type of analysis before the general idea is that when Bitcoin is above its 20-week moving average This is when link really starts to make moves like it like it did in 2017 and 2018 early 2018 like it did back in in the middle of 2019
+
+[01:07] earlier this year we saw an immediate pump once bitcoin was above the 20 week and again here we saw a similar thing a slower move up and then a a swift pump upwards to around eight dollars or so now one of the things you can note right is that every time we have one of these shifts in the in the in the market where link goes parabolic because bitcoin is above the 20-week moving average you can see that every single time the the peak price is is getting higher every time
+
+[01:37] that bitcoin went above its 20-week moving average and held it i'm not i'm not including this one just because it was only you know it was it was barely a couple days um but you know here when you're actually seeing these uh longer terms where bitcoin is above its 20-week moving average this is when link really does start to make significant moves and you can see each time it continues to climb that ladder and it's all about climbing you know climbing the valuation ladder so that we can continue to see a nice roi on our chain link investment
+
+## [02:06] Link valuation vs Bitcoin
+
+[02:06] Now, another thing that we've looked at, right, is the valuation against Bitcoin. And arguably, this would be even more important than looking at its valuation against fiat. In the same manner, you can see that every move with when Bitcoin is above the 20-week moving average, the peak valuation against Bitcoin keeps climbing, okay? So this is what we want to see. You know, there's a ton of altcoins in the market that they just lose value against Bitcoin constantly.
+
+[02:34] these are not coins you want to be you know have exposure to it doesn't mean those coins won't ever pump again but what's really nice to have is a coin like chain link in your portfolio because again it
+
+[02:46] it improves your risk adjusted returns um by by including it because it tends to not move with bitcoin so if bitcoin's moving then chain link tends to not move at the same time but the nice the counterpart of that is a lot of times when bitcoin is sitting still this is when link moves and this improves your covariance matrix when you're calculating your your the efficient frontier um using modern portfolio theory and this is why link is such a good coin in my opinion not financial advice to have in your portfolio
+
+[03:15] Now, we've noted this general uptrend before. This is the valuation, again, against Bitcoin. We've also noted a general trend line like this. I mean, it's easy to shift it around. You could easily draw it from this peak here, and it could be completely different. So I don't want to draw too much prevalence to this line. But the general idea that I want to point out is, you know,
+
+[03:35] Bitcoin has not experienced a full bull market while Link has been around. So we don't really know how Link will behave during a multi-year Bitcoin bull market. We just don't. It's never happened before. Will it make Link shine even more?
+
+[03:53] or will it be harder for the the link valuation against bitcoin to keep up because bitcoin might also be going up say you know 10x or something from here so this is the general idea will it will it continue to maintain this path now first of all let's assume that it does okay so if you if you look here let's assume that that this valuation continues at this rate which
+
+## [04:09] Future price projections
+
+[04:21] We don't know if it is going to or not. You know, it clearly could veer off and, you know, become flatter or the trend could completely change. But let's just as a thought exercise, suppose that this is what happens and we stay in general, we stay within this uptrend channel. Okay. And now we're going to come back to this chart in a minute because we need to first take a detour to understand where that could put the price of link.
+
+[04:47] Because this is the Bitcoin valuation, remember? So this is link versus Bitcoin. So this is our primary logarithmic regression band of Bitcoin. So it's fit to non-bubble data. And you can see, you know, this is basically what you get. And it essentially puts Bitcoin near its current fair value. Now, if you note, in the last market cycle, we reached our previous all-time high within this primary regression band. And then we went parabolic, okay? So if we were to do the same thing,
+
+[05:17] then that would put reaching our previous all-time high at around the end of 2021, beginning of 2022 for Bitcoin. And for those of you who might think this is too far away, again, it doesn't mean that it can't go to 20K before then. I just don't think it would be a sustainable 20K. So this is the point. I think, well, there's a good chance we're going to reach a sustainable 20K within about 15 to 16 months or so.
+
+[05:43] So this is our general goal. So with that said, let's just say January 1st, 2022, Bitcoin is somewhere around 20K. I don't know exactly where it's going to be, but let's just say it's somewhere around 20K. And then ultimately, this would kind of be a projection for the market cycle that I would see for Bitcoin. But the point of this video is linked. So if the valuation, January 2022, so basically as far out as this chart goes,
+
+## [06:20] Logarithmic regression
+
+[06:12] is a 20 000 bitcoin and our lower bound right would be this region here on this trend line up so it would basically put it at around you know so this would be two times to the minus three so 0.002.003 so this is around 0.004 and this would be you know that valuation against bitcoin well if the price of bitcoin in january 2022 is 20k and link is able to maintain this general uptrend channel
+
+[06:42] then the lower bound at 0.004 approximately i mean it'd actually be slightly lower than 0.004 but let's just say it's 0.004 it would actually put link at a modest 80 dollars uh which is about a 10x from here and again we don't know that that link is going to stay within this within this general uptrend it's possible that it you know it veers off at some point um and and it would make a huge difference you know if the if the valuation does veer off
+
+[07:08] when Bitcoin goes into its own bull run, then, I mean, it could make a huge difference. I mean, if the valuation of, say, 0.002 as opposed to 0.004, then it's a $40 link, you know? So it can easily change. I'm just giving you an example of, well, if we are able to maintain this general uptrend that we've been in for the last two years, if we're able to maintain that for, say, another year and a half, then it would put link at around $80.
+
+[07:36] in about 16 months or so um assuming that bitcoin is able to get to 20k by then and again there's there is some uncertainty on on even that um you know it could be later in 2022 or it could be maybe halfway through 2021. my best guess again is around the first quarter of 2022 um to see that you know to see bitcoin reaching that sustainable twenty thousand dollars now with that said
+
+## [08:01] Fair value analysis
+
+[08:03] If we look at this chart, and I want to remind you guys, we've talked about this chart for a long time, even when we were down here, and we speculated that, okay, Bitcoin is about to go above its 20-week moving average. If it does, where does that put us? And I said, I mean, you guys can go back and look at the video, but I said that I think there's a good chance we're going to come up to the top of the regression band right here.
+
+[08:26] What did we do? I mean we came up right to it right around eight eight or nine dollars or so And and then we you know, we kind of held resistance around this point and we've we've started to come back down a little bit I do think that this is you know, and basically this was just based off that the prior two peaks The yellow line here is just our quote-unquote fair value of link so
+
+[08:48] that would put you know a fair value of link is you know it would be considerably lower right now than actually the price of link and you might not you might not be sure like okay what does that fair value mean well you have to remember it's taking into account a lot of these lower prices down here if we were to continue to refit the fair value then it would actually slowly move it up over time as the price continues to say you know above this level so you know this has acted as a good you know i think this was a a pretty
+
+[09:18] a nice region to see a pullback i mean it makes sense in terms of seeing that general regression band uh slowly moving up it peaked here at around four dollars here at around eight to nine dollars uh but here the nice thing not right now is well what if bitcoin doesn't fall below the 20-week moving average so you know so many times in in the past link has seen a nice move but then bitcoin falls below the 20-week and then you know there's
+
+[09:46] it there's either a retracement or it just tends to move sideways with respect to the us dollar until bitcoin gets back above its 20-week moving average so we don't really know what's going to happen if bitcoin stays above the 20-week maybe we'll start moving quicker now the first thing i should say or i guess it's not the first thing because i've already spoken about it but one of the things i should say
+
+## [10:01] Model caveats and targets
+
+[10:06] about this regression chart is that at the end of the day, these are just imaginary lines. We have very limited data for LINK. It hasn't been around for an entire bull market. We don't know its true potential.
+
+[10:19] You know, it could completely smash through this and not care about Bin's logarithmic regression trend lines. You know, the ones that I make that I think are more valuable are, say, the ones for Bitcoin and maybe even Ethereum. But even that one's somewhat dubious, right? One for Bitcoin, you know, when we're looking at, say, our fair value, I put a lot of credence in this. And then we also have one that runs at the top that I'm not showing in this video. I really respect those trend lines. This one.
+
+[10:48] i don't really respect them because i don't know what link can do during the market cycle once we see what it can do then we can probably develop a better model until then this is what i have this is what i'm working with uh just to kind of get it get out all those caveats to the model so you know i do think for the short term it has it has provided a lot of you know a lot of uh good insight into into where the price of link could go once bitcoin got above the 20 week this is where we said okay uh there's a good chance it's going to go to this point
+
+[11:17] um and we'll and we'll take it from there now if link were to go to 80 so if you know the valuation of link stayed in this trend line with respect to bitcoin um and let's say i had a had a valuation of 0.004 when bitcoin gets back to 20k let's say in january 2022 this would put an 80 link um an 80 link is up here
+
+[11:41] so you can see this would be above our trend line um so potentially that could be one path we take and again this would be an example of us not really respecting the trend line or maybe you know breaking above it um if we were to see something like that though i mean it's you know it's clearly possible we could retrace some uh but just note that this would if we were to see a 20 or an 80 link by um 2022 then this is what it would look like on this curve if on the other hand
+
+[12:07] um you know we were to if link if the link bitcoin valuation veered off and maybe we're only 0.002 and it were a 40 link um then you know it would put it it would put it basically near the top of the band i mean we would still be in the middle of this band because this would be 20 30 40 so actually be right here basically right in the middle of the band if it were to go to a 40 link within the next 16 months or so
+
+## [12:31] ROI and portfolio strategy
+
+[12:31] So that's the general idea and what I'm looking at for Link. If you want to look at the just an updated chart on the ROI of Link versus Ethereum and Bitcoin. I mean, guys, this is one of the most bullish charts. I mean, for a bear market, I mean, this is this is Link's ROI during a cryptocurrency bear market. Now, I mean, I, you know, I'll leave it to you guys as a thought exercise to try to figure out what you think that means.
+
+[13:01] for say a potential bull market i mean link has already showed that when bitcoin does flirt with bull market territory when it's above its 20-week moving average this is when it shines you know what happens if bitcoin is above the 20-week moving average for three years or for two years you know like what happens then we don't know we'll find out together but we don't know at this point
+
+[13:21] um so this is the roi chart and you know i don't i first of all i don't think it will keep up with the roi bitcoin i don't think that you know it's going to see a 10 000 x in another you know from its from its bottom
+
+[13:34] in another say 250 days or so like that'd be less than here i don't think it's going to keep up with bitcoin um most coins cannot keep up with bitcoin over the long haul when you normalize the days since inception of that coin um i mean you can see that that coins have flirted with it you know but it hasn't it doesn't really you know ethereum flirted with it but it wasn't maintained um so ultimately speaking you know with link i i don't necessarily think we're going to see that crazy of a return
+
+[14:03] But it is certainly one of those coins that I would consider too risky not to hold because there is a risk associated with not holding it. And again, it does improve your risk adjusted returns. If your goal is to, say, maximize your Sharpe ratio or your Sortino ratio, which the Sortino ratio, as a reminder, does not punish negative volatility when calculating the Efficient Frontier. So the portfolio that maximizes that gives you the best risk adjusted returns.
+
+[14:31] um based and i'm basing it on historical volatility and historical returns obviously you could make projections out and use that as your expected return but that's another story um if you want to see it on a log log scale so the last one was just log this one is log log um and you can you can just basically see how it looks uh it still looks pretty nice and and again you know for ethereum it was you know after this point here um you know bitcoin is basically in a bull market and and link is again
+
+[15:00] you know it's not too far behind ethereum i mean if you look if you look where it currently is you know it's where ethereum was at the end of the um of the of the bear market well i mean you could argue what is the end of the bear market but if you say the end of the bear market um was you know end of 2018 then you know that's where the the roi of link currently is
+
+## [15:31] Market sentiment and concluding
+
+[15:23] And it also experienced, theoretically, the same bear market. So just take that into consideration. This is a log-log chart for those of you who want to take a look at that. If you guys like the content, we do have a premium list at intothecryptoverse.com. Check it out. We have risk metrics for Chainlink, Bitcoin, Ethereum, and a whole lot more. You know, I have, we have, including on that...
+
+[15:51] premium list we have a alerts telegram channel that tells you what i'm doing and and actually you know i i don't i'm not a day trader by any means i don't claim to be a day trader i think it's more just um a random walk
+
+[16:04] than traditional TAs saying it'd be that helpful. And so what I focus on are key positional swing trades. And those do involve links. So if you're interested in that, if you're interested to see what I'm doing, then check out the premium list because we do have a premium Telegram alerts channel that you can get access to. We have several hundred people that have signed up.
+
+[16:28] So you can always ask questions in the public Telegram channel if you want to try to figure out if it's the right thing for you or if it's not. So do check it out. We also have a premium video each week and a premium newsletter. So my focus is to provide value to people. And so make sure I'm always providing value. And if I'm not providing value, then you shouldn't be signed up.
+
+[16:48] But as long as I'm providing value, then I hope you can continue to benefit from it. So that's my motivation to provide that value to you guys. And this is why I do take a lot of requests for what you guys would continue to like to see, because I'm always developing new stuff that can help.
+
+[17:03] everyone in their you know during their cryptocurrency ventures now i mean this is not financial advice obviously this is my take on the markets um let me know what you guys think you know let me know what you guys think about the video about the content uh leave a note down in the comment section below give the video a thumbs up if you don't want to miss out on future link videos
+
+[17:22] turn on the bell icon, and then you'll get notified of, you know, future Chainlink videos. One of the things I did want to say, you know, is that article that was published about Link, and I made a note about this in the Telegram channel, was, you know, guys, these things are going to happen. Like, we're going to see, we're going to see articles that come out like this, and it's just par for the course. You know, if you have a coin that is moving up the rank so quickly,
+
+[17:48] then naturally you're going to have people that are going to want to say bad things about it and and they could have ulterior motives i mean it might not be that they think the the tech is bad or anything maybe they have you know a position to open up and they want to take advantage of that by publishing something that you know at first glance seems to you know to contain some merit um this is going to be par for the course during the market cycle not just for chain link uh for a lot of the coins you may be holding
+
+[18:15] You're going to see a lot of this type of stuff come out. Some of it's going to be legit. Some of it's not going to be legit. You just have to be prepared for that type of stuff. And this is why one of the things I talk about on this channel a lot is dynamic dollar cost average into the market and out of the market because you really don't know what's going to happen tomorrow. Even with that article that was published, I think Link is showing its resiliency.
+
+[18:40] Because, you know, you can see that the price, even though the price went up to $8 or $9, you know, between $8 to $9, it really hasn't dropped that much. And remember, Link does go through these cycles over and over again. I mean, you can see several of them. So par for the course for Link, you know, it'll just keep on moving on. And, you know, that article will just be a distant memory. But I would say just stay resolute, right? And your investments don't get too distracted by, you know,
+
+[19:09] random you know random articles or news articles just do your due diligence i'm not saying you should ignore them just think that you should uh don't take them at face value you know wait to see okay what does this mean um and then go from there uh let me know what you guys think please subscribe to the channel check out the premium list again if you want to and i'll see you next time bye

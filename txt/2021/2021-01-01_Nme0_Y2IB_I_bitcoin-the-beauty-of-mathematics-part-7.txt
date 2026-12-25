@@ -1,0 +1,74 @@
+---
+video_id: Nme0_Y2IB_I
+title: "Bitcoin: The Beauty of Mathematics (Part 7)"
+date: 2021-01-01
+url: https://www.youtube.com/watch?v=Nme0_Y2IB_I
+duration_s: 867
+words: 2683
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and the beauty of mathematics part seven we do this series at the beginning of every month if you guys like the content please subscribe to the channel give the video a thumbs up also check out the telegram channel which you can find a link to in the description below let's go ahead and jump in so the purpose of this series is to keep an eye
+
+[00:26] on not just the market cap of bitcoin but also the entire cryptocurrency asset class as a whole and we have our red fair value logarithmic regression line which by the way this takes into account all data a lot of the lines that we a lot of the fair value lines regression lines might only take into account say quote unquote non-bubble data this one takes into account all data okay so that's the red line that you see
+
+[00:55] The green line, the dash green line, shows our general lower bound. So if you were to look at this chart and you had no money invested into the market and you just wanted to look at it from an unbiased perspective, you might think, okay, well, when it's down here near the green line, it's historically a great time to move into the market. When it's above this green line or near it, it's historically a great time to move out of the market, okay?
+
+[01:21] So that's generally the idea behind it. Now, if you have a lot of money invested and you're putting the money in up here, by the time it gets down here, you might be rather upset because you might be very emotionally attached to what's going on. And you might think that, okay, it's just going to go down forever. And that might cause you to capitulate. But the reason we use this is because it has a way of drowning out all the noise that's out there. Just look at the data, right? Look at the chart.
+
+[01:49] Look to see where it's undervalued, near the fair value, and then overvalued, okay? So as of January 1st, 2021, the total cryptocurrency market capitalization is at 774 billion.
+
+[02:05] The trend, the fair value trend, shows $495 billion. Now remember, it wasn't even that long ago, earlier this year, we were at the lower bound, the theoretical lower bound. Of course, we can slightly go below it, we've done it a few times, but the theoretical lower bound. We've rapidly moved back up and have blown past the fair value, and now the entire asset class, as denoted by this metric,
+
+[02:32] is overvalued by 44 okay now that doesn't mean we have to come back to the fair value anytime soon there have been times where we move above the line and continue on for years before coming back down and we could get overvalued by a thousand percent before coming back down so we're not trying to imply that just because it's overvalued by 44 percent that
+
+[03:00] there's no you know there that it has to come back down we're simply saying at this point by this fair value it is slightly overvalued and then it does helps people to really appreciate those times earlier this year and last year and the year before that when we were able to buy a lot of these cryptocurrencies at less than the than the fair value of the entire asset class you know this would correspond to buying bitcoin less than ten thousand dollars buying ethereum less than three hundred dollars
+
+[03:29] buying Chainlink less than $5, buying Cardano less than $0.10, and so on and so forth. So new money comes into the space, and obviously they want to look at it and figure out, okay, well, where can they put their money? But the point is to show you that if you're committed to the asset class and you're interested in looking at its macro level evolution, it can really pay off in the long term if when we do get to these undervaluation levels,
+
+[03:58] that you are accumulating right it can theoretically pay up not financial advice of course these trend lines could easily be broken one day but they've been working out really well um for for quite a while now so we have moved back into overvaluation territory note that we have moved into this territory before during the last couple years we had a slight move above it here and also we moved above it here in 2019 so
+
+[04:26] In terms of that, we're still more or less undervalued compared to how overvalued we were back in 2019. We would need to move further away from the trend line to reach the same level of overvaluation that the entire asset class was at in 2019. And you might say, well, Ben, this really doesn't make a whole lot of sense because this market cap was a lot less than this one. Remember, the fair value is a monotonically increasing function. Therefore, we are comparing it to a higher and higher value.
+
+[04:56] our capitulation over here when bitcoin went to 3100 and the entire asset class as a whole went to a market capitalization below 100 billion did not reach the lower bound green line it took us over here a year and a half later or so but by that point we didn't even go back to 100 billion in market cap so you can see that despite the fact that this was a higher market capitalization it was at the actual lower bound while this one was not and this is why i often said
+
+[05:24] this capitulation in my opinion was more important than this one over here right this capitulation was much more important it took us all the way back down to the lower bound which is where we wanted to be we've seen it every other market cycle so might as well might as well keep everything intact so we're currently at a 774 billion market capitalization our trend line is 495 billion with an overvaluation of 44 now if we take the price and divide it
+
+[05:54] by our fair value regression line let's go ahead and update that this is what you get we know there's a typical downtrend here you can see back over here we had a a fairly significant overvaluation it came down a bit it keeps coming down
+
+[06:12] we would we would expect it to continue coming down the reason for this is as the market becomes more mature more efficient then it's probably going to become overvalued less and less and less because we know it's harder to move projects with larger market caps takes a lot more volume
+
+[06:27] And also, I think investors will wise up to what's going on and want to try to front run their exits earlier and earlier each cycle because they've experienced what getting burned is like. They've experienced watching their portfolio go up 10x, 100x, sometimes 1,000x, and then watching it come crashing back down. And investors are likely going to want to not experience this for themselves. So every cycle, they will exit a little bit earlier each time.
+
+[06:53] That coupled with the fact that it's harder to move market caps that are higher, like Bitcoin, it's harder to go from 100 billion to a trillion than it is from 10 billion to 100 billion. It just takes a lot more volume to do so. So with this in mind, anything at 100% or lower is considered at fair value or below. We notice we have three peaks.
+
+[07:16] of course we could break these peaks one day, right? We could come up and go to higher levels of overvaluation one day. There's nothing necessarily stopping us from doing that. If, however, we were to go there identically in a month or so, and it just went straight up, and we just simply extend this move, we just draw a line on that recent move, and we go straight up, if that were to happen, it would imply a thousand percent overvaluation right here. What does that mean?
+
+[07:45] Well, if the trend line is around $495 billion, now the trend should be higher by the time we would reach 1,000% overvaluation. If, in fact, we were to go there over the next few months, which I don't think we will. Okay, I don't think we will. But if we were, and the trend line were, say, around $500 billion, let's just say $495 billion, because that's where we're at. If it were overvalued by 1,000%, which is an 11x. Remember, 100% is 2x. 200% is 3x, so 1,000% is 11x. Now, to put...
+
+[08:14] The theoretical top at around 5.445 trillion. Now, what if it takes longer, right? What if it takes longer? And it could take longer. And that's why I do think it would take us longer to reach this higher level of overvaluation. With that said, I will go into 2021 with an open mind. If this trend continues playing out and we get up to a much higher valuation a lot sooner, then so be it, okay? We'll be here every step of the way. We're not going to miss a beat.
+
+[08:43] make sure you subscribe to the channel to follow this every step of the way. Let's get to 80,000 subscribers. So if it takes longer, then you might say, well, Ben, this doesn't make sense because now we're looking at an 800% overvaluation and it took us longer to get there. Wouldn't it imply that if it takes longer to reach this level of overvaluation, that we should in fact be more overvalued as there's been more moments in moving into the market? Well, you have to consider again that the fair value goes up as well. So if, right,
+
+[09:13] if the fair value at the time is 1.5 trillion as opposed to say 495 billion if it's a 1.2 or 1.5 trillion then we could be looking at around a market capitalization peak at over 10 trillion so the overvaluation is meant to help provide an idea of how far overvalued we are from the fair value line which as we know again is a monotonically increasing function
+
+[09:41] From here, we've noted this was something we noted in the last video about a month ago, and I think we noted it in the video before that as well. There have been some similarities between this cycle and this one over here, right? We came below the fair value, back above the fair value, back below the fair value, a quick peak above the fair value, and then back down. Same thing, below the fair value, back up. This was the 2019 peak. Down below the fair value, back up, and then capitulation in March. A fairly similar pattern.
+
+[10:11] It's fairly similar. Now, with this in mind, one thing you note is that the time here between these moves got longer, this cycle, for the most part, except for this March capitulation. But the general time frame between, say, the red circle and the purple circle has increased. You can see it's increased. So what if we continue to emulate this cycle over here? This is a pure hypothetical. I'm not saying this is going to happen. We're just saying if hypothetically it were to happen,
+
+[10:40] what could that look like well maybe we have a cycle with a double peak instead of seeing a nice clean market cycle with a clear market structure you know down sideways and then back up we've already seen a lot more short-term volatility this cycle right we didn't we came below the fair value back above it back below it back above it and back below it this cycle it was more or less just down below it sideways back up this cycle so far looks more like the first site or the second cycle this was the first cycle over here so it looks more like the second cycle
+
+[11:10] so if we were to continue to emulate that maybe we get a peak and then we come back down and then get a second peak later on right maybe people think we go in maybe 2021 is a great year for bitcoin i don't know that it would go to 100k but let's suppose that it let's suppose that it does or let's suppose that it goes to 50k or 60k or 70k and then it comes back down maybe at that time people would expect it to go into a bear market in 2022
+
+[11:35] But what if it doesn't go as low as people think and it continues to emulate something like this where it comes back down, people are waiting to get back in, and then it never really gives them the chance as institutional money continues to pour into the market for years and years and years. So maybe we get a double peak that looks something like that. Maybe this market cycle will chart an entirely different course. Maybe we have our first peak in 2019. Maybe we get a second peak, a third peak. What if it looks something like that?
+
+[12:04] And then we ultimately get a trend that looks like that. And so instead of just, you know, one peak and two peak, instead of just a clean sideways and up, what if it just goes, you know, it's like just ricocheting back and forth, right? You know, complete mania followed by very short term, a very short bear market, complete, you know, what's the word? You know, people are just completely.
+
+[12:31] um their their portfolios are completely wrecked they think okay this this cycle was not nearly anything like the prior cycles they come back down they sell it and then the market leaves them behind again and it puts in a higher high and then it comes back down and then it puts in a higher high and finally maybe it leaves an overvaluation of 800 so the point is again we don't know what's going to happen we do the best we can with the models we have we use the data and the data alone to try to look at what the mic the market cycle could do of course all theories
+
+[13:00] are going to be wrong some are useful so we'll see how things play out over the next few years and we'll come back and look to see okay well what did we end up doing what will be the tale of this market cycle i still think we're fairly early on if 2021 does not shape out to be a good year for crypto which i think most people think it will but let's just not get into that mindset of of everyone knows what will always happen right
+
+[13:29] if everyone in the world thought that bitcoin was going to go to 100k in 2021 well it would already be there so the idea that that has to happen is simply not true if it does happen then great right we're going to make a ton of money we'll do it together um but if it doesn't that's no big deal too right it's no big deal we're still chugging along on the same path that we've always been on and you know here we are after over a decade and we're still slowly
+
+[13:57] but surely moving up. And I think that by the end of this market cycle, we should be around a $10 trillion market capitalization, plus or minus a few trillion. As I've said, we all go to sleep at night. And as we drift off into our slumber, we can't help but think, what's a few trillion among friends? Make sure you subscribe. We'll do this video again next month on February 1st and do an update. We'll see you next time. Bye.

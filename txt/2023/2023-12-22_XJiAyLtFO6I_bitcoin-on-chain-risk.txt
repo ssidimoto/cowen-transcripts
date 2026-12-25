@@ -1,0 +1,44 @@
+---
+video_id: XJiAyLtFO6I
+title: "Bitcoin On-Chain Risk"
+date: 2023-12-22
+url: https://www.youtube.com/watch?v=XJiAyLtFO6I
+duration_s: 432
+words: 1558
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] Hey everyone, thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin and we're going to be discussing the on-chain risk. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up. And also check out the sale on IntoTheCryptoverse Premium at IntoTheCryptoverse.com.
+
+[00:18] Let's go ahead and jump in. So on-chain analysis often gets a bad reputation because a lot of on-chain analysis can often be used to sort of paint a more rosy picture at highs than it really is, right? Because it might say, well, look at all these people flooding in. That's a good thing. But oftentimes that can mark tops. And so I thought, and we've talked about this before, we have different risk metrics. We have the price risk, the social risk, and the on-chain risk.
+
+[00:46] And the on-chain risk is interesting because it includes a lot of different things. We're including the MVRV Z-score, the Peel multiple, the MVRV risk, the minor cap to thermal cap, the market cap to thermal cap, transaction fees, terminal price risk, the R-HODL ratio, and there's supply and profit risk. So these two I'm not actually including. Right now you can see that those are turned off. We could include those. But the idea is that you take each metric, you normalize prior results between 0 and 1.
+
+[01:14] prior movements between zero and one. And rather than interpreting it how we might want to interpret it based on what we think is going to happen, we just interpret it based on, hey, this is historically what has happened. And therefore, we're either at a high risk level or a low risk level. And if you were to look at individual risk scores, right? So like if you were to look at the NBRBZ score risk, that's where it currently is. It is just below 0.4.
+
+[01:40] If you look at the pure multiple risk, it's getting pretty high. It's at 0.716. Note that normally once it gets above 0.7, it doesn't stay there for very long, maybe a few months at most. So there's some warning signs there. If you look at the MBRV risk, it's getting relatively high. This one is the minor cap to thermal cap is just below 0.4. You can see that in 2019, it went all the way up to 0.5.
+
+[02:06] You have transaction fees risk, which is basically at one. It's really, really high right now. We just put out a video on transaction fees talking about that the risk on transaction fees is really high, suggesting that the market needs to cool off at some point in the next few weeks. You have the market cap to thermo cap risk, which is still relatively low compared to the other ones. And then you have the terminal price risk, which is just below 0.5.
+
+[02:28] In 2019, we had a cool-off period after it went just above 0.6. And in 2016, we had a cool-off period after it just went above 0.5. And then we have our HODL ratio risk, which is still relatively low, and the supply and profit risk, which is actually relatively high. It's all the way up here at 0.8 risk. So some of these are getting more elevated than others. But the nice thing is that you can show all of them and combine them into a single one.
+
+[02:53] called the total on-chain risk. And when you do that, you get this chart. So the total on-chain risk right now is 0.55. Now, how do you use this? Well, if you like the on-chain stuff, then you can say, all right, well, if it's a low risk level, I'll buy into the market. If it's a high risk level, I'll sell, right? So if it's between, say, 0 to 0.4, maybe you buy. If it's between 0.4 to 0.6, maybe you don't do anything. And if it's above 0.6, maybe you sell. Or maybe you're more aggressive and maybe you buy all the way up to 0.6 risk and then you start selling at 0.8.
+
+[03:22] Or maybe you're super conservative and you only buy below 0.2 risk, meaning you only buy every few years, and then you just sit on your hands for a while, which probably isn't the worst strategy, right? So this is an interesting risk metric to use because whenever it goes to low risk, it's generally a good time to buy. Whenever it goes to high risk, it's generally a good time to sell. The problem is that it doesn't always go to the higher risk band, right? Like here's an example in 2019 where we sort of faded after going up to about 0.6 risk, right? You can see it topped out.
+
+[03:49] at 0.6 risk, essentially 0.602 risk. Right now, it's at 0.55 risk. So it is getting relatively elevated and important to keep an eye on it. Because if it were to go up even higher, the thing to remember with the on-chain risk is that when it's at a relatively high level, let's say above 0.6, it doesn't tend to stay there for more than a few months, right?
+
+[04:14] I would certainly want to keep an eye on this as the market continues to, especially the on-chain stuff, you know, has continued to get heated. You know, the price of Bitcoin hasn't moved up as much as some of the risk metrics would have you believe, right? Like the transaction fee risk has moved up a lot because transaction fees are soaring right now. And, you know, it's all the way at a really high risk level that actually corresponds to prior major tops. But then you look at other risk levels like the NVRBZ score.
+
+[04:43] And it's nowhere near that. And so it's hard to know which one you should weight more. But if you weight them all the same, you get something that looks like this. Now, maybe you're someone that thinks that the transaction fee risk shouldn't be used because of ordinals or something. And you can turn that off and see that it reduces the on-chain risk down to about 0.469. Perhaps you think it should be considered, but maybe only consider it half as much as all the other ones. So you include a little bit of it. And maybe you want to turn on supply and profit risk all the way up to see where that puts things.
+
+[05:12] So this is a way that you can kind of identify what is the risk in the market. And the great thing about it is that it doesn't really matter what you think about what it has to do or what you think it has to do or, you know, what you're convinced that it's going to do because of something you read. But it's just say, no, you know, there's just a risk level. And it's either at a low risk level or it's at a high risk level. And if it's at a low risk, that means you might want to, you know, based on historical results, no guarantee of future returns. But historically, it's been a good idea to DCA in a low risk.
+
+[05:42] historically, it's been a good idea to DCI at a high risk. And again, as we said with the other risk metrics that we talked about not too long ago, it doesn't have to be any more complicated than that, right? That's my strategy. It always has been. It always will be. At least that's my plan. I DCA into Bitcoin when the risk level is low. When the risk level is high, I take profits. And I don't make it any more complicated than that. Of course, we make videos talking about potentially where price action could go in the short term, which admittedly is often wrong. But I don't trade any of that stuff.
+
+[06:11] Right? I don't. I never have. I don't really plan on ever doing it. I just trade. When it goes to a high risk level, I take some profits. A low risk level, I get into the market. And that's the way I navigate crypto. It's also something that allows me to sleep well at night because rather than constantly predict what I think has to happen and navigating my portfolio based around what I think is going to happen, I just react. Right? If the price goes up to higher risk levels, I sell. If it goes lower to lower risk levels, I buy.
+
+[06:40] I react to what happens rather than spend a lot of time thinking about what has to happen because of what suits my bias. Okay? That's the way I navigate crypto. That's the way I navigate Bitcoin. We have dozens of risk metric videos on this channel over the last four years that all say basically the same thing in terms of how I navigate crypto. Again, this risk metric you can find via the website at intothecryptoverse.com. We are running a sale on it right now. Make sure you guys check that out. You can lock in that rate as long as you do not cancel and get access to the on-chain risk.
+
+[07:09] Thank you guys for tuning in. I'll see you next time. Bye.

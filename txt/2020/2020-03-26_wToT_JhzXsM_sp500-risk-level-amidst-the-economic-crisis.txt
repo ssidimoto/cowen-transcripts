@@ -1,0 +1,61 @@
+---
+video_id: wToT_JhzXsM
+title: "SP500: Risk level amidst the economic crisis"
+date: 2020-03-26
+url: https://www.youtube.com/watch?v=wToT_JhzXsM
+duration_s: 478
+words: 1383
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 S&P 500 risk analysis"
+  - "01:05 Understanding the risk metric"
+  - "02:41 Dynamic dollar cost averaging"
+  - "05:03 Market outlook and closing"
+---
+
+## [00:00] S&P 500 risk analysis
+
+[00:00] And thanks for jumping back into the Cryptoverse. Today we're going to be talking about actually stock prices, the S&P 500. It has gone through an unprecedented drop in the stock prices, so we've seen it drop further quicker than it really ever has. And so we're going to be looking to see how this plays out with the risk metric. So this is basically the same idea that I applied for Bitcoin, but now just doing it for the S&P 500, which I have shown in another video.
+
+[00:30] One of the last times we talked about it, the risk was much higher than where it currently is. And you can see how far we've dropped in basically a vertical line. And this goes back all the way to the 1920s. So, you know, this is the Great Depression over here. Here you have the recession that came out of 2000 and the dot-com bubble and all that.
+
+## [01:05] Understanding the risk metric
+
+[00:51] Here's the financial crisis in 08-09. And here we currently are up here. And you can see this downward momentum here was back in December of 2018. So what this is, is we have price on a log scale on the y-axis. And it's a color-coded risk metric. So the risk goes from 0 to 1. And if it's 1, it means you historically want to be selling.
+
+[01:21] if it's zero or blue you want to be buying and so this is basically how it works if we remove um or if we look at this in a different way and we just plot the risk versus the price you can see these bands that that appear that show you know basically every band where you see the risk go up uh as we move forward in time and and time here is color color coded um it
+
+[01:48] Sorry I didn't convert this to a typical date-time format, but just moving from blue to red is moving from like 1920s to present day. So if you see these bands popping up, it's basically either a bull run or it's a pullback when you see the risk go from a really low number to a high number over a few years or so.
+
+[02:17] and and this is i mean this is just plotting against the price and you can see currently we're in this this band right now and we're really retracing here kind of like we did back in 2000 uh back in earlier decades even 2008 and 2000 um and and before that where we really retrace we come down to a really low risk level one that we hardly ever see and then we pop back up and if we remove the the color-coded dimension out of it and we plot the
+
+## [02:41] Dynamic dollar cost averaging
+
+[02:46] the S&P 500 as a function of time with the risk on the secondary y-axis, you can see how sharply we have fallen. And if you compare it to 0.8, the 0.8 risk got down to around 0.1. Back in, you know, the 1970s, we thought it got to just over 0.1, or maybe like 0.15 or so. Currently, the risk is at around...
+
+[03:12] 0.35 i think it was at 0.3 it came up to like 0.35 with um the rallies we had in the last couple days um but it's still relatively low and you know if you look at the macro scale if you are someone who's just putting money into the market and you're not really thinking about it
+
+[03:33] You know, if you're in this for the long haul, then certainly you're going to be getting a huge discount now. And you could continue to get better discounts for the next several months. Obviously, this is not a day trader channel. This is more of a macro level view. And the idea that we do on this channel or that I talk about is dynamically dollar cost averaging. So just put in the idea is you could always put in a budget, a certain amount that you're putting in when the risk is between, say,
+
+[04:02] a current risk band of say 0.3 and 0.4 but choose that number such that if it goes down to a lower band you can you can multiply that that dollar cost average to a higher amount so that you're putting you're putting more in and we've talked about with the with stocks in general you you want to do the lump sum strategy
+
+[04:23] Research shows that it ultimately is the better choice. But in a bear market, in a recession, you really can make an argument for dollar cost averaging because if on average prices are going to be getting lower and lower, then even if you had just started dollar cost averaging in 2020, it would have been much better than just putting a lump sum in January of 2020 and calling it a day. You would already have been up.
+
+[04:48] significantly in terms of your portfolio by dollar cost averaging and by doing it dynamically you would even be better off but it does take a lot of patience and and and diligence now if we zoom in because this is kind of hard to see if we zoom in you can see you know how quickly the risk fell it fell to just under 0.3
+
+## [05:03] Market outlook and closing
+
+[05:12] It fell to around 0.29, and you can see we've sharply come back up. So I think it's around 0.35, 0.37, somewhere around there. It just depends on exactly what the price is at the time. But you can see how quickly we have fallen. And a lot of times, I think it's possible we could have further to fall. But you also have to remember that...
+
+[05:37] You know, markets bottom typically before good news comes. I mean, good news might not be till six months away, but the bottom could still be in. Or obviously the bottom could be lower. And I don't claim to know where the bottom is going to be. And I'm not going to try to predict where it is. The main focus is, you know, looking at this risk historically, if you just look historically, we don't spend that much time in that area. I mean, we could be there for a year or two even.
+
+[06:06] 10 or 20 years then there's a there's a really good chance that the risk is not going to stay in this region for that long and that ultimately the prices will recover. Now the counter argument is what if we enter a depression and you know if you go back to the 1920s
+
+[06:24] It took around 25 years for prices to recover to their pre-depression high. So 25 years is a long period of time. So obviously there's always going to be some risk involved if you're worried about that possibility.
+
+[06:40] then cash in a depression is king in general, but that's also assuming that the government isn't printing trillions and trillions of dollars, potentially causing inflation and further devaluing the cash, which is one of the reasons why my channel is mostly about Bitcoin, because it is a fixed supply, there's no centralized party, and it really has turned into a great store of value. So check out those videos if you're not into the cryptocurrency scene.
+
+[07:10] um please subscribe to the channel if you guys like the content i also have a telegram channel which you can find in the description below if you want to uh talk more about this content and even talk about about cryptocurrency and how this stuff all relates to each other would love to have you join the group currently at around 2200 members um the logo contest is coming to an end so the winner of that will get a year subscription to the to the premium service that i provide for a year so that'll come to an end in about a week
+
+[07:40] the end of March. And also we'll be publishing altcoin letters in the next couple days. So if you're curious about different weighting strategies in terms of altcoins, then be sure to check out the Patreon channel in the description below. Alright guys, that'll wrap it up for this video. I'll talk to you guys next time. Bye.

@@ -1,0 +1,77 @@
+---
+video_id: ye2YDUGy8zQ
+title: "Bitcoin Logarithmic Regression"
+date: 2022-06-16
+url: https://www.youtube.com/watch?v=ye2YDUGy8zQ
+duration_s: 668
+words: 2210
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:25 What is logarithmic regression"
+  - "03:07 What is possible"
+  - "10:29 Outro"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin using logarithmic regression. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com. You'll get access to this chart, as well as many other charts. Now...
+
+[00:22] Logarithmic regression is something that we've used many times to help us better understand the price behavior of Bitcoin. And the reason is because logarithmic regression allows you to model price behavior where more accelerated growth happens earlier on. And then as time goes on, it starts to level off a bit more. Now, logarithmic regression helps us to really, you know.
+
+[00:47] hammer home the idea of diminishing returns. Diminishing returns is something that is an unfortunate consequence that you will experience as market capitalization, as the market cap of an asset continues to go higher. It will take exponentially more money to move the market cap higher and higher. That's one of the reasons why a lot of people like to speculate on altcoins in bull markets, because it doesn't take nearly as much capital to move the price.
+
+## [01:25] What is logarithmic regression
+
+[01:13] OK, but with Bitcoin, as the market cap grows higher and higher, it will take more and more significantly more amounts of money to actually get that price to to continue to go up. So logarithmic regression, therefore, gives you the ability to sort of model diminishing returns using something like that. One of the interesting things is that, you know, a lot of people have discussed before that there's no reason Bitcoin should ever go below 20K or even come close to 20K because it's below the prior all time high.
+
+[01:43] right or or it is the all-time high the prior all-time high and that's never happened before but a simple logarithmic regression fit to again quote unquote non-bubble data which is the data that sits outside of mania phases would show you that a 20k bitcoin is possible and even a 15k bitcoin is possible to go back down to the lower part of this regression band now arguably as i mentioned in 2019 when we first made this regression curve you should refit it after every cycle right theoretically you should refit it after every cycle
+
+[02:12] There's actually a video that I did on my YouTube channel, maybe someone can dig it up, but from like 2019 or 2020, where I showed we fit the data to just this, and then this and this, and then we fit it to like, you know, 2010, 2012, and 2015 and 2016 data. And as you continue to fit it to more and more data, it changes, but the change in the regression band continues to diminish itself. So for instance, this regression band is fit to data through late...
+
+[02:41] 2018 early 2019 if i were to update it i would basically fit it to this data over here in late 2019 and 2020 and and maybe even really late 2020 going into early 2021 and then and then also the data coming in now if i were going to do it i would probably wait a few months and then redo it and it would very likely not change the regression band that much but it is an exercise that we could do if we wanted to just for academic purposes
+
+## [03:07] What is possible
+
+[03:07] But regardless, I do think that it shows what is possible, what is not possible. And again, remember that the distance from the prior all-time high to the next accumulation phase has been getting less and less each cycle. So for instance, if I just go over to, say, the Bitcoin chart and we look at the regression bands, well, we don't even need to look at the regression bands, but just to put them up there so you can see this.
+
+[03:31] The move from this prior all time high to the next bottom was about a 400% move to the upside. But the following peak to the next bottom was only about 160% move to the upside, right? So a pretty big difference. So then the, you know, the argument is, well, now we're, it's basically the same so far, right? Like 20k was this top. And now we've been back to 20k. It was in line with this sort of expectation here.
+
+[03:57] that you know each time it does get closer and closer and there is a non-negligible chance that we eventually go below 20k especially if inflation continues to remain out of control and the fed remains hawkish for you know for months and months to come there is a non-negligible chance that it happens and if it does you need to be prepared for it okay it's not completely out of the question so with with all of that in mind
+
+[04:22] it's useful to look at regression curves like this to try to better identify where we are, right? Where are we? And one of the things I mentioned, I don't know who remembers, and this sort of prediction was somewhat off back in 2019. I said that it would take us until Q1 of 2022 at the latest to see what I called a sustainable 20K. I imagine most people watching this don't.
+
+[04:49] Don't have no idea what I'm talking about. It was something I used to say back in 2019 that it would take until early 2022. Q1 is what I said to have a sustainable 20K. Now we're at the end of Q2 and we're testing 20K. And I, you know, I'm certainly not convinced that it has to hold. But the reason I made that statement back then was because I basically just extrapolated this, you know, this lower regression band out down here and said, well, you know, it's going to take us until.
+
+[05:16] early 2022 for us to say all right you know 20k can hold or not now that we're facing you know potential recession and and and a very hawkish fed as as as inflation continues to soar i i don't think we need to take that to the bank uh but it is something that we you know we said once upon a time now the upper regression band is something that we actually did make it into and one of the things that's interesting when you look at this chart is once we get out of the lower regression band
+
+[05:44] and we're in that mania phase, we tend to just go straight up to the top, right? You don't really spend a whole time lollygagging around. You just go up to the top relatively quickly. And we did it yet once again. And so the argument is that now Bitcoin has entered into, you know, back into the fair value logger than the regression ban fit to non-bubble data. And it could be in here for a long time.
+
+[06:06] right i mean we could even go below it at some point we went below it once before in march of 2020 we actually went significantly below it on that wick i mean this was a a 20 move to the downside honestly back then i thought it might break right i thought it might break because we had just refit it um i just refit it to data through here at sometime at this point i think is when i created it
+
+[06:30] And after creating it, I then watched it almost break here, and it went below it. But then it quickly recovered, and we continued along our way. So right now, I think it's worthwhile to really focus in on the regression curve, again, fit to non-bubble data, and to identify the fact that once we get into this level, we usually stay in it for quite some time.
+
+[06:51] okay so you know if you extend this out or if we just go back over here you can see that the lower bound on this regression band it's not even going to hit 20k itself until january of 2023 if you were to refit this curve to include new data as it comes in over say the next four or five months it might shift that down slightly but it's not going to shift it down a whole lot right now the lower band on this regression band is currently around fifteen thousand dollars um
+
+[07:20] But anyways, I wanted to provide this update so that we can continue to sort of follow this thing. I know a lot of you guys joined crypto in 2021. And you've only ever looked at this chart and wondered why we even had this regression band down here because we were always way up here. Now we're finally back down in the fair value regression band. And I wanted to show you another piece of analysis with this. And that's to actually take the...
+
+[07:43] the price of bitcoin and divide it by the quote unquote fair value fit to non-bubble data and you get something something that looks like this if you switch it to a logarithmic scale whenever it's below one it means it's below the fair value fits non-bubble data and you can see that it just went below one again historically whenever it goes below one it is a decent time to accumulate bitcoin over the macro scale doesn't mean we can't go lower right and we certainly could go lower we've been lower in the past
+
+[08:09] Even in 2015, you can see we went below 0.8, and right now it's right at around 1. And given the fact that we are likely entering into a recession or we are already in one, I do think it would remain very useful, or I would say it would be responsible for us to continue to not just assume that just because it hit 1.
+
+[08:35] you know, that we're immediately going to go up, especially since prior cycles show that once you get down to these levels, you can spend some time there before actually going back up again. And you can even drop lower than where we currently are before there's a more convincing bottom in. But I do think it's worthwhile to follow and we will continue to follow it. This is one of the reasons why back in early 2021, I was very bearish. If you draw a line through these peaks, you can see it would have connected basically to that, to this peak over here.
+
+[09:04] And I did take, you know, I was very vocal about us needing to go down into a summer lull. And then we could go back up. Unfortunately, we only barely put in a new all-time high after that. And now we've come back down into the fair value regression band fit to non-bubble data.
+
+[09:20] But hopefully looking at this chart will help you kind of identify where Bitcoin is on the macro scale and to understand that whatever comes next over the next year, I'm not talking about what happens tomorrow, right? I don't know what's going to happen tomorrow. I don't know what's going to happen next month. But over the next year, whatever happens, you're likely looking at significant accumulation periods.
+
+[09:42] especially as we gear up for the next Bitcoin halving. Remember, the next Bitcoin halving is in early 2024. A year from now, we're going to be almost maybe like seven or eight months or maybe a little bit more out from the halving. And so we will be gearing up for it. I think you have plenty of time ultimately to gear up for the next halving. It's just a matter of recognizing kind of where we are in the market cycle. It's also recognized that the Fed is going to need to pivot as well.
+
+[10:08] at some point for risk assets to do well in a sustainable way. And there's a good chance that that could happen, you know, in 2023 or 2024, right in time for the Bitcoin having. So that's an important thing to consider. You know, I think there's a lot of angst in the market, people really wondering what's going to happen. Look, we're going to have some occasional rallies and whatnot, but I think we have plenty of time.
+
+## [10:29] Outro
+
+[10:29] If you go look at the fair value logarithmic regression band fit to all data, not just non-bubble data, you get something that looks like this. And I would say the fair value is currently closer to $38,000. But Bitcoin spends a lot of time being undervalued and overvalued. And now you can see us in a period again yet of undervaluation. And usually when it goes undervalued, it can spend quite a bit of time there before going back up into being overvalued. So I do hope that this perspective...
+
+[10:55] It gives you some insight into the market. If you guys like this content, remember we have Into the Cryptoverse Premium. We have a sale currently going on. Check it out, intothecryptoverse.com, locking the lower rate. Thank you guys for tuning in. Subscribe, and I'll see you next time. Bye.

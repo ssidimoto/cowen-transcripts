@@ -1,0 +1,125 @@
+---
+video_id: fDyb_p_GsMA
+title: "Bitcoin Total Indicator Risk"
+date: 2022-11-29
+url: https://www.youtube.com/watch?v=fDyb_p_GsMA
+duration_s: 1196
+words: 3582
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to Risk"
+  - "00:34 Market Metric Categories"
+  - "03:21 Combining Indicators"
+  - "06:07 Bear Market Strategy"
+  - "08:22 Analyzing Current Risk"
+  - "12:32 Social Risk Importance"
+  - "13:57 Bottoming on Apathy"
+  - "16:55 Summary and Conclusion"
+---
+
+## [00:00] Introduction to Risk
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be discussing the total indicator risk. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out the Black Friday sale on Into the Cryptoverse Premium at intothecryptoverse.com. You can find a link to that in the description below.
+
+## [00:34] Market Metric Categories
+
+[00:22] or in the pinned comment as a reminder we have recently launched tiers so it should appeal to people that are looking for various types of content let's go ahead and jump in over the last year during this bitcoin bear market i would argue that we've discussed a lot of different metrics but we can group these metrics into three primary categories one of these categories
+
+[00:49] Our price metrics. So these are things that only really depend on the price of Bitcoin. And one of those is the Bitcoin risk indicator that we've previously spoken about that is only really dependent on the price of Bitcoin. But it also depends on things like the fear and greed index, the one you're running ROI, logarithmic regression, and that sort of stuff. We've also spent a lot of time talking about
+
+[01:15] the on-chain risk. And that can include things like the MVRBZ score, and the pure multiple, and transaction fees, and the market cap to thermo cap ratio, and the terminal price, and the R-HODL ratios, supply, profit, and loss, etc. But we also discuss things like social media risk. For instance, the number of YouTube subscribers to popular cryptocurrency YouTube accounts, YouTube views to popular cryptocurrency YouTube accounts,
+
+[01:45] followers to cryptocurrency analysts on Twitter, and then followers to exchange cryptocurrency exchange accounts on Twitter, and layer one accounts on Twitter. Now, I would say first of all, that and I've said this many times before, and that's all models are wrong, but some are useful. And throughout 2022, this should be abundantly clear.
+
+[02:09] There have been several indicators that would have said that June was the bottom. However, I refuse to call June the bottom, primarily because when you take a more holistic view of the entire market, rather than just simply looking at a single indicator, it would still suggest, right, it still suggested back in June that Bitcoin could easily push lower.
+
+[02:35] One example is if you look at something called the hash ribbons, for instance. The hash ribbons historically are a good indicator of calling bottoms after a bear market, especially when you include price momentum. And they would have suggested that the bottom was in during the summer. However, as I mentioned, there are several indicators that did not suggest that.
+
+[02:59] And so the whole idea was rather than depend on a single indicator to tell you what the overall risk in the market is, what if we just combine a lot of them and create a single indicator that includes price metrics, on-chain metrics, and social metrics? Now, this way, you don't put too much weight into any single indicator.
+
+## [03:21] Combining Indicators
+
+[03:26] But you can also include the input from a lot of indicators in the creation of this risk metric. And what this allows us to accomplish, I think, is it allows us to sort of tune out the noise from any given indicator, like any single indicator, and focus on what are they all trying to say.
+
+[03:50] For instance, I mean, if you put all of your weight into a single indicator back in June to say, all right, well, that would be the bottom, then of course, now we're sitting at a price lower than that. So when you do that, you get a risk level when you include all of these things. And the current risk on the entire asset class, according to all of these indicators, is 0.163. Now, the way this works is the risk score goes from zero to one. And when it's at...
+
+[04:18] zero, it's basically at the low end of the risk levels. If it's at one, it's at the high end. The general idea, and we've talked about this since 2019, is that you generally want to scale into the market at low risk and scale out of the market at high risk, right? That's generally the idea. Scale in at low risk, scale out at high risk.
+
+[04:41] It sounds pretty simple, right? But it's always actually a lot harder than it sounds. If you think back to 2021, a lot of people would have looked back and said that the people that bought over here were incredibly lucky, right? Now, you're probably starting to understand why the people who had gotten in earlier sort of just roll their eyes at those types of comments because they did not experience what it was like.
+
+[05:07] If you're sitting here now and you joined crypto in 2021 and you've lived through 2022 and you lived through a lot of people calling June the bottom only to be disappointed, you've essentially experienced something very similar to what people experienced back in 2018. By the time it broke in 2018, what a lot of people thought was the bottom, we had another 50% correction until the bottom was actually in. But in terms of the...
+
+[05:35] time from the peak you've experienced about the same thing at this point. And so the whole idea, again, and we've talked about this many times. We have videos on this exact topic since 2019, although it didn't include all these indicators. The whole idea is to scale into the market at low risk and scale out of the market at high risk. Again, it's not financial advice. I'm not a financial advisor. It's just trying to account for all of the risk.
+
+## [06:07] Bear Market Strategy
+
+[06:03] in the market at any given time okay and one thing that you've noticed you know on my channel i'm sure over over 2022 is that i've remained quite bearish right because you know once you know once i fully recognize that we were in a bear market i've i've lived through so many of these bear markets before that i just maintain
+
+[06:26] I don't want to call it a pessimistic view. I would say it's a more realistic view, right? It's just, you know, it's a realistic view. Hey, guys, it's a bear market. It's going to suck. Yes, we're going to have counter-trend rallies. And yes, these counter-trend rallies are going to probably get a lot of people to FOMO back in. But the general direction of price action in 2022 for Bitcoin, right, should be down, right? It should be down based on the prior bear markets that we've seen. Now, one of the things...
+
+[06:54] I think is worthwhile to consider is that when this is going down, when the risk metric is going down and we're sort of going down the risk bands, and if you're, say, DC-ing into the market, it can be quite difficult if you put money in and then you just see it go down, and then you put money in again, and then you see it go down again. And this is why I've said many times before that I think 2023 will be a fairly good accumulation year. If you think back,
+
+[07:22] to prior cycles. You have 2019, which arguably was a good accumulation year. Yes, we went up 4x. But I mean, guys, that was actually not a bad time to DCA into the market because you had plenty of time to DCA at 3k and 4k. And then we went to 14k. It felt pretty good, right? I mean, it was like, all right, we're already up 4x. And we came back down. But still plenty of time to slowly get a position in the market. Same thing in 2015, right? Basically a full year at low risk levels.
+
+[07:50] And this is why I've said many times that you need price-based capitulation in terms of a percent drawdown from the all-time high, but you also need time-based capitulation where after the bear market ends, you go sideways for a while and people just give up and they don't care anymore because the price isn't doing anything. This is something that is often typically needed for Bitcoin in order to sustain another bull run. It's just to go sideways for a while and to say, you know what? The tourists are gone.
+
+## [08:22] Analyzing Current Risk
+
+[08:16] And we're sort of just building out a base to ultimately make a move higher. Now, when I look at this and I look at the total indicator risk and where we currently are, you can see that the current risk is 0.163. All things considered, it's a fairly low risk level. However, as history shows us, it doesn't mean we can't go lower, right? It doesn't mean we can't go lower. And when you include all of these indicators, every single bear market risk
+
+[08:47] did go lower, right? I mean, all of them have gone lower than where we currently sit. Now, there's a few nuances on this that we should explain. I mean, you can also turn some of these indicators off if you want. You can turn off the one-year running ROI, which is probably a good thing to do because just treating it as a reference point that never changes might not be the best thing to include. But the cool part about this is you can turn on and off.
+
+[09:17] what you think makes sense in terms of you know figuring out what the risk level on on the market is um and one of the things that i i think is worthwhile to consider is that and we've talked about this a lot too is that the real peak in this bull run occurred back in early 2021 right early 2021 and that is mainly where i took my profits for this last cycle right so accumulation down here
+
+[09:46] profits up here, right? That's the general idea. Now this market cycle threw us a bunch of curveballs, right? We came back down to a lower risk level and I started buying again, right? I started buying again in the summer of 2021 and then we bounced back up, right? Now, why is this so high at 0.74? Well, look at this. If you turn off the price risk and the on-chain risk,
+
+[10:17] This is what you get. Unfortunately, we don't have social risk going back over here because people just weren't really making videos on crypto back then. Not in the same way they are today. The social risk in November actually went back up to the 0.9 to one risk ban. So, right, this is a red flag, right? And I mean, there's not...
+
+[10:38] This sort of shows that there was a ton of social risk still there. A lot of people were really watching the price, but there was not really a lot of new money coming into the space. It was just all the same people, for the most part, moving money around and putting in more money, but not a lot of new money from new market participants coming into the space.
+
+[10:59] But the social risk, because people were tuning in, right, like the views were going up like crazy, because people that were all tuning in at the same time at the end of 2021 were watching, the social risk went right back up to where it was back over here. We really did not have enough time to cool off like we did after this peak, right? So we came right back up. And that is why when you include the on-chain risk and the price risk, this level was actually higher.
+
+[11:28] at about 0.74 at the secondary peak. So I think by adding all three of these things together, or including all three of these to come up with a single risk metric, I think it's actually quite useful. Because if you only looked at one, it wouldn't necessarily tell you that. For instance, if you only looked at the price risk, or let's say you just looked at the price risk and the on-chain risk, we're already getting pretty low, right? We are already getting pretty low. And you should know that we went lower in 2018.
+
+[11:59] And we went lower in 2015 from where we currently are. And we went a little bit lower in 2011 when you look at just the price risk and the on-chain risk, right? We went lower the last cycle than where we currently are today. You can see the current risk right now on both of these is 0.049, so it's pretty low. But last cycle at the bottom, it went all the way down to 0.00932. And the cycle before that, it went all the way down to 0.0204, right? So pretty low, pretty low.
+
+## [12:32] Social Risk Importance
+
+[12:32] But the total risk back in November, just using these two metrics, doesn't actually quite go as high. But that's because the social risk is turned off. You turn it back on and it gives a bit more of a clearer picture as to what's actually happening. And, you know, if you sort of take the, let's say you don't really like the on-chain risk because you think it's dubious at best, you could bring the weight on that down to 0.5.
+
+[12:55] or something if you want. You could bring it down to 0.2 if you want and say, I want to focus, or you could even turn it off and say, I only care about the price and the social side of things. And I want to see where that hits the bottom, right? Because if you just look at the price risk and the social risk, this bottom over here, back in 2011, was it like 0.01? The bottom in 2015, was it 0.02? The bottom in 2018,
+
+[13:26] Was it 0.02? And right now, it's sitting at 0.216, right? So the whole idea is to try to use this indicator to get a sense of where we are within the market cycle, right? I mean, these market cycles sort of just come and go, but let's try to figure out where we are within the market cycle.
+
+## [13:57] Bottoming on Apathy
+
+[13:48] One of the things that I think is worthwhile to consider as well is if you only look at the social risk, it's actually still relatively high. Now, what would make the social risk come down, right? What would actually make it come down? Would it be the price? Not necessarily, not if it's a major capitulation. You'll notice that when we see drops, oftentimes, like quick drops, the social risk goes up, right? It goes up.
+
+[14:16] Because everyone wants to tune back in. It's hard for people not to want to watch a train wreck in slow motion. And when you have all these centralized platforms melting down in the bear market because you don't know which ones are solvent, people want to tune in and see what's going on. But remember, one thing that's important to consider, markets do not usually bottom when everyone's tuning in to watch them. They bottom on apathy. Markets tend to bottom on apathy.
+
+[14:45] Not when everyone's watching and asking, is the bottom end? And this was one of the things I had a problem with back in June with so many people were saying that it was the bottom and arguing about how it's the bottom because of this indicator and that indicator. But usually at Bitcoin bottoms, not a whole lot of people are arguing for it. You know, like I still remember when I in 2018, I thought 6k was the bottom. And when we went to 3k, at that point, a lot of people were then talking about 1k, right? Like we're going to go to 1k. They weren't talking about
+
+[15:15] you know us just stopping at 3k for the most part i think a lot of people still remain quite bearish um
+
+[15:21] Now I continued to DCA through because I, you know, I'd lived through the prior bear market and accumulation phase. And I was like, wow, we just had one leg lower and I thought it had been over. And that's why this year, you know, this year in 2022 and in the summer, I refuse to call it the bottom because I'm like, well, it's the same. It's the same exact thing as 2018, right? We see a local bottom in June. We put in higher lows going into November. And then what happens in November? We get a capitulation, right? It's the same. I mean, so far, it's just the same exact thing that we saw back in 2018.
+
+[15:51] But if you think about it, would a major capitulation lead to the social risk going down, which would lead to this metric putting in a potential major market cycle bottom? It would not, in fact. Now, if it were a slow bleed, maybe it would, right? Like maybe people would just give up, throw on the towel and you would see it go, you know, the social risk go down. But I would argue what you really need to see the social risk go down is just time, right? Because people are going to lose, people are going to just like,
+
+[16:21] give up at some point. And they might not necessarily capitulate their position. I mean, at this point, it's really far into the bear market, right? But they might not necessarily capitulate their position, but they might stop caring about watching it, right? They might say, well, I mean, you know, we've been watching this for an entire year. Bitcoin has still been in a bear market. And they might just say, I don't want to keep watching this on a daily basis. And then they start tuning out. And it's when more and more people start to tune out.
+
+## [16:55] Summary and Conclusion
+
+[16:50] that I think you actually have a real case to start talking about a market cycle bottom. So when you look at the risk like this, when this is just a price risk and a social risk, you can see where we currently are, but you can also see where historic bottoms have been. But remember, this is not being elevated by the price risk, because if you just look at the price risk, it's already relatively low. It doesn't mean it can't go lower. And in fact, literally every single cycle, the price risk...
+
+[17:18] Well, actually, this one didn't. But like, I mean, if you go look at 2018, the price risk went all the way down to the bottom here. Could we continue to go down? That's possible, right? But my argument is that we really just need a little bit more time. And I think a lot of these major meltdowns this year have kept people tuning in.
+
+[17:37] right? Because they want to see what's going on. Oh, there's another company declaring bankruptcy. All right, time to tune in and see what people are saying about it. While we have seen that in prior bear markets, I think this bear market, it's been to a larger extent, and it's affected more people. And therefore, the social risk has remained higher than it otherwise would have. If you look at the social risk back in 2018, it bottomed at the very end of the year, and it bottomed when the price of Bitcoin more or less bottomed.
+
+[18:07] It bottomed on apathy. People gave up and they stopped caring. And by the time we saw this rally, it was a disbelief rally. We couldn't even believe it. It was like, wait, we just went from 3K to 14K? We're getting close to new all-time highs. That was sort of the thought. So I just want people to remember here that
+
+[18:31] When you look at one indicator, and it's easy, I mean, like people get married to altcoins quite frequently, even though I constantly warn them not to, it can be easy to get married to a single indicator, whether it be, you know, logarithmic regression bands or the fear and greed index. Could it be the, you know, the NBRBZ score? Maybe you like the social stuff, right? The social metrics. But my point is rather than put all of your weight into one of them,
+
+[19:01] Why not distribute the weights and say, all right, I want a little bit of knowledge from a lot of these different indicators, but I don't want any indicator to tell me what I have to do, right? And so that's ultimately the goal of this indicator. And again, I mean, if you include all of them, we're still at a relatively low risk level. History shows us that we could, in fact.
+
+[19:29] uh go lower especially if the social risk starts to come back down but if you guys like the content make sure you subscribe to the channel give the video a thumbs up and again check out the black friday sale on into the cryptoverse premium at into the cryptoverse.com the last thing i want to say before we go and i've said this before is you can use this type of thing to figure out you know various dca strategies and whatnot but anyways thank you guys for tuning in i will see you guys next time bye

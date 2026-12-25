@@ -1,0 +1,79 @@
+---
+video_id: nHK6744fOP0
+title: "Managing ETH/BTC valuation via risk"
+date: 2020-11-10
+url: https://www.youtube.com/watch?v=nHK6744fOP0
+duration_s: 527
+words: 1735
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to risk metric"
+  - "00:38 Understanding the risk model"
+  - "02:16 Identifying trading periods"
+  - "03:42 Risk management strategies"
+  - "05:08 Market outlook and approach"
+  - "07:05 Conclusion and resources"
+---
+
+## [00:00] Introduction to risk metric
+
+[00:00] hey everyone and thanks for jumping back into the cryptovers today we're going to talk about ethereum and look at the risk metric of the ethereum bitcoin ratio so we're not looking at ethereum usd we're solely focusing in this video on the ethereum bitcoin valuation and the color-coded risk metric that you can see here so if you guys like the content please subscribe to the channel help me get to 50 000 subs also make sure you check out the telegram channel which you can find a link to in the description below and also give the video a thumbs up
+
+## [00:38] Understanding the risk model
+
+[00:28] let's go ahead and jump in so this is the ethereum bitcoin valuation since 2015. we note that we've had these major peaks and a pretty long and extended bear market and it's color coded by the way this is a logarithmic scale this is color coded by a risk metric which is something i just made it's based on it's based off price volatility and time and looking at you know what there are these mania phases that occur in the market and we want to try to take advantage of that
+
+[00:55] by not just holding through everything and watching your profit shoot up and then come all the way back down. Because a lot of people lived through 2017 and don't want to remember those times because they wish they had made a move and they just never did.
+
+[01:13] This risk metric goes from zero to one. It tries to help identify accumulation phases for Ethereum against the Bitcoin ratio, okay? So against its Bitcoin valuation, so Ethereum Bitcoin. And when it gets near one, it just historically means that we are nearing the top.
+
+[01:31] okay and you can see it did a pretty good job of of catching the prior two tops of the ethereum bitcoin ratio you might say well hold on a second what about the peak in 2018 this is again that was against usd we're also we're just talking about bitcoin here the ethereum bitcoin ratio blasted off in early 2016 when bitcoin held the 20-week moving average and then early 2017 once bitcoin got to its prior all-time high this movement was just after bitcoin finished its run
+
+[01:59] so um and and it was it was cut short because bitcoin broke through the 20 week and and just started heading down and if bitcoin does that then other coins will follow so and even in this situation it still reached pretty high you can see it reached around you know 0.6 to 0.7 risk so the idea here is if we take the color coded
+
+## [02:16] Identifying trading periods
+
+[02:19] dimension out and just look at the risk metric. So the yellow line is the Ethereum Bitcoin ratio plotted on the primary y-axis. The risk is the red line, which is plotted on the secondary y-axis. And the general idea is trying to figure out, OK, what are periods of accumulation of Ethereum against Bitcoin? What are periods of, you know, where you might want to consider trading some back to Bitcoin? And you can kind of see that if you go up to, say, 0.5, you can kind of see this.
+
+[02:45] you know these general areas of undervaluation and overvaluation of course as we've mentioned before it's not always wise
+
+[02:54] you know especially if you want to be a little bit more hands-off on the market to buy up to a valuation of 0.5 and then sell right above it because then there might be days where you're just constantly flip-flopping depending on what the hourly movements are so you can always just set like a band tree where you simply don't do anything between and again this is not looking at the metric in terms of the usd risk at all this is just only looking at it within the confines of the ethereum bitcoin valuation
+
+[03:20] And what we notice is if you look to see these swing trades based on the risk metric, you can pretty much see where it tends to come. I mean, it comes down to 0.3 to 0.4 risk a lot of times. Over here, it came a lot further down. And when it gets up to these regions, it tends to be a little bit overblown. So we can identify these general periods of reaccumulation of Ethereum against Bitcoin. And then also...
+
+## [03:42] Risk management strategies
+
+[03:48] we can identify these short-term bubbles that have formed. We saw one here.
+
+[03:54] Back in 2018, the risk went between 0.6 to 0.7. This was that final blow-off peak, which paled in comparison to these. Remember, you have to think about this not in terms of USD, because in terms of USD, there would have been a lot of indicators saying, you know, we're nearing the top. This is solely the Ethereum-Bitcoin ratio, and it's assuming that you're not going out to US dollars or stablecoins. Basically, the assumption is that you're just trying to minimize your risk within the cryptocurrency market.
+
+[04:24] by by offloading some of it whenever it gets to these key milestones and say by taking an approach like this once it got back to the 0.6 risk level it would have indicated a potential sell back to bitcoin
+
+[04:35] um once it got there and you can also do this dynamically so that it allows you if the risk were to continue going up against bitcoin then you just sell more and more ethereum to bitcoin or if it were to continue going down this way then you could just buy more ethereum with bitcoin now i don't know if we're going to make it back down to this level or not
+
+[04:54] um but if we do i would i would consider it a a you know very strong uh opportunity if it if it presents itself but there's a really decent chance that this opportunity does not present itself in in the short term and and one of the things we talked about again right is is the idea that ethereum does tend to bleed against bitcoin in the fourth quarter of the year but it it tends to turn around by you know
+
+## [05:08] Market outlook and approach
+
+[05:18] by the first quarter of the following year so what we're looking for here is is simply for for bitcoin to as we said in the in other videos for bitcoin volatility to just come back down give ethereum the chance to start moving and if bitcoin moves up to say like 17k 18k there's a good chance that theorem is gonna break 500
+
+[05:39] but this is not what we want to see right this is still to some degree playing in the sandbox what we want to see is we want to see bitcoin go sideways and we want to see the ethereum bitcoin ratio go up
+
+[05:49] And that could happen by Ethereum going to $500, $600, $700, $800, and Bitcoin valuation staying flat. Therefore, the Ethereum Bitcoin valuation just shooting through the roof. This is what we would like to see because then it can give an opportunity for a key swing trade of Ethereum back to Bitcoin. Remember...
+
+[06:09] i hold more bitcoin than ethereum but in terms of expected returns i expect a higher return from ethereum but i'm paying for it with more units of risk because the volatility of ethereum is a lot higher than it is for bitcoin the lows tend to be lower but the highs can be higher and in terms of how it's measured from from bottom to peak and as i've said before i think ethereum is one market cycle behind bitcoin
+
+[06:33] And, you know, you could switch this risk metric a number of ways, right? You could buy up to 0.5 risk with Bitcoin and then only start selling at 0.7 or 0.8. You could always leave a gray region if you want to try to deal with some tax liabilities. You know, maybe you don't want to pay short-term capital gains taxes, so you don't just want to buy Ethereum with Bitcoin and then flip-flop it two days later. Then you could, in that scenario, you could look at it in terms of...
+
+## [07:05] Conclusion and resources
+
+[07:02] um creating a region where you're just simply not doing anything but i mean at the end of the day this i think this risk metric is pretty useful in identifying swings back and forth back when the ethereum bitcoin ratio got to this level
+
+[07:15] on the premium list if you guys follow the premium list at intothecryptoverse.com we talked about this being a key level and and and i did set a stop loss of some ethereum back to bitcoin recognizing that the ethereum bitcoin ratio was was pretty overblown in the short term just like it was in 2018 but again it was only a token sell not all of it
+
+[07:36] because we want to keep some on the table, the majority of it on the table, in case the risk keeps going up. So it's all about dollar cost averaging the sales in the same way you dollar cost average the buys. It's not financial advice. This is just how I do it. If you guys want access to the risk metric, the quantitative version, you can check out intothecryptoverse.com. You'll get access to the risk metric.
+
+[07:55] um also several other things like premium videos premium reports the telegram alerts channel the telegram chat room and also i'm starting to put on trading view indicators for people on the premium list so check it out we also do have um i also wanted to show this final plot and it's kind of interesting plot it's just plotting the ethereum bitcoin valuation against the risk and it's color coded by time so you can kind of see it starting here coming down moving up coming back down at a higher valuation than last time then moving back up
+
+[08:25] then coming back down. Ultimately, I'm moving back up. It kind of retraced a little bit, but I think we're going to ultimately come back up as we continue on marching through this market cycle. So if you guys like the content, make sure you subscribe to the channel and give the video a thumbs up. Thank you for tuning in. Check out the premium list at intothecryptoverse.com, and I'll see you guys next time. Bye.

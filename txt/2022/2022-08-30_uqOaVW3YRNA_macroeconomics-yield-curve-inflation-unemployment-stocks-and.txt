@@ -1,0 +1,154 @@
+---
+video_id: uqOaVW3YRNA
+title: "Macroeconomics: Yield Curve, Inflation, Unemployment, Stocks, and Recessions"
+date: 2022-08-30
+url: https://www.youtube.com/watch?v=uqOaVW3YRNA
+duration_s: 1569
+words: 4786
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to macro"
+  - "01:02 Risk on vs. risk off"
+  - "04:20 Analyzing the yield curve"
+  - "06:51 Yield curve inversion"
+  - "09:33 Recessions and market cycles"
+  - "13:45 Employment and market bottoms"
+  - "17:33 Final thoughts on strategy"
+---
+
+## [00:00] Introduction to macro
+
+[00:00] Hey, everyone, and thanks for jumping back into the macroeconomics first. Today, we're going to talk about the yield curve. We're going to be looking at the S&P 500, the yield curve inversion, as well as unemployment, among a few other things. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out Into the Cryptoverse Premium at intothecryptoverse.com. Let's go ahead and jump in. So we certainly live in a day.
+
+[00:27] where essentially everyone on Twitter has now become an armchair economist, myself included. But I wanted to try to do a good job of explaining some of the things that I see going on in the markets. And hopefully it'll help you navigate the markets just a little bit better or give you an outlook that maybe you didn't currently have. All right.
+
+[00:48] So we're just going to be looking at the data, the information. I'm going to try to provide my interpretation of it. Of course, it is subject to being you could disagree with it, you could agree with it. But I just want to show you what I'm seeing in the market. So what we're going to start with is we're going to start with understanding risk on versus risk off. OK, so one of the things we've said a lot on this channel is we talk about the idea of.
+
+## [01:02] Risk on vs. risk off
+
+[01:14] Are we in a risk on market or is it a risk off market? In a risk on market, a lot of people are investing in risk on assets like equities, stocks, and or cryptocurrencies. And the reason is because they are seeking yield. In fact, before cryptocurrencies and still well after even cryptocurrencies have been developed, there are a lot of investors that operate.
+
+[01:38] with something called TINA, which means there is no alternative. And that's in reference to there is no alternative to investing in things outside of the stock market. Because simply put, if you want to find yield,
+
+[01:53] historically, or at least for the last decade or so, you're hard pressed to find good yields outside of risk assets. And that's why a lot of people just poured money into the stock market and pour money into cryptocurrencies. And that would be considered a risk on time.
+
+[02:11] exactly what we saw happen over the last couple of years in 2020 and 2021. But you can also have risk off times where investors might be somewhat wary to put a lot of money into risk assets because of somewhat
+
+[02:27] concerning macroeconomic conditions. And remember, investors or the market does not like uncertainty. And so investors don't really like uncertainty because if there's a lot of uncertainty in the market, then investors might be spooked and they might go elsewhere. Now, for a long time, interest rates have been relatively low. And the Fed has kept interest rates at basically near zero for quite a long period of time. But what you'll see recently,
+
+[02:57] is that the two-year yield right now on US government bonds has catapulted itself up to over 3.4%. And in fact, as I'm making this video, it's currently sitting at about 3.425%. Now, the reason this is important to follow is the higher this goes, there's a higher and higher likelihood that investors might say, well, wait a second.
+
+[03:24] Why would I put my money into risk assets if I'm concerned about them losing 5% or 10% over the next year or whatever it might be when I can go get, you know, 3.4% APY, again, relatively risk-free, right? I mean, there's no such thing in reality as risk-free, but this is relatively risk-free compared to a lot of other things.
+
+[03:46] If this is coming in at 3.4%, that is money that investors can say, well, look, I don't necessarily want to deal with how bad the macro looks and I don't want to deal with that uncertainty. What I might do, I'm speaking as a theoretical investor, is say, well, why don't I just go ahead and put some money into some of these bonds or whatever it might be?
+
+## [04:20] Analyzing the yield curve
+
+[04:12] And the reason, again, is because I just want to wait and see what the macro does. Do things look better? And, you know, we're currently looking at two years, but there's a whole yield curve. And you can actually plot it relatively easy in TradingView using just a little bit of PineScript. And what you have is you have, you know, I have on here the one month, two month, three month, the six month, one year, two year, three year, five year, seven year, 10 year, and 30 year.
+
+[04:38] okay and the reason why i have all these on here is because i want you to see what types of yields that you can get in the market relatively risk-free okay but we not i'm not trying to sell you on this i'm trying to to build up into into some other things okay so what you might say is well
+
+[04:59] I want to invest in the stock market or I want to invest in crypto, but maybe I want to wait a certain amount of time, okay? So let's say you're sitting on some cash and you're like, hmm, I want to put this somewhere, but I don't really want to put it in right now because of, you know, X, Y, or Z. I want to wait to see how something's going to unfold first. And then after that gets resolved, then I'll come in, even if it means buying at a higher price, but hopefully it would mean buying at a lower price. So you could go and say, get...
+
+[05:28] one month, right? You could lock it up for one month and get a yield on that. Two months is why I should note, this is annual percentage yield, right? This is APY. This is not, you know, you're not going to get 2.38% in one month. You need to divide that by 12 if you're looking at the one month. But this is generally what a lot of investors are looking at right now and thinking of, okay, well, let's say I want to put in some money into the market and in three months,
+
+[05:57] rather than just sit on the cash, rather than just sit on the cash, and watch it lose value to inflation, you could at least get some yield on it, right through some of these bonds. Now, I think the thing to consider here is what is the meaning of when you see things like this, because a normal yield, a normal yield curve, you would expect it to look something like this, right? Where the the return goes
+
+[06:24] higher as the time holding it is longer right so like if this is time and this is say your yield you would expect this to normally be the shape but right now you can see that the one year two year and three year are actually higher than the five year seven year 10 year and 30 year and what what that means is that some of these are actually getting inverted so now i want to talk about that
+
+## [06:51] Yield curve inversion
+
+[06:51] So for instance, in this case, we're going to take the two year and the 10 year. Okay, so we're gonna look at the two to two and 10 years. And this is a relatively common one to look at. So the the candles here, this is the two year, and then the blue line is the 10 year.
+
+[07:08] And what you'll notice is that usually the 10-year yield is above the two-year yield, which makes sense, right? If you're going to hold on to it for 10 years, then because you're taking on a longer time frame, you're putting your money in for a longer period of time, you would expect to see some type of higher yield. However, if you look closely, you'll notice there's every once in a while, you'll see the two-year go above the 10-year.
+
+[07:37] So it happened over here in 2000. You can see it happened over here as well. And that's happened most recently. Now, I'm sure a lot of you guys already know where this is going. But what can we what can we learn from this? Well, one of the things we can do is we can take the two year and divide it by the 10 year. Okay, so rather than try to look at the delta eyeball this, we'll just take the two year and divide it by the 10 year yield.
+
+[08:04] This is what you get, okay? Specifically, you get the candles here. The other, this blue line you'll see on here is the S&P 500, okay? So I'll get to that in a minute. So what you'll notice is there's also a yellow line that goes across the page. I drew that for, you know, just for convenience. It's marked at one. So anytime the two-year yield goes...
+
+[08:29] above the 10-year yield so if you think about this mathematically if the two years greater than the 10-year then that means it's going to be greater than one so anytime you see these candles over here going greater than one that means it's inverted where the two year is higher than the 10-year clearly we spend most of our time where the two-year yield is less than the 10-year yield but every once in a while you will see it become inverted and what you'll notice is that we saw a pretty clear inversion here
+
+[08:59] okay, in 2000. We saw a pretty clear inversion here in 06 and 07. And then we're also seeing one today. Now, we've also seen some sort of fake outs where it briefly goes above it and then it comes right back down. We saw that happen in 98. We also saw that happen over here in 2019. And then we even saw it happen actually in April of 2022 and also in...
+
+## [09:33] Recessions and market cycles
+
+[09:27] I guess there's also some over here as well. But regardless, this has happened a number of times. And you might be curious, what are these green rectangles I've drawn on the screen? Well, I'm sure a lot of you have guessed it. These are prior U.S. recessions. Now, the definition of recession isn't the easiest to define in terms of how a lot of people are currently defining it. A lot of times, a lot of people would just say, well,
+
+[09:56] You know, if you have two quarters of GDP contracting, then technically speaking, you are in a recession. However, a lot of politicians don't necessarily agree with this. And also, I mean, I know we're quick to jump, you know, to jump the gun, you know, especially in the cryptoverse and especially on Twitter.
+
+[10:19] But there actually are a lot of people out there that I don't think are politically motivated that are also saying that we're not really in a recession yet because unemployment is relatively low. Now, the counter argument to that is that it's sort of like a fictitious type of thing where it might be low because a lot of people just really aren't looking for jobs just because there's been so much money printed recently and for other reasons that I'm not going to get into.
+
+[10:45] One of the interesting things, though, is if you look at this chart, what do you notice? The recession, once it was officially called, occurred after the two year fell back below the 10 year. OK, so you can see it happened here and here and it hasn't happened yet over here. But in both of these cases, after the two year fell below the 10 year yield, we then had.
+
+[11:15] what, you know, people agree now was a recession. Okay. And what's interesting about that, though, is that you can see in the year 2000, the S&P 500 started going down before we really got into that recession. And one of the interesting things is that, and I've said this before, by the time the powers that be,
+
+[11:39] say that we're in a recession there's a good chance that the stock market has either already bottomed or is getting really close to it's a bottoming okay this is just something we've seen i've heard people say this a lot um and you know i've you know i haven't really had first a lot of first-hand experience with it but i've heard people say that a lot i can see it coming completely true right i mean by the time people admit we're in a recession it's likely essentially in the rear view mirror at that point
+
+[12:06] But what you'll notice is that, you know, the S&P 500 started coming down before this became, you know, the two-year, it went back below the 10-year, right? You can see it sort of topped out up here. And then over here, it started to, the S&P started to come down right around the same time. But in both cases, the recession, theoretically, right, occurred after this happened. So where are we today? Well,
+
+[12:32] the two year the the delta between the two year and the 10 year is is actually quite high i mean we haven't really seen this in in recent history it get to these levels which is somewhat concerning and that's why i put out a video recently talking about you know a hard or a soft landing i think a lot of people are are still focused on what's happening on a day-to-day time frame but we need to focus we take a step back and look what's going on in the macro to try to get a better sense of what's going on and
+
+[13:01] One of the things that I think is interesting here is to say, well, what would cause them to say we're in a recession? And the reason why this is important is because once something like that happens, the Fed, which we talk about quite a bit, might be more inclined to pivot. Now, if you guys have watched me this year, I've said for the entire year, I don't think the Fed's going to pivot this year. I don't think they're going to start cutting rates.
+
+[13:28] the reason of course is because we have high inflation now if we didn't have high inflation then obviously the fed would very be likely doing something completely different right now but we have high inflation therefore they are very motivated to to get that under control even at the expense of risk assets continuing to go down so one other thing that i'd like to look at on this chart though is to actually overlay unemployment okay so the yellow line
+
+## [13:45] Employment and market bottoms
+
+[13:53] is unemployment again the green is you know these are these are the recessions the the blue lines the s p 500 and then the candles over here this is the two-year divided by the 10-year yield okay what you'll notice is that the recession once it was declared occurred after unemployment started going up okay so you can see unemployment started going up and then the recession was declared over here unemployment started going up and then the recession was declared
+
+[14:21] why are they not calling it a recession now? Why do you, you know, is it just political things? Or are they pointing to something? Well, I think what they're pointing to, and again, I'm not going to argue, I know there's a lot of nuances with the unemployment, but they're simply pointing to this and saying, well, technically speaking, if unemployment is this low, why are we even discussing the idea of a recession, right? If unemployment is this low. But as Powell pointed out,
+
+[14:50] in his most recent speech there's likely going to be some pain to come for businesses and and for a lot of us there's going to be some pain to come and one of the ways that that could manifest itself and i think a likely way over the next six to 12 months is that we'll likely see the unemployment rate start to go you know start to come back up okay now once this comes back up once you start to see this come back up like you saw it happen in in 2001 and like we saw over here in 2008
+
+[15:20] After that occurs and it starts really moving higher, then I'm guessing they'll likely declare a recession. OK, but once they declare it, there is a good chance that the S&P has either already bottomed like it did in the financial crisis. Right. I mean, by the time the recession was declared, I mean, again, they do it retrospectively. Right. But the S&P bottomed here. OK. The S&P over here.
+
+[15:50] bottomed right there which wasn't that that long after um this recession was declared so looking at it today what i what i want people to sort of think about here is inevitably when when the yield curve here so when the two year goes back below the 10 year i think there's a good chance and i don't know how long it's going to stay up there i mean if we were to take a measured move here you can kind of see over here you know it took like 10 months
+
+[16:18] right over here i mean it sort of faked us out there it took about 15 months it could be up there a while right i mean it could be up there a little while but i think the important thing to consider is that once it starts coming back down at some point right then you would start to say okay well i think we're getting close to the bottom on on the s p 500 now i know a lot of people think the bottom's already in right a lot of people are saying well the bottom's in uh you know it's just
+
+[16:47] We're going to start going back up. But these are the types of macroeconomic conditions that I do believe are keeping a lot of investors looking at other investment vehicles. Again, at things like the two-year. I mean, like even the two-year, 3.4%. Now, you might scoff at that and say, well, I mean, you know, if you can earn 20% to 25% in the stock market, who cares about 3%? Well, maybe you could earn that last year.
+
+[17:15] there's not going to be a lot of people earning 20 to 25% in the stock market this year, okay, unless you're just really picking the right stocks at the right time. But if you're buying index funds, that sort of stuff, I mean, a lot of these things are down quite a bit this year. So that's the reason. And as long as the two year, I mean, as long as these yields continue to go up, all right, as long as, again, as long as the Fed raises interest rates, then it will be sort of a pull for investors to say, you know what, I don't want to take the risk.
+
+## [17:33] Final thoughts on strategy
+
+[17:45] with risk on assets right now i would rather have the security of of a bond or something where i know i can get three or four percent or maybe not four but like maybe i can get two or three percent um and i'll hold it for a certain amount of time and then once the skies have cleared a little bit then i'll i'll look to invest that money and the reason they might do that is because i'm sure a lot of people here probably have you know to some degree if you're you know if you dca into the market or whatever it is
+
+[18:14] Some people, I'm sure, have some cash sitting on the sidelines, and one idea is, well, you can at least get your cash to pull in something while you sit and wait. Okay, I hope that makes sense. I'm trying to do a good job of explaining this stuff. I haven't talked about a lot of this stuff on my YouTube channel before, so hopefully I can get better at it.
+
+[18:31] But you can clearly see right here, this is the yield curve. You know, the one year, two year and three year are higher up than some of these longer ones. If you take the two year and compare it to the 10 year, occasionally you'll see the two year go above the 10 year. And then if you look at it like this, it typically leads to a recession, right? I'm guessing, my guess is they're going to declare it a recession after unemployment really starts to go up, which is likely going to occur.
+
+[18:58] you know, either later this year or sometime next year. All right. So then that begs the question, right? Why, you know, why will the Fed, why would the Fed continue to raise interest rates when it seems very obvious that this is going to be a bad thing for the economy, right? This is going to be a bad thing if they continue to raise interest rates. You know, they say don't fight the Fed. I think that's true. I mean, they...
+
+[19:25] in terms of access to to cheap cash like to cheap capital to liquidity which is what you need and risk on risk on markets um you want the fed to be playing ball with you but they're not playing ball right now right i mean i you know bear market rallies aside right they're not playing ball right now so why is the fed doing this well it's fairly clear and we've talked about this many times in the past right it's because inflation is so high
+
+[19:54] They just simply cannot pivot when you have inflation year over year at 9.1%. I mean, it's recently dropped down to 8.5%. We haven't seen inflation this high in decades, in like 40 years. So, you know, people always say like, well, this time's different or this time's not different. Really.
+
+[20:20] you know, in terms of macroeconomic conditions, there's always slight differences, right? And your job is to look at everything and try to figure out what does it mean, right? What does it all mean if you put it all together? Because, you know, the yield curve or the two year has gone above the 10 year, like it did in 2001, or say 2000, and then like 2006 or 2007. But we also, this time,
+
+[20:47] we have the issue of inflation is a lot higher. Back over here, the highest inflation got was, it looks like about 5.6% right here in 2008. And then over here in the year 2000, it looked like it sort of got up to 3.75% or so. We're a lot higher than that right now. Now, the reason why this is important, and I'm getting fairly complex, or this chart is getting a little bit...
+
+[21:15] busy so what i'm what i'm actually going to do is i'm going to go to a new chart because i can't it well um let me okay so let me see if it'll show it all right we'll just we will go over here i will move everything i'm going to remove the s p 500 we'll keep inflation on there and i'm going to switch this over to a log scale and again as i've said before it was when inflation peaked
+
+[21:46] right, during the 70s, that marked the bottom, you know, for the stock market. And in the 40s, you can note the same thing, right? That first peak in inflation, that more or less marked the bottom in the stock market. But there are some differences, right? Like you have high inflation similar to the 40s and the 70s, okay? But you also have, you know, the shorter term
+
+[22:15] bonds like the two year going above the 10 year, which is also a bad omen. I mean, it usually signals a recession. So that's why we're talking about the macro a lot more. There are a lot of issues right now that we have to get through. And that's why I keep saying, you know, that's what I've said for the entirety of the year. You know, it makes sense.
+
+[22:36] to to i mean again it's not financial advice i'm not not trying to say exactly what's right for me is right for everyone else but i generally think it makes sense to have to have some hedges against these risk assets right i mean some if it's cash or whatever it might be but i think it's it's worthwhile to have some hedges because
+
+[22:56] you know, the macro can look pretty bleak right now, especially if you really start to dig into it. Now, again, at the end of the day, no one knows exactly what's going to happen in the market. I mean, there's always a chance that the Fed simply pivots sooner rather than later. They just sort of wave the white flag and say, you know what, we're just going to have to live in a period of high inflation. And then everything just sort of is artificially inflated like asset prices.
+
+[23:20] I don't think they're going to do that. I don't think they're going to do that this year. And so I think it's safest to assume that risk assets will remain under pressure for a while longer. And it's also being reflected in things like the U.S. dollar currency index, which, you know, continues to just sort of put in new local highs. And the dollar is...
+
+[23:45] i mean it hasn't been this high since you know for 20 years i mean he's putting it putting in new highs this week that it hasn't seen in 20 years so this these are the macro conditions that we live in um this is why there's been a lot of downward pressure on on risk assets for the entirety of the year stocks and cryptocurrencies i do think uh over the coming months there will be more pain ahead for risk assets
+
+[24:12] um doesn't mean you can't rally some but i do think we'll have more pain ahead and i think the true winners of of the next bull market are going to be those that that had the patience and and they could wait and and not just yolo in
+
+[24:28] and and constantly swing trade back and forth only to lose money time and time again right it requires a lot of patience it requires a lot of discipline sometimes the best thing to do is just nothing at all right um but i i hope this has been useful i'm sure i i'm sure i messed some things up in my in my explanations uh perhaps i gave somewhat of an ignorant view compared to people who maybe have been studying this for a much longer time than me but hopefully this helps some people in in trying to understand what's going on with the macro how can they use that to to improve their
+
+[24:58] to improve their outlook on the market or figure out like they have a better handle on it. But I wanted to leave you guys with this sort of macroeconomic discussions and to also remind ourselves that as easy as it sounds to sit here and become an armchair macroeconomist, there's always factors way beyond our control, right? There's always black swan events that you can't predict. The pandemic was one of them.
+
+[25:26] Right. I mean, things looked relatively bleak back then, too. And then the Fed just turned the money printer on and they just printed our way out of it. OK, at some point, they're probably going to print our way out of this mess. But I think the thing that's keeping them from doing so is inflation is too high. Right. And once inflation gets under control, they'll likely print their way out of it. But until then.
+
+[25:47] I would say, you know, have some time. I would, for me, I will continue to be relatively cautious and not get sucked into every single rally. All right, guys, I think we'll wrap it up there. Make sure you subscribe. If you're not subscribed, give the video a thumbs up. I really would appreciate you guys subscribing, trying to grow the channel as best I can. And I'll see you guys next time. Bye.

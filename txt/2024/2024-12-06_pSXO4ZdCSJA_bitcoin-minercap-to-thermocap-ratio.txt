@@ -1,0 +1,58 @@
+---
+video_id: pSXO4ZdCSJA
+title: "Bitcoin: MinerCap to ThermoCap Ratio"
+date: 2024-12-06
+url: https://www.youtube.com/watch?v=pSXO4ZdCSJA
+duration_s: 430
+words: 1121
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to the metric"
+  - "01:33 Historical market cycles"
+  - "02:38 Current ratio analysis"
+  - "04:00 Market top projections"
+  - "05:32 Conclusion and summary"
+---
+
+## [00:00] Introduction to the metric
+
+[00:00] Hey everyone, thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be discussing the miner cap to thermo cap ratio. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on IntoTheCryptoverse Premium at IntoTheCryptoverse.com.
+
+[00:20] Let's go ahead and jump in. So we've looked at a lot of different metrics recently. And we've talked about sort of diminishing peaks from one cycle to another. When you when you really dig into the metric, we looked at that with the stock to flow deflection. We looked at that with the pie cycle top. And we looked at it with at least one or two other metrics, right? The natural log of the price divided by the 20 week moving average, etc. Here's another one, right? So this one is the minor cap divided by the thermo cap.
+
+[00:50] now i know that sounds somewhat convoluted but you know you can you can pause the video now and read the whole description and usage if you want which honestly i would encourage you to do i'm not going to read the whole thing to you but to sort of summarize the miner cap is basically just the is equal to the sum of balances of all mining entities multiplied by the price of that day
+
+[01:15] And so that's the miner cap. And then the thermo cap is just the sum of daily miner revenue. And of course, the miners get revenue, you know, more than one way. But when you divide those two values, you get the miner cap to thermo cap ratio. Now, this is potentially another metric which could be useful in identifying market cycle tops. Okay, so for instance,
+
+## [01:33] Historical market cycles
+
+[01:44] What you'll notice is that from one cycle to another, we've had diminishing peaks. The first cycle, this ratio hit around 33.5. The second cycle, it topped out around 26. The third cycle, it topped out around 17 or 18. And then the fourth cycle, it topped out here around 11 to 12.
+
+[02:13] Of course, the price did go higher half a year later, but it was only marginally higher. So if this trend continues, it would suggest that this metric would top before the minor cap to thermal cap ratio reaches what it did last cycle, which was around 11.5. Now, we're going to keep this video short and sweet. We don't need to go on for an hour for me to get the point across.
+
+## [02:38] Current ratio analysis
+
+[02:43] basically connect the dots right point a to point b to point c to point d you get something looks like this and it actually is a fairly good fit right i mean you can connect a to b pretty closely and it it you know point c goes just above the trend line but the next one basically tags it and then there you see it right there so it looks like the next lower high on this metric
+
+[03:15] would be around seven or if it goes say slightly higher than where it did you know if it goes if it slightly overshoots the trend line then maybe it goes all the way up to eight right now right now it's at six so it is getting somewhat extended right it is i don't know how much longer you know it has um
+
+## [04:00] Market top projections
+
+[03:44] Historically, the last three cycles, we didn't really see Bitcoin top out until Q4 of the post-having year. If this continues like this, then it would hit it relatively soon. Now, if the market cools off for a while, then obviously it could take longer. But if Bitcoin... We're getting labor market data tomorrow. I guess it's today because I'm making this after midnight. If Bitcoin...
+
+[04:15] extends the rally beyond 100k then maybe this is one of the metrics you look at right you're looking for confluence if bitcoin calms down for a while right then this metric could calm down you know if you look here in you know from march until september you know it was trending down for a while right the the asset class basically had time to sort of reset right and if you look at
+
+[04:46] the price of bitcoin when it was at 70k in march this ratio was at five when it was at 70k in november this ratio was closer to four so that's it's one of those things where if it's a slower grind up
+
+[05:06] then it allows it allows it to sort of normalize and and and for it to slowly drop but if the asset class you know if bitcoin just continues to accelerate higher in the short term then obviously you could hit that trend line a lot sooner so let's see what happens we've talked a lot about you know sort of one year after the spot etf launched getting some type of a correction after that um
+
+## [05:32] Conclusion and summary
+
+[05:32] And again, if it's going to happen, if it were to follow, say, what the QQQ did, it would be 54 weeks after the launch, which would put it in late January. But just something to think about it. It kind of also depends also on if Bitcoin follows, you know, historical ROI in having years or even if it follows what it did last year. Right. Like if Bitcoin continues to sort of slowly go up into the end of the year following.
+
+[06:00] or you know getting closer to the 2023 roi or simply if it just follows the average of prior halving years it follows the average of prior halving years then you can see by the end of the year it could be higher so i would argue that going back to that ratio the minor cap to thermal cap ratio if seasonality continues to prevail for the next month then this metric
+
+[06:31] could hit that trend line that doesn't mean it has to be a market cycle top last cycle we hit the trend line and it wasn't the market cycle top right bitcoin did go higher half a year later so that is important to remember that just because you hit it doesn't necessarily mean the market you know the cycle or the price can't eventually go higher but it would be sort of a significant level if it did hit that but we're going to wrap it up there guys this is the minor cap divided by the thermo cap
+
+[07:01] um and if you guys want access to this again check out the sale on into the cryptoverse premium at into the cryptoverse.com we'll see you guys next time bye

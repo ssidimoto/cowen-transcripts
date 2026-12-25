@@ -1,0 +1,44 @@
+---
+video_id: khbBspnVLjo
+title: "Bitcoin On-Chain: Realized Market Cap To ThermoCap Ratio"
+date: 2022-03-09
+url: https://www.youtube.com/watch?v=khbBspnVLjo
+duration_s: 446
+words: 1332
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] hey everyone and thanks for jumping back into the cryptiverse today we're going to talk about bitcoin and we're going to be looking at the realized market cap to thermo cap ratio if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the sale on the premium list at intothecryptiverse.com so yet again we are going to put on our on-chain analysis hat
+
+[00:25] And briefly go into the realized cap divided by the thermo cap. Now, we probably should spend a couple minutes defining these terms in case you haven't been following the on-chain charts that we've been putting out on the channel over the last few weeks or so. The first one is the thermo cap. And you should basically just think about it in relation to cumulative minor revenue. So it's basically just the sum of daily minor revenue.
+
+[00:53] in us dollars so that is the thermo cap now the realized cap is you know you might think about like market capitalization and and realized capitalization the realized cap is actually the cost basis times the supply rather than the price time supply
+
+[01:14] Okay, so if you think about like what is the market cap of an asset, you would just take the price multiplied by the supply. But if you want to get the realized market cap, you take the price that, you know, you take the cost basis, oh, all that Bitcoin, times the supply. Okay, cost basis times supply, rather than the price times supply. And then that gives you the realized cap. So the purpose of this metric, we're just taking the realized cap.
+
+[01:42] over the thermo cap and we're just seeing are there any interesting trends okay that's that's all we're going to do i should remind you that you know um in general on-chain data can can be a little bit funky okay i mean it can be manipulated to some degree you know just because you are moving bitcoin in and out of of a wallet for instance it doesn't mean you're buying or selling it could just mean you're transferring it from one wallet to another
+
+[02:09] We've seen that show up on a lot of different on-chain statistics where it might seem like something is going on, but it's not really anything going on. Regardless, with the typical disclaimer that you always have to understand with regards to on-chain data, and also remembering it doesn't capture what's going on everywhere, if we look at this metric, just the realized market cap of Bitcoin divided by the thermo cap, this is what you get. And one of the interesting things is that...
+
+[02:38] and i mean it kind of stands out right away is that you know this market cycle we have not seen a higher high on this metric at least not yet i mean if you look at if you look at the first cycle you can see that the realized cap to thermo cap ratio reached about six and then in 2013 it reached approximately seven or so in mid-2013 and at the end of 2013 it went all the way up to 11.
+
+[03:05] And then in 2017, you can see that it went all the way up to around 15 to 16 or so, somewhere in that area. And then during this cycle at the local top in April and May, which again, I would argue is a more significant level than what we saw back in November, even though November did put in technically a new all-time high.
+
+[03:27] We went to 13.57. And also, additionally, it's interesting because even this metric also shows that the November bounce that took us to a new all-time high, the realized market cap divided by thermo cap actually put in a lower high, unlike what 2013 did when it actually put in a higher high. So it's something to consider. Now, when looking at this, you have to wonder,
+
+[03:56] Is there more coming? I mean, obviously, we've spoken about lengthening cycles for a long time. But even if lengthening cycles play out, I don't imagine that it won't likely be obvious until either the end of this year or sometime in 2023. But in the meantime, all we can do is just look at what the data is showing us and try to plan accordingly. So not only do we look at, say, highs.
+
+[04:25] Not only do we look at high levels, but we can also look at the low levels and try to use that to sort of gauge where we could, you know, where we might be if we were to continue, if the price of Bitcoin were to drop. I mean, right now it's over $40,000, but you can see that the realized capital-thermic capital ratio back during 2012 reached around two or so. And then during 2014, 2015, it was around three. And then in 2020,
+
+[04:55] you can see that went all the way down to about five and so you know i i don't i don't really know when it will ever get to these levels but if if we went back down to say about seven or eight that i mean that could indicate a pretty a pretty big floor um if the if this ratio would ever get back to those levels so
+
+[05:15] I guess we'll just have to take it one step at a time and ultimately see what this, you know, what the rest of this market cycle has in store for us. Obviously, Bitcoin has been very bearish for the last three months. Really hasn't done anything remarkable for almost a year at this point, not since May of 2021. So nothing too exciting has gone on with Bitcoin. I mean, even the bounce to 69K was only a $5,000 difference, right? You know, you don't wait six months just to see Bitcoin go up 5K.
+
+[05:44] um so this metric while i don't know if it would ever be super useful at at predicting tops or you know or anything like that because i mean you know when it's what's moving up like this you don't really know exactly how high it's going to go i mean if we look at maybe patterns here you can see it was six and then 11 and then you know 15 or so i guess it's adding four i don't know really adding is really that great
+
+[06:13] So I suppose if you did see this go up to like 19 or something, that might be a red flag. But in the meantime, I don't think that this metric would have necessarily been that great at showing the 64K top. I mean, obviously, there were a lot of other metrics that we were using that helped us identify the, you know, this local top over here. I'm not really sure this metric would have been one of them just because you probably would if you had been watching this, you probably would have assumed that we would be able to put in a higher high.
+
+[06:42] which we have not done, at least not yet, right? We have not done that yet. I'm not saying it can't happen. We just haven't done it yet. And obviously with the current market conditions, Bitcoin still remains very, very fragile until we can actually get back above some of those key milestones that we've talked about and then hold them as support. So just another metric that we can put in our toolkit and occasionally reference to see what's going on.
+
+[07:10] If you guys like the content, remember to subscribe to the channel. Remember, you can get access to all these charts. Just go to intothecryptoverse.com and you can lock in the low rate on the sale as long as you do not cancel. Thank you guys for tuning in. Subscribe and I'll see you next time. Bye.

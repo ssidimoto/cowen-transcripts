@@ -1,0 +1,88 @@
+---
+video_id: SaF-ivFbOe8
+title: "Ethereum Price Momentum Shifts Using Heikin-Ashi Candles"
+date: 2021-12-29
+url: https://www.youtube.com/watch?v=SaF-ivFbOe8
+duration_s: 817
+words: 2615
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to analysis"
+  - "00:50 Understanding Heikin Ashi"
+  - "04:11 Ethereum market cycles"
+  - "07:59 Current market trend status"
+  - "10:56 Longer-term candle analysis"
+---
+
+## [00:00] Introduction to analysis
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about ethereum and we're going to be analyzing momentum shifts in the market using heiken ashi candles now we did an intro video to this yesterday on bitcoin and i'm just going to spend the first couple of minutes of this video reminding you what they are on the bitcoin chart but then we're actually going to dive into what's going on with ethereum's valuation
+
+[00:27] against the us dollar and against bitcoin using the heikinashi candles so if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below we also do have the sale on the premium list make sure you check it out that'll run through the end of the year so you just have a couple more days to lock in the lower rate into the cryptoverse.com let's go ahead and jump in so
+
+## [00:50] Understanding Heikin Ashi
+
+[00:51] These are the Heikinashi candles for Bitcoin. And we talked about these in the video yesterday. And if you want to see that video, just click this link here. Who am I kidding, right? I don't edit my videos. If you guys want to find it, just check out the most recent video on my YouTube, or I'll put it in the description below. Maybe, if I remember. So with this in mind, what are they? Well, they...
+
+[01:16] You might think of it more as like an indicator or a moving average so that it smooths out the trends that you kind of feel when it's happening. If you remember in the summer, if you just look at a normal candle, if you just look at normal candles, it sort of looks like it's just sideways. But the Heikinachi candles really show that it is in fact a downtrend. And you might wonder, well...
+
+[01:41] Why are all these red? It doesn't really make a whole lot of sense. If normal candles can be, I mean, we have three green candles in a row here. Why are these three green? But with haikinashi, you can see that they're all red. Well, it's because haikinashi candles are just completely defined differently, right? They're just defined differently than a normal candle. Remember, a normal candle is green if it closes above where it opened, and it's red if it closes below where it opened. So pretty simple stuff.
+
+[02:10] Whereas a Heiken-Ashi candle, if the close, which again is calculated differently, is below the midpoint of the prior candle, then it is in fact a red candle. Okay, so keep that in mind. And if you look at all these, you can see that the close of these candles, they're all below the midpoint of the prior candle, which is why they all stay red. So that downtrend...
+
+[02:36] is in fact a downtrend if you think about the amount of time, perhaps, and the actual prices that are investigated during that candle. So Heiken Ashi candles actually care about what happened in the prior candle. They're not independent, right? They're not all independent. There is some dependence on another candle in order to show whether it's green or red, okay? So...
+
+[03:01] if we look at the formulas which i i was told that my face covered up some of the formula so i'm going to move it up here um we can just quickly see that the close is equal to the is open of the current period plus high of the current period plus low of the current period plus close of the current period divided by four so it's just the average of those four the open is the open it's an average of the open from the last period and the close from the last period so it's just those two added together divided by two the high is the max
+
+[03:29] of the high of the current period, the open of the current period, and the close of the current period. But remember, the way that you calculate these isn't just, like the way you calculate the open is actually dependent on the one before it. And then the low is the min of the low of the current period, the open of the current period, and the close of the current period. Therefore, open zero is equal to the open of the current period, and open minus one is open of the...
+
+[03:53] prior period okay so with that in mind you know as we said in the video yesterday you can generally identify up trends and down trends okay so this is as far as we were i mean we went a lot further on this on bitcoin in the prior video but this video believe it or not is on ethereum okay so let's go look at how these candles look for ethereum if we go to one day candles you know i don't know that one day candles are the most informative
+
+## [04:11] Ethereum market cycles
+
+[04:21] But it does sort of show some of these momentum shifts that occur. The higher timeframes you look at do tell a really different story. And you can note there's been several bearish phases of this market cycle for Ethereum. We had one back in mid-February. And I remember this was the time when a lot of people were saying to sell your Ethereum for altcoins.
+
+[04:46] It was ridiculous. And I even came on and told people, look, guys, the Ethereum tsunami is coming. A lot of people are saying to sell your ETH for alts because alts have been performing well. It was some of the worst advice people could have given you, especially because Ethereum tends to be one of the last movers. And then you can see what happened next, right? We had an uptrend. We had one little last shakeout. And then Ethereum just skyrocketed. Okay. It just went up extremely quickly.
+
+[05:13] i also i also now that i'm thinking about it i do i did want to cover one more thing on this one and that's the uptrends and the downtrend so if you missed the last video remember that the uptrends are characterized by large candle bodies long upper shadows like these wicks and then no lower shadows or if there is a lower shadow not many of them compared to the actual trend so a lot of upper shadows large candle bodies no lower shadows and then downtrends are characterized by large candle bodies long lower shadows like you see down here and no upper shadows or if there are some
+
+[05:42] not very many and a lot of times the the shift in momentum can come when you do get these sort of uh these large shadows to the upside as well we almost did one here uh but then we actually continued the downtrend and you can see we're sort of trying to do the same thing over here so i did want to remind people of that aspect as well so then going back to ethereum we can see that
+
+[06:06] You know, there have been a number of bearish phases after this initial impulse move took us from just a few hundred dollars up to about $2,000. There, in fact, have been a few bearish phases. If we go over to, say, weekly candles, it really does show, you know, how strong the market was for quite a long period of time. I mean, if you look at this, you know, going all the way back to March of 2020, most of these are green, you know, and we just kept moving up.
+
+[06:36] with a few that actually, you know, which actually turned red. But the general trend was just up for so long. And that was why we said to expect a summer dump, right? A summer low of three to six month low in the market. And then now since then, we saw the pullback in September, which, you know, it felt it certainly was at lower prices than we are today. So.
+
+[06:58] The pullback back in September started at around $4,000 at the peak and then took us all the way back down to $2,600, $2,700. And it's funny because right now, that's more or less where we are. Now, we know we're actually below that and the Heikinashi is only actually showing a current valuation of $3,904. But that's because, again, it's a lagging indicator. It's not showing the exact price right now. But you get the idea how quickly sentiment can change. So we had a downtrend. We had a downtrend.
+
+[07:26] And we're currently in a downtrend. And perhaps the reason why this one feels worse than the one we had in September is because of how long it's lasting. Okay, this one only lasted about three weeks in terms of how long it really felt for prices to start turning back around. This one, we're already in our seventh week.
+
+[07:45] so this phase certainly feels a bit more like this phase over here than it does this one because it's already more than twice as long as the phase that we had back in september when the market was in fact going down so right now it is true that ethereum is in a downtrend okay on on some of these lower time frames like weekly time frames it is in a downtrend and again some people take issue with that but again as i've said before
+
+## [07:59] Current market trend status
+
+[08:11] It just is what it is. I don't control what it is. I just tell you what it is. And what it is, is a downtrend. It's a bearish phase of the cycle. And those are going to exist in every market. And they can last a long time. I mean, if you go back to, you know, to prior times in the cycle, or in say last cycle, we have, I mean, this was brutal. That was brutal.
+
+[08:36] okay but we also had we also sort of had these short bearish phases at other times right even in 2019 and then one in 2020 and then even here in in mid 2020 so it's not like these are uncommon and they do happen and especially you're going to get them you know after you've had such major moves on in the market remember my speculation for this market cycle is that we have a really long way to go
+
+[09:01] that the market cycle was never going to end in 2021, that at the very least, it'll go very deep into 2022. And there's a chance it even goes beyond 2022, maybe even into 2023. But I think we have a long way to go to prove whether or not that pans out. So let's go to slightly longer timeframes, because it really does have a way of cutting out the noise. If you go to two-week candles, what you'll notice is that the September downtrend is basically non-existent, okay? So when you look at these...
+
+[09:29] longer moves in the market and and let's say you just use two-week candles to identify momentum shifts the september drop wouldn't have even shown a momentum shift it was still a green like the momentum was still up when looking at two-week candles now we did have a uh you know a change in direction here back in the summer when we went down for you know a number of weeks in a row and arguably we're in a downtrend again here even on the two-week time frame so
+
+[09:57] You know, my guess, again, it's just a guess. I have no idea what's going to happen in the short term. But I would guess that we still have a ways to go before we're going to see a major breakout to the upside. Okay. You know, with Bitcoin below the bull mark sport ban, we know that last time it took it about three months to get back above it. And so far, we've only been below it for a few weeks.
+
+[10:22] I would still expect it to be a little while before Ethereum is going to, you know, to have a major break to say 5K, 6K. I don't anticipate that happening in the next week or two, but I could see it happening, you know, a few months down the line, but not immediately. OK, so we need to, you know, we need to find a local bottom for Bitcoin. And, you know, by association, Ethereum wants to really turn this momentum around.
+
+## [10:56] Longer-term candle analysis
+
+[10:50] And once the momentum does turn, I mean, hopefully we'll get, you know, a number of candles in a row where we actually see some more upside. But look at this. Look at one month candles. This is interesting. Because if you look at one month candles, Ethereum is not even technically in a downtrend yet based on a one month candle, Heikinashi candle, which again, as I said before, is a lagging indicator, right? It is a lagging indicator. But regardless, we're still above the midpoint from the prior candle.
+
+[11:19] when looking at how it calculates it out. So, you know, from this perspective, right, there certainly is reason to still be somewhat optimistic, but do note that uptrends, as we said before, are characterized by large candle bodies, very high, you know, large shadows on the upside, but not the downside. And this one does have one to the downside here. So what that shows to me anyways,
+
+[11:46] is that there is a little bit of weakness here, just like we had back in June. Okay, we had something similar in June, and then the next one ended up being red. It didn't mean that we were completely off course. It just, we had to kick the can down the road for a couple months before we got back on course. So, you know, I don't necessarily expect that Ethereum is going to have a major breakout here in the next week, probably not even in the next month, if we're being completely honest, but...
+
+[12:14] I would say let's look at some of these longer time frame candles and see if the momentum can get back on track. And then finally, let's look at two-month candles. It's funny when you look at two-month candles because on two-month candles, there still isn't a shadow to the downside over here. There was back in July. But still, two-month candles still show a pretty solid uptrend for Ethereum. And the way these are calculated out, I mean, it's currently higher.
+
+[12:43] than it has been for any prior closes, the way that the Heikinashi candles are calculated. And then I guess, I suppose we could just look at quarterly candles too. And I mean, it's just one, two, three, four, five, six, seven. Seven greens in a row. Seven green quarterly candles, quarterly Heikinashi candles in a row. And we'll see what happens as we head into 2022.
+
+[13:12] hopefully you guys like the content if you do make sure you subscribe to the channel give the video a thumbs up also check out the premium list holiday sale into the cryptoverse.com you have a couple a couple more days to lock on the rate you'll get access to weekly reports and videos the telegram alerts channel the telegram chat room the risk dashboard trading indicators and a whole lot more make sure you check it out into the cryptoverse.com thank you for tuning in subscribe and i'll see you next time bye

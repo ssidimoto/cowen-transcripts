@@ -1,0 +1,108 @@
+---
+video_id: vuUXFfkhHBM
+title: "Bitcoin Heikin-Ashi Candles"
+date: 2022-05-16
+url: https://www.youtube.com/watch?v=vuUXFfkhHBM
+duration_s: 923
+words: 2996
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction"
+  - "00:30 Heikin Ashi basics"
+  - "01:24 Analyzing market trends"
+  - "02:45 Two-week timeframe analysis"
+  - "04:08 Monthly cycle bottom study"
+  - "07:33 Projecting the current cycle"
+  - "12:57 Quarterly views and conclusion"
+---
+
+## [00:00] Introduction
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin using Heiken Ashi candles. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out the sale of Into the Cryptoverse Premium at intothecryptoverse.com. You'll get access to the on-chain charts, social statistics, derivative charts, liquidations, that kind of stuff, as well as ROI, logarithmic regression charts as well.
+
+## [00:30] Heikin Ashi basics
+
+[00:26] And make sure you check it out, intothecryptiverse.com. You can lock in the lower rate. Let's go to jump in. So we've talked about Bitcoin's candles before, and mainly we look at the Heikinashi candles. And the reason we look at Heikinashi candles is because if you don't, and you just look at, you know, normal candles where the color of the candle is only dependent on the open and close, it doesn't tell the same type of story or narrative that really wants to be told, okay? In an uptrend like this, you will still see red candles.
+
+[00:56] Okay, and in a downtrend, you'll still see green candles. But one of the things we know is that Heiken Ashi candles, because they also not only account for the open and close, they also account for the high and the low, and they are dependent on the candles that come before them. So because of this, it is a more useful way of measuring the momentum of the market, and it helps you sort of cut out the noise of all the short-term moves back up to the upside, or you might consider that the reversion to the mean.
+
+## [01:24] Analyzing market trends
+
+[01:24] okay so if we go over here if you go to trading view and you just go to the top you click on this you can actually change this right here to the heikinashi candles and what you'll notice is that it does a really good job of cutting through a lot of the noise so in uptrends you'll see large candle bodies upper shadows and no
+
+[01:41] or few lower shadows, right? You don't really see many shadows here on the bottom or wicks, if you want to call them that. You'll just mainly see the upper shadows. And the reason why this is useful is because it really shows that the bears are not really having much strength during this time. Of course, there still are bears, but the bulls are just in full force and they're just buying up a lot of the supply that's out there to be bought up. Now,
+
+[02:05] When things start to roll back over, you'll start to see, you know, more of these red candles. And you'll also start to see lower shadows. Sometimes you'll see fake outs, but some of these don't appear on longer timeframes. Okay. But you can see up here, we really started to see fewer and fewer of those large candle bodies with large upper shadows or overshadows. And it started to reverse back the other way. And then we had the summer of 2021 bear market, which we actually did a fairly good job, you know.
+
+[02:31] thinking that that was going to happen back then, that we would actually have that summer lull. Then we started another brief bull market, right, with our September drop, which is historically September is a bad month. And then we entered, you know, yet again, another bear market. Now, one of the things that you can do is you can actually switch this over to larger timescales, like two weeks. And here, what do you notice when you look at two week timeframes of the Heikonashi candles for Bitcoin?
+
+## [02:45] Two-week timeframe analysis
+
+[02:56] There was a little bit of hesitation over here when we back-tested the bull market sport band. But after that, we legitimately just had large candle bodies. I mean, there was a small lower shadow here or under shadow, but nothing really until this move right here on this two-week candle. And that was a fairly good indicator that the momentum was starting to turn back around. And you see this, you know, you really do see this play out time and time again. And even on two-week candles, you can still see...
+
+[03:24] areas where in a bear market, you'll still see that move up to the upside. And this is the move. If you guys remember, we talked about the putting in the higher lows with the rejection off the 200-day moving average followed by a lower low. That's exactly what we're seeing yet again in 2022. We saw that same thing play out over here in 2018.
+
+[03:42] where the two-week Heiken Ashi candles, they were able to flip it back to green, but we immediately turned back red in putting in the lower low. And that's the structure of the bear market, right? The rejection off the 200-day moving average. And you can see that yet again, we are finding ourselves in another downtrend as defined by the two-week Heiken Ashi candles. And this has happened again, like 2018. In the process, we put in a lower low. Okay, we put in a lower low.
+
+## [04:08] Monthly cycle bottom study
+
+[04:07] Now, one of the things that I actually find the most interesting, we don't talk about a whole lot, are looking at monthly Heikin Ashi candles. And the reason I think it's useful is because if you look at 2018, once we started putting in red Heikin Ashi candles, we did not stop until after the market cycle bottom was in, okay? So if you were to count these up, which I'm not going to do because I already did it, there's 14 of them, okay? There's 14 of them here. So 14.
+
+[04:35] red Heiken Ashi candles that made up this bear market that started in 2018. You can see the first red Heiken Ashi was in February 2018. And then the last one was in March of 2019. And then we started this 2019 mini bull market. 14 candles. However, the bottom, the market cycle bottom did not come on the 14th candle. Okay, you can see that it actually occurred 7, 8, 9, 10, 11, I think on the 11th candle.
+
+[05:03] Because, I mean, this is 14, 13, 12, 11. So it occurred on the 11th candle, the 11th monthly candle. Maybe I'll actually try to make this look a little bit better, right? So the 11 on 14 red Heiken Ashi candles, monthly timeframe, that is, is where the market cycle bottom was for Bitcoin. That was in 2018, of course. Another thing that's interesting, 2014 was slightly different. 2014 had a couple of months where we saw a bit of relief, right?
+
+[05:32] However, you could argue that it still took 14 of these before we really started to turn back around. Once these green candles were in, the bear market was in fact over, and we were gearing up for another bull market. But what's interesting is if you add these up, there's four right here, and then there's another 10 red Heikinashi candles here, okay? So again, you have 14, albeit two in the middle.
+
+[06:00] that were green, where the bear market was briefly put on pause, I suppose. However, when you look at it like this, you can still see that if this is 14, 13, 12, 11, 10, the market cycle bottom over here came in on number 10. Now, you could argue this is the cycle bottom over here, but on most exchanges, this was actually a lower price rather than this one. So on this, in the 2014 bear market, excluding the two candles here, you could argue that we had...
+
+[06:29] 14 red monthly Heikin Hashi candles, not necessarily continuous. And on the 10th one...
+
+[06:35] It was the market cycle bottom. Now, if you were to look at this market cycle, it isn't the most straightforward because you could argue the bear market started back in May of 2021. And the reason why we say that is because if you go look at things like the relative strength index, it's been in a downtrend since then. So like 2017, the RSI on the monthly peaked in December, which was actually the peak for the price. In 2013, the peak occurred.
+
+[07:00] on the RSI in November slash December, which more or less corresponded yet again to the peak in the price. But you can see that the RSI has been in a bear market on Bitcoin essentially since April of 2021. So you might argue, you might, right? I'm not saying that you have to. You might argue that the bear market has actually started over here and that this phase is maybe more similar to that phase.
+
+## [07:33] Projecting the current cycle
+
+[07:27] Don't think any cashiers at the bank are going to cash that one in for you, but we're going to measure it both ways. Okay? We're going to measure it both ways. So, so far, if you assume that the bear market only started over here in December, so if November was, if you just call that the major top that we measure things from, we're currently in our sixth monthly candle, sixth red monthly Heiken Ashi candle. So number six. Now remember...
+
+[07:52] The market cycle bottom in the past, once we started putting in Heiken Ashi monthly candles that were red following the top, occurred in months 10 and 11. So if we're currently in six, so four more months, so June, July, August, September, or 11, October, you might look at this and say, well, perhaps the market cycle bottom will come in September or October.
+
+[08:19] which could be believable, right? I mean, there's reasons to believe that could occur. A lot of times the one-year ROI on Bitcoin bottoms one year after the price top, right? So the price topped in November. Therefore, it stands to reason that the next market cycle bottom could be around that time, right? It might be September, it could be October, something like that. It might happen like that. And we need to be prepared for that scenario.
+
+[08:41] right i mean this is you know we entered the bear market we made a video already talking about that lengthening cycles is not playing out for anyone who missed it so if you're confused it is fairly evident that that is not in fact playing out so we need to start to figure out okay where is the market cycle bottom right where is the market cycle bottom going to be and
+
+[09:00] If you think about it like this, this is, you know, this is number six, right? We're already in the sixth one. So that would put it about four or five months out based on what has happened in the past, which again would mean a relatively humdrum summer followed by, you know, lower prices. Now, if you measure it from the top as measured from May of 2021 and just say that this is a brief reprieve from the bear market, just like 2014 was, but this somehow put us the new all-time high, unlike 2014, then you could argue...
+
+[09:28] potentially that we're actually further along. And maybe rather than number six, we're actually in now currently in number nine. If that's the case, then it might mean the market cycle bottom is only going to be within the next one to two months, right? Only in the next one to two months, which would mean it would come before a lot of people might think it's going to come if you were to measure it the other way.
+
+[09:50] We've been fairly open and honest about where we currently stand on things. And if you look at the regression bands, you can see where we currently are. And historically, market cycle bottoms do occur in the regression band, which we have, by the way, we've entered it.
+
+[10:05] Arguably, though, we still could easily have more room to eventually go down before putting in a market cycle bottom if history is any indication. I would argue that either way you measure it, it would suggest that eventually we could easily see lower prices. But there's certainly one more optimistic way to measure it and then a more pessimistic way to measure it in terms of where the market cycle bottom might actually occur in terms of time. Not necessarily in terms of the absolute price bottom, but in terms of when it would actually occur.
+
+[10:34] Whatever way you want to measure it, you know, I still think if you look at these monthly candles, one thing that you could do is, you know, when the bear market first started in 2018, you can see some upper shadows over here.
+
+[10:47] And you'll see similar things over in the current cycle. But then the month that Bitcoin put in a lower low was June of 2018. And you can see there was no upper shadow there. It was a large candle body with a lower shadow. And you're seeing the same thing here, but it's in May of 2022. It's a month ahead, which kind of makes sense because the peak occurred a month ahead. Okay, the peak in 2017 occurred in December. This one occurred in November.
+
+[11:11] Therefore, everything kind of is playing out one month ahead of schedule. If this were to play out in terms of not measuring it from over here, but just measuring it from over here, then you could be looking at fairly humdrum price action for the next three to four months.
+
+[11:27] That would be putting the next market cycle bottom closer to, say, the September or October timeframe. Because again, even though the red monthly Heiken Ashi candles carried for three more months after it, the cycle bottom occurred on, I believe, the 10th monthly candle or something like that. So that's why I'm saying that people need to be prepared for this bear market to continue dragging on if history is any indication. We recognize that.
+
+[11:55] when we're in a bear market, we know that things like the 200-day moving average, when they're starting to hold as resistance, this is a fairly good indicator of, in fact, a bear market, right? And we've talked about this many times on the channel. Everyone has their theory, but everyone has their theory until the 200-day holds resistance, okay?
+
+[12:23] And you can see that the 200-day held resistance, the 200-day held resistance. We said that we're likely going to be seeing a lower low. That has now played out. Okay. We have the high can actually candle on the monthly that is red. I mean, according to this, we could easily see a bounce back up to 40K or something. I don't know if it's going to happen, but it certainly could. And then the cycle will continue to drag on for a while. And then eventually we should see some type of a market cycle bottom.
+
+## [12:57] Quarterly views and conclusion
+
+[12:51] But I do hope that looking at these things on the longer time frames are helpful. However, we can also go one more step forward and look at things on a quarterly time frame. So let's go look at Heikinashi candles on the quarterly. Now, this one is very interesting because if you look at quarterly Heikinashis, you can see that there's one period where we had three in a row, one period where we had four, another period where we had four, and then another one where we had two.
+
+[13:20] So the average, right, 10, or sorry, 10 here, 13. So out of all 13, you know, you divide that by 4, a little over 3, right? So a little over 3 is sort of the average on that. And so you could argue that the expected, you know,
+
+[13:41] quarters where these are going to stay red would be a little over three, meaning that even next quarter could still come in red. The funny thing is next quarter could be a green quarter, but the heikinashi could still be red just because it's carried over from the momentum of the prior quarter as well. So you have to remember that. Now, there's a lot of information.
+
+[13:58] I think this is an interesting way to look at the market. Look at the Heikenshi candles. Look to see where we currently are. Compare it to where we've been in the past and try to come to your conclusions accordingly. You can look at it and see, you know, you can pretty easily see the regression, right? I mean, you don't even need the equation. You just go over here and you draw your curve. And you can kind of see what we're talking about in terms of non-bubble data, can't you? Okay, you can kind of see where that would ultimately line up.
+
+[14:28] where it sort of pierces through. And then you can see where we currently are, right? So look, bear markets are brutal. They're hard to get through. I think the first step is just calling it a bear market, recognizing what it is. And once you come to terms with it being a bear market, then you can start to plan accordingly and hopefully become a better investor. But anyways, if you guys like the content, remember to subscribe. We do have the sale on the premium list, intothecryptoverse.com.
+
+[14:55] We talk a lot more about strategy and how to navigate these times. They are somewhat difficult, but we talk about that sort of stuff as well, in addition to giving all those charts that we previously discussed, all the on-chain regression stuff, social statistics, derivatives. We even have some NFT data as well, and then also three weekly videos, a weekly report, and more. So check it out, intothecryptoverse.com. You can lock in the low rate as long as you do not cancel. We'll wrap it up there. Subscribe. I'll see you next time. Bye.

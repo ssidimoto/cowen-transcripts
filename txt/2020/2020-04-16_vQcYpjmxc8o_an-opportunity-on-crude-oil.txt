@@ -1,0 +1,106 @@
+---
+video_id: vQcYpjmxc8o
+title: "An opportunity on crude oil?"
+date: 2020-04-16
+url: https://www.youtube.com/watch?v=vQcYpjmxc8o
+duration_s: 963
+words: 2717
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:45 RSI"
+  - "04:40 WTI vs Brent"
+  - "06:25 WTI 30 day ROI"
+  - "08:10 WTI 1 year ROI"
+  - "12:05 Supply and demand"
+  - "13:40 External factors"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, thanks for tuning in. Today we're going to be talking about crude oil. So if you guys like the content, please subscribe to the channel. And we're just going to go ahead and jump in here. So today we're going to be looking at WTI, which is West Texas Intermediate, as well as Brent. So you can think of it as WTI as basically a reference for oil in the United States, and it's typically more so used for gasoline.
+
+[00:30] grade, whereas Brent is from the UK and it's more so for diesel fuel. So these are different places where you can track the price of oil. So you can see it does have an expansive history that we can just see here going back to the 80s on TradingView at least. But I want to show you some patterns.
+
+## [00:45] RSI
+
+[00:59] at least that I think are interesting. The first being, you know, if you're not familiar with the RSI, this is the relative strength index. So whenever it's above 70, it indicates that something is overbought significantly. And when it's below 30, it's oversold. And you can see times in the past when it came up to 80 or so, it very quickly saw a sell-off. So here, for instance,
+
+[01:28] it reached around 80, and we saw a move of around negative 60%. Another time that we had 80 or so, it was, or I guess this is 71, it's not 80. So this is basically right over being overbought. If we go back up to another time where it was 80, you can see here it was 81, which corresponded to that peak, and then it ultimately dropped by around 75% or so.
+
+[01:58] And again, typically when it reaches these points close to 70, it does indicate a sell-off is likely coming. As you can see, this peak from here to here was negative 56% or so. This peak is actually right here. And if you measure that down to this bottom, it was around negative 45%. And again, here at this peak where we reached around 70, we had a drop from there to...
+
+[02:25] there which was around 37 um so you know you can see the times where when r when the rsi is over overbought uh when it's above 70 and especially when it gets close to 80 um it's it's definitely a time to consider uh what you might want to do with your position now this is not financial advice i just try to wanna i just wanna analyze these trends and show them to you guys so the opposite also seems to hold so
+
+[02:54] When it's above 70, between 70 and 80, it typically means there's a sell-off coming. But oftentimes when you see it go down to, you know, 10, 15, 20, it means it's severely oversold. And you can see that happened in March of 1986. So if we were to take a measured move here, it subsequently went up around 120% or so.
+
+[03:22] Another time happened back in 2015 and 2016, the first time being at this point. So when that happened, it went up by about 34%, but note that it did keep falling. And again, when it was oversold and it hit an RSI of around 25, that's when it saw this move of 160%.
+
+[03:46] And the reason I'm showing you this is because you can see that currently the RSI is at around 28. And note that this is on the monthly, not the weekly, not the daily. This is on the monthly time frame. So I think I just want to...
+
+[04:07] to point this out to everyone um you know i i'm not a huge fan of of drawing trend lines but you know you can you can kind of see more or less that window um that that this is trading in um and you know just drawing some crude levels there you can see that you know this kind of is uh has at least historically acted as some level of support um whereas this trend line up here is
+
+## [04:40] WTI vs Brent
+
+[04:34] historically acted as some level of resistance um but you know we also don't want to just pull up trading view we like to look at some other charts as well so i made some of those um so let's go ahead and jump into some of these um here you can see this is the same thing it's the price of west texas intermediate oil by the way if you want to talk about these charts then check out this telegram channel which you can see here and also find a link to in the description below so here's wti
+
+[05:03] If we compare Brent to it, you know, they basically move in lockstep with each other in a sense. I mean, if one goes up 10%, the other one's likely going to go up 10%. But the prices are somewhat different. And even, you know, for the last couple decades or so, you can see that Brent has been selling it slightly higher for the most part than WTI. So it tends to be at a premium comparatively.
+
+[05:31] But since they're basically the same, let's just look at one of them. And another thing I want to show is, you know, this tends to be our lower bound region, at least historically. And you can see that we're really close to it. We came down and we bounced up a little bit and we've kind of come back down in the last day or so. But this really is, it does seem to be a fairly decent time.
+
+[05:57] to get in. Again, this is not financial advice. This is just based off historical patterns. Certainly, it would seem to carry less risk getting in, you know, around this area than it would be getting in at these points up here when it's already gone up a lot in recent history. So this could, you know, I think this could theoretically be a good time to at least investigate crude oil.
+
+## [06:25] WTI 30 day ROI
+
+[06:25] Now, I wanted to show the 30-day return on investment, which I think is actually quite remarkable. So if you look here, so basically this is had you bought 30 days ago and sold today, what was your ROI been? And you can see for the most part it fluctuates between 0.8 and 1.2. So basically like, you know, you're gaining 20% or losing 20% approximately. And then there's times where it goes up.
+
+[06:52] up higher here it goes up to almost 1.8 here it drops down to around 0.5 or so but interestingly now it's you know it's nearing 0.2 which is you know in the history that i have here of historical data dating back to the mid-1980s is by far the worst 30-day return on investment that you could have now does that bode well for people who are already you know
+
+[07:21] trading it not that you can trade crude at spot i'll talk about that in a second but you know this is it's interesting because it does present a unique opportunity to say okay well we're really far down at the current time and if you were to look 30 days ago the price was significantly higher but because of the pandemic it has dropped significantly
+
+[07:47] If we were to look at the one-year ROI, this is what it looks like. So you can see it tends to fluctuate between around 0.5 and 2 or so. So basically a 50% loss in a year or 100% gain up to approximately that level with it going up even higher, over 2.5x on your investment. But I also wanted to draw your attention to this.
+
+## [08:10] WTI 1 year ROI
+
+[08:14] trend here and that it is it does seem to be decreasing on this end um but it seems like we've hit this this this point here and it did rebound a little bit and the price of crude about a year ago if you're curious was around 50 to 60 dollars um so it doesn't necessarily mean that the price of crude today has has to increase um for the one year roi
+
+[08:37] to go up because it just depends on if the price back then was decreasing then even if the price today stayed the same then the one-year roi would increase um from where it was so um i hope these are informative to everyone these graphs now i wanted to talk quickly about um so you know for those who are unfamiliar with this um this market you you can't just go out and easily you know you can't just go buy crude oil at spot price and sell it it it operates you know with
+
+[09:07] futures trading um and uh you know a lot of times you have to be careful because the gains that you might see in in the spot price um could be you know eaten into or over or even um worse the the role in the contract so you know futures contracts do expire um and you're basically you can think of it in a sense as
+
+[09:30] um you know you when when the contract rolls over to say a new contract if if the price of oil so the the the value goes up then you're gonna it's going to eat into whatever gains that you've had um and and this you can think of it as passing off the the the um the price it take or the amount of money it takes to store the oil it's basically being passed off to these people
+
+[09:56] um who are who are in these in these futures markets at least that's how i i like to think about it so um with that said you know if you if you are looking into uh trading oil you know trying to trying to get into crude oil um just you know consider um you know the the fact that you're dealing with um i mean you also have to look into contango and backwardation if you're not familiar with that i can talk about that in another video if you guys are unfamiliar with
+
+[10:22] um futures futures markets and and how that stuff works and and why you can't just you know buy it at spot price and sell it at spot price um but instead you have to deal with with the futures market and what what does that even mean like why why can't you just um uh keep the profits if you if you buy it at say 20 a barrel um and then it goes up to 40 a barrel why can't you you know why does that mean you don't necessarily pocket
+
+[10:50] that roi and it's because of um the fact that the futures contracts will expire and you know you have to roll that over into a new contract and that can eat into your gains um but it has also in the past been offset when in when you can put some of your money some of that goes into say in or you get interest rates that when the interest rates are high they can actually help you out because in futures trading um typically it's only
+
+[11:17] a part of the amount of the investment you're actually using and then the other part can go towards the earning interest or something. But anyways, I'm kind of rambling at this point. I hope you guys find this video interesting on crude oil. I thought it was just important to pull up some other charts here. I know we mainly look at cryptocurrency on the channel, but I do like to talk about other markets like the S&P 500 and Tesla. Here we're talking about crude oil. We've spoken about gold as well.
+
+[11:47] So if you guys like the content, please comment down below. Let me know what you think about it and subscribe to the channel. And again, if you want, feel free to check out this Telegram channel here in the description below. And if you want access to premium content, you can also find that in the description as well. Lastly, I just wanted to comment on some of the underlying...
+
+## [12:05] Supply and demand
+
+[12:12] things that are affecting the price of oil so not only does the supply affect it but also the demand obviously um and politics as well so while we're in a pandemic uh you know the the demand for oil has has just gone drastically down because people aren't traveling as much people are staying at their houses um so there just isn't as much of a demand for oil but in addition to that the you know the
+
+[12:39] the issue that saudi arabia and russia were having with you know identifying at their at their meetings at opec um and they were unable to previously they were unable to come to a um an agreement on you know how many barrels of oil to produce a day this was several weeks ago and because of that saudi arabia just said okay well we're going to flood the market with oil
+
+[13:04] um because they can remain profitable even even if it's selling it just like you know a few dollars a barrel whereas it would drive many other people out of business so not only was demand for oil tanking but the supply was just you know oil oil was just being um the supply was going up quite considerably so it was it was like a double whammy um and that doesn't even take into account you know other politics and whatnot so
+
+## [13:40] External factors
+
+[13:30] You know, you can't always just look at price charts, obviously. I mean, I do look at the math behind prices and long term trends, you know, and looking at something like this. But this does not necessarily take into account external factors. You know, for instance, how long will the global economy remain closed?
+
+[13:52] When will things get back on track? So, you know, just know that if you get into any market, whether it's futures on crude oil or whatever it might be, even though the price might look very attractive, which, I mean, historically, this does look like a pretty good time to get in. This one-year ROI is so far down. And the price is, you know, it's around $20 a barrel or so.
+
+[14:19] So it might seem like an attractive price. And I think for the long term, the macro scale it is. But it also, obviously in the short term, if you're investing money that you're going to need in a few months, then it would just be nothing but pure gambling. Just because we don't really know.
+
+[14:39] how long the economy is going to stay closed. And even that, I mean, even if you look at traditional markets, they don't seem to react in the way that most people might expect to news. And part of that isn't, it's not really that much of a mystery. It's just that a lot of news, like skyrocketing unemployment, you know, people were pricing that in before it happened. Now, that's not to say that the stock market can't fall further.
+
+[15:07] um i imagine it it could but you know if you also have to consider that if if you know about the news then it's likely been digested by the market weeks ago um and in terms of the coronavirus stuff
+
+[15:21] The way to really get ahead of that was looking at the numbers early on and noting the exponential growth that we were seeing in a lot of different countries, which we did cover extensively on this channel and talked about the potential effects that it could have on traditional markets as well as high-risk assets. So I just want to put that disclaimer in there just so if you do try to...
+
+[15:44] get into futures trading whether it's with crude or whatever it might be just consider external factors fundamental factors of the market so that'll wrap it up for this video guys again if you enjoyed the content please subscribe and i will see you guys next time bye

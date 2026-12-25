@@ -1,0 +1,46 @@
+---
+video_id: kZidjdt3T_0
+title: "Gold risk metric and logarithmic regression"
+date: 2020-10-18
+url: https://www.youtube.com/watch?v=kZidjdt3T_0
+duration_s: 437
+words: 1455
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] Hey everyone and thanks for jumping back into the Precious Metalverse. Today we're going to talk about gold and I'm introducing the gold risk metric to the channel. So if you guys like the content, please subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel which you can find a link to in the description below. Let's go ahead and jump in. So we've talked about gold a few times. The general idea behind gold, of course, is to identify...
+
+[00:25] or any asset on the channel, right, is to identify these risk levels, to identify what's a good time to move into the market and a good time to move out. And so I decided to go ahead and add the gold risk metric. So if you're not familiar with it, it essentially goes from zero to one, zero being historically low risk, red being historically high risk. And it allows you to slowly move in and out of the market based on your own risk adjusted or whatever your risk reward goals are.
+
+[00:49] So you can see that there's times of good accumulation phases and selling points. But the point, of course, is moving in and out of the market, right? So taking advantage of these local peaks and then buying back in if the risk goes back down, okay? So if you take the color out of it and just plot it, plot the risk on the secondary y-axis, you can see that there were three major times during the last market cycle.
+
+[01:17] or the last bull run, I should say, where the risk went to above 0.9, and these three times. It might not look like much. You might think that this was just a blip on this major market, this major bull run here.
+
+[01:32] But this lasted years, right? I mean, we hit $1,000 or so and then came back down significantly and didn't recover to $1,000 and above it for several more years. So the general idea, right, would be to have taken advantage of this. And then when the risk comes back down to a level that you're okay buying at, then you can move back into the market. Now, one of the things with buying at a 0.5 risk level is that it allows you to, you know,
+
+[01:57] When the risk is low, right? When the risk is in this regime over here and this regime over here, you're buying. The downside is that if you had sold up here when it went to like 0.9 risk and you sold everything, it would not have allowed you to have purchased back in when it came back down and corrected. So you can make an argument, of course, for potentially buying gold up to a 0.6 risk level. And remember the...
+
+[02:21] It varies depending on asset classes because the stock market, I buy up to a 0.75 risk level. So with gold, you could certainly make an argument that buying up to a 0.6 risk level is merited because you want to be able to take advantage of pullbacks.
+
+[02:38] in bull markets if you want to be very aggressive you could buy up to the 0.7 risk level but for me this would be too aggressive again this is not financial advice this is just looking at the math and seeing you know where does the where does the risk go um where would be a good point to take advantage of it if it dips to that level and i would say the 0.6 risk level looks like a pretty attractive level to to buy especially especially if we're if we're seeing dips in the bull market the downside of course is if you're buying up to a higher risk level
+
+[03:06] then when a bear market does hit, maybe you're buying at a slightly higher point than you would want to. So obviously, ideally, you would only buy it at, say, low risk levels, but then it might not give you the opportunity to buy back in if there's a correction in a bull market. So I think ideally speaking, you're buying most of your gold in these low risk levels, but practically speaking,
+
+[03:30] you know, during these corrections of a bull market, it can present a timely opportunity to buy back into gold if you sold all of it at a local top. So in the same manner, if you are selling it, you could sell it at various risk levels. Maybe it's starting at 0.7, 0.8, 0.9. But selling it, I do it based on a linear schedule. So Y, 2Y, 3Y, meaning you add it up, you get 6Y. So this would be 1.6.
+
+[03:56] one-third and one-half of your position, which would total 6-6. And this helps you, you know, if you end up selling it all, then it comes back down, you start to buy some, right? You sell it all, it comes back down, you buy some. You just rinse and repeat, right? Rinse and repeat, that's the general idea. And again, it's not perfect, right? I mean, there's nothing perfect about it. I mean, it all depends on what your risk reward goals are. I mean, you could wait until 0.9 risk.
+
+[04:22] to start selling if you wanted to. But this is the general idea. Remember, if you guys want access to the risk metric, you can find it at intothecryptoverse.com. That's where I provide the numerical risk value. So it's a premium list, so you have to sign up for it, but you can check that out. And then here, I'm just showing the price of gold versus the risk level. Okay, so just a nice aesthetic view of this chart. You can see it goes from zero to one.
+
+[04:51] And we have extended periods of time right in this upper risk regime and also long periods in the lower risk regime. So this is ideally where you want to be picking up a lot of it. Also recognizing that dips down could present key buying opportunities in the intermediate stage. So this I've shown before on the channel, this is a logarithmic regression fit of fair value, quote unquote, to gold and recognizing that this would be a tolerance ban.
+
+[05:19] And if you look at it, you can see there are some similarities right between this first peak here and then a major peak and then a first peak here. And then maybe we're going to go on a major peak up to a few thousand dollars, maybe three, four or five thousand dollars or so. But at the end of the day, you know, gold is, I think, slightly overvalued. OK, according to this, it doesn't mean it can't continue to go up. And in fact, if this pattern repeats, it would continue to go up. Given the current economic climate, that seems like there's a good reason for it to go up.
+
+[05:48] So I am long-term bullish on gold over the next decade. I think gold will actually perform quite well over the next 10 years or so. So I do own gold. Again, this is not financial advice, but I do think there's a good chance that gold will perform fairly well over the next 10 years, just based on...
+
+[06:08] you know the historical long period of time we spent at these low risk regimes and then watching what is what has transpired after it in the past so um if you if you divide the price of gold by the fair value regression band you can see that we have these phases of undervaluation and then overvaluation so according to this we're only slightly overvalued with 100 being a fair value so with this in mind we're only slightly overvalued um probably a little bit too high for meta
+
+[06:36] be purchasing gold right now but still in the in the ballpark of you know it's not too far away from an appropriate accumulation level in my mind so that'll wrap it up for the video let me know what you guys think about about gold about precious metals do you guys like it when i cover precious metals
+
+[06:53] Give me your thoughts on precious metals. This is a more data science channel rather than just like your normal traditional technical analysis. So at the very least, please subscribe to the channel, give the video a thumbs up. Also check out the Telegram channel in the description below. And if you want access to the risk stuff, make sure you check out my website, intothecryptiverse.com. That'll wrap it up for this video. I'll see you guys next time. Bye.

@@ -1,0 +1,71 @@
+---
+video_id: ZAS6aaVE1vU
+title: "Bitcoin: Dubious Speculation"
+date: 2021-10-16
+url: https://www.youtube.com/watch?v=ZAS6aaVE1vU
+duration_s: 610
+words: 2190
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:25 Bitcoin"
+  - "04:45 Sustainability"
+  - "08:50 Conclusion"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin dubious speculation if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below remember the prices on the premium list are going up on monday it's a lock in the lower rate if you guys want to do that at intothecryptoverse.com let's go ahead and jump in so we did this video yesterday with ethereum i thought we would follow it up with bitcoin basically we're just looking at
+
+## [00:25] Bitcoin
+
+[00:28] a very simple equation the natural log of the price over the 20-week moving average okay and what we want to do um the 20-week sma so what we want to do is we just want to set that equal to this to this macro downtrend line and when we look at this if i can move this up when we look at this we just you know see that over time bitcoin's extension from the 20-week sma
+
+[00:57] tends to decrease we looked at this back in earlier this year to identify the local tops that occurred but then it always begs the question well where would we be if we went there today now the first thing i should say is that this will not work forever we cannot use this forever at some point it will break the reason being because if you if you look at this where it's equal to zero okay so if we if we take this equal to zero
+
+[01:24] this is where the 20-week SMA and the price are identical, okay? If the log of the price over the 20-week SMA, if X over the 20-week SMA, if they're the same thing, so if the price is the same as the 20-week SMA, you're taking the natural log of one. We know that the natural log of one is zero. Ergo, if it's zero, that means that eventually this downtrend line would go lower than zero, which doesn't make a whole lot of sense in terms of using that forever to speculate on price because at some point,
+
+[01:51] the price that would imply that the price would always be below the 20-week sma and clearly that doesn't make any sense but for now we'll continue to use it until it until it just stops working but i mean again so far it still has worked and we saw it work again earlier this year so at this point i think we could probably say it's a relatively conservative estimate of what things are theoretically possible in the short term and then we can dubiously speculate on a little bit more long term so you can see that it's already been moving up for uh quite quickly
+
+[02:19] In order for us to get back to the top of this downtrend line, we need to go to about 0.7. We also know that the 20-week estimate right now is 43,200. So we just take the natural log of X over 43,200. We set that equal to 0.7. And that'll give us an idea of what could be theoretically possible today in the event that Bitcoin just goes up instantaneously, like within 24 hours. So if that were to happen...
+
+[02:44] then it says the top price in the short term could be approximately $87,000. Now, I personally think the next peak is going to be a lot higher than $87,000. But that's just telling you what it would be if it went there today. If it went there, say, in December, and it went to, say, a valuation of 0.6. Let's see if we can get this. Let's say 0.68.
+
+[03:11] But we'd also have to speculate that the 20-week moving average by that time could be a lot higher. I mean, let's suppose it's $60,000. A 20-week estimate could be $60,000 by that time, for all we know. And if it is, then that could mean that the valuation of Bitcoin could go all the way up to $118,000 and still be within the confines of that bound. Now, if we were to continue to think about that, obviously, we don't really know what the 20-week estimate would be at that point.
+
+[03:36] all right and we can look we can maybe look at what it was doing over here and again we know that from uh you know october or whatever to to to december it went from around the 20-week estimate went from around ten thousand dollars by january it was trading at around eighteen thousand dollars um so it it almost put in a 2x
+
+[03:55] So I guess clearly we could say, well, what if it goes, you know, the 20-week estimate, maybe it'll be closer to $70,000 or something. And in that case, it would put a potential target of $138,000. But I think the question becomes, well, what if it happens later than December? If that happens and the market cycle peak does, in fact, extend into 2022, which I do think is a very likely scenario, then we could be looking at, you know, maybe it coming down to 0.65.
+
+[04:25] on that extension okay but at the same time we could expect the 20-week estimate at that time to be higher because again we'll have longer for it to slowly move up and then you can see that the price would be even higher so generally speaking i do think the time is on our side the longer it takes us to trend up the better obviously right now we're tuning up relatively quickly um and you know i mean if we if we look at at the the rate that we're moving up you know a lot of people say these things just aren't sustainable
+
+## [04:45] Sustainability
+
+[04:55] I mean, they can certainly be sustained longer than you might expect, okay? I mean, look at it. And if we actually were to take a measured move here over, say, this move until September that we had earlier in the year, it's actually a fairly similar move, right? Like, there's actually a lot of similarities.
+
+[05:13] to this move right a move up kind of hesitated here a little bit this one was a pretty big pullback this one we haven't really pulled back that much if we were to continue to emulate it then it could imply us going to 67k by in a week all right in one week we could be a 67k if they continue to emulate it by november 1st we could be over 70k and then if we continue to emulate that move by mid-november we could be a 74k followed by then a pullback
+
+[05:39] back to you know back to the current prices if we were to continue to emulate that you know very very in the same exact manner probably isn't going to happen but I'm just overlaying this to show you that while it might seem like something like this is unsustainable and you know again at some point you're right like we won't be able to maintain this move forever but at the same time we know that these uptrends can last longer than a lot of people think they can and that's where it traps people who are bearish because maybe they're waiting for a pullback and it just simply doesn't happen.
+
+[06:09] For instance, let's talk about if someone were waiting for a pullback over here and it just never happened and then it kept going up and it finally got a pullback and they're probably like, all right, I'll buy it whenever it comes back down to 33K and then it just never does, right? It never comes back to those levels. And then finally you do get a pullback, but it was still higher. The pullback was still higher than this pullback over here. So if someone was still waiting to get back on this price because they said, all right, well, I'm not going to be greedy anymore. I'm just going to buy it here the next time it comes in. It hasn't gone there again.
+
+[06:38] these uptrends can be devastating to people that are that have been bearish in the past because if they say all right well i'm just going to buy the next dip sometimes the dip doesn't really dip that far and and whenever it does take a pretty big dip by the time that dip occurs
+
+[06:53] it could be from a much higher price that the the the lower bound when it finally does find a bottom could still be a lot higher than if you had just bought it back over here on the way up rather than constantly waiting for a dip so you know when we talk about these things and we dubiously speculate on what could happen in the short term we have to remember that uptrends can last longer than people think if we were to try to draw a trend line here and and try to figure out okay well what's you know what is a a potential target
+
+[07:21] um in terms of a of a pullback look i mean you know these these trend lines i feel like at the end of the day are are to some degree made to be broken uh but if we were to go back up to it it could imply going up to the prior all-time high and then having a pullback now my my thinking here is that it doesn't really matter it should not change what you're doing
+
+[07:43] um i you know i still look at this like bitcoin's relatively bullish and even if it were to get rejected here on the first attempt i don't think that that's a double top cycle i just think we might get rejected and then we will come again and try try another pass at it okay that's my thinking here um but even then you know you still have to contend with that with the possibility that what if we just go above it and then we come back down and hold the prior all-time high as support and then continue higher
+
+[08:08] So there's definitely a lot of scenarios you should be considering. And look, I mean, I've said before, you should not be deterministic about anything. But if anything, you're going to be deterministic on it should be that Bitcoin generally turns up with time. So right now, Bitcoin's trading at $61,868. We saw from the extension from the 20-week SMA, we could still go well above $80,000 and still be within the confines of that metric. That would be an instantaneous move, clearly, if it were to go towards the end of the year.
+
+[08:34] uh over the next couple of months and bitcoin could make it over 100k within the next month or two if this if this continues um on and it would still be within the confines of diminished extension from the 20-week estimate again this is something this is not one of those popular things because if you remember earlier this year people were saying things like oh well that's uh you know it's a stupid metric or you shouldn't use that type of stuff like this cycle is going to be different but at the end of the day we still did not make it to an extension from the 20-week
+
+## [08:50] Conclusion
+
+[09:02] that was as high as the last cycle. And that one didn't make it to extensions that were as high as the cycle before that, which did not make it as high as extensions before that. So every single time we come back down, you know, it continues to get lower and lower and lower. So again, I'm not saying we can't go back to those levels because again, eventually this metric, this type of indicator will break just because it would imply things that are not really...
+
+[09:28] physically possible in the sense we can't always just be below the 20-week estimate doesn't really make any sense um but so far it has worked out relatively well and even being a conservative uh even being a conservative estimate it still it still says that bitcoin could go over a hundred thousand dollars within the next few months so thought that you guys might find that interesting we haven't really looked at this so much since back in earlier this year when we identified the prior local top
+
+[09:52] uh but let me know what you guys think of it if you guys like the content remember to subscribe to the channel we do the premium list at intothecryptoverse.com lock in the lower rate you'll get access to weekly reports and videos the telegram alerts channel telegram chat room the risk dashboard trading indicators into the cryptoverse app and more make sure you subscribe click the bell icon to turn on notifications thank you for tuning in and i will see you next time bye

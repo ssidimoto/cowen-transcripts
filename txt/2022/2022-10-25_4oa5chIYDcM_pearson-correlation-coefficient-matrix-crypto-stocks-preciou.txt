@@ -1,0 +1,110 @@
+---
+video_id: 4oa5chIYDcM
+title: "Pearson Correlation Coefficient Matrix: Crypto, Stocks, Precious Metals"
+date: 2022-10-25
+url: https://www.youtube.com/watch?v=4oa5chIYDcM
+duration_s: 1098
+words: 3534
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "08:15 Correlation Matrix"
+  - "15:50 Correlation Function"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about the Pearson correlation coefficient matrix and how we can use this to come up with diversified portfolios. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out IntoTheCryptoverse Premium at IntoTheCryptoverse.com. Now, we're only going to briefly look at the correlation coefficients between
+
+[00:30] a lot of the different cryptocurrencies but then we're going to actually look at a matrix that includes precious metals and equities as well because while we do talk about crypto mostly we also do sometimes go into equities we sometimes talk about precious metals we've even started talking about real estate some recently so things are getting a little bit crazy but what i want to do is is actually talk about diversifying a portfolio and we've you know it's easy to say right it's easy to say well you know have a diversified portfolio
+
+[00:59] But we want to really understand, say, like the math behind it. Why is it generally a good idea to have a diversified portfolio? So the general idea with a correlation coefficient is that it goes from negative one to one. OK, so if the correlation between two assets is just simply one, then it means they are.
+
+[01:24] perfectly correlated, right? Like if one goes up, the other one's going up. If one goes down, the other one's going down. So generally speaking, when you talk about a diversified portfolio, you don't want all of the assets in your portfolio to be highly correlated. Why is that? Well, if they're all highly correlated, then you don't really have a diversified portfolio. For instance, if you have, say, a basket of 10 different altcoins, but their correlation coefficients between
+
+[01:51] each other is say like 0.8 point nine to one then they essentially just move in the same way so if there's any potential downside you're not actually protected in any way because you're likely just going to see that entire portfolio come down whereas if you had some assets in your portfolio that were negatively correlated or not correlated at all then perhaps if if
+
+[02:17] you know you had some things going down perhaps other things would would go up to sort of help offset those those losses so the general idea is that you don't want everything in your portfolio to be highly correlated this is not financial advice this is just me looking at this stuff from a mathematical perspective and trying to show why why this is the case so
+
+[02:38] In the top left, you'll see total market cap. TMC is total market cap. Then you'll see Bitcoin, Ethereum, BNB, XRP, ADA, Solana, and so on and so forth. Okay, it goes all the way down. Now, you'll also notice at the top, it's the same thing, right? Total market cap, Bitcoin, Ethereum. It's the same exact order. But what's important to realize, too, is that there's a diagonal that goes through this that is just simply ones.
+
+[03:05] why is that why are they perfectly correlated when you go down the diagonal well you can clearly see right you're you're seeing the correlation between the total market cap and the total market cap and in this one you're you're looking at the correlation coefficient between bitcoin and bitcoin right so it makes sense that you're just going to get a one because you're you're comparing the price performance to itself so of course of course it's just going to come back as as one what's interesting though
+
+[03:31] is is looking at other correlations so let's say i wanted to find out what is the correlation coefficient and this is on say a a 180 day time frame so over the last 180 days if you wanted to figure out what is the correlation coefficient between bitcoin and ethereum you would just go over to bitcoin and then you would scroll over until you hit eth and you can see that the correlation is 0.89 you could also go over here
+
+[03:57] And then find Bitcoin and then go down until you find ETH and see that's, again, 0.89. So this is how the correlation coefficient matrix works. So Bitcoin and Ethereum are highly correlated, okay? If one is moving up, there's a good chance the other one is moving up. Now, if you think back to the summer when Bitcoin was moving up, Ethereum was moving up quicker. But if you go back even further...
+
+[04:22] and look at at say you know some of the moves that we had earlier this year when bitcoin was going down the ethereum bitcoin valuation was going down quicker at some point and we went all the way below 0.05 but they're still highly correlated because they're still if if bitcoin's moving up there's a good chance ethereum's moving up bitcoin's moving down there's a good chance ethereum's moving down so the whole idea is to have a portfolio it's not it's not like you can't have any assets that are that are
+
+[04:48] highly correlated right i mean i think if you're creating a crypto portfolio bitcoin and ethereum are are the most obvious places to start so i'm not suggesting that you shouldn't have those i'm just suggesting that if you're going to come up with a a large portfolio of various things you don't want everything to be highly correlated okay you may notice actually recently that xrp is is actually coming in at some slightly lower correlation coefficient
+
+[05:14] slightly lower correlation coefficients than some of the other ones there's a couple over here as well uh leo and and matic they are coming in with lower correlation coefficients and the reason this is the case over the last half year or so is because well some
+
+[05:31] have been outperforming, right? Because of what's going on with XRP and the SEC, there's been a lot of idiosyncratic risk associated with just that asset. I mean, we've talked about XRP on the channel before. Some people say, guys, you never talk about XRP. I do talk about it some, but I mean, it's just been hung up in a court case for a long time. And the gains in the last market cycle for XRP were significantly tempered.
+
+[05:56] okay i mean if you go back and look on my channel i i had some videos where i was looking at the potential return on xrp this cycle uh but then the the scc and ripple um you know went to court and and so
+
+[06:10] xrp did not see those outsized gains like a lot of the other altcoins did that's just a fact right i mean it didn't go to a new all-time high whereas a lot of these other coins on here like bitcoin ethereum bnb ate us i mean a lot of these coins went to new all-time highs okay but recently xrp has been doing a little bit better and and that's simply you know it could be because it's it's it's some people are sort of speculating on are we getting closer to the end of this um into this um
+
+[06:38] uh trial or not trial uh court case now ada highly correlated right highly correlated to bitcoin highly correlated to ethereum not as highly correlated to bnb not nearly correlated to xrp you continue to go down you can see it's pretty highly correlated to solana doge polka dot etc
+
+[06:59] And I think using something like this could at least help you try to pick and choose what you might want to pick up for the next cycle. Now, just because something is not correlated to a large degree doesn't necessarily make it a good pick. There are going to be some instances where...
+
+[07:16] Just because something's not correlated doesn't make it a good play, right? Like it might not ever do anything. So you need to keep that in mind. I mean, it needs to be a project that you think has good fundamentals and will actually stand the test of time. I don't think it's a wise decision to just look at a number on a chart like this, a correlation coefficient, and say, all right, well, it's not correlated to this other one. Therefore, I want to go pick something up like that. That's not really how it works, or I don't really think that's how it should work. But I do think looking at these types of things and finding ones that are...
+
+[07:44] correlated versus not correlated and you could also of course look at at various time frames like here's the 30-day time frame of the correlation coefficient matrix here's the 60-day time frame and you can see xrp has not been very correlated to a lot of these recently right recently xrp has been outperforming a lot and the other a lot of these other ones haven't been doing so well over the last couple of months but over the last couple of years right a lot of these coins did outperform and then they've come back down so
+
+## [08:15] Correlation Matrix
+
+[08:13] it's an interesting way to look at the data but we're not going to stop there because what's more interesting to me is actually looking at say the 365 day correlation time frame but for crypto equities and precious metals and also the us dollar currency index what stands out immediately is the dollar row right
+
+[08:36] it's negatively correlated to these risk assets that we're looking at, ranging from total market cap, Bitcoin, Ethereum, Apple, Amazon, Netflix, Alphabet, Meta, gold, silver, platinum, palladium, nickel, and copper. What's interesting is that the correlation coefficient for the dollar compared to these risk assets over here, it's very negatively correlated, right? But compared to some of the precious metals,
+
+[09:03] it's not as severe, right? Like it's not nearly as severe with some of the precious metals as it is for the risk assets of cryptocurrencies and equities. Now that makes a lot of sense because a lot of times, you know, precious metals are not considered risk on assets. So when we're in a risk off phase, it's more likely that you would expect precious metals to hold up better than a lot of the risk assets. Now, the spare market, frankly, I mean, precious metals haven't been doing that well either, but they have been
+
+[09:32] doing better than a lot of the risk assets now they have lost value this year a lot of them have lost value this year but a lot of altcoins have lost 90 of their value this year so
+
+[09:42] again these are ways that you can look at at potentially diversifying your portfolio by picking picking up various things from time to time when you want a dollar cost average into something but not just always putting your money into one asset because what happens if you pick the one asset that doesn't do well what happens if you throw all your money into an altcoin that doesn't take off ever you don't want to be the schmuck that was around crypto
+
+[10:05] at a fairly early phase in its overall adoption, but you didn't make any money on it because you picked the one altcoin or one of the, you know, one of the many altcoins, right, that did not stand the test of time. Therefore, it's often good to, say, get a small basket of cryptocurrencies. But you can also see that, say, the correlation between Bitcoin and Apple is only 0.44. So there is some correlation there, but it's not, you know, very highly correlated.
+
+[10:33] But they are risk assets. You would generally expect them to move in similar ways. But it's not as highly correlated to, say, like Bitcoin and Ethereum or something like that. And over the last 365 days, Bitcoin's correlation coefficient with Ethereum is 0.98. And with the total market cap, it's all the way up at 0.99. So, I mean, again, Bitcoin makes up a lot of the total market cap. So that's something you should consider. I mean, the total market cap, Bitcoin is a component of it.
+
+[11:03] so you know that of course does have some effect but this is an important thing i i think to look at to try to better understand you know why is it good to have a diversified portfolio you know last year or the very very beginning of this year i've started saying cash is king and i've been reiterating that throughout the year i've been fairly pessimistic on the altcoin market as a whole in 2022 i hope to change my tune uh you know in the next few months but
+
+[11:28] Cash is king in 2022. And we know a lot of these risk assets have just been stuck in a structural bear market, cryptocurrencies and equities. Cash is over the last year is very negatively correlated to these risk assets. And we know these risk assets have been going down. Cash has been doing pretty well, right? The dollar has been doing pretty well, specifically the US dollar has been doing incredibly well.
+
+[11:55] and has, I think, been the winner this year, okay? I mean, even the precious metals have taken a hit. I do think, honestly, that when the dollar stops its rally, I think precious metals will, you know, potentially show some relief back up to the upside.
+
+[12:10] And we might have to wait a little bit longer for risk assets to really gain the much needed momentum that will send them into a sustained bull market. While we're going to have counter trend rallies, we're going to have bear market rallies in a bear market, but it doesn't necessarily mean they're immediately going to go put in new all time highs. But if you look at, say, like the correlation coefficient between Bitcoin and gold, it's actually at 0.5. Bitcoin and silver, 0.79. Bitcoin and platinum.
+
+[12:35] .69 bitcoin and palladium .04 and nickel .01 the correlation between say ethereum and gold .43 ethereum and palladium negative .01 so the reason why some level of diversification can be useful is so that if if you wake up one morning
+
+[12:58] and 100% of your net worth is in crypto and crypto drops 50%, you don't want your entire net worth to drop 50%. If you had some of it in something else that wasn't as volatile as crypto, then you know that at least if you have the risk associated with crypto, if something goes wrong over there in the short term, at least your whole net worth, is it coming down?
+
+[13:22] uh by by the same amount and that's why i think some some level of diversification is good i think you can also get over diversified i think that's something you have to be concerned with as well because if you put like all your money if you if you divvy it up into really really small chunks and put it into just like a thousand different assets or something then um yeah you know i mean of course you can do that
+
+[13:45] Right. Of course, you can do that. But I mean, at that point, especially if you're buying a thousand stocks, you might as well just buy like an index fund more than likely. But I think one of the main issues with it is that like even if one of the things you bought does take off.
+
+[13:58] You know, you probably had a relatively small amount in it in the first place, so it's not really going to make a huge difference. And maybe you saw one asset go up 10x, but perhaps you put money into nine other assets that just went to zero. So I do think you should be careful where you put your money. I think people should treat it with respect and not just throw it at whatever scam comes their way that day or whatever is shilled on Reddit or something like that. I think people should be more careful with it and continue to protect their capital this year. And hopefully we'll see.
+
+[14:28] you know, better years ahead where we can go back into the creating wealth mode. But protecting wealth has been the name of the game in 2022. The one-year correlation coefficient of the dollar with basically everything else really shows that. If you want me to just quickly shift this to another timeframe, this is what it looks like on the 30-day. I mean, even on the 30-day, you can see the dollar is negatively correlated with a lot of these assets, okay? If you look at it on, say, like the 180-day,
+
+[14:58] You're more or less still looking at similar types of things. And Bitcoin over the last half year is only correlated with Apple. Its correlation coefficient is only 0.12. And I mean, Apple has fallen some, but it hasn't fallen nearly as much as Bitcoin has. And the Ethereum correlation with Apple is a bit higher, 0.45. Ethereum correlation coefficient with, say, Netflix is negative 0.11. Netflix actually absolutely got hammered.
+
+[15:27] for for a good part of this year so there's not really not really any surprise there and ethereum over the last half year has been doing relatively okay i mean it had a major bottom uh in june of course time will tell if that's actually the market cycle bottom or not but since then it's been holding up somewhat okay and netflix uh sort of kicked the bucket for a while i think recently it's back up a little bit but over the last 180 days hasn't been doing that well and then of course the other thing i wanted to show you guys is that you can actually look at
+
+## [15:50] Correlation Function
+
+[15:55] say the like the correlation coefficient as a function of time so if you wanted to look at the 365 day running correlation time frame correlation coefficient between bitcoin and eth i mean you can see that for the most part it it does have a fairly high correlation coefficient it doesn't tip down sometimes but for the most part they are you know highly correlated and you can look at at this against something else like maybe we'll look at it against bitcoin and apple and look at the 365 day correlation coefficient and it ebbs and flows
+
+[16:22] Right. It ebbs and flows. Sometimes Bitcoin's doing better. Sometimes Apple's doing better. But see, stuff like this, I think, could help, you know, could help people try to figure out how could they get diversified. Right. Like, yeah, there's going to be phases where it's correlated, but there's also going to be phases where these things might not be correlated as much. And therefore, having both assets in your portfolio could be, you know, could be valuable. And I'm not saying, you know, people should go out right now and buy all these risk assets, especially because, you know, it still seems like we're in a bear market.
+
+[16:50] But generally speaking, those that stick around and if you have a DCA plan or whatever it might be, if you just slowly get positions over the next one to two years, then I think there's a good chance over longer timeframes than that, that it'll work out very much in your favor. In the short term, really, who knows what's going to happen.
+
+[17:11] still in a bear market until proven otherwise um so you have to be careful it was hopefully this was helpful you know these videos are not they're certainly not flashy i know they're not going to get a lot of views but in in the bear market it's really it's it's really the time to um you know to really understand uh a lot of the data and and and you try to figure out how you how you fix you how you can position your portfolio to have
+
+[17:36] you know a really good chance of success in in future bull markets this is the time to learn about that stuff right because in the bull market no one cares i mean in the bull market you know everyone just goes back to the up only memes and and you can kind of forget all the all the good habits that you develop in the bear market right you you develop good habits in the bear market and then a lot of people forget about them in the bull market uh just something to consider but anyways i think we'll wrap it up there thank you guys for tuning in if you guys want access to this and we have tons of other charts
+
+[18:02] As you can see, not only for crypto, but for equities and other things as well. Make sure you check out Into the Cryptoverse Premium at intothecryptoverse.com. And we'll wrap it up there. Thank you guys for tuning in. Subscribe. If you're not subscribed, give the video a thumbs up. I'll see you guys next time. Bye.

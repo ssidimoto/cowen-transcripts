@@ -1,0 +1,28 @@
+---
+video_id: aVbCLFxP38g
+title: "Bitcoin On-Chain Analysis: Transaction Fees"
+date: 2022-07-26
+url: https://www.youtube.com/watch?v=aVbCLFxP38g
+duration_s: 196
+words: 700
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and we're going to be putting back on our on-chain analysis hat and looking at the total transaction fees if you guys like the content make sure you subscribe to the channel give the video a thumbs up and check out into the cryptoverse premium at into the cryptoverse
+
+[00:18] dot com let's go ahead and jump in so occasionally we like to put on our on-chain analysis hat and look into things that we can find with bitcoin on chain one of those things are the total transaction fees for bitcoin what's interesting is they give a really great signal you can look at this on a logarithmic scale of course but on a linear scale you can quickly see how it does generally identify major tops and this is one of those metrics that yet again shows that 64k peak was a lot more important than the one that came later on at 69k and that
+
+[00:47] where the actual mania phase occurred in fact when we hit 69k the transaction fees were much closer to say bear market activity than what you would expect to see
+
+[00:57] in a bull market now one of the things we can also do with this is to drown out some of the noise and perhaps say add moving averages to the total transaction fees to maybe even provide uh potentially a somewhat lagging indicator but a little bit more clarity on this indicator and you can see that in bear markets we tend to you know to come back down to some background level for the total transaction fees as most of the tourists are in fact gone over the macro scale when you look at this on a logarithmic scale you can see that it generally has been increasing for the most part
+
+[01:26] But really, since about 2017, it's been more or less range-bound rather than continuing to go too much higher. We did see it, though, this cycle. If you look at it this cycle, the total transaction fees.
+
+[01:40] If we just look at it plain, you can see we did not actually even peak at the same level we actually went to all the way back in 2017. Of course, some parts of this are going to be because of upgrades to the network and that kind of stuff. But regardless, it does show a fairly concise signal when trying to look at many of phases in bull markets. And for me, this is one of the reasons.
+
+[02:05] uh why i was i i wasn't i wasn't super optimistic about about this period over here what's interesting when we went to 69k we were already looking at bear market activity with the total transaction fees and this is probably going to be something useful that we can look at in the future as we continue to navigate crypto we can also look at it denominated in bitcoin rather than us dollars with us dollars of course it's going to be very you know highly correlated because we're plotting this um uh if you if you just sort of multiply it by the by the by the price of course it's gonna
+
+[02:34] to take up a lot more it's going to go much higher if you just denominate it by bitcoin it's actually you know it's actually a decent amount lower than it was back in um back over here but what i find interesting again is that that bear market activity really started back in
+
+[02:52] like you know august of 2021 and it's more or less just been bear market activity ever since you can see that in prior bear markets we came down to this bear market activity for um you know potentially a year to a year and a half before ultimately going back up and that's where we you know we've currently been uh since august of 2021 if you guys like the content make sure you subscribe to the channel give the video a thumbs up check out into the cryptoverse premium i'll see you guys next time bye

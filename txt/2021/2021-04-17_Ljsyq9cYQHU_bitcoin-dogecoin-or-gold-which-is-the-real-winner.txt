@@ -1,0 +1,76 @@
+---
+video_id: Ljsyq9cYQHU
+title: "Bitcoin, Dogecoin, or Gold? Which is the REAL Winner?"
+date: 2021-04-17
+url: https://www.youtube.com/watch?v=Ljsyq9cYQHU
+duration_s: 589
+words: 1584
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to crypto"
+  - "00:18 Analyzing Peter Schiff's claim"
+  - "01:25 Data-centric performance check"
+  - "02:13 Normalization and long-term view"
+  - "04:33 Portfolio theory analysis"
+  - "06:03 Comparing to gold performance"
+  - "08:09 Final verdict on assets"
+---
+
+## [00:00] Introduction to crypto
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today we're going to talk about Bitcoin, Dogecoin, and gold and discuss the real winner. If you guys like the content, please subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel, which you can find a link to in the description below. Let's go ahead and jump in. So why are we discussing these three? Well, Bitcoin is basically the blue chip of cryptocurrency. It was the first one, and it has stood the test of time.
+
+## [00:18] Analyzing Peter Schiff's claim
+
+[00:30] Dogecoin because it's gone on an amazing rally recently. It's all over the news. And also because it has outperformed Bitcoin recently. And gold primarily because of this tweet by Peter Schiff about a day ago.
+
+[00:50] So far in 2021, he says Bitcoin has lost 97% of its value versus Dogecoin. The market has spoken. Dogecoin is eating Bitcoin. All the Bitcoin pumpers who claim Bitcoin is better than gold because its price has risen more than gold must not concede that Dogecoin is better than Bitcoin. So if you're not familiar with Peter Schiff, he's a huge gold bull, okay? And he's often poked fun at Bitcoin over the years. So let's break this down in a fair way.
+
+## [01:25] Data-centric performance check
+
+[01:18] okay we're not just gonna make random tweets and not back it up with the data remember this is a data centric channel so what we're gonna do we're gonna back it up with the data first of all we'll look exactly at what he is saying okay and show that he's actually right i mean dogecoin has recently been outperforming bitcoin if you measure it from the beginning of 2021 as measured from the beginning of 2021 dogecoin has gone gone on a ridiculous rally and bitcoin has been seeing
+
+[01:47] more methodical moves up okay uh and not in not anywhere close to what dogecoin is experiencing again you also have to remember that the market capitalization does play a role in in the amount of amount of volume it takes to move one of these coins however going back to tweets like this when you argue very specific time frames what does that mean you're doing well
+
+## [02:13] Normalization and long-term view
+
+[02:11] We have to talk about what is cherry picking? What does it mean to cherry pick data? I see this in finance all the time. You know, someone will pick a very specific time frame to say their crypto or their stock, whatever it is, has outperformed another one. Therefore, it must be better. So let's actually look at the data past or before 2021.
+
+[02:34] if you normalize the roi of dogecoin from inception you can see it's been around over 2500 days and it's going up almost a thousand x from the bottom for from inception i should say not the bottom because once it launched it actually bled a ways uh before actually going back up but up going on almost a thousand x from the bottom
+
+[02:57] Or from that from that from inception if you put Bitcoin on the same chart, what do you notice? Yes, Dogecoin has outperformed Bitcoin recently But if you normalize it to where Bitcoin started Dogecoin isn't even close to where Bitcoin is
+
+[03:14] Dogecoin isn't even at a modest 1000x, whereas at this point in Bitcoin's lifecycle, it was more than two orders of magnitude above where Dogecoin currently is today. In fact, comically, the current phase in Dogecoin's lifecycle now actually happens to coincide with the 2017 peak for Bitcoin in terms of days after inception. Okay, that is one thing.
+
+[03:43] It's the data. That's what the data says. If you want to be fair, you have to go back and look to see, okay, how have the assets performed? Yes, Dogecoin has done relatively well. But if you normalize them from when they launch, Bitcoin is up a modest 10 to the 6. 10 to the 6. And by the way, this is a logarithmic scale in case you didn't notice. This is 100, 1,000, 10,000, 100,000.
+
+[04:11] a million bitcoin is approaching 1 million x from inception dogecoin is approaching 10 to the three okay and you could you could more so compare it to to where bitcoin was at the time which was still more than two out of two orders of magnitude higher than where dogecoin is okay now if you look at modern portfolio theory which i'm sure peter schiff is is familiar with
+
+## [04:33] Portfolio theory analysis
+
+[04:41] and you and you look at bitcoin ethereum and dogecoin and we calculate out our sharp ratio based on historical returns using that as our expected returns are there are some assumptions there of course and historical volatility you see that the the portfolio this is a hundred thousand simulations we also just solved it with quadratic programming if you if you solve for the portfolio which maximizes your sharp ratio or your risk adjusted returns you get 65.6 bitcoin 25.4 ethereum
+
+[05:10] and surprising to me nine percent doge okay and the reason is because of these major moves that it occasionally does okay so what do you also notice while the expected return annually for the portfolio that maximizes your risk adjusted returns has 66 almost 66 bitcoin and your expected annual return would be a hundred over a hundred percent plus or minus
+
+[05:38] 65%, meaning to within one standard deviation or 68%, your expected return is maybe 101% plus or minus 65. So let's just say 100%, maybe between 35% up to 165% to within one standard deviation. That's just because Bitcoin is super volatile. Yes, there's going to be some years that are down, but most years are up. Okay, so what can we look at from here? Well, what about gold?
+
+## [06:03] Comparing to gold performance
+
+[06:08] If you run the same type of analysis for gold, silver, platinum, and palladium, you get a portfolio that for maximizing your risk-adjusted returns, you would get a decent amount of gold in that. I think it was over 60%. But your expected return might only be 6%. I got to say, people who hold Bitcoin don't get out of bed for 6% APY. They don't get out of bed for that, okay? So when we go back and look,
+
+[06:36] at a normalized chart for bitcoin and dogecoin yes dogecoin is doing incredibly well recently we're not we're not disputing that what we're saying is yeah it's doing well but if you normalize it to where bitcoin was at this same point in its life cycle it was more than two orders of magnitude higher okay so the real question is what if you put gold on here and you normalize gold well
+
+[07:05] I didn't spend a whole lot of time, admittedly, looking for gold data sets that go back hundreds of years. I quickly found one that went back several decades. You can see we're looking at over 13,000 days out from inception. If I spent more time, I could probably find data for gold going back even further. But looking back, say, 50 years or whatever that ends up coming out to be, what do you notice when you normalize the ROI of gold?
+
+[07:35] you know, it's doing okay, right? I mean, 10, 20, 30, 40, maybe 50x or so, if you go back several decades, Dogecoin's way up here. At the same point, and it's, as in the same point, only normalize it like this, gold was hardly doing anything at the time. Dogecoin is absolutely taking off. So, the question does not become, is Dogecoin better than Bitcoin?
+
+## [08:09] Final verdict on assets
+
+[08:05] The question becomes, is Dogecoin better than gold? Now, again, I'm sure that anyone who's super into gold, they're going to say, hey, you should go back even further because we know gold's been around forever, basically. I can assure you that even if we went back another hundred years, it's not going to make up for the several orders of magnitude you would have to go to to get to the same ROI of Bitcoin. It's just not going to do it.
+
+[08:34] So let's just go ahead and dispel that myth right now. Okay, so when we bring it full circle and we go back and look at the tweet where he says that Dogecoin is better than Bitcoin because a lot of times Bitcoiners will say, hey, what's so great about gold? Bitcoin continues to put in consistent returns. It stands the test of time. It is a better store of value than gold. And look at the price history, right? The market has spoken. So Peter is saying, hey, well, if this is the way it is, then Dogecoin is better than Bitcoin.
+
+[09:03] What he's doing, in my opinion, is he's looking at too short of a time frame for it to make any sense and sort of looking at the grand scheme of what's going on with Bitcoin, Dogecoin, and gold. And so to say that Dogecoin is better than gold or Dogecoin is better than Bitcoin by only looking at a few months of data is not doing anything justice. So again, I say to you, the question is not whether Dogecoin is better than Bitcoin.
+
+[09:30] it's the fact that actually measured this way that he spoke about it's that a meme coin an altcoin that basically has no utility is better than gold thank you guys for tuning in subscribe to the channel and i'll see you next time bye

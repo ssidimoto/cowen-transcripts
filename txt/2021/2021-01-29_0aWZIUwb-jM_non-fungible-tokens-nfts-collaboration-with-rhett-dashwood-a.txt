@@ -1,0 +1,274 @@
+---
+video_id: 0aWZIUwb-jM
+title: "Non-Fungible Tokens (NFTs): Collaboration with Rhett Dashwood (aka Mankind)"
+date: 2021-01-29
+url: https://www.youtube.com/watch?v=0aWZIUwb-jM
+duration_s: 3039
+words: 7979
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:53 What is NFT"
+  - "02:35 What are NFTs"
+  - "04:19 How do NFTs work"
+  - "07:11 Why NFTs"
+  - "09:50 Super Rare"
+  - "10:56 Target Audience"
+  - "15:40 The Crossover"
+  - "19:04 The Crypto Native Crowd"
+  - "22:58 Crypto Art"
+  - "26:25 Selling NFTs"
+  - "31:58 Other areas of NFTs"
+  - "34:26 My NFTs"
+  - "39:54 Value of NFTs"
+  - "44:02 Where to start"
+---
+
+## [00:00] Intro
+
+[00:01] Hey everyone, and thanks for jumping back into the Cryptoverse. Today we're going to do a collaboration with Rhett Dashwood. He is actually the creator of the Into the Cryptoverse logo, and he also has his own YouTube channel. The content of our collaboration today are NFTs or non-fungible tokens. Rhett, it's an honor to have you on the show. Pleasure. Glad to be here.
+
+[00:28] We've talked some on the channel a little bit about NFTs, but I thought it would be useful to the audience to have someone who's really involved in this community and can help us all understand what they are, why they're valuable, and where we think NFTs are going as the crypto market cycle continues on.
+
+## [00:53] What is NFT
+
+[00:53] Oh, yeah, for sure. I've been doing a fair bit of content on NFTs and crypto art lately. So I've got some, I'll bring up a video just so we've got a graphic around what I'm going to talk about. But just NFTs in general, I'm just going to give it like a high level basic term of what it is and what it stands for. So it's a non-fungible token is what NFT stands for.
+
+[01:24] i've got this grid here and i split it up so fungible your audience might already be aware but it's something that's able to be exchanged or substituted and hold the same value so it's it's interchangeable like the dollar i've got up here casino chips uh bitcoin ethereum frequent flyer loyalty points um and so obviously non-fungible uh means it's an asset that that can't be substituted something that's a bit more has unique
+
+[01:53] attributes it's something different but in the same asset class so like a painting or a theater ticket a house a video game skin a trademark or in 2017 some people might be familiar with crypto kitties which was probably one of the first real use cases to take off on the ethereum blockchain in 2017. So I've got the other split of
+
+## [02:35] What are NFTs
+
+[02:23] the graphic as well. So what have I got? So you've got physical assets and then you've got digital assets. And so obviously we know what the physical assets are, but then we're getting used to these digital assets that are intangible. So we're sort of trying to wrap our head around how we can have ownership over something that is non-fungible.
+
+[02:56] in a digital world as whereas in the physical world we're a lot more used to it and so and obviously your audience will be familiar with what a token is so i won't go into explaining what that is but it's it's usually at the moment ethereum and it's a token on the ethereum blockchain and it's usually
+
+[03:16] but not limited to an ERC-721 token as opposed to ERC-20 tokens that are other interchangeable coins on the Ethereum blockchain. So this is basically something that they can just hold in their wallet, right? Correct, yeah. So just like any compatible Ethereum ERC-20 token,
+
+[03:45] You can swap for an NFT token and you hold it in your wallet just the same as any other Ethereum token. So what would you say the value of that is? So I'm looking at to start off with say like the physical non-fungible tokens. For instance, a house. Is the idea that you could prove ownership of property on the blockchain?
+
+## [04:19] How do NFTs work
+
+[04:15] using you know using one of these tokens is that the general idea yeah yeah so um yeah of course we're used to it you know something physical it's easy to sort of say i own this and this is mine but the equivalent nft is is literally the digital equivalent of ownership so it's a it's like a digital certificate of authenticity that you own something so the token is um held on the blockchain
+
+[04:45] And the token contains meta tags that link to a digital file. And that digital file can be anything. But, you know, my passion is crypto art, but it can be a game asset. It can be any type of digital file you can imagine that often at the moment with crypto art, you are saving it to a decentralized server.
+
+[05:13] to hold it, so it's a bit more permanent. But it's not always on-chain, but the token itself is, of course, always on-chain, and that is what is holding the value, what that is the proof that the token is owned by you and that the tags associated with it is the digital file which is associated with you, and that is how it proves ownership of what you have. And we've never had that before.
+
+[05:43] In the whole of digital time that it has existed since the internet started, we've sort of taken it for granted that digital files are infinitely copyable and easily commoditized. You can copy, paste, download, send email, and one digital file or a JPEG or whatever is indistinguishable from another. And so there is no sort of inherent ownership value at all in any of that stuff.
+
+[06:13] until now. So that's why this is a real game changer, because with the blockchain and with tying this into digital files, it is really a real way now to prove ownership of a digital asset that you own. So this is a question I'm sure a lot of people have, and I think it's kind of a natural question that might come up, would be things like digital art.
+
+[06:42] You know, as you said, it can be infinitely copyable, right? If there's something online, you can copy it a million times. I guess if everyone can theoretically copy it and have their own version of it, can you explain why having a token to prove ownership of something, why people should find something like that valuable, I guess?
+
+## [07:11] Why NFTs
+
+[07:11] Sure. So like we mentioned, you know, we're all used to living in the physical world, but more and more nowadays, many of us live online, like we're living in a digital space. Like I'm online talking to you. I've not met you physically. And often sort of 80% of my day is spent in front of a computer, the social.
+
+[07:37] media aspect of it you you connect with people network with them that way so more and more of our life is digital so it just makes sense that the you know the continuation of that is that people desire and want to own things that are digital and live in the digital space um sort of games and other things they've commoditized it they've kept it all gated and in-house so you know if you're playing fortnight or some other game
+
+[08:06] uh you might buy a skin a digital skin or a weapon or something you can't sell that to somebody outside of the game like there's just it just seems weird that like in the future i think it will seem weird that you can um you used to only be able to buy something and it's worthless outside of that small silo that you're you're in digitally so with nfts that opens it right up so imagine like my daughter
+
+[08:36] plays roblox all the time and she's always trying to show me the new decoration of her house that she's made and look at the art on the wall and look at the furniture i've put here and look at my outfit uh you know imagine if all those things that she's designing in there that she could literally sell to someone else on a marketplace and then it opens up a whole new economy of for creators that they can you know buy and sell things that they've made online to other people online and it'd be
+
+[09:05] provably owned by them. So I'm sure a lot of my viewers probably are unaware of this world of cryptocurrency that even exists. It's a completely different sector than most people I think that follow my channel are used to. However, I do know there is some interest in it because I have mentioned it a few times. Could you kind of like show us some of the world that
+
+[09:36] you live in and kind of talk about who's using this stuff, right? Who out there is already using it and maybe we can get a better idea of, you know, kind of the momentum that's driving this movement. Sure. I'll take you through a couple of platforms which I use. So there's one called SuperRare and I'll just scroll through here.
+
+## [09:50] Super Rare
+
+[10:03] So this is an example of some of the current things on SuperRare. This is a curated platform, so it's not open to everyone. You've got to give them a submission. They want to make sure that the quality of the art on the site is of a certain height. This is some data around their market, top collectors, top artists, large collections in total.
+
+[10:29] You can see some of the top artists there are making some decent recent sales there. And who are they selling it to? Are they generally selling it to people who are very much into art? Or are they selling it to investors who are hoping to buy it with the idea that they're going to sell it later on down the line? Who would you say the target audience is for this type of marketplace?
+
+## [10:56] Target Audience
+
+[10:57] Yeah, so I think it's both at the moment. Because it's still a fairly new space, it's still much evolving and people are trying to find the best way forward and they're trying to find what, from the creator's side, what makes sense and what is going to be worthwhile to create and sell. And then from the collector's side, they're trying to figure out what is going to have value in the future or why am I collecting, what am I collecting. So everyone's still asking themselves those.
+
+[11:27] same questions but i can i can tell you from my personal point of view like who is collecting my artwork and i can tell you from examples and stories i can show you soon but some of the collectors that have collected my work are top marketing gurus some vc capital people someone who works for binance has bought my work so it it currently tends to be
+
+[11:55] crypto native people, people who are familiar with, you know, a wallet, Ethereum wallets, the value of crypto that they're not scared by transferring crypto. So they've done that before. So there's a crypto native person, but someone who has maybe also done quite well out of crypto over the years and they've got, you know, plenty to spend in crypto and they're not
+
+[12:25] opposed to speculating on the value of something. And especially, quite often, tech innovations lead the way in innovation. But then quite quickly after, often comes the artist. And when the artist and the technology come together, that's quite often where the rubber hits the road, where it...
+
+[12:51] really is a catalyst for the mainstream to come on board because a lot of the time the creativity, the thinking, the connection to emotion and culture from the artists that they bring into a space is what really starts to connect everyone else to make something go mainstream. So I think everyone who is an early adopter of this stuff sort of understands that and they're trying to foster the space.
+
+[13:19] and the collectors are doing that as well and the the creators they're trying to um you know come on board uh spread the message that this is real this is a real uh movement and it's real digital ownership and you know i've i came on as a creator but i've quite quickly become a collector myself so i i'm looking and i'm using my knowledge of crypto and trading and and whatever to to get ahead as a collector
+
+[13:47] But as a creator, I'm also bringing something to the table. So this is an example of my profile on SuperRare. I haven't made many things, only six, but I've pretty much sold out. Only one left over, I think. Another example is Maker's Place. This is similar to SuperRare. You can get a variety of different...
+
+[14:11] nfts crypto art and it could be anything could be a video could be a gif could be a still image the difference with makers place is they allow credit cards so you're not restricted to being a crypto native so this i i've used this a few times um so i'm here i'm sold out on all of these but someone could use a credit card to buy this so it's good if i'm trying to target uh someone who isn't okay with sort of all crypto
+
+[14:40] stuff um so you would say i mean like you know one of the common discussions in crypto in general is okay well you know what is the use case and and that's one one of those things that everyone wants to know regarding every different project it seems like nfts are are among the you know some of the best use cases that blockchain has the idea that you can prove ownership of things on the blockchain
+
+[15:08] And all things can trace back to that. And I think it's cool, too, because it, you know, it can bring on a community of people that may have otherwise never even cared about cryptocurrency. Do you see that? Like, do you see people coming into the crypto scene that otherwise had no connections to it? But because of this application, this specific utility, they've now entered into the crypto movement? Or is it only people?
+
+## [15:40] The Crossover
+
+[15:36] Or is it, you know, a majority of people that were already in crypto? Yeah, look, this is what I was saying before where it's sort of where the crossover happens. So when in the past I've talked to my friends and family about crypto and it's just been about, you know, this weird speculative type of industry or whatever that they have had no interest. But now when I have told them about.
+
+[16:06] crypto art or nfts and i show them something and say the the technology is used to prove ownership like a digital signature or a you know of this artwork and this is the artwork that you could own and prove that this one of one is yours that's when they're like oh that is a great use of it that i i can see potential now in that or i want that whereas before they go why would i want that coin that
+
+[16:35] does nothing for me. So this is, you know, it's literally, we've had lots of use cases in the past, but this is one that's really starting to take off. Because I think being a digital creative myself, I've seen a lot of people, a lot of really popular digital creators on Instagram have a huge following and have massive exposure, but never really away.
+
+[17:05] to prove ownership or sell their digital artworks apart from maybe printing some off and sending it to their fans, which never really went down well, especially if you're an animator or, you know, there's video involved. How do you really, you know, it's until now. So a lot of those Instagram artists are coming over and they're exchanging their exposure and likes for crypto.
+
+[17:34] And it's like they're being converted and they're getting into crypto through the art side. And then like what happened to me, I become a collector as well because there's plenty of things that, you know, I relate to and I want in my collection and I buy just for the sake, you know, the emotional sake or the desire or whatever. And that's, I think, goes the same for anyone who's a collector of anything. You know, there's so many people that collect all different kinds of things.
+
+[18:02] the data side of things because everything's on chain you can track everything so just like uh coin gecko or coin market cap there's a top artist ranking list where they've they track you know the average sale the highest sale how many artworks are sold and the total exchange revenue sort of value of each artist i mean you can see just from this i mean there's some there is some serious money
+
+[18:28] moving through the space, despite the fact of it being a somewhat relatively recent movement. I mean, you have some of the top artists here pulling in millions of dollars. I mean, and the average sale, it looks like the top, you know, one of the top guy there has an average sale of over $8,000. So there's, I mean, the highest sale, it looks like it's $777,000. So there's definitely interest in this space.
+
+## [19:04] The Crypto Native Crowd
+
+[18:56] um do you see do you see this space continuing to grow uh throughout you know as the market cycle continues oh yeah i can't see how it won't like uh um so many different people are getting into it um and it's just really the beginning for me so let me show you um so you get the the the crypto native crowd now there's this instagram crowd
+
+[19:25] For instance, this one last year, Paris Hilton sold a sketch of hers. So just on an iPad, she sketched her kitty, her cat. And because it's Paris Hilton, of course, sold for 40 ETH at the time. And just, I think recently, just the other day, there's a site called Rarible, which is not a curated site. It's open to anyone. So anyone can join, get an account as long as you have a wallet.
+
+[19:55] Mark Cuban. He joined up just the other day. So this is his profile page here. He's got nothing on sale because he's sold out. This was his first NFT that he put up yesterday. Whether you're into that sort of thing or not, I don't know. How many of these did he sell and how much did he sell them for?
+
+[20:17] So I think you put up nine. So it says up the corner here, I don't know if our heads in the way or not, but one of nine. And because it's all on chain, you can see all the information in the history. So you can see the owner here is 0x underscore B1. And then if I go to the history on the right hand side, I can see the total history. And I can see this person bought this copy here for 30 ETH.
+
+[20:46] I think it originally went on sale for 0.02 ETH it originally sold for one day ago and quickly made its rise. And people are spending, you know, flipping and spending 5 ETH. And this guy ended up buying this one for 30 ETH. And then not only did he buy this one, he bought another one for 35 ETH and then immediately burned it.
+
+[21:14] Wow. So, I don't know what reason, but he just, you know, maybe he wanted to increase the value of what he had by, you know, making it more scarce, or maybe he's just doing it for meme value. So, you have the ability, so you have the ability, like, you know, like an ERC-20 basically to... Exactly, you can burn it. It's a token just like any other token. I mean, this is pretty impressive that it's, you know, this...
+
+[21:41] this part of the crypto world is capturing the attention of people like mark cuban um i i think that and and parry you know and paris helton i mean this is pretty pretty impressive that these people that probably otherwise would not be as interested in crypto though i think mark is is uh somewhat intrigued by it that you know they're they're actually jumping on board with with the idea of nft so obviously there's something there right yeah there's something behind this idea
+
+[22:10] that that people that people see and i mean you know mark was one of the other guy earlier guys um uh in the internet you know and he he had a couple of really good exits uh back in the day early days of the internet so it's really interesting to see these people you know in in this movement um of nfts and i think it's amazing how despite the fact that it seems to be growing so quickly in my world honestly
+
+[22:41] i just you know you don't really hear a whole lot about it but once you once you know where to look you can see how big it is but you know until you get that direction i there's probably a lot of people that have no idea that this world even exists or this you know the sector of crypto is even there yeah i
+
+## [22:58] Crypto Art
+
+[23:00] beat myself up sometimes because I was early into Bitcoin, but I was leaning a little bit more maxi. I was a bit of a maximalist and I just discounted Ethereum from way early on and I missed the whole train of it. And then I was a bit dirty because I missed it. And I was like, I'll still be a maxi. Then I changed. I had a good look at it. I saw this hashtag crypto art coming up. I was into crypto a long time ago. I've been an artist for my whole career.
+
+[23:29] And I was like, this is me. This is for me totally. And I got it from the start. So now that I'm diving in and I'm being somewhat successful in this space myself, I'm trying to spread the message to other people. And my YouTube channel has been about helping and tutorials for creators, but it's quickly been garnering a following for crypto art and lessons. So this is this people guy who was the number one ranking before.
+
+[23:58] His sellout exhibition wasn't that too long ago, but an example of me being both a collector now as well as a creator, when he dropped this announcement, so this was an open edition, so there was no limit on how many they were going to create. It sold for $969.
+
+[24:25] And so I was, and it was open for five minutes. So they created a fair bit of hype around this and call it an art drop. And this is a well-known artist. So Beeple, if I can, I don't know if I can get the tab up. Oh, no. Beeple has been making digital art for 13 years straight every single day. I don't know if I can get this. Yeah.
+
+[24:56] So this is his site, 5,022 days consecutive of making something creative and posting it up online somewhere. So he's been around the traps for a while. He's well known in the digital art world and obviously in people who are in crypto also, I guess, know about him because I was on my phone in the passenger seat of our car.
+
+[25:21] at the right time and i'm like okay i'm gonna get something of his and as the experiment i was like i'm going to buy one to hold and one to sell so i bought this bull run here uh it it in the end minted 271 editions so 200 so 271 people bought it in those five minutes correct yeah for just under a thousand dollars so that's over a quarter of a million dollars right there
+
+[25:50] for that one piece. There's definitely a lot of interest in the space if five minutes can garnish that amount of attention. Obviously, this is coming from an artist who has a pretty large following. But I mean, again, this is one more way that people who were not otherwise in crypto are probably being introduced to it just through, you know, the people that they follow and want to collect their artwork and say that they own some of that artwork and then they can prove that they own.
+
+## [26:25] Selling NFTs
+
+[26:18] some of that artwork on the blockchain so you mentioned you bought one to one to hold so what did you do with the other one oh so the day after um so there was you know you imagine the people who miss out on that sale and there's still more people who want to buy it so the demand is still there so i sold this one the day after or maybe two days after for three times what i bought it for for over a bit over three thousand dollars uh i sold it for um
+
+[26:48] And then that gave me some more dry powder to buy more crypto art. So you bought it on this website, Nifty Gateway, is that right? Where do you sell it? If someone wanted to buy crypto art and they wanted to go down into the rabbit hole of NFTs, and whether it was crypto art or some other application of NFTs,
+
+[27:16] If you buy it with the idea that you're looking at it as like an investment, like maybe buying like a physical piece of artwork or something, where do you go to sell it? So all of these, I can't even go there right now. All of these platforms have a marketplace usually where you can either, on the primary market is where they usually sell and they have an auction or they have limited set number of.
+
+[27:45] uh pieces for a certain price but there's also a marketplace for secondary sales so all these are people who already own it who are trying to sell this particular thing and they put their price on it and you can go along you can check it out and you can buy it so you just you just basically posted the the one of the copies that you bought you posted it here uh yeah that's correct i put a um a price on it that i was willing to part with it for
+
+[28:12] uh someone accepted that price and then the tokens transferred so the platform makes a when on primary sales they make a commission like 15 that's how they make their money and um yeah they facilitate this happening so each platform the super rare makers plays nifty gateway rarible they facilitate their own marketplace for secondary sales uh and it's pretty seamless they've they
+
+[28:40] The reason why it's sort of going so well is because they've had time during the bear market to build out these really nice platforms that work quite well. And then the token just swaps and then it's no longer in my wallet. It's in the other person's wallet. And then I have the Ethereum or whatever, all the cash or whatever the marketplace deals in, in my wallet. And I tell you, if you're...
+
+[29:07] Someone who collects things or has an emotional attachment or sentimental or whatever, you feel that sale after you make it. So like, so here's my, and everything's tracked on the blockchain. So you can, everything's, you know, the contract addresses, the token IDs, you can see the sale amount here and I received this and it shows me the fee breakdown. So I sold it for over $3,000. And then also built into the contract, which is also great.
+
+[29:37] uh because we live in a digital land is a 10 commission kickback to the original creator so on secondary sales they can infinitely earn income on the artwork that they made whenever someone is selling in the future so that even that is something that is another use case on top that which is great for collectors so it's certainly i mean it's certainly a great a great opportunity for you know creators that that
+
+[30:05] especially, I mean, what we're looking at here, like, say, digital art, for them to go to these platforms and, you know, auction off or sell some of their artwork, and then they get the proceeds of that, plus potentially secondary sales in the future. So, I mean, this, you know, this is obviously a great, I mean, it's one of the best applications of cryptocurrency. I think it's really a really interesting look into this world. Yeah.
+
+[30:36] Yeah, for sure. And so, yeah, like I've not got into this to sort of flip creator's work or to become a trader in an art dealer or anything like that. But because it's so easy and impossible now and I'm experimenting, I've been doing quite well as a collector. I've only sold three on this site. But, yeah, for instance, this one here I bought for $650.
+
+[31:04] And the next day I flipped it for 7,500. The next day. It's funny because. Yeah, the next day. In crypto, people talk about, you know, a 10X a lot, right? You know, like, oh, what's the next thing to 10X? And the reason why I think it's important to introduce NFTs is because of things like this. I mean, the market is really expanding itself. I mean, along with the, as crypto is moving.
+
+[31:30] it seems like the non-fungible tokens are continuing to grow. What do you see? Are there areas of NFTs that you think are not being... I mean, obviously, digital art is one. And you mentioned some earlier. Are there some other big ones besides digital art that are really taking off? Or would you say that digital art is kind of in the driver's seat right now? Right now, it's...
+
+## [31:58] Other areas of NFTs
+
+[32:00] It's got a lot of attention because of huge sales that have happened and that will always draw media attention and the crowd to it and also the creators. But it's really good because there's such a variety of different people with different ideas and creative angles and you'll find something in your niche within crypto art that you're into. Even if you're not into art, you'll find maybe there's a...
+
+[32:26] a generative data analysis type of artist or something you'll relate to on a different level than just wanting to trade something. You might find something you want to hold on to. So there's that sentimental, emotional attachment to art, which is different. But there's a lot of other things that I think will take off in the future. Something that hasn't really taken off too much is game assets. There's lots of examples of...
+
+[32:54] NFT, tradable game assets and people building games companies on top of the blockchain, different blockchains even, not always just Ethereum, that have done quite well. So game assets is one, virtual land is another one. And then maybe as we get sort of more digital events or events linked.
+
+[33:18] You can, you know, ticketing type of things or entrance passes as NFTs and then collectibles as well. Digital collectibles for your, you know, one that's been taking off quite recently is NBA Top Shots. A lot of people are into NBA, so you want to own, they're called moments. It's like a short video snippet, the equivalent of a digital trading card.
+
+[33:45] And they've been doing quite well. Packs are just impossible to get. And people have been opening packs and selling them for tens of thousands of dollars as well. This is really interesting. I mean, it seems like this movement or this sector is only going to grow, especially as crypto grows. And especially, too, as people who are holding coins like Ethereum and other coins that have been expanding in value as well. This is probably going to also help encourage
+
+## [34:26] My NFTs
+
+[34:15] encourage these types of movements what um are there you know are there any other other specific things you'd like to show the audience about about nfts and digital artwork um yeah there's probably a couple of others but just in general because i'm a crypto guy i do follow the markets as well so i made this is my first um collection called art drop on nifty gateway that i made last year and so these are some of my creations but
+
+[34:45] When I made my sales, Ethereum was at like $350. So, and I don't cash out, you know, I keep it all in crypto and I, you know, when I buy things, I'm buying it with my ETH as well. So, you know, when I sold these images or whatever, they're worth three times more now in my wallet than they were.
+
+[35:14] when i first made them and the people that have collected my work so the one thing i would like to also mention about nfts that are different to just cryptocurrency is that it's much more illiquid so there's lots of activity happening but of course if for example this one there's only 10 existing in the world if you get demand for it then of course the price can get really heated up really quickly because there's only 10.
+
+[35:44] And maybe one person is selling. So people who have resold my work hasn't sold for less than 100% what they bought it for. You know, I mean, on top, like two times, 2x at least, three, four times sometimes. So no one has made a loss on my artwork. Some people who are just getting into flipping make a small loss. But, yeah, it's more illiquid.
+
+[36:10] um so that's that's a drawback you you can't just go and buy a million of you know one of these nfts even if you want to because there might not be that many made well also too i mean like yeah like if you yeah like you could buy one and you might think the valuation of it will go up you might think that people will want to pay more for it but there's always that risk that they don't yeah if you're just speculating and you don't know
+
+[36:36] why you're buying it, then the risk is always there for sure. I've got a knowledge of art and a background and I know the artists and I know why they're going to be worth more. I understand why something is undervalued. And so I can easily say, yes, I'm going to spend a thousand on that. That's going to be worth, you know, X amount in the future. I know that bull run that I bought off Beeple, if I can get it back here. It's funny because there's some similarities between like, you know, picking out
+
+[37:06] like altcoins and whatnot you know like for sure like picking out the good ones and you know separating you know or finding figuring out which ones are going to rise to be the cream of the crop you know yeah for sure and so when i bought this i was you know speculating i like the artist i wanted the work but it's a speculation and i wasn't to know that the next day because he had a list of auction one-of-one items that coming up i wasn't to know that the next day
+
+[37:32] his one of ones would start selling for $75,000, $70,000, $90,000, $100,000, $100,000, like every single one was over $100,000 from that point onwards. And then when the last one sold for $777,000, you know, that's when I knew, you know, what I just bought the day before was going to skyrocket in value in the short term. But even in the long term, it's a moment in time.
+
+[38:02] that will be sort of historic now and it's the record sale for quite a while so it's like a history making sale and who wouldn't want to be part of that like you know i i definitely want to be part of that history for crypto and art and have something in my collection to say i was there this is what i have this is what i own and and know that you know
+
+[38:26] I'm not selling it, but maybe in the future, it's my holiday house that, you know, I sell it for and I can, you know, get a car or something, you know. Well, one of the things we talk about a lot in crypto, you know, as you're aware, is trying to identify bubbles and, you know, like everyone would like to time the top. Do you feel like there could be elements of manic bubbles that exist within this world too? Like, for instance, someone willing to pay $777,000 for a piece of,
+
+[38:57] of this digital art do you feel like in the same way that in cryptocurrency in general we can see assets you know balloon up in value and then come back down to earth but then eventually they kind of go back up as long as the market keeps maturing and growing do you see elements of that potentially with with digital art and nfts yeah for sure for sure like in any free market that's going to happen uh and because
+
+[39:22] This is linked to crypto market. It will happen eventually. I don't think we're there yet. I think we're still in sort of the infancy and the building and the growing phase. But it will definitely come sooner or later. Do you think it's tied to, say, a Bitcoin bull market in general? If Bitcoin were in a bear market right now, would you anticipate pieces of art not selling for quite as much?
+
+## [39:54] Value of NFTs
+
+[39:50] Or would you say there's not enough data to really know for sure? Yeah, I would say that to know for sure. But I don't think these artworks devalue when the cryptocurrency devalues, if you know what I'm saying. Because they're its own entity, its own token, but its value is not just in the...
+
+[40:19] the fungibility and the tradability of the currency. And because, like I said, these are pretty illiquid, you're looking for collectors, you're looking for someone who values this piece in the future. So it could be worth more. So that's why I think a lot of these collectors who have plenty of Ethereum on hand are speculating that it's going to be worth $100,000 to buy that piece of artwork because in the future...
+
+[40:47] they'll be able to sell it to a gallery who want a historic piece of that and it will be worth millions. Like, for instance, in the art world, graffiti used to be a disgusting type of thing that people did and then it turned into sort of murals and graffiti art and then became established and then Banksy.
+
+[41:08] is now one of the most well-known in the art world. And I literally, when I was living in London, I could have bought one of his canvases, his pieces for $50. Now his stuff regularly sells for tens of millions of dollars. And so that was from an industry which was, you know, thought of as not that cool, like graffiti. Graffiti art is just vandalism to...
+
+[41:33] It being a historic moment in our past that people want to have a part of and a piece of, and it has changed our world significantly. And people who are collectors or have a connection to that, they want a piece of that. And it's like any sort of art movement that's happened. I think this is like one of those art movements. So, for instance, even the Renaissance, you think of Leonardo da Vinci and Michelangelo.
+
+[42:02] When they developed the Mona Lisa or the sculpture of David or whatever, they were developing their techniques with technology. And some of the technology or techniques that they were developing was perspective. And we take it for granted now, but like perspective lines, like lines drawn on an angle that go to a vanishing point with a horizon line to create the illusion of depth.
+
+[42:29] That's a trope. It's an easy thing that I learned in like year one of art school. But that was something that didn't exist before. The idea of realism in art didn't exist before. It was really all stylized. It was related to religion, sort of like that was what the art world was. And then when these guys came along and started doing things that looked real and they were using techniques to get realism happening, that changed the world.
+
+[42:59] People perceive the world differently because of what the movement was. It wasn't just them. It was lots of artists in that time. And I think the same thing is happening with crypto art. It's the artists are coming over. We're finding a way to merge this technology. And where previously with the combination of social media and the internet and crypto and digital art, there's something happening.
+
+[43:28] which I think maybe we'll hear about this as the crypto art movement in 50 years time. And these speculators or collectors or whatever are banking that this is, you know, it may be even bigger than their Ethereum speculation that they made a dollar or whatever that they've got plenty of now. So they're willing to back up their ideas and their use cases and their speculation.
+
+## [44:02] Where to start
+
+[43:56] with making purchases at the moment so that's you know why the big collectors are doing what they're doing so if you know there's going to be a lot of viewers watching that probably are intrigued by this but they don't know where to start right like they where would you to say someone who's completely new to this idea like they've never even heard of nfts before or maybe they've heard them but they don't really know anything about them if someone
+
+[44:23] wanted to just start learning about it not necessarily go buy anything or anything like that but just learn about it where would i mean obviously your youtube channel would be a good spot like could you pull that up for a second um so yeah before before you answer that question i would recommend everyone who's watching if you guys want to learn more about nfts go check out retz
+
+[44:45] YouTube channel. And Rhett is actually, you know, he's got a special place in the Cryptoverse already. We held a competition, as I mentioned earlier, we held a competition a while back to design the Into the Cryptoverse logo. And Rhett actually designed the winning logo. And so when I was wanting to talk about NFTs, I thought, you know, I would reach out to Rhett. And it turns out he has a YouTube channel where he talks a lot about
+
+[45:14] this sector so if you guys are are interested in in nfts i would i would strongly recommend you go over to ret's youtube channel we'll we'll link his youtube channel in the description below and ret if you if you could you know if someone were to go to your channel like what would be a good video or you know what would be some good content to start with to just really start learning about about this space yeah uh this one
+
+[45:41] I had at the start is a good one. What is an NFT? Okay, so we'll link that one too. Yeah, so that's a really good one for total beginners. Yeah, and then I list, traditionally my channel has been for artists and I teach them. I have tutorials on how to do their art better and that, but there's this one here, crypto art income for creatives. So I'm teaching creatives.
+
+[46:11] the different platforms and and how it all works so that's a good one for creatives so it could be really useful for for people who watch my channel that are artists and want to dive into the space themselves like in in terms of creating their own art and how do they then launch that onto the blockchain yeah yeah i talk about all the different platforms uh what they require uh you know there's
+
+[46:38] Some open platforms like OpenSea or Rarible, which are totally open. There's no gatekeepers. But then there's curated places like SuperRare and Makers Place where they want to curate who enters and sells on their platform. And then, yeah, for collectors or interesting stories, there's this one here, this drawing sold for what? That's a recent sale by, what's his name? Justin Roiland.
+
+[47:06] He just literally did like 10-second sketches, and I think he took a photo with his iPhone of his sketches, and then they sold for over $100,000, some of them. It was ridiculous. But he's the creator of Rick and Morty. So if you're a fan of Rick and Morty, it's just like having an original Walt Disney.
+
+[47:27] sketch from someone you know back in from him back in the day if you're a disney fan you know you can see how that would be worth a lot nowadays uh so so they're speculating that this is going to be worth a lot in the future as well uh so yeah there's some big money being spent on um some particular artists and particular pieces but for beginners there's definitely like rareable is a trash and treasure or um car boot sale are saying over here um
+
+[47:56] You can find lots of trash and it's not worth buying, but there is lots of treasure you can find for really cheap prices if you know what you want or know what you're looking for. Just like the altcoin market. Exactly, exactly. There are a lot of similarities, I'm sure. I'm sure a lot of it, you get flooded with a lot of people putting up things that aren't really worth much, but then there's some that...
+
+[48:25] are those hidden gems that they talk about. I think this is a really interesting topic and it's something that I want to dive more into in 2021, especially as the sector grows. I'm sure we'll have you on the channel again in the future to discuss how this movement is growing, especially as the entire cryptocurrency asset class continues to expand.
+
+[48:55] Yeah, totally. It's an interesting space. Yeah, and I'm all about it. I'm all in for this year in NFTs and crypto art. And there's even more than just what we've talked about of other businesses and currencies building on this space. And it's a rabbit hole that I haven't stopped going down quite yet. And there's even more. So I'm sure once you look into it, you'll find there's, I'm not shilling any coins. I'm not saying any coins, but there's
+
+[49:25] uh tokens that are associated like index funds and there's social currencies built on this that are backed by nfts and there's uh you know plenty of of things which are using the asset like the nft the crypto art or the digital assets as a like like value um storers as well as uh you know you traditional cryptocurrency so there's a whole world out there to explore with this
+
+[49:52] Yeah, I'm excited to explore it and talk about it on the channel as I continue to dive into this part of the cryptoverse, so to speak. But anyways, it was great to have you on the show. I hope people were able to learn a lot from this discussion. Rhett, he's very much involved in this space. Again, if you guys want more information on NFTs,
+
+[50:18] On my channel, this is the only video that exists so far, but if you go over to Rhett's channel and subscribe, you'll find more. Also, go ahead and subscribe to this channel as well. Give the video a thumbs up. Rhett, it was a pleasure having you on. I'm sure we'll have you on in the future. With that, we'll wrap it up, and I'll see you guys next time. Bye.

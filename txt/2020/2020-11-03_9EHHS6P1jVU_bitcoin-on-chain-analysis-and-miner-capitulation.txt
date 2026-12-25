@@ -1,0 +1,125 @@
+---
+video_id: 9EHHS6P1jVU
+title: "Bitcoin: On-chain analysis and miner capitulation"
+date: 2020-11-03
+url: https://www.youtube.com/watch?v=9EHHS6P1jVU
+duration_s: 1227
+words: 3861
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:20 Hash rate"
+  - "09:47 Transaction fees"
+  - "11:49 Bitcoin price"
+  - "12:49 Reaccumulation phase"
+  - "17:39 Price analysis"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone and thanks for jumping back into the Cryptoverse. Today we're going to talk about Bitcoin and we're going to be looking at on-chain metrics as well as the price. So if you guys like the content please go ahead and subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel which you can find a link to in the description below.
+
+[00:18] let's go ahead and jump in so we like to talk about on-chain metrics from time to time just to see you know how things are going from a slightly different perspective than just looking at at the price and the price alone so what we're going to do is we're going to systematically go through some of these on-chain metrics so the first thing we're looking at is the hash rate in tera hashes per second versus time
+
+[00:39] One of the things you notice, of course, is that as we continue on every year, it's going to become harder and harder to move up orders of magnitude. And we've seen this already. Back from 2010, we were at around 10 to the minus 5. We moved up to around 10 terahashes per second by 2011. And this was only a year apart. Then by 2015, we had moved up to 10 to the 5.
+
+[01:07] And then by 2020, we're about 10 to the 8 or so. So you can see that in terms of the hash rate, the growth is slowing down. And this, of course, makes sense. Now, if we just put on the halvings, just to give you an idea, you can see that after the first halving, the hash rate went up almost instantly. And this is one of those things that...
+
+## [01:20] Hash rate
+
+[01:31] I get a lot of questions on the channel about the halving and whatnot, especially as it relates to either lengthening cycles or the four-year cycle. If you follow this channel, obviously you know that I lean a lot more in the direction of lengthening cycles rather than the four-year cycle. And part of it is recognizing that each halving, it likely will have less and less of an impact on the price.
+
+[01:57] And one of the things you can look at is you can just simply look at the hash rate in terahashes per second. After the first halving, you can see that there was an almost immediate increase in the hash rate over the next few years. After the next halving in 2016, the hash rate was not, it did not go up quite as quickly as it did back at the first halving. And then after this halving, you can see that it hasn't really changed a whole lot.
+
+[02:27] down a little bit. If you look at the very end, it has dipped down a little bit. Now, if we zoom into this region, one of the interesting things is that the hash rate has actually dropped fairly significantly over the last few weeks or so. So you can see that in October, it reached all the way up to 1.6 times 10 to the eighth terahashes per second, but it's actually dropped down to one times 10 to the eighth terahashes per second.
+
+[02:57] in a relatively short period of time. There's been two other times recently where we've had drops this significant or on this level. One was back in March of 2020. And then the other one was was in the summer. And if you overlay the price of Bitcoin on the secondary y axis and put it on a linear scale, you can see that this hash rate drop was slightly preceded.
+
+[03:23] by a drop in the price of bitcoin so the price of bitcoin started dropping first and then following the drop of the price of bitcoin then the hash rate decreased and this is probably a lot of miners capitulating because you know at some point you're they can no longer be profitable and and it basically just keeps it you know keeps it moving you get the the ones that are profitable they they close up shop
+
+[03:47] and the ones that have the latest and greatest tech that can still maintain a profit all the way down here, or at least survive long enough to, you know, instead of having to sell their Bitcoin right away, survive long enough to realize a profit later when the price goes back up. So you can see this was accompanied by a drop. So the price of Bitcoin dropped, and then the hash rate dropped thereafter. Now, in this situation, back in the summer,
+
+[04:14] the hash rate dropped when the price of bitcoin started moving sideways for a few months and it moved sideways for approximately two and a half months at this point now i mean we really started dropping around this level but interestingly enough the third option happened right so in this in this scenario the price went down after the hash rate dropped in this scenario the price just went sideways after the house rate dropped
+
+[04:44] and in this scenario the price went up when the hash rate dropped now if we take a look at more of the macro scale this shows the hash rate in tera hashes per second against time with a secondary y-axis of the price of bitcoin and you can see you know more or less how it ebbs and flows the the first peak of the price of bitcoin back you know all the way back over here before 2012 occurred
+
+[05:10] And then shortly thereafter, the hash rate leveled off for a few years. And then at this peak in 2013, the hash rate continued to increase for a little while before leveling off. And then at the following peak in 2017, the hash rate basically just kept slowly increasing and then has finally started to level off again. So each time we have a peak, there essentially is a delay.
+
+[05:34] in in in like a response of the hash rate looking at the macro scale now one of the things we can do of course is to plot the price of bitcoin versus the hash rate with a color-coded time dimension and it just it paints a really cool picture because you can see as as we move forward through time you know we obviously know the price of bitcoin has gone up but also the hash rate has continued to go up somewhat commensurate with the price of bitcoin now
+
+[06:03] There's some interesting charts we can look at. If we look at the hash rate in tera hashes per second divided by the price versus time, we get a pretty interesting chart. And you can see it generally goes up significantly early on, levels off, and then it quickly goes down during a peak. And the reason is because you're dividing the hash rate by a larger and larger number in the price.
+
+[06:30] And therefore, because the price is rapidly exploding in this regime, you're essentially going to get a smaller number since you're dividing by a larger number. So that's where it comes all the way down. And then we had it obviously come all the way back up. And this was 2013, by the way. The first one was way over here, which wasn't as significant. So we have one, two, three. So one of the things you can notice is that it seems like these are getting longer each time. So we have one.
+
+[07:00] and then two and then three and then now i think we're you know we're in the fourth one we're in the fourth one and you can see that this has actually started to go down recently um but it makes sense because it for two reasons right because i mean well first of all the price has been going up and you're dividing by a larger number therefore you would expect the number to be smaller however
+
+[07:25] we're also the hash rate has also been decreasing as we showed so we're taking a smaller number and dividing it by an even larger number and that's why this has been going down as quickly as it has i do not think we are in the in this phase right the last few months of the cycle where it goes all the way down to the peak we're probably more in in you know one of these earlier phases
+
+[07:49] and we still you know we still probably have a long way to go you can see the one in 2019 was was pretty substantial as well i mean it dropped it dropped down significantly if we plot it the other way where we plot the price versus the hash rate you can see or sorry the price divided by the hash rate so we kind of form these little these little balls and then down again and then down again and you can see that each of these
+
+[08:13] you know, they're getting longer and longer. So first, if you note when it starts moving sideways and highlight that region, and then we have that final blow off top again, and I'm just excluding this first one over here, because I could have drawn one, you know, essentially right here, and then with this final blow off top, but there really wasn't a great sideways movement in this first cycle, just because it happened so quickly.
+
+[08:37] So then we have the 2012 to 2013, then we have 2016, 2017, this accumulation phase, if you want to call it, followed by a blow off top. And then I would argue that we're still in the current accumulation phase of this cycle before this starts to rapidly go up. And you can see that it has gone up a little bit recently, but it's obviously way too early to know if this is sustainable.
+
+[09:02] Now, here we're actually plotting the active addresses divided by the price. And I think it is a fairly interesting metric to look at, but actually it might be better to plot the price divided by the active addresses versus time. Let's zoom out a little bit. We can generally see these peaks that form. So we had one early on, and then we had a low, and then we had another one.
+
+[09:25] And then we had a low. And you can see again that these are lengthening as well. And therefore, I would expect this next one to even take longer. Note that the growth is slowing down. It's decelerating. We're not going to jump up to like 10 to the zero or something most likely. It's probably going to jump up somewhere in that regime. Now, if we plot the price.
+
+## [09:47] Transaction fees
+
+[09:50] versus the average transaction fee. I think it also tells a pretty interesting story. It's kind of hard to see it unless I play it. I'm not gonna do that on this video, but if you just kind of follow it through time, you know, it comes up as the price of Bitcoin goes up, the average transaction fee goes up, and then it comes back down, okay? And then we go back up.
+
+[10:09] And then the average transaction fee goes up rapidly as the price of Bitcoin is going up. Everyone's FOMOing into the market. And then we come back down. And then it goes up again. And then the transaction fee goes up. And then we come back down. And so if we continue to repeat this, you know, it sounds crazy. But we could be getting to pretty high transaction fees on the network. So especially if Bitcoin starts pushing towards $100,000 in this market cycle. So just be aware of that.
+
+[10:37] And it's one of the reasons why I don't really think Bitcoin is a future peer-to-peer currency. I understand there's solutions being worked on, but ultimately speaking, I think it's more of a digital gold and something that people are going to want to hoard. Being the first cryptocurrency, being the one that has the highest market cap, probably not going to be something people are going to be trading in for coffee or something, but something that people are going to really treasure.
+
+[11:00] and want to accumulate as much of it as they can. So this gives a pretty brief overview of some of the on-chain metrics that I think are worthwhile to follow because a lot of these metrics we don't really talk about on the channel that often, but it's nice to come and check in once in a while.
+
+[11:19] Before we take a look at the price, I will remind you that if you guys like the content, you can join the premium list at intothecryptoverse.com. You get access to weekly premium reports, weekly videos, a Telegram alerts channel where I post my candid thoughts on a market almost every single day. I think so far I have done it every single day for the last few months. And then also a risk dashboard, which is what I use to trade. And you can pay with cryptocurrency to offer a 12-month membership if you want a 15% discount.
+
+## [11:49] Bitcoin price
+
+[11:49] So the final thing we're going to do is we're just going to take a look at the price of Bitcoin. Now, remember, in March, this drop here was followed by a drop in the hash rate. OK, so it was dropped. It was followed by a drop in the hash rate. And it makes sense because you would get, you know, some level of minor capitulation where they can't keep up with, you know, the price is going down. People can't afford to stay in business. So they just close up, close up shop.
+
+[12:16] and then subsequently it's beautifully designed of course right so because they drop out then the hash rate comes back down and then it's it makes it a little bit better for for people that were able to stay in that market and continue mining and then we had another drop in the hash rate here but this was just when bitcoin became kind of humdrum for a while and note that this was the time when altcoins started soaring back back in this period
+
+## [12:49] Reaccumulation phase
+
+[12:41] in this period too we had all coins booming for a little for a few weeks but that was because again bitcoin was moving sideways at a fairly bullish level so we've had these three uh what i would consider reaccumulation phase so this was the first one and it lasted a very long time a lot of coins did very well in this period of time a lot of people call this a distribution phase we said you know what uh it's it looks like a reaccumulation phase to me then we had this period
+
+[13:09] our second reaccumulation phase. However, one big difference between this accumulation phase and this one is that in this one, Bitcoin tested the 20 week moving average, which as we know, is our bull market line of support. We had several times during the last market cycle, where we tested the 20 week moving average, all of these 20 to 30 to 40% drops.
+
+[13:31] all found support at the 20-week moving average the only time it didn't find support at the 20-week moving average was at the end of the bull run and and then once it dropped below the 20-week the show was over okay and now the bitcoin because
+
+[13:47] bitcoin in this region it tested the 20-week this was of course a time where it made more sense to focus on on bitcoin rather than a lot of altcoins because when bitcoin tests the 20-week moving average there's a lot of skepticism as to whether it's going to hold if it doesn't hold a lot of altcoins will bleed against bitcoin and usd but more importantly bitcoin
+
+[14:08] And then once Bitcoin volatility, you know, starts moving again, it still remains the same, right? You want to be, you want to focus, not that it's financial advice. Historically speaking, when Bitcoin's moving up quickly, that's where you want to be. And that's why I always say Bitcoin is, it will be, and it always, you know, it currently is now, and it always has been, the largest percentage of my portfolio. Because if Bitcoin's going down quickly or up quickly, or if it's testing the 20-week moving average as support, Bitcoin is usually where you want to be.
+
+[14:37] But when it starts moving sideways at a bullish level above the 20 week moving average, like it did here, or up here, this is where altcoin exposure can sometimes be pretty good. So currently, we're up at this point. And you can see we had a closing, our weekly close was just south of 14k. We've said before that 14k will likely be a significant area that we're going to have to break through. This was essentially where our local top was back in 2019. And if you look at monthly candles,
+
+[15:07] um if we if we just quickly switch over to monthly candles you can see that that was where the top of the monthly candles hit back from december of 2017 and january of 2018. so with that said moving forward we're you know we're watching where we are watching a to some level i mean the hash rate has been dropping off over the last few weeks so you might wonder well why is the price going up well of course it could be any number of reasons um first of all it it's just that bitcoin is very unpredictable
+
+[15:36] in the short term and and has a mind of its own and and you know the market in the short term is a random walk geometric brownie in motion i would say i don't really think you can accurately predict short-term moves you could also argue that institutional interest has has helped pick up some of the slack from say retail investors during a time like this um but whatever whatever the reason is
+
+[16:00] You know, it certainly would not be unheard of, of course, just from a pragmatic point of view, to see Bitcoin stay range bound in this level for a while. Now, we've always said that at the end of the day, Bitcoin will likely have short term bubbles along the way, even in lengthening cycles, right? We had one in 2019 that took us from like $3,100 to $14k in a relatively short period of time. It's possible we have another short term bubble that takes us higher than $14k.
+
+[16:30] but what would be the in my opinion what would be the most bullish for bitcoin over the long term would be just a continued stay in this regime right here because you might wonder well wouldn't this be more bullish yes in the short term it would the problem is that when bitcoin goes up too quickly it tends to correct pretty hard back down so for you know for all intents and purposes from a multi-year bull market point of view
+
+[16:57] It's better to establish support at key levels on the way up so that the corrections, whenever they do come, and they will come, won't be quite as bad. In the last market cycle, all the corrections from the bull market were between approximately 20% to 40%. The only one that was more than that after the bull market had started was the final peak where it was like over a 50% drop and it went below the 20-week moving average.
+
+## [17:39] Price analysis
+
+[17:26] you can see that the price of bitcoin from the 20 week is approximately 25 or so above the 20 week moving average the present time the 20 week moving average is just over eleven thousand dollars the 20 week moving average will also shortly be putting in a new all-time high so if we measure from the top of the all-time over there you can see that the 20 week moving average will be crossing the prior 20 week moving average all-time high of approximately
+
+[17:56] 11 200 to 11 300 it'll be probably crossing that within the next week or so so moving forward if we were to see the price of bitcoin simply move sideways then this would be in line with what happened last time where we had a minor capitulation uh basically when bitcoin is moving sideways for a while however so far the price has been moving up during this you know drop in the hash rate
+
+[18:24] And again, there's a ton of different reasons why that could be, but we'll just have to wait and see if this continues. Because you can see we've had, in terms of weekly candles, Bitcoin has been pretty green for the last several weeks. You can see that we've had essentially one, two, three, four, four weeks in a row where the price of Bitcoin has been trending up on the weekly timeframe. The current candle is slightly red. That's just because we've moved down slightly.
+
+[18:53] since the week started. But I mean, the week just started, we could easily blast through this up to a new level, or we could come back down. Note that one of the things we did at the last reaccumulation phase was just move sideways for a few weeks before doing anything from there, right? We just moved sideways for a while. The first accumulation phase was more bumpy, right? It came up and it came down and did something like that. This one was fairly flat. And then
+
+[19:19] once you know it was flat for a while and then it dumped down okay there's a lot of different ways we can go i would say managing you know predicting the short-term moves of bitcoin are impossible um i think everyone watching the channel understands that you know bubbles exist in cryptocurrency that's why a lot of us are here because we want to take advantage of those bubbles so if we do see a short-term bubble and and this continue to go up great however if on the other hand
+
+[19:46] you know we just go sideways for a bit that's fine the key area to look out for will be the 20-week moving average as it catches up to the price of bitcoin so that'll wrap it up for the video please subscribe to the channel trying to get to 50 000 subscribers by the end of the year so subscribe to the channel if you guys like the content also give the video a thumbs up and we as a reminder we do have the premium list if you want access to exclusive content you can check that out into the cryptoverse.com
+
+[20:14] One final reminder is if you want to get notified of future videos, you can click the bell icon to turn notifications on. That'll wrap it up for the video. Please subscribe, and I'll see you guys next time. Bye.

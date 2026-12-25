@@ -1,0 +1,88 @@
+---
+video_id: Kh4wzhLma9k
+title: "Bitcoin: The Beauty of Mathematics (Part 30)"
+date: 2022-12-01
+url: https://www.youtube.com/watch?v=Kh4wzhLma9k
+duration_s: 994
+words: 3108
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, the beauty of mathematics, part 30. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the Black Friday sale on Into the Cryptoverse Premium at intothecryptoverse.com. That sale is ending on December.
+
+[00:24] first so make sure you check it out we have several different tiers including one of which is is free so check it out link is in the description below and the pinned comment well we now find ourselves in december of 2022 and you know this of course is an interesting month and an interesting time for the cryptocurrency asset class because
+
+[00:46] While history does not necessarily have to repeat itself, we have seen major bottoms in the cryptocurrency asset class occur around this time period. If we think back to the three main bear markets that we can look at, the one in 2018 ended in December, the one in 2014 actually ended in January of 2015.
+
+[01:11] And then the one in 2011 actually ended in November. So it's sort of that season that we've historically seen major bottoms within the asset class. Now, that's not to say that it has to happen, you know, right around now. It's not to say that, but it is at least something to consider. Another reason why December is interesting for me is because my wife is actually due with our fourth kid.
+
+[01:37] in December right so this month probably within the next week or two so you know my apologies in advance if I if I put out fewer videos in in December but I'm sure as anyone with kids knows I mean it can get quite um quite time consuming especially right after they're born and you know I mean I think the baby's probably going to come in like two weeks or so um based on the you know based on the due date but the first three kids um
+
+[02:06] You know, the timeline, they always came a little bit earlier than the previous one. So like the length at which she was pregnant before she gave birth. So I'm thinking about presenting my theory to her on shortening cycles. But we'll see. Probably we'll see this new kid here in the next week or two. And so the videos will be a little bit less common probably for just a little while.
+
+[02:32] We'll take it one step at a time. Now, as of December 1st, 2022, the total cryptocurrency market capitalization is coming in at $829 billion, whereas the fair value logarithmic regression trend line is coming in at $1.86 trillion. This represents an undervaluation of approximately 54%. And so, again, you might wonder, you know,
+
+[03:00] This looks like maybe the Bitcoin chart. And this is, as always before, this is the total cryptocurrency market cap, not just Bitcoin, even though it can often look like just the price chart for Bitcoin. And the reason you see these sort of lines going across your screen is because...
+
+[03:17] We've talked about this a lot, is that when you have an asset class like cryptocurrency, or really any asset class that's being in the process of being capitalized, where we're figuring out what the utility is, we're figuring out what the adoption timeline really looks like, the more spectacular moves tend to occur early on. And as the cycles go on, the returns generally diminish. This is something we've talked about since 2019, that we should see diminishing returns.
+
+[03:46] from one cycle to another. I mean, this obviously makes sense. That's why we speculated back in 2019 that we were not going to be going to some of these higher valuations that people were hoping for. I think a lot of us were hoping to go above 69K, but again, it is one of those things that diminishing returns is just something we have to accept. And while it might be somewhat disappointing to think about diminishing returns in an asset class,
+
+[04:14] there still is a lot of money, right, to be made. I mean, like, if you think about it, like, to say that no money could have been made in 2020 and 2021 just because we are experiencing diminishing returns, which is simply, right, not true, right? There's still, still can do quite well. The other thing to consider, too, is...
+
+[04:32] you know when when you're early on and the market cap is only like 1 million or 10 million or 100 million it's a lot easier to see a 10x or 100x in a shorter time frame than it is when the asset class as a whole is say 1 trillion right like it's just going to take longer to ultimately see those same types of returns just because it takes a lot more money
+
+[04:52] to move the market right it just takes a lot more and that's why oftentimes people don't really like bitcoin so much because they like to chase the outsized gains in the altcoin market but in the same way that altcoins can outperform bitcoin in in say a bull market a lot of them not all of them but a lot of them can underperform in a bear market and one of the reasons is there's not as much liquidity and and the use cases of a lot of altcoins is really you know
+
+[05:18] they're they're sort of glamorized in the bull market and then you get to the bear market you're like well you know what does this thing do you know um so you have to consider that but again you know this is why we use logarithmic aggression is because
+
+[05:31] as as we move forward through time you sort of see this slowly fold over and it doesn't go up quite as fast as as time continues to go on so again i mean as of today the market cap of the entire asset class is 829 billion the fair value according to the red logarithmic regression trend line which again is a monotonically increasing function is 1.86 trillion representing an undervaluation of approximately 54 but remember the asset class can stay undervalued for years in the same way that it can stay over
+
+[06:01] undervalued for years. If you look back, you know, we were undervalued from like 2015 until early 2017, before we made a run to the new, you know, to the top of the screen logarithmic regression band. And then even last bear market, we, you know, were mostly undervalued from late 2018 until late 2020. And so we came below this undervaluation region, you know, in like, you know, like mid 2022, maybe like
+
+[06:30] early to mid 2022. And while I know a lot of people would like for us to just immediately go back to being overvalued, history shows us that this is not often the case. And even 2011, where we popped back above overvaluation, we still came back down. And we're still well within the undervaluation territory for a good part of a year before we went back to being overvalued.
+
+[06:50] And so just simply looking at prior bear markets, I think it's important to understand that there's this time-based component that we often don't like to admit, right? We don't really want to think about it because if we do, it's just like, ah, we have to wait. We have to wait and wait and wait. But I mean, look, I think it's important for everyone to always have their expectations in check, sort of have the understanding as to what is the most likely outcome.
+
+[07:18] And arguably the most likely outcome is that the entire asset class as a whole is still nowhere close to being going back into the overvalued territory, right? Like we could spend another six months, 12 months, 18 months in the undervaluation territory before you see us ever have a chance to go back to being, you know, quote unquote, overvalued, right? So again, we can be undervalued for a long time. And while 54% undervalue...
+
+[07:46] might sound like a lot and it kind of is right i mean if history is any indication the last two bear markets we actually made our way at some point all the way down to the the downtrend line right the green the lower green regression line now in 2015 it took until sort of like august so like you know equating that today would be say like q3 of 2023 but note that we sort of just went sideways into it we came down
+
+[08:11] And then we went sideways until we hit it. And in 2018, we kind of came down and we went sideways until we hit it. We actually hit it at a higher level than we bottomed down in 2018. But the reason we were more undervalued was because we assume that the fair value of the asset class is always increasing, right? I mean, I know it's like a dubious assumption, right? At best, right? It's a dubious assumption. Speaking of, we do have the dubious speculation t-shirts for sale as well.
+
+[08:38] You can find a link to that in the description below as well. But I digress, right? You know, when we look at this, we're still off the green line. I don't know how long it's going to take us to get there. And there's plenty of ways that we could go about getting there, right? I mean, it could just be we go down into it. We could just be that we go sideways for...
+
+[08:57] you know, another nine months or something until we hit it. Maybe we pop back up and then come back down. There's so many different ways we can get there. If you look at the history of the asset class, we've come up to the top of the screen line three times. Unfortunately, this most recent bull market, we didn't quite make it there, right? We sort of had two more tempered peaks, arguably an artifact of the deteriorating macro conditions that we've spent the entire year talking about, right? I mean, like high inflation,
+
+[09:26] and dealing with the Fed's response. And I mean, Powell came out today and was, you know, was more dovish than I've heard him be in basically like a year. But, you know, they're still raising interest rates, right? I mean, and of course, risk assets like it in the short term, which makes sense. But I still think that, you know, once we get into 2023, we have to figure out what are the effects of all these rate hikes that they did in 2022. And then we'll see, you know, kind of we'll see where things...
+
+[09:54] where things are. We'll see what's what and who's who. If you take the percent difference between the market cap and the red trend line, you get this, okay? And the whole idea is that we go through periods of overvaluation and undervaluation. And historically, when you're in sort of this green area down here, when it's below one, meaning it's like undervalued, 100% equals at the trend line in this case, that tends to be
+
+[10:23] a decent accumulation zone for the next cycle. Now, if you told people this, right, like if you told someone that like, you know, buying right here is a great accumulation zone for the next cycle, and then we just continue to go down for a while, and then we went sideways for a while, they don't necessarily feel like it was a good time. And it takes like maybe a year or two for it to actually feel like that was a good investment. But you can see that in 2015,
+
+[10:50] we basically came down to this lower regression trend line or the regression trend line. We came down to these, you know, 65% undervaluation. And then we more or less just stayed there for a year or so. We sort of rode that lower regression band until we popped back up. And so I think there's a case to be made that the entire asset class as a whole is getting relatively close to that, you know, that sort of that just sideways zone where it...
+
+[11:18] You know, we come down and then we just go sideways for a while. And by the way, for it to go sideways, the entire asset class actually has to slowly trend up because the fair value is always increasing. So if we stay sideways, it will become more undervalued. Now, history shows us that while we are 54% undervalued, most bottoms occur lower than that, right? About 65% undervalued. So I know, I mean, again, like 54% sounds great. And, you know, long term.
+
+[11:46] There's probably some merit to saying that it's a great level. In the short term, right, who really knows? Like three months from now, four months from now, could we continue to go down and then go sideways or something? Yeah, it's certainly impossible. And I think you need to consider that. In the grand scheme, people who have accumulated in these regions with like a two-year outlook or two to three-year outlook have done quite well. It's just in the short term, it's really anyone's guess, right, as to exactly.
+
+[12:11] the direction it's going to go. Of course, it's anyone's guess no matter what. I mean, there's no guarantee of anything. Of course, there's enough financial advice, but we're just looking at what history tells us. So, you know, if you go look at where we are right now, and if you take the more pessimistic approach, which would be we go straight down into the green regression ban, like late this year, or like, you know, in the next few weeks, or sometime in the first quarter, 2023, then...
+
+[12:37] then it means the asset class goes down to $400 to $500 billion, right? Again, right now it's at $829 billion. So if it just goes down straight into it, this is what I would, you know, more or less consider to be like sort of like a worst case scenario of just sort of going down straight into that area. I mean, of course, at the end of the day, I mean, it's just a guide. Nothing is out of the question. But that's sort of the bearish outlook, which is to be sort of going straight down into the lower regression band and sort of ripping the Band-Aid off, right?
+
+[13:07] Another outlook would be a more neutral one, which again, the further down we go in price, the more interest I think people should show towards the neutral case. The neutral case is that we just go sideways until we hit it. And if that were to happen, it would take until basically Q3 of 2023, which is interesting because the next halving is in early 2024. Now listen, there's always a debate about the halving and, you know,
+
+[13:37] Is that what sends Bitcoin into the bull market or is it not? And I think it's interesting because I think a lot of the people that have been in Bitcoin for a long time, I think it's only natural to assume that the halving is what kickstarts the bull market. And I've also seen a lot of people who really study the markets really, really hard and are exposed to like, you know, traditional markets and other things as well. And they say the halving has nothing to do with it. It's priced in.
+
+[14:02] And it only matters, you know, only the thing that matters is access to cheap capital. And, you know, if the Fed has high interest rates and they're still rolling off assets from the balance sheet, Bitcoin's still not going anywhere. I'm sort of actually in between. I mean, I think that having access to cheap capital is important and liquidity is actually really important for crypto. But at the same time, I think the halving provides a really great narrative. And it just happens to be that historically.
+
+[14:31] you know, once the having comes back around, like, you know, the macro has looked a bit better. And I mean, hopefully that'll happen this time too. But my point is, I just want people to have their expectations in check, right? I mean, and today, of course, everyone's excited because Bitcoin's back over 17k. But three weeks ago, you know, if you had told someone three weeks ago, when Bitcoin was at 21k, that everyone was going to be celebrating with a 17k Bitcoin.
+
+[14:57] And once again, you know, calling the bottom for the 10th time this bear market, you would have sort of rolled your eyes like, all right, well, if we went down to 17K, that's a bearish thing. But of course, I mean, we, you know, we are, we suffer from short term memory loss in the crypto market. And so, you know, yesterday's FUD price is today's FOMO price. And the cycle goes on. But yeah, I mean, the more neutral outlook is just sort of going sideways until you hit it. But again, it's going to take, I mean, it would take until mid 2023.
+
+[15:26] mid to late 2023 for us to get there, the lower part. And do note that both of the prior bear market slash accumulation phases did eventually hit the green band, which would be about a 65% undervaluation. Right now we're at 54%. So as always, my general hope and goal for the asset class is to reach that $10 trillion model. So I remember the last cycle, we went up to $3 trillion.
+
+[15:54] Okay, so the ultimate dream, right, is for us to get to that $10 trillion threshold. And I think we will eventually make it. Whether we make it next cycle or not, it's probably going to depend on how quickly inflation comes back down and what the Fed's resolve is going to be. But hopefully, I mean, the goal, of course, is to get to that $10 trillion milestone, plus or minus a few trillion. And as we go to sleep at night, we cannot help but wonder what's a few trillion dollars.
+
+[16:21] among friends thank you guys for tuning in remember to check out the black friday sale on into the cryptoverse premium links down in the description below and that sale is ending on december 1st so we'll see you guys next time bye

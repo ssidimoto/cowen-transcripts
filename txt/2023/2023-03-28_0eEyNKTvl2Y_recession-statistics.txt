@@ -1,0 +1,146 @@
+---
+video_id: 0eEyNKTvl2Y
+title: "Recession Statistics"
+date: 2023-03-28
+url: https://www.youtube.com/watch?v=0eEyNKTvl2Y
+duration_s: 1462
+words: 4359
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Recession study introduction"
+  - "01:56 Analyzing recession data"
+  - "04:00 GDP and market drawdowns"
+  - "07:29 Market bottom indicators"
+  - "11:01 Bear market versus recession"
+  - "15:47 Federal reserve and rate cuts"
+  - "19:17 Conclusion and summary"
+---
+
+## [00:00] Recession study introduction
+
+[00:00] hey everyone and thanks for jumping back into the macro verse today we're going to talk about historical recession statistics and the relationship between them and the s p 500 if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out into the cryptoverse premium at intothecryptoverse.com we do have a sale running right now so make sure you check that out link is in the description below let's go ahead and jump in
+
+[00:26] Now, admittedly, this video is not going to be very riveting as we're going to be systematically going through a table. But again, I mean, why should it be any different than any of my other videos? I know they're not always the most exciting to listen to. But I have received a lot of questions about relationships between when recession starts, when it ends, when it's declared, and sort of what is the S&P 500 doing during that time.
+
+[00:52] And because I've received so many questions, I want to spend a little bit of time going through systematically what we saw during prior recessions. Now, I do know that a video with recession in the title is going to at least lead to some controversial opinions. And I think that's fine. I will say whether you think we're heading for a recession or not.
+
+[01:14] it might be useful to still watch this video as i imagine you would at least be in agreement that at some point we'll go into a recession whether it's you know whether it's in the next year or two or maybe 10 years down the road i think there's still something that we can all learn after all i mean for every piece of evidence that you can find pointing us towards a potential recession there's plenty of indicators that you could um sort of conjure up to sort of say that we're not
+
+[01:38] And so I do want to at least be respectful of both opinions there. Of course, you guys know my general opinion, but I do want to go through systematically a lot of these prior recessions and talk about when did the S&P 500 bottom with respect to the recession starting and when it was actually declared, okay? Now...
+
+## [01:56] Analyzing recession data
+
+[01:57] Let's go through each of these columns. So again, we have recessions going back to the 1850s here. Obviously, only some of the columns are populated for some of the recessions that occurred longer ago, just because we don't have as much data on them. But the first column shows you when the recession started. The second one shows you when it ended. And the third one shows you the duration in days. So you can see that the average length
+
+[02:22] of a recession is approximately 381 days or about one year right so the average recession going all the way back to the 1850s lasts approximately one year now the declaration date is different than when the recession actually starts the the recession when it starts is not normally declared at the time it's only done in sort of retrospect and here's something that's interesting as well
+
+[02:50] If you look at some of the time frames on this, like in 2001, the recession started in March and it ended in November, November 1st. But it wasn't declared until November 26th. So it was declared not only well after the recession started, 270 days, but it was also declared after it ended too, which is something important to sort of think about.
+
+[03:20] You can see that some recessions only last, say, 60 days, like what we had in 2020, but others can last, you know, over 100 days or over 200 to 300 days. Now, this one here, this column right here, again, shows you the length of time between when it started and when it was actually declared. And you can see that the average length of time between when it started and when it was actually declared is 234 days, some of them being closer to, say, six or nine months and sometimes being closer to around a year.
+
+## [04:00] GDP and market drawdowns
+
+[03:49] So let's just say it normally takes 6 to 12 months to actually call a recession after it already started. Now, I will address a question that would be bound to come up, and that is, well, what if we've already been in a recession since 2022 started? And one of the reasons that someone might say that is, well, if you look at real GDP, it put in two consecutive quarters back over here, and they didn't call it a recession back then.
+
+[04:18] Well, sort of the counterpoint is, well, if you thought that was a recession, then why would you think now it is? Because if you use that metric, real GDP has actually been putting in new highs. So you can't even point to real GDP right now as evidence that we're in a recession because, again, it's still continuing to put in new all-time highs.
+
+[04:40] The unemployment rate is more the measure that I think they use. And you can see the unemployment rate whenever it starts to go up, which is this orange line. That is what corresponds to a recession. And right now, it just simply has not made that move off the lows. Not any sustained move. I mean, we are up slightly over the last month, but still at relatively historical lows on the unemployment rate. And so I don't think...
+
+[05:06] they're going to say that a recession started in January of 2022 when the unemployment rate was still trending down. You can see that historical recessions generally occur after the unemployment rate starts to go up, okay? So because of that, I don't think that we can make the case that we were in a recession in 2022. I think it's more likely than not that it will not be...
+
+[05:34] known as a recession in 2022, although it could, of course, occur later on this year. Now, going back to this table, the next column shows you the max drawdown, okay? And then the next one shows you from the start of the recession to sort of the low drawdown. Now, these columns might be, they might sound somewhat, or they might be somewhat confusing. There is a little bit of a description down here, and I'll just read it and I'll try to explain it. But
+
+[06:04] the s p max drawdown measures the percentage price change from peak to trough of the s p during the recession
+
+[06:12] and the peak is chosen to just be the highest price that occurs before the trough, and then in some recessions there is no clear trough. But the start to the S&P low just measures the change from the start of the recession to the low. So sometimes you might have a recession start, but then the S&P 500 actually goes up in the short term, and then it goes down later. So that's why you might see some differences in these two columns. But if you just look at sort of the max drawdown, which is probably what more people are interested in anyways, you can see that it averages about 31%.
+
+[06:41] This is from when the recession starts, okay? Because that's an important distinction. If you look at, say, the dot-com crash, it says that the max drawdown was 26%. But again, if you were to go look at the S&P 500 during the dot-com crash, we know that it actually went down about 50%. So the reason that it's not showing anymore is because, again, it's only looking at once the recession started, what was the max drawdown, right? I mean, at this point,
+
+[07:09] you know there shouldn't really be too much i mean people shouldn't be that concerned about you know how how much will it be down from the peak when it's not like you can go back in time and and sort of change anything uh but what what could happen for the s p 500 on average if there is a recession from the point of of us actually being in one okay now going back to some of these columns over here you know and looking at sort of the declaration date and and when it actually started
+
+## [07:29] Market bottom indicators
+
+[07:37] Again, this is one where it was declared after it was over, but there are some where it was declared. There's still plenty where it was declared before it was over. For instance, in this example, the recession started in July of 1981. It was declared a recession in January of 1982, and then the recession ended in November of 1982. So just because they sometimes declare it after it's over, that's not always the case.
+
+[08:07] I also want to show you the length of time between when a recession starts and the S&P 500 low. On average, it takes 273 days. Sometimes it's been relatively short, like 51 days, 86 days, 82, 75. And then other times it's taken a much longer period of time, like about a year or more. So that's something that I think we need to keep in mind as well. But here's my favorite column. And that's the declaration.
+
+[08:38] uh to the s p 500 low all right now again the start of the recession is different than when it's declared and again it's declared by the national bureau of economic research or the mber if you were to wait until the national bureau of economic research declares a recession to sort of think that the bottom might be in you could be mistaken because the average amount of time
+
+[09:07] that the average amount of days that the S&P bottomed after the recession is called is negative 15. So think about that for a minute. Once the recession is declared, then on average, at least looking at the last six recessions, on average, the low was already in. And if you take each one individually, in 2020, it was 77 days before.
+
+[09:36] 2007, it was 98 days after. The next one was 66 days before. The next one was 196 days before. The next one was 218 days after. And then the next one was negative 68 days before, or just 68 days before. So it shows you that if you wait until the National Bureau of Economic Research declares a recession to assume the low is in, then the low could already be in, right? Again, there's examples where they don't even declare a recession until the recession is actually already over.
+
+[10:06] So that's something important to keep in mind. Now, again, sort of going back to the point of, well, if the recession is backdated until the beginning of 2022, then maybe you could argue that October was the low. But again, as I mentioned, the counterpoint to all that is the recessions occur when the unemployment rate is going up, not when it's trending down, which it has been for basically, I mean, you know, basically for the last couple of years, it's more or less just been trending down.
+
+[10:34] I mean, it's possible that it's already found it's low here at 3.4%, but there's no guarantees if that is the low or not, and we'll just have to simply wait and see. So I think that looking at this is useful in terms of trying to navigate various things. If you wait until the recession actually occurs, or at least to when it's declared, if you wait until that, the S&P 500 could have already bought.
+
+## [11:01] Bear market versus recession
+
+[11:01] all right now there is an important caveat and that is is if we don't get a recession if you don't get a recession the average length of a bear market i believe is about nine months which is more or less generally in line with what we've seen the s p 500 do um in 2022 right i mean it was you know essentially from december january all the way down until october so it's a pretty average length for a bear market
+
+[11:24] that does not include a recession. But recessionary bear markets can last well over a year, right? They can be a year and a half, they can be two years, so on and so forth. I think the average length of time is maybe about a year and a half or a little bit less.
+
+[11:40] it goes to show you why there are so many people that are already in the camp that this is the low because it's the average length of time for a bear market if you're in the camp that this is not the low it's probably because you think that a recession is coming and recessionary bear markets tend to last longer okay so i think that is sort of
+
+[12:01] what is causing the most friction between people as to whether we're going to actually get a recession or not. Now, history would show if you look at a lot of the different indicators, like the inversion, the yield curve, and so on and so forth, it would imply that we will eventually get one before we come out of it. But even then,
+
+[12:20] It can still take longer than a lot of people expect. For instance, if you were to go look at the yield curve inversion, it's a pretty common thing, I think, for people to say, well, the yield curve is inverted. That means we're in a recession. But what history shows us, in fact, is that when the three-month is inverted, the 10-year, when it inverts, we're typically not in a recession. I mean, look back.
+
+[12:46] for the last several decades when it inverts we're not in a recession it's when it un-inverts that we go into a recession so the point is is you know it's hard to know exactly when this is going to occur but history shows us that when it does occur it typically leads into a recession and these recessions can obviously last a few months they can last over a year or maybe more than you know more than a year um or about a year more than a year
+
+[13:15] But what is interesting in basically all of them is that when you get a recession, the S&P 500 does experience a drawdown. And the average drawdown from when it starts is 31%. Now, sometimes the drawdown has been somewhat tempered at 8% or 9%. And then other times it's been particularly bad, like 55%. To give you an idea.
+
+[13:43] If a recession were to start, say, April 1st, and let's just say we're at the current price, you know, an 8% drawdown basically just gets you back around the prior low, okay? Not even to the prior low. But the average drawdown is 31%. So the average drawdown from these current levels would actually get the S&P 500 down to 2,700. That would be a pretty...
+
+[14:12] Pretty big drop for the S&P 500. Now, if it were to drop simply to say, you know, what we saw back in the 1980s, which might be a somewhat comparable time when we also were coming out of a period of high inflation, you can see we had two short recessions here, 17% and 24%. A 17% drop from the current price would get you down to about 3,300 S&P. A 24%, I believe that was the other one. Yeah, 24%.
+
+[14:39] would get you down to around 3000 so it shows you that if if the u.s economy enters into a recession then the downside risk still remains for the s p 500 and we you know we spent a lot of time sort of outlining the risk involved and and this is you know again you have to be careful
+
+[15:01] with how you phrase it, because if you just look at the yield curve and say, oh, we're in a recession because it's inverted, or if you look at real GDP and say, well, we had two consecutive quarters, so the recession already occurred, you're also kind of ignoring the unemployment rate and how it is still sitting at more or less a secular low for this business cycle.
+
+[15:22] Furthermore, if you use the unemployment rate to say we're not in a recession, the counterpoint to that is that normally it sort of hits these lowest points just before a recession occurs. So, you know, you have to sort of take some of that stuff with a grain of salt and say, yeah, I mean, it's evidence right now that we're not in one, but it doesn't mean that we can't get into one, okay? Now, I believe the Atlanta Fed is forecasting
+
+## [15:47] Federal reserve and rate cuts
+
+[15:51] pretty positive real GDP growth for the first quarter of 2023. And if this is the case, then it looks like that Q1 will not be considered a recession, especially considering the unemployment rate is still at a relatively low level. I suppose if this marks the low on the unemployment rate, then they could backdate it until part of Q1. But I imagine that they wouldn't do that.
+
+[16:20] until you know three to six months from now and that only is that's only assuming that the unemployment rate starts to go up now if the unemployment rate stays at a low level for the next three to six months then you push that time frame even further out right and further and further out depending on how long it takes for it to actually go up and i i think the difficult part here is that the fed does seem somewhat you know um determined to continue to tighten or to keep monetary policy
+
+[16:49] you know, very tight until you see the loosening of the labor market. So to some degree, it seems like it's only a matter of time before the unemployment rate starts to go up. And it kind of seems like once that occurs, then maybe the Fed will actually start to think about pivoting. But until that occurs, I think the Fed will continue on with their general mantra of hire for longer. And likely what it means is the markets are pricing and rate cuts, you know, too far in advance.
+
+[17:19] as to when they the rate cuts would actually occur okay the market if you think about recessions and and what what you would generally expect in a recession normally you would expect rate cuts right so if you were to go look at at united states interest rates so i i think this is a um you know a good one to look at it a really
+
+[17:40] digest a little bit so this chart here shows you the effective fed funds rate you'll see that these great these gray shaded regions generally speaking you'll see that when we go into a recession the fed is cutting normally they're cutting before we get into a recession right now they're still raising okay and you have to ask yourself what would cause the market
+
+[18:06] to price in rate cuts starting as early as July, especially considering that Powell has said many times that they're not forecasting rate cuts this year. Now, that doesn't mean they won't have any rate cuts this year, but the market is clearly suggesting that a recession will occur and it would probably starting to occur within the next few months. Because why else would the market consider all these rate cuts?
+
+[18:35] It just doesn't, you know, it wouldn't make a whole lot of sense for the Fed to cut rates this drastically if we're not in a recession, especially considering how Powell has sort of gone on and on and on for over the last year as to how they will remain higher for longer. And even at the last meeting, the last thing he said before he walked off stage was, you know, that they're not planning on cutting rates this year. Despite everything that he said.
+
+[18:58] the market doesn't believe him. And the reason the market doesn't believe him is because the market thinks, I believe, that we're going into a recession. That's why you see these rate cuts being priced in. And again, if you go back to the effective Fed funds rate, you'll see that they're typically cutting in a recession. So with all this in mind, that's why I think it's important to continue to sort of keep a close eye here on the S&P 500, because if the United States enters into a recession,
+
+## [19:17] Conclusion and summary
+
+[19:27] it could easily take out the october low okay now the reason why we'd have to be on you know on on full alert if if and when that occurs is because if the unemployment rate starts to go up we know that the s p 500 tends to bottom before the unemployment rate peaks so if you go take a look at the unemployment rate what you'll notice is that the s p 500 tends to bottom before
+
+[19:54] the unemployment rate peaks right so like it bottomed here and the unemployment rate peaked just a bit later here the the the um the s p 500 bottomed in march 2009 but the unemployment rate did not peak until you know a few months after that maybe like half a year after that so what you're looking for essentially i think is the unemployment rate to start going up
+
+[20:16] If you wait for the unemployment rate to peak, there's a good chance that the S&P 500 is bottomed. Furthermore, if you wait until a recession is declared, there's a chance that on average, the market bottom has already occurred. So rather than rely on things like the National Bureau of Economic Research to tell you when the recession is going to start, especially considering there's evidence, there's pieces of evidence in here to show you that there are times when by the time they declare it, the recession is already over.
+
+[20:43] Here's another example. This recession started in July of 1990. It ended in March of 1991. The recession was not even declared until April of 1991. So, you know, waiting until the National Bureau of Economic Research tells you that the recession is here is probably not going to be a great strategy in terms of trying to figure out, you know, when is the S&P 500 actually bottomed. It is possible that it can bottom after it's declared. But on average, you can see that
+
+[21:12] At least actually, I mean, even if you don't look at the average days here, but if you just look at the six data points, four of the six times or two thirds of the time, the market's already bottomed when the recession is already declared. And again, it's probably due in large part due to them relying on lagging indicators. I also think there might be some element to wanting to sort of declare it once the worst is already over so that they can maybe be somewhat optimistic going forward. But I think that's something to consider.
+
+[21:40] If the Fed is right in their forecast for real GDP, I mean, if you looked at the recent summary of economic projections, they're really not forecasting very high real GDP for 2023, less than 1%. But the Atlanta Fed is already forecasting 2% to 3%, I believe, in real GDP for Q1. So I think if the Fed ultimately thinks that we're not going to see...
+
+[22:10] that q1 great growth sustained that the implication is that they think there's going to be some contractionary periods during this year now the main difference between potentially getting two consecutive quarters of negative gdp this time as opposed to 2022 is that this time it it's more it's much more likely to also correspond to a material rise in the unemployment rate and so if you imagine
+
+[22:37] a potential scenario where, I mean, you see the layoffs in the headlines, right? I mean, it seems like just every day, basically, there's a new company announcing layoffs. At some point, the market is probably just no longer going to be able to absorb all these layoffs, and it'll start to appear in other channels or in other metrics. So I think that one potential route that we could take is that the S&P continues to hold on for a little bit.
+
+[23:04] But maybe by the second or third quarter of this year, it goes and puts in a new low. And then by the third or fourth quarter, maybe the National Bureau of Economic Research finally declares it a recession. Maybe they backdate it until April or something or May or June and then say, all right, well, we're in a recession. By that point, the market could have already bottomed.
+
+[23:28] so again it's just something to think about and and i know the biggest counterpoint to all this as well if you know what if the what if october is the bottom i think that the the best case to make for the october being the bottom is that you just simply think we're going to avoid a recession so if you're in the camp that thinks we're going to avoid a recession
+
+[23:47] for whatever reason, which again, I mean, like there's no guarantee we get a recession. If you're in the camp that you think we're going to avoid a recession, then you're probably in the camp that the October low is the low. If you think we are going to get a recession, then history would show that you're still much more likely to see a drawdown in the S&P 500 when the recession actually starts. And the recession doesn't normally start until the unemployment rate starts to go up. Thank you guys for tuning in. Make sure you subscribe. Again, check out...
+
+[24:14] sale on into the cryptiverse premium at into the cryptiverse.com links in the description below and i'll see you guys next time bye

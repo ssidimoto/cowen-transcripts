@@ -1,0 +1,127 @@
+---
+video_id: RzytKvoZlfk
+title: "Bitcoin logarithmic regression and prior over-extension from the 20 week MA"
+date: 2020-12-25
+url: https://www.youtube.com/watch?v=RzytKvoZlfk
+duration_s: 1154
+words: 3561
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and overview"
+  - "01:07 Regression bands analysis"
+  - "01:45 Regression rainbow metrics"
+  - "03:38 Log price to 20-week SMA"
+  - "07:54 Macro trend lines"
+  - "11:59 Profit taking and strategy"
+  - "14:09 Investment outlook"
+  - "17:55 Closing remarks"
+---
+
+## [00:00] Introduction and overview
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and we're just going to be doing a few updates on some of the indicators that we use so if you guys like the content please subscribe to the channel give the video a thumbs up also check out the telegram channel which you can find a link to in the description below let's go ahead and jump in so we have a few of the indicators that we like to use for macro moves of the bitcoin market and
+
+[00:28] You know, they range from looking at, say, the regression bands. And if you guys remember, when we were back in this regression band for the better part of 2020, we left it in November. The last time we came out of it was in 2019. But for the better part of 2020, we were in this band. And we said, you know, one day we will leave this band. And people will look back, of course, and wish they had bought more Bitcoin down here.
+
+## [01:07] Regression bands analysis
+
+[00:57] and so we're just sort of going through this journey we'll see how high we can go before we get a correction but we're just going to be looking at a few different metrics to see you know how things may line up so this is our first this is our regression band for us to get to the top of the regression band we would need to actually get to um let's see it would be 54 220. so to get to the top of the regression band it would be 54 000
+
+[01:25] And that would be the bottom part of the regression band. If we went to the top part of the regression band today, it would correspond to 79,875. Remember, these are both monotonically increasing functions. Therefore, they will continue to go up as we march forward in time. The second thing we want to look at is the regression rainbow that we have. And let me see where that one is. I think I need to go over here and find it.
+
+## [01:45] Regression rainbow metrics
+
+[01:56] We have this regression rainbow. And we've used this to try to identify, you know, macro moves in the market, right? Macro moves in the market, whether it's, you know, these accumulation phases that we've had in the past, or identifying new accumulation ranges as they occur. So this one was this one. And then in the same manner, we've had more or less this accumulation range as well. And we've always contended that
+
+[02:25] we can have moves that take us well out of these bands, right? We had one in 2019. I think a lot of times people forget that Bitcoin rallied from $3,100 to $1,400 over a year ago and ultimately came back down. Now, we're not saying we have to come back down. We're just saying that we've been up in this regression band even during this accumulation phase because we had a little bit of accumulation phase here.
+
+[02:55] We went out of it, came back into it here, and now we're out of it again. And over here, again, we were more overvalued at the time than we are now. For us to get to the same spot on this regression band, back then it corresponded to around 14K.
+
+[03:17] um now it would correspond to around 31k so if we were to zoom in and see where would we need to go to get to the same level it would actually be around 31 32k or so for us to get to this to the same point of over extension as compared to 2019.
+
+## [03:38] Log price to 20-week SMA
+
+[03:38] um another thing that is interesting of course is if you go and get the log of the price divided by the 20-week moving average now you might wonder well why does ben use the 20-week moving average if you're new the reason of course is because it tends to be our support during a bull market and we said time and time again back when we tested the support region
+
+[04:02] a few weeks ago or a few months ago we said if we hold it out support we are likely to see a a very quick you know changing sentiment right the sentiment can change very quickly if we hold it out support and that's exactly what happened and of course i did not think we would we would rally this high this quickly of course i did not i did not have a youtube channel back at the time
+
+[04:28] I also think this was a pretty impressive rally. So we always need to remember, right? The reason we're here is because Bitcoin has these bubbles that form. We never know how high they're going to go. Ultimately, we do know they'll fall back down. But this one could continue to rally for, you know, several more weeks or months before it comes back down. So these things are really hard to predict.
+
+[04:51] One of the things that I want to show is this indicator, and it's just the log of the price, again, divided by the 20-week moving average. It's color-coded green if the closing price of Bitcoin is above both the 20-week SMA and, or, or, I should say not and, or, the 21-week EMA, and it's colored red if it's below both of them. So you can generally see our bull market phases and our bear market phases. Now, the interesting thing about this is,
+
+[05:21] As I showed with the regression rainbow, even with reference to the 20-week SMA, we're still not as overextended as we were back then, okay? So we're still not even as overextended. And in fact, to get as overextended, we would need to go to a value of around 0.61. Now, you might wonder...
+
+[05:45] right what what does that mean what like what does the value of 0.61 mean and with regards to uh you know to this so we just take the log of the price divided by what the projected value of the 20-week moving average would be at the time it's currently as we know it's currently at around uh 14 500.
+
+[06:07] right you can see that right right here the red the red number 14 620 according to this chart of course we would not anticipate necessarily getting to the top of this range you know tomorrow or something right it could take it could take another week or two potentially if we were to continue this trend and if we were then the 20 week moving average would be over fifteen thousand dollars so what we're going to do is we're going to pretend like the 15
+
+[06:30] uh the 20-week moving average is 15 200 and then we're going to set it equal to 0.61 and solve for the price and what that gets you is a valuation of 27 974 so if bitcoin were to get as overextended as it was in 2019 according to this metric it would correspond to almost a 28 000 bitcoin
+
+[06:53] which is also similar. It's a double what we achieved in 2019, right? So if you look at, say, a trend like this, right, or something similar, and let's go up to, say, 28K, maybe we'll look back and see a macro trend that looks something like that. I don't really know, but it would be interesting if we got up to twice what the 2019.
+
+[07:18] short-term peak was okay now we're not saying that if we if we do come back down which we will eventually we're not necessarily saying that we're going to break the 20-week i would like to think we would hold the 20-week moving average here you see we broke we broke through it and we even broke through it half a year later as well it was another half a year later when we held it as support so whenever we do come back down we would want to see bitcoin hold the 20-week moving average as support
+
+## [07:54] Macro trend lines
+
+[07:44] And we know that right now, it's currently at around 14,600, give or take a few bucks, depending on what exchange you use, right? What's a few bucks among friends. So the next thing we're going to do is we're going to take a look at the macro trend line. And in order to do that, we need to pull up the BLX. Okay, so we're going to pull up the BLX. And here, we're going to pull up the log of the price divided by the 20 week, we're going to go all the way out.
+
+[08:10] and again we're going to look at this macro trend all the way down and the first thing we know is that this trend will break at some point remember most trends will theoretically break at some point and
+
+[08:23] There's more of a fundamental reason why this one would break. We know that the log of 1 equals 0. So if the price is the same thing as the 20-week SMA, then you're taking the log of 1, which would be 0. This indicates that anything below 0, it means the price is below the 20-week moving average. This is a good indicator to see, okay, we're holding it as support in this range. Or in this range, yeah, this is a bear market, right? Maybe starting to hold it as support, and in this range we know it's a bear market.
+
+[08:52] So with this in mind, we might use this to look at these macro peaks that occur, that somewhat occur in this range in terms of overextension from the 20-week moving average. Now, if we were to go back up to it, it would correspond to around 0.72, 0.71, 0.74, depends on exactly how you draw the line.
+
+[09:16] um but of course if we were to go to it let's just figure out what the price would be again it's been another couple weeks since we've looked at it let's say it went to 0.72 and by that time the 20-week moving average let's just um guess that it'll be around sixteen thousand dollars if the 20-week moving average is set sixteen thousand dollars and we get overextended uh to that upper upper downtrend channel there that we have it would correspond to almost a 33 000 bitcoin
+
+[09:43] If it were, say, if we slightly redrew the line and it were 0.74, then it would correspond to a $33,535 Bitcoin. And some of you might say, well, why does Bin say that this necessarily has to break? Well, again, if it didn't break, it wouldn't really make a whole lot of sense. And why would it not make a whole lot of sense? Well, if you extend this out, it will take it until approximately...
+
+[10:11] 2028 or so so if we extend this out go all the way over we can see that eventually the trend line will get below zero
+
+[10:20] OK, so once it's below zero, it implies that the price would always have to be lower than the 20 week moving average, which I don't think it makes a whole lot of sense considering I don't see Bitcoin trending to zero later this decade. I think it will continue to gain value over time, obviously not monotonically, but it'll have these bubbles pop, bubble, pop and continue on. So eventually we will need to break through this line because otherwise it would imply, you know, if we come up to it.
+
+[10:47] and we don't hold it, or let's say we break through it now, that's a possibility, of course. But if we hold it here and then, you know, come back down, test it again, come back up, you know, eventually, eventually we will have to break through. Otherwise, it would imply that the price of Bitcoin will just constantly stay below the 20-week moving average, which is almost certainly not true.
+
+[11:07] But it's just one more indicator that we can use to potentially get an idea of how far overextended could we be and still be pretty much in line with past market cycles. Now, one thing to also remember is if you look at the regression bands, you can see that this peak here that we had in early 2013 did not make it to the top. However,
+
+[11:33] it still hit overextension on the 20-week moving average, still went to that peak. So it's always possible that we come up to the 20-week SMA or we get to a certain level of overextension from the 20-week SMA before coming back down. That doesn't mean that the price obviously can't go higher. It just means that we need to wait a while for the 20-week SMA to catch up and so that we're not so far overextended.
+
+## [11:59] Profit taking and strategy
+
+[11:59] For now, when you're in a bubble, it's really hard knowing where the top is. You know, back in 2017, of course, there were a lot of people that thought the top was at 10K. At 15K, probably some people that thought it was at 20K. There's also a lot that thought it was at 25K and never sold. Or some people that thought it was going to go to 100K and were buying profusely at 20K. And, you know, the rest is history. Now they're up, but...
+
+[12:26] you know, the time value of their money was locked away potentially in Bitcoin if they never sold for the last several years. So, you know, when you're trending up and if you do take profits along the way, which I always think is a good idea, if you are taking profits along the way, generally speaking, if you take them and the price continues to go up in the short term, a lot of people will mock you because, you know,
+
+[12:53] They'll say, oh, you know, you said that this was the top. But again, on this channel, nothing we do here is all in or all out. Remember, dynamically DCA the sales. So if I start selling any Bitcoin, which I have started selling some, of course, as I've mentioned on the channel for the last few weeks, if I do ever start selling some, at this point, we're still fairly early on.
+
+[13:16] in a bubble in terms of a bitcoin macro bubble we're still fairly early on so i would still hold the majority of my bitcoin at this time and of course everyone on the premium list knows that i still hold a majority of my bitcoin
+
+[13:31] at this time but it doesn't mean you can't take some profits um and you know a lot of a lot of times you can take profits and and not necessarily put them into usd you could put them into other cryptocurrencies that you are you know are macro bullish on like ethereum or some other coins that you think will catch up at some point um a lot of times what i do is you know i might sell it to usd and then if there's other coins that i regularly dca i just add that to my dry powder that i
+
+## [14:09] Investment outlook
+
+[13:58] systematically move back into the market when there's other cryptocurrencies at lower risk levels so that's how i operate i understand other people might might operate differently so with that said we know that it can extend higher short-term bubbles can always exist and another thing to clear up is that when we talk about short-term bubbles we're not talking about a macro bubble right we're not talking about one of these where if you zoom in again we're talking about
+
+[14:28] these things right where we come well above the 20-week moving average we get fairly overextended and we come back down we get overextended and we come back down several times it's happened every single time you know it's impossible for some people to imagine a correction but we've had several of them in the past ranging from 20% during a bull market even up to 40% in a bull market so
+
+[14:53] I get the institutional money is here, but I think it will continue to flow in for years and years and years. I don't think it's going to be just a stampede of institutional money that takes place and we don't see any corrections whatsoever. But I guess time will elucidate the truth, so we'll see what happens. So this indicator, again, if we go to the top that we had here,
+
+[15:20] and we go there in the next one to two weeks, then it might imply a $27,000, $28,000 Bitcoin, I think around a $28,000 Bitcoin. If we were to go to the macro downtrend line that we have going all the way back to 2011, then it might imply over a $30,000 Bitcoin if we were to get there within the next one to two weeks. But again, these are, of course, subject to change because if Bitcoin were to just go sideways for two months and then move up,
+
+[15:47] then by that point the 20-week moving average will have caught up a significant amount and therefore we will no longer be quite as overextended in terms of the 20-week moving average as we are now so it's all it's not a specific number you know when people say like what's your price target what's this what's that for me it's never an absolute number because it's tell me okay tell me how we got there tell me how we get there and then we can discuss um you know the implications of that but if you just say if you just say would you buy bitcoin at a hundred thousand dollars
+
+[16:16] Well, if it went to $100,000 tomorrow, the answer would be no. If Bitcoin went to $200,000 this market cycle or $150,000 this market cycle, and then retraced back down to $75k or $50k, and then slowly worked its way back up to $100,000 over a couple years, then maybe that would be a point where I would buy at $100k. So it always depends on how did we get there in terms of determining.
+
+[16:41] you know is it a is it a potentially decent buy or is it not again i've always said for me it's not about the absolute return it's about the risk adjusted return there's always going to be cryptocurrencies that you know potentially go up um if you don't own them or you wish you owned more of them but there's always something else right there's always another time you can invest there's always another accumulation phase for bitcoin for other cryptocurrencies so for me again as it always has been it's about the risk adjusted returns
+
+[17:10] and um i'm happy with my bitcoin stack i'm i'm excited to to continue to see how high bitcoin will go i'm personally you know i personally am not buying bitcoin anymore because i'm happy to have accumulated it in the regression band for the last couple years but as i've maintained before if you're new to the market which is what i often get questions about if you're new to the market and you don't own any bitcoin then you can always get some right and and just increase your risk tolerance
+
+## [17:55] Closing remarks
+
+[17:40] realizing that the short-term ROI might not be that great, but that if you're going to hold for the next two or three years, then you should be pretty well off. Again, this is not financial advice. This is just my own opinions on the market. You need to make those decisions yourself. So hopefully this sort of macro analysis makes sense. Hopefully, looking at the regression bands, looking at the 20-week moving average in terms of how overextended it is makes sense.
+
+[18:10] If you guys like the content, remember to subscribe to the channel. My wife actually got me this shirt. I thought it was pretty cool. It says Into the Cryptoverse and it's got the logo for the holidays. So thank you to her for getting that for me. Let me know what you guys think of it. Anyways, I think that'll wrap it up. Remember to subscribe to the channel. If you guys like the content, let's go for 80,000 subscribers. Give the video a thumbs up. We have a Telegram channel, over 10,000 people. If you're looking for a community to chat crypto with, especially if the markets are going to get overheated.
+
+[18:39] you know in terms of the altcoin market pretty soon it might be nice to have a community um and i think we we do moderate it pretty well we have a lot of good moderators in there and then of course if you want access to the premium list you can check that out in the description below as well and we can we are continuing to have the holiday sale you get access to the weekly reports the weekly videos the trading view indicators that you see um the risk dashboard
+
+[19:04] on a few other things and an alerts channel on telegram a chat room as well so make sure you guys subscribe thank you guys for tuning in i will see you guys next time bye

@@ -1,0 +1,115 @@
+---
+video_id: ZZAdZd5q2no
+title: "The relationship between Bitcoin and the US Dollar"
+date: 2020-12-03
+url: https://www.youtube.com/watch?v=ZZAdZd5q2no
+duration_s: 1013
+words: 3048
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to DXY and BTC"
+  - "00:44 Visualizing market trends"
+  - "02:19 Moving averages analysis"
+  - "05:09 The DXY risk metric"
+  - "07:36 Strategic profit taking"
+  - "10:23 Macro risk assessments"
+  - "13:02 Monthly chart insights"
+  - "15:30 Final thoughts and closing"
+---
+
+## [00:00] Introduction to DXY and BTC
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin and its relationship to the US dollar. So if you guys like the content, please subscribe to the channel. Let's get to 70,000 subscribers. Give the video a thumbs up and also check out the Telegram channel, which you can find a link to in the description below. Let's go ahead and jump in. So historically speaking, we know there is a pretty cool relationship between the dollar, the US dollar index and the price of Bitcoin.
+
+[00:28] Typically, when the US dollar is not doing so well, Bitcoin tends to do pretty well. And the reverse also holds true. If the US dollar is increasing in value compared to other currencies, then Bitcoin tends to do not quite as well.
+
+## [00:44] Visualizing market trends
+
+[00:44] In this plot, we have the price of Bitcoin on a logarithmic scale, meaning each major tick is 10x. So make sure you understand what that means. This is $10, $100, $1,000, $10,000, and $100,000. And over here, I don't have it labeled, but this is the U.S. dollar index, DXY. And it goes, on this chart, it's just going from about $70 up to $105. And one of the things we can do is recognize that when the dollar is falling,
+
+[01:13] Bitcoin tends to do quite well. So we're going to highlight a few regions. So here's one. You can see the U.S. dollar index of DXY is dropping during this phase. Bitcoin's going up. And then when the dollar starts gaining value against other currencies, this is where Bitcoin starts to drop. Here's another good example. Over here, this is DXY again.
+
+[01:41] right it's dropping in this region and while it's dropping bitcoin's going up and then when it's going up bitcoin's going down and then another time over here where bitcoin went through this massive bull run and during that same period of time for the most part usd was uh was dropping and in the same manner bitcoin has started another run that started at about you know in march
+
+## [02:19] Moving averages analysis
+
+[02:07] during the big crash. And since March, the dollar has more or less been falling. And since that time, Bitcoin has been more or less going up. So we're going to try to break this down a little bit more. So the first thing we're going to do is we're going to plot the 20-week moving average of DXY. And again, this is the US dollar currency index. So this is a 20-week moving average of it. And then what we're going to do is we're going to color code Bitcoin based on whether
+
+[02:37] Bitcoin, based on whether DXY is above or below its 20-week moving average. So I know this legend might be somewhat incomprehensible. It looks like something, oh no, this looks fine. So when it's green, Bitcoin is, this is the price of Bitcoin, but it's when DXY is above its 20-week and red is below. Okay, so let's clean this up a bit so you guys understand fully what's going on.
+
+[03:01] So when we just look at this plot, you can see that the three major peaks that we've had, the three major macro level peaks that preceded a fairly extensive bear market, they occurred when DXY was under its 20-week moving average. You can see these three primary peaks. At those times, DXY was under the 20-week moving average. And during these bear markets, all three of them, one, two,
+
+[03:31] And three, DXY was above the 20-week. Now, you can see that there was a bit of lag time. By the time that DXY got above the 20-week moving average, the peak was already set. But of course, we know that when something starts going up, it doesn't instantly get above the 20-week moving average. When Bitcoin started going up from $3,800 and it rallied to $4,000 and $5,000, $6,000, $7,000, $8,000, it didn't get to the 20-week moving average until several months later.
+
+[04:00] So we can understand why it might take a while for DXY to rally above its 20-week moving average. But you can see that all bear markets are associated with an increase in DXY against the 20-week moving average, meaning it's above the 20-week moving average during all three Bitcoin bear markets. There might be some days sprinkled in where it's not, but for most of the bear market, you can see...
+
+[04:26] that in fact, DXY is under its 20-week moving average, or above its 20-week moving average, and then when Bitcoin is in its macro-level peak, DXY is under the 20-week moving average. So clearly there's a relationship there. If we want Bitcoin to do well, then typically, historically speaking, that means DXY is not doing quite as well. But it's not always the case. For instance, if you look at this peak here,
+
+[04:54] it actually corresponded to DXY also being above the 20 weeks. So Bitcoin was doing well, and at that time, DXY was also doing somewhat well. So what we're going to do is we're going to try to break it down even further and see if there's anything more that can be learned. So one of the things we can look at is, and I made a quick risk metric for DXY. I might tweak this as I have more time, but I wanted to go ahead and get the video out because there were a lot of people talking about it in the Telegram channel.
+
+## [05:09] The DXY risk metric
+
+[05:22] and i do think it does provide value so this is a risk metric on dxy and all we're doing is we're color coding bitcoin based on
+
+[05:32] the dxy risk metric okay so it goes in this instance it goes from around 0.5 to one you might be curious as to why it doesn't go down to zero or down to 0.1 or 0.2 well it's because dxy we can take it back much much further and it's just in the last 10 or 11 years the risk level has been between around 0.5 to 1.
+
+[05:53] And what you may notice is that at these peaks, at all three of these peaks, we get into the blue region, meaning at that time, DXY, the risk on the dollar, is getting to pretty historic low territory, pretty historic lows, okay? Right now, you can see we're getting it pretty, pretty, when we're, say, below 0.65, it means the risk on the dollar is getting pretty low. It's been getting hammered and hammered and hammered.
+
+[06:20] And we would assume that at some point it would turn around, but we also recognize that these phases can last for months before anything can change. And you can see during all three major peaks, this one, we were all the way down here around 0.5. In this one, we were all the way down here around 0.6. And in this one, we were just below 0.7. So in all three major peaks, the risk was...
+
+[06:48] you know approximately 0.7 or below for dxy and then this one
+
+[06:55] which, by the way, remember, the DXY was above the 20-week moving average, but we can see here that the risk on DXY was still relatively high, around 0.75, maybe even a little bit higher. So while they may appear to be the same because they're both above the 20-week moving average, or DXY was above the 20-week moving average and Bitcoin is also doing well, we can see here that the risk on DXY
+
+[07:19] it wasn't quite as low as it was during the second later peak. So you have three major peaks. And then you can also see during the bear markets, the risk on DXY was a lot higher, reaching around 0.8, even going up into the 0.9 to 1 territory, again here around 0.8. So what this tells us on a macro scale is that when Bitcoin is going through these massive bubbles and you see the risk, if the risk on DXY is going down and down and down,
+
+## [07:36] Strategic profit taking
+
+[07:48] and we know that the Bitcoin risk might be going exceedingly high, then there could be a great opportunity to convert profits back to Bitcoin. Now, I know a lot of people that are into crypto might be of the mentality of never trading back to USD because of the narrative of whatever it is related to the dollar. We're not going to get into the sensationalist stuff. I'm a little bit more pragmatic on this channel. At the end of the day, I want to secure profits.
+
+[08:18] into something that's a little bit more stable than Bitcoin, because I don't want to ride, you know, if you've been in crypto long enough, it's not fun riding, you know, 70, 80 percent drops. And while ultimately we would expect Bitcoin to recover from those 70 to 80 percent drops, you still have to spend many, many years waiting for that recovery. And there is such a thing as the time value of money. You know, if you let's say you want to buy a house.
+
+[08:45] and you own a certain amount of Bitcoin, and it goes up to a certain level, and that could be a nice down payment on a house, maybe just outright buy the house, and then you decide, okay, I'm just going to hold on to Bitcoin, and then it drops 80%. If your family needs that house now, it might not be that timely to have to wait, say, four or five years to get back up to that same level. So this is why, in my opinion, it actually does make sense to convert back to fiat, back to stablecoins, whatever it is. This is my opinion. I'm sure a lot of people disagree.
+
+[09:15] um but i just wanted to give my thoughts on that so when we have these major blow off tops if you're looking to take profits from bitcoin you could obviously sometimes take profits to other coins like ethereum or maybe a few other coins um but at the end of the day you know once once bitcoin has hit that new paradigm shift and it starts to come back down and all coins get drugged down with it
+
+[09:39] uh then i think it can be a good time to you know to basically run for the hills so to speak and and exit to the safety of fiat or stable coins and you can see you know normally i color the risk metric based on bitcoin so it would be red here red here right here and right here but again this risk metric is based simply on the dollar and we can see again that all three major peaks the risk level got pretty low in terms of
+
+[10:07] where it historically has been for since bitcoin has been around and during bear markets it was historically high so in bear markets to reduce risk you can convert usd to bitcoin and during blow off tops to reduce risk you can convert bitcoin back to usd if we take out the color coded dimension and then plot the dxy risk on the secondary y-axis you can see general areas of say lower valuation lower risk and higher risk
+
+## [10:23] Macro risk assessments
+
+[10:35] For instance, if you look at each bear market, you can see the risk on DXY was rather high. Here it was around 0.8. Here it went all the way up to the 0.99, somewhere in that ballpark. And then here it even reached, it was around 0.8.
+
+[10:51] during this bear market. So during all three bear markets, major bear markets that we've had, the risk was relatively low. And you can even see over here before this, you can't even call this a bear market. It's just when it started out, the risk was also around 0.8. So all three times or all four times that preceded a major move, the DXY risk was actually around 0.8 or higher. Contrary to that, when you look at the
+
+[11:19] peaks of bitcoin so here you can see the risk on dxy was all the way down here at around 0.5 um during this one it was a little bit higher around 0.7 and then on this one it was also around 0.5 and now you can see the risk on dxy is coming back down um it's still not as far down as it was say in in 2018 early 2018 it's not as far down as it was in say 2011. it's already further down than it was here
+
+[11:45] in in 2013 late 2013 and 2014 and again this this metric is not meant to be something that um can definitively tell you where the top is or where the bottom is but it's just one more tool that we can use to help us understand the markets help us understand some of the chaos in the markets try to just get a better understanding of what's going on and i think that by tracking the the us dollar the valuation of the us dollar
+
+[12:13] uh can help us do that so we also want to to segue into uh just a couple of the the trading view charts so if we do that before we before we continue i want to remind you that if you like the content subscribe help us get to 70 000 subscribers and remember we do have a black friday promotion for the premium list going on so if you want to check that out you can find that in the description below make sure you sign up before it expires you'll get access to weekly reports weekly videos we'll be adding the
+
+[12:43] this risk level of the dollar to that you also get access to the telegram alerts channel the telegram chat room the some of the trading view indicators and a risk dashboard among a few other things so you get access to a whole lot of stuff make sure you check out the black friday deal and subscribe to the channel so the other thing i wanted to draw your attention to is this is a monthly chart for dxy and i think it's interesting because even you can if you just look at it you know you can see from uh
+
+## [13:02] Monthly chart insights
+
+[13:11] from say 2014 uh 2015 this was when usd the the dxy was going up and we know that's when bitcoin was dropping that was the bear market and then here starting in 2016 early 2017 usd was dropping and we know that bitcoin was going parabolic during that time um in the same manner in 20 you know 2018
+
+[13:34] you can see USD is increasing and during that time we know that Bitcoin was losing value. And then starting in March or so, this started going down and that's when Bitcoin started going up. Another useful insight that I found was that it seems like in 2017, you can see it was moving down, moving down, and then it had this quick bump up starting in August through September approximately. August through September, USD increased.
+
+[14:03] in 2017 and if we go look to see what happened in 2017 in september august and september you can see that actually was a time when bitcoin went down a little bit um so i think that was interesting as well and then if you go back and look to see okay well this year we saw a move back up in august and september october this time frame usd started going back up in the intermediate time frame and during that same time period over here
+
+[14:34] September, late August, September, October, early October, this is when Bitcoin dipped back down. So there are some similarities that we can see between, say, this dip here that was similar to August of 2017, or the move back up in August of 2017, and then here in September of 2020. And then both times, it also corresponded to Bitcoin having a pretty nice short-term correction.
+
+[15:01] One of the things that I think this will be useful for is that if we do see a turnaround of DXY, of the US dollar, whenever we see a turnaround, whether it's next month, two months from now, a year from now, whenever that might be, it could be a good indicator to help us understand, you know.
+
+## [15:30] Final thoughts and closing
+
+[15:23] corrections in in the cryptocurrency market just by looking at the the us dollar currency index so i hope this makes sense i hope this is useful to some people i know these types of videos uh are not necessarily the most riveting but at the same time uh i think they're probably the most uh useful in terms of educational content so if you guys like the content remember to subscribe to the channel give the video a thumbs up and also check out the telegram channel in the description below
+
+[15:51] And remember, you can share these videos with a friend. Maybe they're not into Bitcoin, but they understand USD really well. They understand DXY. And then show them the relationship between DXY and Bitcoin and show them how Bitcoin can be a way, in fact, to reduce risk. But at the same time, there will be days that come with Bitcoin that you could argue the opposite, that you can go back to USD in order to reduce risk.
+
+[16:18] And again, this channel is not meant for day trading in any way. We look at macro moves in the market and try to stick to long term strategic plans for making money in the market. Again, this is not financial advice. We just look at historical trends and try to inform our future decisions. So again, subscribe to the channel. Let's get to 70,000 subscribers. Check out the Telegram channel in the description below. Give the video a thumbs up to help out the algorithm, if you will. Turn on your notifications and check out the Black Friday deal.
+
+[16:47] which you can find a link to in the description below. That'll wrap it up for the video. I hope you guys enjoyed it, and I'll see you next time. Bye.

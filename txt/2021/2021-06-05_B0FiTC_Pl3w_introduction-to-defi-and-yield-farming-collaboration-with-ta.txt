@@ -1,0 +1,187 @@
+---
+video_id: B0FiTC_Pl3w
+title: "Introduction to DeFi and Yield Farming (Collaboration with Taiki Maeda)"
+date: 2021-06-05
+url: https://www.youtube.com/watch?v=B0FiTC_Pl3w
+duration_s: 1781
+words: 5658
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:12 Video Overview"
+  - "01:37 What is DeFi?"
+  - "01:58 Borrowing & Lending (AAVE)"
+  - "03:42 Decentralized Exchange (Uniswap)"
+  - "05:55 What is Impermanent Loss?"
+  - "09:10 What is Yield Farming?"
+  - "11:15 Analogy for Liquidity Mining (Facebook)"
+  - "12:50 How to Get Started with DeFi"
+  - "14:20 Tutorial: Let’s Generate Passive Income!"
+  - "15:45 AAVE: Borrow & Lend"
+  - "16:48 Curve: 20% APY on Dollars"
+  - "20:06 Sushiswap: Providing Liquidity"
+  - "25:42 Wrap Up & Summary"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about an introduction to defy and yield farming and in order to do so we're actually going to bring on someone to the channel his name is taiki he has his own youtube channel and i would encourage you if you're not already subscribed to taiki go over to his channel right now hit the subscribe button we'll leave a link to that down in the description below
+
+[00:27] Make sure you guys go check him out because he covers a lot of things that we don't really cover on this channel. So it's a pleasure to have you here, Taiki. He's had a YouTube channel for about six months. It's growing relatively quickly and I'm excited to see where it goes. So thanks for coming on the show. Yeah, thanks for having me. I'm really excited to be on Ben's channel. And in the past few months, the crypto market's been really volatile. So your approach, like your calm, cool and collected.
+
+[00:56] approach to the crypto market does it really help me navigate the cryptovers but that being said i'm really let's just let's just jump in like yeah what is yield farming for people that are entirely new like what would you how do they get started with all this stuff yeah so this is going to be the overview of the video um i'm like really new to the crypto space as well i entered the crypto market roughly six months ago so i wanted to simply go over like what is defy
+
+## [01:12] Video Overview
+
+[01:22] And then go over two of the major sectors, bottom lending and decentralized exchanges, and then go over yield farming. DeFi and yield farming seems like a buzzword that a lot of people don't really understand, but I want to simplify it the best way possible. And to go over that, I want to just go over a few examples. So when I think about DeFi, DeFi is...
+
+## [01:37] What is DeFi?
+
+[01:40] It's a killer use case for Ethereum and blockchain because it essentially allows for the peer-to-peer borrowing, lending and transfer money, not through a financial intermediary, but through smart contracts and code. So DeFi essentially says, let's remove the middleman and see what happens. And to really understand the power of DeFi, I think going over two protocols, DeFi for lending and borrowing for Aave. And if you think about lending and borrowing, this is how banks make money, right?
+
+## [01:58] Borrowing & Lending (AAVE)
+
+[02:08] As retail investors, we take our hard-earned cash, our fiat, and deposit it into a bank. And the bank generously gives us a 0.05% interest rate. And the bank will take your money and just lend it out to, I guess, credit card loans or other businesses. They'll charge 5% to 10%. And they clip the difference, and that's their profit. But DeFi says, what if we remove the bank in the middle and replace the bank with a smart contract, a protocol? In this case, Aave.
+
+[02:35] Aave is one of the largest DeFi lending and borrowing protocol, and it's built on the Ethereum blockchain. Essentially, Aave removes the middleman of smart contracts, allowing anyone to be their own bank. So this is what the user interface for Aave looks like. There's roughly $8 billion locked in the protocol, at least on the Polygon ecosystem. If you combine Polygon and Ethereum, there's over $20 billion locked. And if you look at the USDC tab here,
+
+[02:59] You see that if you borrow, sorry, if you deposit USDC into Aave, you can earn roughly 1.73% in dollars, right? Which is much better than what the banking system gives you. And if you want to borrow dollars, you don't have to ask for permission, right? There's no AML KYC process. You don't need to apply for any loans. You just have to put...
+
+[03:21] you just have to post collateral and borrow against that collateral and because you know DeFi is anonymous it's permissionless it's trustless all loans have to be over collateralized so if I deposit ten thousand dollars worth of collateral I can borrow up to eight thousand dollars against it depending on the type of collateral that you post okay so that's a brief overview of what a lending and borrowing protocol looks like but now let's go over what a decentralized exchange looks like so the largest these
+
+## [03:42] Decentralized Exchange (Uniswap)
+
+[03:46] The largest DEX on ETH is Uniswap. I think Ben owns some tokens as well. And it's a decentralized exchange. It allows users to swap any ERC20 token with another ERC20 token without the need of a centralized intermediary. And the ERC20 token just refers to a token on the Ethereum blockchain. So this is what the user interface looks like. You just take one asset, let's say USDC, and you want to buy ETH with it. You just say, you know, I have this much USDC. I want to buy this much ETH. And you can just swap these tokens.
+
+[04:16] immediately and how this works on the back end is that there are things these things called liquidity pools and to simplify it i like to think of these liquidity pools as little fish pools where there's a 50 50 ratio of two assets so in this case usdc and eeth and if you want to buy ether with usdc you essentially throw in usdc into the pool and pull out ether on the other side so this is only possible because there are
+
+[04:40] thousands of people all around the world that provide liquidity for this particular pool. So you see that there's over $400 million locked into this particular protocol. But if you think about it, what is the incentive for people to provide liquidity? Well, the incentive is that these liquidity providers earn a 0.3% fee on all trades proportional to their share of the pool. So if you provide liquidity, you essentially earn the fees that Uniswap charges.
+
+[05:04] And you see that in the last 24 hours, roughly a million dollars of fees have been generated. So just to do a quick experiment, a thought experiment, let's say there's roughly $400 million locked in the liquidity. And let's say I'm a whale. I'm not a whale, but let's say I provide $400 million of liquidity to this USDC eat pool, which means I have 1% of all the liquidity, right?
+
+[05:28] which means i'm entitled to one percent of the fees generated by this particular pool so if i deposited four million dollars then i would earn one percent of the fees so ten thousand dollars and that's the way uh you know these d5 participants generating income on their crypto assets it's not a bad thing for 24 hours yeah what was that i said that's not a bad take for 24 hours yeah 24 hours
+
+## [05:55] What is Impermanent Loss?
+
+[05:51] Yeah, definitely not. So you might be asking, what is the downside to providing liquidity? It seems like it's just free money, right? But there is one downside. There is one major downside, which is called impermanent loss. And the definition of impermanent loss is the opportunity costs of providing liquidity relative to holding the two assets.
+
+[06:11] This is a really confusing definition. So let's just go over an example to really bring it home. So let's take this exact same liquidity pool, USDC, ETH. And let's say we're back to better times when the price of Ether is trading at $1,000. So if you want to provide liquidity, you have to deposit a 50-50 ratio of these two assets. So 1 ETH and 1,000 USDC, and you can be a liquidity provider.
+
+[06:35] And let's say there's after I provide liquidity, the pool now has 10 ETH and 10,000 USDC, right? So I own 10% of the pool, which means I'm entitled to 10% of the fees. So let's say ETH moons, right? We're back to even better times back in early May when the price of ETH trading at roughly $4,000. But now you see that 10 ETH is now worth more than 10,000 USDC. And you have to remember that these pools have to have a 50-50 ratio of these two assets.
+
+[07:04] So what ends up happening is that liquidity pools, it's going to rebalance. So if ETH goes up in value, it's going to sell some ETH and buy more USDC with it so they can meet in the middle, right? So there's an equilibrium. So now there has to be an equal ratio. There's now 5 ETH and 20,000 USDC in the liquidity pool. But also remember that now you have 10% of the liquidity pool. So when I pull out, I get 0.5 ETH and 2,000 USDC instead of 1 ETH and 1,000 USDC.
+
+[07:32] So this refers to the impermanent loss, where if I just held these two assets, I would have $5,000. But because I provided liquidity, now I can only take out $4,000. And this is a 20% impermanent loss. Obviously, you earn fees in the middle, so maybe you earn more than $1,000 of fees, and then it's all worth it. But this is the risk of providing liquidity. And this is this quick table of if one asset moves up too fast, then this is how much impermanent loss you would gain.
+
+[08:02] It seems like to some degree, you know, there might be some reason, because I've experienced this myself before, and I really like liquidity, providing liquidity. I've done it before on Uniswap. I really like it when assets are just trading sideways. Oh, yeah, yeah. That's the best case scenario. Once you start getting all this volatility, it becomes a much harder game to play. And so this is a very useful tool, I think, for, I mean...
+
+[08:29] even in a bull market or a bear market it can still be useful but when markets are going sideways you know uh providing liquidity i think is a great way to just earn um on these on these platforms yeah exactly and like you said like if if you're like pairing like two like very volatile assets you might incur impermanent loss but if you're pairing two uh two assets that are correlated right uh you might just gain the fees and incur zero impermanent loss so
+
+## [09:10] What is Yield Farming?
+
+[08:57] But if you actually pair the two same assets, for stablecoin and stablecoin, there's literally zero impermanent loss and you just earn all the fees. So now that I went over lending and borrowing and decentralized exchange, let's just now go over what yield farming is. And yield farming, to simplify, is a way to generate high yield with your crypto assets. In other words, getting paid to use DeFi applications to bootstrap growth.
+
+[09:23] And the one, I guess, liquidity mining program, the yield farming, I guess, platform that I like to use is Polygon and Aave. Polygon was a scaling solution for Ethereum that launched roughly over a month ago. And, you know, when they first launched, there was no liquidity, right? There was like no money in the Polygon ecosystem. So to incentivize users to bring on their liquidity onto Polygon, they partnered with, you know, these DeFi blue chips like Aave and said, you know what, guys, like, you know.
+
+[09:50] we launched we're partnering with Aave if you want to use our platform like we'll literally pay you to use it right if you want to just try it out if you don't like it you can leave but if you like it then you can stick with us and we'll pay you to use it so this idea is that these liquidity mining programs they're paying you to use the platform right so going back to Aave here you see that deposit apy is 1.73 but below it you see there's a little matic icon with 2.3 apr so this is like how much matic is paying you to use Aave and you see that on the borrow apy
+
+[10:20] you pay 2.92% interest, but Matic will pay you 3.5% to borrow. So what I've been doing is I've been posting collateral, earning interest, borrowing dollars against it, also earning me interest. And with the dollars I've been borrowing, I've been putting it into other yield farms, earning me yield. So it's like yield on yield on yield. And you can do this with dollars.
+
+[10:41] this is the way i've been generating passive income with my dollars is there um how long is there any timeline for how long that's going to last where they essentially pay you to borrow yeah so these things don't last forever uh with the obvi partnership this is actually going to go on until april of 2022. um these the rewards are front loaded in a way so it's going to go down over time but i mean there are liquidity mining programs like everywhere so if you're nimble enough and if you do your research then they're like
+
+## [11:15] Analogy for Liquidity Mining (Facebook)
+
+[11:10] always opportunities to earn yield on your assets uh yeah that being said um if i guess like if you're hearing about this for the first time it might seem like like you're just there's like minting new tokens like this like this doesn't even make any sense like what is the what is the risk right but if you think about it um it's it's a really new and innovative form of capital formation because the analogy i like to use um with liquidity mining is like let's take a look at facebook because facebook their value comes from network effects
+
+[11:38] If my friends were on Facebook, I wouldn't download it. And if I don't have a network of people that are on Facebook, then Facebook is worthless. So you would think that maybe Mark Zuckerberg would incentivize early users by giving them 10 shares of Facebook stock. This is similar to liquidity mining, where these companies will incentivize early users by giving them these tokens or stock.
+
+[12:01] Obviously, Facebook can't do this because it's a security, but it's a similar idea. Early adopters would, you know, if they have Facebook stock, then they would show it to their friends as much as they can because if Facebook becomes so successful, then they would be rich. That's a similar idea where these protocols, they have no liquidity to begin with. And to incentivize users to come on, they're like, you know what? If you provide liquidity, we'll give you tokens. And with these tokens, you can either accumulate them, right? If you want to speculate on the future price of these assets, or if you just want to take advantage of these high APRs, you can just...
+
+[12:30] take these tokens and just dump them for an asset that you actually want. So this is like the idea of yield farming. You can yield farm assets to speculate on or yield farm assets, then dump them for Bitcoin, like StackSats, buy Ether, or just buy more dollars. And this is the way I've been generating passive income with my dollars. Yeah. So, you know, essentially being paid to use DeFi. Sounds cool, but where can I get started?
+
+## [12:50] How to Get Started with DeFi
+
+[12:55] What I always recommend to my friends and family is, if you're new, I would start off with the DeFi blue chips and learn how these decentralized applications work. These DeFi blue chips, they've been battle-tested, they've been audited many, many times. There's billions of dollars locked into these protocols, so it's relatively safe. There's always smart contract risk, but I guess the larger protocols pose less risk. And once you're comfortable, you can expand and experiment with it.
+
+[13:21] And because if you think about it, like if you're long ETH, you're essentially long DeFi because DeFi is a killer use case for during blockchain, at least in my opinion. So I believe that allocating even a small percentage of your portfolio, just to experiment with DeFi, will lead to significant alpha in the future. So that's what I always say to my friends. And I think polygonomatic.
+
+[13:43] is the best way for new DeFi users to just try things out because they essentially have zero transaction fees. So even if you have a smaller wallet, you can still participate in DeFi. Like me personally, after using Nick Olive and these DeFi applications, I became more and more bullish on ETH and these DeFi tokens. Yeah, so if you have time, I'd like to just do a quick tutorial with Ben.
+
+## [14:20] Tutorial: Let’s Generate Passive Income!
+
+[14:08] and i'll serve my screen and borrow and lend on aave and also earn 20 apy on curb on this dollars and also farm sushi and matic tokens with dollars by providing liquidity on sushi swap all right so if you want to use d5 the first thing you need to do is download metamask and you can just this is like a chrome add-on and you can also use it on your mobile phone or safari and you have to set up metamask for the polygon ecosystem and i can provide all the links to you in the description below
+
+[14:35] And once you set up the MetaMask and set up your Polygon ecosystem, what you have to do is you have to essentially bridge assets to the Polygon ecosystem. So the bridge I personally use is the Matic bridge, the Polygon bridge. So for me personally, I bought Ether on Coinbase. I bridged it to the MetaMask wallet. And then I took Ether from Ethereum blockchain to the Matic ecosystem through this link.
+
+[15:05] bridge over even this much either. You can just transfer here and it'll take roughly 10 minutes to bridge. So I'm going to assume that we already did that. And let's just go over how do we use Aave, how do we use Curve, and how do we use Sushi to generate passive income on crypto. And there's this website called matic.supply where this is a faucet that essentially gives you free Matic tokens. And you need Matic tokens because this is the gas token that you need to essentially run these smart contracts.
+
+## [15:45] AAVE: Borrow & Lend
+
+[15:35] And this is a free way to use Matic. And with 0.001 Matic, you can do up to 100 basic transactions. So it's really, really easy, and it's really, really cheap. So here's Aave here. As you can see, I already have $1,000 of USDC in here, which is earning me this much interest. So let's just use Aave to borrow dollars. So let's just say I want to just borrow $200 worth of USDC. You don't have to ask for permission. You don't have to, you know,
+
+[16:03] fill out an application or a loan all you do is just fill out these smart contracts give approval and you can just easily see and now i already have 200 borrowed which is i'm paying three percent uh to borrow but i'm also being paid 3.07 so it's it's essentially a free loan and with this with these dollars uh do you have any questions no i mean i was just i think it's yeah it's basically just a free loan because you're paying for it you're getting paid back
+
+[16:30] um to use their network of course that won't last forever but you said april 2022 um yeah yeah yeah i mean it's it shows you how powerful this stuff can be yeah and at the top right you can see that i'm just like earning just free matic tokens right uh which is super powerful uh and one of the applications i'd like to talk about is curve right this is a decentralized exchange uh that focuses on uh i guess dollars um just go over to the home page here
+
+## [16:48] Curve: 20% APY on Dollars
+
+[17:01] And Polygon and Curve, they also have a liquidity mining program where if you deposit, if you provide liquidity on dollars, you can earn 3.5% paid in dollars, as well as 18.2% paid in Matic. So this is 21.5%. This is like yield on yield on yield. So as you can see, I'm combining Aave and combining Curve to generate more yield. And obviously, if you want to put $1,000 into Curve, you can generate.
+
+[17:25] more gains, but I'm just showing how you can combine these different DeFi applications as kind of like Lego blocks to generate yield. And I think it's good practice to start using these protocols. So you can click on that, go to the deposit tab, take the $200 that I'm borrowing, and just deposit and stake engage. And this is going to be roughly four transactions. And because transaction fees are new zero, it's really, really easy to use. If you were doing this on the Ethereum blockchain, it would take like
+
+[17:54] 20 to 40 dollars per transaction so ethereum is really good at pricing retail out but with matic it's a it's a scaling solution uh so it's really really easy to use and i argue that you know if you're a newly user in d5 you'll understand the space better so in the future as blockchain becomes and crypto becomes more mainstream you'll just have like more knowledge and more alpha and uh yeah so i yeah so now i have 200 here deposited into polygon
+
+[18:22] which is going to earn me yield on dollars and yield on Matic. And if you go to the withdrawal tab, I can just claim my Matic whenever I want. I mean, I just deposit it, so I'm not earning any yield. But, you know, I'm just earning passive income on your dollars. That being said... What's interesting is, you know, with Matic over the last several weeks, I haven't actually spoken about Matic on my channel, but I probably will be one we talk about. With the price going up so quickly, some people can be hesitant.
+
+[18:52] to maybe buy it this is just a way you can get some without you just kind of get it for free to some degree i mean just taking out a loan earning entry or yield farming and whatnot um do you feel like this do you feel like this is helping to drive i mean i know you're not necessarily talking price but i mean do you think this is somewhat responsible for the surge in price on matic recently or is that you think it's completely unrelated
+
+[19:14] Yeah, I definitely think so. There's so much usage for automatic and polygon ecosystem. I mean, I remember when BNB just shot up from $40 to like $700 in the span of a few months because of Binance Smart Chain. And similarly, like over a month ago, there was like $1 billion locked in Aave. And now there's $8 billion. So there's a search for yield. And as more and more people deposit, there's more trust, right? Because like Aave is like a trusted DeFi application.
+
+[19:42] Polygon has this partnership with these larger DeFi blue chips. I think it's building more trust. And because the user experience is so seamless, I mean, I've been having a lot of fun just farming Matic essentially for free using my dollars. So like you said, like you can form these volatile assets, right? You might be like, if you're conservative, you might not want to buy them like with your money, but you can just literally accumulate them with your dollars. And similarly, last thing I want to go over is providing liquidity. So let's see when I'm providing liquidity for USDC.
+
+## [20:06] Sushiswap: Providing Liquidity
+
+[20:12] Dai, right? So these are two of the same assets. So you're not going to be facing impermanent loss risk. So you can add liquidity here. This is what it looks like. And the cool thing that I'd like to do is I can literally like use Aave to just, I guess, earn or just borrow two assets. So example, Dai and USDC. So right now I'm being paid to provide liquidity because of these liquidity mining rewards. So I'm just going to borrow 200 Dai.
+
+[20:42] and 200 usdc right so 50 50 ratio of two assets and then deposit it into uh sushi swap to earn yield so let's borrow more here and there's this thing called the health factor um but because i'm essentially using dollars to borrow dollars i can be a little more aggressive in like how much i'm borrowing against my collateral uh but if i'm posting something like bitcoin or eat as collateral which is a volatile asset i wouldn't want to be super risky or super aggressive in terms of like
+
+[21:15] borrowing too much against it because if the value of your collateral goes down then you're at risk of being liquidated right yeah so let me just refresh this in case it uploads updates you know while that's refreshing one thing i i've you know i've noticed in terms of yield farming and whatnot is some places they seem to have rates that are are somewhat believable that makes sense um
+
+[21:40] And then other places, it seems like it's like, how could that even be remotely sustainable? Are there risks associated with it that are not being fully disclosed? I mean, like these rates seem a lot more reasonable. But if you start exploring yield farming and, you know, this stuff, if you just barely go down that rabbit hole, you'll start seeing 40 percent APY, 80 percent APY, 100 percent APY. And I guess like.
+
+[22:06] how how does someone navigate that or how do you navigate that and trying to figure out like what are ones that make sense and will stand the test of time to some degree obviously rates will come down over the long haul i think for everything but how do you how do you weigh those risks when you're figuring out hey is this a good yield farm or is it or is it too risky to take on yeah so as with anything
+
+[22:30] like with with the more risk you take um i guess it also comes with higher rewards uh so i'm just showing examples of of a crib especially because i consider them safe i mean they've been around for many many months and they have billions of dollars locked into them they've to my knowledge they've never been hacked so you know i can consider these yields to be safe um because there are like these are amazing yields i do think they're going to go down over time but in the meantime like uh
+
+[22:58] you know, I can take advantage of these yields because I guess DeFi is such a new ecosystem that it's not being taken advantage of. And sometimes I encounter these yield forms with like 10,000 APRs and 10,000 APYs, and those are definitely higher risk. And obviously, like if they are, if they are like good yield forms, then it's going to go down because more like money will flow to the best yields, right? So I generally, I generally focus on these lower risk yield forms with my dollars just to be conservative.
+
+[23:28] But I mean, I feel like just using these DeFi applications will just lead to tremendous knowledge about what makes DeFi so valuable. And if you think about why ETH has been going up so much, it's because there's so much use cases in the DeFi ecosystem. Okay, so while we were talking, I just provided liquidity for USDC and DAI. So I can just go to the yield tab here and click on this particular pool.
+
+[23:57] And you can see that I have some LP tokens, and I need to essentially stake them in here to earn the 20% APY. Let me just approve it here. And similarly to the liquidity mining rewards, Sushi also has a liquidity mining program with Polygon. So you can earn this particular, I don't know if you can see it here, but this pool is giving you 440 Sushi per day.
+
+[24:25] roughly 6 000 matic per day right distributed like across different liquidity providers so if you're you know if you're a more conservative investor and you're you might want to speculate in the price of matic or sushi in the future but don't maybe you don't want to buy it with your like dollars out right well this is a way to use your dollars provide liquidity and form these tokens uh to accumulate them over time um i guess it's uh instead of instead of just outright taking your money and then
+
+[24:52] buying them you're you're getting them in a in a different way that still has its risks of course still has risk but it's a completely different completely different game to play i guess than just buying it at spot price and hoping hoping the price goes up yeah yeah and yeah so this this has been like the yield forming that i've been deploying and as you can see i just provided liquidity then i staked these liquidity uh lp tokens
+
+[25:19] uh to like prove that like hey hey so she saw i'm providing liquidity and now as you can see like i've already accumulated point i mean barely anything but over time this will add up right don't schedule your forbes interview just yet right yeah don't schedule your forbes interview just yet but uh yeah i'm sure that you know forbes will talk about defi in the future and you'll be like i already know this stuff yeah so just to wrap up you know i have dollars deposited on ave earning yield i'm borrowing
+
+## [25:42] Wrap Up & Summary
+
+[25:48] I borrowed $200 of USDC, being paid to do so, or essentially free, and earning yield on Curb, right, 20%. And I also borrowed $200 with the DAI, $200 with the USDC, which I'm being paid to do so. And now I'm earning roughly 20%, right, in yield and earning Sushi Matic tokens. So this is the power of DeFi, taking your dollars, putting them to work, generate passive income. And with Matic, the transaction fees are so low that...
+
+[26:17] It's really, really easy to just, you know, test the waters, experiment with it. And I guarantee that, you know, once you start using these DeFi applications, your conviction in crypto and DeFi will only grow. And yeah, that's the end of the video. Well, I want to ask a couple more questions. So when we talk about this yield farming, sort of the catch-22, right, of yield farming is, hey, everyone wants to yield farm.
+
+[26:43] But you don't really want to tell people what your yield farm is, because if everyone starts doing it, then your yield will go down. So it's one of these things where it's like it's hard to learn about the best, you know, the best way to farm. So my question, I guess, is you just showed us one of the things you're using. If if 10,000 people were to just go do exactly what you just did, does it affect your returns at all?
+
+[27:08] Yeah, well, if more and more money piles into these yield opportunities, my yields will go down. That's like the risk of the yield farms, I guess. It's like if you find a good yield farm and other people find out about it, then I guess my yields get hammered. But I like to be transparent about these types of things because I think with DeFi...
+
+[27:30] I feel like not a lot of people really understand DeFi, but a lot of people own ETH, so they're effectively long DeFi. So I just like to showcase these opportunities. And I'm pretty passionate about personal finance. So I think instead of putting your, I guess, dollars at a bank earning zero interest, you can even use Blankify to earn over 8% interest or just start using these DeFi applications.
+
+[27:57] And, you know, once you start like understanding like this ethos of decentralization and it's removing the middleman with smart contracts, you'll understand like, oh, maybe this is a better system. Maybe this is the future of finance. And, you know, these questions are something that I consider every single day. And, you know, it just adds on to my conviction in DeFi. Well, I think it's great that you're sharing this stuff. I mean, to some degree, I mean, we're still relatively early compared to people that might.
+
+[28:25] started doing it in 2025 or 2028 you know and and i think it's great that you've shared this stuff hopefully hopefully this tutorial is going to be useful for some people out there that they've heard of yield farming they've heard of defy and then they don't really know you know what to do with that and they don't really know a trusted source it's great that you showed us some of the as you as you call them like the the blue the blue chips just you know of of this uh yield farming type stuff and and so that
+
+[28:51] These are ones that have at least so far, they've stood the test of time. They don't really seem like you're going anywhere. And you're basically just getting paid to take some loans at some places. And I guess those aren't going to last forever. But anyways, it was great to have you on.
+
+[29:13] If you're watching, if you're still watching, if you made it through the whole video and you're not subscribed to Taiki yet, I still would encourage you to go subscribe to him now. I think he's got 20 or 30,000 subscribers, something like that. So let's help him out, help grow his channel. But yeah, everyone, thank you. Thank you guys for tuning in. Make sure you're subscribed here if you're not. And hopefully we'll continue to talk about this stuff in the future. See you guys next time. Thank you.

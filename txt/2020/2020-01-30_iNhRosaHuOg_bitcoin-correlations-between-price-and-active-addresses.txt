@@ -1,0 +1,82 @@
+---
+video_id: iNhRosaHuOg
+title: "Bitcoin: Correlations between price and active addresses"
+date: 2020-01-30
+url: https://www.youtube.com/watch?v=iNhRosaHuOg
+duration_s: 528
+words: 1491
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to Analysis"
+  - "00:22 Data Source and Citations"
+  - "00:46 Log-Log Scale Methodology"
+  - "02:10 Price and Address Growth"
+  - "03:56 Time Duration Analysis"
+  - "05:06 Future Milestones"
+  - "05:54 Trend Lines and Oscillations"
+  - "07:05 Future Price Speculation"
+  - "07:59 Conclusion and Community"
+---
+
+## [00:00] Introduction to Analysis
+
+[00:00] hey guys thanks for jumping back into the cryptoverse today we're going to talk about bitcoin we're going to be looking at the price of bitcoin versus the number of active addresses with a color-coded time dimension so if you guys like this content please subscribe to the channel and turn your notifications on and like the video and check out the telegram and discord channels in the description below
+
+## [00:22] Data Source and Citations
+
+[00:22] so i first want to give a shout out here to coinmetrics.io they have some community data there that is freely available and this is where i got the number of active addresses from so i'm just giving them a shout out just because i like to i want to just cite the source for the for the data and especially if anyone else wants to to play with the data you can just go find it at coinmetrics.io
+
+## [00:46] Log-Log Scale Methodology
+
+[00:46] So, what we're going to be looking at today is the price, again, but this is on a logarithmic scale on the y-axis, and then we're looking at the number of active addresses on a logarithmic scale on the x-axis. Now, you can see that we have a color bar over here, this legend, or a color bar that goes from 2009 out until 2020.
+
+[01:13] So, you know, when we're dark blue over here, early on, I should say, when we're dark blue, that means we're in, you know, the early phases of Bitcoin. We're in like 2010, moving into 2011. And as we get into the lighter blue, that's more around 2012, 2013, into the lighter green.
+
+[01:35] 2014 is going from, say, the greenish to the yellow as we get into 2015. And then 2016 is orange. And then 2017 is, you know, moving into this orangish-red. And then we go into red and then dark red as we get into 2020. So I hope that makes sense. Each data point is color-coded with respect to the date at which it is representing. And there is a single data point for every day. So keep that in mind.
+
+## [02:10] Price and Address Growth
+
+[02:05] So we have data points here that are spanning, you know, the last decade, essentially. Now, it's interesting, I mean, you know, it's fairly obvious, you know, this trend here, you know, we're moving up fairly linearly on this log-log scale. And if I plot in here these, you know, active, or if I just draw lines at these orders of magnitude for active addresses, you know, you can kind of see how the price moves up.
+
+[02:32] um as the active addresses as the number of active addresses move up so from uh when the act when we had a total of say a thousand addresses that were active um you know the price was between say you know like say two or three to four cents up to 20 to 30 cents and then once that
+
+[02:52] Once the order of magnitude increased by one and we had ten thousand active addresses the price ranged between You know two dollars and say nine dollars So it increased actually fairly significantly between you know this order of magnitude of a thousand Addresses that are active to ten thousand active addresses and then moving forward again to
+
+[03:18] to 100,000 active addresses, the price increased again ranging from around $100 up to a few hundred dollars, or you could even say all the way up to $1,000 potentially, depending on if you include that shift backwards. Now, from 10 to the 5 to 10 to the 6, so we're going from 100,000 active addresses to a million active addresses.
+
+## [03:56] Time Duration Analysis
+
+[03:45] You can see that where it crosses this line, it actually occurs around $5,000 or $6,000 up to around, say, $20,000 or so. So this is actually pretty interesting because you get a better sense for the macro level of you of what Bitcoin is doing. Now, I want to point out how this time, the time to go between each of these lines is getting longer because
+
+[04:14] over here back between say a thousand and ten thousand active addresses it only took you know about a year or so to go from here to here um from 10 to the three to 10 to the four but going from say um you know maybe from 2011 to almost 2014 or 2013 to 2014 you know it took two or three years between um 10 000 active addresses and 100 000 and then
+
+[04:41] it took you know four years between say a hundred thousand active addresses and a million now these i'm not giving exact dates and times but you you more or less get the idea that the time needed to go from um to continue to increase the number of active addresses by an order of magnitude is getting longer and longer
+
+## [05:06] Future Milestones
+
+[05:03] so just you know keep that in mind as we move forward so the next milestone would obviously be 10 million active addresses but currently you know we're we're you know we're just somewhere in this region over here um we're about at a million and we we still have a long way to go i mean we haven't even really hardly ventured into this um
+
+[05:22] territory yet and you can see that you know each time we have kind of like a horizontal movement and then a movement up a horizontal movement in active addresses and then the price responds later
+
+[05:33] number of active addresses increases and then the price response so we're looking really to see a significant shift in active addresses to really see that price push up to that hundred thousand dollar mark so I hope that makes sense let me know what you guys think about about this in the comment section now here I'm just drawing this these imaginary lines that try to try to encapsulate
+
+## [05:54] Trend Lines and Oscillations
+
+[06:01] the general trend that the number of, or the price versus active addresses is kind of moving between. So you can kind of see it's oscillating between these two lines in a sense. And if we were to draw horizontal lines, and the reason I did this is just to highlight each order of magnitude. So from 10 cents, a dollar, $10, 100, 1,000, 10,000, 100,000, and a million. So potentially, if we were to continue increasing,
+
+[06:30] we would expect us, you know, to move sideways for a bit. And that doesn't mean the price can't increase. I mean, you know, these, you know, a lot of these bands can be, you know, between, like, for instance, this band over here back in the last market cycle was between, say, $300 or $400 up to $1,000. So the price can still increase significantly. But to see that, you know, that serious move up to, say, six figures,
+
+## [07:05] Future Price Speculation
+
+[06:57] we really need to see a uptick in the number of active addresses if the historical pattern were to mean anything. So what I'm kind of speculating, which is just my own personal opinion, and I easily could be wrong, but I imagine something like this where we, you know, and note that I've only drawn in a few data points. Clearly, I would expect this to take place over the next, say, two or three years.
+
+[07:23] But I've only drawn a few data points in just for simplicity. But I would essentially expect us to move sideways, maybe potentially hit this upwards line over here, which does not actually mean anything, and then to make another move up. So this is kind of what I see. I would love to know what you guys think about it if you just think it's...
+
+[07:44] Complete are hilarious that I'm plotting this or if you actually think there's some validity to it Let me know in the comment section below and again If you guys want to access this type of data then then check out coinmetrics.io So I think that'll wrap it up for this video again If you guys want to subscribe to the channel, I would really appreciate it and check out the telegram channel in the description below
+
+## [07:59] Conclusion and Community
+
+[08:09] um and again uh i will be running i'll be continuing to running uh to run polls um through some of my social channels to figure out what you know what other coins can i look at other than say bitcoin and ethereum which i'm primarily looking at what other coins do you guys want to see me analyze um you know make the case for it obviously i already have you know a lot in my head that i know i could go through but i would like to hear from from my viewers
+
+[08:34] What do you guys want to see? So let me know in the comment section. Join the, you know, join the Telegram channel and also cast your vote. That'll wrap it up for this video. Until next time, bye.

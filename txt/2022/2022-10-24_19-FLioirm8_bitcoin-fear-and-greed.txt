@@ -1,0 +1,80 @@
+---
+video_id: 19-FLioirm8
+title: "Bitcoin Fear And Greed"
+date: 2022-10-24
+url: https://www.youtube.com/watch?v=19-FLioirm8
+duration_s: 703
+words: 2237
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 The fear and greed index"
+  - "01:33 Using moving averages"
+  - "04:13 Market sentiment and trust"
+  - "06:30 Analyzing market extremes"
+  - "08:55 Indicator utility and outlook"
+---
+
+## [00:00] The fear and greed index
+
+[00:00] Hey, everyone, and thanks for jumping back into the Cryptoverse.
+
+[00:04] today we're going to talk about bitcoin and we're going to be discussing the fear and greed index if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out into the cryptoverse premium at intothecryptoverse.com i'm sure many of you are aware of the fear and greed index we've covered it a few times on the channel before you can find the fear and greed index at this website i'll link it in the description below and
+
+[00:31] it might come as no surprise that today we are looking at extreme fear, 22. Yesterday was extreme fear. Last week was extreme fear. Last month was extreme fear. This scale goes from zero to 100. And so if it's basically between zero to 25, it's extreme fear. The next quartile up is fear. The one after that is greed. And the one beyond that is extreme greed. But unfortunately, in a bear market,
+
+[00:59] it more or less just stays either fear or extreme fear for the entire time. Therefore, looking at the raw values of it isn't always that useful because the extreme fear we feel today, we would have felt that way in the summer as well. We would have felt that same way in January. The fear and greed index was at 23 on January 26, and today it's a 22.
+
+## [01:33] Using moving averages
+
+[01:26] There's a huge difference in the price of Bitcoin between where it was in January of 2022 and October of 2022. So as I've shown before, there are other ways we can look at this. We can apply a moving average to it, which I think is somewhat useful. For instance, if we were to look at, say, the 90-day EMA of the Fear and Greed Index, you can see that we peaked.
+
+[01:55] in early 2021, right, in February, which makes some sense. I mean, there's a lot of indicators that peaked back then in either January, February, March, or April. A lot of indicators showed, you know, a lot of indicators back then were showing that we were, you know, completely overbought in terms of the RSI. We were, you know, exuberant according to the risk metric, right? We were in the highest risk span.
+
+[02:21] And according to even the extension from the 20-week SMA, we were sort of hitting the same downtrend line that we always hit. And I was actually quite bearish going into the summer of 2021. And I got bullish going into the end of the year, and I was hoping for us to continue the rally. But unfortunately, we did not. And what's interesting is that we continue to show...
+
+[02:41] lower highs and and ultimately lower lows i mean we had a high over here in early 2021 we put in a major lower high in at the end of 2021 and so far we've been unwilling to to really see any type of sustained break to the upside in terms of the 98 ema of the fear and greed index and it sort of hit this local top back in august back at you know the 26 25 to 26
+
+[03:08] And since then, it's just been slowly going back down. The interesting thing to look at, too, is the 90-day EMA of the fear and greed went all the way below 17 back in in the summer, below 17. The reason why that's interesting is because if you look at 2018, the lowest we ever went on the 90-day EMA was at like 23 or so. So this bear market is certainly...
+
+[03:37] uh has certainly hit a bit harder in terms of the length of it i mean again if you measure it from early 2021 it's been going on for for quite some time of course from a price perspective it topped in november but from an everything else perspective you know we've sort of just been putting in lower highs ever since early 2021 and so it's been dragging on for for quite a long period of time and i think i mean i really do think that it is going to take
+
+## [04:13] Market sentiment and trust
+
+[04:04] a long period of time to really see this carve out some major bottom and then to slowly trend back up. One of the things that I think a lot of investors should consider and why there's so much fear is because there are so many projects that were sort of exposed in 2022 as scams or maybe they just...
+
+[04:28] you know were completely unaware of of how the project worked or you know whatever it might be there's so many of them countless projects that got rugged um and and when that sort of stuff happens it really makes people not trust crypto in the same way that they once did you know if you're putting your money into a lot of projects and and and you come back later in the year and they're all down 90 percent and and the macro still looks still looks pretty bad
+
+[04:54] It can be somewhat discouraging, and this is what gives crypto such a bad name is there are a lot of nefarious actors that come into the space. They create copycat projects, right? They copy the good fundamental projects that were built out during the bear market. They copy them as you go into the bull market just so they can ride the wave, and then they cash out, and then they maybe do it again during the next cycle. But this gives crypto a bad name, of course, but it can really make people not trust it.
+
+[05:20] for a long period of time. And I think that's what you're seeing. I mean, there's a lot of extreme fear in the market. And this is why these bear markets are so brutal. And they can last for a long time. It just takes a long time for market participants to really digest what's going on. Once we've really seen retail leave the space, then you get into a longer accumulation phase. And it just takes a long time to trend back up because there's so much faith.
+
+[05:50] that has been lost, okay? But then eventually that faith is restored and we typically just go back into another bull market. As of right now, I don't think we can say with any confidence that the fear and greed has turned back around. I mean, so far, it just looks like a downtrend, right? Like so far, if you were to just look at this chart, let's just remove the Bitcoin price. So far, it's just a downtrend. I mean, could it be turning around slowly? Maybe.
+
+## [06:30] Analyzing market extremes
+
+[06:17] But there's no clear indication that it has yet. All we've seen so far is a high, a lower high, and maybe a lower high, and a low, and a lower low. Nothing else. And if we were to go look at, say, a few other things, one of the things I like to look at, too, is taking the moving average off and isolating some of the periods. So this is when we were between 90 and 100.
+
+[06:45] What this would show is that just because you go to the extreme greed, the higher end of it, the 90 to 100, doesn't mean that you should sell everything, right? But it could be the time to start taking profits. I mean, if you had bought some Bitcoin over here, this would have shown you, hey, maybe time to start taking profits in 2019. Maybe not sell the whole thing, but it could be worth taking some profits. And then where it worked out, then again over here, to slowly start DCing out of the market as it goes higher, okay?
+
+[07:14] And then if you show up from zero to 10, what you'll notice is only a few times it really goes that low. Went that low in November of 2018. It did not mark the bottom. We went just a bit lower. Went there in March of 2020. And it also went there in June. Now, what's interesting is that, you know, after going to this level in November of 2018, we sort of just went down for another month or so. And then went sideways for a while. And then we broke back up to the upside.
+
+[07:43] In March of 2020, we had a V-shaped recovery out of it, which was a bit different because of all the printing by the Fed. And if you go over here and look at 2018, we also had a nice bounce up. But we still ultimately went sideways for a long time, even after we went to that level. And then eventually we broke down. So one of the things that's useful to note is that just because you hit it doesn't mean you have to rally.
+
+[08:08] If you only ever bought Bitcoin when the fear and greed was between zero to 10, I mean, historically, you're not doing that bad. I suppose this cycle so far, that's not obvious. And I've been vocal about thinking that we could eventually see a lower price. Nothing's a guarantee, of course. I mean, it might not happen. But I think it's something that people should be prepared for. And really, over the grand scheme of things, if you fast forward a few years, this is still likely a relatively attractive area to get in.
+
+[08:37] Isn't an attractive area in the short term? That's anyone's guess. I mean, again, risk assets still remain under pressure. The Fed still remains hawkish. The stock market remains in the bear market. And, you know, nothing, certainly nothing is a sure thing. But these are very different ends of the spectrum, right? Like extreme fear and extreme greed. And we actually haven't been in the 0 to 10 range.
+
+## [08:55] Indicator utility and outlook
+
+[09:02] for for quite a while if we were to sort of expand this out from zero to 10 to all the way zero to 20 it would look like this and and this shows you just how it's not always the best indicator right like it's not always the best indicator because in 2018 we were between zero and 20 for basically the entire bear market and then we the floor fell out in november if you had bought every single one of these dips and i i did buy some of them in 2018 especially q3
+
+[09:31] it would have felt like hey you're getting a really good deal and then all of a sudden the floor fell out at the very end and again it felt like you're getting a good deal again you fast forward to mid 2019 and we went higher than all of these prices that we saw uh during sort of the latter half of this bear market but it took a while to get there and then every dip along the way over here we we went to the zero to 20 range more or less and and we still continue to go down and then we capitulated all the way down again so when you look at it strictly like this it's not necessarily the best uh the best indicator
+
+[10:00] But it does provide at least some perspective on the market. And again, flipping it the other way, looking at 80 to 100 shows you when the market is getting pretty overvalued in the short term and is likely going to at least see some type of a pullback, if not the end to a major bull run. The last thing we'll do is we'll look at a shorter term moving average. I think this can at least be somewhat useful. Rather than looking at, say, the 90-day EMA, why don't we take a look at the 30-day SMA?
+
+[10:30] And that shows you so far, we did put in a lower low here in June, but we've been unable to really put in a higher high. So, I mean, we hit a high over here in January of 2021. We hit a lower high over here in November of 2021. And then, I mean, so on and so forth. I mean, we just sort of continue to march down. No clear sign of a reversal just yet.
+
+[10:57] uh and and you can also see we sort of hovered continue to put in just lower lower lows for a while back in 2018 before ultimately breaking back up to the upside we'll see if this you know where this ends up it is starting to curl up a little bit uh and and bitcoin is currently coming in at just below 19.4 k so should be some interesting times ahead as uh as we get into the end of the year
+
+[11:21] and see which way Bitcoin breaks, whether it's to the upside and we break past the bull marks for a ban or we just get rejected once again and see some type of major capitulation going into the end of this year, early next year, like 2014 and 2018. If you guys like the content, make sure you subscribe, give the video a thumbs up. Check out the ITC newsletter. You can find a link to that in the description below and I'll see you guys next time. Bye.

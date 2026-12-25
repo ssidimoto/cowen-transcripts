@@ -1,0 +1,162 @@
+---
+video_id: JG3Zz5PMAwU
+title: "ETH/BTC Risk Strategy"
+date: 2020-09-10
+url: https://www.youtube.com/watch?v=JG3Zz5PMAwU
+duration_s: 1384
+words: 4959
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and overview"
+  - "00:35 Understanding the risk metric"
+  - "02:25 Dynamic strategy concept"
+  - "03:42 Managing stop-loss and DCA"
+  - "07:00 Systematic portfolio adjustment"
+  - "08:48 Risk tolerance and market cycles"
+  - "10:32 Dynamic DCA calculation"
+  - "12:33 Psychology and exit strategy"
+  - "15:21 Market efficiency and trends"
+  - "17:31 Historical data reflection"
+  - "19:18 Resources and conclusion"
+---
+
+## [00:00] Introduction and overview
+
+[00:00] Hey everyone, thanks for jumping back into the Cryptoverse. Today we're going to talk about Ethereum. We're going to be looking at the risk levels of Ethereum against Bitcoin. So, you know, we've spoken a lot on the Ethereum USD risk level and we usually touch on the Ethereum Bitcoin risk level. But in this video, we're only going to focus on the Ethereum Bitcoin risk level. So if you guys like the content, please go ahead and subscribe to the channel. Make sure you give the video a thumbs up. Also, check out the Telegram channel.
+
+## [00:35] Understanding the risk metric
+
+[00:28] which you can find a link to in the description below. And also check out the premium list of intothecryptoverse.com. Let's go ahead and dive in. So for those of you who are unfamiliar with the risk metric, it is essentially looking at historical data to identify when it's less risky and more risky to get into the market. This market for this video is the Ethereum Bitcoin ratio. So what does that mean? Well, when the risk is low, close to zero,
+
+[00:55] color-coded by dark blue it means that it's historically speaking a good time to be entering the market and what does that mean it means buying ethereum with your bitcoin okay so a lot of people you know we talk about the you know the usd risk levels a lot
+
+[01:11] but for a lot of people they don't want to exit crypto right they they always want that exposure to crypto and if they're selling one crypto it's not to usd because they don't want to lose that exposure to the cryptocurrency asset class it's just going to another cryptocurrency right so you still leave yourself room for that potential upside in crypto but you want to lower your risk systematically while allowing for that higher higher roi so the general idea right is is buying ethereum with bitcoin
+
+[01:40] at certain levels and then selling it back to bitcoin at other levels on this chart we're color coding it from zero to one so if it's if it's red it means it's historically a good time to sell and then blue a good time to buy note that this y-axis here the primary y-axis is on a logarithmic scale so each move is 10x so 10x and then another 10x now
+
+[02:03] We're going to take the color dimension out and we're just going to plot the risk on the secondary y-axis. So the yellow line is the Ethereum Bitcoin valuation, which corresponds to the primary y-axis, which is the price over here. I know I say dollar symbol, but that's not what it is. It's just the Ethereum Bitcoin ratio. And then on the secondary y-axis on the right, it corresponds to the risk, which is the red line.
+
+## [02:25] Dynamic strategy concept
+
+[02:25] Now, the general idea is that you're buying Ethereum with Bitcoin when the risks are low, right? So this is for those people that are, you know, maybe you have a ton of Bitcoin, and then at certain phases of the cycle, you want to accumulate other coins, right? You focus on Bitcoin, but then at some point, you want to increase your potential, your risk-adjusted returns by getting some exposure to, you know, a coin like Ethereum.
+
+[02:50] Therefore, when you're in these risk spans, maybe what you're doing is you're just slowly DCAing into the market. It doesn't mean you're converting like a Bitcoin to Ethereum, of course. It just means you're doing small amounts, right? Because you recognize that the risk level is lower. If it is lower, then you're DCAing in. And if it's higher, then you're DCAing back to Bitcoin. Again, this is for those that are wanting to do crypto to crypto rather than any type of USD or stablecoin transactions. So if you're buying...
+
+[03:20] up to 0.6 which is you know which is generally what i would do in terms of the ethereum bitcoin ratio like i wouldn't i personally would not be converting bitcoin to ethereum when the when the risk of ether bitcoin is is above 0.6 so at that point i am i i'm converting back the other way
+
+## [03:42] Managing stop-loss and DCA
+
+[03:38] Now, the general idea here, right, is to do it dynamically. But before we get into that, I just want to identify one of the most common questions. We're going to talk about one of those common questions I get. And it's, why would you ever sell in the 0.6 risk band, right? This is one of those common questions you always get, or I always get. And especially with the idea that, you know, if we're going to go back to, say, 0.9 to 1, why would you ever want to sell over here?
+
+[04:02] Well, the reason is because, first of all, there is no such thing as a sure thing, right? We don't know what's going to happen. We anticipate what might happen based on historical data, but we don't know what's going to happen, and therefore we use that information. You know, the more we know about something, the more we realize we don't know. So since we know that we don't know exactly where it's going to peak, we recognize that, and we just DCA out systematically, right? But we also do it dynamically.
+
+[04:29] And by doing it dynamically, it leaves you room to realize the highest return at the highest risk level. So one of the things you can note is if you had traded your Ethereum to Bitcoin back over here when it got above 0.6, you can see that it would have been a good...
+
+[04:46] thing to do right by doing so at that point you know you see it go above 0.6 you set that stop loss it comes back down then you're you're just buying again right it's a systematic dca buy it is not meant to say you sell it here and then the minute it drops a little bit you buy it all back in that is not what i use it for okay i sell a percentage
+
+[05:07] at this point and then after that you're just if you're do if you're dcaing weekly if it's monthly whatever you just systematically do it right you don't try to time the market in terms of um you know every day watching the computer screen trying to figure out if now's a good time to get in what i do is i just i dca the cells and then if if i come back the next week and the risk has dropped down then i take some of those profits and i just start dcaing back into the market it's as simple as that
+
+[05:31] So you can see over here. We had we had something similar happen So if you were on the premium list, right, which is that into the crypto verse calm, you know I put out an alert on the private telegram channel saying hey guys We've hit the point six risk level This is where I'm setting my stop loss by the way a correspondent to run point three eight five or point Oh three eight five So it did turn out to be a good play and now we're DC a back into the into the market
+
+[05:58] know with those you know with those gains that we realize right because the the ethereum bitcoin ratio drops really quickly okay this is the idea so you set the stop loss at the risk level or whatever risk level you want i'll tell you what i'm doing uh generally speaking um based on the risk level and then you
+
+[06:15] you know you you wait for it to get hit if it doesn't get hit great right if it keeps going up monotonically then you just you you sell that percentage plus whatever percentage you're going to sell at this level at the next risk band right if the stop loss gets hit great right because then it goes down and then you can start dc-ing back in and you basically print it more ether right i mean who doesn't want to print more ether and this is uh this is the nice the nice thing about this is it's
+
+[06:41] it's very low low stress right it's more of a you know i would say it's better to not hope for what happens like don't hope just react to what happens right just react to whatever's happening in the market if if the risk is is low for me it means pcan if the risk is high for me again it means gca out now you might say well what if we continue going up what if we go to 0.7 and then 0.8
+
+## [07:00] Systematic portfolio adjustment
+
+[07:05] Well, you just continue selling, right? Again, you don't sell everything. In the same way that you DCA into the market, you can DCA out of the market, which means you don't sell everything at once. A lot of people take that all-in approach, but instead you slowly and systematically make small shifts in your portfolio over time. It's not just like an all-in or all-out thing. Not for me anyways.
+
+[07:31] so in a situation where it would keep going up right you set a cell here it keeps going up you sell again and then you sell again and then you sell again same thing later on right you sell here here here and here the risk drop back down to here do i buy no because the risk is still high you say you set the cell you sell sell and sell and then when it comes back down to these levels you buy so if it's in these levels and you're just dealing with the ethereum bitcoin ratio and not ethereum usd
+
+[08:00] then you would just be buying. And you would be buying systematically. So if you're doing it weekly or monthly, whatever it is, you're just buying. And then when it gets to these levels, you sell. First level, you sell a little bit. Next level, you sell even more. Next level, even more. Next level, even more. It came back down. Then you're using your profits from this point to buy back in. It goes back up. You're using the amount you were able to DCA back over here. You're selling that up here, okay, to whatever dumb money wants to buy it from you.
+
+[08:28] comes back down you start buying again um and the general idea right is you're out at least for me like you're out if it if it makes it to the 0.9 to one risk band i'm out of the market right i set the stop loss at 0.9 out of the market i'll see you i'll see you again when it gets back down to a risk level i'm comfortable buying at again
+
+## [08:48] Risk tolerance and market cycles
+
+[08:47] okay so this is the general idea and this is just one strategy by the way this is just showing it up to 0.6 if you want it you could just buy it below 0.4 or you could buy it up to 0.8 if you want right i'm just showing you one strategy so potentially you know for those who i generally find that people that are you know really interested in ethereum are you know they do have a higher um tolerance for risk right because if you didn't you'd just be exposed to bitcoin or maybe you would just be exposed to stocks but since you're
+
+[09:16] know you're looking at ethereum you you recognize the potential for a higher roi this market cycle it does improve your risk adjusted returns and calculating out the sharp ratio on the map or on the efficient frontier therefore you know why not why not take on that extra risk if you're going to take it on here shows you you know buying up to a 0.6 risk level uh and then selling above that level and you can see here it would have worked out really well because you get in that one cell at least and then you can continue dcaing with your profits again here
+
+[09:45] just last week in the in the private telegram alerts channel i said all right guys 0.6 you know what that means it's time to set it's time for me at least to set that stop loss because we know that there's a good chance we go back down right we want it to bubble i mean who doesn't want to experience a good bubble right i mean we all want it to um
+
+[10:04] But in the meantime, we also recognize that we don't always get what we want. And in fact, it's better to just react based on mathematics and to say, you know what, based on historical prices and historical volatility, it looks like we're getting into one of those risk levels where it could be time to take some profits, right? And we actually used a pretty similar strategy to DCA out of link a few weeks ago, which, by the way, went much higher on the risk ban.
+
+## [10:32] Dynamic DCA calculation
+
+[10:32] in tor in terms of this dynamic dca if you're new to the channel the general idea is that you set like various cell levels on the way up so y 2y 3y and 4y so imagine a world where you have say a thousand ether um if you do have a thousand ether and then let's say
+
+[10:47] you add these levels up so y plus 2 y plus 3 y plus 4 y equals the total amount of ether you have you solve for y sorry i overlaid it with this um with the telegram channel but you solve for y so y equals the total number of ether divided by 10 if you have a thousand ether it'd be a thousand divided by 10 or 100 so your y equals 100 so that means that your dca cell here is 100 ether
+
+[11:09] If it makes it up to the next risk level, it's 200 Ether. If it's up to the next one, it's 300. And then if it's to the next one, it's 400. And this is going back into Bitcoin. Remember, this is the, I know it says price over here, but it's the Ethereum Bitcoin ratio. So in this world, you sell 100 Ether back to Bitcoin and then it dropped back down. So we know that the risk reached 0.6.
+
+[11:32] it went slightly over it and then it pretty quickly corrected back down into the 0.5 to 0.6 risk regime and then you just continue dcaing back in right you just take the profits and you're you're getting more ether um and then if it continues to go back up
+
+[11:45] you you just keep selling right so the general idea is you sell more as it continues to go up therefore you know if you sell 100 ether now and you see it go up you're not upset then you sell 200 if it keeps going up then you sell 300 if it keeps going up then you sell 400 and then by the time it gets to that 0.9 to 1 risk man you sold all 1000 ether
+
+[12:05] and you've allowed yourself to sell 40% of it at the highest risk ban while also recognizing the chance that it doesn't make it to that risk ban. What if it only makes it to, say, the 0.8 to 0.9 risk ban? You don't want to be that one person, that one schmuck, waiting for that certain risk level or certain price point to hit, certain Ethereum Bitcoin ratio, and then it never happens. This is what you don't want to happen because then you get stuck with holding a bag.
+
+## [12:33] Psychology and exit strategy
+
+[12:30] uh for a long time that you really don't want to hold right leave the bag holding to the dumb money coming in if you're the smart money that was getting in early you want to take advantage of that right you don't want to just watch the time come and go because if you do then what it means is there's people out there that were the dumb money that came in at say like a risk of 0.8 to 0.9 maybe they put their money in and then went up to this level then they sold they saw a profit and they're out of the market what you did was you bought it down here
+
+[12:57] saw it go up and then you saw it come straight back down without taking any profits and i told this i've said this many times you know it's it's really easy for people to just hold uh hold crypto i feel like it's really hard for people to start selling it because you just always think that you're giving up some theoretical future roi um i'm just here to say you know once you start selling it actually does become somewhat addicting because you take the profits um you know worst case scenario right
+
+[13:25] if you take the profits worst case scenario is that it keeps going up right and you and then if it keeps going up it means you would have had a higher ri had you not sold but then you have to recognize again that you don't know where the top is that's the first thing like take a minute remember we don't know where the top is and then and then go forward with that mentality right go forward with the mentality of we don't know where the top is and there's no one out there that can tell you where it is okay so then you you
+
+[13:50] So the worst thing that happens when you sell, the worst thing that could happen is that it keeps going up. And then you just have to overcome the fact that you missed out on a potential higher ROI. Right. This is the worst thing.
+
+[14:04] You know, one of the things that's such a great feeling, which there's a good chance that happens just because of the natural volatility of Ether, is that you take profits. You say set a stop loss at 0.6. If it drops below, you take profits. Yeah, maybe your portfolio goes down in value, but then you've sent it to a safer, like a safe haven of Bitcoin. Because we know when the market dumps, if Bitcoin's dumping, Ethereum's likely going to dump harder, right? I mean, I love Ethereum, but this is just what the data says. It dumps harder in the short term.
+
+[14:33] okay and and because of that it's a great feeling you know it's like the silver lining right you wake up in the market dumped you then you know oh i had a stop-loss set because that means that now the ethereum that i converted to bitcoin i could i could go buy my ethereum back and instantly have more ethereum and if my goal is to see
+
+[14:52] a five figure ethereum in a few years based on lengthening cycle which is what we talk about on the channel all the time then that that potential ether could be worth a lot of money the alternative thing is you just move it to bitcoin and you know you just keep it there if you want um but this is the general idea right you don't get you don't get too upset if it if it continues to go up because in that scenario you just sell increasingly
+
+## [15:21] Market efficiency and trends
+
+[15:14] more amounts like you just sell more amounts as it goes up and if it comes back down then you just dca your profits back into it okay so it's just a systematic approach you know one of the things with crypto that i think people like to take advantage of is how inefficient it is right
+
+[15:28] But we've looked at this before, right? You look at the autocorrelation of Bitcoin. So you compare the price of Bitcoin to a lagging version of itself. The correlation is going down, which means the markets are becoming more efficient. So you either become more efficient, too, and recognize that people are going to constantly try to front run each new bubble because they're afraid they've seen what's happened so many times in the past. So they try to front run it. Therefore, the bubble pops sooner than what you might think.
+
+[15:55] because the market's becoming more efficient the market is not always going to be like the wild west right it's not always going to be like the 1920s um where you know it's just kind of like the wild west and and it's kind of like everything goes and and the markets are inefficient no i think they will become efficient i think they are becoming more efficient every every single year it's just a matter of whether you're part of the movement of the becoming more efficient and leveraging that information right they're going to become more efficient with or without you so might as well get on board with the fact that they
+
+[16:24] will become more efficient. So use that information and use the information that we're going to likely experience in lengthening cycles and diminishing returns. Use that information to help protect your wealth. Don't look at that information and say, oh, it can't be right because if that's true, then that means I have to wait this amount of time to see the ROI that I was dreaming of. No, just use it as a tool to recognize when it would be good to potentially take profits. Again, this is not financial advice. This is what I use.
+
+[16:51] um now in the same way that you dca yourselves you can dca your buys right so maybe you're doing x you're buying x here 2x here 3x so that means like if you're converting a certain amount of bitcoin to ethereum at this level if the risk continues to drop then maybe here you're doing 2x so then maybe here you're doing 3x and then 4x and then 5x and 6x so so on and so forth so if the risk keeps dropping you keep converting it out
+
+[17:14] um on the other hand if it doesn't then you you you start putting you start converting less and less because the risk level's rising so you want to be doing the least amount right in my opinion um at the higher risk level and doing more um each you know as far down as it goes
+
+## [17:31] Historical data reflection
+
+[17:30] So this last chart just shows the Ethereum Bitcoin valuation against the risk, color-coded by time. So you just kind of get a feel for the move up the wristband, back down the wristband, through time up the wristband, back down, back up, back down, back up.
+
+[17:48] so you know every single time we we go back up at some point we kind of hit that hit that peak and then we come back down so you can see back in 2019 uh or sorry this was not 2019 this was earlier this was a different time than that if you go back over here you can see we had several different peaks um but you can see several different times where it didn't go
+
+[18:07] um up as high as as maybe one would have expected right and there's there's plenty of situations where this occurred uh so just you have to consider the fact that it doesn't always go up as high as one might expect um this is actually you know you can see just by the color of it that it occurred back in in um much longer ago i should say much longer ago so
+
+[18:29] I'm also looking at this. I think the dates on this actually are slightly messed up. Maybe what it's doing, I think what it's doing actually is it's showing maybe the day and the month, or sorry, the month and the day rather than the year. So don't worry about what this axis shows, the actual numbers. Just recognize that as it's coming through here, as it's going from blue to red, we're basically going from 2015.
+
+[18:55] all the way out to present day which is right here so we're going back up it uh so we're moving back up this valuation curve uh as we can if we continue to move up we did retrace a little bit right you can see we got to that 0.6 risk level a single day at that point and then back down this is why we take profits here dca back in when it comes back down and then if it continues going back up you just continue taking profits so if you guys like the content
+
+## [19:18] Resources and conclusion
+
+[19:20] uh and you and you think this type of metric would be useful for you i'll just remind you that you can check out my website at intothecryptoverse.com you get access to a whole lot of stuff way more than just the risk bubbles but you get access to the risk levels of bitcoin ethereum cardano chain link litecoin xrp
+
+[19:40] and monero we're probably going to be adding more uh so you get access to all of them and you get access not only to the risk levels with respect to usd but also with respect to bitcoin and ethereum so it the the nice thing about it right is if you're if you're just trading with it with respect to say a certain coin uh you might say okay i want to go buy this coin i want to go buy such and such coin you look at the risk levels and you say okay the risk level against this coin is rather low so i'm going to convert this coin into this coin or i'm going to buy it with fiat right or
+
+[20:09] let's say the risk levels have gone up for one coin. A great example of this a few weeks ago was the risk level of Chainlink just went through the roof against Bitcoin. So when I took the profits from out of link, instead of taking those profits to Ethereum, I took them to Bitcoin because the link Bitcoin risk was a lot higher than the link Ethereum risk. And it's just a complicated way of how they're all correlated to each other that you can't really just...
+
+[20:35] know just by you know randomly thinking about it because it takes into account a lot of different information so i just have these live risk levels on a dashboard that you can use and then i'll put on very frequent alerts on the private telegram alerts channel you also get access to the private chat room so you can talk with many of your cryptocurrency closest friends you get access to a weekly premium video a weekly premium report you also get access to all the old premium videos and premium reports and then you get access to
+
+[21:04] um the risk dashboard and then there's also a dynamic dca selling strategy dashboard so maybe you're maybe you're not sold on on some of these strategies and you you want to figure out which one's best for you right whether you want to do like moderate risk tolerance high risk tolerance low risk tolerance you go to this dashboard you put in how much ether you own or how much bitcoin it's all anonymous and if you don't believe me you just make up maybe just make up how much you have um and uh and then it'll show you
+
+[21:31] based on what you think the projected peak will be and some somewhat dubious extrapolations uh what each risk level like selling dynamically at each risk level would yield you throughout the market cycle and it also shows you that if it only makes it up to a certain risk level and not that highest one kind of what you're leaving on the table with each different strategy so
+
+[21:51] If you guys like that idea, check it out. The prices are going to be going up soon. The prices will be going up on September 28th. So if you want to get grandfathered in at the lower price and just write out this information from a more data science perspective rather than more traditional technical analysis, make sure you sign up before September 28th because once the prices go up, you're going to have to pay the higher price. So if you think you might be interested in it, you can always pay for it for a month.
+
+[22:18] it's not your thing just exit out cancel your membership at any time um but if it is your thing right then at least you got in at the lower price so prices are going up september 28th um and they're going to be going up fairly significantly again so make sure you check it out if you want to pay with crypto you can pay for six or 12 months and if you pay with say 12 months you can actually get like a 15 discount
+
+[22:39] So check it out. If that's not your thing, that's fine. Please subscribe to the channel. Check out the Telegram channel. We're almost at 6,000 members. So if you're looking for a community that is moderated by me and a lot of other really good people, please check out the Telegram community, which you can find a link to in the description below. Make sure you subscribe. Please give the video a thumbs up. And I will see you guys next time. Bye.

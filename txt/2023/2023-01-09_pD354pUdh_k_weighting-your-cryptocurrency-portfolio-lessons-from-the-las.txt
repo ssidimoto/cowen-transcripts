@@ -1,0 +1,132 @@
+---
+video_id: pD354pUdh_k
+title: "Weighting your cryptocurrency portfolio: Lessons from the last market cycle"
+date: 2023-01-09
+url: https://www.youtube.com/watch?v=pD354pUdh_k
+duration_s: 1198
+words: 3787
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and past lessons"
+  - "02:06 Methodology for current analysis"
+  - "03:21 Weighting strategies in 2018"
+  - "06:16 Risks of altcoin diversification"
+  - "12:11 Comparative performance from 2020"
+  - "15:31 Market cycles and future outlook"
+  - "18:12 Conclusion and long-term view"
+---
+
+## [00:00] Introduction and past lessons
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about weighting your cryptocurrency portfolio lessons from the last market cycle. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out the sale on IntoTheCryptoverse Premium at intothecryptoverse.com. That's going to end in two days, so make sure you check it out. We do have several different tiers, including a free one. So again, link is in the description below.
+
+[00:28] um sales ending in two days now if you are a person who's followed this channel for a long time the title of this video might actually be somewhat familiar but i imagine it won't be very familiar to too many people we actually did various videos on this exact topic
+
+[00:44] back in 2019 so if we were to take a stroll down memory lane we would see that i put out a video back in 2019 it was called waiting your cryptocurrency portfolio lessons from the last market cycle and in that video we went through various exercises where we looked at if you would put a thousand dollars into the top 10 cryptocurrencies on november 15 2015 and let it sit
+
+[01:09] throughout the entire cycle, through the bull market and the bear market, at least at that point, how would they have performed based on various weighting strategies? So you can see in this video, we weighted it by market cap, the square root of market cap.
+
+[01:24] an equal allocation. So just basically putting in $100 into every single cryptocurrency in the top 10. And then also you'll notice this one had this really weird exponent, 0.099649. And the reason why that came up is simply because I actually optimized it, right? So I calculated out if you were to raise it to a certain power, what portfolio would have actually maximized your return during that bull market. And that's what it ended up being.
+
+[01:50] But it wasn't really that dissimilar from some of the other strategies. And so it's not necessarily that important to go through that much effort. But I thought this was a useful video back then. And I thought it got some relatively decent feedback. So I thought, why don't we do the same thing again, right? Do the same thing again and kind of see how things actually would have performed.
+
+## [02:06] Methodology for current analysis
+
+[02:15] based on various weighting strategies okay so back then what you'll notice and this was right before the bull market began the portfolio that really except for you know optimizing it and that only works when you do it later you know raising it or taking the square root right taking the square root of market cap or raising it to the one half power actually gave you fairly decent
+
+[02:40] returns even throughout the bear market right so i mean at the peak your thousand dollars would have been worth um you know 237 944 this was you know a couple cycles ago and then through the bear market would have come all the way back down to 39 400. if you had optimized it
+
+[03:00] um based on this which of course you don't know ahead of time or you just put an equal amount in it would have gone up slightly more but of course in the bear market it would have essentially come back down to a fairly similar level so i thought it might be interesting to repeat this same process but for the coins in the last market cycle and not the one from 2015. so what we're gonna do is is i you know i just want to spend some time explaining this we have we're gonna pick
+
+## [03:21] Weighting strategies in 2018
+
+[03:25] december 16th 2018 so right around that market cycle bottom and all we're gonna do is pick the top 10 at the time okay that was bitcoin xrp eth xlm eos litecoin bitcoin cash bsv tron and ada okay now what do you notice about some of these coins some of them went to new all-time highs this last cycle some of them did not right some of them had like echo bounces where they went up a little bit
+
+[03:52] but they didn't really do that much, right? They maybe put in a double top or a macro higher low from where they were in 2017. But some of them did put in new all-time highs, right? Including Bitcoin and Ethereum. Cardano also put in a new all-time high and so on and so forth. So some of them did, some of them didn't. Putting them into all of these though, you don't really know which ones are going to put in new all-time highs. Of course, Bitcoin and Ethereum, as I've said many times, I would argue are in fact the blue chips.
+
+[04:19] And by the way, if you look at this, there's probably some people here that might not even recognize all of these, right? And one of the reasons is because they're like an artifact of a prior cycle. If you look at the video I did in 2019, you might not recognize half of these, right? Like Made Safe Coin, BTS, Next, right? I mean, like a lot of these coins are just relics of a prior cycle. And people today won't even necessarily recognize them anymore.
+
+[04:46] So if you were to weight $1,000 into a portfolio at the cycle bottom, which is easy to cherry pick now, of course, but in December of 2018, and you would just put $1,000 into the top 10 coins and you weighted it by market cap, that would have been 64.9% into Bitcoin, 13.57% into XRP, 10.19% into Ethereum.
+
+[05:14] and so on and so forth. I know you're getting really small allocations for some of these altcoins. Now, had you done that, your portfolio, your $1,000 portfolio would have turned in to about $3,000 to $4,000 in 2019, would have come back down and put in a macro higher low in March of 2020, and then would have blasted off to around $18,000 to $19,000 by May of 2021, and then would have gone even higher to about $21,000 to $22,000 in November of 2021. So a $1,000 investment back then would have yielded
+
+[05:44] about a 21x return had you bought of course at the market cycle bottom and you weighted it by market cap now that might seem somewhat interesting so it would have gone up about 21x despite the fact that about 65 of your portfolio would have been in bitcoin right so it's something something to consider now you might say well
+
+[06:04] what's the point of waiting it any other way right like you know waiting by market cap is something that people often do um even in traditional finance you know in traditional markets you know looking out at market cap weights uh tends to be a a um a favorite way to to weight portfolio allocations
+
+## [06:16] Risks of altcoin diversification
+
+[06:22] But for some people, they might want to take on more risk. And it's not up to you or me to determine if other people should take on various amounts of risk. Of course, it's up to each individual person to figure out what risk are they willing to take on.
+
+[06:36] And so if you think about what is the square root of market cap do? Well, if you take the square root of market cap, it's going to basically diminish the amount you're going to be putting towards the higher market cap coins. Like if you take the square root, so let's think about two numbers. So four and nine. Obviously, nine is more than 2x4. But if you take the square root of four, you get two. And you take the square root of nine, you get three. And three is only, you know, 50% higher than two, right? It's like 1.5x, not close to two.
+
+[07:06] Okay, so by square rooting the market cap, it's going to basically have you put more into some of the lower market cap coins. Not total more, right? You're still putting 33% to 34% into Bitcoin in that case back in 2018. But the difference is rather than only putting, say, 1% into ADA, you would have been putting about 4.3% into ADA, if that makes sense, right? And instead of putting 10% into ETH, it would have been about 13.5% into Ethereum.
+
+[07:34] Now, had you bought in 2018 and you weighted it by the square root of market cap, how would it have performed? And by the way,
+
+[07:42] It would have gone up, you know, by waiting it by market cap from the market cycle bottom would have yielded about a 21x return. Today, despite the bear market, you're still up 5 to 6x had you not sold a thing, right? So this is one of those things where, like, you know, just simply time in the cryptoverse tends to help people out, even if they diamond hand the entire bull market. If you take the square root of market cap, what's interesting is...
+
+[08:07] You know, you might have put more into some of these lower projects. So you might think, well, wouldn't that have performed exceptionally better? The answer is actually, in this case, it wouldn't have. And you might say, why not? It seems like it should have. I mean, we know the Ethereum outperformed Bitcoin. We know that Cardano, in the bull market at least, outperformed Bitcoin. I mean, from the bottom for ADA, it started at like two cents and then went to...
+
+[08:31] you know, $3. So it went up 150x basically from the bottom to the top, whereas Bitcoin, you know, did not go up nearly that much. So then how does this portfolio not generate a lot more return? How is that possible? Even though you put, you know, four times the amount of ADA in than you would have with the market cap by weighting it by market cap. Well, of course, the answer is somewhat simple. And it's because you only know the altcoins that are going to do that.
+
+[08:59] after the cycle is over, right? There's simply, there's some coins in here that didn't do anything in the last bull market, right? Or didn't come anywhere close to new all-time highs and just sort of continue to slowly dwindle into irrelevance, right? And so while you may have put more into a project like ADA, you would have also put more into other projects that didn't really go anywhere.
+
+[09:24] So think about it like this. If you put $100 into 10 different cryptocurrencies and nine of them go to zero and one goes up 10x, you're still back to where you started, right? So like one went up 10x, so you still have that $100 would have turned into $1,000. But the other $900, if they had gone to zero, you still really haven't gone anywhere. So you have to be really careful when you invest in crypto. And one of the things I've suggested before, of course, it's not financial advice, is the best place to start is Bitcoin and Ethereum.
+
+[09:54] the blue chips. And only after having allocations in those should you, I think, strongly consider other projects because you simply just don't know which ones will put in new all-time highs. Now, fortunately, I only really got allocations in a few projects last bull market and ADA was one of the ones that I was quite bullish on. So I guess I got somewhat lucky there. But you have to remember that there are a lot of altcoins that will not see new all-time highs.
+
+[10:23] okay so and had you done all this even though the portfolio might would have slightly outperformed at the top by having a little bit less in bitcoin now your portfolio that had that had more in bitcoin would actually be outperforming and you might say well that seems kind of weird altcoins are popping off today right they're they're you know they've gone up a lot
+
+[10:42] A lot of them are still down 80%, 90% against their US dollar pairs. A lot of them have dropped against Bitcoin over the last year as well. And so that's why you see that play out. Now, if you were to go the natural log of market cap, which basically gets you close to an equal valuation or an equal allocation in these projects, you can see it really wouldn't have.
+
+[11:01] increased your upside, but it would have made the downside a bit worse in the bear market. And then an equal allocation, of course, is also going to give you somewhat something similar. So what this shows is that as measured from the market cycle bottom, weighting it by market cap and the square root of market cap...
+
+[11:21] wasn't really a bad way to go, right? And you wouldn't have had as much in some of these lower altcoin plays, you probably would have slept better at night because had you put a lot of money into all these different projects, some of them just wouldn't have done anything. And then the ones that did, had you diluted yourself so much because you put them into so many different coins, perhaps it would have gone up as much as you think. My general thinking is that it's best to just, you know,
+
+[11:48] um have the blue chips of course and and and just a small basket of all coins but not to get like a huge basket of them because they're just not it's just not worth it right so basically the idea is if you know if you think the market cycle bottom is in or whenever you think the market cycle bottom is in maybe this is a useful tool to to use to help navigate the crypto verse now something else we can do is is think about um
+
+## [12:11] Comparative performance from 2020
+
+[12:14] what would have happened instead of measuring it from the market cycle bottom of December of 2018? What if we measured it from, you know, from April of 2020? So basically right after that, that secondary capitulation was sort of formed a macro higher low about, you know, a little over, you know, maybe like 15 months later. And if you had done that, you would have actually come with some, it would have come with some different cryptocurrencies because the top 10 in 2018 was, it was not the top 10 in 2020, right?
+
+[12:44] You can see there's some slight differences. XRP was second in 2018, but in 2020, Ethereum was in fact second. So had you waited until 2020 to get these allocations or to take on this strategy, let's see how it would have performed. Now, of course, the upside wouldn't have been as high because you wouldn't have got it from the cycle bottom.
+
+[13:06] But the strategies do result in slightly different outcomes, okay? So it's not so obvious. And I think I have an explanation for it. If you weighted by market cap...
+
+[13:16] you know, the upside here was about 10 to 11x, okay? Maybe no, 11 to 12x. Today, it still would have been up about 3x had you bought in April of 2020 and if you had not sold a single thing, right? So it still would be doing somewhat okay as measured back then if you would just, again, diamond hands the entire bull market. But what's interesting is if you weighed it by the square root of market cap,
+
+[13:40] the outperformance to the upside is a little bit more noticeable, right? Like you can see clearly that this peak does go, you know, maybe 20% higher or so. And even now it's still outperforming so far. It doesn't mean it's going to continue forever, but at least right now it is. And why is that? Why was that a, why do we see a distinction there, right? Like if you measure from 2018, market cap.
+
+[14:06] weighting by market cap did better. If you measure from 2020, weighting by the square root of market cap actually did better. And there's probably not a right or wrong answer, honestly. But my interpretation of perhaps why is because a lot of altcoins can still bleed even after the bear market's over, right? So like even in 2018, when Bitcoin had bottomed, there were still a lot of altcoins that continued to lose value against their Bitcoin pairs.
+
+[14:33] I mean, even Cardano, which is one that I had in the last cycle, it still put in a new low in 2020, right? It went lower than where it was in December of 2018. So one thing to consider is that by waiting an extra 15 months, it allowed for some more of like the dead projects to slowly fade into irrelevance and the cream of the crop to rise a bit more throughout the bear market, right?
+
+[15:01] Obviously, back then, I was more bullish on Ethereum than XRP, but XRP was higher market cap in December 2018 than Ethereum. But by 2020, Ethereum had taken that number two spot. And so by waiting until 2020 to carry out this same strategy, waiting it by the square root of market cap would have actually given you better returns because it would have allowed you to put more into Ethereum than had you done it in 2018 and waited it by the square root of market cap.
+
+## [15:31] Market cycles and future outlook
+
+[15:31] One thing about this year, we've talked about this many times, you have your bear market year where basically the market just goes down and it's essentially down only and cash is king. And then you have the year after the bear market year where you mostly go sideways with deviations to the upside and the downside. Okay? So...
+
+[15:49] What does that mean? Because everyone always asks, you know, like, you know, what's going to happen in 2023? My general expectation is that it's mostly going to be remembered as sideways, but I think we will have deviations to the upside and the downside. In 2015 and 2019, Bitcoin went below its yearly open, okay, for at least a few months, right? At least a couple months. 2015, it was below its yearly open for like two-thirds of the year. So far, we haven't gone below the yearly open this year.
+
+[16:17] So there's still a risk that we will go below the yearly open at some point. But I would argue that this year is mostly going to be sort of watching the better projects claim relatively higher market caps compared to the more useless projects. And of course, the overall market risk will depend on some of the cyclical behavior of Bitcoin, but also potentially whether we go into a recession or not. So to some degree, you know, weighting it by market cap.
+
+[16:44] around the cycle bottom or whenever you think the market cycle bottom is, tends to be a fairly good strategy because you still have a ways of some of these bad projects that still need to die off before the next bull market can start. But if you were to wait until, say, 2024 to perform a similar strategy, then waiting it by the square root of market cap would have actually been better.
+
+[17:07] based on what history shows us, right? So let me say that one more time and hopefully I can do a good job of explaining it. So coming in at the market cycle bottom in 2018, the results show that waiting by market cap and just simply putting more into Bitcoin early on into that new cycle would have been better. But if you had waited...
+
+[17:30] until if you had just not put any money into the market in 2018 or in 2019, and you just simply waited until a couple months before the halving, you would have been better off going a little bit more into the altcoin market, just simply because a lot of the projects already died off and the ones that were still remaining were sort of ready to go, right? If you waited by the natural log of market cap, you see something similar to the square root and an equal allocation is also somewhat similar.
+
+## [18:12] Conclusion and long-term view
+
+[18:01] Okay, so hopefully this is useful. I thought that just simply going through various weighting strategies, various portfolios measured from 2018, 2020. If you go look at 2015, which is going to be somewhat similar to what we had in that video, you can see the same coins and you calculate it out from 2015. It might be interesting to see what it looks like because it's going to bring it through all the way today. And what's interesting is $1,000 back then.
+
+[18:30] in 2015, weighted by market cap. So if you had weighted it by market cap, $1,000 back then, today, we were at $170K. But that's like, you know, I mean, this is 2015 to 2018 years, basically. So again, this is one of those things where, you know, it shows really that the bear markets come and go. But if you just stick around for the long haul, you're probably going to do pretty well, even if the bear markets can be very challenging.
+
+[18:58] right and if you weighted it by the square root of market cap you can see it would have actually even been better right had you had you had you done that the natural log uh even better and then an equal allocation about the same right so maybe just look at market cap square root of market cap and equal allocation um into the top 10 back then that's what sort of what it looks like and you can see that an equal uh an equal allocation back then
+
+[19:21] Or even a market, weighted by market cap back then, we have a 92.4% Bitcoin. You would have only put in 1.31% into ETH. But the thing is, is, you know, Ethereum back then was like a dollar. So even a 1% allocation still would have been quite useful if you're talking about, you know, eight years later.
+
+[19:40] Hopefully this tool has been useful. Again, make sure you check out IntoTheCryptoverse Premium at IntoTheCryptoverse.com. You'll get access to this tool and you can play around with it. Look at various cryptocurrencies and various dates. Again, links in the description below. Sale will end on Wednesday. Thank you guys for tuning in. Make sure you subscribe. If you're not subscribed, give the video a thumbs up and I'll see you guys next time. Bye.

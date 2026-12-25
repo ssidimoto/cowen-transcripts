@@ -1,0 +1,123 @@
+---
+video_id: oRgz8dBzHp0
+title: "Bitcoin: Social Risk"
+date: 2023-06-20
+url: https://www.youtube.com/watch?v=oRgz8dBzHp0
+duration_s: 1066
+words: 3387
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to social risk"
+  - "01:19 Risk metric components"
+  - "03:06 Analyzing retail interest"
+  - "04:36 Views and social activity"
+  - "06:23 Cycles and market behavior"
+  - "08:24 Altcoin market capitulation"
+  - "10:04 Long-term market outlook"
+  - "11:46 Finding a market bottom"
+  - "13:27 Ethereum and macro trends"
+  - "16:29 Summary of social risk"
+---
+
+## [00:00] Introduction to social risk
+
+[00:00] hey everyone and thanks for jumping back into the cryptiverse today we're going to talk about the social risk if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the sale on into the cryptiverse premium at intothecryptiverse.com link is in the description below you can get access to charts like the one we're going to talk about in this video as well as many more let's go ahead and jump in now
+
+[00:27] the social risk is something that we have discussed for quite some time and the reason we talk about it is because we want to better understand if interest in crypto is rising or falling as long as it's falling it does still make the general altcoin market especially somewhat suspect
+
+[00:52] And as we've actually recently talked about for a long time, we talked about for the last year and a half how altcoins can still continue to go down. You know, even during periods where Bitcoin has not put in new lows, you can find altcoins still putting in new lows. And we've actually seen that recently with a lot of altcoins putting in new lows, in fact. And so I thought it would be worthwhile, you know, near the beginning of 2022 to come up with a risk metric that would allow us.
+
+## [01:19] Risk metric components
+
+[01:17] to track this so this is this risk metric is actually based on five separate risk metrics the first one is youtube subs risk so we're going to first hide the social risk the combined social risk we're just going to look at youtube subs risk and in general you can see that there are new subscribers that come into the cryptoverse at least follow new subscribers to cryptocurrency youtube channels or at least a selection of them and i mean at one point
+
+[01:45] You know, there was a ton of new subscribers coming in. I remember at one point in early 2021, I actually got 100,000 subscribers in a single month, which to me was crazy. Like I'm not used to that sort of stuff. In fact, recently I'm losing subscribers. Actually, I can pull it up right here. Like over the last month, I've actually lost 814 subscribers. So it really shows a stark contrast between what was going on.
+
+[02:13] um you know back then in 2021 and what's actually going on today right so that's something to think about you can look at youtube views risk so not just subscribers but also viewership to those same channels and the risk on views is actually going down as well and it has been going down since may of 2021 right this is just a series of lower highs and lower lows is it not we put in new lows as recently as as late may and i would argue that we likely will continue to push lower
+
+[02:42] as we get deeper into the summer we can look at new followers to cryptocurrency analysts on twitter and look at the risk on that and see that it's actually pretty low risk right now we can look at the same thing for exchanges on twitter and the same thing for layer ones on twitter if you take all of them and you combine them and you normalize all i mean of course they're all normalized between zero and one you combine all of them you get a social risk metric that looks something like this all right now before we go further into this i would like you to at least see
+
+## [03:06] Analyzing retail interest
+
+[03:12] what what we're tracking here so for instance this is new youtube subscribers to various cryptocurrency youtube channels okay and you can see pretty clearly where there is a surge of new retail interest back in 2021 this is typically what leads to or or you know produces alt seasons that a lot of people dream about you know
+
+[03:36] It was only a couple months ago where a lot of the meme coins were being sort of shilled everywhere. And my reaction to all of that, and especially people that were calling for altcoin season, again, a lot of people were saying, well, because Bitcoin dominance is at the range high, then we're about to have alt season. But the issue is that, and I said this back then as well, is who's the marginal buyer of your bags when there's legitimately barely anyone new coming into the space right now?
+
+[04:05] Okay. And I think that was the biggest issue is that, you know, when we were over here, we could see that there was new people coming into the space. Here, not so much, right? We don't really see that. And so, you know, the people that were going to buy the altcoins that were, you know, that were hoping they were going to go up, like those were basically more or less the only buyers, right? There wasn't a surge of new people coming into the space. There hasn't really been any evidence of it, as you can see here.
+
+## [04:36] Views and social activity
+
+[04:33] right there hasn't really been any evidence of it if you look at youtube views you will see a very similar picture right where it's more or less just been in a downtrend now recently it's gone back up over the last couple of weeks but one of the reasons is because the price of bitcoin
+
+[04:50] um you know has been dropping and i i think that as it continues you know as it drops people start to get concerned they want to see what's going on and and they'll they'll tune in i mean it's kind of like back over here in november when we dropped there you can see there's a huge surge on on youtube views just like you know just like there has there was back in march when we we dropped as well and just like there has been over the last few days as we've been dropping as well
+
+[05:15] You can look at the Twitter followers to analysts on Twitter and see actually it was pretty good at identifying the November peak. Ever since then, it's been pretty boring in terms of activity on Twitter. Not nearly the same activity that we saw back over here. At one point, if you combine all these people, we were combined, it was 43,000 new Twitter followers a day. Now it's about 1,000.
+
+[05:45] a day okay on average so it's gone down quite a bit exchanges so a lot of different cryptocurrency exchanges have twitter accounts and you can see that this is what it currently looks like recently it has it has gone up a little bit but i think to some degree there's a lot of just marketing campaigns as well and you can see the same thing with uh layer ones as well right i mean it's been you know there has been some activity right there's there are some new followers but nowhere near what we saw back in 2021 and i mean really
+
+## [06:23] Cycles and market behavior
+
+[06:15] If you look back over in 2018, you'll see something very similar where, you know, there was a peak and then relatively dull activity for quite a long period of time. This shows that we're basically in that same dull activity, although the base is higher, okay? So we need to address that because I think one question that often comes up is, well, should we not assume that
+
+[06:41] you know, there's going to be more interest in general from one cycle to another? And that's a great question. And it's actually baked into the risk metrics for each individual one, right? So we're assuming that from one cycle to another, the base interest is actually going up according to some function. And we're using that and saying, hey, we could go to the zero to 0.1 wristband without going to the same level of activity that we had in 2018.
+
+[07:11] Right. We could still go to that same risk ban because between 2018 and 2023, there's this there's this function that we're using that that allows us to say, all right, well, this is what we we think based on on the models that, you know, what the base would be from one cycle to another. OK, so there is, of course, a bit it's a bit hand wavy. But at the end of the day, I mean, we don't really have a whole lot of data to work with. So I do want you to be understanding of that. But with all that said.
+
+[07:40] you know since may of 2021 the social risk has been going down now one thing that i've thought about a lot is how you know in 2018 it it we it was pretty quick in terms of the move from the higher wristbands to the lower wristbands and this one has been drawn out right i mean even just putting in a new low as recently as as just a couple a few weeks ago
+
+[08:03] And I think part of that is because this peak over here, if we overlay the price of Bitcoin, was just like a single peak and then it was done. This one was two peaks. And so I think a lot more people had an opportunity to buy at relatively high prices. And therefore, it's just taking longer for a lot of these people to really throw in the towel and capitulate. And of course, I mean, you know, the fact that many altcoins...
+
+## [08:24] Altcoin market capitulation
+
+[08:28] as of a couple weeks ago have put in new lows is evidence that some people have continued to sort of just capitulate and we saw um cardano polkadot avalanche and chain link all four of those put in new lows i believe a couple weeks ago for this for this cycle once again showing that altcoins can put in new lows even if bitcoin doesn't okay so and again if bitcoin does go back down to the prior low or put in a higher low or put in a lower low
+
+[08:55] you would have to imagine what that would mean for the altcoin market. And so looking at it like this, what I suppose you would want to look for with the social risk is some type of turnaround, like we saw back over here, where we started to put in higher lows. But that hasn't happened yet. You know, someone maybe could have made the case that we were trying to.
+
+[09:18] back in 2020, you know, back over here in earlier 2023. But the fact that we just had a new low on the social risk shows that people are really struggling to want to stay interested in the market, okay? And it's pretty clear based on, you know, just general sentiment in the space right now, all right? Again, if we were to look at, I think one of the better metrics is the YouTube views. YouTube subscribers is one thing.
+
+[09:47] But if you were to look at, say, like a 30-day moving average of YouTube views, you can see that it's lower now. I mean, it's been lower in the last few days than it has been for the entire, you know, really since this whole thing started back in, you know, May of 2021, right? It continues to slowly push lower, showing that people are becoming less interested, right? Now, if you've made it this far in the bear market slash pre-halving year,
+
+## [10:04] Long-term market outlook
+
+[10:16] If you've made it this far, I mean, whatever you want to call it is fine, but at least in terms of social sentiment, it is still a bear market with the fact that we're putting in new lows, right? But if you've made it this far, I would say you owe it to yourself to try to stick it out. I'm not saying to buy or sell anything specific, but what I am saying is just stick around. It doesn't mean that you have to tune in every day.
+
+[10:41] whether it be like once a week, once every two weeks, but just kind of sticking around so that you're not the person that completely ignores it and you forget about it until two years from now when you see it on the news again. Okay, you don't want to be that person. There's a lot of people that become that person because they just can't deal with the time-based capitulation component, right? So that is something that we still have to consider. Going back to the social risk,
+
+[11:10] you know one of the issues back over here in in in november december where some of these altcoins were putting in lows the social risk was still around 0.3 kind of showing that there was still a good bit of excess in the space that ultimately needs to get washed out and it's interesting how a lot of these altcoins put in new lows uh right around the time that the social risk you know started to fall off a cliff okay so please be aware that as long as this remains in a downtrend
+
+## [11:46] Finding a market bottom
+
+[11:39] It does, at least in my mind, it represents that liquidity is just slowly leaving the cryptiverse. Now, at some point, we should find a bottom. And we're not even that far away from the 0 to 0.1 risk band. In fact, we almost hit it. We went down to 0.104 risk on May 30th. So not that long ago is when we went down almost to the 0 to 0.1 risk band.
+
+[12:04] A lot of people have asked me about, you know, the altcoin market and what my general views are there. And I've said for a long time that they're likely just going to bleed against Bitcoin and the dominance of Bitcoin is going to go up and there's going to be bear market rallies in the altcoin market. But it doesn't mean they're not just going to continue bleeding later. And of course, you know, those those theories are tested.
+
+[12:23] They were tested in March of 2022. They were tested in August of 2022. They were tested in March or February of 2023 and April of 2023. But at the end of the day, the altcoin market has collectively gone nowhere. And again, not all of them, but many of them have already put in new lows. So what we're really looking for on the social risk...
+
+[12:47] in my opinion, is to come down to this lower wristband, that zero to 0.1 wristband. And that could be at least some indication that, you know, that whoever's going to capitulate has already done so. At this point, there's no guarantee that we make it to the zero to 0.1 wristband, although I do think by the end of the summer, we likely will be there. If we don't make it there, then I think what you would be looking for
+
+[13:11] are a series of higher lows or like a double bottom or something like that but considering again that we put in a new low just a few weeks ago um it sort of raises the idea that hey like this is still a downtrend until proven otherwise okay now you can also overlay the price of ethereum
+
+## [13:27] Ethereum and macro trends
+
+[13:31] and color code the price of Ethereum with the social risk and kind of see where we are. The social risk has not yet gone to those lower risk bands. And Ethereum has climbed this wall of worry over here. It has recently started to roll over. And if you were to apply a 30-day moving average to the social risk, you can actually see that it's just now gone into the 0.1 to 0.2 risk band.
+
+[13:57] Okay, I mean, again, when it did that last cycle, it wasn't really great news for Ethereum. And I've said before, I think Ethereum will bleed into the second half of the year. It doesn't mean that it can't go up on any given week, but I do think there's a case to be made that it could bleed going into the second half of the year. And as the social risk goes down, so too will likely the valuation of Ethereum against the US dollar.
+
+[14:27] um i'm still looking at that and you can see that as as it as it hit this this level here it's now the price of ethereum is slowly starting to roll over and if you were to go look at just the raw values of the 30-day moving average
+
+[14:40] of the social risk you can see that it's actually continuing to slowly push lower itself right we we had the the level that it was at back in in november was um you know around 0.3 risk it popped up to around 0.4 0.5 and then in march it went down to 0.218 and then now it's actually at 0.19 uh 197 but it recently went to around 0.194 or so at the most recent um
+
+[15:06] local bottom I believe like if you just kind of figure out where the actual recent local bottom was yeah 0.194 not too long ago so this is another metric that I think it'll be worthwhile to continue to watch because you can see that in 2018 and 2019 we start we eventually found the bottom and then we just started putting in higher lows right like we trended up in 2019 we came back down but it was still a higher low as compared to early in in 2019.
+
+[15:35] Here, despite the fact that we had a rally, the social risk continues to go lower. I think part of that could be due to the two reasons, right? First of all, back over here, Bitcoin actually experienced a much more significant rally, right? I mean, it went up about 4x. Also, at this point, you know, the stock market was actually putting in, I believe it was putting in new highs. Okay, whereas today, I mean, the stock market's not doing poorly, but it's still not putting in new highs.
+
+[16:04] And I also think that the macro conditions today are a little bit more difficult than they were back in 2019. We still had an inverted yield curve, but we didn't really have high inflation. And, you know, the Fed funds rate wasn't at five and a quarter percent, right? The macro, I think, today is a little bit more difficult for people than it was back over here. And that could be another reason why the social sentiment has just slowly continued to trend down. But anyways, this is the social risk metric.
+
+## [16:29] Summary of social risk
+
+[16:33] I think it'll be interesting to see kind of where it ultimately bottoms out. I am open-minded to it bottoming out at any point. But again, in the short term, it just continues to slowly go lower. And maybe switching over to an EMA could be a little bit better because it's a little bit more reactive. And even on an EMA, you can see that it just put in a new low as recently as just a couple of weeks ago. So as long as we're looking back a couple of weeks and we're finding new lows in the social risk, then it still is representative in general.
+
+[17:03] of liquidity leaving the cryptoverse, which is something else that I think supports the idea of altcoins in general bleeding back to Bitcoin. Because as liquidity leaves, it's the altcoin market that gets hit first, then it's Ethereum, and then it's Bitcoin, typically in that order. So this is the social risk metric. Hopefully I've done a pretty good job explaining it. The one thing I should have probably mentioned is that it goes from zero to one, and zero is low risk, and one is high risk. I imagine that's self-explanatory, but...
+
+[17:30] I just wanted to clarify that if you were not aware. Anyways, we'll wrap it up there. Thank you guys for tuning in. Make sure you subscribe. If you're not subscribed, give the video a thumbs up. Check out the sale on Into the Cryptoverse Premium at intothecryptoverse.com. And I'll see you next time. Bye.

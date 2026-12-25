@@ -1,0 +1,132 @@
+---
+video_id: B5vEqNNcJUk
+title: "Bitcoin Social Risk"
+date: 2023-03-05
+url: https://www.youtube.com/watch?v=B5vEqNNcJUk
+duration_s: 1381
+words: 4135
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Analyzing social risk"
+  - "05:54 Current sentiment data"
+  - "09:22 Macroeconomic factors"
+  - "12:52 Cyclical comparisons"
+  - "16:55 Outlook and future risks"
+---
+
+## [00:00] Analyzing social risk
+
+[00:00] Hey everyone, and thanks for jumping back into the cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be discussing the social risk. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out Into the Cryptoverse Premium at intothecryptoverse.com. We've actually spoken quite a bit.
+
+[00:21] about various risk metrics including the social risk the social risk has actually turned into one of my favorite ones because it really does give us a glimpse into overall sentiment at any given time now the social risk is made up of five different components so we're going to go through each one systematically so that we can better understand what the social risk is ultimately telling us the social risk consists of
+
+[00:49] youtube subscribers to popular cryptocurrency youtube channel so we're talking about new subscribers by the way new subscribers to my channel has basically flatlined just to give you an idea we'll talk we'll look at it a little bit closer here in a few minutes we're also looking at youtube views to popular cryptocurrency youtube channels followers to cryptocurrency analysts on twitter new followers to cryptocurrency exchanges on twitter
+
+[01:17] and followers to cryptocurrency layer ones on Twitter. So we're looking at the delta. We want to know, like, are there new people coming into the space or are there not new people coming into the space? And this can give us a better idea as to, you know, where are we generally with sentiment? Has it fully reset? Has it not? And where are we? Where do we stand today in the context of where we've previously been? So before, so you can see what the social risk metric looks like. Now,
+
+[01:46] you know just take a snapshot of this in your head think about it we're going to come back to this in a few minutes after we fully understand what is going on or what goes into the social risk so one of them is youtube subscribers to cryptocurrency youtube channels and this is what it looks like okay you can see down here which cryptocurrency channels that we're tracking and and this is essentially you know tracking
+
+[02:09] all these new subscribers right to these to these cryptocurrency youtube channels and you really can see how we had a lot of new people come in during this first peak we had some new people uh subscribe in the second peak but the first peak was a bit more spectacular in terms of just seeing an influx of new people but since then
+
+[02:30] you know we've really just been in in a bear market and this is a seven-day sma of it if we just looked at our you know not a moving average it looks something like this um you might wonder why do we see like you know these spikes to the upside and the downside there are some channels uh that you know have over a million subscribers mine's not one of them i'm not that popular but there are some that have over a million and
+
+[02:54] the denomination that's tracked in is only by 10,000. So you won't see any activity on those channels for a while. And then all of a sudden there'll be a lot of activity and it'll go up 10,000 subscribers or something. So that's why you see some of these spikes. But to sort of smooth that out, you can take a moving average of it. You can take like a 30-day SMA and you can really see just how, you know, just kind of where we are in terms of social sentiment, like new subscribers to YouTube channels. And you can see that it's mostly
+
+[03:24] dried up right there's not a whole lot of of new people coming in right now and in fact if if you were to look i mean essentially it's it's a ghost town right if we're being completely honest right it's a ghost town in terms of new youtube subscribers now another thing we can look at
+
+[03:43] are youtube views so youtube views are interesting because they haven't dropped nearly as much as some of the other statistics although they are finally starting to fall off a cliff and i want to talk about this
+
+[03:55] You know, I will sort of bring it back because I know things can seem somewhat dreadful sometimes, but we'll talk about that later in the video. You can see that it's really falling off here. Okay, so this is something I've been monitoring quite closely. And you can see that YouTube views as most of this is going sideways for a while. It popped up during some of the drama back in November, but now it's really starting to fall off.
+
+[04:20] very very quickly okay so keep that chart in the back of your mind if you're curious as to what it looks like just for my channel this is what it looks like so this is what it looks like for my channel um and and yeah so one of the reasons the main there's a spike here is because i was uh you know we were talking about seeing a summer lull uh come and then when it came to fruition i think i saw like an influx of of subscribers and then uh so that sort of marked the the
+
+[04:49] the the top in terms of new youtube subscriber or sorry new youtube views on on my channel but that's what it looks like for my channel so we also can break this down into twitter things so we have twitter followers to various twitter analysts that focus on cryptocurrency this is what it looks like again it's a pretty brutal bear market out there followers to exchanges again
+
+[05:16] It's just been going into, you know, we've been trending lower for a long time. And then to layer ones, right? Similar types of things. And these spikes that you see are caused by, you know, some of the major events that we've had, like the Luna collapse, you know, the FTX collapse. And when some of that stuff happens, you'll see a lot of people come into the space just to sort of, because it's hard to not want, it's hard for people not to watch a train wreck, I think. And so you'll see a temporary surge in new followers to a lot of different accounts. And then sometimes those followers.
+
+[05:45] Those new followers will leave pretty quickly. So those are the five components that go into the social risk, okay?
+
+## [05:54] Current sentiment data
+
+[05:54] Now, going back to the social risk, you might say, well, how do you get this? Well, you combine all of them. So let's do that. So this is what it looks like for the YouTube subs risk. So we are accounting for growing adoption in this risk metric. So you might say, well, why should we assume it has to go back to the same level every single bear market? Well, we're not assuming that. We're actually assuming that the base increases. But you can see that YouTube subs has gotten pretty low in terms of where it is on the risk metric.
+
+[06:23] Twitter analysts, followers to Twitter analysts, has also gotten pretty low.
+
+[06:28] But what hasn't is YouTube views. But it's finally falling off a cliff. And this is something I've been watching so closely. And I've been really scratching my head about it for a long time. You know, why is this staying so much more elevated than some of the other risk metrics? And arguably, I think it's because a lot of people consume their content via videos on YouTube. And it's sort of one of the last things to fall. But you can see that it's moving down pretty quickly. I mean, the risk on YouTube views was at 0.532 not too long ago.
+
+[06:57] And now it's all the way down at 0.307. I mean, it's been moving down extremely quickly, okay? You also have Twitter, the followers of Twitter exchanges in a downtrend, and then layer ones, again, in a downtrend. When you combine all of them, this is what it looks like, okay? Now remember...
+
+[07:18] It accounts for growing adoption from one cycle to another. So even if we go to the zero to 0.1 risk band, it doesn't mean that we're going to the same level of like baseline activity that we had in 2018 or 2019. It still is assuming we have increased adoption even to go to that lower risk level. The one thing, you know, when we think about...
+
+[07:41] 2019 and we think about 2023 and you know i know there are a lot of people are comparing the the move in 2023 to the move in 2019 and and hoping for a much more sustained rally up to up to much higher prices but if you were to look at the social risk the main difference between this move over here and then this one is that when we were going up over here the social risk had already
+
+[08:09] sort of bottomed down here and it was slowly trending back up so we had to move higher and people came back to the table right they were interested what's different now with this pump is that it pumped but even a 60 pump could not get people to come back to the table like people just don't seem to really care is the honest truth
+
+[08:37] And I think to myself, you know, like if a 60% pump by Bitcoin is not going to bring people back, then it just seems like it's going to be a fairly apathetic year, right? We've talked about this many, many times is that 2023 is likely going to be somewhat like this. And that just because you get a pump at the beginning part of the year doesn't mean you're not going to come back down and sort of grind it out at some lower prices. So when I look at this chart, I say, well,
+
+[09:05] You know, yes, there's some similarities cyclically between 2023 and 2019. But social sentiment has not really, I mean, it doesn't really look like it's reset like it did back over here in 2018, 2019. Now, one of the reasons for that could be due to things that are outside of crypto's control. One thing that I think is causing a huge impact, a couple things.
+
+## [09:22] Macroeconomic factors
+
+[09:35] First of all, you have the money supply. So if we were to go look at the money supply, I mean, it's actually going down. And this is not something that was occurring back in 2019, right? We're still seeing the expansion of the money supply back over here in 2019. So now it's going down, though. So that's arguably not a good thing. You might say, well, why does that really matter? The one thing I think when you think about the money supply and why it's important, if you were to take a look at, say,
+
+[10:04] um let's say like the s p divided by let's say m1 and you were to just kind of see what that looks like over a a very long period of time and actually they actually changed the definition of it over here so it maybe maybe we should actually look at it in terms of m2 and not m1 but if you look at the s p divided by m2 i mean it hasn't really moved in a long time i mean we were at these same levels you know
+
+[10:34] in 1997 okay so there's some element of if the money supply goes up then asset prices will go up if the money supply goes down then asset prices go down and it's like is it really yeah i think sometimes people struggle like is it really that's the problem you know we've talked about it before right if if we're seeing the money sort of dry up and we're seeing liquidity dry up and we're seeing a really hawkish fad
+
+[11:00] uh then yes i mean it it could sometimes be as simple as that and that you have to consider that it's not worth fighting the fed and this is why i just continue to sort of reiterate the same points on the channel it's not that i want to be a broken record it's just that i want people to recognize that there is a risk involved right and that risk namely is that you're fighting the fed which has not usually been a great thing to do over over long periods of time of course you can get
+
+[11:26] short-term rallies right you can see short-term rallies you can you can always get them we can have them at any time no one really knows when they're going to occur but of course they can occur and and it doesn't necessarily mean that the liquidity has been fully drained but when you look at at it you know when you denominate out the s p divided by the money supply you can see that it's going been going sideways for so long so then when you think about the money supply and the fact that it's going down
+
+[11:53] This could have some effect. I mean, this certainly could have some effect on social sentiment. I mean, we're just seeing a very hawkish Federal Reserve, and they are doing their best to sort of drain liquidity from the system. We talked about this analogy before. The Fed is draining the water from the pool, and it doesn't mean that we can't all stand around the pool with cups of water, liquidity. And if enough of us throw in our liquidity,
+
+[12:20] at the same time then the water level of the pool can temporarily go up but it doesn't mean that the water is still not draining from the pool because the fed unplugged the you know unplugged the drain right the drains unplugged the bottom so liquidity still draining even if we throw enough water in to temporarily cause it to rate to for the water level to rise up doesn't mean it's still not draining so that's one potential reason the other potential reason is just because of all the all the events that have happened in in crypto
+
+## [12:52] Cyclical comparisons
+
+[12:47] you know, over the last year. I mean, it was just one domino after another. So I do imagine that is taking a toll. So I would say that, you know, seeing the social risk come down like this is certainly eye-opening in terms of like, you know, where we are in the context of the cycle, right? Because the social risk would say that it has not yet bottomed, right? Like the social risk has not yet bottomed. What's interesting is that
+
+[13:18] When you look at the social risk back in 2018, when we were at this level, Bitcoin was more or less going sideways at 6K. And then you can see that the social risk, when it hit about 0.128, that was when Bitcoin actually had its final drop. So right now, the social risk is still slowly dropping, but it hasn't really hit those lower levels just yet. Another reason that you might not have seen it fully reset yet.
+
+[13:46] is because people have been watching the cryptoverse like a hawk, right? You think about what happened back in June. A lot of people caught at the bottom. Everyone's celebrating, right? It wasn't the bottom. And then you have November, and a lot of people are calling that the bottom. And there's still potential reasons to be concerned about that, especially if we go into a recession later this year, which is a possibility, even if people are not willing to admit it. It doesn't mean that it has to happen.
+
+[14:11] But it certainly is a risk. And if you look at the history of recessions, they're normally caused by an overly aggressive Federal Reserve. And right now we have an overly aggressive Federal Reserve because of high inflation. OK, so there's a reason that they're being aggressive. There's a reason that they're being much more aggressive than they normally are. And therefore, there is a risk. There's a risk that we go into a recession. And so one potential reason that the social risk has not yet fully reset.
+
+[14:39] is because you did not see that complete wipeout where the market dropped like 50%, 60% over the span of a week or two. We've sort of had some drops, but they've all been somewhat tempered in what they've done, at least within the context of history. So you saw this drop where it really flushed people out. This one certainly flushed some people out.
+
+[15:08] Was it really enough to reset the social risk? It wasn't, right? I mean, the social risk actually went up because everyone wanted the 2NNC. And this is what we said before, right? Like markets don't tend to bottom when everyone's watching it. They bottom on apathy. So the other thing I think to look at is if you color code this over Ethereum's price, and we've talked about this a few times before.
+
+[15:30] And maybe it's worth taking a moving average to sort of clean it up a little bit. But you can see where the social risk is right now in terms of color coding it. I mean, it's, you know, a 30-day SMA puts the social risk at 0.215 or so. So we still haven't really gone down to the depths of where we know the social risk could go sort of at the very end with regards to Ethereum. And I've been very open and honest about my opinion on Ethereum for a long time. I don't think, you know, the...
+
+[15:59] I don't think it's over, right? I could easily foresee Ethereum going to much lower prices before we're ultimately out of this mess. So again, not necessarily a popular view, but it is a view nevertheless. The other thing that I was, you know, with regards to the social risk is that if you go back and look at the raw value, so if you look at the 30-day SMA, the...
+
+[16:27] 30-day SMA is currently at around 0.216 risk. Okay, 0.215, I guess. And so last time Ethereum was at around this risk level was back in, you know, at least coming down, right?
+
+## [16:55] Outlook and future risks
+
+[16:44] Last time the social risk level corresponded to Ethereum, sort of in this range right here. So I would argue that there still are reasons to be cautious. One of the series that we've talked about recently, quite a bit in fact, we've covered it extensively, is comparing this bear market with the dot-com crash. And just to remind you, the NASDAQ was ultimately rejected.
+
+[17:13] off of the 50-week SMA, right? We sort of had a pump up to it. We came back down, a secondary pump, but we ultimately got rejected. And then from there, we bled from January until October. So if you take a look at Bitcoin here, this is potentially just the same thing. I mean, it's likely not going to play out the exact same way. Nothing ever does, but it's not that dissimilar, right? We came up to this first in January.
+
+[17:44] The first, so here it was December, the first move up, and then we tagged the 50 week in January. So December and then January for Bitcoin, it was January and then February. So I think you have to be at least somewhat aware that if the recession risk does play out, which, you know, given where we are right now with Fed policy, there's not, if you look around at all the different metrics, like there's no clear indication that we're in a recession right now.
+
+[18:14] but we run the risk of inflation reaccelerating, as we've talked about, and the Fed going higher than they probably should in terms of raising interest rates and ultimately sending us into that recession. So that's one of the main things that I'm currently watching right now. Is Bitcoin simply just going to play out in the same way and just slowly bleed for, I mean, a long time?
+
+[18:44] It's a possibility, right? And I mean, I know it's not necessarily a popular possibility, but it's one you should consider. I don't necessarily imagine that everyone over here considered it. But remember, this came off of a 60% rally to the 50 week back with the NASDAQ. I mean, there were a lot of similarities we talked about, right? 77% move to the downside, a 60% rally to the 50 week, followed by the final plunge.
+
+[19:12] a 53 percent drop from there okay and then again with bitcoin we're basically looking at the same thing here i mean and by the way we also had a recession back then too you know we have a 77 drop we get that you know 60 rally into the 50 week so the only question is well is it going to ultimately play out the same way and and if it did and we had a a 53 drop from sort of this level here then it would put bitcoin all the way around 12 000 so
+
+[19:41] And maybe actually slightly less, maybe like 11.5 or so. So I think we need to be aware of this, okay? And do that with what you will. I mean, I think the main thing that I look at right now is the continued deterioration of the social risk, which was not happening during the pump in 2019. I mean, there's a clear distinction here, right? Like people were coming back to the table and getting excited again.
+
+[20:11] during this rally here that's not occurring in fact maybe we'll call this social divergence right price going up social interest going down so right you would think something's got to give right like either people need to come back to support the rally to sustain it or if they don't then it means the price has to come back down to go back to levels that sort of reflect
+
+[20:37] actual interest in the cryptoverse at this stage now i know this seems somewhat doom and gloom and um i've gotten that feedback a lot for the last 15 months or so but one thing to consider with the nasdaq is that if it does play out i mean you can still see what ultimately came after it and this is ultimately the vision that i would have for the cryptoverse right like you know assuming this plays out you still have this
+
+[21:06] to look forward to. And so I know maybe it might seem like I'm sort of rooting for the prices to go down, but it's more so just trying to sort of figure out what's actually happening and how can I plan for that, right? Because you might look at a chart like this and say, you might look at this and just think of how bad it was, okay? Or,
+
+[21:37] you might look at this and say, wow, look at that opportunity, right? I mean, like, you know, these opportunities don't come around that often. And when they do, it can create generational wealth, right? It certainly can. And so that's the argument, right, is that in order to create generational wealth, one of the main ways to do it is to take advantage of moves like this.
+
+[22:05] And there still is a chance that crypto is going to play out in the same way. And it's nothing against crypto, right? It's just a painful process, right? It's like a painful process that we go through to get to the next level. And I mean, I do think the next level will come for crypto eventually. But I mean, I would argue that this year is likely going to be still a somewhat painful year because we're still fighting the Fed. I mean, crypto is still fighting the Fed.
+
+[22:31] Normally the Fed wins, right? I mean, normally the Fed ultimately has the last say and it's until they pivot. So then you'll see markets pivot as well. So this is what I'm looking at. The social risk, I think, is an interesting way to measure where we are. And so you can still see it's dropping quite quickly, just like it was back in September of 2018, right? So something to consider. Thank you guys for tuning in. Make sure you subscribe, give the video a thumbs up. I'll see you guys next time. Bye.

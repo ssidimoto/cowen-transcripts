@@ -1,0 +1,143 @@
+---
+video_id: 2d_VFpD9aOg
+title: "XRP: Will price ever recover?"
+date: 2020-07-17
+url: https://www.youtube.com/watch?v=2d_VFpD9aOg
+duration_s: 1298
+words: 4240
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "02:20 XRP price history"
+  - "04:35 Will XRP price ever recover"
+  - "07:04 Longing cycle theory"
+  - "08:26 XRP to 0"
+  - "13:35 Regression analysis"
+  - "14:02 The 4year cycle"
+  - "15:12 The next bull market"
+  - "16:44 When did XRP move"
+  - "19:05 Hold XRP"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today we're going to talk about XRP. If you guys like the content, please go ahead and subscribe to the channel, give the video a thumbs up. We're going to be looking at it from a more data science, quantitative finance point of view. So if you guys like that, please give the video a thumbs up, turn on your notifications, let me know what you guys think. Now, before we begin...
+
+[00:21] i realized that you know a video on xrp is naturally going to ruffle some feathers i'll first go ahead and say i do not own any xrp right now we're just looking at the market it's you know it's number three on in terms of market cap for you know all the different cryptocurrencies that are out there so i don't want to pretend that it doesn't exist i want to at least look at the charts from my own experience you know a lot of people
+
+[00:49] uh do own xrp they have a bag of it um most people have at least 20 because they probably purchased it at some point and then you have 20 xrp stuck in some wallet somewhere um but you know you have to consider the fact that while while you might not like xrp and while i personally don't own xrp right now
+
+[01:07] um there are a lot of people out there that that are interested in in in the charts just because maybe they bought it at the worst possible time and you know they're just watching watching the valuation go down and down and down um so i just want to give you my thoughts on xrp kind of why i don't currently own any xrp and then you know tell you what i would need to see happen for me to even really consider uh you know getting back into it but i just want to just want to kind of clarify everything so if it if you're just fuming right now
+
+[01:37] You just push the vein in your head that's popping out. Just push it back in. Just try to relax. And we're just going to go through this step by step so that you can just see, you know, look at the chart. And if it makes you feel any better, you can just pretend like this is something else. You know, maybe it's not XRP versus Bitcoin. Maybe it's some other random coin that, you know, there's a lot of coins that do have these, you know, these kind of they oscillate with respect to Bitcoin.
+
+[02:02] know in a certain window they don't really trend up they don't necessarily trend down over the macro scale but they just kind of oscillate in a window so what we're looking at here is the the valuation of xrp with respect to bitcoin this is a logarithmic scale so we're going 10 to minus 5 10 to minus 4. okay so the first thing we're going to do is we're just going to highlight in general
+
+## [02:20] XRP price history
+
+[02:24] when XRP tends to see these you know massive moves up because you know regardless of whether you like XRP or not in terms of cryptocurrency moves
+
+[02:33] it tends to see some of the quickest moves out there and some of the highest price or percentage increases in some of the shortest periods of time. And while it hasn't happened in a little while now, it hasn't happened in a few years, you can just go back and look at its history and see that it happened in 2015, it happened in 2017, and then it happened again at the end of 2017 going into 2018.
+
+[02:57] It's definitely happened. The question, right, is will it happen again? And that's ultimately the question that everyone wants to know. I personally take the position, I'm not trying to pretend like I'm, you know, altruistic in the sense that, you know...
+
+[03:13] blockchain has to be adopted by everyone. My main focus is, you know, this is not financial advice, obviously, but my main focus is to make money. And if that means sitting on a coin for a few weeks that I really don't fully understand the purpose of it.
+
+[03:29] and it can it can perform well then so be it i don't really care uh so this is why we're gonna we're gonna talk about xrp here so if you look you can see that there are key times and we're gonna go over what it like what triggered this move okay because like what you know this was a very
+
+[03:44] Serious downtrend. These are serious downtrends where Bitcoin is gaining valuation against XRP by an order of magnitude. In XRP, the valuation against Bitcoin is going from 10 to the minus 4 to 10 to the minus 5. And we tend to, you know, if you just strictly only sold XRP in this valuation region, and you just strictly bought XRP in this region, then you would actually be doing quite well.
+
+[04:08] xrp is not a coin and i mean it's almost assuredly not a coin you want to be holding during a bear market or during an accumulation phase it's just not and you can look at the history to see why that's the case it just tends to bleed during those years it only sees moves up when bitcoin is getting to say key milestones in its own valuation this is usually what triggers an xrp move okay
+
+## [04:35] Will XRP price ever recover
+
+[04:35] Now, if we draw these other lines on here, there are times where you really can see these dips below. So when we get below these lines, you can kind of see a dip below to the bottom, kind of our last capitulation against Bitcoin over here in 2014, and then again over here in 2016 and 2017 against Bitcoin before a move up. Now, the thing is, is that going to happen again?
+
+[05:01] So, I personally, like I said, I don't hold any XRP. If that means that I miss out on a move that XRP has, then so be it. If you hold XRP, I wish you a good mission, and I wish you the best on that mission. However, I'm pretty risk-averse to coins that are bleeding like this. I tend to focus on coins that are not just constantly bleeding with respect to Bitcoin.
+
+[05:30] The only way that my risk aversion would start to drop a little bit on it would be if we were to get into this region back over here, because I can just look on the chart and say, you know what, I understand there's a lot of fear, uncertainty, and doubt related to XRP, but just looking at the data, and the data is what I go off of. I try to tune everything else out just because I frankly don't care about it. I just look at the data.
+
+[05:58] And I say, you know what, while this is really a tough trend to look at, and I cannot imagine trying to catch this falling knife, if, this is a big if, if we were to drop into this region down here, then maybe it becomes worthwhile to at least consider having a position at that point. Because if you did, if you had done that, the last two times it went to that region, you would have almost instantly seen...
+
+[06:27] a 10x valuation increase against bitcoin so i want you guys to be prepared because if this ever does happen i want you to know where i stand on it okay um not that it's like a secret or anything but just know that this is what i'm looking at and this is why i don't currently own any xrp you can see that in in 2017 there's no secrets it the valuation came back down to this point
+
+## [07:04] Longing cycle theory
+
+[06:49] it did not come back into the green region. But it went back up, and this was during a bull run. So during the bear markets, though, it really doesn't tend to fare that well. So one of the things I wanted to address is, well, what can we expect to maybe happen? And one of the things, I mean, it's possible that we kind of come back down to this region where we held support out in the past.
+
+[07:19] and then we kind of bounce back up and then ultimately see a a longer or a larger move sometime later in maybe 2022 2023 now if you're not familiar with the channel we talk about uh lengthening cycle theory i think all the evidence supports that lengthening cycle theory is a thing it's going to take a lot more momentum a lot more volume to really push bitcoin up that you know up that scale than it ever has in the past
+
+[07:46] And it's just harder and harder to just continue pushing the price up orders of magnitude. So with that said, I do think that we're experiencing lengthening cycles. And I think that we're also experiencing diminishing volatility and reducing, diminishing ROI. So your return on investment is going to be less, most likely.
+
+[08:04] in a lot of these coins than it would have been had you invested in say 2015 and 2016 that's just the cold hard truth doesn't mean you can't theoretically make a lot of money it just means you have to be you just need to know this you need to have this knowledge in your head because if you don't and you anticipate that it has to continue going up like it did last time then you might see your profits just kind of come and go as i mean that's probably happened before
+
+## [08:26] XRP to 0
+
+[08:26] So another option is maybe something like seeing something like this happen. And the reason why something like this could theoretically happen, and I'm not even saying it has to go all the way down here. I just randomly drew a line. But if it were to come into this green band at some point, what would 10 to the minus 5 represent? Well, if Bitcoin were to go to 20K and XRP were to stay at 20 cents, well, then the ratio would be 10 to the minus 5. So you can get the sense that, okay, well, if Bitcoin makes that move,
+
+[08:56] and xrp kind of stays humdrum at 20 cents uh then the valuation of xrp against bitcoin could easily get into you know this regime over here um now there's no guarantees that we ever make it back to that point again uh we we might you know xrp could easily come down here and then just and make a move or it could just continue to bleed forever and and go to zero i mean this is this is a possibility and you need to you need to be prepared for that possibility becoming a reality
+
+[09:24] A lot of coins in crypto are ultimately, I think, going to trend to zero over the long haul. The question is, can you make money by speculating on them in the meantime? And so, you know, and I'm not saying XRP is going necessarily to zero. I'm just saying that for any coin out there, you have to consider that as a potential, as a non-negligible possibility. So, you know, if Bitcoin were to go to 20K and XRP were to stay at 20 cents, then...
+
+[09:53] coming into this region down here is what would happen. And that's just what the math says. Now, if that were to happen, then I might start to take a second look at it and say, you know what, we're back in this region. Maybe it's time to reconsider. One of the things I wanted to show you guys is this chart. And I've shown this before. You know, this is modern portfolio theory.
+
+[10:17] I ran it for Bitcoin, Ethereum, XRP, and Litecoin. We're just basing it on historical returns and historical volatility to identify the efficient frontier, which is from this minimum volatility point here up this curve. The efficient frontier, I should first say that each dot you see on this chart is a portfolio, a random portfolio weighting of Bitcoin, Ethereum, XRP, and Litecoin, and I ran 100,000 simulations. The portfolios that exist on the efficient frontier,
+
+[10:44] have the highest expected return for a given volatility or risk level. And on this curve, by the way, this curve down here would more so be the inefficient frontier because you really wouldn't want to have a portfolio down here that, say, only has an expected return of 40% annually if there's a 90% volatility because for, say, a 90% volatility, you could be up on this curve and have an expected return based on historical data of 90%.
+
+[11:12] That doesn't mean you have to see 90% annually. It just means that within one standard deviation or a 68% probability, your expected return is 90% plus or minus 90%. So between zero to 180%, there's a 68% probability. And that's just because of how volatile cryptocurrency is. Now, the Sharpe ratio, what maximizes the Sharpe ratio, which is a point on this curve, I don't think I have it highlighted here, but what does maximize the Sharpe ratio in this scenario
+
+[11:41] was around 60% Bitcoin and 40% Ethereum. And this is taking data from 2015 onward. So again, this is not an opinion, it's just a fact that if you're just basing it on historical returns and historical volatility, then there's really no reason to be holding XRP and Litecoin in your portfolio. And this makes sense. I mean, you know, you can see the downtrend that XRP has been in for a long time. You know, having a short move up like this does not detract from the fact that it has been trending down for a long time.
+
+[12:09] And this is why I say, you know, if you're going to hold XRP, you really need to be better at timing those buys. XRP is not a coin that I think you should be holding for years and years and years. It's a coin that you want to buy it and then, you know, in a key region. And then if you see it pump up like 5 or 10x over the course of a few weeks, you would, you know, this is when I would personally sell. I mean, this is not financial advice. It's just this is what you need to consider.
+
+[12:35] The data tells the story. Ben doesn't tell the story. I interpret the data the way I think it should be interpreted. But really, the data is the one telling the story, and I'm just following where the data goes. You can see each of these pumps was followed by a very swift retracement. It wasn't as swift as, say, the move up, but it was a bleed over a longer period of time. And this is why, when looking at, say, the efficient frontier and modern portfolio theory,
+
+[13:03] in order to maximize the Sharpe ratio, I know this is minimized, but in order to maximize the Sharpe ratio, you actually would not hold any XRP or Litecoin in your portfolio at the present time, if that makes sense. Now, I'm not saying that you should go sell your XRP or Litecoin if you hold it. I mean, if you've held it so far, I would hate for you to go sell it and then XRP pump tomorrow. But my point is, if you haven't learned your lesson by now,
+
+## [13:35] Regression analysis
+
+[13:30] then you need to learn it so you don't continue making the same mistake. Now, I want to jump into something else here because there's, you know, there's a few things I want to talk about. So this here is just, I just took a regression analysis of XRP. So this is what I would call maybe your fair valuation, your fair value trend line. And then this is our, you know, kind of like our overvaluation phase. And then this is our undervaluation phase. Okay. So first of all,
+
+## [14:02] The 4year cycle
+
+[14:00] i want us to zoom out a little bit so if you imagine that say this is our and this by the way only goes back to 2014 but we know that the price data of xrp goes you know back further than that but just on this chart it only goes back to that point but you can generally see you know that that overvaluation phase and then that undervaluation phase that goes into the overvaluation phase and then back down okay into the undervaluation phase and we're talking about lengthening cycles
+
+[14:28] so it's probably if if we do see something like that it might you know it might look something like this okay um i don't know exactly where it would it would necessarily peak but i i don't think if if a lot of you are are just married to the four-year cycle theory and think that you know coins like xrp and all these other coins really have to start moving in 2021 for crypto not to be just dead or something you really need to wake up
+
+[14:53] because i would say stop stop just being spoon-fed that theory because i really don't think that theory is is at all accurate and i think you're honestly being misled and honestly i think it's one of the biggest misconceptions in cryptocurrency is the notion of the four-year cycle i think it's absolutely ridiculous that so many people think this and the reason i'm um you know pretty uh passionate about that statement is just all all the all the discussions and all the comments i see about
+
+## [15:12] The next bull market
+
+[15:20] oh, this doesn't make sense because Bitcoin has to peak in 2021 and the next peak can't be in 2023 because the halving is in 2024. You know, I would say open your minds to the possibility that the four-year cycle theory is wrong and that maybe the next halving doesn't kickstart a new bull market, but maybe it helps curb the effects of the bear market, okay? Consider that as a possibility.
+
+[15:44] Now, we know, for one, that XRP would not follow this curve. So I can tell you for sure that I randomly drew this curve. It's not going to follow this curve. Why? Well, when XRP tends to move, it tends to bleed slowly. And then maybe at some key point, it just shoots up. And then it maybe bleeds again. And then at some key point, it shoots up. So this is one of those things that while I drew this curve, I certainly don't think that that curve is representative of exactly what would happen.
+
+[16:13] I'm just saying if XRP were to be along for the next bull market, which is a big if, we don't know if it will be or not. We don't even know if there's going to be a bull market. But if there is, and XRP is along for that ride, then I would likely move it at key milestones. Now, I drew this move in July 2021, but I actually think it would come somewhat later if we were to see a move where XRP, say, goes up by 10x in a short period of time. The reason is because if you look at the price of Bitcoin,
+
+## [16:44] When did XRP move
+
+[16:42] um and you say okay well when did xrp historically make its moves well when bitcoin a lot of times we look at the 20-week moving average and bitcoin getting above the 20-week moving average and there have been a lot of coins that pump when when that happens xrp is not one of them xrp has historically moved when bitcoin gets to its previous all-time high so if you just take a line and draw it across you know you can see that more or less bitcoin got to its previous all-time high in the first quarter of 2017 okay
+
+[17:12] well what happened with xrp in the first quarter of 2017 that's when xrp made its move okay now if that's true and bitcoin is again going to get to its previous all-time high within this regression band so if it stays within the regression band because you can see that in the last cycle bitcoin got to its previous all-time high within the regression band okay so if bitcoin were to follow this regression band for another
+
+[17:39] uh 15 16 months it'll be at around 20k when would that be it would be in say december late like late 2021 early 2022 so i think there's a good chance that bitcoin stays within this band for another 15 months of course it's possible we poke out of it just like we did in 2019 but i don't think it would be sustainable over the long run um i think we're we need to spend a lot more time kind of just slowly moving up the curve
+
+[18:06] just like we did in you know 2015 through even part of 2017 and i think we need to slowly kind of work our way back up to 20k and then once we get to that point and break it then we really then bitcoin goes more so parabolic um so you know just taking a line here at 20k drawing it out um and then you know anticipating that
+
+[18:28] the price of bitcoin you know stays within this regression band and then ultimately gets to say 20k at this point over here then maybe it starts to go parabolic and sets its sights on 100k and if that were to happen then and bitcoin gets his previous all-time high and then if xrp valuation against bitcoin goes back to 10 to the minus 5 then maybe the stars will align and it might be worth considering picking up some xrp at that point
+
+## [19:05] Hold XRP
+
+[18:56] So this is generally, you know, what I wanted to talk about with respect to XRP. I get that a lot of people are, you know, very, you know, they don't like XRP. They don't want to, you know, hear talk about it. And that's fine if you don't appreciate the video. But I do think there's a number of you out there that you either hold XRP and you're proud of it, even though it's been bleeding for a long time, or...
+
+[19:20] It's cool to hate XRP, so you publicly hate it, but secretly you hold a stash of it. So I know there are a lot of people that that does describe a lot of people. Again, I don't currently hold it. And what would make me hold it would be what would make me consider holding it would be, you know, Bitcoin getting to its previous all time high, the valuation of XRP getting back to 10 to the minus five or lower. And then it would be a consideration. Until then, I just think it, you know, I don't want to really want to try to catch this falling knife.
+
+[19:49] and again if that means missing out on a move in the short term then so be it i'm completely fine with that but that's generally generally my thoughts on on the market with respect to xrp so if you guys like the content please go ahead and subscribe we do have a premium list where i post a lot of extra content you can find it at intothecryptoverse.com you can see you can see that website here intothecryptoverse.com we have a premium newsletter every single week we have a premium video every single week
+
+[20:19] we have a trading or a telegram alerts channel where i put out like my analysis on different not only cryptocurrency but other markets as well and we also have a google sheets dashboard with various risk levels for a lot of different coins i don't currently have xrp on there i do have the risk metric for it if enough of you guys are interested in it i can add it on there with obviously some of the disclaimers in terms of how to interpret it
+
+[20:44] But please check intothecryptoverse.com out if you want access to this type of analysis. I look at things from a more, again, data science, quantitative finance perspective. It's not your traditional technical analysis. So please check it out. And then finally, if you want to discuss these charts, you want to chat with me, then you can obviously leave a comment down below. But I do have a public Telegram channel where over 4,000 people...
+
+[21:09] um we do try to keep the telegram channel you know pretty clean uh high level conversations uh you know adults uh who can speak to other adults in a in a you know in a decent manner uh it's not tolerated if you're if you're going to act out of line so if you find yourself wanting a community crypto community to talk about these charts with then please check out my telegram channel which you can find a link to in the description below that'll wrap it up for this video i hope you guys enjoyed the content i'll see you next time bye

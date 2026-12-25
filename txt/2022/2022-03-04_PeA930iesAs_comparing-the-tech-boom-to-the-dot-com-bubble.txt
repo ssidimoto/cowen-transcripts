@@ -1,0 +1,89 @@
+---
+video_id: PeA930iesAs
+title: "Comparing The Tech Boom To The Dot Com Bubble"
+date: 2022-03-04
+url: https://www.youtube.com/watch?v=PeA930iesAs
+duration_s: 687
+words: 2167
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Tech stock analysis intro"
+  - "00:53 200-week SMA analysis"
+  - "02:42 Dot-com era comparison"
+  - "05:26 Short-term averages check"
+  - "06:24 Macro comparison modeling"
+  - "08:55 Future outlook and conclusion"
+---
+
+## [00:00] Tech stock analysis intro
+
+[00:00] Hey, everyone, and thanks for tripping back into the Equityverse. Today, we're going to talk about the NASDAQ and tech stocks in general and discuss whether the performance of tech stocks over the last decade is at all similar to what we experienced in the dot-com boom back several decades ago. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the sale on the premium list at intothecryptoverse.com.
+
+[00:27] Let's go ahead and jump in. So there's obviously been a lot of talk about tech stocks and the discussions about whether they're overvalued or undervalued. So I just wanted to provide a couple of different types of analysis to discuss where could tech stocks be currently? And are they as overvalued with respect to, say, some longer term moving averages as they were?
+
+## [00:53] 200-week SMA analysis
+
+[00:49] back in in the year 2000 so let's go ahead and jump in one of the things we can we can look at is the 200 week moving average so this is one of those longer term moving averages and you can see that back during you know the the 90s going into into the year 2000 we had this major boom in in tech stocks that led into a mania phase parabolic top
+
+[01:12] which was then followed by essentially, you know, 15 years to sort of claw our way back to those same valuations. Now, one of the things we can do is sort of measure how far extended we were from some of these longer term moving averages to get an idea, are we as extended today as we were back then? I wasn't investing back over here in the year 2000.
+
+[01:37] Okay, I was not actually investing back then. In fact, I was only 10 years old. So if I had been investing back then, I would probably feel somewhat sad for my childhood. But one of the things we can look at here is the extension from the 200-week moving average. Okay, so let me show you the code for this. All we're looking at, we're taking the 200-week SMA, we're taking the price divided by the 200-week SMA, and then we're plotting C, which is the price divided by the 200-week SMA. So this is what you get.
+
+[02:07] So when we're at one, this means that the price is equal to the 200-week moving average, right? So what do you notice? You notice there's really only three times where we've gone below the 200-week moving average. Once in 1990, and then a very long period of time between 2001 and 2004, and then again during the financial crisis that lasted on this from about 2008, 2009. So three separate times.
+
+## [02:42] Dot-com era comparison
+
+[02:36] Did we go below the 200-week moving average at all in the history that we have on TradingView? Now, what if we don't look at where we are today? We look at where we were just a few months ago when the NASDAQ was putting in new all-time highs. If we draw a line there across, you can see where we were just a couple months ago with respect to where we were during the dot-com boom. What do you notice?
+
+[03:06] This is not the same type of parabolic move. I'm not claiming it's not a crazy move. The last decade has been a crazy bull run in the stock market in general and a lot of the different asset classes in general, including things like Bitcoin and cryptocurrency in general. But we can look at something like this and say, you know what, while this has been a fairly impressive time for tech stocks, especially coming off of the pandemic drop back in March of 2020,
+
+[03:35] We have not seen some type of parabolic mania phase that you would expect to happen before you might get another phase like this. Now, one thing I should say is that, you know, whatever happened in the past does not necessarily represent what happens in the future.
+
+[03:53] Okay, so we need to fully understand that. There's no guarantees that we need to go do anything like what we saw back then. You could argue that not doing something like that would actually be better. Slower growth might be better so that we don't necessarily have to experience a painful multi-year bear market to follow.
+
+[04:12] But I did think this was at least one interesting way to look at the market. And you could argue that this phase over here, we have dropped down a little bit more recently than we did back over here. This phase sort of seems more similar to this phase. Okay, so like we had sort of these...
+
+[04:31] lower valuation regions where we were sort of slowly moving up above the 200 week moving average more interesting is probably this one which you maybe want to compare to this one as well and then we sort of moved up to a higher level a higher extension above the 200 week moving average right here similar to the one we've been in since basically since the pandemic drop and then now the question is you know do we just continue along this humdrum
+
+[04:55] Do we need to come back down here? Or do we go into a parabolic rally? Now, listen, I mean, I've seen all sorts of analysis out there ranging from people calling for the next Great Depression to seeing a melt up in the stock market over the next 12 to 18 months. I can assure you no one really knows what's going to happen. Whenever anything does happen, there's, of course, always someone there to tell you I told you so. But I just wanted to draw your attention to the fact that the extension from some of these longer term moving averages isn't quite the same that we saw during the...
+
+## [05:26] Short-term averages check
+
+[05:23] during the dot-com boom another thing that we can look at is say maybe extension from sale a shorter term moving averages a shorter term moving average not one so so long if you look at the extension from the 100 week moving average and compare it to where we were back during the dot-com boom you also see something similar right you sort of see
+
+[05:44] this rejection off of a level of extension from the 100-week moving average, which is also where we faced some resistance from recently. But it's not the same type of parabolic rally that spanned from late 1998 all the way until early 2000. It's not the same thing.
+
+[06:03] I mean, I know, and I've spoken to some people about it. While there is definitely, there's definitely been a lot of euphoria over the last year or so, it's not the same level of euphoria, I think, that we saw back then. Even though I was not around the stock market to fully understand what it was like back then, at least from a mathematical perspective, it's not the same. I also want to measure it one other way.
+
+## [06:24] Macro comparison modeling
+
+[06:26] The last way I'll measure it in this video is to actually take a bar pattern from this low to the high and then overlay it from this low. What do you notice? Well, if you do it like this, you see, I mean, as a function of time, you see some level of diminishing returns. This is on a log scale, remember. You do see some level of diminishing returns.
+
+[06:48] And actually, this one has taken a bit longer when compared to that one. However, I don't know that that's the best way to measure it because then we had the financial crisis. And so perhaps measuring it from this point would actually make a bit more sense. Now, what's interesting is if you measure it from this point, if you normalize the ROI more or less as measured from that low in 2009 compared to the NASDAQ going back to the late 1980s, this is what you get.
+
+[07:17] And what's interesting about this is it actually currently is lining up with some of the moves we saw back then. And if you give me the luxury of just sort of shifting this up, there are certainly some similarities with the price back then.
+
+[07:34] and today so while i don't necessarily think it's wise to say with 100 conviction either we're going to have some type of major depression or we're going to have a melt up in stocks i don't really know i don't i don't really fully know but what i can say is like if you compare the moves over the last you know back then to today the extension from some some of the longer term moving averages aren't quite as bad as they were back then and if you normalize this
+
+[08:01] as measured from, say, 1985 until the year 2000. If you overlay it from the financial crisis down here, you can see there are some similarities. And if you give me the luxury of shifting this a little bit, again, the similarities continue to present themselves. The interesting thing about this is that we'll be able to...
+
+[08:18] know within a few months whether we're sort of following this path or not, because we're either going to, you know, we're either going to eventually come back up and recover the losses that we saw over the last couple of months, or we're going to go on some completely different path. So I would say this, though, if the NASDAQ does get some crazy rally over the next couple of years and does something like that.
+
+## [08:55] Future outlook and conclusion
+
+[08:41] then you need to be on high alert. Because at that point, we would have to acknowledge, hey, this does seem somewhat eerily familiar, even for people who weren't investing in tech stocks back then. So let's just take it one step at a time. Again, this is just a mathematical exercise. It has nothing to do with the underlying fundamentals of the market or what's going on in the world, the macroeconomic conditions like inflation or geopolitical tensions, or even the events that are ongoing in the world. It has nothing to do with any of that stuff.
+
+[09:10] It's just a mathematical exercise to say, look, how does it compare to what happened several decades ago? And the reason I'm pulling this up...
+
+[09:20] is because, I mean, I regularly buy stocks. I regularly do that. I just want to make sure that if something like this happens, which there are no guarantees, but if it does, I want to make sure I don't forget about it is the thing, okay? I'm perfectly happy if it doesn't do something like that.
+
+[09:40] And then we go off on some other path. But the problem is if we do something like this, then you could argue that it could lead into some type of longer bear market again, which I would want to be on the lookout for. Now, of course, you could already make the argument that we're already in a potential longer bear market. I know a lot of people are calling for that already.
+
+[10:01] i'm not as pessimistic okay now part of that could be because you know ever since i've been an investor i've basically just seen the stock market go up right it's this sort of this this up only mentality which is clearly not true um and i i think it's sort of the the older more experienced investors i you know i'm not as experienced as a lot of
+
+[10:21] You know, a lot of people may be watching this video. There's a lot of people that went through this and they constantly warn people of, hey, look, this stuff can happen. The people that went through the financial crisis warned, you know, hey, this stuff can happen. Don't assume it can happen. So I think what you're seeing out there, you're seeing a lot of investors that experienced these two moves.
+
+[10:43] in in the nasdaq they're constantly trying to warn people hey this will not last forever and they're right right they are right it will not last forever let's keep a close eye on it if we do get some type of crazy melt-up phase over the next several years and i think we would want to be on high alert if we don't get something like that then i mean i mean clearly we're just going off on on some completely different path and and that's a whole nother
+
+[11:07] A whole other thing to discuss entirely. But I did want to provide just a couple different insights into the NASDAQ and tech stocks in general and comparing them to what happened during the dot-com bubble. If you guys like the content, make sure you subscribe to the channel. Give the video a thumbs up. Check out the premium list, intothecryptoverse.com, and I'll see you next time. Bye.

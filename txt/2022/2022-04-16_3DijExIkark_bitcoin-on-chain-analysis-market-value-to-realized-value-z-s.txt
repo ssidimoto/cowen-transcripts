@@ -1,0 +1,59 @@
+---
+video_id: 3DijExIkark
+title: "Bitcoin On-Chain Analysis: Market Value To Realized Value Z-Score (MVRV-Z-Score)"
+date: 2022-04-16
+url: https://www.youtube.com/watch?v=3DijExIkark
+duration_s: 451
+words: 1430
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:40 MVRVZScore"
+  - "02:23 Market Caps"
+  - "03:12 Realized Cap"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be looking at the market value to realized value Z-score, or the MVRV Z-score for short.
+
+[00:15] If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up. And again, remember to check out the sale on Into the Cryptoverse Premium or the premium list at intothecryptoverse.com. The sale, if you want to lock in low rate, is ending on April 17th. So you just have about one more day to sign up if you want to lock in the low rate and you'll get access to all these charts and a whole lot more. Let's go ahead and jump in.
+
+## [00:40] MVRVZScore
+
+[00:40] You know, one of the things we've spoken about before is occasionally putting on our on-chain analysis hat. And of course, on-chain stuff can be somewhat manipulated, but I still do think it does provide some value. You can still identify long-term trends in the market. And so what I want to do here is I want to briefly go through, again, the MVRVZ score, kind of show you where we are today, talk about the downside risk,
+
+[01:10] but also talk about the upside potential as well. I mean, again, the goal is to provide an unbiased perspective on the market. I feel like it's hard to find unbiased perspectives. We have to constantly ask ourselves, you know, are we providing an unbiased perspective? Are we looking at it in an unbiased way? It means both ways, right? It means talking about the downside risk, but also talking about the upside potential. And then you can sort of, you know, figure out.
+
+[01:35] How much risk you want to take on. So, you know, if you're not familiar with the NVRBZ score, it's just simply equal to the market cap minus the realized cap. So the realized cap is different than the market cap and that the market cap is just the, you know, basically the market cap, as you guys know, is just the supply times of price. But the realized cap is actually calculated by using the price at which that Bitcoin was last transacted on.
+
+[02:00] So it's the market cap minus the realized cap divided by the standard deviation of the market cap. Okay, so this, I think, is a good way to sort of identify what is the, you know, by this metric, what is the current risk on the market. And one of the things you'll see is that
+
+## [02:23] Market Caps
+
+[02:26] we see fairly clear bottoms and we see somewhat clear tops okay so back in you can see it had a top here in in february when when the the market cap of bitcoin was just over one trillion and in late february you can see that the mvrvz score hit a local top of just over seven do note that in 2017 it actually went all the way up to around 10.
+
+[02:51] And basically every other cycle has seen it go up to around 10 at some point, but this one has not yet so far seen that. Now, one of the things that I think is useful to look at when looking at things like the MVRVZ score is comparing where we are right now and then sort of drawing a line and saying, okay, well, where have we been in the past when we have been at this level? Well, we were also at this level in the summer of 2021.
+
+## [03:12] Realized Cap
+
+[03:16] And we ultimately bounced, right? We ultimately bounced. And you might see this sort of like this orange line that's on the chart here. That is the realized cap. So the realized cap right now is approximately 467 billion.
+
+[03:31] okay so obviously we know that the market cap of bitcoin right now is less than one trillion but the the realized cap is all the way is is sitting just below um 500 billion you can even see the bitcoin market cap right now is around 758 759 billion whereas the realized cap is around 467 billion now the interesting thing though is is you know
+
+[03:53] Where do we go from here? And one of the ways you can look at that is try to figure out, well, where have we gone in the past when we were at this level, right? So what you can do is you can kind of go back across and say, well, back in the summer, we went back up, but we also put in a lower high, okay? Now, there have been times in the past where we were at this level, like in 2018, where we ultimately fell below the realized cap and the NBRVZ score went negative.
+
+[04:21] So it went negative. However, there was also a time in 2013 where you can also see the MBRV score at some point went negative. But if you go back to earlier than that, you can also see that the MBRVZ score dropped to around the same level that it's currently at. And it still didn't stop it from ultimately going higher. If you hide the MBRVZ score, you kind of see what I'm talking about. So the market cap of Bitcoin was staying above the MBRVZ score.
+
+[04:50] And then it sort of just leveled out here for a bit. And then it had another run later on. And then eventually it went down. But it did take it quite some time, okay? And you can kind of see, you know, there are some similarities here. We've just been hovering right above the realized cap. And it is slowly, you know, you can see that the realized cap is, in fact, slowly moving higher, right? I mean, it was, to give you an idea, it was at like $377 billion back in May of 2021. And now it's all the way up at $467 billion.
+
+[05:20] So it generally increases. Not always. I mean, there are happens sometimes where it does slightly go down. But for the most part, the realized cap on Bitcoin does, in fact, increase. So going back and looking at the MBRVZ score, I think what you need to understand is what is the downside risk? What's the upside potential? According to this chart, the upside potential is for the MBRVZ score to go up several multiples from here.
+
+[05:50] I mean, you're talking about going up, maybe back up to six, maybe back up to eight, and maybe we even make it back up to 10 at some point. But the other thing to consider is the downside risk, of course, which could also send us back to below.
+
+[06:03] The realized cap. So that's where we sit today, right? There's all sorts of reasons you could be bullish or bearish and you could make a case either way. But I think the point is to say, you know, like there's a risk on the market right now. It's a moderate risk. I mean, like the risk right now isn't nearly as high as it was back in, say, you know, early 2021. We were sitting at 60K. We were up 20X in like one year. The risk isn't as high right now. But you can also sort of identify what the downside risk is from these levels.
+
+[06:33] So as long as you have the right time frame, it doesn't really matter what happens in the short term. Maybe we get a second wave like in 2013 and we ultimately test the realized cap much further down the road. Or if we do go down, that would actually present the opportunity, in my opinion, of a lifetime on Bitcoin accumulation. But for right now, we're sort of just kind of hanging out at the same level that we hung out before where the MVRVZ score is sitting just around one.
+
+[07:01] So anyways, I thought this was useful. If you guys like it, make sure you subscribe to the channel, give the video a thumbs up. And also remember you can get access to this chart as well as a lot of other charts, a lot of on-chain charts, price metric charts, risk charts, derivative charts, social media charts. We even recently added some NFT charts. Go to the website intothecryptoverse.com. You can always cancel if it's not your thing. Certainly check it out and you can lock in the low rate before April 17th. Thank you guys for tuning in. I'll see you next time. Bye.

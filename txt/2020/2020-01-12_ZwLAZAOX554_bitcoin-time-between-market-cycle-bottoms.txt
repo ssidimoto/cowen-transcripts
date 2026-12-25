@@ -1,0 +1,68 @@
+---
+video_id: ZwLAZAOX554
+title: "Bitcoin: Time between market cycle bottoms"
+date: 2020-01-12
+url: https://www.youtube.com/watch?v=ZwLAZAOX554
+duration_s: 552
+words: 1651
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to cycle analysis"
+  - "01:14 Analyzing bottom to bottom"
+  - "04:50 Critique of four-year cycles"
+  - "06:36 The 200 week moving average"
+  - "07:20 Current 20 week resistance"
+---
+
+## [00:00] Introduction to cycle analysis
+
+[00:00] Hey guys, thanks for joining back into the Cryptoverse. We're going to be going over Bitcoin Day. If you guys like this content, please subscribe to the channel and turn your notifications on. Also, check out the Telegram and Discord channels in the description below if you want to discuss these ideas with different people. And also feel free to check out my Patreon channel if you want more access to this type of content. So today, you know, I'm going to expand further.
+
+[00:25] on on looking at at times between between cycles and you know previously we've looked at a lot of different things we've looked at peak to peak we've looked at bottom to bottom we've looked at bottom to peak we've looked at roi diminishing returns and time to see those returns is increasing we've looked at so many things we've plotted the roi as if this first market cycle and second one if as if they were the same market cycle um and we've also
+
+[00:53] um plotted plotted other ideas for instance considering that bitcoin started out in 2009 and just taking you know pretending like that was when the first cycle started so i've looked at a lot of different things um but this video we're just going to you know i'm just going to quickly remind everyone how you know you can also look valley to valley as well and still come to similar conclusions so the idea here is is if we take a measured move from this bottom here to um
+
+## [01:14] Analyzing bottom to bottom
+
+[01:22] to the to the next one let's go to date range and we're just going to look at um this bottom right here we're going to plot it to this bottom from the next market cycle so you can see it is around 164 bars now we're on the weekly chart so that's more or less three years looking at that bottom to the next bottom okay now if we take another bottom so we go from this bottom this
+
+[01:54] trough to this one it's hard to get it exactly but it's somewhere it's somewhere over here whether it's maybe 204 208 i can't really tell without zooming in more but let's just say it's 206 so you can see that it took about another 40 to 50 weeks um from this bottom to this bottom then from this one to this one now um i know some of you might argue that this
+
+[02:24] isn't should not be considered the bottom and maybe you're considering say um let me delete this maybe you're considering say a different one to be the bottom like over here maybe you consider that to be the bottom for some reason as opposed to to this one which was you know 90 down from its all-time high some of you might take this one over here it's somewhat arbitrary at that point um you know bitcoin did exist back in
+
+[02:51] earlier than this data. Now you could argue that this is the only data that actually means anything, since this is all that anyone actually has access to, reliably anyways. But just from a mathematical sense, if we're just looking at bottoms after we see these, you know, local peaks, then this would be the bottom.
+
+[03:14] And then if we consider this, so if we say 164 and this one we say it's 206, you know, I mean, this is about a year difference between this bottom to this bottom and then this one to this one. That doesn't mean that the next bottom can't be 206 weeks away. But, you know, just considering that there really isn't a definitive amount of time between one bottom and the next, I mean, you can see that this was not four years. And this...
+
+[03:40] was more or less four years. If we just continue to extrapolate this, not that we really can in any meaningful way, but if we were to say, let's take another measured move, where we go to the date range, and we look at, say, this bottom, and then let's just go out, say, another year. This is about 40 weeks, so let's just go out another 40 weeks. I know that's not quite a year, but, you know, it's close, so we'll say it's 246 bars. So let's go out to 246 bars.
+
+[04:10] So it's more or less right around here. And if we just scroll it up a little bit, maybe we would assume that this would occur if we continue some remote trend like we have in the past, which is just linear extrapolation. This is not really that sound of a way to extrapolate. Not that there really is a great way to extrapolate anything. But if you were to just linearly increase it,
+
+[04:35] um you might expect something like this um which would then put the next bottom sometime in the middle of 2023 um not over here in in say the end of 2022 i mean
+
+## [04:50] Critique of four-year cycles
+
+[04:49] I just, I think this is more evidence. So I, you know, I've gotten a ton of comments. Like, I guess other people have been making videos about four-year cycles and whatnot. So I get tons of comments saying that, oh, well, what do you think about the four-year cycle? What do you think about the fact that, you know, there's evidence for this and that? Well, I mean, just from a mathematical standpoint, if you just take, if you just go and take the, sorry, I'm trying to figure out how to remove this.
+
+[05:19] But, let's see. Okay, whatever. If we look over here and just look at, you know, this bottom to this bottom and this one to this one, they're not exactly four years apart. And as I said, I mean, you know, taking this and putting it some arbitrary place over here and calling that four years, I mean, you can do that. And maybe there is a chance that in hindsight that will be the appropriate way to look at it. But it does not seem...
+
+[05:49] like a rational conclusion to come to to say that that is definitively what's going to happen um and that any other theories are are myths but that to me that is not to me that does not make a whole lot of sense um and just looking at one piece of information and then exclaiming that this has to occur a certain way um so let's just keep this in mind the reason why i'm having trouble here is i don't really actually use
+
+[06:14] TradingView that much, as you can tell. But I know some people do like the black background. I typically just plot stuff up on my own, because then it gives me more flexibility to do exactly what I want to do with it than using TradingView. But nevertheless, here we are, and it does have some useful features that I think some people appreciate.
+
+## [06:36] The 200 week moving average
+
+[06:36] So, you know, again, I just want to look at the fact that, you know, we've talked about in the past, I'll just go ahead and remove all the drawing tools. So in the past, we've talked about these 200-week moving averages or the 200-week moving average and how it's held as support over here and over here. We are getting fairly close to it over here. You know, it's currently at around 5,200 or so. So be looking for that as a potential region.
+
+[07:01] to maybe execute a buy order. Not that this is financial advice, but if that were to happen, that's not to say that we can't fall below it. It just means that we haven't in the past. And historically, if you were to buy near the 200-week moving average, then you would actually be doing quite well in the next one to two years. So consider that. We've also talked about this 20-week, and I just want to bring that up again because...
+
+## [07:20] Current 20 week resistance
+
+[07:27] We are, again, we're testing it right now. You can see we came straight up to it. And let me kind of actually zoom in over here some. Let's go to six months. And so, yeah, you can see here that we are getting really close. Actually, this is the daily. So if you look at six weeks or the 20-week moving average, you can see that we came straight up to it right here.
+
+[07:58] um i mean we held it we held it as support for um the entire bull run over here held it as resistance over here and then now we have um we broke the resistance and now we're holding it as resistance currently so we'll see what happens i mean i'm not obviously i'm not going to claim one way or another that i i know what will happen um because i don't um but just keep an eye out for that i mean if we get rejected from the 20 weeks and in the short term i will definitely be
+
+[08:27] um more bearish obviously and and typically i'm i'm i lean to be more bearish during uh times when we're below the 20 week and when we're above the 20 week i i'm more bullish and and when we're above the 20 week i typically start looking to potentially take profits um at least in a dollar cost average sell type of sense
+
+[08:47] So just keep this stuff in mind. If you guys like this content, again, please subscribe to the channel and turn your notifications on and check out the social media channels in the description below. And I do have a Patreon channel if you just want more content. Just go above and beyond and support the channel in any way. Well, that wraps it up for this video. I will see you guys next time. Bye.

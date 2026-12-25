@@ -1,0 +1,80 @@
+---
+video_id: aqYYAiE3ExM
+title: "Ethereum: Dubious Speculation"
+date: 2021-05-06
+url: https://www.youtube.com/watch?v=aqYYAiE3ExM
+duration_s: 577
+words: 1807
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction"
+  - "00:38 Market context"
+  - "02:13 Short-term speculation"
+  - "04:20 Macro price models"
+  - "05:53 Theoretical price analysis"
+  - "07:17 ETH/BTC valuation"
+  - "08:55 Conclusion"
+---
+
+## [00:00] Introduction
+
+[00:00] Hey everyone and thanks for jumping back into the cryptoverse. Today we're going to talk about Ethereum dubious speculation. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel, which you can find a link to in the description below. Also, make sure you check out the sale on the premium list, lock in the low rate. Check that out in the description below as well. Let's go ahead and jump in. So we know that short-term price predictions
+
+[00:25] are basically worth nothing okay and and i don't know what's going to happen in the short term and i make no claims to know what's going to happen in the short term but what we can do is we can dubiously speculate based on prior movements okay ethereum is putting in new all-time highs as we speak um you know this could go up there with headlines like i found a quarter right because
+
+## [00:38] Market context
+
+[00:46] You know, when Bitcoin is in a bounce above the 20-day SMA, you know, Bitcoin had an all-time high just shy of $65,000. It came back down and it's in a bounce and the bounce is still lower than the prior all-time high by a decent amount. I mean, the valuation of Bitcoin would have to go up another modest 14, 13, 14% for Bitcoin to put in a new all-time high. And because of this, Ethereum is...
+
+[01:13] taken off. And so you get the continuation of the Ethereum tsunami. So Ethereum right now is at $35.75. So you can see that we have been putting a new all-time highs. We went to $35.83. Now what we're going to do is a little bit of dubious speculation. Who doesn't like themselves a bit of dubious speculation?
+
+[01:35] in the morning so let's go let's go check it out we're going to look at the log of the price over the 20-week sma this is is is not yet necessarily used to give us the exact target but to say what's theoretically possible and and by the way we did a video about a few weeks ago talking about dubious speculation when the valuation was closer to 16 1700
+
+[01:57] And we said it could go to $3,500 in the short term, and here we are. So let's look at this and try to understand what is theoretically possible and not break any of our macro models, okay? So the first thing we should note is that this indicator down here is nothing more than the natural log of the price over the 20-week SMA, okay? That's all it is, nothing more, nothing less.
+
+## [02:13] Short-term speculation
+
+[02:27] We have to know what is the 20-week SMA if we can project anything out. So the 20-week SMA is actually right at $1,800, okay? So the 20-week SMA for Ethereum now is at $1,800. That makes things super easy, super easy. So what we can do is we can speculate on where would the valuation of Ethereum be if we reach the same level of overvaluation that we reached back in January.
+
+[02:57] Okay, from the 20-week estimate, where would we go? Well, we can see it reached a valuation here of about 0.87. So what we're going to do is we're going to go to Wolfram Alpha. We're going to say the natural log of some price divided by 1,800, which is the 20-week moving average, equals 0.87. Where does that put the valuation of Ethereum? So what is theoretically possible in the short term? Okay, 4296. Now, you might say, oh, well, that seems reasonable.
+
+[03:25] a few weeks ago a lot of people may have argued that you know that would have seemed absurd when we were when we were lower than two thousand dollars but now you can see how how actually reasonable it would be to go to go to that level that would be the same level of extension that we had in january
+
+[03:41] you can note that we actually have been generally moving up with a level of extension from the 20-week moving average if you look at the last if you look at the last several years starting from october 2018 we had this move of course but we keep sort of slowly trending up with these short-term peaks okay and the distance between these between these peaks here this one was about 175 days this one was about
+
+## [04:20] Macro price models
+
+[04:06] 154 days currently we're about we're out about 126 days so imagine a scenario where we where the valuation of ethereum goes up for for 30 more days so maybe we'll come back up to up to this level now what would that imply let's let's be a little bit conservative and say it goes to say 1.05 and by the way when i say conservative i don't mean in the sense that we have to go there but in terms of what is our theoretical short-term limit what could that imply what could
+
+[04:35] And so that would put us at around, let's just say, let's just be a little bit conservative and say 1.03. So if we were to change this from 0.87 to 1.0, well, if we change it to 1.03, it would actually put us at just over $5,000 per ether, okay, just over $5,000. And if we go to, let's go to an exchange that has a little bit more data.
+
+[05:02] Because the other thing we like to do is look at this macro downtrend Okay, and you might say well, why do we have to have a downtrend here? Well, we don't have to have one But the idea is if you look at bitcoins chart and let's switch this over to a longer time frame
+
+[05:19] um all right and you know this this index here that goes back to uh goes all the way back to 2010 we're going to put on our log of the price over the 20-week sma and despite the fact that everyone says you know
+
+[05:32] this time is different you can see in fact that the extension from the 20-week moving average has more or less remain unchanged okay diminished extension from the 20-week moving average every time we go up to it so that actually has not changed diminished diminished extension from the 20-week sma has not changed and we can see that what's happened for bitcoin so maybe we would speculate that that could happen for ethereum too
+
+## [05:53] Theoretical price analysis
+
+[05:57] obviously there's going to be some wiggle room here i mean maybe it looks something like this maybe it looks something like that but then you know that means if you're going up to these levels way up here which of course would also correspond to about 1.03 um uh if we were to go there that would that would imply close to a five thousand dollar ether now again i'm not saying ether has to go to five thousand dollars but what it shows is that the the long-term model would allow for it
+
+[06:24] and we're not doing anything different than we've that ethereum's always done okay that's the point i think these theoretical upper bounds help sort of cap your expectations because a few weeks ago we said all right guys it seems like ethereum in the short term could go to 3 500 based on this dubious speculation from the 20-week sma now that we're here you might say well aren't you just moving the goal post now that we're at 3 500.
+
+[06:48] Remember, this indicator is a function of the 20-week moving average. So a few weeks ago, the 20-week moving average was $1,300. And next week, the 20-week moving average will be higher. So it is a moving goalpost because it's a function of a variable that is not constant. And because the variable is not constant, the 20-week SMA, then the projection on what is theoretically possible in terms of diminished extension from the 20-week moving average is variable as well.
+
+## [07:17] ETH/BTC valuation
+
+[07:17] We can also go look at the Ether Bitcoin valuation and discuss the idea of us now breaking out of this channel. OK, and we obviously don't want to schedule the interviews with Forbes just yet because this could always just be a wick. But it is looking somewhat promising currently above this.
+
+[07:37] I mean, a random line I drew were about 17%. So in order for us to come back down to it and have a weekly close in it, we would need to drop all the way down to about 0.053 or 0.054. So it would be a fairly significant drop. You can see some symmetry as well between us dropping to this level. We basically just went straight down and now we're just going straight back up. And so maybe if we continue to dubiously speculate, maybe we'll go up to these levels up here against Bitcoin.
+
+[08:06] this would be a valuation of 0.085 i mean that would be getting pretty high up there guys so 0.085 times the current valuation of bitcoin would put us again just shy of five thousand dollars per eth so
+
+[08:25] We're just talking about what's theoretically possible, not to say that it has to happen, not to say that it will happen in the short term, but what is theoretically possible. I mean, I certainly expect the theorem to reach $5,000 at some point. Whether that happens in this run or maybe later on in the market cycle isn't that big of a deal. We're just showing that even at this point, even at this point in the market cycle, a $5,000 Ether would...
+
+## [08:55] Conclusion
+
+[08:48] would be theoretically possible and it would not break any of our of our macro models okay so with that said let me know what you guys think in the in the comments do you guys think ethereum has enough juice left in it to get to 4k what about 5k let me know in the comments remember if you want to know how i'm navigating the markets check out the premium list bull market sale you can find a link to that in the description below
+
+[09:11] lock in the lower rate you'll get access to weekly reports and videos the telegram alerts channel the telegram chat room the risk dashboard the into the cryptoverse app the first into the cryptoverse nft but we're actually capping that um tomorrow so if you want to get that you need to sign up before tomorrow but regardless make sure you sign up to the subscribe to the channel at the very least click the bell icon to turn on your alerts thank you guys for tuning in give the video a thumbs up and i will see you next time bye

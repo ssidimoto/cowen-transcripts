@@ -1,0 +1,107 @@
+---
+video_id: aHdurupGl8Y
+title: "Cardano: Price analysis using logarithmic regression"
+date: 2019-12-16
+url: https://www.youtube.com/watch?v=aHdurupGl8Y
+duration_s: 1031
+words: 2914
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "06:14 Market cycle"
+  - "08:04 Risk tolerance"
+  - "14:47 Bitcoin logarithmic regression"
+---
+
+## [00:00] Intro
+
+[00:00] Hey guys, thanks for coming back into the Cryptoverse. Today we're going to be going over Cardano, which is a new coin on this channel. We're going to be going over it. It won the Twitter poll that I had. There were over 400 votes. It was between Cardano, Monero, Binance, Coin, and Bitcoin Cash.
+
+[00:20] And Cardano quite handily won in the end. So we're going to be going over Cardano. If you guys like this content, please subscribe to the channel and turn your notifications on and like the video. And if you want to dive deeper into this stuff and ask questions, feel free to join the Telegram channel in the link below. And so let's just get started. So, you know, one of the things that we do on this channel...
+
+[00:43] Because we like to develop these logarithmic regression lines of assets that have been around for an extended period of time. We've done it for Bitcoin, we've done it for Litecoin, Ethereum, and now we're doing it for Cardano. And we've also done it for Nano as well. So one of the issues with doing it with coins that are newer, such as Nano and Cardano, is that there's not a whole lot of data.
+
+[01:12] to go off of. You know, fitting these logarithmic regression lines with the less data you have, the more dubious it is. I mean, it's already dubious even if you have 10 years of data to have these logarithmic regression lines, but it at least seems to have some more predictive power the more data you have. And that's pretty much, you know, it's par for the course when you're in the scientific community. And, you know, anyone in the scientific community would tell you that extrapolation is very
+
+[01:41] frowned upon but you know it's something that I just like to put out there because
+
+[01:47] You know, I've noticed that with a lot of the older coins, they do kind of follow these logarithmic bands, and, you know, they oscillate between these bands, but more or less the price is steadily increasing over the years. And this is true for, you know, many of these coins that we've looked at. So with Cardano, you know, it launched at the end of 2017, and because of the time of the launch,
+
+[02:15] it almost immediately went parabolic. I mean, if you were getting in down here, you were getting in at a really great time because it pretty quickly went up around 100x in a very short time frame. And, you know, many of us were there. Many of us saw this occur, and we rode this all the way up. Now, the key thing, and I've mentioned this on a lot of the videos that I make, is...
+
+[02:44] smart money versus dumb money. Now, smart money gets in, you know, when there's a lot of, there's a lot of, you know, just people are speculating early on. There's a lot of fear in the market. When there's a lot of fear in the market, you know, we're really not sure which way it's going to go.
+
+[03:05] That's when you want to get in. The problem is, is that the hordes aren't attracted until it's already up 10x. And at this point, you know, the smart money is starting to sell into the hands of dumb money. So, you know, the issue with this is that, you know, down here, it's, you know, in these regions, I would consider investing in these assets more of a long-term investment. If you're investing at peaks that are already up 100x, if you bought at $1, you know, learn your lesson. Just don't make the same mistake again.
+
+[03:34] A lot of times I like to say in this space you either stay long enough in it to become the smart money or you capitulate as the dumb money and then potentially join back in four years later when it's all going up again potentially. So we've covered risk tolerance videos, how you dollar cost average your way in, but also how you dollar cost average your way out. That's important because if you don't,
+
+[04:04] you know, it's very easy to miss these tops. And if you're selling, say, 20% at each of these levels, then you can look back on it and be happy that you were able to make some profit. Instead, I'm sure many people, you know, even bought over here, wrote it all the way up, didn't sell a thing, and then wrote it all the way down. And, you know...
+
+[04:26] lesson, you know, just take that as a lesson. Now, some exciting things for Cardano is, you know, I mean, there's a pretty big community behind it. It's, you know, with the incentivized testnet going on and, you know, Shelley to be released early next year, you know, now, it's potentially now is a decent time to get in. If you look at the lower logarithmic regression line down here, you can see that
+
+[04:54] And again, there's not a whole lot of data to go off of here. But if you look at it, we were able to match this point and this point as being really great times to enter the market. And we came below the yellow band. We held support on it for a little bit. Here we held resistance for a while, and then we finally broke through it. Here we were holding it again as support, and then now we've broken through it, and we're headed back down. If you're curious what the price is,
+
+[05:24] of this band, like, you know, suppose that we complete this and come down to the orange band again, that would correspond to a price of around three cents if it were to occur, say, in a few weeks. Now, you know, clearly if Bitcoin is capitulating down to, say, $5,000, Cardon is going down with it. I mean, it's...
+
+[05:47] you need to respect the fact that bitcoin controls the market and typically the sooner you you respect that and learn that the better off you are when you you know you carry out your investments so with that said um we have these logarithmic regression lines and you know this this first one represents where this peak came up to at a little over a dollar now if we were to extend this all the way out
+
+## [06:14] Market cycle
+
+[06:15] You know, if you watch the videos on my channel, I'm actually a very big proponent of not a four-year market cycle. I feel like a lot of the data suggests that we're more like in a five to six-year market cycle this time around. And, you know, it's pretty straightforward because, you know, there was a bull run in 2011, there was a bull run in 2013, there was a bull run in 2017. This is not every four years. It's just the last market cycle was four years.
+
+[06:43] Because the having is every four years, approximately, you know, your brain just automatically assumes that the cycle is four years, but it's not true. And in fact, if you look at, say, the doubling time videos that I've made for a few videos, for a few coins recently, and you look at all sorts of different analysis, like the ROI from the market cycle bottom of Bitcoin, all of this suggests that the market cycle this time around is going to be longer.
+
+[07:09] If I had to guess when it might be, I would say the end of 2022, quarter four, 2022. But obviously that's just my instinct. And obviously if there is a bull run, it can very well occur in 2021 or 2023 or who knows when. But let's suppose for the sake of argument that it occurs at the end of 2022.
+
+[07:33] And also, I should mention that if you look at the halving, each time Bitcoin halves, the block rewards have, the time for the price of Bitcoin to go parabolic is getting longer and longer. So this time around, if it's longer, and it takes longer to build up to that mania phase, then it makes sense that this cycle is going to be longer. But anyways, back to Cardano. So if we are, you know, if we're...
+
+## [08:04] Risk tolerance
+
+[08:00] assuming that we are on this, you know, say five or six year cycle, then we can imagine that we might, you know, we might come down, touch this orange line again. It's possible that that's going to represent, you know, some of the best long-term buying opportunity you might have. It's possible we don't even go back down to this level. And I just, you know, loosely drew this. Obviously, it's not exact.
+
+[08:25] But what does that mean? It means that, as I mentioned before, you know, 2019 was a great year to really start accumulating as long as you're accumulating coins when their risk tolerance is below 0.3, which, you know, check out the other videos if you want to learn more about that. Now, you know...
+
+[08:46] When it's above 0.3, we have these gray areas and we have these sell zones. So right now, I mean, Cardano, as far as the risk is concerned, at least compared to historically where it's been, is actually very low right now. I mean, it was at 10 cents not even that long ago. So if you think about it in terms of that, I mean, you're really getting a lot of ADA for your money at this point in time.
+
+[09:10] And, you know, the funny thing with these market cycles is when these coins go up to, say, 10 cents or, you know, if Cardano were to go back up to 10 cents, there's always people saying, man, I wish I could have gotten more when it was, say, 3 cents or 4 cents. But it's like, you know, when it was that price, you didn't jump on it. And it's that price now. And, you know, are you jumping on the price?
+
+[09:37] you know, that's for you to decide if you want to make this investment. Now, Cardano, it does have a, it has a lot, you know, I mean, I feel like there's a lot of stuff where people look forward to with this project, you know, with the incentivized testnet with Shelly.
+
+[09:55] We have a lot of stuff that's going to be rolling out here in the next few months that is going to generate some more interest from people who have stayed out of Cardano because it didn't really have a product yet. And so I do think that if you think about it like that, in the sense that the price is actually very low right now compared to where it has been, we are basically on the precipice of...
+
+[10:22] of a lot of new features rolling out in 2020. And, you know, there are going to be these obstacles with getting these dApps to come on board. But, you know, it's not impossible to see transitions from one blockchain to another.
+
+[10:43] This sort of stuff happens in the tech industry. I mean, it is challenging, obviously. I mean, there's industries that use codes that were written four decades ago or five decades ago, and there are much better solutions today. But there are other industries, there are other tech companies that are adapting to new and improved technology. And Cardano, you know, it's been built out slowly and methodically over several years.
+
+[11:11] by a group of academics and everything that is going through this project is going under peer review, which, I mean, I do appreciate. If you are not familiar with my channel, I do hold a PhD in engineering and nuclear engineering. So I really do appreciate the peer review process for...
+
+[11:33] for these coding developments, because getting a second pair of eyes can really help the development of a project. Because when you're so involved in a project, sometimes it's hard to step back and look at it from a different perspective, and reviewers can really help you do that. So Cardano is being built out slowly and methodically, and these things take time, and we're hoping that
+
+[12:00] you know, those who have invested in Cardano will be duly rewarded. Now, without that, I mean, obviously Cardano is a decent hedge against Ethereum, and there are a lot of, you know, there are a lot of, I mean, there's whole tokens, tons of tokens that have been built on Ethereum already. But, you know, I mean, the cryptocurrency space can change on a dime. And if,
+
+[12:30] If another bull run does take off, you have to be banking on will Cardano be part of it? Will this new blockchain technology that is supposed to be making it more seamless for these new decentralized apps to come on board, will it be part of it? And if the answer is yes, if it will be part of it, then investing in it when the market is down...
+
+[12:58] is historically, in other regards, when the smart money is coming in. So the dumb money will come in later. The dumb money might be coming in over here, where people are more or less speculating.
+
+[13:14] investments on a long-term scale will be coming in when the market is fearful. And it's clear that the market is fearful right now. I mean, Bitcoin has gone from 14 to 7K in just a few months. Cardano has gone from 10 cents down to where it is now, just a few cents in a few months as well. It doesn't mean we can't go lower. We easily could go lower. That's not the point. The point is, if you're convinced of the future of Cardano,
+
+[13:43] then we're worrying about short-term price movements now when we are, you know, we are definitely in the pits of the bear market. I mean, it could go lower. Maybe we're at the bottom. Maybe we're not. But are you going to really worry in, you know, in 2022, are you going to be that concerned about small, you know, these smaller term price movements of Cardano or ADA in 2019? So, you know.
+
+[14:08] Cardano obviously is a risky coin. It is in the top 10 or thereabouts. It is changing obviously all the time and I'm not including stable coins when I look at the top 10. But it is around the top 10 and there are a lot of people invested in it. There's a lot of people that want to see it succeed.
+
+[14:29] We will be continuing to follow Cardano on this channel, especially as we have more data, we can actually start filling out more of these charts that we have. Because as these logarithmic regression lines show, there's really not a whole lot of data that we're being even fit to over here. So let's just quickly look at the Bitcoin logarithmic regression line. So you can see these do look a lot cleaner. You can see that in...
+
+## [14:47] Bitcoin logarithmic regression
+
+[14:57] both this market cycle and the one before it, we have held support on this lower logarithmic regression line. It currently corresponds to a price of around $5,000 if we were to fall down to it today, which also corresponds to the 200-week moving average, which Bitcoin has never closed below. So, begs the question, if Bitcoin does fall to $5,000,
+
+[15:21] you know, maybe it's going to correspond with ADA coming down to this orange line, which is around $0.03. I mean, it might go below $0.03, but that could be corresponding to a bottom as well. So, you know, I don't really have a whole lot else for this video. We're going to be doing a series on Cardano in general. I do really like this coin, or I like the tech behind it.
+
+[15:51] And it has interest me since it's come out. I mean, I started following it years and years ago when it was just an idea. And to see it launched, to see all the enthusiasm and then now the bear market, but despite the bear market, there still is a pretty tight-knit community that I've noticed over these years. It's interesting to see.
+
+[16:13] We will be following this coin in the future. Now, if you guys have very specific graphs that you want to see of Cardano, let me know in the comments below. You can check out the other YouTube videos I have on my channel. We look at all sorts of things like time to double your investment, time to triple it. Historically, we've looked at comparing all these different coins with Bitcoin. We've looked at risk tolerance.
+
+[16:37] We've looked at your annual ROI or your three-month ROI or what day of the week has historically been the best time to buy based on the percentage difference for that year or that week. We've looked at all sorts of things. So let me know in the comments below what you guys want to see. I also have a Patreon account if you guys want to dive deeper and subscribe to some of this content and see a little bit more. So that'll also be in the description below.
+
+[17:05] I think that's it for this video guys. If you guys like the video, again, subscribe to the channel and I will see you next time. Bye.

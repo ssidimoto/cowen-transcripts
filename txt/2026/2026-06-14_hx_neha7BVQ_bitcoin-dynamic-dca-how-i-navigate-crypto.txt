@@ -1,0 +1,196 @@
+---
+video_id: hx_neha7BVQ
+title: "Bitcoin Dynamic DCA: How I Navigate Crypto"
+date: 2026-06-14
+url: https://www.youtube.com/watch?v=hx_neha7BVQ
+duration_s: 2350
+words: 6745
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 The strategy of dynamic DCA"
+  - "02:20 Revisiting risk metrics"
+  - "07:04 Current market analysis"
+  - "11:51 Developing a midterm strategy"
+  - "18:30 DCA simulations and tools"
+  - "24:28 Long-term investment mindset"
+  - "30:35 Summary risk and conclusion"
+---
+
+## [00:00] The strategy of dynamic DCA
+
+[00:00] hey everyone and thanks for jumping back into the cryptiverse today we're going to talk about bitcoin and we're going to be discussing something i've talked about six years ago which is dynamic dca and it is what i use to navigate buying and selling bitcoin if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the sale on into the cryptoverse premium
+
+[00:29] at intothecryptoverse.com. Let's go ahead and jump in. So there's two separate things that we have to make sure that everyone understands. There is a difference between being right and making money. That might sound crazy, but there is a huge difference between the two. And the longer you are in the markets, the more you will realize that for yourself. All right. Now.
+
+[00:56] there's always a lot of discussion as to where bitcoin will bottom out in terms of price but at the end of the day in a few years none of that's really going to matter the point is is who took action and who did not not who got it right and i want to be clear that one of the biggest mistakes that investors make is they spend a lot of time over analyzing stuff and trying to time the exact bottom
+
+[01:25] when most of the money is not made trying to time the exact bottom the majority of money that is made is usually just in the middle of trends when you just trade the trend that you have in front of you so what i want to do in this video is provide an update to a video that i put out six years ago six years ago we actually had very similar market conditions to what we have today i know that might sound crazy but it is i have compared
+
+[01:54] this post-apathetic top digestion phase to 2019 a number of times. And I stand by that assessment because Bitcoin topped on apathy and not euphoria. There was no rotation into altcoins. Bitcoin topped two months before quantitative tightening in both cases. The Fed cut interest rates three times in 2019, just like they did in 2025. It's all very similar. So because of that, let's revisit
+
+## [02:20] Revisiting risk metrics
+
+[02:24] What was a successful strategy back then, right? And it starts with this risk metric. This risk metric was developed five or six years ago. I think six years ago. The earliest video I could find on it without digging too hard. I mean, there might be one slightly before this one. It was called Bitcoin Risk Analysis Using Machine Learning. I put this one out six years ago. As you can see, the timestamp on the video was six years ago. And I went through...
+
+[02:54] the strategy of how i bought bitcoin right i went through that strategy and i went through the strategy of how i sold bitcoin now i don't do it exactly how i how i said it back then now uh but i still operate in a very similar fashion so let's talk about this chart before we talk about the chart let me just get you guys to understand what we're looking at this chart right here is the same thing as the one you see way back over here it's the same exact thing all right
+
+[03:24] When you look at this chart, you'll notice that there's the blue line, which is the price of Bitcoin, and the orange line, which is the risk. And the risk in this case is developed based on the Bitcoin price alone, accounting for diminishing returns from one cycle to another. The point is, is that there is no guarantee that every rally is a euphoric one. We saw that in 2019.
+
+[03:53] we also saw that in 2025 so what i said back then was because we can't know that every rally is a euphoric one one thing that you could do is when you get above the 0.5 risk level between say 0.5 and 0.6 risk what i said i did back then was i would sell why what does that mean what does it mean why well what i said what i said was that if you
+
+[04:21] Take your entire Bitcoin position and divide it into 15ths. What I said was that I would sell 1 15th between 0.5 and 0.6, 2 15ths between 0.6 and 0.7, 3 15ths between 0.7 and 0.8, or 15ths between 0.8 and 0.9, and 5 15ths or one third of my Bitcoin between 0.9 and 1 risk. That was the idea.
+
+[04:51] And I bought Bitcoin in the opposite fashion. Let's say I wanted to DCA in a certain amount of US dollars into Bitcoin each month. Okay, let's say it was $100. Let's say I want to put $100 into Bitcoin every week. But I want to increase that if times get tough in terms of the market, right? Like if markets go down, I want to increase that if possible.
+
+[05:21] if bitcoin goes to between 0.4 to 0.5 risk i would buy say a hundred dollars worth of bitcoin that time that i dca maybe so that month a hundred dollars worth of bitcoin and if we went down to 0.3 to 0.4 risk and it came down for me to buy and it came time for me to buy bitcoin again i would then buy 200 worth of bitcoin
+
+[05:44] And then when it went down to 0.2 to 0.3, I would buy $300. And if it went down to 0.1 to 0.2, I'd buy $400 worth. And if it went all the way down, that's where I would put in $500. The hard part about it is it requires a lot of discipline and a lot of patience. Because a lot of people just want to throw everything they have at the market, and usually they want to do that at the end of post-halving years. But the reality is that if you just started DCA-ing when the markets got lower, then...
+
+[06:13] You could make a decent amount of money. At least that's what happened back then. It didn't matter if you timed it perfectly. As long as you DCA'd for a year or two, you could then enjoy the spoils of the bull market. That was the argument I made back then. And I spent a lot of time convincing people why it didn't matter timing the bottom. I then talked about the video again, this idea.
+
+[06:41] with another video that was also put out six years ago risk management with buying and selling and talking about how one of the most one of the easiest strategies was just buying bitcoin anytime it goes below 0.2 risk dcaing bitcoin anytime it goes below 0.2 risk and stop over complicating it all right so these charts that you see here are what we essentially have today
+
+## [07:04] Current market analysis
+
+[07:09] Right. So back then, we were sort of playing around with different things. But the model, sort of the model that we have looks like this. Okay. And, or sorry, this is, yeah, this is the one. Right now, the Bitcoin risk is, according to that model that we published, you know, according to this model right here that was published back in, you know, 2019, 2020 timeframe, the current risk is 0.296.
+
+[07:41] That's where the current risk is. So if you wanted to, let's say, DCA Bitcoin, and then these days, I'm more risk averse. I don't DCA Bitcoin below 0.5 risk. So what I did, right, what I did was two cycles ago, when I made that video, I DCA below 0.5. And then last cycle, I DCA below 0.4. And then this cycle, I think it makes the most amount of sense for me.
+
+[08:10] to DCA below 0.3. Okay, and we're just below 0.3 risk right now, right? We're at 0.296. And with things like the supply of profit and loss for Bitcoin crossing, we must be aware that the market cycle bottom historically comes within the next one to four months, right? It is not my objective to time the bottom. The post I put out talking about that stuff is more of an academic exercise because there's a difference between being right and making money.
+
+[08:41] There is. And that is a lesson you will learn if you're in the markets long enough. There is a difference between being right and making money. And so my argument is this. For me, let's say, as an example, that I want to put in X amount a month. But in this case, I'm splitting it up into six. So I would put in, let's say, my weekly DCA, or let's call it my monthly DCA.
+
+[09:12] is $100, right? Let's say I put $100 into the market in June, because we're between 0.2 and 0.3. And this cycle, I want to DCA below 0.3 risk. Okay, so let's say I put $100 in. And next month, let's say Bitcoin is still between 0.3 and 0.4 risk. I'd put $100 in again. But let's say that come September, we drop down to between 0.1 and 0.2 risk. Then I put in
+
+[09:42] two hundred dollars and if we go all the way down to the low zero to point one then i would put in three hundred dollars that month so that by doing that i've weighted my buys at lower prices that doesn't mean it's a bad idea to buy bitcoin at point three risk right like if you give it enough time you're gonna look back and realize that hey like that probably was actually a pretty good price even if it didn't feel like it at the time right like when when we were at point three risk in 2018
+
+[10:12] And we went down. Yeah, it felt pretty bad at the time buying Bitcoin at $6K when it fell to $3K. But then a few months later, it just didn't matter. In 2022, did it feel bad buying Bitcoin at $40K or $38K when then it fell down to $20K or $15K? Yeah. But then a few months later, it just didn't matter. And in 2014, when Bitcoin fell down to $400 or $500, did it feel bad when it crashed less than $200? Absolutely.
+
+[10:41] But a few months later, it just didn't really matter anymore. And predicting the exact low was kind of irrelevant, right? Dynamic DCA, I think, is the way to go. That way, when you're trending in a bull market, right, when you're trending in a bull market, and the risk level is, say, between like 0.3, 0.4, because it can stay there a really long period of time, you can still...
+
+[11:07] you know, put money into the market if you're sort of wanting to buy up to that risk level, but a smaller amount, maybe a smaller amount than what you would have during the market cycle bottom. That way you're still DCAing, but you know that your cost basis is going to remain relatively low because you put a lot more in at the actual, when we actually have these big drops.
+
+[11:28] I've talked about October being the most likely time frame for a low for Bitcoin for a while. But again, the reality is no one knows when the low is actually going to occur. And my point is it doesn't matter. What matters is when we go to low risk levels, do you capitalize on it or do you freeze and don't know what to do? So one thing I realized back then as well, that was a mistake.
+
+## [11:51] Developing a midterm strategy
+
+[11:57] And by the way, I created this because I was sort of doing something similar to it in the 2016-2017 bull run. But not really in a concrete mathematical sense. It was more of like how I felt. Like, all right, it feels like the prices are lower. It feels like the prices are high. And that doesn't work out as well as if you just follow a rigorous mathematical model that says, hey, this is where Bitcoin is currently based on historical data.
+
+[12:26] And based on this, this is what I want to put into the market. And so what I find is during times like now, the summer of midterm years, this is the best time to really develop these strategies. Because when the market is really boring, not really doing a whole lot, you can think clearly. When the market is shooting upwards in the future and it's euphoric, you can't think clearly. Or if the market is dropping a lot, you can't really think clearly. So what you have to do...
+
+[12:55] To be successful, in my opinion, is to come up with a strategy now so that you're not later on, you're not scrambling to figure out what to do. And that's the point. And I told you guys at the end of last year, just ignore Bitcoin for the first half of the midterm year. Just ignore it because all the counter-term rallies are going to get sold off. But now that we're approaching the back half of the midterm year, you could argue...
+
+[13:24] that the accumulation phase is starting, okay? And oftentimes what I did, what I did in both 2018 and in 2022, is I started accumulating Bitcoin after the June low, right? So after the June low is when I bought, and I just DCA'd. In 2018, I bought Bitcoin, and like an idiot, I also bought a lot of altcoins. And the Fed bailed me out on those altcoins.
+
+[13:51] Thank you to my friends at the Fed and once a few trillion dollars among friends, but they bailed me out. They bailed out my dumb decisions. And what happened is that when the bull market came back, Bitcoin led the euphoric rally and Bitcoin dominance went to new all-time highs. And the altcoins I bought, for the most part, with the exception of one of them, for the most part, they all bled to Bitcoin until that euphoric rally. In 2022, I started buying Bitcoin after the June low.
+
+[14:21] In this cycle, I look back at 2018 and 2022 and I say, you know what? It worked out then. I can't guarantee that it's going to work out again. But if it's not broke, why fix it? So my strategy in this case, I was even wearing a collared shirt back in that time. But in the current cycle, what I say,
+
+[14:51] is what about the idea of just simply DCAing Bitcoin below 0.3 risk? Now, that doesn't mean that's what you have to do. I think for a lot of people, it would make sense to DCA below 0.4 risk or 0.5 risk. But as time goes on, I'm less interested in like, you know, top blasting higher prices. I'd rather just put what I want into the market, a lot of what I want into the market near the end of the midterm year and the early part of the pre-halving year.
+
+[15:21] and then just let it rock and roll, you know, and not chase it as the rally continues. What's difficult is inevitably if we do get a bull market, people will then come in the bull market to the channel and be like, all right, should I buy Bitcoin? I'm like, well, I bought it in the midterm year or in the early phases of the pre-halving year. You can buy it if you want to, but I'm not buying it. And then what will happen is then a lot of people will then dunk on me because they'll be like, oh, well, Ben's not buying it. He's bearish. But in reality, the time to buy it was in the midterm year or in the pre-halving year.
+
+[15:50] Okay, so that is the simplest strategy, right? Is it really a bad thing? Like, think about it. Think about the guys that just bought Bitcoin anytime it capitulated below 0.2 risk, you know, and just lump summed. Like, was that a bad strategy? No, but you would go years in between without buying anything. But as long as you can do that and not feel like you're missing out, then who cares, right? Like, it's not a bad strategy.
+
+[16:19] The issue is if you only sell at 0.9 risk, there will be bull markets like 2019 and like 2025, where you don't go to the euphoric areas because monetary policy kind of allows Bitcoin to top out on apathy rather than euphoria. And there's just not retail investors coming back into the space. So we've seen that we saw that happen in 2019. And in 2025, we have two great examples of it. If you look at...
+
+[16:46] you know, similar types of risk metrics color-coded. Look at this. Price color-coded by the risk. This shows you that this whole bull market was similar to the 2019 one, where it topped on apathy, and then it came back down. And then after this post-apathetic top digestion phase, we then had a euphoric rally.
+
+[17:08] So I think we're kind of somewhere in this range over here. And it just happens to be that the post-apathetic top digestion phase in 2019 just happens to line up with the midterm year. So the four-year cycle wins again. Is it a coincidence? I don't know. I don't really care, right? It just, it wins again. So when I look at this chart, I say, all right, how much time does Bitcoin spend in these wristbands? How much time?
+
+[17:40] Bitcoin spends the most amount of its time in the 0.3 to 0.4 risk span. Remember, right now, we're in the 0.2 to 0.3 risk span. Out of all of Bitcoin's history, Bitcoin has spent only about 14.73% of its time in the current risk span. It has spent 12.5% of its time between 0.1 and 0.2 risk.
+
+[18:11] and 0.1 risk out of all the days that bitcoin has been around it has only spent 135 days in the lowest risk band only 135 days so what does that mean it means that when you do get drops to those levels
+
+## [18:30] DCA simulations and tools
+
+[18:31] They tend to come and go and people don't buy them. And again, there's no guarantee you go down there. We did go down there in 2018. We went down there on an intraday wick in 2020. It didn't happen on the daily close, but it did happen on the intraday wick, I believe. Maybe not, actually. Maybe we got really, really close. We got really close to it. It was like 0.13, 0.12 risk or something like that. We got really close. There's no guarantee you go down to 0.1 risk, right? Like the last time we did was 2018.
+
+[19:01] But my point is this, if we were to go down there, would you actually buy or would you get scared and not buy because you're worried about something else happening? I would be a bigger buyer at those levels. So I think dynamic DCA beats out DCA if you have patience, right? If you have long-term patience, if you know yourself and you know that you can't just put in $100.
+
+[19:29] or whatever your X is, right? If it's $100 a month, or $1,000 a month, or $10,000, whatever it is, if you know that you're just burning all that money's burning a hole in your pocket, you just got to get in the market, then DCA might be better for you than dynamic DCA. But if you can kind of sit on a small cash position through the midterm year, while slowly DCA again, then I find that dynamic DCA actually ends up working a lot better. Let me give you an example. All right, let me give you an example.
+
+[19:58] This is a Bitcoin DCA simulation tool. If you want access to this tool, go to IntoTheCryptoVerse.com and sign up for the free tier. This DCA tool is free for DCAing equal amounts. If you want to do the dynamic DCA, I don't know if that's on the free tier or not, but if you want to just DCA equal amounts, you can go play around with this stuff, right? And you can look at a lot of different assets. You can see how it would have performed.
+
+[20:29] Let's say you bought $30.30 worth of Bitcoin every week. And you bought it every Monday starting in 2014. How that worked out. And through today. You would have purchased $18,301 worth of Bitcoin. Over that time, you would have accumulated 11.2 Bitcoin. And today, your portfolio value would be about $705,000. Right?
+
+[20:59] All you did was you bought Bitcoin every Monday and you put in $30. Why Monday? We're going to get to this chart later. Why Monday? It's a good question. We have this chart on the website as well that shows you the best data DCA various assets, right? So you can actually come in here and change the asset to a lot of different cryptocurrencies and stocks and commodities and indices and forex and all that stuff. Historically, the best data by Bitcoin is on Monday. Historically.
+
+[21:35] Why is that? Well, Bitcoin generally trends up with time, and usually buying earlier in the week is the best time to buy. The same thing is true for the stock market. If you were to flip this over to the stock market, the S&P 500, and again, looking at data for a long time, the best data DCA by far is Monday. The y-axis here shows you the average extension from the seven-day simple moving average. So on Monday, it's not as extended as it is every other day of the week.
+
+[22:03] which is why Monday is the best day to buy. For Bitcoin, really, it's like Sunday night, Monday morning often has better returns than if you bought every, say, like Wednesday or something. And we can even test that, right? Like, I mean, why just blow smoke and talk about it hypothetically? Look at this. Okay, if you bought every Monday, you've invested 18.3k.
+
+[22:29] over the last 12 years, your valuation of your portfolio is now $705,000. If you did it every Wednesday, $690,000. So it would have made a difference, right? About a $15,000 difference. And so it would have made a difference if you DCA it on Wednesday instead of Monday. But what we're going to do now is we're going to say, all right, that's an equal weight DCA. You're putting in $30 a week, no matter what.
+
+[23:00] Again, total invested, 18.3K. Now, dynamic DCA. In this case, you have to change your X amount because it's dynamic. It changes. Some weeks you're putting in 30, but you might put in 61 or 90. You might put in more other weeks if you see it go further down the risk levels. Now, if you do that, we have to change our X to 100.
+
+[23:30] And you can see you're putting in the same amount, $18,300. Why is it the same amount? Why is it the same amount if you're putting in more per week and even putting in $300 if it goes all the way down to the lows and the risk measure? The reason why is because we have it set. You're only accumulating up to 0.3 risk, meaning anytime it goes above that, I'm not buying Bitcoin at all. So the equal weight DCA, you're putting in $30 a week no matter what, right?
+
+[24:00] You know, everyone can be talking about Bitcoin. The taxi driver is asking you about it. You go get a haircut. They're asking you about it. Everyone's talking about it. Your grandmother's calling you up, asking you what Bitcoin is. And you're still buying. No matter what. That's why your weekly DCA has to be lower in order to put in the same amount of money. Because you're always putting it in. If you're not always putting it in the market and you're just simply buying when we're at a low risk level, then your DCA goes up.
+
+## [24:28] Long-term investment mindset
+
+[24:28] So you accumulate cash position at the end of the post-having year. You then start to deploy that at the end of the midterm year, or at least sort of the second half of the midterm year after the June low. If you do that, your X amount can be higher, and you're still accumulating. You're still spending the same amount since 2014. But instead of your portfolio being worth $700,000, it is now worth almost $2.1 million. That's the difference. That's the difference if you have the patience.
+
+[24:59] It's a dynamic DCA. Again, a lot of people don't have that patience. And I, you know, like there's been times in my life when I wouldn't have had that patience. Like when I was in my 20s, I certainly wouldn't have had that patience. I did not create this risk metric until six years ago. And six years ago, I was 30 years old. So it took until my late 20s to even have this concept to sort of think about it in the 2016-2017 bull market. I didn't talk about it publicly until I was 30 years old.
+
+[25:29] if i was 20 years old 21 22 23 i'd have been top blasting the highs and buying every altcoin you could name i'm very fortunate that i did not have a youtube channel when i was 22 because if i had i i fear that my reputation might be a little bit different to be completely honest but we grow up right we mature we we adjust the way we invest and you know the best data by bitcoin historically is monday if you look
+
+[25:57] at the dynamic dca you can see the benefits that it has but the only way you can use it is if you're not top blasting the highs at the end of post-halving years calling for a super cycle right if you're calling for a super cycle and you're just putting all your money in the market well then how are you going to put your money in the market when the market actually goes down and this is the issue that a lot of i see a lot of influencers have on on twitter and youtube is they're always bullish right they're always telling you the market's going to go up and
+
+[26:27] look there's nothing wrong with being a perma bull as long as you recognize that you're a cheerleader but the problem is that if you tell people bitcoin's going to 300k in 2025 and 2026 and then the market drops and you're like oh well i'm buying more with what right like with what if you truly thought it was going to 300k you know how do you have that much cash just sitting around ready to buy more so the argument is that
+
+[26:53] for some people that might work if they're bringing in a lot of money if they have a really high income stream but for a lot of people they don't have that luxury you know if you if you convince them that bitcoin's gonna go to a million dollars in five years why would they wait around for the for the midterm year to play out they just want to get in now you know or get in at the highs they would top blasting 120k because everyone told him it was going to 200. so when the market drops to 60 like it did
+
+[27:20] in February and then bounce back to 83, everyone on Twitter was dunking on me. But most of them were bullish at 120, you know? So I'm like, look, what did you even buy with when it went to 60K if you were permable posting at 120? So if you can have the discipline to not top blast the highs at the end of the post-having year and to start getting a cash position to then deploy in the second half of the midterm year,
+
+[27:50] then you can employ the dynamic DCA strategy, which I think has a lot of benefits. And the beauty of it is that it doesn't matter if you have a different risk tolerance than me. Maybe you decide, you know what? Bin's too risk averse. To hell with DCAing up to 0.3 risk. I'm going to DCA up to 0.4, you know? And I'll put in a lot more money and I'll take on more risk. You can do that, right? You can absolutely do that.
+
+[28:21] But that's the beauty of it is that there's not a right answer. It's not like, you know, and you can see how it's adjusted where you buy, right? You buy 100 at between 0.3 and 0.4, 200 between 0.2 to 0.3, 300 between 0.1 to 0.2, and then 400 between 0.1. And if you DCA monthly, that's just what I did. Again, this is not financial advice. This is just strategies that I found that worked for me. That doesn't mean they're always going to work, but it's strategies that'll work for me.
+
+[28:49] And I think for this cycle, I think DCAing up to 0.3 risk makes a lot of sense. You know, it makes a lot of sense. Because now I can look back at this Bitcoin chart and say, you know what? I avoided a lot of losses in the first eight months of the bear market. I can start to deploy throughout the second half of the midterm year. I'm still going to be there talking about like where the low might be.
+
+[29:21] But there is a difference between being right and making money. If Bitcoin bottoms earlier than October or later than October, I'm not going to be sitting there like trying to time the exact bottom. Why is that? I have five kids. You know, I have a life. I don't have time to just like, you know, just like I can't sell the exact top. I can't buy the exact bottom. And the reality is even if you're right and Bitcoin goes lower.
+
+[29:48] What if you're sleeping when it goes lower? Maybe you have a limit order set, but, you know, sometimes they don't always get filled. And furthermore, do you really want to leave, you know, a lot of money just sitting around on different exchanges waiting for limit orders to may not get filled? So that's why for me, DCA works out a lot better, right? It is the winning strategy in crypto, right? Like it really is. And I find dynamic DCA to be even better.
+
+[30:18] I find that one to be even better. Now, this is this risk metric. And then, maybe three years ago, I sort of upgraded this to a different one. I still use this one a lot. But there's another one that we created because this one is a summary risk metric and it incorporates the price risk, which is part of what you just saw. It incorporates on-chain risk.
+
+## [30:35] Summary risk and conclusion
+
+[30:47] And it incorporates social risk. So you can see the price risk is the total market cap risk, Bitcoin risk, total market cap and trendline, logger than the regression, this corridor I created, and the fear and greed index. And the on-chain risk is made up of the pure multiple, the market value to realize value, the MVRVZ score, transaction fees, terminal price, market cap to thermo cap ratio, and the minor cap to thermo cap ratio. And then social risk is made up of Google Trends, the Coinbase app ranking.
+
+[31:14] uh youtube subscribers and views to various crypto analysts on twitter on youtube and then uh twitter followers to analyst exchanges in layer ones on twitter or x but i'm sorry it's twitter okay it's twitter and when you do that you get these different gauges you have your price risk your on-chain risk and your social risk and if you combine all of them into a single risk metric you get what i call the summary risk and it looks like this right i mean it looks pretty similar to this other one
+
+[31:44] But I think it's a little bit more helpful. And it also shows you that it was similar to 2019 in terms of how this played out. And you can see that in 2011 and in 2015 and in 2018, we went down to below 0.1 risk. We didn't last cycle. But there's a reason we didn't last cycle. We did if you ignore the on-chain risk. So if you turn the social risk off, if you ignore the social risk, you turn that off, we did go down there below 0.1.
+
+[32:13] you see that but the social risk remained high last cycle and i think it was because people were tuning in to watch the ftx train wreck so the summary risk didn't quite go down as far right now it's at the same level it was at back in 2022 but the difference between now and 2022 is the social risk is actually further down than it was back then right so if the market were to continue to stay like this for the rest of the year
+
+[32:43] and kind of just drift lower, you can see how even if you just want to use the price and on-chain risk combined, you can see how every cycle they go to about that 0.1 risk level. And then it reverses out of it. And then the next bull market begins. That doesn't mean it has to go that low. In 2020, again, during a similar business cycle conditions, we only went down to, you know, 0.135. But for me, this chart is a great chart.
+
+[33:16] I made a change, though, to how I did stuff. Back then, it was stupid now that I think about it. Back then, I would buy, you know, from zero to 0.5 risk, and then I would sell above 0.5 risk. The issue with that, that I found, was that, like, I was buying it one week, and then, like, the next week, we would go above 0.5 risk. And then I would sell, like, 1.15th of my Bitcoin.
+
+[33:41] what am i doing you know this doesn't make sense and then the next week it would drop right back down and i'd buy it back i'm like this makes absolutely no sense i'm not gonna i'm not a day trader here i'm not a swing trader i'm not trying to nickel and dime bitcoin so what i ended up doing last cycle was i bought up to 0.4 risk as i explained many times over the last several years you can look up risk metric and look at all these videos we've had to publish them like every year for the last six years i dc ate up to 0.4 risk
+
+[34:07] And I didn't take profits until above 0.6 risk. And so I created this like gray region. So I buy up to a certain risk level. I do nothing for certain risk levels. And then above another risk level, I start selling. So the argument could simply be that if this cycle I buy up to 0.3 risk, then perhaps I do absolutely nothing between 0.3 and 0.6. And then above 0.6, I might start to scale out slowly. You might say, well, why scale out at all?
+
+[34:36] Well, look at what last cycle. Every spike barely got above that 0.6 risk level, got around those levels. And so those were the times to ultimately DCA out. I know at the time it wasn't a popular view, but that's what happened. And really, when you look at Bitcoin valued against other assets besides fiat, it topped out in 2024. The valuation of Bitcoin against gold topped out in December of 2024. So you could argue that in the last market cycle, in the last four-year cycle for Bitcoin, it wasn't even really a great investment.
+
+[35:07] after 2024 because 2025 just ended up being this massive distribution phase just like 2021 was a massive distribution phase so that is how i navigate crypto right that is what i do i dynamic dca based on the risk metric that's what i do and in this case i applied sort of a time base capitulation
+
+[35:39] And what I mean is I did not buy Bitcoin back in February when we first briefly went below 0.3 risk. It was because I was applying time-based capitulation. I thought February was far too early in the midterm year to call the low, especially when the supply and profit and loss hadn't even crossed yet. We hadn't gone below the realized price. We still haven't gone below the realized price. But a lot of that stuff hadn't happened. I'm like, there's just not a good chance. There's no way that February is the low, right?
+
+[36:09] Well, slightly lower than that in June, like how we went slightly lower than in June of 2018. So, but now, as we get into the second half of the midterm year, there's a good chance that Bitcoin bottoms out, okay? In terms of the odds of like when, October seems the most likely outcome could happen sooner, could happen later. Let me give you an example. If Bitcoin risk were to nuke to 0.1 tomorrow,
+
+[36:42] Do you think I would wait until October to flip bullish? Absolutely not. Absolutely not. I would pivot in a heartbeat. In a heartbeat. But I can't count on that. I can't count on a massive capitulation. What if it doesn't happen? What if we just spend the rest of the cycle between 0.2 and 0.3? At least I DCA'd something. So the way to be successful at Bitcoin is to just come up with a strategy.
+
+[37:13] and stick to it no matter what and for me for the next cycle that especially now that we've got to kind of gotten to the second near the second half of the midterm year we're basically in the process of trying to find the june low could be that the low is already in in some scenarios it could go lower right like maybe we take out that realized price which is in the 50s but that's not historically that's not a bad time to at least begin thinking about about dcaing bitcoin and then if we go lower
+
+[37:42] i would then increase the dca so that if we do go lower i can get my cost basis as low as possible before the next bull market begins and that is how i navigate bitcoin if you guys like the content make sure you subscribe to the channel give the video a thumbs up and if you want more information about this again check out into the cryptoverse premium at into the cryptoverse.com we do have the sale going on right now you can get access to these risk metrics
+
+[38:08] You don't have to, right? There's other things that you can use. You can create things yourself. I'm not suggesting that you have to use this one by any stretch of the imagination. And again, as I said previously, if the price to ITC would significantly eat into the amount that you'd be putting into the market, there's no reason to get a subscription. You'd just be better off just DCA-ing into the market than getting a subscription. But you can get a free subscription and play around with some of the DCA tools. And there's a few other charts on there as well that are in fact free.
+
+[38:39] So that's all I want to say about that. And I've said that every year, basically for the last six years, seven years, right? Or six years. If it represents a large amount of your dollar cost average amount, then you would be far better off, you know, just DC-ing into the market than going out and buying subscriptions to stuff that are just going to basically tell you to do the same thing with small tweaks. Okay, let's just be honest, right? Let's keep it real. All right.
+
+[39:05] those are my views thank you guys for tuning in subscribe give the video a thumbs up i'll see you guys next time bye

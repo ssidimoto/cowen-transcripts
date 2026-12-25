@@ -1,0 +1,96 @@
+---
+video_id: Dt-LClY_HXI
+title: "Bitcoin Logarithmic Regression: Reconciling Two Models"
+date: 2021-03-03
+url: https://www.youtube.com/watch?v=Dt-LClY_HXI
+duration_s: 1113
+words: 3482
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] hey everyone thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and we're going to be reconciling two models that use logarithmic regression if you guys like the content please subscribe to the channel give the video a thumbs up also check out the telegram channel which you can find a link to in the description below so bitcoin has been on an amazing journey since october we've been moving up relatively quickly
+
+[00:26] Now, this model, if you're not familiar with it, is our logarithmic regression fit to quote-unquote non-bubbled data of just Bitcoin. Okay, it's only Bitcoin, nothing more. And what we've noticed before is that our peaks above the regression line tend to get closer to the regression line as time goes on. So we've noticed this before.
+
+[00:57] The interesting thing about this is, and before I finish that statement, I want to show this chart because everyone always asks me, hey, can you extend it out? This is the logarithmic regression fit to non-bubble data that takes us all the way out until 2040. Now, one thing you should note is that this regression fit is only fit to data through here, okay? You can see these red data points. I only fit it there, and then it did an amazing job.
+
+[01:25] of guiding the reaccumulation phase for bitcoin before we started to blast back off again okay so the idea is every time at the end of the bear market at the bottom you refit it and then that fit
+
+[01:38] does a really good job of projecting out the next accumulation phase. Okay, so fitting it through here helps project out the next accumulation phase. At some point later on, maybe we're back in the regression band at like 50k or something. And we can refit it again to help project out the next accumulation phase and so on and so on and so on. Now, this is what happens when you extend it out. So the first thing I should say is that I honestly doubt this would be valid.
+
+[02:05] past this market cycle because if you only fit the data to say these data points and these ones it would have already predicted a million dollar bitcoin and only fitting it to this one this one and this region would have already predicted us much higher than we currently are or it would have predicted the accumulation phase to be to be higher than it actually was so with that in mind the validity of such a fit 20 years out
+
+[02:30] is not is not going to be that high i think um and we'll have to refit it but with that said what if it followed it then if it did you can see the fair value let's go through this so the fair value by 2024 would be about 50k the fair value by 2028 would be about 200k and and you can see that it would cross the million dollar mark by say 2033.
+
+[02:58] or so now i think it'll be slightly delayed past that just because i've done the exercise where you fit each each cycle and it does it kind of overestimates the reaccumulation phase of the following cycle um but with that said we can get a rough estimate i would sort of treat this later on as sort of an upper bound going back to this chart why is this chart important well one of the things we've noticed is that the extension from the fair value at the peak
+
+[03:27] diminishes with time right you can see that so far a mathematical exercise can show us that our extension from our fair value is not as high every single market cycle peak okay and we can show this mathematically so this is the chart that shows where the peaks are with respect to the regression band okay
+
+[03:53] and the interesting thing about this is if you draw a line sort of connecting these three points up here we're not that far away from it now the first thing i should say is that i do not think that we are close to the end of the market cycle and there's a chart i'm going to show you to to sort of convey why i think that is but what i'm attempting to do here is reconcile two models and talk about how this could still theoretically be respected and
+
+[04:22] and have the other model hold as well also recognizing that all models are wrong some are useful it's always possible we break the model uh but i do not i would sincerely doubt that we would be able to go to say a thousand percent overvalued from the fair value because this would be a thousand percent i don't think we're going to make it there uh we could go above this line slightly i mean there's always going to be a little bit of wiggle room now the first thing i should say is it looks closer than it is it looks a lot closer than it is because
+
+[04:51] Right now, it shows us at around, so this is a log scale here. So this is 100, 200. It shows us at about 300. This is about a day old or so. So let's say about 300, 350% overvalued. Now, what does that mean? What does it mean to be overvalued? Well, going back to the regression line, it just means according to this line here. And remember, we can go years.
+
+[05:17] being outside of the regression line. For instance, over here, we left the regression ban at around, or we left the fair value at around $1,000 and did not return back to it until it was $3,100. So in the same manner, we left it in 2020 at around 10K, we might not return to the regression ban for several years, and it could be at a much higher multiple. Maybe we return to it when it's at 40K or 50K. So it could be a long time before we return to it.
+
+[05:45] But it still, I think, is useful as just a simple mathematical exercise to see our extension from it. And if you do that, you get this line. Now, like I said, this looks closer than it is. And you might say, well, it looks pretty darn close. The reason is because this is a log scale. Okay, so this is 100%. And then you have to do this major move here to go 200, then a smaller one for 300, and then 400, and 500, and so on and so forth. So if you look at it, this will be 1, 2, 3, 4, 5.
+
+[06:12] So to get to a 500% overvaluation from the fair value, well, we need to know what the fair value is. The fair value, according to the regression fit right now, is around $12,100. It's moving up each and every day, okay? If we just say round it to $12,000, then we know that an overvaluation of 500%
+
+[06:36] is a 6x you may say well isn't it a 5x no because 100 is 2x 200 is 3x therefore a 500 overvaluation will be 6x so 6x from 12 000 is 72 000 so bitcoin could go to 72 000 and still not break this macro trend line down
+
+[07:01] Okay, it could go to 72K and still not break it. So you might think that it looks close. And I mean, it's not that far away. If Bitcoin's at, you know, since Bitcoin's at around 50K, to get to 72K or so, it just needs to go up another 50%, right? I mean, it's not that unheard of for Bitcoin to do something like that. If the last few months are any indication, since it started at 10K and now we're at 50K, it's already gone up 5X. So going up another 50% from here.
+
+[07:28] is i mean it's not a guarantee but it's not out of the question okay so we could go to 72 000 tomorrow and still maintain the integrity of this somewhat dubious macro trend line down now remember
+
+[07:46] The fair value is a monotonically increasing function. And by the way, the fair value right now is actually 12.1. So really it implies more closer to, it could go to even 72.5K and still maintain it. But remember, the regression line is a monotonically increasing function. So since it's going up every day, it won't take that long before say the fair value is at 15K.
+
+[08:13] And then if you're looking at a 5X potentially from 15K, you're looking, you know, instead of looking at, say, $72,000, you're looking at, say, 70, or sorry, it'd be a 6X. So it'd be $90,000. I was thinking a 5X would be a 6X. So 5X from 15K would be 75K, but it would be a 6X because we said 500%. Therefore, a 6X from that level would be $90,000. And it would only take it a few months.
+
+[08:41] likely to get to a 15 000 fair value and then a 90 000 bitcoin is on the cards so the point is to say as i've always said time is on our side right i mean yes bitcoin is fairly extended right now no one's going to be surprised if we do get a sizable correction we've had many of them in the past but at the end of the day even with the idea of diminishing returns even with the idea of extension from the regression ban
+
+[09:10] we still have a ways to go. And as you guys know, I'm fairly conservative. Okay, so a lot of people are fairly, you know, they're not conservative with their price predictions. I'm fairly conservative. So even with a conservative estimate, a $72,000 Bitcoin is still possible this week, potentially. I'm not saying it's going to go to $72,000, but if it did, it would still obey this model. So the next thing I want to look at, though, is
+
+[09:40] By the way, one of the things, like, let's look at three different scenarios. Let's look at a bearish scenario, right? A bearish scenario would be if it instantly corrects back down and then trends up later. Because, I mean, I think no matter who you really consult about Bitcoin, well, except for maybe a few people, most people would agree that a six-figure Bitcoin is on the cards this market cycle, right?
+
+[10:02] I think Bitcoin will go to between 100 to $200,000 this market cycle. That's generally my thinking. So whether it does it later on or sooner is obviously up for discussion. A bearish scenario would be even if it does come back down.
+
+[10:19] it still is likely going to trend up later we have a lot of models that show why a six-figure bitcoin is theoretically possible this market cycle a more bullish scenario would be if it trends up to say 80k over the next few weeks and then and then has a nice correction and then we sort of trend up later on and go to a much higher valuation and then you can also look at a sort of some other random random
+
+[10:43] you know what if we what if we go up to 100k in the short term and then dip back down to 50k and then trend even higher in 2022 or something like that so we have different you know different scenarios here obviously we don't know we don't exactly know which one's going to play out um right now if we continue this pace the pace that we're on it would only take a few more months to reach 100k okay so it's not if if bitcoin continues this move
+
+[11:11] it would not take that much longer for it to reach a hundred thousand dollars that's always a possibility um we'll take it one step at a time now what are we talking about when we say reconciling two models well there's this model and this is the model this is the reason why i still feel like the market cycle has a ways to go now if we were to go up to seven trillion or eight trillion total cryptocurrency market capitalization in the next few months and i would say all right maybe it's time to run for the hills but
+
+[11:41] the the total market capitalization right now or as of as of march 1st is probably a little bit higher now was approximately 1.5 trillion and this chart shows that while we might not reach the green line because you know this one was well above it this one was closer this one touched it we still would probably come fairly close to it and so i would say that the the entire market capitalization of crypto we need to go up
+
+[12:05] probably another four to six trillion dollars in the short term for me to consider this to be the market cycle peak could always have a local peak but i do not consider us to be anywhere close to a market cycle peak yet because i still feel like this model shows we still have a few more trillion to go right what's a few trillion among friends but i do think we still have a few trillion to go upwards of say six trillion seven trillion somewhere in that ballpark but
+
+[12:31] Time is on our side. The longer it takes us to get up here, I think the higher we can ultimately fly. So if we do it immediately, we probably wouldn't go up as high as we could if we cooled down for a while and went up in later 2021, which is probably not as high if we cooled down even longer and went up in, say, 2022. So time is on our side. For instance, I think the entire cryptocurrency market capitalization could reach $10 trillion sometime this market cycle.
+
+[12:59] But it probably would not happen immediately. Give it a little bit of time to get there. So that's why I always say time is on our side. So we look at this model and we say, well, could we not do the same sort of dubious percent difference between the market cap and the fair value? The reason this model is different from the other one is because...
+
+[13:21] First of all, the red line is fit to all data. It's not just the non-bubble data, which is somewhat discretionary. The second reason is the total cryptocurrency market cap. So it also includes other things besides Bitcoin. And this is why I don't think the market cycle is anywhere close to being over. If you look at the same type of mathematical exercise, you can see that we still have a ways to go to get to a theoretical market cycle top.
+
+[13:45] a long ways to go we're currently at around 250 which by the way has been shifted by 100 so 100 is an roi of one or sorry it means that the fair value and the market cap are the same so a 200 actually in this area in this scenario is actually 100 right now we're just at 250 and you can see that we could we could be going upwards of 900 from the fair value so i do not think the entire market cap as a whole is anywhere close
+
+[14:14] to a a market cycle peak but as we've always said we could always have a local top before having another major runner play to run for instance we could have a local top like we did in 2013 and then we had another major run up and by the way this market cycle emulates two market cycles ago a lot more than last market cycle so far
+
+[14:35] And if you don't know what I mean, you know, if you just look at this chart and you see, okay, we went down to the green, the undervaluation, and then back up. This one, down to the green, to the undervaluation, back up. Down even lower, down even lower. Peaked our head back above it, peaked our head back above it. A final capitulation, a final capitulation, and blast off. So far, this cycle is completely emulating two cycles ago. And if it does continue to emulate it, then maybe we have a nice blow-off top, local top.
+
+[15:04] we calm down for a while and then we trend higher i don't think we're going to see an 80 correction like this one was i believe this one was an 80 correction for bitcoin if i'm not mistaken um but i do think there you know there could be a sizable correction and i don't think that that sizable correction would be the market cycle top that's why i say time is on our side time is on our side so we look back at the regression line and you might say well this looks different well it's the same thing actually
+
+[15:34] It's on a logarithmic scale. So it's the same thing as the one we showed over here, but it's on a log-log scale. You can see that we've had little, not little, but somewhat significant bubbles before the final peak of the cycle. Smaller bubbles before the final peak. This was a major bubble, and it still wasn't the peak. So we had two here before the major peak. We had three here, arguably, before the major peak. This one, we didn't really have any.
+
+[15:58] unless you want to include these ones, but these were only 40% correction. So the market structure of the last cycle was a lot more, it was a lot smoother. It was just a nice methodical move back up, a nice parabolic move up. The ones before were sort of these parabolic moves followed by a cool down phase, a parabolic move and a cool down phase and another major parabolic move with another cool down phase and one final parabolic move. So far, this cycle, we had a parabolic move in 2019. We're having a significant parabolic move in
+
+[16:27] 2021 and 2020 so this is something we will want to keep an eye on and that if it does come down it doesn't mean it's the end of the cycle it just could be a local top so when we took when we look back at this chart and we say well the extension here could put us theoretically we could maintain the integrity of this line and still go to 72 000 in the short term imagine a scenario where we do go to 72 000
+
+[16:58] Doesn't mean it's the market cycle peak, especially considering this chart. And this is why I say having several different charts, I think, is ideal because we know that all models are wrong. But if we have enough charts to sort of interpret what's going on with the entire asset class, it can be a better guide. And first, another thing, too, is there's no guarantee we go to this line in the short term, right? We haven't actually made it there yet. So there's no guarantee we go to 72K in the short term. We could.
+
+[17:23] by the way if it takes us a month to get there it would probably need to be a 74k or something because remember the fair value will continue to increase each and every day hopefully this makes sense hopefully we've sort of discussed these different models obviously there's always a chance that these sort of macro trend lines break there's not going to be an exact it's not going to be an exact match but i do think it will give us a a fairly decent guess as to where things could be getting overextended before we get a sizable pullback
+
+[17:52] so hopefully that makes sense if you guys like the content remember to subscribe to the channel let's go for 200 000 subscribers give the video a thumbs up check out the telegram channel which you can find a link to in the description below remember we have the premium list at into the cryptoverse.com you can also find a link to the altcoin season sale in the description below
+
+[18:10] You'll get access to weekly reports weekly videos a telegram alerts channel a telegram chat room a risk dashboard Weekly premium videos and weekly newsletters and more make sure you guys check it out You can lock in the lower rate the lower monthly rate as long as you don't cancel Thank you guys for tuning in subscribe Turn on the click the bell icon to turn on notifications like the video. I'll see you next time. Bye

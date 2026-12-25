@@ -1,0 +1,73 @@
+---
+video_id: mD4WPCxyAxY
+title: "Bitcoin On-Chain Analysis: HODL Waves"
+date: 2024-06-19
+url: https://www.youtube.com/watch?v=mD4WPCxyAxY
+duration_s: 607
+words: 1867
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to hodl waves"
+  - "00:51 Analyzing short-term holders"
+  - "04:52 Social risk and current trends"
+  - "05:46 Long-term holder behavior"
+  - "07:39 Market model limitations"
+  - "09:41 Conclusion and price check"
+---
+
+## [00:00] Introduction to hodl waves
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about Bitcoin, and we're going to be discussing the HODL waves. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and also check out Into the Cryptoverse Premium at intothecryptoverse.com, where you can, of course, get access to charts like this one, not only for Bitcoin, but also for many other cryptocurrencies as well. So the HODL waves, or HODL waves, however you prefer,
+
+[00:30] basically give you insight into the behavior of various types of investors okay you have the people that just kind of stick around no matter what and like to hold bitcoin for long periods of time and then you have the people that just kind of show up when there's many a phase and we can isolate those into long-term holders and short-term holders here's a description of the hot waves if you if you want just read it you can but
+
+## [00:51] Analyzing short-term holders
+
+[01:01] If we isolate short-term holders and long-term holders. Short-term holders, in this case, we're defining as anyone who has been holding Bitcoin in that wallet for six months or less, at that address, for six months or less. And what you will find repeatedly is that at market, at like mania phases or market cycle tops, sometimes it'll be sort of a mid-cycle top, but you will see...
+
+[01:31] A mania phase, and in that mania phase, the percentage of short-term holders holding Bitcoin goes up. And essentially what's happening is the long-term holders, the people who just kind of DCA'd Bitcoin and whatnot for years and years and years, they start selling as the price goes up. And they sell to the people that only want to come in and buy it when it's absolutely going parabolic.
+
+[01:57] And you can see we had these peaks in 2013 and in 2011 and in 2017. You see that peak in short-term holders and then also in 2021. In fact, the second top in 2021, we didn't really see a surge of new retail interest, which is one of the reasons why a lot of people say that the April top was the real top. I have mixed feelings about it. I can certainly see even a lot of my own indicators that I've developed over the years certainly say that April 2021
+
+[02:25] was the more significant top but at the end of the day i also go back to what i fundamentally believe and that's that price action is king right the indicators give us an idea of what's going on but at the end of the day price action is kink that matters more to me than what you know what the indicator says is the top price action is ultimately what matters not you know an indicator and at the end of the day as i've expressed repeatedly many many many times all models are wrong
+
+[02:55] There's not a single model out there that is going to be ultimately correct and stand the test of time forever. All models are wrong. Some are useful. That's the quote. That's the saying. All models are wrong. Some are useful. And so it makes sense to sort of think like that and to sort of think like, hey, the model will give you insight, but it's not going to tell you exactly what's going to happen. This model, looking at, say, short-term huddle waves,
+
+[03:25] It gives you insight. It says April 2021 was the top. At the end of the day, if you just sold all your Bitcoin here in April 2021 and called it a day for the next year or two, you're doing fine, right? And last cycle, as I've said before, the Bitcoin that I did sell, I sold into the first peak. And it was actually quite a bit. I mean, I published it on ITC Premium. It was 87% back then. But the second top...
+
+[03:55] threw me a curveball, right? I mean, none of the indicators were suggesting that it was a significant top. And so what I did to try to help with that in the future is we developed the social risk, right? Which was also screaming in the 0.9 to 1 wristband at that secondary top. And it was a lower high.
+
+[04:20] but there was still a lot of social interest. And this kind of shows you that the social interest was lower than April of 2021, May of 2021. It was a lower high. So basically, price went up, but there wasn't a commensurate amount of new retail investors to keep coming in and sending the price higher. So I just thought that was pretty interesting to look at that. And that was one of the models that was developed partly because of that.
+
+## [04:52] Social risk and current trends
+
+[04:50] that double top in in 2021 and i think the social risk has been really useful it's been helpful to understand the general direction of like all bitcoin pairs and whatnot but yeah if you look at short-term holders you can actually see that there was a surge right here in going into the having
+
+[05:09] But it wasn't as big of a surge as some of the ones we've seen before. And it's hard to really know if it's comparable to this one. Or maybe, just maybe, it's more comparable to what we saw in 2019 where it had a bit of a surge up, a couple of them. But then it ultimately just kind of faded back down. And so it is interesting because you can see that it really went up a lot. But it kind of just plateaued in April. And it hasn't moved a whole lot ever since.
+
+## [05:46] Long-term holder behavior
+
+[05:38] It's mostly been going sideways. It got a little bump up at the end of May, but it's mostly just been going sideways. And of course, if you look at the opposite, if you look at long-term huddle waves, you will see generally that long-term holders are sort of selling into these parabolic rallies. That's why the huddle waves for these go down, and then they start to go back up.
+
+[05:59] as you get into into the bear markets right as people accumulate their bitcoin back that they sold going into the parabolic rally you can see the same thing happened in 2021 now there was a little bit of a sell-off here no denying it i mean you know this is the thing with on-chain data is that like you know and i think a lot of people learned this lesson the hard way back in 2021 throughout all 2021 so many people were just posting all these on-chain indicators and saying that there's nothing but bullish and so
+
+[06:27] one of the things that you know i did because of that because it's so hard you know sometimes to look at the the indicator and to say like is it bullish or bearish because your bias is going to want to make you think whatever you already think the market's going to do right if you're bearish on the market you're going to look for the bearish reason why the on-chain indicators um don't look great or if you're bullish you're going to say the on-chain indicators look great
+
+[06:52] And so sort of compensate for that. That's why we also have the on-chain risk, right? And it doesn't really care what you think or what I think. It just looks at historical data for a lot of different on-chain charts. And it normalizes that performance between zero and one. It tells you what the on-chain risk is, right? You don't have to know. You leave your bias at the door. So going back and looking at the long-term HODL waves for Bitcoin, you can see that at the top,
+
+## [07:39] Market model limitations
+
+[07:23] of the long-term huddle waves, they actually hit around 79% back in late 2023. But then as Bitcoin went parabolic into early 2024 with the spot ETF, you can see that it fell from a high of 79%. Today, it's all the way back down to just below 71%. And if you zoom in, you can pretty clearly see that. Now, you could break this down even further if you wanted to look at, I'd say, just people who have been holding for one to three months.
+
+[07:54] You can see a little bit of a spike recently. If you just wanted to look at it for, say, one to two years, you could see some interesting trends as well. Though it's not as obvious when you look at it like this because I feel like you can find evidence to support a lot of different views. But if you look at sort of this cycle over here, you can see that it bottomed out right as the top was forming. Here, it bottomed out kind of right after the top formed. And then over here, it actually bottomed out
+
+[08:24] right at that secondary top, right, in November of 2021. And again, it's only obvious in hindsight, you know, is it bottoming out now? Does it have a little bit more to go? But these are charts that you can use and like you can see like, all right, is it bottoming out or is it continuing to go down? One interesting thing though, is that from this cycle to this cycle, it was a higher low. So maybe this one will be a higher low as well. The counterpoint of course, is that this 2013 cycle was actually higher up, right? It was all the way up here.
+
+[08:54] But anyways, that's the video on the on-chain stuff for the HODL waves. Hopefully it's useful to you guys. Make sure you guys check out Into the Cryptoverse Premium at intothecryptoverse.com. You can access this sort of stuff, not only for Bitcoin, but for a lot of other cryptocurrencies as well. And I will see you guys next time. If you're wondering why I'm not talking about the price as much, it's because I'm actually out of town. I'm recording this video on June 14th. And so I don't even know what the price of Bitcoin is going to be.
+
+[09:24] By the time I actually publish this video, again, I'm going to be out of town. And so a lot of the videos will just be like delayed because I'll be out of town and I just want to release something while I'm gone. So it's not just a ghost town. Try to lead to a little bit of surge in the social risk. But I mean, at the time that I'm making this video, Bitcoin's sitting just north of $66,000. Of course, by the time you're watching this video, it might be entirely different. But that's where we currently stand. Thank you guys for tuning in.
+
+## [09:41] Conclusion and price check
+
+[09:52] Give the video a thumbs up. Subscribe. I'll see you guys next time. And I also hope to see some of you guys at Bitcoin, not Miami. It's not in Miami this year. Bitcoin Nashville in July. So I'll see you guys there, hopefully, if you are there. Bye.

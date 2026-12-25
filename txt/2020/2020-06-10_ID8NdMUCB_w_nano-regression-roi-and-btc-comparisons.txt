@@ -1,0 +1,122 @@
+---
+video_id: ID8NdMUCB_w
+title: "Nano: Regression, ROI, and BTC Comparisons"
+date: 2020-06-10
+url: https://www.youtube.com/watch?v=ID8NdMUCB_w
+duration_s: 1071
+words: 3344
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to Nano"
+  - "01:15 Market speculation and BTC"
+  - "05:01 Price analysis and trends"
+  - "09:12 ROI and market cycle"
+  - "14:47 Technical outlook and closing"
+---
+
+## [00:00] Introduction to Nano
+
+[00:01] Hey everyone and thanks for jumping back into the Cryptoverse. Today we're going to talk about Nano. We have not spoken about this coin on the channel since February 14th. I had to go look it up because it's been almost four months. But I've gotten a lot of requests to cover it again. So here we are. We're going to cover it in. So buckle up. We're going to go through a lot of charts. If you guys...
+
+[00:21] are new to the channel we typically show charts that you won't find a lot of other places these are custom charts that i make i try to show things with a little bit more of a data science approach rather than just pulling up trading view every single video so if you guys like this aspect you like the content please go ahead and subscribe to the channel would really
+
+[00:40] Appreciate it if you guys join. Also, check out the Telegram channel, which you can see up here and find a link to in the description below. We have almost 3,600 members in the group and would love to see that continue to grow as well. So, you know, if you're new to the channel, we primarily covered over the last several months Bitcoin, Ethereum, Cardano, and Chainlink. And I think one of the most common...
+
+[01:02] you know, requests that I get are, well, can you look at it for this coin or that coin? And I'm kind of doing, in a sense, like a throwback Thursday, but it's not actually Thursday. So I'm just going to cover Nano. If you're not familiar with it, it is a feelis and instant.
+
+## [01:15] Market speculation and BTC
+
+[01:19] cryptocurrency so it tends to play off the narrative you know when bitcoin when the fees of bitcoin are skyrocketing and if you're a smaller you know if you're a smaller investor and you're only sending say like a hundred dollars if it costs you thirty dollars to send it for instance at say the peak of a speculative bubble then you start to really wonder okay well what is crypto about why does it cost me you know 30 bucks to send a hundred dollars this doesn't make sense um well you know
+
+[01:47] I'm more pragmatic. Bitcoin is not the future peer-to-peer cryptocurrency. It's just not. It's a store of value. It's the king. It's the digital gold. It is not a peer-to-peer. And it's clear that that's not what it's going to turn into be.
+
+[02:03] With that said, Nano is attempting to take a stab at that at that space. And, you know, practically speaking, it has a lot of competition and there's other cryptocurrencies. There's a lot of stable coins. I mean, I think stable coins, you know, that's probably Nano's biggest competition in terms of, you know, in terms of, say, becoming more of a peer to peer currency because stable coins.
+
+[02:27] you know, at least the value isn't fluctuating a lot. I mean, in the long term, maybe the volatility of Nano would decrease, but ultimately, I think stablecoins are its biggest competition. So let's go ahead and jump in. Let's go ahead and jump into the charts, because while stablecoins may be ultimately the competition that it has to overcome, there's definitely a lot of room for speculation in the short term. I mean, that's essentially what the entire cryptocurrency market is all about these days. A lot of speculation.
+
+[02:54] And in the event that, you know, fees are skyrocketing for Bitcoin, then the narrative behind, you know, a coin that is fee-less and instant can take hold just like it did back in 2017, you know, when it went from, you know, pennies on the dollar to $38 in a few weeks. And certainly it's retraced since then, like most coins. Let's go ahead and jump in. So the first chart we have here is the valuation of Nano with respect to Bitcoin. And, you know, this chart...
+
+[03:23] is on a logarithmic scale, so each major tick mark here is 10x. So if you're not familiar with logarithmic scales, make sure you get familiar. So this is 10x, this is 10x. But one of the things we talk about on the channel, right, is measuring a performance and looking at various milestones of Bitcoin to see how the coin performs depending on what Bitcoin is doing. And one of the things we talk about the most
+
+[03:52] is the 20 week moving average and this is the yellow line here when we're above the 20 week we tend to be in a bull market and holding the 20 week as support as you can see time and time again when we're in a bear market we tend to be below the 20 week and holding it as resistance when we get above it we tend to shoot up when we get below it we tend to shoot down
+
+[04:11] And when this happens, when Bitcoin goes below the 20-week moving average, this is when a lot of altcoins tend to perform very poorly. And this is why I say I tend to consolidate my portfolio.
+
+[04:23] when that happens. When Bitcoin gets above the 20-week moving average, a lot of coins tend to shine because confidence is resuming back to the cryptocurrency market. The longer that Bitcoin stays above the 20-week, I think the more confidence that returns to the market. And you'll see, you know, a lot of moves between a lot of different coins. If you've been even paying half attention to the cryptocurrency market the last couple weeks, you'll notice a lot of coins are, you know, they're really moving.
+
+[04:50] um and nano is is one of them so let's just look to see how it performs when bitcoin is above the 20 week so this is the price in fiat so we're first going to look at fiat
+
+## [05:01] Price analysis and trends
+
+[05:02] So the first time that we have here when, you know, this is the end of 2017, I mean, it's not, I don't think it's necessarily special that Nano pumped at this point because essentially you could throw a dart at a board of a thousand cryptocurrencies and more likely than not, that coin was going to go up in value in the short term if you were doing it in late 2017. But what's, you know, what's interesting is, okay, it moved from, if this is 10 cents,
+
+[05:30] So we're around 2 cents over here, 2 or 3 cents. It moved from around 3 cents to $38 in a few weeks. So think about that. I mean, that's an incredible move. And, I mean, just going from 3 cents to 30 cents is already at 10x. And then 30 cents to $3 is another 10x. And then Nano went to $38. So, I mean, it legitimately did a 1,000x move.
+
+[06:00] in a few months. And this is incredible. And I think, you know, it was definitely playing off the narrative of, well, if Bitcoin, if the fees of Bitcoin are, you know, 20 bucks to send a small transaction, here we are. It's fee-less and it's instant, you know, come join the movement. This is pretty much the narrative there.
+
+[06:21] But you can see that when Bitcoin got below the 20-week, this is when Nano really started to drop. And when we got above it in the short term, it started to go up. Now, ultimately speaking, it did go back down. It was more or less at the same price, slightly below, actually, when Bitcoin dropped below the 20-week. But again, a lot of altcoins during this time weren't doing so well. I mean, a lot of coins, you know, pumped initially, and then in the later part of the summer, they started to drop.
+
+[06:50] And this is when the valuation of a lot of coins with respect to Bitcoin dropped a lot. So Nano's not, I mean, yeah, I get that it dropped here, but this was pretty much par for the course for a lot of the market. The next time we got above, or say when we got below it, we continue to go down. The minute we got above, you can see a pump, or a move upwards, pretty significant. And then when we got below it, a sharp drop down.
+
+[07:16] And, you know, despite the fact that we were already moving up before Bitcoin got above the 20-week, you can see that it's continued to move up since then. So, again, it's not a perfect metric. It works better for some coins than others. But at least with Nano, you can see that when we are above the 20-week, it tends to go up at least in the short term. And that's what we've seen again here. And we've seen it go from about, let's see, about 30 cents or so.
+
+[07:45] to $1.20 in about two or three months. So this is a pretty impressive move. We'll see where it continues to go. Now its valuation with respect to Bitcoin is interesting because you can see again it looks similar. We had an initial move up. It retraced in the short term when Bitcoin was making its run at $20,000. At the end of that peak, this is when the entire cryptocurrency market essentially moved up. This is when Nano went up as well.
+
+[08:13] broke the 20-week, it lost valuation with respect to Bitcoin. And this is the Bitcoin 20-week, not Nano's 20-week. In the short term, we broke the 20-week here, we went up, but ultimately retraced like a lot of coins. I mean, even Ethereum retraced during this time with respect to Bitcoin. Despite the fact that the price of Ethereum was going up, it couldn't keep up with the price of Bitcoin, the rate at which the price of Bitcoin was moving up.
+
+[08:37] And again here, when Bitcoin got above the 20-week, you can see that Nano moved up. And when it was below it, it basically just moved sideways. And when Bitcoin got back above the 20-week, it moved up again. So I think this metric, looking at its valuation with respect to Bitcoin, is more telling. Apart from the move in 2019, when Bitcoin is above the 20-week, Nano tends to gain value on it, at least in the short term. You can see this move here, and then this one, and then this one that we're currently in.
+
+## [09:12] ROI and market cycle
+
+[09:06] Now, this is a chart that I think a lot of people have tended to enjoy in the past, so I just wanted to give an update. This is measuring the return on investment of Nano since inception, and it's normalized to show it against Bitcoin. So this is Bitcoin's move. It's actually fairly impressive because the move that Nano saw originally...
+
+[09:28] actually outpaced the original move that Bitcoin saw. And there's not a lot of coins that can claim this. I mean, certainly there are some. But if they saw a move like this, it took a lot longer. It took a few years to get to 1,000x ROI. Nano did it in a few months. I mean, Ethereum saw 1,000x return on investment. If you had invested in Ethereum in November of 2015,
+
+[09:57] it would have been worth, it would have been worth like a thousand, or your ROI would have been a thousand X by the beginning of 2018. If you had invested in Nano in late 2017,
+
+[10:09] um maybe like the third quarter of 2017 or so it would have been worth a thousand x in the first quarter of 2018 so a remarkable return on on that investment um now of course hindsight's 2020 uh the key is is it going to happen again right i mean we want to know is this going to happen again um but at least you can see that early on it outperformed bitcoin
+
+[10:32] And then it retraced harder than Bitcoin, so it went up higher and then it retraced more. And now it's starting to go back up again. So despite the fact that Nano retraced as much as it did, if you had bought it early on when it first came out, at the bottom, you still would have been up 10x. So I get that it gets a lot of flack in terms of the price going down, but at the same time you have to realize that
+
+[11:02] going up 1000x in a few months is hardly sustainable. In terms of being practical, it's hard to hold something like that.
+
+[11:11] it's retraced to a modest 10x investment over a thousand days or so, which by most people's standards would be an amazing ROI. Now, the key, right, is don't be the dumb money pouring into the market up here. And we've been saying this all along. You don't want to be the dumb money. You want to be getting in during the accumulation phase. And as we talk about on this channel,
+
+[11:34] The accumulation phase for cryptocurrency and Bitcoin is likely 2019, 2020, and early 2021. I tend to think that cycles are lengthening. Maybe some of you think it's a four-year cycle. It's somewhat irrelevant. But if it is a lengthening cycle, then this might put Bitcoin peaking again in 2023. Therefore, there could be...
+
+[11:59] the accumulation phase could certainly last another year at the very least. So at least consider that. You know, if you look at the chart here, if you look at, say, this retracement here, and the initial move that Bitcoin saw, when it finally found its bottom and moved up, it looks kind of similar to what Nano is doing currently.
+
+[12:21] maybe this is finally the bottom. I can't say for sure. I mean, it's possible that, you know, with the pandemic and everything going on, and especially with the idea of lengthening cycles, that we could go down in the short term and the market needs a while to move sideways again. I don't know.
+
+[12:38] But in terms of, say, peer-to-peer currencies, if you're wanting to get exposure in that market, I mean, there's certainly a lot of cryptos you could get. I mean, obviously stablecoins, but you're not going to really see an ROI there unless you're, say, lending it out or adding it to a liquidity pool. Nano is one of the ones that you'll see the volatility on Nano is through the roof. Maybe I should calculate the Sharper ratio to look at the risk-reward factor there, but it is through the roof.
+
+[13:08] And it's no surprise. It went up a thousand X in a few months. So the question, right, is, you know, is this the beginning of the bull market? Will Bitcoin...
+
+[13:20] hold the 20-week moving average. So it needs to hold it. If it can hold it, then I think other cryptocurrencies will perform well. And we've been seeing that for a long time now. The last month or so, a lot of coins have been continuing to move up in value. The 20-week moving average for Bitcoin is currently around $8,300. So as long as we stay above that, I think things are looking good.
+
+[13:44] Additionally, the 50-week moving average is at around 8,700, 8,800. So even if we stay above that as well, we're especially looking good. So, I mean, hopefully this move continues. We'll see. We know it can't just go straight up forever.
+
+[13:59] I mean, some of you may be looking over here and saying, well, I mean, it went up 1,000x in a few months. But we'll see what happens. You know, we'll continue to follow Nano. I apologize for not putting a video on the channel for a while. I just, you know, I started posting about Bitcoin and Ethereum and just got kind of swept away with all the data there was to analyze for those coins. But, you know, I do want to cover more coins on the channel so that I can appeal to a larger audience. And finally, this one shows the ROI, again, on a logarithmic scale.
+
+[14:29] But this time, the day since inception is also on a logarithmic scale. So you can see Bitcoin peaked earlier on and has retraced harder than Bitcoin did. So this is the primary takeaway. So let's now quickly...
+
+## [14:47] Technical outlook and closing
+
+[14:49] look at the the valuation of Nano with respect to fiat and with respect to Bitcoin so this first one here is with respect to to Bitcoin so I drew this trend line back in back in February of earlier this year and I think I made the video the last video I made was right here so it was on February 14th when I when I drew this
+
+[15:16] trend line and we have the lower one down here and I told myself that if if we break this trend line then that's when I would do another another video and we've done that so I wanted to keep that promise to myself in a sense to show that you know this this
+
+[15:32] trend downward. It seems like we've finally broken it and hopefully that is a sign of good things to come. In addition, you can see the same trend with respect to the US dollar. We have finally broken above this uptrend. Again, it's just an imaginary line, right? But it's still interesting in my opinion.
+
+[15:50] to look at. So hopefully if we do come back down, maybe we'll hold this as a support or something. I don't know. But I just wanted to show you guys the TradingView charts just so you can see them. There was actually one more chart I wanted to show you. I forgot about this one. So this was a chart I think I made back in, I want to say it was 2019. But it's just logarithmic regression bands of nano prices. And I think I made it over here because I think I fit it. I think I fit it.
+
+[16:19] Or I was trying to get a good fit to this orange line here. And then drew some tolerance bands to show. And again, these are just imaginary lines, but they help show maybe where we are within the general market cycle. With Bitcoin, each time it drops down a few regression, or it drops down a few log lines. So if Nano were to follow the same path, we would expect the same thing.
+
+[16:40] But it's interesting because it did come down to this green line that I drew. But of course, I didn't draw it perfectly. It looks like we came down slightly below it. But, you know.
+
+[16:49] What's a few cents among friends, right? And now we're coming back up to the purple band. So I think we've actually already broken it during this video. I think we've gone above it. So maybe we'll continue heading up. We'll keep looking at that over the next market cycle as we track the price of NANA. So I hope you guys enjoyed the content. If you do, remember to subscribe to the channel. We'd love to have you join.
+
+[17:13] Also, remember to check out the Telegram channel, which you can find in the description below. And finally, if you want access, we do have the premium list with a lot of more, you know, we have more data science videos, and we go into a lot of different...
+
+[17:27] specifics on a lot of different coins and looking at risk metrics and regression lines and the best day to purchase a coin, the best hour to purchase a coin, statistically speaking, and all that sort of stuff. So if you want to check that out, check out the website intothecryptoverse.com. You'll get a welcome email and everything. So thanks for joining, guys. I'm happy to make the video. Let me know what you guys think about it in the comments below. Give it a thumbs up, and I'll see you next time. Bye.

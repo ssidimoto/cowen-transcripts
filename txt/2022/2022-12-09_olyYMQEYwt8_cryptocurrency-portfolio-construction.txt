@@ -1,0 +1,111 @@
+---
+video_id: olyYMQEYwt8
+title: "Cryptocurrency Portfolio Construction"
+date: 2022-12-09
+url: https://www.youtube.com/watch?v=olyYMQEYwt8
+duration_s: 981
+words: 2947
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Modern portfolio theory"
+  - "01:01 Analyzing chart metrics"
+  - "04:24 Risk assessment ratios"
+  - "08:05 Expanding asset classes"
+  - "11:01 Interpreting results"
+  - "14:48 Final takeaways"
+---
+
+## [00:00] Modern portfolio theory
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today, we're going to talk about cryptocurrency portfolio construction using modern portfolio theory. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out Into the Cryptoverse Premium at intothecryptoverse.com.
+
+[00:19] Let's go ahead and jump in. So we do videos on modern portfolio theory every few months. And the reason is because I want to show people various ways that you can go about trying to construct a cryptocurrency portfolio. There is a common misconception that there exists a portfolio that is right for everyone. However, there are portfolios that suit various risk tolerances. So what I want to do in this video is we're going to start off by looking at
+
+## [01:01] Analyzing chart metrics
+
+[00:49] the Sharpe ratio and the Sortino ratio for Bitcoin and Ethereum portfolios. And they're going to expand to a few other altcoins and see how they would affect your risk-adjusted returns. To start, I should probably explain the chart in great detail. The expected return is the y-axis and the volatility is the x-axis.
+
+[01:14] So if you want to see the expected return at, say, 0.7, that means your expected annual return would be 70% based on historical returns. Now, one important thing to point out, as always, is that historical returns are not necessarily always a great predictor of future returns.
+
+[01:38] The secret sauce that a lot of hedge funds might use, rather than using historical returns to project out expected returns, they would probably make their own projected returns and use that as the expected return for various assets to try to figure out what portfolio would then maximize their risk adjusted returns.
+
+[01:57] So if you were looking for, say, an expected return of 75% annually on average, then you would, based on historical returns, then you would come over here to 75%.
+
+[02:10] Go all the way over until you find that portfolio that matches that return, which in this case would be about 27.6% Bitcoin, 72.4% Ethereum. Now, if you want to get a sense of the volatility of a portfolio like that, if you go down, you can see I actually correspond to about 1%, which is about 100%. So the expected return of that portfolio specifically, based on historical returns, would be approximately 75%.
+
+[02:37] plus or minus 100%. Meaning to within one standard deviation or a 68% probability, your expected return is going to be between negative 25% up to 175%. I know that sounds like a lot.
+
+[02:53] Welcome to crypto, right? The volatility is insane. Some years, these assets can go up 10x, and then other years, they can go 90% down. So that's just the nature of the asset class. Again, don't take it up with me, take it up with the data. That's what the data puts it out as. So there's a few different things you can look at. So the first thing you might want to do is figure out what volatility are you comfortable with, which is sort of like thinking, what risk are you okay taking on?
+
+[03:23] If you only want to take on a low amount of risk with respect to this portfolio, so you're already taking on some risk by just being in crypto in the first place. But if you want to be, say, like in Bitcoin and Ethereum only, you need to figure out what type of volatility are you okay with. At the lower end of the curve, right, you can see that you would have more Bitcoin. Like you can see over here, it's like 92% Bitcoin or 93% Bitcoin, 7% ETH.
+
+[03:47] That gives you a relatively lower expected return, but it also gives you lower volatility as well. If you go up the efficient frontier, meaning you're looking at higher expected returns based on historical returns, you'll see that the amount of Bitcoin as you go up becomes a lower percentage and the amount of Ethereum becomes a higher percentage. So if you go all the way up to the top, you can see that it would basically be about 100% Ethereum and basically 0%.
+
+## [04:24] Risk assessment ratios
+
+[04:15] Bitcoin if you wanted to take on essentially the most amount of risk based on the historical performance of just these two assets. One nuance I should mention, or a couple of them, one is that we can only use data going back to the youngest asset. So in this case, Ethereum has been around since 2015. So we can only really use price data from Bitcoin since 2015 as well. We can't really use...
+
+[04:41] price data from prior years because we don't really have anything with Ethereum to compare it to because it just simply was not around then. So that's an important thing to remember as well. The second nuance that I want to mention is that it says we're displaying 5,000 to 50,000 portfolio simulations. So the way you can think about this is a Monte Carlo based approach to helping people visualize what the returns would be.
+
+[05:04] That would probably cause you to question, well, does it mean that if you were to run another 50,000 simulations, you would come up with a different answer since it's a money Carlo-based approach? And normally the answer would be yes, you could come up with a different solution. However, in order to figure out what maximizes your risk adjusted returns, in this case, the Sharpe ratio and Sortino ratio, what I've done...
+
+[05:26] is we actually have made it so that we use some quadratic programming to then actually solve for the portfolio that maximizes your risk-adjusted returns rather than having to go a Monte Carlo approach and just brute force it. So there's two ways you can look at the portfolio which maximizes your risk-adjusted returns. The way to think about that is for a given amount of expected return, you want to basically maximize that per unit risk that you take on.
+
+[05:54] So if you do this over all portfolios, there exists one that provides the best risk-adjusted return. And we're going to start with the Sharpe ratio. And in the Sharpe ratio, the portfolio out of Bitcoin and Ethereum that maximize your risk-adjusted return is actually 68% Bitcoin, 32% ETH. So just over two-thirds Bitcoin and just under one-third ETH.
+
+[06:15] Seems somewhat reasonable, right? And maybe that's what your gut would tell you, that a majority of Bitcoin would actually help maximize your risk address return because, yes, Ethereum can give oversized gains in bull markets, but it has also shown to, at least historically, to drop more in bear markets. Now, right now...
+
+[06:34] it's actually, you know, it's been holding the June lows for a while, but also recognize that when it hit that June low, it was actually down 80, 82% or something. And Bitcoin so far, this bear market has only gone down about 77% at its low. So that is something to consider. However,
+
+[06:51] One of the issues with the Sharpe ratio, if you're unfamiliar with what the Sharpe ratio is, it's basically just the return of the portfolio based on what you're expecting it to be minus the risk-free rates like treasury yields divided by the standard deviation of the portfolio's excess return. The excess return is the return taking out the return that you could just get from the risk-free rate. So thinking about it like that,
+
+[07:14] it actually punishes positive volatility, which is not necessarily something that a lot of people want to do. If you're trying to figure out what portfolio is going to maximize your returns, your risk of interest returns, you don't necessarily want to punish positive volatility, right? Like, are you going to be upset if there's a lot of volatility because the asset went up a lot? Probably not.
+
+[07:34] So you can go with the Sortino ratio, which maximizes your risk adjusted returns, but only punishes negative volatility. And in that case, you can see there's a slightly different answer. In that instance, it actually comes out to be 67% Bitcoin, 33% ETH. So about two thirds, one third in that situation. What this shows is really no matter how you measure it, you're essentially coming out with two thirds Bitcoin, one third ETH to maximize your risk adjusted returns, whether you punish.
+
+## [08:05] Expanding asset classes
+
+[08:01] whether you punish positive volatility or not. If you don't really care about maximizing your risk adjusted returns, then you could say for a given volatility, what risk are you okay taking on? Perhaps it's 85%, maybe 90% volatility, 95%.
+
+[08:21] Whatever it is, you know, you could pick it and then come up here and then figure out what portfolio that would correspond to. And then you just live with the results. And also recognizing there's no sure thing. Past performance is not necessarily an indication of what's going to happen in the future. And furthermore, you know, it's all the probability of occurring even based on this chart would be to within one standard deviation or a 68% probability that would be that return plus or minus the volatility that is associated with it.
+
+[08:49] Just something to consider. And, you know, I can just sort of scroll through right here so you can see the portfolio percentages that are on that certain volatility level in case you're interested in that. Now, it becomes a bit more interesting when you add in a few other assets, right? So, like, let's add in Litecoin and let's add in Monero and let's add in XRP and then recalculate it and see what that gives us.
+
+[09:17] okay now if you do it like this you'll see something that looks a bit more aesthetically pleasing right and the whole idea in this situation is that now for a given volatility level there's more than one portfolio that would correspond to that because there's so many different ways that you could
+
+[09:35] run, you know, run these simulations with various weightings of five different assets. And so the idea is that for a given volatility level, there exists a single portfolio on the efficient frontier, which is this green line up here that maximizes your risk adjusted returns. So for instance, if you wanted to say take on about 90% annualized volatility, and you come up here, and you see this one of these first portfolios, it says 21% Bitcoin, 2%
+
+[10:04] eth 29 light coin 4 monero and then 44 xrp but the problem with that is the expected return for that 90 volatility level is only about 50 and for the same type of volatility based on historical returns you could come up here to the efficient frontier okay so you're taking on basically the same amount of risk based on the volatility of it
+
+[10:30] And the expected return, though, would be much higher. So in this case, it would be, you know, like 26% Bitcoin, 51% ETH, 1% Litecoin, 15% Monero, and 7% XRP. Okay, does that make sense, right? So in this situation, there's multiple portfolios which correspond to that volatility level. Ideally, I think it would make sense to be on the efficient frontier, which is maximizing your expected return for that given volatility.
+
+## [11:01] Interpreting results
+
+[10:59] level okay that is generally the idea and in this case we can also go over here and see what maximizes your sharp ratio or your risk adjusted returns punishing both positive and negative volatility and it would be 57 bitcoin 28 eth 0 litecoin 13 monero 2 xrp people always get upset with me about the 0 litecoin again that's just what the data suggests if you are a litecoin fan
+
+[11:22] I will say the good news for you is that one of the best times that Litecoin typically has with respect to some of the other assets like Bitcoin and Ethereum is about half a year before it's having and the next having for Litecoin is coming up in about, you know, summer of 2023 or so. So perhaps you will see it.
+
+[11:38] slightly show some relative strength for a little while, but do note that relative strength is usually short-lived sometime after the halving with respect to Ethereum. And it's not that Litecoin can't go up against its US dollar valuation in a bull market. It did in the last bull market, but it basically went to the same level that it went in 2017. It's just that the opportunity cost of not putting that...
+
+[11:58] of not putting those dollars in say ethereum that did go and put a new all-time highs and bitcoin that also went and put a new all-time highs is actually quite high so again it's not that you can't make money on it in a bull market it's what's the opportunity cost and is it worth having in your portfolio during a bull market if it means you're not seeing those same types as if it means your dollars are not at work in other assets which tend to give oversized gains with respect to litecoin but again the you know going into litecoin having it it can show a bit a bit higher performance
+
+[12:27] it typically does otherwise. And the portfolio that maximizes your Sortino ratio is 48% Bitcoin, 36% Ethereum, 0% Litecoin again, 15% Monero and 1% XRP. And then finally, the portfolio that minimizes your volatility would be 80% Bitcoin, 6% Ethereum, 1% Litecoin, 5% there you go for the Litecoin fans, 5% Monero and 8% XRP.
+
+[12:52] So the whole idea is there's not a portfolio that is going to rule them all. There's not a portfolio that is going to necessarily make sense for every single person. There's a portfolio that makes sense for you. There's a portfolio that makes sense for me. If someone's heavier Bitcoin, it just means they want to take on less risk. If someone's heavier ETH, it means they want to take on more risk.
+
+[13:15] The expected returns and the volatility levels are there for you to see. You understand what it is. What is the risk you're taking on based on what we've historically seen? And then you just live with what happens. If it does well, I don't think you're lucky. I mean, I said this back in 2019, right? Like if you pick a portfolio out and you construct it and you end up making money on it, I don't think you're lucky. It's just you took a calculated risk and it paid off or it didn't, right? It's just...
+
+[13:43] It's just a risk. And you got to figure out what you're willing to live with and what you're not willing to live with. And that's about as much as you can say with regards to portfolio construction using some of these tools. I mean, I hope you guys find this helpful. I do understand that this can be very dry and not very exciting. And there's probably a lot of other videos that are a lot more enticing. And for the 10 people still watching, I commend you. But these are the types of videos that we do a lot.
+
+[14:12] Especially a year or two before hopefully another bull market. Because spending time figuring out the best way to construct a portfolio, it can make a huge difference later on. It doesn't really seem like it in a bear market. But it can make a huge difference later on. Small tweaks.
+
+## [14:48] Final takeaways
+
+[14:33] percentage tweaks in various assets can go a long way once you get out to the bull market, just kind of looking at which ones are fundamentally stronger than the other ones, which ones have a track record of doing well, which ones do not, and so on and so forth. So again, the main takeaways from this are using modern portfolio theory to construct cryptocurrency portfolios via minimizing your volatility or maximizing your Sharpe ratio or Sortino ratio in order to
+
+[15:02] uh basically just maximize your risk adjusted returns for a a given volatility and and that's about it i mean that this is this is why i've created this tool on the website again this is modern portfolio theory is not something i created it's been going back decades but i put it on the website and applied it to a few older cryptocurrencies just so we kind of see how it performs you might ask well why don't you have any newer cryptocurrencies again this stuff really only works well if you have
+
+[15:28] usually at least a couple market cycles of data. Otherwise, there's just not really a whole lot to compare it to. If an altcoin that you're interested in has never experienced the full brutality of a bear market, then it just simply cannot be used, I think, in any effective way in modern portfolio theory, just because you don't really know the drawdown. Now, again, it could be used in a more effective way if you want to project out returns rather than use historical returns.
+
+[15:53] But if you're just sort of taking a more conservative approach and using historical returns, then it's not really that valid if it hasn't experienced the full brutality of a bear market. Hopefully you guys like the content. Remember to check out Into the Cryptoverse Premium if you do. We do have several different tiers. So I know some people were asking about that. Make sure you check it out. Links in the description below. One of the tiers is actually free. So you can check that out. Thank you guys for tuning in. Make sure you subscribe. I'll see you guys next time. Bye.

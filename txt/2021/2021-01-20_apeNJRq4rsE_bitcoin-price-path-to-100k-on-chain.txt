@@ -1,0 +1,87 @@
+---
+video_id: apeNJRq4rsE
+title: "Bitcoin price path to $100k on-chain"
+date: 2021-01-20
+url: https://www.youtube.com/watch?v=apeNJRq4rsE
+duration_s: 819
+words: 2575
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Bitcoin hash rate analysis"
+  - "04:29 Price vs hash rate trends"
+  - "09:39 On-chain metrics and cycles"
+  - "12:26 Transaction fees and summary"
+---
+
+## [00:00] Bitcoin hash rate analysis
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and we're going to be looking at on-chain analysis as well as the theoretical path to 100k bitcoin if you guys like the content please subscribe to the channel let's go for a hundred thousand subscribers give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below let's go ahead and jump in so the first chart we're showing just simply shows the hash rate so this is the hash rate
+
+[00:29] of bitcoin back since all the way back to 2010 2009 in fact earlier than 2010 um all the way back to the beginning and the interesting thing about it is of course it shows periods of rapid moves up in terms of the hash rate note that the y-axis is tera hashes per second so you have to keep that in mind it's not just hashes per second it's tera hashes per second and so
+
+[00:58] from 2010 to 2012 the hash rate increased approximately six or seven orders of magnitude and obviously as we continue on in time it takes us longer and longer to increase the same amount because as we continue moving up orders of magnitude it obviously takes a lot more computational power now one of the things we can do is we can look at our recent price movements and see that you know
+
+[01:23] Recently, this is the price of Bitcoin on the secondary y-axis, and it has accelerated. The price of Bitcoin has shot up over the last few months, and the hash rate has been steadily rising. But not a huge rise, but it has been steadily rising. However, this isn't really that surprising, considering that we have seen a fairly steady rise of the hash rate over the last several years.
+
+[01:47] if we were to overlay the price so we have the hash rate in tera hashes per second on a logarithmic scale on the primary y-axis and we have a price of bitcoin on a logarithmic scale on the secondary y-axis the red line corresponds to the price the white line corresponds to the hash rate you can see that early on the hash rate was moving up as the price moved up and then as after the price peaked the hash rate leveled off and then during the second cycle
+
+[02:13] It took it a little bit longer, but it started moving up eventually. And then it started to level off after the peak. But for the first cycle, you can see it was more of an instantaneous thing. And then right after the peak, it leveled off. This one, it took a bit longer for the hash rate to be moving up again on a logarithmic scale. And then when it leveled off, it took it a lot longer to level off than it did the first cycle. The first cycle, it was more or less just complete leveling off immediately. The second one, it took it a few months.
+
+[02:42] you know maybe even almost a year or so and then during this cycle you can see that it was a very steady a very steady move up the entire time you know it leveled off some here uh for about you know a few months or so and then once the price of bitcoin started started moving back up you can see that we started to uh the hash rate started to started to move up as well quicker than it was uh just a year before
+
+[03:08] uh you can see a noticeable uptick in the hash rate and then we really started uh continuing our move up for the next several years however it didn't have a a you know a downturn a significant one until again after the peak so it took it a while after the peak and then it started to level off and then since then it's it's mostly been flat
+
+[03:30] of course we know that this again is a logarithmic scale it has been slightly increasing right we know it's been slightly increasing um as we as we showed here we can see that it has been in fact moving up but when you compare it to prior increases um and put this on on a log scale it just isn't uh it's not clearly it's not quite as significant as these other moves so what i would anticipate again is the hash rate to continue to move up
+
+[03:58] uh for the foreseeable future we might see a noticeable uptick like we did over here at the beginning of 2016. so far the the change hasn't been that significant as compared to say last year right there hasn't been a a huge change it's more or less just been um slowly moving up uh for the last year or so
+
+## [04:29] Price vs hash rate trends
+
+[04:21] So now what we want to do is we want to plot the price of Bitcoin versus the hash rate. So this is not plotted against time. This is not temporal analysis, at least on the x-axis. But we do have time color-coded. That way you can see that, you know, generally speaking, the price and the hash rate tend to move up with time. And this obviously makes sense. But this is a nice visualization to show you that as we navigate through the years, not only is the price going up,
+
+[04:51] the hash rate is going up with it obviously not monotonically but they are both trending up and one of the things we can do is draw lines across every every order of magnitude in the bitcoin price so we have it at 10 cents we have it at a dollar ten dollars a hundred dollars a thousand dollars ten thousand dollars and a hundred thousand dollars so we have a fairly significant spread there of orders of magnitude of the price of bitcoin
+
+[05:19] And then what we can do is we can also look at, on the x-axis, we can look at the hash rate in tera hashes per second and see where was it when we've crossed these orders of magnitude or at least hit them. It doesn't mean we needed to sustain them, but when did we first hit them? And so the first one was here at 10 cents and we were around 10 to the minus 2 tera hashes per second.
+
+[05:42] The second one was here, another order of magnitude in the price later, and we had moved up somewhat in terms of tera hashes per second. We had moved up from around 10 to the minus 2 to approximately 10 to the minus 1 or so. Now, after that, we moved up to $10, and again, the hash rate...
+
+[06:06] You know that the hash rate increased by about the same amount in terms of in terms of these orders of magnitude and then yet again Slightly slightly shorter here to go from ten to a hundred dollars than these two But then what's noticeable is the next one to go from a hundred dollars to a thousand dollars It took a noticeable amount of of hash power to get there instead of just moving up
+
+[06:32] uh you know maybe about an order of magnitude here we ended up moving up two orders of magnitude or so to go from a hundred dollars to a thousand dollars and then from a thousand dollars to ten thousand dollars we moved up from around ten to the four just shy of ten to four let's say five times times ten to three um all the way up to to this point so around ten to the seven
+
+[06:58] So it was getting closer to three orders of magnitude or so, two and a half orders of magnitude. So interestingly enough, here we are. So the hash rate, the hash rate when we got to the price of a $10,000 Bitcoin was around 10 to 7 terahashes per second. And now we can see that we have continued moving up. The hash rate has continued.
+
+[07:26] been systematically climbing since then. And now we are above 10 to the 8. It's hard to know if, you know, this one will be kind of evenly spaced like this one was, or if it'll be slightly smaller than the prior orders of magnitude. But we have, in fact, already moved up over one order of magnitude since we were at $10,000. And the last time we moved up over two orders of magnitude. So what does that mean? Well, potentially it means that
+
+[07:56] you know 10 to the 9 10 to the 10 terahashes per second or so could theoretically get us to a hundred thousand dollar bitcoin now of course it's not like the hash rate necessarily uh directly causes the price to change um and it's certainly not the case however we do we can look at prior trends to just get an idea i mean it does indicate interest in in mining obviously miners have to be profitable in order to keep mining
+
+[08:24] um and so as the price of bitcoin goes up then more and more people will flop to it it'll become harder and harder and and the cycle will will continue and continue and continue so we can look at the hash rate and see where it currently is and as we mentioned so this is 10 to 5 6 7 8 so we're currently at around 10 to the 8.
+
+[08:47] which, as we know, is about an order of magnitude already higher than we were at $10,000. So for us to get to, say, 10 to the 9, we need to go up one more tick here. So we need to go to this level.
+
+[09:03] and do you say get to 10 to 10 if we end up going to 10 to the 10 it would be yet another level and i just drew this on here because we really don't know exactly how quickly it will go up i imagine it will go up somewhat in this band uh that i that i spent about two and a half seconds drawing um but more or less the hash rate will likely continue to go up uh in order for us to see a hundred thousand dollar bitcoin
+
+[09:26] it seems like you know getting to a hash rate a couple orders of magnitude at the very least higher than the one at 10k would likely come hand in hand with a hundred thousand dollar bitcoin now some other interesting things we can look at are the hash rate in tera hashes per second
+
+## [09:39] On-chain metrics and cycles
+
+[09:42] divided by the price. And this is an interesting chart because it shows you we have overlaid the halvings, but it also shows you where the peaks are fairly well. We know there was a peak at the end of 2013. We know there was a peak at the end of 2017. And these were the areas where it came down before bouncing back up. And it might be hard for you to intuitively know what this means. But again, this is the hash rate divided by the price.
+
+[10:06] So if that if the price is going up really quickly, then we're dividing the hash rate by a larger number Therefore it goes down So that's why it goes down really quickly and then rebounds because the price can drop 80% or so But as we showed the hash rate is is more or less Something that is is slowly moving up at this point. It does have slight dips But when I when the hash rate when the price goes up significantly
+
+[10:32] um we see a dip in the hash rate we've already seen this to some degree earlier this cycle we saw it in 2019 where it dipped down and we're seeing it again here it's it's too hard to know how how far this will fall before dipping back up or exactly where the cycle peak is uh but certainly i think that in terms of the entire market cycle i don't think we're anywhere close to it um of course it doesn't mean that we can't have a correction and then ultimately trend up much later
+
+[11:00] but i don't think we're anywhere close to the peak of the market cycle just yet now if you look at the price divided by the hash rate it's the same thing except inverted uh some people prefer to see it like this because you kind of see the peak come up has a peak and then it continues down and then it comes back up and has a peak and then then back down and then we sort of had a 2019 one
+
+[11:21] obviously the one in 2020 and 2020 and 2021 is is slightly more impressive than the one in 2019 as the price has has continued to push up to 42k fairly quickly this one is interesting this shows active addresses divided by the price so in the same manner you can see if the price is going up really quickly compared to the active addresses then this will fall
+
+[11:48] um and that's exactly what you see you see it you see it falling as the price of bitcoin peaks and then it continues to go up for a while as the price goes down but there's still a lot of interest in bitcoin um and then we just continue to repeat the cycle and repeat the cycle and of course we we have not bottomed yet uh it's hard to know if we will if we will just continue dropping like this for another year
+
+## [12:26] Transaction fees and summary
+
+[12:13] or if we'll or if we'll settle down for a while and then continue it later on just like we did in 2019 so this one again just shows the reverse of the inverse the price divided by the active addresses i'll just put it on here so you guys can see it and then finally an interesting chart shows the price versus the average transaction fee so as we can see unfortunately the the transaction fee does continue to go up during periods of of insane price discovery for bitcoin and recently
+
+[12:42] we can see that the average transaction fee has, in fact, been pushing around, you know, over $10, in fact. So in terms of the average transaction fee, we haven't even moved past the highs from 2017, in fact, which is good. That's a good thing for Bitcoin. So hopefully this video has been informative. We try to talk about on-chain analysis from time to time and just see where we are in terms of the hash rate.
+
+[13:11] As it relates to the price, are we moving up? Price is moving up. Hash rate is moving up. Obviously, we would like to see the hash rate move up probably another one to two orders of magnitude for us to get to a $100,000 Bitcoin. We'll see what happens. If you guys like the content, make sure you subscribe to the channel. Give the video a thumbs up. Also, check out the Telegram channel, which you can find a link to in the description below. And we also do have the premium list at intothecryptoverse.com.

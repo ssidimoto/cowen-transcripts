@@ -1,0 +1,66 @@
+---
+video_id: 5qpAlJZA_2A
+title: "Bitcoin logarithmic regression projections: Into the Unknown"
+date: 2020-11-13
+url: https://www.youtube.com/watch?v=5qpAlJZA_2A
+duration_s: 663
+words: 2024
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and we're going to be looking at the logarithmic regression of bitcoin prices as we move into the unknown over the next several years and yes my four-year-old did recently make me watch frozen so if you guys like the content please subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below
+
+[00:26] So in this video, we're going to make a few dubious projections, which could obviously be put under a lot of scrutiny and criticism. But it's more or less a fun video to see where we could be headed over the next few years using a little bit of mathematics. So let's go ahead and dive in. So this chart here just simply shows the logarithmic regression curves.
+
+[00:47] of the bitcoin prices and and the fact that during the last market cycle we we were in between the yellow and orange regression band for the better part of two years a little over two years and you can see we've spent a lot of time in this market cycle between the yellow and orange regression bands and in fact we've recently rallied up to the yellow regression band now one thing you should note is that the yellow regression band here is actually at a higher price than we were
+
+[01:17] a little over a year ago when we went to the purple regression band back in the summer of 2019 which rallied to 14 000. the reason for this is these are monotonically increasing okay and that's why this price is actually higher than this one despite the fact that we're one full lower regression band down but that's actually not the purpose of this video the purpose of this video is to is to make a few dubious projections outward in terms of looking at what you know what have been some historical trends
+
+[01:46] at least in terms of of the bitcoin price as measured from low to low and as measured from high to high so with that in mind let's put on the peak values so and these three peaks i just quickly grabbed uh online i'm sure it's going to vary depending on exactly what exchange you use but these were more or less the peaks the three major peaks we have seen thus far
+
+[02:09] And these were the three major bottoms. So around a couple bucks, one around $162, $163. And then the last one around $3,100, $3,150, somewhere in that ballpark here, I put $3,166. Now, with this in mind, one of the things we can look at is take some ratios between these values. And you can see that to go from $33 or so up to $1,184, it was a 36x move.
+
+[02:38] 36 times from peak to peak. And then the next peak was approximately 17 times. So we went from a 36x from peak to peak to a 17x from peak to peak. We can also note that the ratio between these numbers is around 0.47x. So approximately half. And we'll need that to try to project out in the future, which could be all the way out here.
+
+[03:04] you know i'm drawing it in 2023 i'm sure a lot of you think it's going to happen at the end of 2021 if it does great we'll be ready for it let's be prepared though for for a potentially lengthening cycle which is what i think will happen but whether you think it you know whether you think it's going to happen sooner or later we can still use these these ratios to try to get an idea of where the price could be headed now
+
+[03:27] If we try to figure out, okay, well, what multiple could we somewhat dubiously extrapolate? Well, if we were to, say, take the same ratio yet again and say that the next peak will be, that the multiple between peaks will be about 0.47x, another half or so, then that means that the price, as measured from the peak of the last cycle, could be, you know, one-eighth of the next peak. So instead of, you know...
+
+[03:54] instead of um 17 so instead of a 36x or a 17x maybe this will be an 8x which would actually put the price of bitcoin at the next peak at approximately 159 000 you know plus or minus a few k what's a few k among friends we can we can look at a potentially plausible path to get there but again i don't really know um exactly how we're going to get there i think it's going to be a a long journey but again we'll be there every step of the way
+
+[04:22] Now, let's take a look at the bottoms. One of the things we note is that from bottom to bottom, the first one was about an 81x. And then from here, from this bottom to this bottom, it was about a 20x or so. So the ratio between those is approximately 0.24 or about one-fourth. Or one-fifth, I should say. Or sorry, one-fourth. Yeah, one-fourth for about 0.24x. So if we were to try to somewhat dubiously extrapolate that,
+
+[04:50] and set another 0.24x or approximately one-fourth, then it might put us at around 5x up as measured from bottom to bottom, which would mean that the next theoretical bottom would be at 15,830 in several years. Now, does this make sense at all, right? Can we look at this and say, okay, well...
+
+[05:12] does anything about this make sense well one thing that would would would be strange if this were true and i don't think this is going to be the next bottom would be that the next bottom would be lower than the prior peak of full market cycle before which doesn't really make a whole lot of sense and one of the reasons this doesn't make sense is because we're essentially assuming um you know a pretty constant reduction in volatility which is likely not the case because we've had several videos showing
+
+[05:41] that volatility is not necessarily decreasing in a very specific linear fashion or anything like that.
+
+[05:53] So what we could do is be even more dubious and say, well, we know volatility reduction isn't going to be super easy to measure, but what if we put an epsilon in front of each of these multiples? We're getting into left field at this point. But I just want to draw your attention to the fact that just because this was 0.47x does not mean this one would be. And in fact, because volatility is reducing fairly significantly from one cycle to the other,
+
+[06:21] I would argue that the next one would likely be a lower multiple than 0.47. Now, exactly how much lower? I don't know. I mean, it could be very slightly lower or it could be significantly lower.
+
+[06:34] But the point is is that we cannot take one data point and then necessarily extrapolate a second data point This is not how it works and and anyone in science or engineering could could tell you that But the point is just to have a little fun in terms of looking at at projections in the Bitcoin price and see where we may be headed I mean for instance suppose Epsilon equals eight or point eight
+
+[06:57] note down here i did the inverse of it so one over epsilon since our we want to we're going to push up so in a sense the peaks will be less fantastic but the bottoms will be less um horrific in terms of in terms of how you know at what level we drop to so suppose epsilon were 0.8 then that would put this ratio at about 0.38 this one at about 0.3 and that would make this six and a half and then this one's six
+
+[07:23] This would put the price peak at approximately $129,000, and then the next bottom would be at $19,000. Again, I don't think this will happen either. I think one of the things to take note of is the fact that all halvings, so every time we've had a halving, the price of Bitcoin...
+
+[07:42] has has been essentially at the fair value. And I don't actually have the fair value drawn on here. But historically speaking, it's been at the fair value. And that's one of the other regression charts that we show in some other videos. And so we've looked forward into, you know, a few years from now at the future having in 2024.
+
+[08:03] And we know by that time, the fair value of Bitcoin should be around $40,000. So what I think will happen is that we'll probably go up north or around $100,000, probably between 100 to 150, somewhere in that ballpark. And then after doing that, we will have a bear market that might bottom out at around $40,000 to $50,000. And then that would mean that from bottom to bottom, it would actually be a 13x. So instead of going, say, like,
+
+[08:32] 80 to 20 to five, it will not be as drastic of a slowdown to where it just essentially drops to nothing. Because if you project that forward one more cycle, we're basically getting into kind of the very, very low volatility. Because if you take this, divide it by four, you get 20.
+
+[08:54] You take this divided by four, you get five. If you were to go, if you were to divide by four again, you're getting one point something, right? And so this doesn't really make a whole lot of sense. So it probably, if I were to guess, it would probably, the rate of decrease would slow down. Like I don't think it's going to be one fourth and then another one fourth because we know macro volatility is reducing. And so therefore you could imagine that it might actually.
+
+[09:17] This would actually not be quite as drastic in the same manner as this would not be quite as drastic. So I hope this kind of gives you an idea of generally what I'm thinking will happen. Again, a lot of these numbers on here are in terms of their extrapolation are very dubious. And this is not meant to be a definitive chart of exactly what would happen. But it's just to show you.
+
+[09:43] what could happen if we were to continue any remnant of the trends that we've seen over the past decade and very dubiously extrapolate them forward. I would not put a ton of credence into any of these exact numbers. We'll see where the market takes us over the next few years, and we'll be ready for it every step of the way.
+
+[10:04] So if you guys like the content, please subscribe to the channel. I'm trying to get to 50,000 subscribers. Hopefully I was planning on trying to get there by the end of the year. Maybe we can get there by the end of November. But please subscribe to the channel. Give the video a thumbs up if you guys like the content. We have a lot of other videos on the channel you guys might like, which you guys should go check out.
+
+[10:23] and then also we have the the premium list which you can find a link to in the description below into the cryptoverse.com if you want access to weekly premium reports weekly premium videos a telegram alerts channel a private telegram chat room a risk dashboard and the risk dashboard is what i use to trade in terms of dynamically dc-ing in and out of the market
+
+[10:44] Also, you'll get access to some trading view indicators that I've put together, some of the logarithmic regression stuff. So a lot of perks. Check it out, intothecryptoverse.com. At the very least, subscribe to the channel and check out the Telegram channel. And I will see you guys next time. Bye.

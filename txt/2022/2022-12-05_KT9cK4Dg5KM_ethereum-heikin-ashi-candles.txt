@@ -1,0 +1,97 @@
+---
+video_id: KT9cK4Dg5KM
+title: "Ethereum: Heikin-Ashi Candles"
+date: 2022-12-05
+url: https://www.youtube.com/watch?v=KT9cK4Dg5KM
+duration_s: 805
+words: 2622
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Analyzing ethereum trends"
+  - "01:48 Understanding heikin ashi"
+  - "03:05 Historical trend analysis"
+  - "05:13 Current market signals"
+  - "07:17 Regression and accumulation"
+  - "08:45 Long-term outlook"
+  - "10:33 Weekly and quarterly views"
+  - "12:27 Six-month market outlook"
+---
+
+## [00:00] Analyzing ethereum trends
+
+[00:00] hey everyone and thanks for jumping back into the cryptiverse today we're going to talk about ethereum and we're going to be discussing the heikinashi candles if you guys like the content make sure you subscribe to the channel give the video a thumbs up and check out into the cryptiverse premium at into the cryptiverse
+
+[00:17] dot com now the reason we're doing this video is because yesterday i put out a very similar video on bitcoin and i think a lot of people sort of enjoy these types of videos where you look at these candles in a different way and so i wanted to do the same exercise for ethereum as we have done in the past now if you look at normal monthly candles for ethereum they can often be all over the place and sending very mixed signals depending on you know how much faith you put into
+
+[00:43] you know, moves back or say green candles and are they engulfing and all that sort of stuff. But one of the interesting things is that, you know, despite these bear market rallies that Ethereum has had, if you just look at the Heikinashi candles, what you'll notice is that they've essentially been red since January. Okay. And in the same way that Bitcoin has been red since November,
+
+[01:11] This is basically just marked a fairly structural bear market for Ethereum. And, you know, I mean, I've heard a lot this year that Ethereum is showing a lot of strength and, you know, that it's about to break out and whatnot. And I will say, I mean, it has shown a lot of relative strength, especially with respect to a lot of other cryptocurrencies. But at the end of the day, I mean, it still just simply has been a bear market where Ethereum from its all time high has dropped about.
+
+## [01:48] Understanding heikin ashi
+
+[01:40] 82 or so okay so i mean all things considered this has been a fairly structural bear market for ethereum so far now it's always useful though sort of look to see where we are within this bear market and these monthly heikinashi candles and what has happened in the past and what you may notice is that this bear market for ethereum so far when measured by just looking at the heikinashi candles you will notice has been going on well it's 11 bars but you have to add one right because there's really 12 of these candles in here
+
+[02:09] 12 monthly candles. Now, if you're unfamiliar with what the Heiken Ashi candles are, you can see the formulas right here, right? So the close is equal to one fourth of, in parentheses, the high plus the low plus the open plus the close. The open is equal to one half of the open of the previous bar plus the close of the previous bar, so you're taking the average. The high...
+
+[02:32] is equal to the maximum of the high or the open or the close you might say well again is it the maximum always going to be the high remember the open is based on a previous candle not the current one and so the max is not always just the high for that candle and then the low is the minimum of the low the open and the close and when you do it like that and you don't put so much weight into you know where it might randomly close at a given minute based on what we define as important you get
+
+## [03:05] Historical trend analysis
+
+[03:02] candles that tell a somewhat more compelling story now imagine if you had taken this strategy back in 2018 there was one false signal so this strategy is not a perfect strategy to just say well you know if it flips green that means we're back in a bull market that's not necessarily true remember one thing that's key for a bull market is to see large candle bodies
+
+[03:28] upper shadows and no lower shadows or very few of them if you have a single candle that's green but it has a lower shadow and an upper shadow and that's all you get and that's not really a confirmation of a of a major trend reversal on the other hand this was a trend reversal where you saw a green monthly candle that had no lower shadow
+
+[03:50] And this was back in, you know, back in April of 2019. And again, I mean, at the time, the price of Ethereum was only about $140. And what's interesting is, you know, had you looked at this red candle over here and said, all right, it just simply is a bear market, that would have been around $800, right? It would have been, of course, past the all-time high. And if you had just been patient and waited until you saw a monthly Heikinashi flip green with no lower shadow, I mean, you would have gotten into maybe around $150 or so.
+
+[04:20] which was not the bottom, right? It was still 2x off the bottom, but it would have been better than buying in every bear market rally every step of the way, right? And that's sort of the argument is that, and this is what I've reminded people time and time again during these bear markets is that it's easy to sort of jump back in during all of these bear market rallies.
+
+[04:42] But oftentimes, the bear market can just sort of drag on and on and on. And these bear market rallies serve a purpose. And that's sort of suck in more money before ultimately taking another leg down. So again, I mean, if you want to look at the Heikinashi candles, what it shows right now and what it was showing, there was at least a bit of a fight going on in the summertime. And I mean, look, Ethereum has been stronger than a lot of cryptocurrencies during this bear market so far.
+
+## [05:13] Current market signals
+
+[05:08] It doesn't mean it's going to stay like that forever, but so far it has. And that's just a fact. And what you'll notice is that there were a lot of upper shadows, but they were still red, right? They were all still red, showing that the price was still generally trending down, right? Generally trending down, counter trend rallies aside. And this monthly candle so far does not even show.
+
+[05:31] an upper shadow right the top of this candle here because it's based on the previous candle the top of it is all the way at 1458 right so currently ethereum's trading at 1297 so again right now this is not even showing an upper shadow at the moment and so i mean you know if if you want to be
+
+[05:52] very, very cautious and wait for this to flip green, then again, the argument is that, yeah, there's a good chance you'll miss whatever that local bottom or macro bottom is, right? There's a chance that that's what happens. And again, if you had waited for it to turn green over here, you would have missed the bottom. But the people who maybe wait for this to turn green say, yeah, maybe I missed the bottom, but I also didn't buy every single...
+
+[06:15] you know, every single short term pump along the way, and I didn't lose all my money, right? So they waited, they just, they sat on cash until the market looks better. Now, I am not a person that waits for something like this to occur in, you know, in crypto before I'm ready to sort of get back in, so to speak. I want to be clear about that. I use a lot of indicators, but this is just one, right? I mean, like, you know, if you're looking at this in the future,
+
+[06:41] and it's flipping green, and you're not really seeing any lower shadows, and you're seeing these large candle bodies, then you might have to start to think, wait a second, right? Maybe this is actually a more sustained move. So far, Ethereum has not been showing any types of sustained moves, and I've been fairly adamant that I would like to see it eventually head home. It has not made it there yet, but it tends to make it there during sort of these...
+
+## [07:17] Regression and accumulation
+
+[07:08] these bear markets. Some of these bear markets are a bit more brutal than others. But when we come out of this regression band, we typically tend to find our way back home eventually. Whether we go sideways until it catches up or whether we capitulate down, of course, is up for interpretation or up for your opinion. But I do think eventually we will get down into the lower regression band.
+
+[07:31] I do think it's a matter of time. And I think it's necessary before you see the next bull market. Speaking of the next bull market, one thing to consider is that even though the bottom was in back in December 2018, we still had several monthly high connection candles that were red after this sort of brief bull market. So if you were to take this here, this was 12 months total. If we take away the green one, then we had another...
+
+[07:58] Here we had another, so if it's five bars, so six months, so that 18 months so far, then 19, 20 months. So we actually had 20 red month or red high-connected candles on the month before Ethereum in the last bear market slash accumulation phase before we got in to the bull market that took us to new highs. So far, this one, we're looking at 12 monthly candles that are red, right? So I think...
+
+[08:27] The idea, and I want to stress this, is that I want people's expectations to be somewhat tempered. Whenever the bottom is in, and I know a lot of people think it already is on Ethereum, and they've been saying it since June, and so far they've been right, right? So far they've been right. So I'm not going to take that away from them. Maybe so far it's true. Even when the bottom's in, even if you assume the bottom is already in, it still likely takes a while, right? I mean, we don't typically then just blast off to new all-time highs.
+
+## [08:45] Long-term outlook
+
+[08:56] Immediately. And so I do think it's worthwhile to consider that you often get some type of accumulation phase. And you might say, well, what is an accumulation phase? Does that just mean we go sideways for a year? Well, look at this. I mean, we rallied back over here. Ethereum rallied from $80 up to like almost $400. It's a 5x move. I would still call it accumulation phase, right? As silly as it sounds, when you're talking about crypto that can go up 50x in a bull market.
+
+[09:23] You know, a 5x move just to give it all back over the next half year, to me, is just sort of a macro accumulation phase. Again, as silly as it sounds, I get that a 5x move under most circumstances would not be considered accumulation. But for assets as volatile as cryptocurrencies, I think you can make the argument that that is, in fact, the case. So imagine, you know, imagine if Ethereum does something similar, right, where it comes down and then rallies up. I mean, this could still just simply be an accumulation phase before getting into...
+
+[09:51] another bull market out, you know, maybe in a year or two. So just something to consider. Another way to look at these, of course, are to look at weekly, on the weekly time frame. And if you look at it like this, what you'll notice is that, I mean, you know, all of these have just been bear market rallies, right? Like every time it's turned green so far, it's just been a counter trend rally that hasn't actually led to new highs. So far, all it's been leading to are
+
+## [10:33] Weekly and quarterly views
+
+[10:19] lower highs, right? Just one lower high after another so far. Again, when you switch it over to the monthly, the bear market rallies don't even really show up, right? I mean, they don't even really show up when you look at it on the monthly timeframe. You look at it on a two-week timeframe, they still show up. But again, there's only really two major counter-trend rallies. That was one back in March and then another one here in the summertime. And then, of course, we could go to, say, three-month
+
+[10:49] high canasha candles what you'll notice in 2018 is that we had four of them in a row right four of them in a row um and then here we're currently looking at our third one so the next red one would be of course in uh if it were to play out right i mean if we were to get another red one after after this quarter then that would be sort of the fourth one and then then you can see the last cycle after we had that fourth one we were in we were then
+
+[11:18] in the accumulation phase right so it was four reds down two green two red bull market so far it's three reds down right so if we had a fourth one that was down then two greens two reds
+
+[11:38] I mean, you know, you're looking at, I just guess simply a very cyclical pattern, right, is just playing out where maybe you get some type of, you know, you could still see new lows ahead. But then as you get further out in 2023, right, like just an accumulation phase, hopefully preceding another bull market out in like 2024, 2025 timeframe. I think that's what we're sort of looking at right now. You can also look at it on the six-month timeframe if you want. And on the six-month timeframe, it's even more interesting because what this shows is that you had four of them.
+
+[12:08] before the next bull market, right? And the next bull market on the six month timeframe did not start until the summer of 2020. If you were to equate that this time, it would be like summer of 2024. This would, we're currently in the first red one when you look at the Heiken Ashi candles before that, because the first one just sort of has the wick, right?
+
+## [12:27] Six-month market outlook
+
+[12:26] this one again here this was also started in july 2018 this one here is in july of 2020. so even on the lower time frames we were sort of bouncing up and down and ethereum went up like four or five x the six month mike the six month hiking ashie candles didn't care right large candle bodies with even no upper shadows just showing sort of just a a you know a slow bleed and and sort of a slow accumulation phase before the next bull market so arguably we still have you know potentially at least
+
+[12:56] two or three more of these. And again, if you look at lower timeframes, it doesn't mean the price is necessarily just going down, right? It could still go up and then come back down. It's just not always represented on six-month timeframes because of how long that is. But again, this sort of just gives you some perspective as to where we are within the bear market slash accumulation phase before hopefully the next bull market. If you guys like the content, make sure you subscribe, give the video a thumbs up, and check out Into the Cryptoverse Premium at intothecryptoverse.com. I'll see you guys next time. Bye.

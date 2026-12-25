@@ -1,0 +1,106 @@
+---
+video_id: 6Va1JB4dUMo
+title: "Bitcoin: Smart money, dumb money"
+date: 2020-07-07
+url: https://www.youtube.com/watch?v=6Va1JB4dUMo
+duration_s: 850
+words: 2848
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Analyzing bitcoin trends"
+  - "02:58 Price targets and bands"
+  - "05:05 Smart vs dumb money"
+  - "06:58 Market cycles and timing"
+  - "08:58 Long term investment view"
+  - "11:50 Managing investment risks"
+  - "13:06 Premium content offering"
+---
+
+## [00:00] Analyzing bitcoin trends
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to be talking about bitcoin and the idea of smart money versus dumb money so if you guys like the content please go ahead and subscribe to the channel give the video a thumbs up and also check out the telegram channel in the description below so one of the things i've been doing recently as as per popular request is trying to just teach myself pine script i've never actually used it before so that i could put a lot of the stuff that i make
+
+[00:29] into trading view because i know a lot of people use trading view so i recently put in the you know the primary logarithmic regression that's fit to quote unquote non-bubble data on the bottom and then our kind of like our speculative bubble top band in red which you can see at the top now this i think is useful for identifying you know the phase of the market that you want to be you know dc-ing in or out of the market now this is not financial advice
+
+[00:58] this is just what i use now you also must remember that regression analysis like this doesn't do a good job of predicting say like 10 years from now for instance if you had only you know if you'd only fit data down here well then the regression model would have been a lot steeper and it would already predicted a million dollar bitcoin but by continuing to refit at each market cycle it kind of hones in
+
+[01:22] on on that you know that fair value line and in fact the difference between say fitting it to this point and over here doesn't actually change nearly as much as when you know you fit it from when you exclude this data and only fit it down in in these in these two areas so we're kind of honing in on where our fair value regression line is so if i were to publish this you have to remember that it would just be used it would just be useful
+
+[01:48] primarily for i would i would think the next market cycle so this market cycle that we're currently in taking us out say a few years um beyond that i you know i can't promise anything i mean i can't promise anything regardless but this is this is the general idea um now the whole idea behind smart money and dumb money so you know if you watch the channel long enough you know in terms of you know what smart money is and what dumb money is so smart money
+
+[02:13] is you know it's entering it's entering the market you know well before a speculative bubble like in these phases here when we're in our regression band these are our accumulation phases in these phases here you can see them they're pretty clear and obvious when we're in them when we go into speculative bubbles like you see here here and here it becomes fairly obvious that we are in a speculative bubble even though most people just choose not to believe it and they think that okay
+
+## [02:58] Price targets and bands
+
+[02:43] this is the new normal for bitcoin or this is the next paradigm shift but inevitably every time we come up to this region we retrace and i'm bullish on bitcoin just as you know many of you guys are but you also have to recognize if we come up into this region again don't squander that opportunity by thinking that it just has to continue going up and up and up forever so we know that there's a good chance we'll come back up to this band at some point just be ready for it when it happens now
+
+[03:13] If we zoom in, so let's look at the daily chart on this regression equation. If you zoom in, you can see that the top of the speculative bubble, currently the bottom range would be around $45,000 today and around $66,000 at the top. So if Bitcoin were to go to this today,
+
+[03:35] i would most likely be completely out of the market now the nice thing about this um is that it does monotonically increase so we would expect i mean as long as we continue on our on the trim that bitcoin has been on for the last decade you know we would expect that you know obviously that our lower bound support will continue to increase as well as our upper bound resistance area
+
+[03:56] now note that i did not fit the data the regression band to any data past the beginning of 2019 so despite the fact that i you know i only fit it here i think it's doing a fairly good job even at our at our current times um so note that our lower bound here as many of you guys often you know often ask about is
+
+[04:18] around 5700 now obviously we could dip below it you can see we dipped below it down to the 300 week moving average in march but this is our is kind of our lower bound and the interesting thing about that is that it's also the 200 week moving average more or less it's right below the 200 week moving average which is where the lower bound support line is
+
+[04:38] the upper bound on this is currently at around 12 500 so you can see that in 2019 we went into this shorter term speculative bubble and then we came back down so it's all about the rate that we get there if we can slowly build up for a long period of time like we did in the last market cycle this is the smart money coming into the market okay up here this is the dumb money you you know putting money into the market when you've already been in this you know accumulation
+
+## [05:05] Smart vs dumb money
+
+[05:05] um smart money phase over here is just it's it's kind of short-sighted and it's more gambling than it than i would say it's investing in a sense um in the same manner you know the the sharp increase here
+
+[05:19] in the same way is also a a spect of the bubble and you know i mean it's possible we had could have could have gone up higher the peak if we had gone up um or i would i should say if we if we did continue to go up the peak at the bottom of the band would have been around 30 000 and the peak at the top of the band would have been around 44 000 or so um or 30 to 40 000 somewhere in that range
+
+[05:43] So the smart money, I think, is coming in when we're in the regression line, when we're more or less moving sideways, maybe slowly gaining value. The dumb money comes in once the run has already started, once that parabolic move has already started, whether it's a smaller bubble or a larger bubble. This is when the dumb money is pouring into the market because they're waiting for some signal to tell them, okay, we're putting in higher highs. Now I'm going to put money into the market.
+
+[06:09] when really all along the people who are putting money into the market down here you know between three and four thousand dollars five and six thousand dollars these are the people that have already seen a 2x on their investment by the time the dumb money is at the earliest coming into the market and the nice thing about this is that if you know bitcoin goes to 100k
+
+[06:28] and you're able to you know you're you're able to get say a whole extra bitcoin because you were buying down here rather than up here then this could be the difference of you know like a hundred thousand dollars um so the the difference between you know getting this is is absolutely huge now there's also you know when you talk about dumb money
+
+## [06:58] Market cycles and timing
+
+[06:47] You have to consider that this is when, you know, this is the phase where you really bring a lot of new people into the market. And a lot of those people end up sticking around to try to become the smart money. So if a lot of people get burned, if you entered the market, you know, up here in 2017, and now you've just been accumulating for a really long period of time, and you're wondering, you know, when will it be your day to kind of shine and see those gains that everyone...
+
+[07:16] um you know kind of reminisces about well we talk about the idea of lengthening cycles on the channel we know that the time from say bottom to bottom is getting longer i mean if you just measure from you know these points you can you can easily tell that the time you know to go from say each phase of the market cycle to the next bottom this will be 18 months the next one is around um you know this was 37 months
+
+[07:41] The next one is around, you know, 47 months or so. I'm just loosely drawing these lines. So we know the general idea is that it's going to take longer and longer each market cycle, whether you measure it from bottom to bottom or if you measure it from, say, top to top. So that would be 29 months. And then the next one would have been 49 months. So we expect, right, that the cycles to lengthen. So you might wonder, okay, well, are you the smart money by...
+
+[08:08] buying Bitcoin now I still think that we are in an accumulation phase I think that 2019 2020 and a decent part of 2021 is just the time to accumulate Bitcoin it's always possible given the the length of this cycle that we're currently in the fact that we're likely not going to see a peak until say 2023 or so um that we will see some of these shorter term speculative bubbles that kind of come up above the regression line and then dip back in so you know
+
+[08:37] think that this could easily happen. And I don't want people to think that just because we go up in the short term means that we then have to continue going up to say, you know, a $60,000 Bitcoin within a couple months. That's most likely not the case. So it's important to realize, you know, what does the data suggest? And if you can understand what the data suggests, then it can help you identify whether you're being smart money or the dumb money.
+
+## [08:58] Long term investment view
+
+[08:59] now smart money i think also doesn't care about whether you're getting in say at this point or this point or this point or this point you're just dollar cost averaging through that market you recognize that you don't know where the lows are you don't know where it's you know like what these short-term price movements are going to be
+
+[09:16] you more so write it off to say geometric brownie in motion or say a random walk of the bitcoin price because short-term price movements of bitcoin are often irrational but it's the longer term it's the macroscopic view that i i think provides a more grounded perspective
+
+[09:33] So if you can stay diligent and resolute with your investments and just continue to dynamically DCA, which I talk about a lot on my channel, then I think a few years from now, you're going to be looking back and not really caring that you maybe missed the exact bottom or something. You're going to recognize, you know what, I did the best I could with the information that I had.
+
+[09:56] now people are calling me lucky because you know bitcoin's gone on to do another 10x or something but it wasn't luck it was it was a it was a calculated investment where i understood the risk and this is the this is the reward um in the same manner bitcoin could have could have not done something like that so you have to recognize that there's nothing nothing is a sure thing there's always a risk associated with anything
+
+[10:19] if you guys want access to this indicator the main thing the main reason i haven't published it yet is because i noticed and i don't see this like this is on the blx because it goes back so far i don't really see it on um if i pull up a different uh you know a different bitcoin chart that doesn't go back this far i don't see it but if i zoom into this region over here
+
+[10:39] There's you know, there's one week where I'm not really sure what's going on But it seems like there's kind of like a kind of a glitch on the BLX I'm not really sure if I if I go to say like the weekly timeframe And show you guys maybe someone who has a little bit more
+
+[10:55] experience with pine script would know or maybe this is just a glitch i i loaded in my regression model and i see this glitch i also googled around and found other regression models and i also saw the same glitch occur right here you can see it kind of
+
+[11:09] goes sideways for for like a week or so before continuing on up so if anyone knows uh maybe you guys could just confirm that that is also what you see if you just load in a regression model you see there's some glitch going on sometime in june of 2011. that'd be great and if it's if it's not a glitch and it's on my end i would like to know that before i say publish
+
+[11:30] uh the script or the indicator so that everyone else can use um so do let me know if you if you guys know what's going on there if you can just you know put in a regression model whatever you want and see if you see the same thing going on um so again the smart money it's coming in when the market is quiet
+
+## [11:50] Managing investment risks
+
+[11:47] when it's mostly moving sideways when you're in that disbelief phase the smart money does not care if we go down to six thousand dollars in the short term or up to you know twelve thousand dollars in the short term it's just an accumulation period um for bitcoin and we're ultimately waiting for this move to occur which will likely take place over several several years so this is the goal
+
+[12:10] And remember that the dumb money will likely be all of your or many of your friends, maybe people that you know, you've talked to them, you've told them you're invested in Bitcoin. And they're the people that are going to see the news when Bitcoin's back up in this regime sometime over the next few years. And they're going to be calling you up asking, how do they buy Bitcoin? Well, I mean, I would say it's your duty to alert them to what the data says and to tell them that, you know,
+
+[12:40] purchasing Bitcoin at any point in time is a huge risk and purchasing it when it's up several, you know, maybe 10x over the course of a couple years is even more of a dangerous risk. And at this point, it's just gambling. I mean, if you're buying Bitcoin in these regions, it doesn't mean you can't make money. It just means it's more of a gamble than it would be, say, an investment. And I think that's important to point out.
+
+## [13:06] Premium content offering
+
+[13:04] if you guys like the content i do have a premium list you can find it at intothecryptoverse.com we have live risk metrics i do we have regression analysis on a google sheets dashboard you get access to a weekly report and a weekly premium video so so do check that out you can see the
+
+[13:22] You can see the website right here, intothecryptoverse.com. And if you do want a discount, you can pay with cryptocurrency for six or 12 months and you get like a five or 10% discount. So we'd love to see you guys join there. We have a few hundred people on the list. I do think it is valuable for the people that have joined. So to wrap things up.
+
+[13:43] market is doing what it's always done. We expect to be, you know, just kind of in this band for a while if we move up in the short term business as usual, if we move down in the short term business as usual. Just remember, okay, at the end of the day, we know that bull markets, so we know that bull markets can make you a lot of money, but bear markets can make you rich. See you guys next time. Bye.

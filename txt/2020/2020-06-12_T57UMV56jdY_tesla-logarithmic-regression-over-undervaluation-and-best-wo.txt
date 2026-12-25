@@ -1,0 +1,113 @@
+---
+video_id: T57UMV56jdY
+title: "Tesla: Logarithmic Regression, Over/Undervaluation, and Best/Worst Day to Buy"
+date: 2020-06-12
+url: https://www.youtube.com/watch?v=T57UMV56jdY
+duration_s: 1060
+words: 3083
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "01:20 logarithmic regression fit"
+  - "04:00 fair valuation"
+  - "05:30 volume vs price"
+  - "13:00 best and worst days"
+  - "15:00 conclusion"
+---
+
+## [00:00] Intro
+
+[00:00] hey everyone and thanks for jumping back into the wait this isn't the cryptoverse today we're going to talk about tesla so if you guys like the content please go ahead and subscribe to the channel would love to have you join we typically talk about cryptocurrency like bitcoin and ethereum using more of a data science approach than you'll find most other places but today we're going to talk about tesla we're going to be looking at logarithmic regression and under and overvaluation of the of the tesla stock
+
+[00:27] In addition to that, we're going to be looking at various comparisons of price with respect to, say, volume and percentage changes of volume. And then finally, we're going to look at, statistically speaking, is there a better day to buy Tesla?
+
+[00:43] And is there in general a worse data by Tesla? So we're just going to use all sorts of models that I've developed and we're just going to go systematically through this. So again, please subscribe to the channel. Would love to have you join. I'm going to try to expand this from just looking at cryptocurrency into some other stocks because, or stocks in general, precious metals, commodities. I think it's important that people are diversified.
+
+## [01:20] logarithmic regression fit
+
+[01:09] And so, you know, we can mark this as near the beginning. We have done some videos before, but this is one of the first videos that we've done that we veer away from cryptocurrency. So check out the Telegram channel if you guys want to discuss this stuff and also the premium list here if you want more content. So the first thing we have here is just the logarithmic regression fit that I've done to the Tesla price. So we have daily price data for Tesla going back to 2010.
+
+[01:39] And then our red line is our, you know, our fair value regression fit. So you can think of this as, you know, if it's under it, you might say, okay, well, it's undervalued. Or sorry, yeah, yeah, it's undervalued. If it's over it, overvalued. So in a sense here, we were at our undervaluation point here again.
+
+[02:03] We were overvalued in 2014 and 2015, and now we're approaching that same overvaluation point this year potentially. So we would only need to go up another few hundred dollars to reach this overvaluation line. The orange line that you see here is just the quarterly revenue.
+
+[02:24] Now I'm not plotting anything against it. It's just it's overlaid on the secondary y-axis so that you can see how the price moves when the revenue moves. Here's an example where the revenue started to rapidly go up and it was a leading indicator before the price really started to move up. Over here this isn't it wasn't really the case but again we were at that undervaluation line and this is ultimately where we bounced off of.
+
+[02:50] we came back up almost to a thousand back down to being undervalued and then and then straight back up so in a sense if you wanted to use this to try to time and this is not financial advice by any means but if you wanted to try to you know time your entry into the market it might be useful to say look at when we're in our undervaluation phase or our overvaluation phase or if you are deciding to buy at this point to just know that based on historical data we might be capped up in this region in the short term
+
+[03:19] But again, the regression equation is monotonically increasing, so more than likely time is going to be on our side. I suspect that Tesla will continue to go up in price over the next several years, assuming, I mean, this of course is assuming we don't just have a complete global meltdown. But despite Elon Musk saying that it's overvalued, we've continued to move on up.
+
+[03:48] one of the things i want to i want you to note is this red line here is our fair valuation line so the idea is well can we look at say the percent difference between the price and the fair valuation line and that's this line so at 100 this means we're at our perfect our fair valuation
+
+## [04:00] fair valuation
+
+[04:07] When we're down here, you know, around, say, negative 50% or so, this tends to be the local bottom. So if you see us coming back down to this region, it could present a timely opportunity. Despite the fact that we've been moving up significantly, we're only about, we're basically at 150%.
+
+[04:28] So, well, I guess if you think about it as if 100% is our fair valuation, then we're only, you know, we're only about 50% above that. But note that last time we really shot up over back in, say, 2014, 2015, we went up all the way to, you know, 250% or so. So there still could be a significant room to move up.
+
+[04:53] um i know a lot of people are very wary with the economy and and where it may be headed but again i don't think if you think of it just say like his brownie in motion in a sense or a random walk i don't really necessarily think that anyone is capable of predicting short-term price movements consistently and if they are they're probably not advertising it to the world anyways on this channel we tend to look at macro level moves and and to you know time key momentum shifts in the market
+
+## [05:30] volume vs price
+
+[05:22] And we actually even made a video on Tesla over here when it had come back down to being undervalued if you go back and look a few months ago. So this chart here shows our volume differential versus the daily percentage price change. So I know that might be kind of confusing, but it's just looking at the difference in volume from day to day and then the percentage change of price from day to day. So each point represents a day and they're color coded.
+
+[05:51] based on time. So we're going from 2010 to 2020. So I think it's interesting, you know, it makes sense, it makes intuitive sense when you're seeing daily percentage change, changes that are significant, like 15, 20%. They're basically always accompanied by a commensurate increase in volume. The same thing when we see a negative price movement. It's also accompanied by, you know, a commensurate change in the daily volume.
+
+[06:21] But of course, looking at just the absolute value of the volume, maybe that doesn't make a whole lot of sense because as the price grows, there's going to be more and more volume. Let's look at the daily volume percentage change. This is what it looks like. But the unfortunate consequence of doing this is that you get a few points up here that basically make it hard to understand really what's going on in this region. So what we'll have to do is we take the...
+
+[06:50] log we plot this on a logarithmic scale so we're looking at 10x 10x 10x 10x and we're just plotting the absolute value of it so you can see the kind of this triangle that it forms and ultimately speaking you know when you're seeing these the percent moves you can see as we as we go up so as you go up from say 0 to 5 to 10 to 15 to 20 you you see you have to see
+
+[07:18] commensurate increases in volume otherwise you know if you didn't you might just see a rectangle where it just doesn't really matter but you can see that as we as the price moves up on a single day or down on a single day the volume is also moving with it so if you see the volume of tesla really moving uh one day then um you know it's it's it's it's more likely to be associated with a significant price move i mean this is not
+
+[07:43] um any any crazy insight i mean anyone anyone knows that price moves are associated with volume changes but i just thought it'd be kind of interesting to visualize it um this plot shows the price of tesla
+
+[07:58] versus the daily volume. So I thought it was interesting because if you kind of plot the trend line here, you can kind of see some zigzag patterns, basically I'm going to move up, and you can kind of see these lines that form. But if we were to stay within this, you know, this projection here, 10 to the 6 is a daily volume of a million, so this would be 10 million, 100 million, maybe 200, 300 million.
+
+[08:24] And if you see the daily volume getting that high, then it very well could get us to, say, another 10x from here in terms of the price, talking about $10,000. But even just, say, getting to $100 million might be what we need in order for the price to reach, say, $3,000 or $4,000. So I think this is a pretty interesting chart to look at as well.
+
+[08:48] This is great and all, right? We like looking at all these models, but is there anything we can squeeze out of this information and essentially take it to the bank where we can plan our moves in a way that can benefit us over the macro scale? Before we continue, I'll just remind you to please subscribe to the channel if you guys like the content. We typically talk about cryptocurrency, but we are going to be expanding the channel to talk about other things like...
+
+[09:16] stocks precious metals if you guys have any recommendations to what this channel what you would like to see covered then leave it leave a note down in the description or in the comment section below and definitely subscribe so so we can continue to stay up to date so the question is what is the best data by tesla so is there statistically speaking can we look back and see had you been buying on a certain day would you have been better off than buying on say a different day
+
+[09:44] And the way we're just going to look at it, it's pretty simple. It's completely simplifying it to some degree. I could certainly go into a lot more detail, and I probably will in future videos. But let's just keep this, you know, one of the first videos just super simple. So I think it's easy to follow along. So we're basically looking, we're first looking at 2010. If you break it down by day of the week, what is the average percent move? Okay, so this is a percentage.
+
+[10:13] what is the average percent move from open to close that day, okay? So in 2010, the average percent move on, say, a Monday was negative 0.25%. On Tuesday, it was 0.4. Wednesday, 0.75. And then Thursday and Friday, it was negative. So during this first year, on average, you would have seen, you know, had you been buying first thing on Tuesday, then on average,
+
+[10:42] the price by closing time would have been approximately 0.4 percent higher and on on wednesdays 0.75 higher so you could argue maybe that tuesday morning could have been a decent time to buy or monday at close and then um and then you know wednesday at close would essentially mark a potential short-term move to the downside on average of course if you look locally
+
+[11:09] you're going to find times where the complete opposite happens. This is just on average. We're not even showing, say, standard deviations or, you know, like an error bar. We're just taking the pure numbers, averaging them out and seeing what we get.
+
+[11:22] So in 2011, this is what we had. I'm not going to go through every single year. We're going to just get a general synopsis of it. But you can see we more or less are fluctuating between like negative one to one. And what you notice is as we continue to march on, there's more and more days where on average, they're positive, especially as we get into these later years. Now, is there anything we can take from this?
+
+[11:52] that can that can help us like is there any is there is there a way to deduce well if this is negative and negative and positive and positive now what's something we can we can look at well one of the things we can look at is um first just highlighting what is you know where where do where do we tend to be positive you can see that in the last few years the beginning of the week um tends to be
+
+[12:19] a better time to to purchase tesla than the end of the week because if you're say purchasing it on fridays i mean fridays is by far the worst data or one of the worst days to buy tesla because you can see that on average most of the years if you had purchased it at open then by close close the business
+
+[12:40] you would have actually been sitting at a loss already. And it's certainly not a great feeling when you put money into the market, and then a few hours later, you already see a loss. I mean, no one wants to see that. But on average, investing on, say, Monday or Tuesday tends to be a lot better. Now, if we count them, so what are the best and worst days if you count them by year?
+
+## [13:00] best and worst days
+
+[13:08] So out of the 11 years we have, so 2010 to 2020, the number of years where Monday was the best day to buy on average was four, and Tuesday was four. So eight out of the 11 years, the best times to buy would have been Monday or Tuesday.
+
+[13:27] Wednesday only coming in at two, Thursday one, and Friday zero. So there was not a single year where statistically speaking, looking at, you know, averaging it out over every single day of the week over that year, Friday was never the best day to buy at open. Now, what is the worst day? You can see that Monday and Tuesday and Wednesday all had a single year where they would have been the worst day. But Thursday and Friday were the worst days.
+
+[13:56] eight of the 11 years so in terms of buying tesla at open monday and tuesday would have been your best bet over the over the last 11 years and thursday and friday would have been your your worst performers um so i hope that makes sense i i hope i've explained that well enough uh that it's it's useful we know that you know past results
+
+[14:22] obviously don't care guarantee anything uh regarding the future um but you know regardless it's still interesting to look at this data and you know i can package the data for you it's you know i'm the data messenger in a sense and then you can do whatever you wish with it maybe you think oh well since this has been the trend so far i'll take the you know the contrarian view or something like that
+
+## [15:00] conclusion
+
+[14:46] um so you know there's certainly a lot of different ways you can look at the data um but ultimately speaking i i think providing this type of data is useful um and and if you you know if you stick with it over the macro scale and you're not a day trader then i think it really could it could benefit you so just going back to the beginning remember this is our regression equation uh looking at undervaluation versus overvaluation in terms of say getting to this overvaluation line uh we still have
+
+[15:15] a ways to go, and it might put us at around, say, $1,400, $1,500 by the time we get there. But I do think that, you know, we certainly can make it there. And again, if stocks really start to take a downturn later this year, then obviously Tesla will most likely be affected.
+
+[15:37] But I hope you guys enjoyed the content. Let me know what you guys think about covering other things on the channel besides just cryptocurrency. If you guys like the idea of a more diversified approach, which I think is ultimately smart. One of the reasons why I'm doing this is in preparation for the fact that if you are able to make a lot of money in cryptocurrency over the next several years during a potential bull market, if we think that lengthening cycle theory is true,
+
+[16:07] then at some point there's going to come a time where you're going to want to withdraw money from the crypto market and diversify it elsewhere.
+
+[16:16] And by learning about this stuff now, if you're not already informed of it, then by the time that happens, you'll be ready to go. You'll know, okay, the money's coming out of crypto. I'm putting it into other markets. I would recommend, I mean, for me personally, I'm investing in a lot of different markets, not just crypto by any means. But I do know a lot of people who watch the channel are mainly focused on crypto.
+
+[16:42] But again, I think it's important to diversify if you can and reduce your overall risk and exposure of a single market. It's a lot better to offset that risk by looking at several different markets so that if one market goes down, like if you see a 10% drop in crypto in a day, then maybe you're not seeing an entire 10% drop in your overall net worth because hopefully you don't have 100% of your net worth invested in crypto.
+
+[17:10] So I hope you guys like the content. Again, if you do, please subscribe to the channel, turn your notifications on, like the video, leave a comment down below with what you think. If you want to discuss the charts, maybe I'll post a couple of them in my Telegram channel. You can see it here and you can find a link to it in the description below. And if you want access to premium content with this graph updated fairly often, then check out my website at intothecryptoverse.com. I hope you guys enjoyed the content. I will see you guys next time. Bye.

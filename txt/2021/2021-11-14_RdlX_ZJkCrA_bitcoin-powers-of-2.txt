@@ -1,0 +1,70 @@
+---
+video_id: RdlX_ZJkCrA
+title: "Bitcoin: Powers of 2"
+date: 2021-11-14
+url: https://www.youtube.com/watch?v=RdlX_ZJkCrA
+duration_s: 808
+words: 2741
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] hey everyone and thanks for jumping back into the cryptiverse today we're going to talk about bitcoin and we're going to be investigating the price of bitcoin based on powers of two if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below we also do have the premium list at intothecryptoverse.com let's go ahead and jump in now if you like dubious speculation
+
+[00:26] then you're probably going to like this video if you don't like dubious speculation then this probably isn't the right channel for you so fair warning now this forget even for this channel this gets a little bit a little bit dubious but um i i did study uh mathematics once upon a time and and it's fun and computer science and whatnot and we'll talk a little bit about that in a minute so one of the things you can look at when you when you look at the the chart of bitcoin is
+
+[00:54] you see that it it really should be looked at on a logarithmic scale if you don't look at it on log if you don't look at it on logarithmic scale looks something like this and it just sort of masks everything that happened over here but anyone who was in bitcoin in this area knows that this was still a pretty significant area and if you switch it to a log scale you can see what bitcoin accomplished in that area even though when you switch it back to linear it doesn't really seem like that much
+
+[01:20] Now one of the things we can do is we can actually look at this in powers of 2. What I mean is what if we just bend these price regions into powers of 2. What does that mean? It means 2 to the 1, 2 squared, 2 cubed, 2 to the 4, 2 to the 5, 2 to the 6, 2 to the 7, and 2 to the 8. Okay? 2 to the 1 is 2, right? 2 squared is 4. So what we notice...
+
+[01:46] is that the market cycle bottom for bitcoin occurred between two to the one and two to the two k right two two k to four k that's more or less where the market cycle bottom was it's right around thirty one hundred dollars so right right sort of in between there so between two thousand to four thousand dollars where the market cycle bottom was but then you notice we have all these other bins two squared two cubed two two to the four
+
+[02:13] And you might say, well, it seems weird that they're all the same width because, you know, you're going from 2 to 4 is a lot smaller than going from, say, you know, 16 to 32 or 32 to 64, 64 to 128 or 128 to 256 or even 256 to 512, etc. So but again, this is a logarithmic scale. So maybe this helps you understand what a logarithmic scale is. Now, what I've noticed when I look at this is that.
+
+[02:42] Bitcoin really does like to spend some of its time shooting through some of these bins, and other times it just hangs out in them for a really long time. What I mean is in two squared to two cubed, and let me pull this up so you can see where the prices correspond to, between two squared and two cubed, we didn't really spend that much time in it. We just sort of went up.
+
+[03:08] we we kind of came back down we were briefly in it right there but more or less we did not go sideways that long in this bin okay we did not go sideways very long in this bed when it's been from two cubed two to the four we spent a long time in it like look at all this time that was more or less spent in this region between 8 to 16k that makes a lot of sense because we know that bitcoin when it's going to the prior all-time high it really does have to build out a lot of support at these at these prior levels
+
+[03:36] i would dubiously speculate that one day bitcoin will have a market cycle peak not this year let me be clear i don't think it's going to be this year i've said forever i think we're having lengthening cycles hopefully most of you guys know that but one day it'll have a market cycle peak probably well over 100k and and everyone's going to be super excited and then and then thinks it's going to go to 500k i mean it could make it to 200k don't get me wrong but people are probably gonna start calling for 500k or a million dollars
+
+[04:04] But what's probably going to happen is we'll probably have a major correction. And then we're probably going to have to spend a year going down, a year or two going sideways, so that we can ultimately go to the next level after that. But for now, what we notice is that between 2 cubed and 2 to the 4, we spend a lot of time in there. What if we were to denote these by 0 for going sideways in it or the market cycle bottom, 1 for not really spending much time in it, right? So 0, 1.
+
+[04:33] zero spent a lot of time in this one we did not spend a lot of time between two to the four and two to the five right so one did we spend a lot of time between two to the five to two to the six zero okay what's the next one one what does that mean if this analysis is to be taken to the bank which i guarantee you there's not a single banker that'll cash this thing in but if it were to be taken to the bank what it might imply
+
+[05:02] is that we probably won't we might we really might not spend that much time between two to the six and two to the seven so what i'm suggesting is that compared to the amount of time bitcoin spent between two to the five to two to the six i'm speculating that at least on the way up we might not spend nearly as much time between two to the six and two to the seven we basically spend an entire year between two to the five and two to the six okay so what do i think what do i ultimately think
+
+[05:32] Well, as I said, I think the cycle is going to go beyond 2021. I know a lot of people think this is blasphemy for me to suggest that Bitcoin might not have a market cycle peak in December. For whatever reason, I don't know why. It's only had one market cycle peak in December. The one in 2013 was technically in November. And of course, being technically correct is, in fact, the best way to be correct. Some people say, well, it was the end of November. Yeah, it was the end of November. So what? It was in November. The one in 2011 was in June. It wasn't close to December. So we had June.
+
+[06:02] november we had december i know it is somewhat blasphemous to suggest that it might not be in december for some reason but as i said for years i've said since 2019 we've been talking about lengthening cycles i think we're going to go beyond 2021. now we basically spent the better part of the last year between two to the five two to six now does that mean we're going to go to two to the seven instantaneously probably not i mean
+
+[06:24] even if you look at the the time it took to go from say 16 to 32k it still took a couple of months right it still took a couple of months and while we didn't spend very much time between two squared and two to the cube we were here you know for about 70 days we also did have another test of it down here for another month or so we spent a probably another month right here but most of the time was spent between two cubed two to the four and then two to the five two to the six so what does that mean well what if what if
+
+[06:54] whenever we break through two to the six by the way two to the six is 64k and you guys know we've been spending a lot of time at 64k i think it's interesting that bitcoin's been spending a lot of time between 64k which is two to the six and 32k which is two to the five okay it's been most of the last year in that range so what could i see as a potential path forward well i i could imagine a scenario where we eventually break above two to the six a 64k we're already technically above it
+
+[07:24] but it could still be a while before we really get pushing past $100,000. And then when we move past it, probably going to take more than a couple months to navigate this range. But I don't necessarily think we're going to spend a year in that range like we did in this range. So it could look something like, you know, at some point we break through, I don't know when we move up, and then maybe we have a long distribution phase up here. Okay, and then we ultimately come back down. And I would argue that that it's more than likely that
+
+[07:53] this is probably going to be somewhere between two to the seven and two to the eight is there's a decent chance that's the market cycle peak i've always said i think the market cycle peak is above 100k i think it certainly could be above 128k so perhaps that is what we should be looking for somewhere above 128k but i would also get super skeptical of it going above two to the eight because the reason one of the reasons is because if you take the
+
+[08:22] The market cycle ROI as measured from the halving, if it did go to 256, that means it's essentially experiencing the same returns that it did last cycle as measured from the halving. Now, if you measure it from the market cycle bottom, we would have to go all the way up to 300K in order to experience the same returns we saw last cycle. So at this point in time, I would say that I do think the market cycle peak is above 100K.
+
+[08:46] ultimately but again i i don't necessarily think that has to i don't think we have to have a market cycle blow off peak in in the next 48 days you know there are some there are some people calling for you know 300k by the end of the year but i mean basically bitcoin would just have to go straight up like this you know for for the next five or six weeks and i i don't think that's going to happen
+
+[09:11] okay could it go up yeah i mean we could easily go 70k 80k now we could do that but are we going to go to 300k in in in six weeks almost surely not okay almost assuredly not so i look at this and i say we had a market cycle bottom over here some sideways action but not really not a whole lot straight up straight down straight back up long consolidation between two to the third two to the four straight up between 16 and 32k long consolidation between two to the five two to the six
+
+[09:42] potentially whenever we break through it we'll have a nice rally up to the next level which probably would take a few months when i when i say it happens quickly it could still take a few months this one took about two months i would speculate the next the next move from 64 to 128 could take even longer potentially but maybe not i mean it could still happen in two months but i would i would be conservative and say two months minimum um more probably you know it's more likely going to take you know three to six months or something whenever whenever the break happens
+
+[10:11] um and then from there i'm looking for a potential market cycle peak somewhere somewhere up in this region and then if if you're curious what i would expect after that
+
+[10:23] all right you know whenever this does break and we also ultimately come up here whenever it breaks we come back down we're probably going to then have to really work to to move past these levels right we're going to probably spend a long time consolidating in the future between 64 and 128 i'll probably spend a long time between 128 and 256 in the next cycle but in this first in this current cycle we might not spend nearly as much time between 64 and 128 maybe a few months
+
+[10:50] and then and then maybe in another few months between 128 to 256 followed by a a move back down uh more likely a bear market at some point which i know people don't like to hear it but unfortunately they do exist and honestly they're good for the market they have a way of fleshing out a lot of the garbage in the space and believe me there is a lot of garbage in the space okay so that's sort of what i'm looking for hopefully you guys enjoyed that i thought another thing that was interesting is that two to the eight
+
+[11:18] It does actually have some significance in computer science, right? As many of you guys know, each bit, I sort of drew these in zeros and ones. So each bit can either be a zero or a one. Okay, this is sort of how a lot of, I mean, at least if you're in computer science, right, you're fully familiar with bits and whatnot and how many bits are in a byte and whatnot. For instance, there's eight bits.
+
+[11:46] in a byte we're getting a little carried away at this point but there's eight bits in a byte but what's interesting is you know if the the reason why 256 is important is is you can have basically two options here right zero or one and and the way that the computers work is when you have say two options right zero or one okay and we know that eight is the smallest amount of memory
+
+[12:16] right eight is the smallest amount of memory that can be accessed by any by say any any specific program eight bits two which is the base we're using here two to the power eight is 256 right that's 256 and that's what a lot of computers work in so i mean a lot of them go from zero to 255 okay so 255 is the highest number a byte can represent
+
+[12:45] uh you might say well didn't you say 256 it is 256 but zero is included in that so zero takes up a space so from zero to 255. so i thought that was interesting i know some of you guys might be wondering what i'm smoking at this point but again i did a diet my undergrad was in math my phd was in nuclear engineering um and and so i do i do somewhat like this these types of things even though it feels like a different life at this point for me um
+
+[13:12] i i do like these kind of things if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below we also do a premium list of into the cryptoverse.com if you want to know how i am navigating these markets thank you guys for tuning in i'll see you next time bye

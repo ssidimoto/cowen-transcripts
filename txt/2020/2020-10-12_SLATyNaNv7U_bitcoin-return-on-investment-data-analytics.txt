@@ -1,0 +1,52 @@
+---
+video_id: SLATyNaNv7U
+title: "Bitcoin return on investment data analytics"
+date: 2020-10-12
+url: https://www.youtube.com/watch?v=SLATyNaNv7U
+duration_s: 471
+words: 1428
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+---
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptoverse. Today we're going to talk about Bitcoin, but we're going to be looking at the running return on investment. So we haven't looked at this one in a while, but I think it's a very useful metric in identifying local accumulation phases, as well as speculative bubble tops. So if you guys like the content, please go ahead and subscribe to the channel, give the video a thumbs up, and also check out the Telegram channel, which you can find a link to in the description below. Let's go ahead and jump in.
+
+[00:28] First, I do want to remind you or tell you if you're new to the channel and you're wondering what this is. So this channel is primarily focused on looking at things from a more data science perspective. But I do pull up TradingView on some videos. So this one is the running ROI of Bitcoin. So this is the one-year running ROI. So it's basically just taking every...
+
+[00:52] For every step that we take through time every day, we're looking back a year and identifying what the ROI would have been had you bought a year ago. And so you're constantly shifting your reference point. You're not just looking at the market cycle bottom and measuring the ROI from that. You're always shifting what you're measuring the ROI from, and it's just 365 days in the past.
+
+[01:20] In this manner, the one-year ROI looks like this for Bitcoin. If we add the two-year ROI, we see something similar. And the similarities here, if you first look at the one-year ROI, you can see that it tends to bottom at around 0.1%.
+
+[01:44] not quite 0.1, around 0.2 or so. And what this means is that you're looking at around an 80% loss in a year. Okay, so that's about as bad as it gets in one year, you can see slightly, it's gone, it's gone slightly below. Now,
+
+[01:59] On the other hand, if you look at the local tops, you can see that it is decreasing. And we've seen this type of pattern before. It's similar to the logarithmic regression band that's a monotonically increasing function fit to non-bubble data of the price of Bitcoin, which this fit, right, was to non-bubble data. This chart has nothing to do with non-bubble data. It has nothing to do with some fit that some YouTuber made.
+
+[02:23] It's literally just taking the price of Bitcoin and looking at the one-year ROI, and yet we still see that same pattern emerge. So I'm just putting on here the one-year, the two-year, the three-year, and the four-year ROIs. So you can see they're all essentially decreasing with time, but they tend to pop back upwards every so often. Now, if we dive back into the one-year ROI a little bit more, let's first look at it here. Let's only look it up.
+
+[02:51] Let's also shift the y-axis so that it's a little bit more encompassing. You can see that we have that same trend line, right? It's trending downward where the one-year ROI back in 2011 peaked at around almost 200x. In 2013, it peaked at just under 100x, maybe around 90x. And then in 2017, it peaked at around...
+
+[03:13] 25x or so and and so we identify these peaks and you say you know what this is a this is a macro level trend and if we continue this we might be able to help identify where the next peak will be as measured by our one year return on investment so in the same manner the green regime would be the the regime where you're actually if you had bought bitcoin a year ago you would have actually been losing losing value
+
+[03:38] Okay, so this would be the lower bound, and you can see the lower bound tends to stay the same. It doesn't really tend to change that much, where the upper bound does systematically come down. Now, if we were to project this out, and in the same manner, remember, we're looking at lengthening cycles, and this one, I've drawn it in 2023. You guys know the drill. It could be earlier, it could be later. If it's not 2023, you know, like one question that I do sometimes get is,
+
+[04:05] if it's not 2023 would i think it's more likely to be 2022 or 2024 and and if it's 2022 i think it would have to be the very end of 2022 like the fourth quarter
+
+[04:18] So if I had to say, if it were not 2023, if the next peak were not 2023, then I would lean towards 2024 over 2022. But at the end of the day, no one really knows exactly when it's going to happen. The main contention is that it's most likely not going to happen next year. So if we draw this out in a similar manner as before, and just draw from peak to bottom, peak to bottom, and just extend this out, you can see the general shift, right?
+
+[04:45] this pattern emerging where we go from peak to peak to peak to peak um but the the space the area between these between this curve and then this one um continues to get it is more and more right as we as we continue on down now i would actually have to measure it i mean i have to i do need to remember this is a logarithmic scale so maybe maybe if i integrate the area between the curve or if i if i integrate the curve and find the area between the curve um then
+
+[05:15] then potentially I could calculate out what it is. But it's hard to visualize just on a logarithmic scale because the idea, if you're unfamiliar with calculus, of course, would just be to calculate the area between this curve and then this line here. And you can do that through integration. And then this one as well. And then this third one.
+
+[05:37] If this were a linear scale, it would be quite obvious that this area would be larger than this area. However, this is a logarithmic scale, so that might not actually be the case. I would actually have to calculate it out.
+
+[05:48] um so looking at it it tends to make sense again that this is something we would we would expect to see something like this where the cycles continue to get longer and the roi continues to get lower but here what are we looking at so this is a 1x 2x 3x 4x 5x maybe 5 or 6x so what does this mean well let's say let's suppose that it's around a 5x does that mean that bitcoin can only go from here does that mean it can only go up to say 50 000
+
+[06:15] No, it does not. It just means that the one-year ROI will probably be peaking at around 5x, maybe 4 to 6x, somewhere in that ballpark. So imagine Bitcoin gets to $20,000 by the beginning of 2022, maybe the end of 2021, and then it picks up pace, and let's say by the summer of 2022,
+
+[06:41] the price of Bitcoin is $30,000, okay? So what that means is that within the next year, so from say...
+
+[06:49] summer of 2022 to summer of 2023, the one-year ROI could be capped at around 5x. And the 5x return on investment from a $30,000 Bitcoin would put it at $150,000. So I don't think it'll quite make it to $150,000, but you kind of understand how we can use this as another metric to try to identify what the next local top will be. So maybe in a future video, I will calculate out the area between the curves through integration.
+
+[07:17] and we can look to see if there's any pattern there. But I don't actually have it handy, and I didn't think about it before I made this video. If you guys like the content, remember to subscribe to the channel, give the video a thumbs up. Also, check out the Telegram channel, which you can find a link to in the description below. And then also check out the premium list at intothecryptovers.com, and you'll get access to weekly premium report, weekly premium video, a risk dashboard, a private Telegram alerts channel, and a private Telegram chat room. That's if you want access to the exclusive content.
+
+[07:46] Give the video a thumbs up, subscribe, and I'll see you next time. Bye.

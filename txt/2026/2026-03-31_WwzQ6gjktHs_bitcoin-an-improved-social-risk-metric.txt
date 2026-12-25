@@ -1,0 +1,63 @@
+---
+video_id: WwzQ6gjktHs
+title: "Bitcoin: An Improved Social Risk Metric"
+date: 2026-03-31
+url: https://www.youtube.com/watch?v=WwzQ6gjktHs
+duration_s: 451
+words: 1416
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Market overview and trends"
+  - "01:14 Declining social interest"
+  - "02:15 Social risk metric update"
+  - "03:09 Google trends and analytics"
+  - "04:25 Business cycles and speculation"
+  - "05:53 Market outlook and summary"
+---
+
+## [00:00] Market overview and trends
+
+[00:00] hey everyone and thanks for jumping back into the cryptiverse today we're going to talk about bitcoin and we have recently launched a new and improved social risk metric if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the sale on into the cryptoverse premium at into the cryptoverse.com remember this video is recorded on march 27th
+
+[00:28] And so by the time you see it, the markets may look a lot different. But at least at the time of this video, Bitcoin is trading around $66,000 or so. And we just talked about how we likely would see a window of weakness going into April. Now, we've talked a lot about social interest, and it's one of the ways in which we use to talk about why Bitcoin dominance would go up, right? If you look at Bitcoin dominance.
+
+[00:57] for the last several years you can see that it's been generally trending higher and one of the reasons we thought that would happen was because monetary policy but because we were also looking at social interest and just seeing it generally trend down and when that happens bitcoin normally takes over more and more market share you might argue that bitcoin dominance has been weaker recently but i would encourage you to look at bitcoin dominance excluding stable coins which is this
+
+## [01:14] Declining social interest
+
+[01:22] and you can see that the uptrend does in fact continue so altcoins continue to bleed to Bitcoin you can also look at the advanced decline index of the top 100 cryptocurrencies and see that it's been in a downtrend since 2021 and then finally you can look at all Bitcoin pairs and see that's also been in a downtrend since 2021. so social interest in crypto has been generally dropping and so because of that we like to
+
+[01:47] come up with a metric to kind of show us where is retail actually absent and and where are they actually coming in in in mass and so we've had the social risk metric for a long time but you know it was developed many many years ago now we have a lot more data we were able to incorporate a little bit more data we might tweak it a little bit but for the most part um i'm fairly happy with it and so i just wanted to talk about it um a little bit in in this video
+
+## [02:15] Social risk metric update
+
+[02:15] The social risk metric now looks like this orangish red line. The line that you see that sort of grayed out is what it used to be. So that's what it used to be. And then now you have where we are right now. All right. Now, the same stuff goes into it. We have Twitter followers. I know it's called X, but it's just Twitter. I don't know how else to say it. Followers to layer ones on Twitter.
+
+[02:44] followers to exchanges on Twitter, and followers to various crypto analysts on Twitter are included in this metric. And they were included in the old one too. We also have YouTube views to crypto YouTube channels and YouTube subscribers to those crypto YouTube channels. But we also added two more. One of those is the relative ranking of the Coinbase app. And then the other one is Google Trends for Bitcoin. So I want to show you some of this stuff. So for Google Trends, for instance, we have this
+
+## [03:09] Google trends and analytics
+
+[03:13] page here going all the way back to when bitcoin was created um or almost all the way you know 2010 obviously it came out in 2009 but what you'll see is the search interest on google of just the term bitcoin what you'll see is that it actually topped in 2017 and then made a lower high in 2021 and even made a lower high in uh in 2025.
+
+[03:39] so it kind of shows you that that interest has been fading specifically but i think part of that was people got distracted with things that weren't as important because if you look at the social interest for say altcoin you can see it had a major spike recently and that's where a lot of people got drawn offside but you can also argue that it spiked um shortly about two months or so before we had that major breakdown in in october you can also look at some of the other ones like cryptocurrency and see that's been kind of putting in some lower highs from one cycle to another
+
+[04:08] you can look at crypto and see that actually made a higher high from 2017 to 2021 and it nearly got back up to that high in 2025. but in terms of bitcoin it it hasn't really looked that that great for a while um but we do now include it in the social risk metric if you're not familiar with some of the other things that we've included in the social risk metric
+
+## [04:25] Business cycles and speculation
+
+[04:30] some of them are things like YouTube views to various crypto YouTube channels as I mentioned recently you can see that on average the the channels that are shown on this chart are averaging around 500 000 views a day total not individually total um whereas in 2021 these same channels were averaging around three to four million views a day so it really goes to show you how the speculative excess has kind of dissipated and that's what you historically see
+
+[04:58] when you're near the end of a business cycle right again if you go back to this chart we've been talking about forever the business cycle uh itc business cycle chart near the end of a business cycle it's that speculative excess that that leaves first and then it kind of works its way down the risk curve until then stocks start taking hits and then you know bitcoin took a hit that's why you have all coins bleeding to bitcoin bitcoin bleeding to stocks and stocks beating the gold is because it's a late business cycle environment we got a glimpse of this in 2019 as well
+
+[05:27] where social interest also more or less dried up you can see in 2019 we also topped um on apathy rather than euphoria we did not see this metric go all the way up to the higher wristbands like it does at the end of the prior four-year cycles so it's all affected by monetary policy because of course crypto continues to to be a lot of dubious speculation as we call it but all in all i i think the way the social risk metric looks now
+
+## [05:53] Market outlook and summary
+
+[05:57] you can see that it has been generally putting in, you know, trending lower really since November of 2024. And the reason why that's interesting is because when you look at Bitcoin's valuation against, say, gold, it's been trending down since the end of 2024. And I know it had a little rally recently, but guess what? It doesn't mean a thing. So what? It had a rally in March 2022. It also had a rally in March 2018.
+
+[06:25] Doesn't mean a thing. Still went lower. So just something to think about. The social interest helps us gauge why alt season did not happen. Why there was not that rotation into higher risk assets. When interest is generally trending down, it doesn't make sense to call for major rotations from lower risk assets to higher risk assets. That rotation only typically occurs after.
+
+[06:51] you have euphoria in the lower risk assets that convince enough people that the top is in unfortunately with a non-euphoric top there were a lot of people that just simply weren't convinced the top was in even though bitcoin topped when it always does and that's in q4 of the post having year so we might add a couple more things to this we're kind of exploring a few different uh areas to look at at social interest but for now this is what it's made up of let me let me know what you guys think about it in the comment section below and if you want to get access to it
+
+[07:19] as well as a lot of other different indicators that we talk about on this channel make sure you check out the sale at into the cryptoverse.com thank you guys for tuning in subscribe and i'll see you next time bye

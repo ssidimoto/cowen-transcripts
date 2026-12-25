@@ -1,0 +1,94 @@
+---
+video_id: _2BswrNNHt4
+title: "Bitcoin On-Chain Analysis"
+date: 2020-06-11
+url: https://www.youtube.com/watch?v=_2BswrNNHt4
+duration_s: 849
+words: 2557
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction to bitcoin data"
+  - "00:30 Analyzing bitcoin hash rate"
+  - "02:21 Hash rate versus price"
+  - "03:59 Hash rate divided by price"
+  - "06:37 Price divided by hash rate"
+  - "08:35 Active addresses and price"
+  - "10:52 Transaction fees and conclusion"
+---
+
+## [00:00] Introduction to bitcoin data
+
+[00:01] Hey everyone, and thanks for jumping back into the Cryptoverse. Today we're going to talk about Bitcoin. We're going to be looking at on-chain data and comparing it to price. So if you guys like the content, please go ahead and subscribe to the channel. We'd love to have you join the community. Check out the Telegram channel here, which you can find a link to in the description below if you want to talk about these charts. Maybe I'll drop a couple of them there for you guys to download if you want. And then also check out the premium list at intothecryptoverse.com if you want access to extra content.
+
+## [00:30] Analyzing bitcoin hash rate
+
+[00:29] So this chart here, it shows the hash rate versus time. So it's a very, you know, it's easy to understand chart. We see this as a logarithmic scale. So each tick mark, we're going up 10x. And this is tera hashes per second. So keep that in mind. And you can see that, you know, early on, it was very easy to increase the hash rate. And of course, this is dependent on, you know.
+
+[00:56] just technology not just the amount of people mining bitcoin so you have to keep that in mind as well but you know early on we went from around 10 to the minus 5 to 10 to the 1 in you know just over a year and then from here to go from 10 to the 1 so just say 10 terahashes per second to go to say 10 to the 5 so here
+
+[01:24] to here took a little over two years or so and then since then so since 2014 um a little you know maybe say midway between 2014 to go from 10 to the 5 to 10 to the 7 took around two years so it's getting harder to move up the curve we're really starting to level off okay now it's interesting because if you if you plot the halvings on here you can see that the hash rate
+
+[01:52] it does kind of dip down after the having so this is the first having you can see that it was going up into the having and then right after the having it started to go back down again here if you squint your eyes you know you can see that we're going up a slight dip but not really much of anything and then finally here you know we're moving up and then into the having a dip and then straight back on on course so nothing really changed in terms of the hash rate um and you know in the in the macros on the macro scale
+
+## [02:21] Hash rate versus price
+
+[02:21] Now, if you plot the hash rate on the primary y-axis and the price of Bitcoin on the secondary y-axis, you can kind of see how they relate to one another. The hash rate here peaks just after the price of Bitcoin peaks. Again here, it kind of hits this plateau after the peak. And then again here, it hits this plateau after the peak.
+
+[02:46] And now we're kind of in that phase where we're probably just going to be steadily increasing for the next several years before plateauing again. So if you plot these against each other, if you plot the price of Bitcoin against the hash rate with a color-coded time dimension, so this is 2010, 2012, 2019, you can see how these relate to one another. So price of Bitcoin.
+
+[03:13] is going up on the y-axis, and the hash rate is going up, and both note are on the logarithmic scale. So you can see we increase, and then we retrace a bit, kind of gather ourselves before going off again, retrace, retrace back down, gather ourselves, go back up, retrace back down, gather again, go back up, and now we're in another stage before we hopefully
+
+[03:41] you know see a move back up into the 100 000 bitcoin regime and and would further likely see the hash rate go up from you know where it currently is at around 10 to the 8 or just over 10 to the 8 terahashes per second up to maybe 10 to the 9 or 10 to the 10 terahashes per second if you continue on so we have not shown this chart on the channel before this is the hash rate divided by the price versus time so it's interesting because you can see there's kind of like a little
+
+## [03:59] Hash rate divided by price
+
+[04:09] concave down pattern another one and then you know we're in another one and I think this one is going to you know if you don't if you just look at the larger picture it's going to look something like this where it just extends way out and then and then comes back down to look you know so that we continue this pattern and I think this is going to take place over the next say three to four years or so and if you think about it so just going back to math class
+
+[04:37] You know, what's causing it to go down? You can see that this metric is going down where the price is peaking. So this is at the end of 2013. This is the end of 2017. This is, you know, that run we had in 2019. So what's causing this? Well, if the hash rate, you know, you can imagine that if the price is going up rapidly, then you're dividing the hash rate by a larger number, okay?
+
+[05:06] so if you're if you're rapidly dividing the hash rate by a larger number and the half rate isn't increasing commensurate with the price then the value has to go down because you're dividing by a larger number this is what happens so you can see that um once this really starts to you know to starts to go down like this and you see these sharp fall-offs so like this one here this one here
+
+[05:29] Maybe even this one here, if you want to count that as, say, like a mini bubble. These could be informative in trying to figure out, okay, well, you know, we see that the hash rate divided by the price is dropping off. It's dropped off by, you know, maybe 50% in a certain period of time. You know, maybe it's time to consider taking profits because...
+
+[05:55] So far, when you see something like this happen, I mean, here, this metric went from 2. So 10 to the 0 is 1. So it went from 2 to 0.3. So it dropped by more than 50%. It went from 2 to 0.3 in a few months or so. So this, looking at the hash rate divided by the price,
+
+[06:20] may be useful in determining when the next speculative bubble is because it's basically saying, okay, the price is increasing artificially. We're clearly in a speculative bubble. This has to stop at some point and we need to see it correct again. If you plot it the other, well, first let's put the havings on here. So this is our first having. You can see that after the first having, this metric rapidly dropped off. After the second having,
+
+## [06:37] Price divided by hash rate
+
+[06:47] it took a while you know we moved sideways for a long time before rapidly dropping off again this having i think it's going to be similar to this one but we're going to continue to move sideways a lot longer before rapidly dropping off um if you if you plot on here say let's go okay so this is the hash rate divided by the price this is the price divided by the hash rate so you're just showing it in a different way um you know you can see the first
+
+[07:14] kind of our first concave up pattern, kind of like a little scoop. And then our second one, which is much larger. And then a third one, which is going to likely, you know, be larger than this one, but it's going to, you know, it's probably going to be, you know, flatter. It's not going to be as steep because we know that volatility at the macro scale is decreasing. So we might expect something like, you know, just really long and drawn out. And again, you can imagine that's the reason why this goes up.
+
+[07:42] is because the price in this region is increasing at a rate much faster than the hash rate. So you're taking a larger and larger number and dividing it by, say, like the same number, or it's basically the same because the price is going up so much quicker than the hash rate. So you might even consider to think about it like, okay, well, when you're in this scooping phase, when it starts to go up at the end,
+
+[08:11] You know, it's the party's almost over, in a sense. Okay, so party's almost over. Again, here, it starts to go up. Party's almost over. So this is going to be a key thing, I think, to look out for. And even this case right here, when it started to go up in the short term, it could have given some indication. I mean, hindsight's 20-20. But it certainly will follow this metric in the future to see how useful it can be. If we continue on, let's show...
+
+## [08:35] Active addresses and price
+
+[08:40] Okay, so you have the hash rate divided by the price, the price divided by the hash rate. So this is the number of active addresses divided by the price. So the number of active addresses is just, you know, it's defined as the number of addresses active within the last 24 hours. And we're dividing that by the price to see if it tells us anything useful. And I think it does because, you know, you can see at the halving, we were basically going sideways and then straight after the halving, the number of active addresses divided by the price.
+
+[09:08] rapidly decreased. Why did it rapidly decrease? Because the price was going up so much quicker than the number of active addresses. Again, this helps show that there's an artificial speculative bubble forming. It's not, say, like a fundamental thing. It's more so, you know, people are just FOMO-ing into the market and it's not sustainable. And then you have these bear markets where it starts to go back up and then another accumulation phase.
+
+[09:38] After the halving, we see it drop off. And this one took us to 2018. We, you know, we had a, you know, our accumulation, you know, we're basically, I think, just in our accumulation years. So these are the accumulation years similar to this, okay? But at some point, I imagine, you know, we, okay, we had the dip, we came back up, moved sideways. Had the dip, came back up, moved sideways. Dip, came back up.
+
+[10:08] and now we're basically just going to move sideways for a while so that doesn't mean that the price can't go up but i just think it's going to be more of say like a fundamental thing like the price is going up because there's you know more and more people are using bitcoin we're not in that speculative bubble phase right now which is why i would say okay we're probably just going to move sideways for a while here we're just plotting the opposite this is the price divided by the number of active addresses so this might be a little bit more intuitive for for some people
+
+[10:36] You can see, you know, it goes up, it comes down sideways. And then after the halving, we see it go up and then back down. And then our accumulation up, back down, and then our accumulation. So same kind of concept, just drawing the metric a little bit differently. And then here, I thought this was interesting just to show. This is the price of Bitcoin versus the average transaction fee.
+
+## [10:52] Transaction fees and conclusion
+
+[11:01] And if you bear with me, we're plotting it in color-coded in time. So again, this is going from 2009 all the way up to 2020. So if you watch what it's doing, you can see this metric when you're plotting the price versus the average transaction fee. You're moving up, and then you're hitting that peak. It's strongly retracing. You can see these lines up.
+
+[11:31] So the average transaction fee increases, you know, as Bitcoin is going into a new bubble. And then it retraces back. And then we see a new line form. That's basically just monotonically going up, back down, and then a new line forming. But you can see the slope. The slope of these lines is decreasing. So just watch this. So this line here, the slope here is steeper than the slope here, which is steeper.
+
+[11:58] than, you know, some of the slopes that are forming here. But again, this is too early to tell what's really going to transpire as we break sideways because we really, if our target is, say, 100K Bitcoin, we only need to go up to this point. So you can imagine, say, like a slope like this that really extends out for a number of years and finally gets us there.
+
+[12:21] uh or sorry i'm looking at the price so we want to get yeah we want to get up here um where the price is and the question is how much is it going to cost us um so you know when when the price of bitcoin was say a hundred dollars the average transaction fee was around say 10 cents uh say a thousand dollars if you go sideways we can see the transaction fee um was you know was getting a bit higher you can see a couple bucks
+
+[12:49] in the last cycle when bitcoin was around twenty thousand dollars over here you can see the transaction fee was like the average was maybe like 20 30 40 bucks so during the peak of a speculative bubble things can get really crazy um and out of control so don't be surprised as crazy as it sounds i mean don't be surprised if um the average transaction fee you know continues to go up and i get there's you know there's different solutions being being implemented but still at the same time
+
+[13:19] Don't think that we can't see high transaction fees again when there's a speculative bubble and the network just gets clogged. If it can't handle the volume of transactions going through, then the transaction fees are likely to quickly go up if it can't handle the load. So I hope you guys enjoyed the content. If you guys like it and you want to see more of it, remember we do have a premium list that will give you a weekly newsletter, a weekly premium video.
+
+[13:47] and a Google Sheets dashboard with risk metrics and a lot of other things like regression analysis and all sorts of stuff. So we'd love to have you join. And remember, please subscribe to the channel. Check out the Telegram channel. Say hi on the channels. Leave a comment down below and like the video if you want to support the channel. And I will see you guys next time. Bye.

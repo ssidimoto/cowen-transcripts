@@ -1,0 +1,408 @@
+---
+video_id: 8nh0ReP5Zn4
+title: "Cryptocurrency Regulations (A Discussion with Guy from Coin Bureau)"
+date: 2022-10-04
+url: https://www.youtube.com/watch?v=8nh0ReP5Zn4
+duration_s: 4680
+words: 13217
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Collaboration Series Continues"
+  - "00:09 Guy from Coin Bureau Intro"
+  - "01:03 EU Regulations in Crypto"
+  - "14:00 EU Regulatory Clarity vs FUD"
+  - "21:35 US Regulations in Crypto"
+  - "26:00 US Regulatory Clarity vs FUD"
+  - "29:17 Midterm Crypto Politics"
+  - "39:53 Crisis in the UK"
+  - "52:28 The FED vs Inflation"
+  - "1:04:49 Cardano"
+  - "1:09:14 Algorand"
+  - "1:14:04 Final Thoughts"
+  - "1:16:39 Outro"
+---
+
+## [00:00] Collaboration Series Continues
+
+## [00:09] Guy from Coin Bureau Intro
+
+[00:00] Hey everyone and thanks for jumping back into the Cryptoverse. Today we're going to continue our collaboration series. This time we have Guy from Coin Bureau. We've never actually had him on the channel before. It's a pleasure to have you here, Guy. You know, if you guys don't follow Guy, the Coin Bureau channel, I would recommend before you watch this video, go ahead and pause your video.
+
+[00:23] Go subscribe to Coin Bureau. You'll find the link in the description below. We'll also put it in the pinned comment as well. He does a lot of great fundamental analysis. They talk about what's going on in the macro. And they really follow a lot of the things very closely and all around the world. So, Guy, it's a pleasure to have you on the channel. Ben, it's an absolute pleasure to be here. Thank you so much for having me. It's great. I'm a big fan. I've been watching you for a long, long time.
+
+## [01:03] EU Regulations in Crypto
+
+[00:49] Yeah, it's great to have the chance to chat with you about all the stuff that's going on at the moment. Yeah. So speaking of, the main topic I think that is probably worthwhile to discuss, at least for maybe the first part of this video, are regulations and crypto. And this is something that I've been touching on some recently and the upcoming regulations. We've mostly spoken or I've mostly looked into regulations in the United States.
+
+[01:17] What's going on across the pond, right? We know there are some regulatory things that have been coming up recently in Europe. Would you like to sort of introduce us to what's currently being discussed in Europe? And is the outlook any better than it is right now to the United States?
+
+[01:34] Yeah, absolutely. Yeah, well, I mean, the good news has been in answer to that, in answer to your question, yeah, the outlook in Europe is looking a lot more positive. And what's really heartening is that there seems to have been actual sort of real progress on creating these regulations.
+
+[01:58] For those unfamiliar, this is the Markets in Crypto Assets Regulation, which is MICA, is the acronym, which is kind of working its way through the European Parliament at the moment. And we were lucky enough here, one of my research team was lucky enough to be able to get their hands on a kind of draft copy of the bill. So the original MICA bill appeared a few months ago.
+
+[02:27] It wasn't great, to be honest. There were a lot of, I mean, there was some pretty crazy stuff in there. You know, they're talking about banning DeFi, for instance, forcing KYC on NFT, on all NFT marketplaces. There was even some discussion about trying to tank Bitcoin's price by crashing a proof of work. It was all kind of, it didn't look good.
+
+[02:55] But the bill kind of then went back and there has clearly been a lot of lobbying going on behind the scenes. And I mean, I'll talk about who's most likely been doing that lobbying in a moment. But yeah, the good news is that the kind of the new draft of MICA is a lot more positive. And they seem to have, they seem a lot of the crazier stuff has just gone, which is a great relief.
+
+[03:24] And it basically looks like over in the EU. And obviously, you know, I should preface this by saying, you know, when these regulations are adopted and it's a formality now, they should go through within the next kind of week or so because they've reached voting stage now. So it's basically about to be voted through. So and obviously these rules will apply throughout the EU. So this is all 27.
+
+[03:54] member states, regardless of what individual regulations, individual legislation is happening in particular states. These will apply across the whole European Union, which is obviously a huge market. And it's great news in that respect. So, I mean, yeah, as I say, a lot of the more crazy stuff.
+
+[04:16] has gone. A lot of the restrictions around stablecoins have been removed. And this kind of ties into, I think, a lot of the lobbying has clearly been done by certain stablecoin issuers. And I think as we talk through this, it will probably become obvious who those stablecoin issuers are. But yeah, so what we are looking at is
+
+[04:45] potentially some pretty good regulatory clarity for crypto in the European Union. And obviously, this is going to be, I mean, especially good for institutional investors and for crypto projects and companies that are looking to build in Europe or to migrate over to Europe if there are less favorable.
+
+[05:05] regulations in their own jurisdictions. So I think probably the bill has been drafted with an eye to that as well, because I think there's a real sense that various countries, various jurisdictions are kind of trying to position themselves as more digital asset friendly, as more receptive to crypto, because they're waking up to the potential of the industry. So I think Europe is kind of...
+
+[05:32] starting to embrace that sort of philosophy as well. And yeah, so I did a video on this on our on our channel, a couple of weeks ago, as I say, we were we were able to kind of have a peek at this draft bill. And I mean, we, we managed to extract quite a lot from it. I mean, it was over 1000 pages long.
+
+[05:58] Yeah, we had a few of us just sort of poring over different bits. And we were lucky enough as well to have this chap, Patrick Hansen, who's kind of worked very closely. He's a real expert on this. He's worked very closely with people who are actively drafting the bill. So he had some really good insights on it as well. And I think a few things kind of stood out for me.
+
+[06:26] they've really made an effort to get some classification in about various cryptos. So we've basically got looking at three different types of tokens, as they always refer to them. So we've got the first type is obviously utility tokens. Now, that is by far the kind of widest of the categories. That includes everything from BTC.
+
+[06:52] all the ERC20s and a lot else besides. Then there are asset reference tokens, ARTs. And these are, I mean, the standout one there is obviously DAI. But I think all kind of decentralized stables will eventually fall into that bracket if we do get more decentralized stablecoins, that is. And then the final one is e-money tokens, which is obviously...
+
+[07:20] stablecoin, centralized stablecoins, the EMTs is the category. So that's your obviously USDC, USDT, all the others. And again, I think it's really important to remember that I think so much of this has been influenced by these stablecoin issuers. And yeah, so there are a few other kind of takeouts for it. There's a good quote here from
+
+[07:47] from the report which I'll read out. So, this is kind of relating to DeFi. Now, obviously, when I mentioned the first draft of Micah, that was very much talking about trying to get rid of DeFi altogether. In this new draft, DeFi isn't really covered at all. Now, this does kind of suggest that there may be revisions in the future, that there may be further reports on this.
+
+[08:15] But there was an interesting quote here on that. So, quote, where crypto asset services as defined in this regulation are provided in a fully decentralized manner without any intermediary, they do not fall within the scope of this regulation. I see. So they're excluding sort of this right now with probably the expectation that at some point they'll provide a little bit more clarity. Yeah, I kind of got the impression.
+
+[08:42] from the tone of the report as much as you can from something that's relatively dry but it did kind of feel like they might be kicking the can down the road on that because I think DeFi is just so mystifying to so many people and especially people who are trying to kind of draft regulations around it so yeah I don't think the EU is done with DeFi in any respect and obviously it
+
+[09:12] It all comes down to the definition of decentralization, I guess. I guess it's not always black and white, right? It's not either it's decentralized or it's not. It's sort of like a scale from sort of one spectrum to the other. So what do you define as DeFi versus what do you not define as DeFi? I think that's going to be very...
+
+[09:35] interesting to see what they come up with. The one thing I thought was interesting, too, is you mentioned there's sort of three baskets, right? You have like Bitcoin and ERC-20s and all that sort of stuff. And then the other two baskets are stables, decentralized stables and centralized stables. It's interesting because, you know, they've sort of lumped in everything that's not stables, right, into one basket this phase, which seems kind of like, I mean, like, I guess my first sort of take on that is that it would seem somewhat optimistic for
+
+[10:04] uh people that are in crypto because it seems like they're not at least at this point they're not it doesn't really seem like they're cracking down super hard on on you know the altcoin market per se yeah absolutely absolutely and i think i mean i guess when you try to when you try to sort of categorize uh cryptos you you kind of fall down a rabbit hole don't you because this you can you can subdivide it into you know infinite numbers of different
+
+[10:34] of different categories. But, yeah, again, I wonder whether that's, I wonder whether lumping all, you know, everything bar stables essentially into the one bracket is, again, sort of a kind of admission cycle. We'll probably have to look at this in a bit more detail further down the road. But, yeah, it's, and again, it's telling, as you say, that everything else is, you know, that they've made this real effort to separate.
+
+[11:02] stable coins from everything else. There were a couple of interesting takeaways regarding these asset reference tokens, these ARTs. One that particularly stood out to me was regarding white papers. So any ART, a white paper, it must always include three disclaimers. So the first one is the ART can go to zero. The ART may not always be transferable.
+
+[11:32] And the ART may not always be liquid as well. So, yeah, I think they're being very careful to get these disclaimers out there. And again, that sort of hints to me that there's unfinished business with those. But yeah, the more I sort of looked through the report and kind of talked about it with the rest of the guys here, it really did seem...
+
+[12:02] that stablecoins were the sort of the elephant in the room, if you like. And what's really telling is that after the first draft, obviously, so we've only just seen the release of a euro stablecoin by Circle. And obviously, as I said, when we did a video about this, that was related to the fact that interest rates in the eurozone were...
+
+[12:30] were negative until recently so there was no incentive for a euro stable coin you know for anyone to issue a euro stable coin because there was no way they could make any money on on the reserve assets um and circle interestingly enough sort of unveiled um the euro you know euro coin just before
+
+[12:54] the ECB hiked rates for the first time, you know, hiked rates into positive territory for the first time. And, you know, make of that what you will. But that was certainly, yeah, that was certainly interesting. And, you know, there's just, there's a lot of references to, you know, stable coins in terms of, you know, in terms of payments, in terms of, yeah, just how they're going to kind of work into the whole.
+
+[13:21] kind of crypto ecosystem there. And again, you get the sense that some people there, some people in drafting these regulations, they recognize the potential. Obviously, they're seeing what's happening with the likes of USDC and how that is kind of subsidizing US government spending to an extent and thinking, well, we need to get a bit of that. Because again, another feature of this bill is very much a sense that they have to...
+
+## [14:00] EU Regulatory Clarity vs FUD
+
+[13:50] protect the euro, which is obviously in a pretty vulnerable position right now. The utility token. So I know you said that there now there's now some regulation now with regards to the white paper of these utility tokens, which basically includes everything. Right. So, I mean, imagine if a lot of these projects that have existed for a while, they're going to have to come forward with some more clear disclaimers, I suppose. Does this also apply? Because, I mean, like, does it.
+
+[14:18] How does it affect Bitcoin and, say, Ethereum? You know, some of these other projects that have been around for a while. Are they sort of subject to the same exact thing or not so much the case? Not so much the case, I think. Obviously, Bitcoin, I think, is very much protected by its decentralization. Yeah, there's not sort of all that much talk regarding proof of stake, obviously, in terms of relevance to Ethereum.
+
+[14:48] One thing I particularly noticed that was very interesting, again, kind of regarding stablecoins as well, but stablecoin issuers are going to be required to disclose any affiliations, any relationships they have with the layer ones that they're issued on. So that, I think, is potentially...
+
+[15:14] potentially very very interesting and i think you know obviously i think ethereum is is is the one that springs to mind there because that's where you know so the majority of stablecoin uh of stablecoin traffic is right now and this and it's probably likely to stay for for the foreseeable future so yeah that that was that was an interesting thing to uh to to spot sort of hidden away in the in the text with the stable coins
+
+[15:39] i mean this is something i mean i know you're probably more aware of this than even i am because i mean you you talk about this stuff all the time on your channel but with the stable coins you know we've been dealing with stable coin fud for years you know and it always seems like it it shows up in a lot of times it shows up at the end of bull markets right and it certainly gets pronounced in bear markets
+
+[16:01] I mean, do you see this? Do you see what the, you know, what the EU is doing? Do you see this regulatory framework, the MICA bill that has been put forth? Do you see this as sort of getting us past some of that, that we, some of these recurring themes that show up like every, every single year, you know, such and such crypto or such and such stable coin is not backed or there's going to be a run on the bank.
+
+[16:26] Do you think that this will help distill some of the fears that crypto investors have had? I think so, yeah. I think so, mainly because there is an acceptance now, certainly in Europe. And I get the sense of this slightly in the US as well, which we can talk about in a minute. But certainly that, yeah, there's an acceptance that stablecoins are here to stay. And there's an acceptance as well, obviously going back to the fact that they have to, you know, if they're properly regulated,
+
+[16:57] centralized, then they have a role to play in backing up government debt, in accumulating government debt and therefore subsidizing spending. And it's particularly interesting in the context of the EU, because obviously the reason why interest rates in the Eurozone have been negative for so long is because of more fragile economies like Italy and Spain, for instance.
+
+[17:25] which just are so indebted that they just wouldn't be able to cope with a rise in rates. And I think there's an acceptance now that, you know, if a euro stablecoin is allowed to grow and thrive, then the company or companies issuing euro stablecoins will have to buy, you know, will have to buy debt. And that money can then be sort of allocated wherever in the eurozone it's felt it's needed to go.
+
+[17:52] I think there's a definite sense that, yeah, this is something that can be harnessed, that does have a role to play. It kind of seems like Europe recognizes the potential of crypto and they don't want to get left behind to some degree. This is a huge change from some of the fears that we were worried about not that long ago. It seems like they've sort of flip-flopped to some degree.
+
+[18:21] What is your take on that? I mean, do you think that, is it just all, is it just, you know, lobbying? Is it, is it they recognize that the path they were going down probably would have been a mistake? Sort of maybe akin to if you had done something like ban the internet, right? Like in the 90s or something, like how bad that would have been if something like that had have occurred. And you can even relate it to say like China.
+
+[18:47] banning Bitcoin mining. Like it doesn't really seem like it's that great of a step for them to make, but they did it anyway. So any insight? And like, what does your gut tell you? Or what do you think about their huge pivot to some degree? Yeah, I think, I mean, I think it's a bit of both, really. I mean, lobbying certainly seems to have played a big part here.
+
+[19:12] And again, I know I keep kind of circling back to circle, but their kind of prints are kind of all over this, especially obviously with the euro stablecoin itself. But yeah, I think there is a sense that they are kind of waking up. And what is surprising is that one of the most often repeated complaints about the EU is it just moves so slowly.
+
+[19:42] I mean, as you can imagine, it's a huge body. It represents so many different members' interests, different languages and cultures all trying to be governed together. So I must say that I'm surprised in that sense that it seems to have moved relatively quickly on this. But yeah, there's a definite sense that it's like we need to embrace this technology. And I think as well, there's...
+
+[20:10] There's so much, you know, I think there's a real awareness that regulatory progress seems to have stalled in the US. So you've kind of got the US on the one hand. You've got the likes of China on the other, which have just flat out shut it down. And, you know, I think there's a real sense that China has missed out there. And then, of course, you've got these other kind of more nimble.
+
+[20:39] entities like Singapore, like Dubai, like Zurich, Switzerland in general, who are making much quicker moves in order to attract the industry. And I think there is a genuine sense that Europe can't get left behind, especially as there is an enormous amount of talent there. There's not only a lot of crypto companies there, but it seems to be there's a lot of...
+
+[21:07] There's a lot of developer talent. There's a lot of entrepreneurial talent in Europe that is desperate to embrace crypto and has already contributed a lot to the space. And it's a question of do you want to retain that industry or do you want to see the brain drain to the UAE, to Singapore or to the States if they get their house in order?
+
+## [21:35] US Regulations in Crypto
+
+[21:35] Well, I mean, I think that's actually a great segue to talking about regulation in the United States. And I mean, and this is something I've thought about before, too, is like if the United States doesn't get their act together and figure out exactly what the regulations are going to be, there could be a brain drain, right? Like there is going to likely be a lot of entrepreneurs who just say, you know what, we're not going to sit around and wait for the United States to tell us.
+
+[22:02] you know, what we can and cannot do in the cryptoverse. Like, you know, whether it's a security, whether it's not, whether there's certain regulations we have to follow, whether there's not, these people are going to probably start just moving other places and going somewhere where it's a little bit more crypto friendly. I mean, I know we just talked a lot about Europe and kind of regulations going on there, but what are your takes on the United States and arguably...
+
+[22:28] Very slow progress that hasn't really, we haven't really seen a whole lot go on this year. I mean, we did get some type of framework come out recently, but it doesn't really seem like it was that different from things we had already heard. Do you have any key insights based on regulation you see in the United States? I mean, I think the first thing that kind of springs to mind and is most concerning from that.
+
+[22:54] from that point of view is the SEC stance and this kind of regulation by enforcement, which, as you say, I think is only going to drive a brain drain because people aren't going to. And I think we're already seeing it to an extent because we've seen quite a few CEOs step down. I mean, Jesse Powell is a good example, but there are others kind of stepping down from prominent positions with crypto companies in the United States.
+
+[23:23] And I think a big part of that is they're kind of looking ahead to the next couple of years and saying to themselves, right, I mean, do I want to spend the next couple of years talking to regulators, having to go and explain myself in front of, you know, in front of this or that Senate subcommittee or whatever it is, and try and convince these people, you know, that is just, that's too difficult. You know, that is going to be a really long, drawn-out process. And I think, so I think...
+
+[23:50] In a way, you could argue that the brain drain has perhaps started. And it just doesn't help that the SEC is pursuing these kind of cases. And it's also the fact that there seems to be some confusion over who exactly, over which body should be enforcing these regulations or certainly trying to regulate the space. I mean, the SEC...
+
+[24:19] seems to be very keen to do that. But obviously, there's the CFTC as well. And a lot of people kind of leaning in towards them taking more of a driving seat in that respect. So, yeah, I think it's only going to drive people away. Yeah, I mean, I don't know if you're like...
+
+[24:45] There was some bill a while ago where for a very brief period of time, it looked pretty up in the air for proof of stake mechanisms. And I mean, I even run validators. And I was wondering, I'm like, you know, is this going to immediately affect these validators that I run that, of course, would also then go and affect some of these networks, right? If a lot of people all of a sudden have to shut their validators down because of some regulatory risk.
+
+[25:14] I think that, I mean, it seems to me that both in Europe and the United States that a lot of these regulatory risks are what is keeping a lot of large players out of crypto. Right. Like, I feel like crypto, we're in like a pond and there's like we're just not connected to the ocean where there's so much, you know, like there's so much more bigger. There's bigger fish. Right. There's always a bigger fish. Do you think that.
+
+[25:43] that's what's keeping? Like, do you think that we're sort of trying to get through that in this bear market? I mean, obviously, this has been a pretty brutal bear market, not even just for crypto, right? I mean, for equities and basically everything. Across the board. Yeah, yeah, yeah. I mean, do you kind of see these regulatory risks? Like, these things are sort of going to, until they, right, until they get really fully resolved, a lot of large players would likely still be somewhat skeptical.
+
+## [26:00] US Regulatory Clarity vs FUD
+
+[26:13] to come into the space, right? Absolutely. Absolutely. And I mean, the tornado cash sanctions themselves were, I mean, that was a scary time for the industry because there were all these legitimate questions. It's like, okay, well, if I've received a transaction from a wallet that's interacted with tornado cash, am I violating sanctions? You know, it was a valid question.
+
+[26:37] um you know it's it's it's a huge deal for yeah for larger players for larger corporations because i mean who wants no one is going to is like is no one is going to risk crossing crossing that line no one is going to violate sanctions and get what is it 30 years in jail or a 10 million dollar fine you know that's just not going to happen and so that's it you know the threat of that alone i think is enough to is enough to drive
+
+[27:06] drive people away or keep them on the sidelines. And I think there really is this sense. I don't know if you get this as well, Ben, but I think there really is a sense of everyone's just kind of waiting and seeing. And I think we saw that after the merge. I think that was a big deal, a big part of why the merge sort of didn't perhaps pump the markets as many people were expecting, because I think all these institutional investors that we were perhaps expecting would come in, sat there and go, OK.
+
+[27:33] Proof of state. It's environmentally friendly. It's ESG compliant. That's great. But until I know that I'm not going to have my operations shut down or my holdings confiscated or I'm going to violate sanctions, we're not getting stuck into this. We're not going to invest until there is that clarity. And it seems reasonable. I mean, even me, it seems reasonable.
+
+[27:57] Like, I want clarity on the market. I mean, the idea of, say, you know, what was originally in some of these prior bills of having to say, like, KYC, the delegators that staked here. I mean, it's just absurd. Like, yeah, I mean, it I would also I think one thing that would be useful is I would be the people that make the bills surrounding some of this stuff. If they had a better understanding of what it is or actually trying to regulate, I do think that would actually, you know, I would go a long way.
+
+[28:26] I think a lot of times people should probably be a little bit more open to admitting, like, I'm not an expert at this. And therefore, you know, maybe I shouldn't be the one coming up with all these crazy regulations. What are some key things you're looking towards with, say, upcoming U.S. regulations? Like, are there any major things you're watching for? Like, I don't know, maybe we could be optimistic and say that.
+
+[28:51] or the EU is sort of showing the US the path? Or what are you looking for? I think certainly, yeah. I think if once MICA is in place in the EU and proves its worth and attracts that sort of investment, which I think it will, then I think the US will definitely take a lead from that because I think that's one of America's great strengths is that, you know.
+
+## [29:17] Midterm Crypto Politics
+
+[29:20] you guys don't allow yourselves to get left behind for very long right so i think there'll be that i mean really i think that for me the really interesting thing that i'm i'm waiting for regarding us regulations and i'd love to i'd love to get your take on this because obviously you're you're there and you can read the mood on the ground i guess but is uh the midterms next month because i think
+
+[29:44] This is an opportunity, and I've said this in a few videos I've done, this is an opportunity to get some of these pro-crypto politicians, some of these people who understand it. The likes of Cynthia Lummis, obviously, she's already there and batting for our side. But there are people who are taking steps to understand, to figure out what this industry is about. And the midterms is the chance for a lot of them to...
+
+[30:14] to get into positions of authority and influence. But obviously, you know, there's also this risk of a kind of regulatory impasse, I guess. I mean, I get the sense that the Republicans are very much kind of expected to make gains in November. So will that, I mean, that will presumably kind of jam up any meaningful legislation? Yeah.
+
+[30:42] yeah i have a few thoughts about that i mean i first of all we do know that you know at the midterms the the sort of the party that's not in power you know they're usually able to reclaim some seats uh even more so i think when you're talking about you know
+
+[31:00] a slowing economy right like a recession that kind of stuff because people just you know people aren't always happy uh when when that sort of stuff happens and this is not i mean this is not party specific it's it's no matter which party is in office if we're in a recession it tends to swing back the other way um uh there's actually a lot of a lot of different points that i i know that you could look towards as to what could lead to more seats for the other player but yeah i do think i will say this i don't think that history will look kindly upon those that
+
+[31:30] are completely anti-crypto okay so the politicians that come out and and are very anti-crypto i i don't see how that is going to act in their favor over the next several years look what happened in 2021 right like it seemed like almost everyone was so interested in crypto or at least it felt that way right like i i saw all all sorts of famous people promoting um all sorts of cryptocurrencies and and it seemed like they were
+
+[31:59] really getting interested in the crypto space. And then it's funny because I walk around my neighborhood and no one seems to care about crypto. So to some degree, I feel like I was living in a bubble. No pun intended, right? I feel like I was living in a bubble to think that everyone was interested. So I do think that history will not be that kind in terms of votes for that person, for those that are going to remain anti-crypto.
+
+[32:28] I see this as a really big innovation, and I think it's freeing to some degree because we're all sitting here in the United States and all around the world, really, and we're watching inflation just destroy us. I mean, it's a tough year, and throughout this entire year, I've sort of...
+
+[32:48] marched on with the mantra that cash is king, right? I mean, I guess the US dollar has been king, not necessarily any type of cash, right? I'm just an ignorant American not thinking about other fiat currencies. But crypto at least offers something different, you know? It offers something different. And I mean, Bitcoin was built out of the financial crisis of 08 and 09, okay? It was built out of that. And I understand that it's been hammered recently. But this is how sentiment always is in bear markets, right?
+
+[33:19] And eventually we'll go back to a bull market. And I think people are going to remember the politicians that were kind of against crypto. And to say, you know, you were against this innovative technology.
+
+[33:30] I really don't think that crypto should even be party specific. I mean, there's no reason it should be. There's reasons for, I think, both parties, or at least in the United States and all over the world to embrace it. I think it's just a very innovative time in money in general. And we've seen that. I mean, we saw that in 2019, 2020. A lot of people are just sort of experimenting with money. It's not something that we've...
+
+[33:55] had many opportunities to experiment with before. I'm not saying it's never been experimented with, but it's just there's been a lot of experimentation with money recently and trying to figure out what works, what doesn't work, you know, proof of stake, proof of work. There's all sorts of consensus mechanisms that we could talk about. But yeah, I mean, I think to get back to your question more so of, you know, my thoughts coming up with the midterms.
+
+[34:22] I think it would be a great opportunity for, you know, for certain politicians to come out as pro-crypto. And that will be remembered, I think, in the future that, you know, they could see the potential of crypto even when, you know, we were in the bear market in crypto winter. Will that be the case? Will all politicians come out and be pro-crypto?
+
+[34:48] No, unfortunately not. Right. And I think these are the risks that we're going to run over the next. Look, there's always a narrative. You know, there's always a narrative every bear market and every every winter that we're navigating. But that's sort of the narrative that we have right now. But hopefully we'll get past this over over the next year and we can go into the next Bitcoin halving, which is kind of conveniently placed.
+
+[35:13] in 2024 you know hopefully have enough time uh to get through some of this macro stuff um and and go into another into another bull market i mean do you kind of share some of that sentiment or anything you disagree with or what do you think i 100 share that sentiment yeah and and what's been really encouraging i think looking at what has been happening with with regulation in the united states is that crypto doesn't seem to be
+
+[35:42] one it seems to be fairly bipartisan and there are there seem to be people on both sides of the aisle it seems to be in a lot of cases a fairly uh rare area of consensus um for you know for a lot of politicians which i think is great because it can be it can be so many things can't it you can you can embrace it from a tech perspective which might be
+
+[36:05] might be seen as a kind of more liberal perspective, if you like, although that's a bit of a generalization, or you can embrace it from a kind of more libertarian, freedom-loving perspective, which I guess is kind of more associated with people on the right. It can be kind of, it is so many things. I think that's something that a lot of these anti-crypto politicians are kind of grappling with. It comes back to this idea of misunderstanding.
+
+[36:35] It comes back to not really being able to appreciate what this technology is. And I guess with a technology as revolutionary as crypto, and we always use the example of the Internet, that's the most kind of salient example, isn't it? It's such a revolutionary technology. It's going to change things so profoundly that you can perhaps forgive a lot of people for not being able to quite get a handle on it.
+
+[37:05] the potential is just, you can't see that far. There's so much still to come. And I think as well, yeah, I think you're absolutely right in that history will remember those who were anti-crypto. And I think it will be similar to those people who sort of proclaimed the death of the internet very early on. I think as well, the kind of whole ESG narrative, I think that will...
+
+[37:33] that will really come back into a lot of focus retrospectively, I think. And, you know, I don't disagree with a lot of environmental policies. You know, I'm not in any way in favour of pumping more carbon into the atmosphere or anything like that. But I think ESG has been a really insidious force. And I think it has got its claws in to a lot of politicians, both in the States.
+
+[38:02] uh elsewhere you know in europe in the uk or all over the world and i think i think people will remember that that was you know that was a driving force and behind a lot of people's kind of anti-crypto stance and we see it all the time that it's the same kind of tired old argument so you know bitcoin is bitcoin is bad for the environment proof of work uses the same amount of electricity as you know name name name whichever country you want
+
+[38:31] So, yeah, I think I think it'll definitely be it'll definitely be remembered in terms of this kind of ESG sort of fraud that we've been, you know, been suckered into. Well, I think, too, like I'm with you. I mean, I think like we want to we want to preserve our planet as best as we can. You know, even even Elon Musk, who.
+
+[38:54] Obviously, he's the owner of Tesla. I remember he even put out a tweet where he's like, even as this person who promotes electric vehicles, we still are not at the point where we can just go fully 100% into that realm. There are still reasons why we have to rely on other energy sources. But yeah, a lot of these sort of narratives are recycled time and time again. I mean, I've seen the proof of work. Bitcoin.
+
+[39:24] you know country example given out probably since like 2016 2017 and you're right like it seems to be uh you know just change the country and um you can make the make the comparison but one of the things i want to talk about we talked about this a little bit already um and i sort of brought it up a little bit with uh with cash right and inflation and the us dollar and that sort of stuff but
+
+## [39:53] Crisis in the UK
+
+[39:52] Some big stuff recently went down in the UK. And the world, probably putting it somewhat lightly, right? And the world saw what was happening. And we saw the pound fall to almost parity with the US dollar. It didn't quite make it there. Obviously, the euro already broke parity with the US dollar. So, I mean, this still shows really risk-off time right now in markets that everything is going down.
+
+[40:18] The dollar is essentially the only thing that's been going up in any sustainable way. I mean, maybe there are some like energy funds. I mean, maybe there's some energy stuff that's gone up and health care arguably is sort of recession proof. But what are your thoughts? I mean, like, what are your thoughts on exactly what went over what went down over in the UK? And maybe you could share, you know, talk about a little bit about what happened for people who might not be aware and just your take on it. Sure. Yeah, it's.
+
+[40:48] it's a really it's a fascinating situation in the uk so i mean this kind of all stems from i guess kind of three months ago boris johnson who was then you know then prime minister he was kind of forced out um because i mean because for so many things i think that the particular one was that he'd hosted uh parties in downing street whilst the rest of the country was locked down so he was kind of he was kind of booted out and um we then had this
+
+[41:17] very long and extremely boring process of picking a new leader and it came down to two and interestingly you know there's a kind of crypto angle here as well because one candidate was rishi sunak who who was um until very recently the chancellor of the exchequer so the finance minister um and he has you know he has made kind of pro crypto comments in the past he clearly understands the technology he has a sort of
+
+[41:44] if you like, kind of tech bro background to an extent. So it was him and then Liz Truss who ended up kind of winning the race, who has sort of said the word blockchain a few times, because I think she's been told to say that. That goes down well with certain sections of the electorate. Anyhow, so she was elected basically by a party membership, which is an absolute fraction of a percentage of...
+
+[42:12] country. So she was basically elected by less than 100,000 people. This is for a nation of 60 odd million. And obviously this small group of people are in no way representative of the country as a whole. But anyhow, so this is a very ideological
+
+[42:34] Conservative Party now. They're very far to the right. They're very much focused on free markets and growth, which is, on the face of it, a good thing. But anyhow, so she was elected a few weeks ago. There was then this kind of, obviously, the Queen sadly died, so nothing kind of happened for about a fortnight.
+
+[42:55] things started up again and they put out this budget, this kind of mini budget to address the cost of living crisis, to address everything that's been caused by rising energy costs and just inflation in general, which is running almost 10% now.
+
+[43:13] This mini budget was, as expected, it promised help for people with their energy bills because people were facing bills that they just couldn't pay. So there's been a price cap put on that, which obviously means borrowing a lot of money from somewhere, which is not great in an environment where the Bank of England is trying to hike rates. It's trying to sell government bonds rather than buy them.
+
+[43:42] And there was also the kind of headline it was not only was there this big energy subsidy, but there was also this tax cut, which was shown to benefit the rich sort of much more than anyone else. And this is a time when there are food banks across the UK, people are wondering whether they're going to be able to keep their house or eat over the winter. It really is. It's a grim situation over there at the moment.
+
+[44:10] Yeah, so the markets kind of reacted as you might expect. And the extraordinary thing, I think the most extraordinary thing perhaps was this rebuke that the IMF gave. You know, the IMF rebuking the British government and saying, look, you know, you can't borrow all this money in this sort of environment. You know, you're trying to, inflation is running hot. You need to get that under control.
+
+[44:33] And of course, the real effects were felt on bond yield. So bond yield, UK government, the price of UK bonds absolutely tanked. The yield went right up. And there was absolute panic in the bond markets. This kind of spilled over into the pension sector as well, which is a trillion plus pound industry. And so the result was the Bank of England was kind of...
+
+[45:01] forced to step in and completely reverse course so it's now announced i think it's a 60 or 65 billion uh basic injection of money it turned on the money printers once more um and there is almost certainly going to be an enormous an enormous rate hike probably next month i think but that may that may in fact be brought forward and i guess sort of shortly before we we started chatting um
+
+[45:27] There was an interesting development on that. Basically, the new chancellor has kind of rode back, done a U-turn or as you guys call flip-flop on it and now reversed this tax cut. But that only accounts for sort of £2 billion of this borrower. So, yeah, we're in this, the UK is in this extraordinary situation now where it's kind of...
+
+[45:53] borrowing more to fund growth. And this is a time when borrowing is the absolute last thing that it should be doing. And I guess the real kind of worrying thing, the problems in the pension sector and the gilt market seem to have stabilised. But now we're looking at climbing interest rates, and this is going to really affect people on mortgages. And I think I read in the Financial Times today or yesterday that
+
+[46:21] Next year alone, I think 1.8 million UK households are due to come off their fixed rate mortgages, which were fixed very, very low. And so people's mortgage payments are going to more than double in a lot of cases. And this is a time when energy bills, even though they're being capped, even though they're being subsidised, they're still too much for a lot of people to pay.
+
+[46:49] Quite what happens from here is anyone's guess, but it really doesn't look good. I don't know if that's kind of filtered across to you guys over there. I think some of this seems so very counterintuitive. High inflation, you wouldn't expect these major essential banks, you wouldn't expect something like this where they're going back to QE.
+
+[47:18] It also sounds like they had to, right? Like, well, had to, I guess, is somewhat subjective. I mean, you don't have to do anything, right? I mean, you can let certain things happen. But to a large extent, it felt like they had to do it. And it just seems like you're hiking rates on one hand, trying to get rid of inflation. And then on the other hand, you're going forward with more QE.
+
+[47:44] And so the thing you're fighting over here, you're sort of fueling over here. You know, and it seems very counterintuitive. I think probably the most obvious way that it probably filtered back to the United States is people then just sort of speculating that the Fed is going to do the same thing. You know, like they're going to start a period of QE. I don't really think that's the case. I mean, I don't think the Fed is about to go forward with any types of QE.
+
+[48:10] But they will. I mean, eventually they will. Right. I mean, eventually, at some point, they will have to they'll have to pivot. I just think I think a lot of people were surprised that the crack really started to break down as quickly as it did in the UK.
+
+[48:30] What are your what are your thoughts now? I mean, do you think it's have things sort of settled down over there or is it just a storm coming with all these? As you said, I mean, a lot of people are on fixed fixed rate mortgages. What happens when when they when their mortgage payment doubles or something? Yeah, it's yeah, it's such a it's a difficult thing to to imagine. But I mean, there are there are sort of a lot of.
+
+[49:01] There's a lot of rumblings in the UK at the moment. I mean, people are, there's already a kind of campaign for people not to pay their energy bills in protest, which seems to be gathering a lot of momentum. There were a lot of protests in the UK over the weekend just gone. And this is already on the back. I mean, various, I'm over in Dubai at the moment, and I was last back in the UK about a month ago.
+
+[49:27] And I remember sort of just before I left, everyone just seemed to be going on strike. You couldn't get on a, you know, you couldn't get on a tube half the time in London. The trains keep going on strike because, again, cost of living. You know, these people, these people working mostly in public services are just not getting pay rises anywhere in line with inflation and struggling to make ends meet.
+
+[49:52] I mean, a lot of people kind of talk about a return to the 1970s. I don't know if you've heard the phrase winter of disintent, but that crops up a lot. Strikes, nothing working, no money around, high inflation, high prices. And it really seems to be kind of going that way. And what's interesting as well is that...
+
+[50:19] the conservative party here in britain has always kind of traded on its reputation for sort of financial competence it's like it's it's quite sort of fashionable to to not like the conservatives they're often seen as a kind of nasty party if you like but people have been willing to kind of hold their nose and vote for them because they were always seen as as being very very good on the economy and now that that has been
+
+[50:46] completely shattered. I mean, we're still, I think, about two years away from the general election, assuming one doesn't get called earlier. So it's a bit early to start talking about a change of government in the UK. But it's very, very difficult to see how that isn't going to play out in the longer term. And yeah, I think that will be the Labour Party, which is most likely to benefit from this situation.
+
+[51:14] has got very different ideas about how the country should be and how the economy should be run. So I think we're going to see a lot of changes in Britain. But unfortunately, I think a lot of it's going to be very, very painful, especially over the winter. Yeah, well, I mean, too, if people are not paying their energy bills, I mean, wouldn't just the response that their electricity gets cut off?
+
+[51:39] I think the thinking behind it is that there's a petition going that everyone will stop paying their bills when a million people commit to doing so. And I think they're getting sort of closer to that number all the time. So it would then be, I guess, a game of chicken to see would the power companies cut off a million people from their electricity in the depths of winter, you know, elderly people.
+
+[52:08] young families, et cetera. Don't really want to think about that possibility. Yeah, it's real brinksmanship. So we'll see. But yeah, it really kind of throws into focus, I think, you know, you were talking earlier, Ben, about the dollar strength and, you know, how obviously, you know, the Fed is raising interest rates probably more aggressively than any other central bank. And I think America has really led the way on that. And I think part of the reason why we
+
+## [52:28] The FED vs Inflation
+
+[52:38] well, why we're seeing this crisis with the pound and the euro is because the European Central Bank and the Bank of England have been slow off the mark in that respect. And I mean, what's the sense over there? Is the sense that these kind of aggressive rate hikes, are they generally kind of being accepted as a necessary evil? Are people kind of pushing back against them? It depends on who you talk to, I guess. I mean, there's obviously the sort of like the debt to GDP argument that
+
+[53:08] They can't go up to high interest rates without severely breaking something. I've been in the camp, honestly. I mean, my position has just been, and I've said this for the entire year, that I want to see them remain hawkish.
+
+[53:26] uh for a while because i i see that as the only real way for us to get back to a sustained period of economic growth is to have sort of the contraction phase that we're having right now and the reason i say that is if you go look at the 40s and you go look at the 70s right very different times in terms of what we were going through but the things that are similar are that inflation was running rampant right i mean obviously in the 40s
+
+[53:51] we had a world war. And I mean, a lot of money printing happens, of course, occurs when you have a world war. With what happened in 2020, and the crisis that ensued, there was also a lot of money printing. Now, if you didn't see if you didn't know what caused it, you might assume it was caused by a major war, right? I mean, and some people might argue that it has been a war. But I view it as this, you know, if you look at the 40s, and you look at the 70s, you could say that, look,
+
+[54:20] The stock market, the economy as a whole didn't really go anywhere while inflation remained high. Look at the late, if you look at like, say, like the late 60s to the mid 80s, the stock market was mostly just sideways for like 16 years. I mean, think about 16 years.
+
+[54:39] That is a long time. And so for me, and the reason I think they went sideways is because inflation became entrenched. And if you've watched any of the FOMC meetings or whatever where Powell speaks, he often alludes to say, we don't want inflation to become entrenched because he knows what happens, right? He knows what would happen if it does is you could just have, you could have stagflation, right? You could have just a very stagnant economy where we're not really moving in any one,
+
+[55:09] direction. We're just sort of going sideways for a very long period of time. And really, if you adjust it for inflation, you would argue that the stock market would have just been going down during that period, not even going sideways if it were actually inflation adjusted. So I'm actually in the camp that it makes sense. I'm very accepting of it.
+
+[55:29] Because I think it's the way to get inflation down as quickly as possible, or one of the ways to get it down. Obviously, the Fed has control over demand. I mean, they can go through and try to create demand destruction. They don't have any effects on the supply side, though. I mean, if there's supply chain issues, they can't necessarily fix that. So I'm actually in the camp that it does make sense to raise interest rates.
+
+[55:55] to you know to the levels i mean i i probably gonna have some terminal rate over four percent maybe even as high as five percent i don't know exactly where they're gonna stop but i'm in the camp that it does make sense because i would prefer like i would personally prefer for them to just squash inflation as quickly as possible and for us to get this phase over with especially as we're also going through like crypto regulation and all this other stuff right like let's just get this phase over with
+
+[56:22] And then we can hopefully go through another period of economic expansion after the bear market is over. If on the other hand, the Fed pivots and does something like the Bank of England, where I mean, I'm not, I do understand like why the Bank of England did it. You know, I'm not trying to say that it's easy. It's easy to sit over here and criticize things from my, you know, from my desk when, you know, I'm not making the decision on it.
+
+[56:48] I just I hope that that the Federal Reserve can remain resolute long enough in their fight against inflation to actually bring it back down. And we don't flip flop between QE and QT and back and forth because that's arguably what happened in the 80s and the 70s. And it took until Volcker came in and sort of manufactured two short but sweet recessions that finally brought inflation back down. So, yeah, I mean.
+
+[57:13] But look, I mean, that's my opinion. If you go look at some other opinions, like there is some, I think some, you know, well-known professor recently that kind of went on a rant about Powell and just the Fed in general and saying, you know, it doesn't make sense, right? Like the time to do this was last year when the market was still strong, not to do it when the market is still weak. Because if you go back and look, the Fed usually raises rates in a strong economy, right? Like when markets are going up.
+
+[57:43] And they usually raise them too far. And then it sends us into a bear market or recession. And then they have to pivot. This time, they're raising rates. And the economy is going down to some degree. The stock market is going down. So it's a very precarious situation indeed. But that's more or less my take. Obviously, some people think they're doing too much. Some people think they're doing too little. I'm kind of in the camp of, I think, what they're doing.
+
+[58:12] probably makes sense um but certainly they won't be able to carry it on forever i think the biggest risk is what happens you know my main concern is is what happens when unemployment finally starts to go up and it really does get felt by a lot more people and and if inflation is still high what do they you know what do they do then i mean do they do they just say all right we're gonna have higher inflation or do they um do they not so i don't know that's kind of my take yeah i mean it seems from from
+
+[58:42] What we've seen of it over here, it seems like Jerome has kind of dug in on that respect and is prepared to let the economy crash in order to tame inflation. I mean, do you get the sense there that the Fed has managed to kind of claw back any credibility? Because, I mean, it's kind of been struggling ever since they came out and said inflation was transitory.
+
+[59:11] No one seems to have taken them perhaps as seriously as they'd like to be taken. Do you think there's any sense of that credibility returning? I think maybe. I mean, it always takes a long period of time for it to return, right? So like when you make such a big policy, make a mistake to assume, say, inflation is transitory and to not really raise the interest rates when they should have.
+
+[59:39] I mean, it takes a big, I would say it takes a lot of time to really regain that trust. And I mean, I think a lot of people just haven't trusted the Fed in so long, because if you look at the last 10 years, every time they say they're going to do something, like anytime they say they're going to go through with QT or whatever it is, they end up pivoting really quickly once the economy starts to show like any sign of weakness. So usually people call the Fed's bluff. And I think this time,
+
+[1:00:09] They thought they were calling the Fed's bluff again because that's historically what they've done and it worked out really well. But I think the thing that is different today than it has been over the last 10 years is that inflation is high. And so that has kept the Fed doing what they say they're going to do. I would say that, you know, from my perspective, perhaps credibility could be...
+
+[1:00:31] restored to some degree if they can actually remain resolute long enough to get inflation back down. But who knows? I mean, what happens if a major institution in the United States looks like it's going to go belly up? Will the Fed intervene like the Bank of England did? Because if they intervene and we go through another cycle of bailouts like we've done in the past, then...
+
+[1:00:56] where's the credibility, right? Like, I mean, do what you say you're going to do and don't bail people out who just were, I mean, it's sort of, they weren't planning for it, right? I mean, we actually know there's all sorts of zombie companies that exist that only operate during periods of cheap liquidity. But, and those die off, right? They don't really seem to care about those companies dying off. But, you know, when it's something big, they can often intervene.
+
+[1:01:25] I think a lot of their credibility will be tied to, you know, what they do over the next year. And are they able to get inflation back down or do they flip flop?
+
+[1:01:35] I know we go back and forth on the terminology used over there and over here. At one point you mentioned Fortnite and I kind of chuckled. I'm like, huh, that's 14 days, right? That's not something we use over here. I had a physics professor once who said that he told us we could use any unit we wanted to in our answer. And he said that his favorite was someone who gave units of furlongs per Fortnite.
+
+[1:02:04] some of the homework problems but uh yeah I mean I their credibility I think is at least in the short term I think a lot of people don't really trust them because of what happened last year and and they're still trying to figure out like
+
+[1:02:17] are they really going to go through with this are they and they've been doing it so far okay and markets are already saying look if you go to if you go to uh look to see what the markets are calling for they're still saying they're going to raise by 75 basis points in early november which would get the fed funds rate up to four percent and and potentially up to four and a half uh to five percent by sometime in 2023 maybe by mid 2023 so um i'm interested to see to see what they do yeah
+
+[1:02:45] And I think it'll be a really interesting moment as well when inflation does start to noticeably go down. And will the Fed hold the course then? Because you can imagine that the cries to ease off will be really loud by that point. But of course, you mentioned the 70s. And I think that was a big problem, wasn't it? That they thought they'd got inflation under control. So they eased off and then suddenly inflation...
+
+[1:03:14] came right back. So I guess that moment will be really pivotal to see inflation is going down. Is the Fed going to stay the course or are they going to flip-flop U-turn with whichever terminology?
+
+[1:03:29] And they've said before, like they don't just need to see it going down, but they need to see it going down in a way that it's actually going to that 2% milestone. You know, like it can't just remain somewhat sticky. But look, it's been a, we could, you know, we've talked a lot of, so we've talked about regulations in Europe. We've talked about regulations in the United States. We've talked about...
+
+[1:03:50] the sort of the crisis over in the UK with the Bank of England stepping in and saying, all right, you know, we will, we will come to the rescue at really, they probably only had not a few hours to spare. Maybe end on a positive note. So there have been some upgrades recently to, to some of the, you know, to some of the.
+
+[1:04:10] layer ones and i mean cardano recently had an upgrade i i believe al grand as well i wanted to get your thoughts on that i know you cover this a lot on your channel by the way guys i mean if you're watching if you're watching me and you're not subscribed to guy here from coin bureau make sure you go do it because uh they really do cover a lot of stuff that we don't um so by by viewing that channel i mean you're gonna get a lot more information on
+
+[1:04:34] a lot of the fundamentals that are actually going on in the space and not just me talking about how it affects price or how it doesn't affect price. But yeah, I do think this is a great channel for you guys to subscribe to. So make sure you go subscribe if you're not subscribed. But yeah, Guy, I wanted to sort of wrap up here so we can kind of talk more about a positive note before we sign off. What are your kind of thoughts recently on these upgrades? What do you see for Cardano and Algorand?
+
+## [1:04:49] Cardano
+
+[1:04:58] I think it's a really exciting lookout for both of them. I mean, Cardano really kind of struggled in the aftermath of Alonso last year. I mean, that was such a disappointment. And I think it was a tough one for the community to swallow. So I think the stakes for Vassal were really, really high. And I think that was noticeable by the fact that we saw, I think, Charles in particular.
+
+[1:05:25] kind of really key but other developers as well kind of i think really trying to play down the importance of basal and i think for me that sort of said yeah this this means it really is important um and the fact that it went successfully and the fact that cardano is now noticeably faster i mean i went on and had a play play around on uh sunday swap and meld and the difference really was really was noticeable so
+
+[1:05:53] I mean, I think that's great news going forward. Obviously, it hasn't really had any kind of effect on the price because this is a bear market and that's just what happens, unfortunately. But I kind of think as well that's not something to get too downhearted about. I think this is real building for the future. And of course...
+
+[1:06:13] There are upgrades ahead. I mean, I think, is it Hydra that's next, which is going to really improve scalability even more? Right, yeah. I mean, there's a lot of upgrades that are coming. But I mean, this is why I like Cardano is because they sort of just, even in the bear market, they keep building, right? I mean, everything else is just a bunch of noise. And yeah, so there should be a lot more upgrades coming. One of the things that I thought was interesting with this hard fork, or with the most recent one,
+
+[1:06:43] is that the price didn't immediately dump after. And that's actually something we've seen after a lot of upgrades with Cardano over the last year. It's sort of that idiosyncratic risk of what's going to happen right after it is a buy the rumor, sell the news. This time it didn't. So arguably, Cardano is sort of settling in to more so whatever the market risk is, rather than its own individual risk. But I do like that it went through swimmingly. And it's sort of like the merge with Ethereum.
+
+[1:07:12] It's great because such major updates could easily come with all sorts of bugs. And to see these upgrades come through and be successful, I think, is a really positive thing. And it sort of lays the groundwork for ultimately building out into having more utility and not just sort of chasing trends during a bull market. Yeah. And I think as well, again, kind of long-term trend-wise, I think investors...
+
+[1:07:39] particularly, I guess, institutional investors, which is obviously where Cardano is lacking in that respect. But, I mean, I think any investor will look at the likes of Ethereum and Cardano in the aftermath, you know, when interest in crypto returns, if you like, and go, well, these guys were able to execute these big upgrades and they went flawlessly. And I think that is testament to...
+
+[1:08:06] to the caliber of people working on those projects. And that, I think, will be a big part of people's due diligence in the future. So, yeah, although price hasn't done anything, I think it's really, really positive for Cardano especially. Yeah, I mean, arguably, yeah, ADA USD doesn't look that great, but nothing against the US dollar looks great this year. ADA Bitcoin has actually held up better than I thought it would up until this point, like its Bitcoin valuation is still doing.
+
+[1:08:35] relatively okay, which I guess is some positive news. But with regards to sort of the Cardano in general, one of the things that I think people should be aware, I mean, like, it's been around for a while now, and it's still hanging around in the top coins. But not a lot of coins can say that, honestly. I mean, not a lot can say that. And I do think that will start to draw the attention of some larger investors. I mean, you're right.
+
+## [1:09:14] Algorand
+
+[1:09:03] Institutional investors haven't really seen that and interested in Cardano. But hopefully this will be a step in the right direction. I think so. What are your thoughts generally about Algorand? I'll be completely honest. I don't think I've ever covered Algorand on my channel. I mean, other than in passing. I think I've mentioned it a couple of times.
+
+[1:09:26] maybe on some live streams and whatnot. I do know they have a really solid team. I've looked into the team before. I think the person who started it, I can't remember his name outside my head, but isn't he like a professor or something? Or am I getting that wrong? MIT. Yeah, yeah. Yeah, Silvio McCauley. Yeah, he's an MIT professor. And it's fascinating in that respect, actually, because there seems to be...
+
+[1:09:54] Algorand is a bit of a rabbit hole at the moment because, yeah, they have got this amazing team. They've actually just managed to poach Cardano's, is it CTO? I can't quite remember. Yeah, I did see that. I don't think that person was that Cardano very long, though, were they? I don't think they were. I can't remember off the top of my head.
+
+[1:10:18] But yeah, the Algorand team is not only very capable, but I think it also seems really well connected because MIT, as I understand it, is supposedly collaborating with the Federal Reserve on this upcoming digital dollar, this CVDC. And I think that kind of opens up a lot of...
+
+[1:10:45] a lot of potential questions around Algorand, because there has been a lot of speculation that Algorand could be the blockchain for a US CBDC to eventually run on. And there's a really interesting stat that one of my research team dug up, and that's that the USDC supply on Algorand is currently 18 trillion, which just so happens to...
+
+[1:11:14] to correspond to the US dollars money supply. And as the guy said, it's like, you know, probably nothing. But yeah, I think there seems to be a lot happening with Algorand, a lot going on behind the scenes, a very well-connected project. And obviously, the state proofs upgrade that it had last week or the week before, which I think increased TPS to around 6,000. And again, it's a similar thing to Cardano. You know, this is...
+
+[1:11:43] this is one upgrade of of many more to come so yeah algorand seems to be yeah there's a ton of development happening there as well and i think i think with both algorand and cardano i i think i really get the sense that when the next bull market comes around that those will be two particular blockchains to to watch out for i think because i think their their ecosystems are are still you know they're still kind of getting going really and i i think there could be some really
+
+[1:12:13] really interesting and potentially huge projects on both those blockchains in the future. Yeah, I think I was just looking at where Algorand is. Looks like it's number 29 right now with a market cap of around 2.4 billion. So it actually is coming in a lot lower than Cardano. So I mean, yeah, like if you're right, I mean, we'll see. I think that I've always had sort of like a
+
+[1:12:42] more of an academic interest, I think, in Algorand. Because its consensus mechanism, I think, is more similar to, say, Ethereum's than some of the other ones. My thinking on Algorand is that maybe they're...
+
+[1:13:00] Look, I think some people or some projects probably are better at marketing than others. And maybe that's Algorand's biggest thing is the marketing needs to. But I mean, that's not always a bad thing. I mean, you know, to focus on sort of the actually getting a good product first and sort of just, you know, letting other things follow later. Hey, that's not necessarily a bad strategy.
+
+[1:13:21] One frustrating thing I find in bull markets in general is that so many projects just chase the hype and they chase the trend. And they don't actually innovate. They don't actually innovate anything. They're just copying something else.
+
+[1:13:36] And, you know, I mean, we know it's just a horse race between decentralization, scalability, and security. And they're all sort of trying to optimize these three things. And I have noticed that Algorand, I think like Cardano, actually, they're not there to just chase the trend like some are. And so we'll see where it comes out. I mean, I have kept a sort of a...
+
+## [1:14:04] Final Thoughts
+
+[1:14:01] one eye on it so to speak uh because i i really am interested in in in you know getting alts again before the next bull market i'm just i'm trying to figure out the exact timing on that you know it's always it's always really tricky i started my youtube channel by the way in in mid 2019 so it was like the perfect time to start uh in hindsight right it was the perfect time to really start start into the coin space but um
+
+[1:14:26] Any final thoughts on Cardano and Algorand as we sort of sign off here? I think just, yeah, going back to what you were saying, Ben, I think both projects have a very good sense of what they're about. And I think they both have very strong communities as well. And I think that will, I think both of those, plus all the developments going on on both, and they are both very, very well funded.
+
+[1:14:52] I think that bodes well for the future. And as you say, it is just not altcoins time at the moment. But I think it's still really heartening to see that even in this climate, even with interest rates climbing, even with inflation seemingly out of control across the world, even with all these really tough...
+
+[1:15:17] things still going on in the wider world and global economy. There are just so many potential black swans. There are so many things that are just not optimal at the moment. And yet you've got projects like this just building away, just getting on with it. And that fills me with confidence. I think there are better times ahead. We've just got to stick them out, stick these times out for a while longer. I think developers prefer these kinds of times, actually, because
+
+[1:15:46] You know, you don't really always like all the noise that that parabolic prices bring because then it brings so many people into this into the project, which is a good thing. I mean, there's nothing wrong with that. But then, you know, it can I mean, I think that as you know, as someone who might be trying to develop something, it's easier to do so when, you know, you're in a bear market. Right. Like as they are, as I say, right. Bear markets are meant for building. And I mean, arguably, that's what that's what.
+
+[1:16:13] Cardano and Algorand are doing. I mean, obviously a lot of other projects are as well. We just had the merge for Ethereum. We've seen this before. I mean, you've seen this before many times, I'm sure. We've seen the bear markets. It always feels like it's like, it always feels bad. It seems like nothing's ever going to recover. And then you just, you sort of blink and a couple of years go by and then everything is sort of recovering and off to the races once again. Hey, it's been a pleasure to have you on the show. I mean, we talked about a lot of stuff.
+
+## [1:16:39] Outro
+
+[1:16:42] regulations stuff going on the uk touch on on a couple of altcoins here just one more reminder to everyone go subscribe to guy um
+
+[1:16:53] uh he actually he actually gave me a shout out uh once and i i my my my my social statistics look really weird because it's just like you know flat and then in one day i gained like 10 000 subscribers after well ben i've been i've been a fan of yours for ages and you know it's a real pleasure to to come on and chat with you and i i really hope we can do this again that maybe um you know maybe you can come on uh
+
+[1:17:17] come on our channel in the future and we can we can have another discussion because there's just I mean there's so much to talk about and again that's what's so amazing about the space you know a few months down the line a few weeks even down the line there will be there will be so much more to discuss there will be there'll have been so much progress good bad indifferent whatever it is so yeah I really hope we can do this again Ben thank you yeah for sure maybe maybe a good time for you to come back on my my channel we'll
+
+[1:17:41] maybe be in a few months once we see any type of progress on the regulatory side, whether it be in the EU, whether it be in the United States, sort of talk about that. But everyone here, thank you guys for tuning in. Make sure you subscribe to me, subscribe to the guy from Coin Bureau, and we'll see you guys next time. Bye. Thanks.

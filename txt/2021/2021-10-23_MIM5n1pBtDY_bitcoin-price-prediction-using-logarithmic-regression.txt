@@ -1,0 +1,211 @@
+---
+video_id: MIM5n1pBtDY
+title: "Bitcoin Price Prediction Using Logarithmic Regression"
+date: 2021-10-23
+url: https://www.youtube.com/watch?v=MIM5n1pBtDY
+duration_s: 2171
+words: 6996
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and context"
+  - "01:24 Reviewing old predictions"
+  - "04:22 Historical market cycles"
+  - "06:23 Impact of halvings on time"
+  - "10:08 Cycle lengthening analysis"
+  - "13:51 Price targets and targets"
+  - "17:53 Diminishing returns debate"
+  - "20:29 Capital gains and strategy"
+  - "24:04 Key conclusions on price"
+  - "27:00 Counter thesis analysis"
+  - "30:41 External market factors"
+  - "32:59 Final thoughts and summary"
+---
+
+## [00:00] Introduction and context
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin and we're going to be doing a price prediction based on logarithmic regression if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below now if you like yourself some dubious speculation then hold on to your hats because this is going to be one wild ride
+
+[00:27] The reason I'm doing an update on this video is because I was scrolling through some YouTube comments from the last several weeks and I noticed, I noticed that someone made this comment. They said, but are we bullish on Ben responding to comments on his old videos? And I responded, maybe. And I looked at this video.
+
+[00:52] and i was watching this video and if you if you look at this video you can see that it was published on november 13th 2019 and from this video was when i really first started talking about bitcoin on my channel okay so this was about two years ago when we really first started to dive into it and i want to talk about what we spoke about back then and then i want to do an update on it and and talk about you know some of the things you've learned where are we today are we on schedule are we not
+
+## [01:24] Reviewing old predictions
+
+[01:22] where are we okay so looking at this screenshot what do we see what do we see well the speculation was that we should be able to make it to 141 000 by the end of 2021 okay uh this red dot here this was a speculation back then that bitcoin should be able to make it to 141 000 by the end of 2021 and again we put this out in 2019
+
+[01:51] when bitcoin was trading for you know for less than 10k okay it was trading for less than 10k at the time and actually this was right before the um this was a few months before the march capitulation that took us all the way back down to this lower regression line here maybe even a little bit lower um so keep that in mind as well we did not we did not yet know that we were going to get a march 2020 capitulation this was before that this is completely before that so what i want to do is
+
+[02:20] this video is a couple years old and in this video i even said we have a couple years before this will play out so we have we have plenty of time to you know to accumulate now we're here all right and i want to do an update on it so i mean if i just play a little bit of this video chance that's where we're headed
+
+[02:40] So, you know, this one dropped down three lines, this one dropped down two, and it's basically just a way for you to visualize, you know, these changes in the percentages. And now if this one drops down one, so if it just drops down to this blue line, but we extend this blue line out to the having, so...
+
+[02:58] we would expect to potentially go parabolic after the heading will be down here, that we won't be up here most likely. And if we just, if we make it up to this line, let's say it's the same as the last two times. So, you know, this one was the end of, or around 2013, this one, or sorry, this peak was the end of 2013, this peak was the end of 2017. So if the next peak occurs at the end of 2021,
+
+[03:26] and it lands on that blue line um you know it'll be approximately um 141 000 but this 141 000 is taken from just this ratio here this take all right so you guys get the idea right this was a long time ago this was before i had spent um a lot more time talking about bitcoin on my channel but i just wanted to give you guys the perspective back then okay now what we're going to do is we're going to do uh an
+
+[03:56] tire update on this okay and see where we are today so also i should note that in this chart you might notice that the percent difference i got this one uh for some reason i i put in the wrong one there so uh as you can see i am capable of making mistakes because this is not 2656 okay so let's look at it again but we're going to do an update okay so the first thing we notice is that bitcoin
+
+## [04:22] Historical market cycles
+
+[04:25] at its market cycle bottoms, generally increases by a lot. And the first one over here, it's really hard to get good data from. It really is. The reason is because there were wicks down to like a penny. And if we had wicks down to a penny, then you're looking at over 200x increase right there. But it's also really hard to know what was liquid, what was illiquid. Were people able to trade at those prices? Were they not?
+
+[04:53] and and so i normally leave that one out um in terms of in terms of actually measuring something that we might be able to dubiously speculate on but we could at least look at the peaks and see where those were i mean we just note that this was somewhere between like a penny to five pennies okay i think there was a liquidity at around five pennies five cents but there were also some wicks below five cents down to even like one cent and and it's really hard to know how liquid those were so from here
+
+[05:20] what we'll notice is that the market cycle bottoms 229 two dollars and 29 cents i should say 177 3225 and then we have 31.9 1151 19 4.99 these are like daily closes for these for these um for these peaks here and what we'll notice is that the first one is a 7625 29 percent move to the upside
+
+[05:45] Even from bottom to bottom, this one is a 1,722% move to the upside as measured from bottom to bottom. If we go look at top to top, this first one is a 3,508% move. This is a 1,594% move, okay? So you can see that the peak to peak, it was cut. I mean, it was cut significantly, a little bit more than half. It was cut from, say, this peak to this peak and then this peak to this peak.
+
+## [06:23] Impact of halvings on time
+
+[06:12] which, of course, brings into account the diminishing returns argument that we've talked about, which, again, is not a very popular theory, and that's fine. But I'll talk a little bit more about that later. So I want to draw your attention to the havings. Now, back then, when we were first showing that, what did we note? We said, all right, well, the first peak was over here in 2011. It was before the having, right? It was before the first having. This one occurred in the summer.
+
+[06:41] The next one occurred in November of 2013. Okay, so we know this one was November of 2013. This one was December of 2017. So we had November of 2013, December of 2017. And then in the video that you just heard, this was before I really went into the idea of like lengthening cycles and whatnot. We said, well, what if the next peak just comes at the end of 2021, like these two, right? So end of 2013.
+
+[07:10] end of 2017, what if the next one comes at the end of 2021? And in the video, as you guys heard, I was dubiously speculating that we should be able to get over 100k, right? 140k seemed perfectly reasonable. 141, I believe, is what I had, something like that. Now, something I want to show is, and we didn't look at it closely back then, is just the time after the halving at which we saw a peak, okay? So we're going to look at that now.
+
+[07:39] So the first one, this is the time, and I just highlighted it in yellow. The exact number of days is somewhat irrelevant because we're just going to copy and paste this over the next one and see where we currently are. So this is the time it took after the first halving to see a market cycle peak. And note that the intermediate peak was at a very modest $263. Now, the next one, if you overlaid the same...
+
+[08:07] time if you overlaid the same time here over the next one what would you notice you would say well that didn't get us to a market cycle peak now did it right it actually extended several more months as you can see if if this had been the market cycle peak then then bitcoin would have ended up peaking at only about three thousand dollars if the time after the having had actually been the same okay so after the first having this yellow box or orange box whatever more orange i guess is it represents the time until the peak
+
+[08:37] after the second having the orange box would not represent the time until the peak and in fact you would have to look at something where you add a little bit more time on to it okay but here's the catch because the first having happened later in the year it happened you know later in the year in in 2012 and then the second having happened in in july of 2016.
+
+[09:01] they still both ended up around the end of the year. Okay, so this one was in November, this one was in December. So it pushed it back a month, but note that the halving had come, the halving came months before. So it lengthened by more than just one month. Some people might look at this and say, well, this one was November and then this one was December and say, well, it just lengthened by maybe two and a half weeks. Well, as measured from the halving, that's not true because the halving in the first cycle, or sorry, I should say the second cycle, because I consider this one the first cycle, but the first cycle after the first halving,
+
+[09:30] That one happened a couple months sooner. Therefore, the entire cycle ended up lengthening by several months. Okay, so then we look at this phase and say, all right, well, this is the time it took us to peak after the second halving. Now, do you care to guess what it looks like if we copy this and overlay it here? We've already reached that time limit, right? We've already reached that time limit. And I've said all along, as measured from the halving and as measured from the market cycle bottom,
+
+## [10:08] Cycle lengthening analysis
+
+[10:00] the cycle should lengthen right the cycle should lengthen as measured from the having and as measured from the market cycle bottom now we have now lengthened as measured from the having and to the day that bitcoin went over 64k that was the day that a fix officially lengthened the cycle as measured from the having okay that was the exact day if we had if we had put in if we had gone to say 67k you know a day or two before
+
+[10:28] and then went back down below the prior all-time high, then the cycle would technically not be lengthened after the having, right? But because we waited one extra day, then technically the cycle has now officially lengthened by at least one day after the having. Now, I would speculate that the cycle is going to continue to go on well beyond where we currently are. I think we still have time in this market cycle.
+
+[10:56] okay so then now the question becomes right it's on everyone's mind is will the cycle lengthen to the point where it extends beyond 2021 or is the cycle going to increase a smaller amount each time so what i mean by that is this cycle we just have this data for the next cycle increased by this amount
+
+[11:20] okay i'm just visually showing you okay i think visual representations are great so what if the next cycle or what sorry what if the current cycle increased by a smaller amount and i even left a little white a little white area in there but what if it increased by a smaller amount then if that's the case then we could have a market cycle peak by the end of 2021 if that is the case if it if it's increasing from the having but the amount it's increasing is getting smaller and smaller and smaller each time
+
+[11:49] okay so that would be one way to look at it and and again this is only our third having we just don't have enough data points we simply do not have enough data points to fully know we have all sorts of theories out there you know there's there's a lot of theories that projected april to be the market cycle top and i said i was very adamant that no april is not the market cycle top we are now proven right on that we also there's a lot of people that thought the market cycle peak was going to come
+
+[12:14] a month ago you know a lot of people are talking about a september market cycle peak we said that's pretty unlikely going to happen and even bitcoin typically doesn't do that well in september if history is any indication and and now the next one okay is is it going to peak by the end of the year and it's hard to say at this point right it really is but there is a possibility we will have to admit right there is a possibility that the cycle does peak by the end of the year i'm still speculating that it will go beyond 2021
+
+[12:44] But we will take it one step at a time. And look, if Bitcoin is trading, you know, for 150K by mid-December, then there is at least a chance that that is the market cycle peak and that the cycle technically lengthened from the halving, but not in a consequential manner that took it into 2022. Now, if it were to lengthen by the same amount that the last one lengthened by, if we just overlay the same box length, and I still left a little bit of white space in there, but it would still have it go into 2022.
+
+[13:14] okay so that that would be if it if it increases by the same amount uh it would have it go into 2022 and you might say well that looks kind of weird uh that it would do that but another way to visualize it oh by the way this is if it increases by a larger amount right if it increases by a a larger amount you might look at that and say well that doesn't really make a whole lot of sense maybe this would be another way to visualize it okay rather than having those boxes like that noting that this one was you know a certain width this one got longer and then if this one gets even longer
+
+## [13:51] Price targets and targets
+
+[13:42] Maybe it looks something like that. I don't really know. Again, I'm just over here dubiously speculating, right? So where do we go from here? Well, let's look at this for a minute, okay? And this is what I said in the video. After cycle one, we fell down three logarithmic regression lines, more or less, right? We can round it to three. We were at the green line. We fell just above this one. So let's just say that's three log lines down. This one fell down two.
+
+[14:10] about two a little more than two but let's say this one was three and this one was two and then in the video if you go watch that video and i'll even link it in the in the in the in the description below if you guys want to go watch it back from 2019 and and and laugh at my presentation and how awful my audio quality and video quality was back then not that it's any better today but if it was pretty bad to you back then um i'll link it in the description below if you guys want to go watch that now
+
+[14:35] we look at this and we say well what if this one drops one logarithmic regression band okay now that would be the blue one all right this blue one we have not made it to the blue in fact the local the local top in 20 in april of 2021 took us to the green band all right now if the blue band is ultimately where the market cycle peak is then where could that theoretically take us right where could that theoretically take us well
+
+[15:05] We know that by the end of the year, the green band is already gonna be about 100K, right? The green band's already gonna be at approximately 100K by the end of the year. So does that mean that if we go to the blue band, where would that be? Well, you can see it would be well into the 100Ks. It would still be slightly less than 200K, right? It would be slightly less than 200K by the end of the year, all right? So keep that in mind.
+
+[15:30] if we dubiously speculate on drops down from one logarithmic regression band peak to another we might say all right the next one should be at the light blue regression line which still gives us plenty of potential upside for bitcoin now from here if we look at that light blue line and we just draw a line over it that is the target right that's more or less the target and the idea is and the idea that i have here is
+
+[15:55] maybe it doesn't matter exactly when we hit the line but it's just when we do hit it that could be the signal right that could be the signal that all right things are too far extended if it happens by the end of the year and we're trading at like 150k that could be the signal if it happens early next year let's say in in mid 2022 or q1 q2 of 2022 and we're trading for 180 190k that could be the signal
+
+[16:20] If it goes beyond that, then maybe we could go over 200k, right? It depends on how long it lengthens, of course. But the point here is to say, well, you know, at some point, there's a there's a decent chance we'll hit this blue line. And if we do, that might signal that might usher in the market cycle peak at the current time, we still have plenty of room to move up if that line is to be taken to the bank, which I'm not saying you should take it to the bank. But if you did take it to the bank, it would imply there's still plenty of room to move up.
+
+[16:50] Now, just drawing a line at 200K, I know a lot of people would like to see a $200,000 Bitcoin. For us to get to $200,000, it seems highly likely that the market cycle would need to extend into 2022, okay? So Bitcoin today is trading for 61K, something like that. For us to reach 200K, I would speculate that the market cycle needs to go beyond 2021.
+
+[17:16] It just seems highly unlikely that Bitcoin will go to 200K by the end of the year. But is it possible? Look, anything's possible. I'm not going to discount anything. It'd be like looking at, you know, I certainly didn't expect this move to go up so quickly to 64K. So to say that it can't happen would probably be a little bit irrational for me to say something like that. I'm just speculating that for it to go to 200K, the market cycle would likely need to extend into next year.
+
+## [17:53] Diminishing returns debate
+
+[17:45] Okay, something like that, all right? If it came earlier, that's fine. If it came later, that's fine. Now, going back to this chart, I wanted to draw your attention to this ratio that I showed in the video, right? That you guys showed, I showed the video at the beginning.
+
+[18:05] The reason why I came up with 140K, again, I think that saying 140K is the market cycle peak is pretty ridiculous. I don't know exactly where it's going to be. But if you're curious where I got it from, it was just extrapolating literally a couple data points, right? Taking this one to this one and recognizing it was a 0.454X move. What if we speculate again and get a 1,594 to 724%? That would put it at $141,000. Okay, so...
+
+[18:31] that is not a number you can take to the bank or it's certainly not a number you can take to the bank um but it was just it was sort of recognizing to some degree that we are likely going to experience some form of diminishing returns now that brings up the question you know that that no one really likes talking about or we're going to talk about anyways this is my channel right why you know what is diminishing returns what is it and why do we talk about it well
+
+[18:58] So imagine if you had assumed that this cycle over here was going to perform the same as the cycle before it, okay? You would have been assuming that the price would have gone up 3,500% from peak to peak. Or if you want to measure it from bottom to peak, you'd find similar ratios, right? Similar ratios. But if you were measuring it from, say, peak to peak, you'd say, all right, well, this would increase 3,500%.
+
+[19:22] we would speculate that if we don't have diminishing returns, then the next one should increase by approximately 3,500%. But the thing is, if you had assumed that, you would have been off by more than half, right? By more than half. I mean, the market cycle peak would have come well before you thought it was going to come, okay? So it's because of that that I prefer to be conservative, okay? So...
+
+[19:50] when people talk about diminishing returns what they mean is they just mean that they think diminishing returns will only occur or sorry they think that the returns will not diminish just as compared to the last cycle okay so that should be one thing we clarify right because if they meant we're not going to see diminishing returns from the cycle before then they are implying that bitcoin is going to go to over two million dollars this market cycle
+
+## [20:29] Capital gains and strategy
+
+[20:17] And I think that even the most optimistic of cryptocurrency analysts would agree that we're not going to see a $2 million Bitcoin this market cycle. Okay, I think we would mostly agree with that. So the argument becomes, well, compared to last cycle, are we going to see diminishing returns? Now, what does it mean to have diminishing returns? I've seen some people say, well, you know, the idea of diminishing returns is ridiculous. And then they say they think the market cycle peak is going to be at $120k or something.
+
+[20:46] 120k bitcoin is diminishing returns a 200 000 bitcoin is diminishing returns technically a 250 000 bitcoin is diminishing returns so we need to understand what is diminishing returns what would be the you know the way that you you indicate whether it's diminished or not well if you go back to this cycle we can note that the move from 177 dollars to 19 499 dollars
+
+[21:15] is approximately a 100x okay it's actually slightly more than 100x slightly more than 100x but it's approximately 100x meaning from bottom to top bitcoin moved up 100x now if bitcoin were to do that this market cycle let's just take 100x remember it's actually slightly more than 100.
+
+[21:40] But let's just suppose Bitcoin were able to move up 100x this market cycle. Where would it put it? Well, from the daily close, it would mean that Bitcoin would go to $322,000. Now, from the wick down, because if you guys are watching it, we know that Bitcoin actually went down to $3100. Even if we took it from that point instead of 100x move, it would imply...
+
+[22:04] that bitcoin if we don't have diminishing returns would go to 310 000 okay so to say you believe that bitcoin is going to go to 150 or 200k
+
+[22:17] and then also say you don't agree with diminishing returns that doesn't really make sense because a 200 000 bitcoin a 150 000 bitcoin a 240 000 bitcoin that's all still technically diminished and in order for us to not see diminishing returns bitcoin we need to go well we need to go to 300k right above 300k if it's going to 300 310 000 then we've seen non-diminishing returns okay now i have
+
+[22:42] In my position, I would really benefit if Bitcoin does not experience diminishing returns. Why? Because typically, I don't take profits on my Bitcoin that I've accumulated that's still in short-term capital gains territory. What does that mean? Well, I don't like paying such a high percentage on capital gains, and so I tend to hold my Bitcoin for at least one year. Therefore, at any given time, if I do want to take profits, like, I mean, I was taking profits over here at the prior local top.
+
+[23:11] If I were to take profits at the next top or whatever it ends up being, I probably wouldn't sell my Bitcoin in short-term capital gains territory. And you might say, well, why? Well, I don't want to act too deterministically about anything, okay? Now, if Bitcoin were to go to 300K or something, then I probably would.
+
+[23:30] right i probably would bite the bullet and say all right you know we've seen the same returns that we saw last market cycle therefore it makes sense for me to just take profits and i will wish everyone luck who wants to continue writing it out and i hope you guys make it to 500k and i'll wish you a great voyage i'm just not going to be there with you this market cycle but of course i will be there in route to those higher levels next market cycle i i think you know bitcoin can make it to half a million
+
+## [24:04] Key conclusions on price
+
+[23:57] next market cycle but i think that a half a million bitcoin is highly unlikely this market cycle all right so what what are the key takeaways what are some conclusions we can draw from this and then i'm going to talk about where i could be wrong okay so i think any good analyst should try to poke holes in their own theory um and and then and then we'll talk about like what what could that mean what should be on the lookout for
+
+[24:22] so the first thing i would say is it's highly likely that the next market cycle peak for bitcoin is above 100 000. i've seen a lot of people say things like it's going to be you know 64k was the top obviously they've now been proven wrong we've already gone almost to 67k i've seen all sorts of ranges from you know 70k to 80k 90k 100k i know a lot of people understand it's just going to peak at 100k and then go down i've seen
+
+[24:46] 150k we've seen 200k uh we've seen all sorts of predictions right i mean the stock to flow across assets says the average price should be 288 000 and we had him on the channel and he says he thinks you know bitcoin can overshoot 288 000 so because if if in order for 288 000 to be the average price and of course that indicates the price actually has to go above 288k otherwise the average price cannot be above a price that never goes never goes above so with that in mind um
+
+[25:15] I think there's all these theories out there, but my opinion is that it's highly likely that Bitcoin does rally above $100,000. Okay, I would say it's highly likely that it does go above $100,000. If we dubiously speculate on some of these data points, it implies that if we look at the moves down three regression bands, two regression bands in one, it implies that there's just a lot of things that imply that the idea of a double peak cycle implies that Bitcoin should go above $100,000.
+
+[25:44] Okay, so I would say it is highly likely that the next market cycle peak for Bitcoin is above $100,000. But I would also say it is highly likely that the next market cycle peak for Bitcoin is below $300,000. All right, I would say it's highly likely it's below $300,000. The only reason I say that is because
+
+[26:06] i want to be conservative and assume that the returns this cycle cannot match what happened last cycle which also we're not able to match the cycle before that one which also by the way we're not able to match the cycle before that one
+
+[26:19] okay so i would prefer to be conservative on my estimate and and and you know maybe take profits on the way up assuming diminished returns and then if it continues going higher to go to 300k region then maybe i'll bite the bullet and even take profits on my bitcoin that's in the short-term capital gains territory but again that remains to be seen so those are the two main points
+
+[26:42] that i come away with from all this analysis on longer regression it's highly likely the next market cycle peak for bitcoin is above 300k but it's also highly likely that the next mark cycle peak for bitcoin is below 300 above 100 but below three because above 300 would imply non-diminishing returns so then what do i want to talk about now i want to talk about what are some ways this could be wrong right what are some ways that i could be wrong what could i be overlooking um you know could it play out in a way differently than what i'm assuming
+
+## [27:00] Counter thesis analysis
+
+[27:12] yeah it could and now i want to spend a few minutes talking about that the first thing i want to draw your attention to and then we're also my i might even do some counter thesis points to that as well so the first thing i want to draw attention to is this the first local top in 2013 was 263 and then ultimately went over a thousand dollars this is approximately a 5x move what if bitcoin just does 5x from this local top okay if it does a 5x from this local top we know 60k times 5 is 300 000 so if it does that
+
+[27:41] then hey, we don't have diminishing returns and Bitcoin's going to 300k whether I like it or not. And I do like it. I mean, I would love it to go to those levels. I'm just not anticipating it. So from that point, what would be the counter thesis to that statement? So if I'm first going to argue against myself and say, well, look, Ben, I mean, you know, it did a 5x here. Why can't do a 5x again? Well, the other argument would be, well, what about this? The bottom to the top here was over 100x. The bottom from this to here was not 100x.
+
+[28:10] right it was it was 20x so if the first run could not keep pace like if this run here was only a 20x and then this one was 100x or more why should we assume the second leg could keep pace with the second leg of this one i'm speculating that it won't right i'm speculating that it won't because another 5x move would take us well over 300 000 okay so
+
+[28:34] There's definitely positives from this video that I think people will like. The idea that we should be able to make it above six figures. But then I know there are some negatives in the sense that, okay, well, maybe people don't like me saying that it's probably not going to go above $300,000. But again, I'd rather provide unbiased analysis than tell you things that I don't necessarily believe. Now, what are some other things that could affect it? Well, what if instead of going into a mania mode immediately,
+
+[29:04] what if bitcoin just kind of slowly goes up right and it doesn't go into a mania mode what if what if we just slowly move up now i don't think that's going to happen i don't think that bitcoin is just going to go sideways for two years and then go up right but there's always possibilities of course and if bitcoin were to just slowly ride this purple line for a long time and then maybe eventually we do have a move to the upside well then maybe by that point we could go
+
+[29:31] to much higher levels without without going back down to these lower lower regression bands okay so that would be that point to me if if the market cycle just continues on and on and on and we instead of getting instead of getting say like 85 corrections let's just suppose we just keep getting like 50 or 60 corrections that only take three to six months to recover from then yeah maybe maybe we could go much higher and then and then you start to question well what are cycles
+
+[29:59] I already know a lot of people who would say that this is more than one cycle. Like this is one cycle here and then this is another one. So at some point, I think the definition of market cycles is already becoming ambiguous. And as we continue on, it might even become harder to discern what separates one market cycle from another. There's some people that might already say that we're already in another market cycle because they assume that this was a market cycle here. We came back down and then we started a new market cycle similar to 2013.
+
+[30:28] i would argue that it's the same market cycle but i can at least understand where they're coming from right and and you should be able to understand that too it is somewhat ambiguous where exactly a market cycle ends okay so that's another place that we could you know i could be wrong about the whole diminishing returns is if the cycle just continues on and on and on and on then
+
+## [30:41] External market factors
+
+[30:52] We could see something like that play out where maybe Bitcoin goes to $300,000, but it just takes it a lot longer to get there. Like, I certainly don't think it can make it there this year and probably not even next year either. But that would be something I think that would be important to think about as well. All right. And then, of course, there's other things that maybe could affect things. As Michael Saylor says, you know, what if a few billionaires just decide they want to buy Bitcoin? How do you put that into your models?
+
+[31:21] Well, I mean, I would argue that the model, I mean, I said this back when Bitcoin is at $5,000. I said back then, we need institutions to get to $100,000 Bitcoin, right? Like we needed that money. We need that money to reach those higher levels. But at the end of the day, you know, if on a given day, Apple, Facebook, Google, I mean, if all these institutions decide, oh, they're just all going to buy Bitcoin.
+
+[31:47] I mean, I don't know. Like, I don't know. What if a government, what if, I mean, obviously there are some governments, right? But what if some larger governments start deciding they want to buy Bitcoin? I mean, yeah, that could affect things as well. And I'm not going to pretend like it can. What are some other things that could affect it? Well, the U.S. dollar currency index has mostly been moving up since Bitcoin's been around. If you follow my analysis on DXY, the U.S. dollar currency index, you'll know that the main times it goes down, Bitcoin goes up in 2017.
+
+[32:16] and in 2020 and early 2021 we know bitcoin went up during that time so the dollar was going down but if you look at the whole history of the dollar and and since bitcoin has been around it's actually gone up a lot so what happens if the dollar instead goes down for the next three years that would probably i mean if history is an indication the dollar going down would be good for bitcoin and it would also be good for the stock market so if the dollar does go down for a couple more years
+
+[32:40] then really there's no telling right there's no telling what could happen if it goes into a very long move back to the downside and if you look at the dollar and you zoom out on a decade time frame it's in the middle of you know it put into very long concave up patterns we could potentially be in the third one so we have to consider that as well so there's plenty of ways that i could be wrong right there's plenty of ways i could be wrong i've been wrong before but i just wanted to do an update on that video that was published back in 2019
+
+## [32:59] Final thoughts and summary
+
+[33:10] we speculated back then look the end of 2021 is the absolute earliest that you could probably see a market cycle peak right and we said that back then it's the absolute earliest and it's essentially going along with the four-year cycle okay but it also does show that the cycle is lengthening as measured from the having right it is lengthening as measured from the having it's already linked and does measure from the having the only question now is will it lengthen enough to get us into 2022 or not
+
+[33:40] okay i'm i'm hoping it does right i'm hoping that that the cycle does go well into 2022 but if we get a parabolic move in november or december that's taking us up to 150 200k then there's a very very high probability that that is the market cycle peak and the cycle technically lengthened from the having but it was not consequential enough
+
+[34:03] to make it any different than what more people would say, okay, it's just going to happen at the end of every year. Note that the first cycle, if you include the one before the halvings, actually peaked in the summer. So this was a summer peak, a November peak, a December peak. Maybe the next one will be a January peak, right? I mean, maybe it goes to the first month of 2021. Maybe it goes into later in Q1 or maybe it goes into Q2 or even beyond that. But I think for now, what we need to do before we speculate on that too much is
+
+[34:32] let's just see where time takes us okay we're near the end of october now right we're in the near the end of october bitcoin is trading for 61 000 okay bitcoin's trading for 61k and there certainly is a a decent probability that it could continue trending higher the only question is is it going to trend high enough where we go too far up too quickly because the marsh market becomes irrational
+
+[35:00] and therefore it leads into a long bear market? Or are we going to continue to sort of bide our time and wait for that final parabolic rally? Only time will tell. What is a key takeaway from this? No matter what you think about, say, the timing of a market cycle peak, first of all, if you assume that the market cycle peak is not in, what can we all infer? Time is on our side. So let's just take it one week at a time. We'll see where Bitcoin takes us. As far as I can tell,
+
+[35:30] time is on our side we just need to be patient don't worry so much about short-term drops in the market you're going to get those or they're going to happen all the time nothing moves up monotonically just take it one week at a time if you guys like the content make sure you subscribe to the channel give the video a thumbs up and also check out the telegram channel which you can find a link to in the description below we also do have the premium list on intothecryptoverse.com if you want to know how i'm navigating these markets you will get access to weekly reports and videos telegram alerts channel the telegram chat room
+
+[35:59] the risk dashboard and more make sure you check it out into the cryptoverse.com you can find a link to that in the description below as well subscribe click the bell icon to turn notifications and i will see you next time bye

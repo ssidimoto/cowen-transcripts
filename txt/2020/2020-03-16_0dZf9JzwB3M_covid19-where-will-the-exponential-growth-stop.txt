@@ -1,0 +1,83 @@
+---
+video_id: 0dZf9JzwB3M
+title: "COVID19: Where will the exponential growth stop?"
+date: 2020-03-16
+url: https://www.youtube.com/watch?v=0dZf9JzwB3M
+duration_s: 778
+words: 2285
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 <Untitled Chapter 1>"
+  - "06:10 The Doubling Time"
+  - "07:01 The Quadrupling Time"
+  - "11:03 Bitcoin Is Only below the 200 Week Moving Average"
+---
+
+## [00:00] <Untitled Chapter 1>
+
+[00:00] Hey everyone and thanks for jumping back into the cryptoverse. Today we're going to be talking about COVID-19 or the coronavirus. We talk about this because it is having a substantial impact on the global economy, which is also going to have some effects on cryptocurrency as it is a speculative asset and people tend to liquidate speculative and highly risky assets during a recession.
+
+[00:25] So we're going to talk about this, we're going to try to take some key points away from it, look at the growth rate, try to talk about the seriousness of the growth rate, and proceed from there. So if you guys like this content, please subscribe to the channel, and also check out this Telegram channel here, which you can also find a link to in the description below if you want to dive into the stuff, dive into the charts, and talk about it with a lot of other people. We have actually, the group's been growing quite...
+
+[00:54] rapidly itself we're almost at or we're above say 2100 members now so let's go ahead and jump in we have here we're just looking at a linear scale so this is the total number of cases confirmed cases obviously this is a lower bound because a lot of people either don't report the cases you might not be able to trust the data or people can't get tested so there's a lot of reasons to not necessarily treat this as absolutes but rather lower bound so you can see that china
+
+[01:24] you know went through this exponential growth phase and then it has leveled off uh that's what the data says anyways um but everywhere else in the world we're still in this exponential growth phase and in fact we've recently crossed the number of cases that china had but this is everywhere else in the world um and the key question is how long are we going to remain in this exponential growth phase before we level off if we look at a an exponential fit this is actually a few days old
+
+[01:54] But if we look at an exponential fit, you can notice that our y-axis is now a logarithmic scale. So we would expect a constant slope for exponential growth on this logarithmic scale. So this is 1, 10, 100, 1,000, 10,000, so on and so forth. And we fit this to an exponential fit of y equals a times the exponent of b times x a week or two ago.
+
+[02:24] While we only fit it up to, say, some data points over here, it has continued to be accurate in terms of predicting, if you were to extrapolate out, where the number of cases would be. And if we were to extend this out, you can see that we would cross some of these key milestones in not the so distant future. And if we add on the most recent data points since my last video, you can see that they fall directly on the line.
+
+[02:53] You know, so far it does seem to be a pretty good predictor of the growth of the total number of confirmed COVID-19 cases. So with this said, if we continue growing at this rate, we're going to hit 0.1 million or 100,000 confirmed cases in everywhere. You know, we're not including China. We're just including everywhere else. We're going to have 100,000 cases in just a couple days, just a few days. We'll hit a million cases.
+
+[03:23] sometime the end of march at this growth rate now obviously the goal is to get this to to ultimately level off um so that we can you know contain the spread of the virus so that the hospitals don't get overwhelmed um but there are already are places where they're running out of room or they already have run out of room and say like the icu and it becomes problematic because then you have to decide you have to make tough decisions on how are you going to proceed if you have
+
+[03:51] 10 people that have COVID-19, but only, you know, five rooms for people or, say, five respirators or whatever it might be. At that same growth rate, if it continues growing at the same exponential rate, we would hit 10 million cases in, say, around mid-April, maybe just shy of mid-April. So the reason why I'm doing this is not just to put, you know, to just put fear.
+
+[04:18] out there it's to it's to make you really understand the growth of the virus so that you can take it seriously because if if everyone can start taking it seriously and do things to um you know try to prevent the spread of it then it you know it really could make a difference and and some people think that well i'm young it doesn't really matter well you have to consider that
+
+[04:40] You know, you could be carrying the virus and it might not affect you that much, but it could easily spread to other people who it could affect. And that's one of the reasons why the virus has been hard to contain because a lot of people are actually asymptomatic but are still carrying the virus. So do take that into consideration. So, you know, the fact that it's growing this quickly and growing all around the world and we're seeing the numbers explode in many different countries is somewhat concerning.
+
+[05:08] You know, we hope that the world can get a handle on this soon because you can see that if it doesn't and we continue this growth rate for just another couple months, you know, we're going to be exceeding 10 million cases. So we really hope to get this under control and to start leveling off so that, you know, sometime in the foreseeable future, the economy can get back on track. If we were to look at the daily growth factor, so from one day to another,
+
+[05:37] You can see that we're basically, you know, we started off way up here at close to 2, but ever since then we've mostly oscillated between, you know, 1.05 to 1.3 or so.
+
+[05:53] Obviously, as long as we're staying above 1, we're still going to grow it. We're going to keep growing exponentially if we can either get below 1, and then exponential growth is going to start to decay. So that is important. We're going to be looking to hopefully get this below 1 at some point soon. If we were to look at the doubling time, so this is the amount of time it takes to see the number of cases go up to x, then...
+
+## [06:10] The Doubling Time
+
+[06:20] At first, it was only two days, and then it went up to around eight days, back down to four, and then now we're oscillating between, say, four to six days. So every four to six days, the number of cases is doubling. So if in everywhere else in the world, besides China, let's just round and say there's approximately 90,000 cases, then that means within a week, or even less than a week, we're going to be at 180,000 cases at this exponential growth.
+
+## [07:01] The Quadrupling Time
+
+[06:49] So just bear in mind how quickly it can grow and how quickly some of the comparisons that people make between other diseases could quickly get outdated if this growth rate continues. We can also look at the quadrupling time. So this is the amount of time it takes to go up 4x. So if we have, say, 90,000 cases, and it takes, let's say it takes 10 days, but somewhere between 8 to 10 days to go up 4x, let's just say 10 days,
+
+[07:19] you know, we're looking at 360,000 cases within 10 days. And the reason is that, you know, the reason is because we're obviously seeing this exponential growth because each person on average is transmitting it to several people. I think it's between two and three or something, but everyone's transmitting it. But of course, that will decay in and of itself because the idea is, I mean, if you...
+
+[07:45] If you're around a certain amount of people, some of those more and more people are going to already have the virus, so then you can't spread it to them. So that's something to consider as well. So some key points. I assume most people are following the news, but if you're not, there's been a lot of closures around the world. Schools are closing. Small businesses are closing. Large businesses are closing. There's a lot of large corporations that are closing their stores. Some cities are setting curfews.
+
+[08:14] Other cities are basically quarantining themselves. Even countries are closing their borders. For instance, in the U.S., if you're not a U.S. citizen and you're coming from Europe, you can't really get back to the United States for 30 days. So there's a lot of closures going on. This is obviously going to slow down the world economy. And the question is, how long is it going to slow it down for?
+
+[08:39] And ultimately, how will the markets react? Because, you know, we're not really sure. I mean, it seems like we're heading into a recession. The question is, is it going to be a supply or demand shock type recession? Like, are we just not going to have the supplies that people need? So, you know, there aren't going to be as many cells because there just isn't the supply if supply chains are getting disrupted.
+
+[09:02] Or is it going to be a demand shock where the demand isn't there? And I think it's going to be a combination of both, because for certain things, people are buying up like crazy, and there's a huge demand. But on the other hand, there's also a supply issue, because there's a lot of manufacturing plants that just aren't...
+
+[09:23] aren't in operation in an attempt to mitigate the spread of the virus. So because of this, there's a lot of job losses. I mean, there's even people in the Telegram group that we have that are already reporting that they own small businesses and, you know, they're having to lay off people because they just can't afford to pay because, you know, they're not bringing in any money and you can't just, you know, you can't just continue to pay people indefinitely because you don't have the money to pay them. That is an issue with small businesses.
+
+[09:53] And another thing recently that, you know, the Fed cut the interest rates to between zero or I would say zero to near zero. And the Dow futures, the Dow Jones futures actually responded negatively to that. And it triggered a limit down, which is at negative 5 percent. It basically said, OK, you can't trade any more below that because we're limiting it. It's limited to 5 percent in a day. So obviously the Dow Jones reacted negatively.
+
+[10:22] um so you know that doesn't necessarily bode well for for um when when the dow jones um opens tomorrow morning uh so you know if if the dow jones and these traditional uh markets continue to take the plunge then it's going to be hard for for bitcoin i think to not
+
+[10:43] also follow suit in a sense, because I mean, I don't think it's necessarily a coincidence that Bitcoin dropped 50% in one day at one point, while also, you know, traditional markets have been dropping 20 to 30% from their all-time highs over the last few weeks.
+
+## [11:03] Bitcoin Is Only below the 200 Week Moving Average
+
+[10:59] um and another thing that you know a lot of people because we do mainly focus on cryptocurrency you know bitcoin is currently below the 200 week moving average it's not really that far below it but we are keeping an eye on it um so the the 200 week moving average is around 5 500 and as as i'm making this video i think the price of bitcoin is is around 5 300. um so you know we could see the 200 week acting as resistance
+
+[11:25] Obviously, it rebounded strongly earlier from the news, from the interest rate cut from the Fed. But then it went up to like $5,900, but then it came back down fairly quickly. And that could also be because futures opened as well. So, you know, in general, it is certainly a risky time to be entering.
+
+[11:48] any markets right now just because of how uncertain the global economy is going to be over the next several months but you know it also from a mathematical standpoint the risk is low but that's also not taking into account any fundamental factors like a potentially seeing a global recession so we're going to keep we're going to continue following the coronavirus COVID-19 we're going to hope that we can see this growth level off
+
+[12:16] so that we can start to be more optimistic about the economy getting on track. But until then, you know, there definitely is going to be a lot of volatility in the market, just because people are going to continue to be uncertain about what the immediate future holds if businesses all around the world are continuing to close down in an attempt to reduce the spread.
+
+[12:36] I hope you guys like the content. If you do, please subscribe to the channel and also check out the Telegram channel in the description below. If you'd like to discuss cryptocurrency, traditional markets, if you want to discuss COVID-19 or other factors that could influence the markets, then feel free to do so. And please subscribe. So I will talk to you guys next time. Bye.

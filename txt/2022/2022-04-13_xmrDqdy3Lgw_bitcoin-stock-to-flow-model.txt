@@ -1,0 +1,75 @@
+---
+video_id: xmrDqdy3Lgw
+title: "Bitcoin: Stock-To-Flow Model"
+date: 2022-04-13
+url: https://www.youtube.com/watch?v=xmrDqdy3Lgw
+duration_s: 696
+words: 1977
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Intro"
+  - "00:30 StockToFlow Model"
+  - "02:50 Price Deviation"
+  - "05:30 Trend Deviation"
+---
+
+## [00:00] Intro
+
+[00:00] Hey everyone, and thanks for jumping back into the Cryptiverse. Today, we're going to talk about Bitcoin and the stock-to-flow model. If you guys like the content, make sure you subscribe to the channel, give the video a thumbs up, and check out the Telegram channel, which you can find a link to in the description below. Last year, we had a guest on the channel named Plan B. I'm sure most of you know who he is. If you don't know who he is, I guess you're living under a rock somewhere. But anyways...
+
+## [00:30] StockToFlow Model
+
+[00:26] plan b developed the stock to flow model for bitcoin and it's an interesting model because it only accounts really for the supply side of things and in this video we want to go through and look at the stock to flow model see where we currently stand and try to extract as much value from the model as we can okay so let's go ahead and jump in now
+
+[00:53] The stock-to-flow ratio is simply defined as the Bitcoin supply divided by the flow of annually newly issued Bitcoin. So you can see that it's a supply-focused way to really investigate where the price of Bitcoin should be as the ratio is just defined by the supply of total Bitcoin divided by the flow.
+
+[01:21] of newly issued Bitcoin. And when you really put this all together, and you model out what the price should be, you get this orange line. Now, the first thing I should say about this line is that it does not predict lows or highs. The goal of the stock to flow model is that it predicts average prices. Okay, so it's not saying what the price should be tomorrow.
+
+[01:51] or what it might be at a future peak or at a future bottom. It's just saying, you know what? The average price of Bitcoin based on this model should be X. Okay, that's what it's doing. So remember, it's not meant to track mania phases or undervaluation phases. It's just to show what the average price is. It's a common misconception with a stock-to-flow model. Now, when you look at this model,
+
+[02:18] You can see we have the halvings drawn in. This is the dashed lines. And you can see that the price of Bitcoin does, historically anyways, it's done pretty well following the halving. And you can see the stock-to-flow ratio and therefore the price that the stock-to-flow model would predict has this sort of moving higher during this phase, right after the halving. And then at some point, it levels off. At some point, it levels off for a while.
+
+## [02:50] Price Deviation
+
+[02:47] The interesting thing, in my opinion, about this model is the deviation. And this is something that Plan B talks about himself. And furthermore, the deviation is something that we also look at with the logarithmic regression curves. We look at the deviation from, say, the price and the fair value. This is a great thing to do. You want to look at the deviation to try to understand where are things with respect to the model. Now, look at this.
+
+[03:16] When you look closely, you'll see that early on, the price during the mania phase far exceeded what the stock-to-flow model would have predicted. Far exceeded it. Later on, we started to flirt with that value even more. We actually went under it for a little bit. After the third cycle, or after the second halving, you can see that the stock-to-flow model did a really good job of showing where the price of Bitcoin should be.
+
+[03:46] And the argument, OK, is is there a trend in the deviation of the price with respect to the stock to flow model? I mean, look, we can see that at least so far, the stock to flow model has been a little too optimistic. But I mean, given given that the price of Bitcoin was, you know, at a few thousand dollars not that long ago.
+
+[04:09] and to see how well the price actually tracked the stock-to-flow model right after the halving, I mean, it still is a useful model, in my opinion. One of the things I, you know, just to go off on a little rant here, and this is something I find with my models too, you know, all models are wrong. All of them. Every single model we talk about on this channel, all of them are wrong. Some of them are useful. And I want to show how you can take a model,
+
+[04:38] and try to extract the value from it, right? Extract the value, look for trends, mine the data. Don't just look at something and say, well, you know, it's not on the squiggly line, therefore there's no value. No, it's not true, right? You need to search for the value. The value oftentimes can be found. You just need to know how to search for it. So in this case, what we're looking at specifically is the deviation of the price of Bitcoin
+
+[05:07] And the stock-to-flow predicted price, right? We're looking at the deviation. So we're calling it the deflection, right? This is what he calls it, right? We're looking at the deflection. And the deflection is just the price of Bitcoin divided by the stock-to-flow price, okay? It is a measure of how far the stock-to-flow ratio deviates from where the actual price is. So if we click on that, this is what you get. Huh, pretty interesting trend, isn't it? It actually looks quite familiar to some degree.
+
+## [05:30] Trend Deviation
+
+[05:37] Very familiar. The chart I just showed you, right? Look at the logarithmic regression curve. You look at the price over the fair value. You could call it the deflection. Look, the peaks deviate down, but with the logarithmic regression, the bottoms don't really deviate that much, right? Because with logarithmic regression, we're assuming we're going to see diminishing returns, okay? So you can see the bottoms don't really deviate.
+
+[06:04] But the tops do, meaning the asset class isn't quite having the same blow-off tops that it had once upon a time. You see the same thing here. You see the same thing. Look, if I go over here and I just show you the lines, look at the tops. The same thing. The deviation to the upside is down. The deviation to the downside is also down. So what does it show? How can we extract the value from this chart?
+
+[06:32] In one sense, from the logarithmic regression curve charts, we see the deviation happens to the upside, but not the downside. In this one, it's both on the upside and the downside. So maybe there's a pattern there, right? Maybe there's a pattern on the downside deviation. I mean, look, drawing imaginary lines, you know, I don't know. It's not something you can take to the bank. But if you look at the overall trend of the market, you can see there's a fairly clear channel that this has been in for a long time. The deviation.
+
+[07:00] of the price of Bitcoin with respect to the stock to flow price. OK, so mania phases are slightly deviated to the downside, but also the lows are slightly deviated to the downside. We're not even that far away from where this deviation would occur. I mean, if Bitcoin were to drop back to the low 30K region, I imagine we would be back to that historical low deviation downtrend channel. So this is the point, you know.
+
+[07:25] It can be easy to dismiss something, maybe because we don't understand it or because it's not exactly where we want it to be at any given time. But you can extract the value if you know where to look. So this chart shows one way to extract some of that value and to try to identify potential future mania phases if we're coming back up to the top of the channel or undervaluation phases as we stay near the lower bound of the channel.
+
+[07:55] The argument here is that there is a somewhat predictable deviation from the stock to flow, right? So what does that mean? Well, what it means is that we can see the deflection has been sort of decreasing with time. And now we're under this area. But here's something to consider.
+
+[08:16] we could still go north of 100K before the next halving. I mean, it is possible. I know a lot of people don't believe it, but it is possible, right? It is possible that we could go north of 100K before the next halving. But to some degree, that is largely irrelevant on exactly when it occurs.
+
+[08:36] But I would say that the stock-to-flow model out in 2025, late 2025, and then in 2026 is predicting an average price of $1.3 million. So I will say that I do think that as time goes on, the price of Bitcoin will deviate more from what the stock-to-flow price would predict. But it doesn't mean that the model isn't useful. You just look at the deflection between what that model predicts.
+
+[09:04] and what the actual price is. And that, I think, is where the value is. That's really where I think the value is. And so if one day we're looking at this channel here and saying, you know what, we're getting somewhat close. Imagine the price comes back up to the upper bound channel at around one or something, or maybe a little bit above one, whenever that occurs. So let's say it goes a little bit above one, which I mean is where it is right now.
+
+[09:33] If it were to do that, you're really talking about Bitcoin going over six figures in the next couple of years if it were to go over one in the next couple of years, which means that that could be the deflection that represents the top of the channel, of the downtrend channel. So look, there's a lot of way to look at models. There's a lot of things we can do to extract information from them.
+
+[10:03] One thing we always need to remind ourselves on a constant basis is that no matter how great we think our model is, how incredible it's going to be, all of them are wrong. All of them, every single one. There's not a model out there that will not be wrong in some way eventually. So the goal is to take every model.
+
+[10:27] and find where it's useful. All models are wrong. Some are useful. And I think, in my opinion, looking at the deflection of the price and the stock-to-flow predicted price, there's a lot of value there. I do think an average price of $1.3 million after the next halving is probably a little too optimistic. And I think that clearly because the deflection is going down doesn't mean we can't go to a few hundred K, right? I mean, it doesn't mean we can't go to...
+
+[10:57] you know, 300, 400K by 2026. But are we going to go to 1.3, 1.4 million? Probably not, unfortunately, right? Is it something that I would like to see? Of course, who doesn't want to see Bitcoin go to $1 million in three years, right? Or four years? Who doesn't want to see that? Everyone probably want to see that. Is it likely to happen? Well, if it would, if it does happen, it's completely changing the trend that we have on the deflection, which is something that Plan B, I believe, has shown.
+
+[11:25] himself if you guys like the content make sure you subscribe to the channel give the video a thumbs up we have the sale on the premium list at intothecryptoverse.com that's going to end in four days thank you for tuning in i'll see you next time bye

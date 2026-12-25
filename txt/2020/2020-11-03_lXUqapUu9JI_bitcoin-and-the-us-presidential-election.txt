@@ -1,0 +1,128 @@
+---
+video_id: lXUqapUu9JI
+title: "Bitcoin and the US Presidential Election"
+date: 2020-11-03
+url: https://www.youtube.com/watch?v=lXUqapUu9JI
+duration_s: 1167
+words: 3572
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction"
+  - "00:58 Stock market election trends"
+  - "03:51 Election outcomes and returns"
+  - "08:26 Bitcoin and market correlation"
+  - "10:02 Historical Bitcoin election data"
+  - "13:34 Future outlook and conclusion"
+  - "18:42 Channel update and closing"
+---
+
+## [00:00] Introduction
+
+[00:00] hey everyone and thanks for jumping back into the cryptoverse today we're going to talk about bitcoin but in reference to the upcoming election in the united states so if you guys like the content please subscribe to the channel give the video a thumbs up and also check out the telegram channel in the description below now i covered a lot of these charts on a live stream but i wanted to make a dedicated video on it so that i could refer people to these charts in the future now
+
+[00:26] I was starting to make a lot of these charts myself, like I do for the rest of the channel, but I recognize that with traditional markets, a lot of this stuff has already been analyzed, and there's no sense for me to really reinvent the wheel. So what I've done is I've just provided, I've put a few charts on here, we can talk about them. We're going to look to see what Bitcoin has done, historically speaking.
+
+## [00:58] Stock market election trends
+
+[00:46] in lieu of an election, a presidential election, and try to figure out what we could expect over the coming weeks. So go ahead and subscribe to the channel, and let's go ahead and jump in. So this chart here is by Strategist Research Partners. It shows the S&P, the price performance of the S&P during presidential election years. And you can see one of the key takeaways from this is that in the day and week,
+
+[01:15] following the election not every time okay not every time but on average there's a slight dip in the markets and you guys have probably heard me say many times that you know in lieu of of stock prices there's a good chance
+
+[01:31] that the stocks can dip around election time but then the grand scheme it's just a blip right it's nothing to write home about it's nothing to even get out of bed for in terms of you know worrying about these these potential short-term moves it's just business as usual you can see that on average one day after the election
+
+[01:50] No matter whether the incumbent party won or lost, there tended to be a slight retracement on average in stocks. Of course, there could be some election years where it went up, some where it went down. I'm sure the statistical significance of this is not very high. But just in general, on average, you can see it was approximately a half to a 1% loss averaged over election years from 1936 to 2017.
+
+[02:19] So then we look at one week after and we can see that yet again, no matter whether the incumbent won or the incumbent lost, it was approximately a 1% pullback for that week. And then a month later, on average, if the incumbent had won, the market was doing slightly worse. And if the incumbent had lost, it was doing slightly above zero, right around zero. However...
+
+[02:43] this trend changes the further out you get. For instance, six months after the election, if the incumbent had won, then on average, stocks were doing a little bit better than if the incumbent lost. And you can see this is even more pronounced one year later, where if the incumbent won, the stock market was up between 5% and 6% on average, compared to with the incumbent losing, only up maybe between 2% and 3% on average. Okay, so you can kind of see that leading into the election,
+
+[03:12] you know, return on investment in, say, the S&P, the way, you know, the performance of the S&P tends to decrease going into an election, the months leading up to it. Right after the election, there does tend to be a dip in stock prices on average. And it makes sense because, you know, there's uncertainty. People are, you know, just markets just generally don't like change or the idea of change. And so this can cause people to...
+
+## [03:51] Election outcomes and returns
+
+[03:39] become a little bit more hesitant on stocks. And I mean, of course, many of you probably know people that are waiting until after the election to invest a token amount of money because they just want some of that volatility to go down. Now, if you look at presidential election years throughout history, when you can, you know, if you look at, say, all presidential election years, on average, stocks are up around 11%, bonds are up around 5.5%. If the incumbent president wins,
+
+[04:06] then historically speaking, stocks are up 13%, okay? Whereas if a new president is elected, they're up approximately 9%. So I thought this was interesting as well. And you can see that bonds generally are a little bit, you know, reversed essentially. So bonds are down more.
+
+[04:24] during years when the incumbent president wins compared to, say, a new president. And if you look at just in general over the course of the last 100 years or so, no matter whether it was a Republican president or a Democratic president, the stock market was generally trending upwards. There were obvious cases where it wasn't trending up. I mean, we all know about the 2008 financial crisis that sent stocks tumbling.
+
+[04:50] And by the way, I think this financial crisis has actually caused a lot of recency bias and people think that, okay, well, it happened 12 years ago. It's kind of crazy to think that was 12 years ago, but it happened 12 years ago. Therefore, something like this has to happen again because of what's going on in the economy. And we've always said on this channel, let's stick to the data because the data does not suggest something like that has to happen.
+
+[05:12] Okay, it just simply does not necessarily have to happen and this is not going to be a sensationalist type thing where every single year we're going to predict a major crash or something. Because eventually, right, if you predict it every year, eventually you'll be right and then you take credit for it. But then you can spend the next 10 years predicting it again and it just doesn't happen.
+
+[05:32] So a lot of the, you know, the doomsdayers essentially were saying, you know, crash, crash, crash for years. We get a pullback in March. We're already back up and continuing to cruise on. I know it might not make a whole lot of sense. It might seem irrational to you, but that's just where we are right now. You can obviously write it off to all the printing governments have been doing, which is probably an actually valid reason to say why the stock market is doing as well as it is. But at the end of the day, you know,
+
+[06:01] things like 40% drops in stocks over a few week period just don't happen that often. And so because we saw one in March, it was, you know, it was a great time to take advantage of that. And I think it's a little bit too optimistic for people that are waiting on the sidelines to think that there necessarily has to be another 30 to 40% drop. Because my response to you is, well, where were you last time when it happened? Right? Where were you last time?
+
+[06:27] i mean if you look at the average annual stock stock market and we we will get into how this relates to bitcoin if you're wondering if you look at the general annual stock market return during election years you can see that in general
+
+[06:38] it does pretty well right stocks do pretty well during election years there were some outliers roosevelt hoover negative eight roosevelt roosevelt in 1940 negative negative 10 almost and then the next negative was all the way down in 2000 bush for score negative nine percent and then in 2008 obama versus mccain during the financial crisis of course negative 37 but most of the time during election years
+
+[07:02] we actually do see a pretty good return on stocks. And if you look under these various scenarios, so there's six different scenario, you know, six different outcomes, likely outcome or, you know, potential outcomes with the election, right? So there's a Republican sweep, a Democratic sweep, a Republican president with a split Congress, a Republican president with a Democratic Congress.
+
+[07:23] and then a Democratic president with a split Congress, and a Democratic president with a Republican Congress. This sources RBC Capital Markets. You can see that when Republicans sweep it, so they control the White House, the Senate, and the House, there tends to be an average annual return in the S&P since 1933 of 13%.
+
+[07:42] And with a Democratic sweep, it tends to be a little bit less at 9%. But the three main scenarios where the stock market does double digit well on average is either a Republican sweep or a Democratic president with a split Congress or a Democratic president with a Republican Congress. So all three of these scenarios tended to yield on average single digit returns. And those were a Democratic sweep.
+
+[08:05] or a republican president with a democratic congress and a republican president with a split congress so just to give you an example of various things that could happen um you might could use this to anticipate stock returns for that year on average recognizing that there could be a lot of statistical uncertainty in that but just in general speaking this is what we've seen over the last
+
+## [08:26] Bitcoin and market correlation
+
+[08:23] you know 90 years or so so where does this come into bitcoin so before before the last month right so before october there was actually a pretty strong correlation of bitcoin with traditional markets right this is undeniable now i've shown graphs on here before that we when we looked at the um
+
+[08:42] the correlation coefficient of Bitcoin during bear markets to the S&P. There wasn't really a strong correlation one way or another. One year, one bear market had a negative correlation to the S&P. One bear market had a positive correlation. And then one had no correlation at all. So you couldn't necessarily write off a bear market of Bitcoin to the fact that S&P, the S&P was either doing poorly or great. It just happened to be that, no, Bitcoin went through a bubble and it was just...
+
+[09:10] having that bubble pop it it probably had very little to do with the s&p in 2020 it seems like there has been a bit of a more correlation to the s&p and up until october they were pretty they were pretty tightly coupled um if you guys remember back when bitcoin was testing the 20-week moving average over here let me switch this over to the 20 weeks i need to switch this over to 140 days
+
+[09:35] If you remember when Bitcoin was testing the 20 week, we said, you know, if the stock market takes a huge dump right here, there's a good chance this won't hold. But in fact, it didn't. And, you know, it pretty much held steady, even with a recent pullback in stocks. It's not a huge, you know, it's not like a huge catastrophic drop or anything like that. But recently, Bitcoin has been rallying, despite the fact that stocks have been slowly pulling back.
+
+## [10:02] Historical Bitcoin election data
+
+[09:59] but nothing major. So one of the things we can note is, well, what has Bitcoin done so far? So what we're going to do is we're going to look at 2012, 2016, and 2020, the run-up to the election, and then what happened just after the election. So in October, so if we measure this as, you know, from October 1st, and okay, what did Bitcoin do starting October 1st until the election? So let's just measure it from October 1st to November 1st. So in October, Bitcoin went up 30%.
+
+[10:29] okay so now we're going to go all the way back to 2016 and see what bitcoin did during 2016. so if you look at october we take a measured move starting from um so it would be all the way over here starting october 1st so right in this area and we take a measured move you can see that so from october 1st to november 1st bitcoin went up approximately
+
+[11:00] you know 17 18 or so okay so it did pretty well in october just like it has this year now what happened in november of of 2016 well if you measure it from say november 1st so right here to well that's that's october if we if we take it from november 1st so right here all the way to december 1st
+
+[11:27] you can see it was maybe a modest 5% move up. And it depends on exactly where you take your reference point. Maybe 5% up, 5% to 6% up. However, there was a period in here where Bitcoin saw a pretty decent retracement. You can see that in 2016, on November 3rd, in fact, from the peak to the bottom, Bitcoin retraced by approximately, you know, 11% to 12% on a single day.
+
+[11:52] But it still continued up over the macro scale, right? It still continued up. This is just a blip if you zoom out, right? Nothing to write home about. So 2016 was a lead up to the election in October. Bitcoin was moving up. During November, it more or less moved sideways with at least one volatile day down 10% or more to the downside. But over the whole month, it still tended to hold up pretty well.
+
+[12:23] And then if we look at 2012, if we go all the way back to 2012, here we are. So if we measure it on a daily time frame starting from, say, October 1st, so we're going to go all the way to October 1st, and look to see where it ended on November 1st, you can see that it was approximately a 12% drop or so. And then moving from November 1st to December 1st,
+
+[12:55] the price of bitcoin actually rallied approximately you know um 16 or so okay so you can see that both elections so far have had very different trends okay so the first election that bitcoin was around for was in 2012 and it tended down in october and up in november the second election was different because what it did was it went
+
+## [13:34] Future outlook and conclusion
+
+[13:24] If we go back to October, it went up in October, but it did kind of go sideways through November for the most part and then continue its run in December. So, so far, the election has not had a huge impact on the price of Bitcoin. However, you could argue that back in 2012, most people didn't know about Bitcoin anyway, so it probably wouldn't really affect the election. In 2016, you know, there were more and more eyes coming to see Bitcoin.
+
+[13:50] but you know it still wasn't it still wasn't a mainstream thing by any means and it still isn't but now there certainly is a lot more interest right more institutional investors are coming on board even paypal um have started offering it or they will be offering it as a as a you know as a payment uh solution now if you look at if you look at the present day
+
+[14:11] Bitcoin has rallied into November. So from October into November, it has rallied. One of the things we want to talk about, of course, is the idea, as we've mentioned before, if you look at the general reaccumulation phase of these different levels, right? So around 10,000 down to 8,600 or so was an accumulation phase. And then if we extend this out,
+
+[14:39] you know 10 000 became the bottom part of this accumulation phase and then the top part was around 12 000 or so so we kind of extended this out now if if 14k does end up being the next you know local top of an accumulation phase then it's not that far-fetched to see us maybe come back down and and a situation where this could you know somewhat occur is if if stocks
+
+[15:04] take a tumble over the next few weeks and bitcoin decides to react to it now you could argue that bitcoin there's no reason it would react to it because it does seem like it's decoupled over the last few weeks right stocks have been trending down bitcoin has been turning up why would we expect stocks to react or why would we expect bitcoin to react to a drop in stocks well if stocks do drop and given that bitcoin is already up you know 30 in in about a month or so
+
+[15:32] it's not it's not hard to imagine a scenario where just by natural or happenstance that bitcoin bitcoin comes back down to the lower part of this range i'm not saying it has to right i mean bitcoin could continue to rally from here and go into a short-term speculative bubble but if it does come back down of course the general narrative will be well
+
+[15:54] If stocks are dipping, maybe Bitcoin's dipping too, which is cooling off for a little bit. But at the end of the day, I think that it's still just kind of stepping stones to the prior all-time high of a sustainable $20,000. And even an election, as publicized as this one, I still don't think will have a huge implication in the short term.
+
+[16:15] on on exactly what the price of bitcoin is going to do right and we already showed right whether the incumbent wins or whether the incumbent loses historically speaking stocks on average are down less than one percent over the following week or so on average of course there's any outlier there's going to be outliers to that this year could also be an outlier um and i mean given the pandemic it's it's hard to really say you know what what could we expect because if you go back to the first chart
+
+[16:43] If we go back and look at the very first chart that we showed, historically speaking, when the market was up six months out, so six months prior, when you see it 6% up, it meant that the incumbent, that was when the incumbent party won. If it was only 1% up, then the incumbent party lost. But if you look six months prior, this was right after the crash. So I think, correct me if I'm wrong, but I think the stock market is up approximately 12% over the last six months.
+
+[17:12] So that would signify that that would fall more into the incumbent party winning. However, over the last three months, there's been a slight negative return. Just very slight. In fact, it was positive up until the close of the week last week. But even then, it depends on exactly how the three months are measured. Whether it's measured to just say like...
+
+[17:34] the end of october or whether you measure it to the very beginning of of on election day and then one month prior you can see so i mean generally speaking you can see that if the market is doing well leading into the election then historically speaking the incumbent party tends to win okay if it's not doing as well where you're seeing a lower return or negative return over these various time frames then it tends to mean the incumbent party lost but no matter who won
+
+[17:59] The next day or the next week, on average, the stock market dipped. So if the stock market does dip and Bitcoin corrects back to, say, $13,000 or something, which, I mean, is always a possibility regardless of what stocks are doing. If Bitcoin just were to correct back to, say, $13,000 or even below that to, say, $12,500, $12,300, something like that, you could obviously argue and people will.
+
+[18:22] argue that it's because you know potentially if stocks are dropping then that's the reason why bitcoin's cooling off but at the end of the day i think it's just a a small little blip on the on the macro trend of bitcoin and recognizing that at the end of the day it's probably not going to have a a huge impact over the macro scale so
+
+## [18:42] Channel update and closing
+
+[18:42] Let me know what you guys think about the content. Remember, if you guys like the content, please subscribe to the channel, give the video a thumbs up. We also have a Telegram channel, which you can find a link to in the description below. And if you want access to the premium list, you can find access to that at intothecryptoverse.com. You get access to a weekly report, a weekly premium video, and a Telegram alerts channel, which is where I put out my candid thoughts in the markets, as well as a risk dashboard, which is what I use to trade crypto. And if you want, you can pay for 12 months and get like a 15% discount.
+
+[19:11] So at the very least, subscribe to the channel. Help me get to 50,000 subscribers. I hope you guys enjoyed the analysis, at least in lieu of the upcoming election, which is tomorrow. So we'll follow up on this in a few days, and I'll see you guys next time. Bye.

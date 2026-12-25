@@ -1,0 +1,67 @@
+---
+video_id: oniAtzkKFws
+title: "Bitcoin: Comparisons with the S&P 500"
+date: 2019-12-01
+url: https://www.youtube.com/watch?v=oniAtzkKFws
+duration_s: 536
+words: 1535
+transcription: "faster-whisper 1.2.1 large-v3-turbo"
+timestamps: "début de chaque paragraphe (segment Whisper), au format mm:ss ou h:mm:ss"
+chapters:
+  - "00:00 Introduction and context"
+  - "01:27 Recession speculation"
+  - "02:40 Historical correlation analysis"
+  - "04:54 Analyzing major corrections"
+  - "07:04 Future outlook and engagement"
+  - "08:05 Bitcoin to S&P 500 ratio"
+---
+
+## [00:00] Introduction and context
+
+[00:00] Hey guys, thanks for coming back into the Cryptoverse. Today we're going to be doing something a little bit different. We are going to be talking about Bitcoin, but we're also going to be talking about how it behaves with respect to the S&P 500. Now, if you're not familiar with the S&P 500, it's essentially, it tracks the performance of the 500 largest companies in the United States. It's one of the most, I would say, commonly used equity indexes.
+
+[00:29] to determine how the U.S., how the stocks are doing in general. So I'm sure many of you guys already know this, but just in case you're only buried into cryptocurrency, the S&P is used by a lot of people. I mean, way more people there than in crypto. So one of the things that comes up, and I would actually ask if you guys would subscribe to the channel if you guys like this content.
+
+[01:00] and like the video and turn your notifications on. I'm actually making a couple videos. I just made a video tonight, and I'll probably post this one tomorrow just so, you know, I keep them somewhat spread out. But yeah, please subscribe to the channel. We're going to basically look at the idea that people have, you know, talked about is, you know, what happens, what would happen if we experienced a recession.
+
+## [01:27] Recession speculation
+
+[01:27] So if you guys remember, I mean, Bitcoin was essentially born out of the recession in 2008. So it really has not experienced a recession in the United States or like say a global or worldwide recession since its inception. So there's a lot of speculation as to how it would behave. You know, would people be moving money into Bitcoin to escape what's happening around the world?
+
+[01:56] Like, would it be seen as a store of value? Or alternatively, would people think of it as a, you know, a lot of times during recessions, people liquidate their high-risk assets because it's a recession, and it's just kind of something that a lot of people do. So, you know, there's kind of two schools of thought. Is Bitcoin going to be that ultimate store of value that investors are going to flock to to avoid the recession or what it brings?
+
+## [02:40] Historical correlation analysis
+
+[02:27] volatile and risky it is well let's just look i mean you know i we can't get any definitive answers about what would happen with bitcoin until a recession actually occurs and then we can observe what bitcoin does to get an idea but let's just briefly look at the history of bitcoin and the s p 500 so on the left here we have the bitcoin price on a logarithmic scale and then so that corresponds to the blue line
+
+[02:53] And then over here we have the S&P 500 in orange. And note that it is not a log scale, it is a linear scale. And let's just look at, you know, what happens and how these markets are correlated, if they are at all. So first let's just highlight, you know, bear markets that Bitcoin has. Where, you know, there's an extended period of time where the market is down.
+
+[03:23] And what was the S&P doing during that time? Well, here you can see the S&P actually did see a pretty decent drop. But, you know, it saw this drop, but I mean, Bitcoin was already headed down. It's not like, I mean, Bitcoin more or less just continued what it had already started doing. It's not like this drop here triggered the beginning of a long bear market for Bitcoin. If we go over here, you can see that the S&P was actually doing quite well.
+
+[03:52] between 2014 and 2015, and this is when Bitcoin was doing quite poorly. So, I mean, in terms of that, you can see it's not really correlated at all with, you know, if the S&P is doing well, it does not mean Bitcoin is doing well. Now, that does not mean the counter-argument is not necessarily true. Just because the S&P is doing bad does not mean Bitcoin has to do bad or perform poorly.
+
+[04:17] But again, these are not, you know, these are not recessions. These are just, you know, corrections or small corrections in the S&P. And then here you can see, you know, Bitcoin saw this massive drop that we've recently experienced. And here you can see this is what the S&P was doing. I mean, it was actually going up quite a bit. And then it dropped a ton. But when it dropped over here,
+
+## [04:54] Analyzing major corrections
+
+[04:43] You know, Bitcoin had already dropped. It's not like Bitcoin dropped in lieu of this. Bitcoin was actually over in this area and more or less stayed stable when the S&P saw this enormous drop. So if we go to the next slide, let's just look at, you know, big corrections in the S&P and look to see what Bitcoin was doing. So here we saw a big correction down from this point to here. Bitcoin also went down. But Bitcoin was already going down. Over here, we see a pretty big drop. And then actually Bitcoin...
+
+[05:12] was pretty stable and started going up. Here we saw a pretty big drop. Bitcoin was pretty stable. Here we saw a massive drop. Bitcoin actually went up and then came back down. I mean, you can see how big this drop is from here to here. I mean, we dropped from several hundred dollars on the S&P. And then here you can see this pretty big drop over here that happened
+
+[05:41] you know, at the end of 2018 that I'm sure a lot of you are familiar with. And during that time, Bitcoin was more or less just humdrum, not really doing a whole lot. So, you know, again, this doesn't necessarily mean that during a recession Bitcoin is going to perform one way or another, but at least we can look to see, you know, how correlated are they when they're not in a recession.
+
+[06:06] And it doesn't really seem like they're correlated that much. I mean, if you were to calculate the correlation coefficient on this, I think it was around 0.8, which is statistically significant. But the only reason it's that high is just because there's 10 years of data. And for the most part, both assets have just been increasing. So, you know, I wouldn't put too much credence into that correlation. You can see that in any short-term moves that are not really indicative of recessions, Bitcoin is pretty...
+
+[06:36] You know, it's more apathetic as to what the S&P is doing in terms of what Bitcoin is doing. I mean, it more or less seems like Bitcoin's doing its own thing. It doesn't really care what the S&P is doing. So, you know, we can at least say that in the short term, if, you know, the S&P were to, say, drop 100 points or if it were to whatever it might do in the short term, it's not necessarily going to affect Bitcoin's price. At least it doesn't seem like it has historically affected it.
+
+## [07:04] Future outlook and engagement
+
+[07:05] But obviously there's not really evidence one way or another to say that if we were to undergo, say, like a worldwide recession, you know, it remains unknown as to what Bitcoin would do. And I know there's two schools of thought. I mean, if you guys want to, you know, let me know what you guys think in the comments, that'd be great. And I'll read through them and respond accordingly. But yeah, what do you guys think? Let me know in the comments.
+
+[07:33] experience a recession? Would Bitcoin be considered a store of value, or would it be considered one of those high-risk assets that need to get liquidated? I'd like to hear what you guys think on this, because so far, Bitcoin has not had to experience this. And, you know, at some point in the future, I'm sure, I mean, it will experience a recession. It's just a matter of time. It might be next year, it might be five years from now, it might be, you know, ten years from now.
+
+## [08:05] Bitcoin to S&P 500 ratio
+
+[08:02] We don't really know. And, you know, just for completeness, let's just plot the ratio. So this is Bitcoin divided by the S&P 500 ratio. And you can see that it basically just looks like the normal Bitcoin price curve. Obviously, the axes are different. The values are different. But it more or less just looks like the Bitcoin price because what Bitcoin was doing with respect to the S&P, it basically made what the S&P doing completely negligible.
+
+[08:31] and really have no impact on what that ratio was because the S&P was more or less increasing rather steadily throughout this entire time frame. I know this is a linear scale again, and this is a logarithmic scale. There's a big difference between the two. So I think that covers this video. I wanted to keep it short and sweet. Remember to subscribe and like the video if you guys like the content, and I will see you next time. Bye.
