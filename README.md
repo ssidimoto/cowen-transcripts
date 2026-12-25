@@ -11,6 +11,9 @@ Transcriptions des vidéos classiques (ni lives ni shorts), faites en local avec
 
 ## À savoir
 
+- Couverture : du 2019-09-20 au 2026-11-21. 2 vidéos ont un texte vide et 8 ont moins de 100 mots.
+- 48 vidéos annoncent un invité dans le titre (`guest_hint`) : les locuteurs ne sont pas distingués.
+- `manifest_status` concerne les sous-titres YouTube (souvent `pending`) ; l'état de la transcription Whisper est `manifest_whisper_status`.
 - Horodatage à la précision du segment (environ 27 s en moyenne), pas du mot.
 - La transcription est automatique : erreurs et boucles d'hallucination possibles (`n_seg_compression_gt_2_4`).
 - `content_start`, `content_end`, `flag_lt100_words` et `guest_hint` sont des indicateurs heuristiques.
